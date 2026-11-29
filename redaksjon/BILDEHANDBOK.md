@@ -5,6 +5,8 @@
 
 ## Visuell journalistikk – variasjon fra sak til sak
 
+Behold eksisterende forsidebilder som fungerer. Bytt bare når bildet har et konkret problem i forsidekortet. Nye illustrasjoner som forklarer en del av saken, kan legges inn ved det relevante avsnittet uten å fjerne eksisterende bilder.
+
 Les hele artikkelen og velg sammenhenger der et bilde kan tilføre innsikt. Finn et konkret spor i saken, for eksempel materialet som skiller to produksjonsmåter, et sted som endrer bruk, eller hvordan en beslutning får ulike følger for to aktører. Velg uttrykk etter hva som gjør sammenhengen tydeligst.
 
 - Sammenlign motiv, komposisjon og uttrykk med de tre siste illustrerte sakene før du bestiller et nytt bilde. Se særlig etter gjentatte skrivebord, saksmapper, forstørrelsesglass, telefoner, serverrom og piler. Bruk slike gjenstander når de har en presis rolle i akkurat denne saken.
