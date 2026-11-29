@@ -1,9 +1,18 @@
-# Binance – visuell journalistikk, 29. november
+# Binance – skjerpet visuell saksanalyse, 29. november
 
-Kilde: [hele artikkelen](../artikler/2026-11-02-binance-hacking.html). Følg [bildehåndboken](BILDEHANDBOK.md). Behold eksisterende tekst, kildehenvisninger, hovedbilde og kortbilde.
+Kilde: [hele artikkelen](../artikler/2026-11-02-binance-hacking.html), slik den var publisert 2. november. Arbeidet er illustrering av eksisterende tekst, ikke en ny ekstern faktaverifikasjon. Behold originalt hovedbilde, kortbilde, tekst og kilder.
 
-1. Pengestrømmer: stjålne verdier, fryste verdier og separat reserveoppfylling. Teknisk papirklipp i kobolt, korall og sort. Plasseres før «Hva skjer med kundene?». Original PNG SHA-256: 55b8b7ae1b0d6d743660d1b60e2da1b0070b2528c3a2086823c6e3590dc3c7d4. Import bestått.
-2. Sikkerhet og ansvar: symbolsk fremstilling av flere uavhengige kontrollnivåer og uavklarte spørsmål i etterforskningen. Ingen operativ angrepsrekonstruksjon eller udokumenterte detaljer. Generert og overført, original PNG SHA-256: 47de8ce0d085f4bc2575369af3bd9944d49bdb13df7a5b4a5a408a748c3ba93e. Import klargjort.
-3. Kundene: forskjellen mellom kryptografisk reservebevis, uavhengig revisjon og kundeuttak etter gjenåpning. Illustrer avgrensningene, ikke oppdiktede resultater. Planlagt.
+| Felt | Referanser i artikkelen | Visuelt grep |
+| --- | --- | --- |
+| Aktører | Binance, FBI, kundene, selskapets samarbeidspartnere, mistenkt nordkoreansk operasjon (FBI-tilskrivelse, ikke dom) | Binance-kjennetegn, institusjonell gransking og kundegrensesnitt; ingen oppdiktede gjerningspersoner |
+| Hendelser | 29. oktober: uautoriserte transaksjoner; 31. oktober: FBI-tilskrivelse; 1. november: gradvis gjenåpning; 2. november: reservebevis og rapporterte kundeuttak | Visuell tidsfølge med separate, tydelig merkede bildetekster; ikke genererte datoer |
+| Konflikt | Raske uttak fra nettilkoblede lommebøker kontra sikkerhet; selskapets reservepåstander kontra uavhengig dokumentasjon; likviditet kontra kunders ønske om å trekke seg ut | Nettverksgrafikk, digitale lommebøker og kontrollgrenser; kundens innsyn kontra helhetsbildet |
+| Materialitet | Blokkjede, ether, kryptoadresser, hot wallets, reservebevis, kundesaldo, SAFU, Futures Insurance Fund og egne selskapsmidler | Gjenkjennelig ether-rombe, digitale kontosaldoer uten oppdiktede tall, separate reservekilder; ingen generiske gullmynter som hovedmotiv |
+| Mulige løsninger | Frysing av identifiserte midler, kontroll og gradvis åpning, uavhengig kontroll av reserver og interne kontroller | Skill frysing fra faktisk tilbakeføring; reservebevis fra full revisjon. Ikke påstå at tiltak er gjennomført utover artikkelen. |
+| Uavklart | Full hendelsesrekonstruksjon, faktisk tilbakeføring, siste del av reserveoppfylling, gjeld og interne kontroller | Åpne eller skjulte deler av regnskapet; ingen påstand om en bestemt angrepsrute |
 
-Ingen innbakte tall eller påstander. Visuell kontroll og CI før merge.
+1. **Pengestrømmer:** første bilde importert; tydelig skille mellom tyveri, frysing og reserveoppfylling, men generisk hvelvmetafor. Kandidat til redaksjonell vurdering, ikke godkjent publisering.
+2. **Sikkerhet:** andre bilde importert; kontrollnivåer vises, men gjennomskjæringen er for generell. Kandidat til redaksjonell revisjon; ikke fremstille den som faktisk Binance-arkitektur. Behold bildefilen.
+3. **Reservebevis og kunder:** neste motiv skal bygge på Binance-kjennetegn, ether, kryptografisk kontroll av egen saldo, reserveøyeblikksbilde, forskjellen mellom inkludering i bevis og full revisjon av gjeld/kontroller, og kundeuttak etter gjenåpning. Velg papirklipp/teknisk grafisk komposisjon uten dekorativ hvelv- og nøkkelgjentakelse; ingen innbakte tall eller falske dokumenter. Status: planlagt.
+
+PR holdes som utkast til nye kandidater er visuelt vurdert. Ikke fjern eksisterende publiserte bilder. Eventuelle nye versjoner av de upubliserte illustrasjonene skal arkiveres, ikke overskrives.

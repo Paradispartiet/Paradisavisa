@@ -1,5 +1,25 @@
 # Paradisavisa – promptbibliotek for redaksjonelle bilder
-**Versjon:** 1.8 · **Dato:** 28. november 2026 · Brukes sammen med [Bildehåndboken](BILDEHANDBOK.md).
+**Versjon:** 1.9 · **Dato:** 29. november 2026 · Brukes sammen med [Bildehåndboken](BILDEHANDBOK.md).
+
+## Obligatorisk saksanalyse før illustrasjon – 29. november 2026
+
+**Forstå saken før du lager bildet.** Les hele artikkelen, inklusive faktabokser, bildetekster, kilder og avgrensninger. Gjør en konkret redaksjonell analyse før prompten formuleres. Stilvalg alene er aldri en bildeplan.
+
+| Analysefelt | Spørsmål før motivvalg |
+| --- | --- |
+| Konflikt og interesser | Hvem står mot hvem, eller hvilke hensyn trekker i hver sin retning? Hva risikerer hver aktør? |
+| Årsak og mekanisme | Hva skaper problemet, og hvordan oppstår virkningene? |
+| Hendelser og historikk | Hvilke dokumenterte hendelser, vendepunkter og steder er avgjørende? |
+| Aktører | Hvilke navngitte personer, selskaper, institusjoner eller grupper er faktisk relevante? Ikke dikt opp identiteter. |
+| Mulige løsninger | Hvilke tiltak, alternativer og avveininger omtales? Skill forslag fra gjennomførte tiltak. |
+| Materialitet og symbolikk | Hvilke konkrete gjenstander, teknologier, dokumenttyper, steder, materialer og visuelle kjennetegn tilhører nettopp denne saken? |
+| Konsekvenser og usikkerhet | Hvem rammes, hva endres, og hva er fortsatt uavklart? |
+
+Knytt hvert vesentlig motiv til et bestemt poeng i artikkelteksten. Et bilde skal forklare en sammenheng eller konflikt, ikke bare pynte med løse symboler. Prioriter gjenkjennelige artikkelspesifikke referanser over universelle hvelv, nøkler, bøker, vekter, piler, planter og forstørrelsesglass. Bruk generelle metaforer bare når de faktisk tilfører innsikt. Ikke gjenta samme visuelle vokabular fra de siste tre sakene. Navngitte aktører og autentiske symboler brukes bare når relevante og korrekt fremstilt; ukjente gjerningspersoner visualiseres ikke som identifiserte individer. Skille mellom attribusjon, dokumentasjon, påstander, forslag og hypotetiske scener skal også framgå av bildeteksten.
+
+Fordel fortellingen på tre selvstendige illustrasjoner med flere informative delmotiver når stoffet gir grunnlag for det. Hver illustrasjon skal tilføre et nytt lag: for eksempel konflikt og hendelse, mekanisme og mulige løsninger, konsekvens og usikkerhet. Ingen fast ruteplikt dersom en annen komposisjon forklarer bedre. Behold eksisterende publiserte bilder, og vurder nye kandidater kritisk før publisering. Bruk rikere, varierte farger, matt tekstur og tydelig lesbarhet, ikke en ensartet gullpalett. Ingen oppdiktede tall eller generert journalistisk tekst i bildeflaten.
+
+**Kontroll før godkjenning:** Kan redaksjonen identifisere saken fra bildets referanser uten overskriften? Viser bildet minst én reell, artikkelspesifikk sammenheng? Kan hvert viktig motiv begrunnes fra teksten? Hvis ikke, revider motivet før publisering.
 
 ## Visuell journalistikk – variasjon fra sak til sak
 
