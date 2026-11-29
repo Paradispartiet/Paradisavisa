@@ -18,3 +18,5 @@ Kilde: [hele artikkelen](../artikler/2026-11-02-binance-hacking.html), slik den 
 PR holdes som utkast til nye kandidater er visuelt vurdert. Ikke fjern eksisterende publiserte bilder. Eventuelle nye versjoner av de upubliserte illustrasjonene skal arkiveres, ikke overskrives.
 
 **Redaksjonell port:** Alle tre motivene må vurderes mot den nye saksanalysen før publisering. Import av en kandidat er ikke en godkjenning.
+
+**Ny kandidat:** Reservebeviset illustreres med to sammenhengende delmotiver: kundens kryptografiske kontroll og avgrensningen mot selskapets øvrige gjeld og interne kontroller. Binance- og ether-symboler gir sakstilknytning. En tredje delscene ble beskåret bort fordi uttakspilene kunne misforstås som innskudd. Ingen påstand om full revisjon eller at kundene er kompensert. Beskåret original PNG: 1105 × 941, SHA-256 d10f18107df12160f31b37f3c071e819384b7b18875505d13e77a77c72d05756. Import klargjort ved avsnittet om reservebevis. En annen generert helside med feil beløp og uvedkommende aktører er forkastet. Alle tre kandidater avventer samlet redaksjonell vurdering; ingen endring av publiserte bilder.
