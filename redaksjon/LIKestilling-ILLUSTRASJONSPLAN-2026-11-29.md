@@ -1,0 +1,10 @@
+# Likestilling – visuell journalistikk, 29. november
+
+Kilde: [hele artikkelen](../artikler/2026-11-20-likestilling-gutter-og-menn.html).
+Standard: [Bildehåndbok v1.8](BILDEHANDBOK.md). Alle eksisterende bilder, tekst og kilder beholdes.
+
+1. **Skole:** tilpasset lese- og skriveopplæring, praktisk læring og utdanningsvalg. Første bildekandidat laget, original PNG kontrollsum 8f61ad3810e685d6c5625937d2b14db2665ced988d530e647a5f4b4ceeed8539. Importerer på PR-grenen før visuell kontroll. Illustrerer foreslåtte/igangsatte grep, ikke dokumenterte effekter.
+2. **Helse, familie og arbeidsliv:** tidlig tilgang til helsetjenester; to omsorgspersoners arbeidstid og barnets behov; forebygging av arbeidsrisiko og flere utdannings-/yrkesvalg. Velg en annen komposisjon enn skoletriptykonet. Må genereres uten innbakte påstander; tidligere helsides forslag er forkastet.
+3. **Fra mål til resultater:** utredning → melding → videre stortingsbehandling, finansiering og oppfølging → vurdering av resultater. Vis skillet mellom allerede vedtatt barnelov og varslet handlingsplan, uten å antyde at alle grep er vedtatt. Planlagt, ikke generert.
+
+Status: utkast. Ikke merge før faktisk bildefil og artikkelplassering er kontrollert. Ingen endring av forsidekort eller metadata.
