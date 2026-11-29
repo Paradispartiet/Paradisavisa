@@ -13,6 +13,8 @@ Kilde: [hele artikkelen](../artikler/2026-11-02-binance-hacking.html), slik den 
 
 1. **Pengestrømmer:** første bilde importert; tydelig skille mellom tyveri, frysing og reserveoppfylling, men generisk hvelvmetafor. Kandidat til redaksjonell vurdering, ikke godkjent publisering.
 2. **Sikkerhet:** andre bilde importert; kontrollnivåer vises, men gjennomskjæringen er for generell. Kandidat til redaksjonell revisjon; ikke fremstille den som faktisk Binance-arkitektur. Behold bildefilen.
-3. **Reservebevis og kunder:** neste motiv skal bygge på Binance-kjennetegn, ether, kryptografisk kontroll av egen saldo, reserveøyeblikksbilde, forskjellen mellom inkludering i bevis og full revisjon av gjeld/kontroller, og kundeuttak etter gjenåpning. Velg papirklipp/teknisk grafisk komposisjon uten dekorativ hvelv- og nøkkelgjentakelse; ingen innbakte tall eller falske dokumenter. Status: planlagt.
+3. **Reservebevis og kunder:** neste motiv skal bygge på Binance-kjennetegn, ether, kryptografisk kontroll av egen saldo, reserveøyeblikksbilde, forskjellen mellom inkludering i bevis og full revisjon av gjeld/kontroller, og kundeuttak etter gjenåpning. Velg papirklipp/teknisk grafisk komposisjon uten dekorativ hvelv- og nøkkelgjentakelse; ingen innbakte tall eller falske dokumenter. Status: to genererte kandidater vurdert, ingen godkjent. Den første har en misvisende generell grønn hake og generisk hackerfigur; den andre blander inn andre hendelser, aktører og uriktige beløp. Ingen av dem importeres. Ny bestilling skal avgrense motivet til kundens reservebevis, revisjonens videre omfang og etterfølgende uttak.
 
 PR holdes som utkast til nye kandidater er visuelt vurdert. Ikke fjern eksisterende publiserte bilder. Eventuelle nye versjoner av de upubliserte illustrasjonene skal arkiveres, ikke overskrives.
+
+**Redaksjonell port:** Alle tre motivene må vurderes mot den nye saksanalysen før publisering. Import av en kandidat er ikke en godkjenning.
