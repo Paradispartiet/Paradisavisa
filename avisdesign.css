@@ -859,8 +859,9 @@ body.sport-side,body.notiser-side {padding-top:0}
   .avis-forside #hovedinnhold .avis-sisteplass-spor {scroll-behavior: auto;}
 }
 
-/* Oljekortet har tekst i selve bildet: hele originalen må være synlig. */
-.avis-forside #hovedinnhold .hjul-card img[src$="/2026-11-28-olje-under-press.webp"] {
+/* Tekst i forsideillustrasjonen: vis hele motivet uten beskjæring. */
+.avis-forside #hovedinnhold .hjul-card img[src$="/2026-11-28-olje-under-press.webp"],
+.avis-forside #hovedinnhold .hjul-card img[src$="/2026-11-30-kampen-om-strommen.webp"] {
   object-fit: contain;
   object-position: center !important;
   background: #050505;
