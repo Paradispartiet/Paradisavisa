@@ -1,5 +1,5 @@
 # Paradisavisa – redaksjonell bildehåndbok
-**Versjon:** 1.9 · **Dato:** 29. november 2026 · **Bruk:** intern redaksjonell standard
+**Versjon:** 2.0 · **Dato:** 30. november 2026 · **Bruk:** intern redaksjonell standard
 
 > **Hovedregel:** Ett gjennomarbeidet motiv med ekte rom, lys og mening er bedre enn ti ikoner. Illustrasjonen skal vise idéen – ikke skrive den. Et bilde som er godkjent i samtalen, skal publiseres som den faktiske godkjente bildefilen; et nytt SVG-utkast er ikke samme bilde.
 
@@ -31,6 +31,17 @@ Les hele artikkelen og velg sammenhenger der et bilde kan tilføre innsikt. Finn
 
 - Sammenlign motiv, komposisjon og uttrykk med de tre siste illustrerte sakene før du bestiller et nytt bilde. Se særlig etter gjentatte skrivebord, saksmapper, forstørrelsesglass, telefoner, serverrom og piler. Bruk slike gjenstander når de har en presis rolle i akkurat denne saken.
 - Varier utsnitt, perspektiv, lys, palett og teknikk. En stedsskildring, et fotoessay, en gjennomskjæring, en dokumentcollage og en sekvens kan alle passe i Paradisavisa. Velg bare de grepene som hjelper leseren i den aktuelle saken.
+
+### Godkjent stilreferanse: surrealistisk redaksjonelt triptykon (30. november 2026)
+
+Redaktøren godkjente uttrykket i illustrasjonen til «Den friksjonsløse hjernen» og ba om at stilen huskes. [Se godkjent stilreferanse](stilreferanser/surrealistisk-triptykon.webp) (WebP av det faktisk godkjente bildet, 2172 × 724). Dette er en stilreferanse, ikke en mal for å gjenta de samme motivene i andre artikler.
+
+- Nesten sort grunnflate; dempet, rik palett med dyp blå, rust, oker og krem. Matt, taktil oljemalerisk tekstur; diskret chiaroscuro uten glimmer.
+- Surrealistiske, gjennomarbeidede billedmetaforer, romlig dybde og mange konkrete, artikkelspesifikke gjenstander. Lite menneskelig nærvær; symboler bærer fortellingen.
+- Tre horisontalt sammenstilte selvstendige motiver, med smale lyse skillelinjer. Hver stripe skal fungere som en lesbar enhet i artikkelens flyt.
+- Korte norske titler eller miniingresser i klassisk, lesbar serif, kremfarget mot sort, med god luft. Ikke lange tekstblokker, plakater med sjekklister eller overdrevent mange etiketter.
+- Illustrer reelle sammenhenger fra artikkelen. Variér metaforer og komposisjon fra sak til sak; ikke kopier byster, maskiner, bøker, timeglass eller andre gjenstander bare fordi de forekommer i referansen. Unngå generisk nevroteknologi, falske forskningsbilder og fakta som artikkelen ikke støtter.
+- Bruk stilen særlig til filosofi, kultur, teknologi og komplekse samfunnsanalyser, men bevar øvrige godkjente stiler og eksisterende bilder. Før nye bilder produseres, les hele artikkelen og velg motiver ut fra saken.
 
 ### Stilbank for redaksjonelle illustrasjoner
 
