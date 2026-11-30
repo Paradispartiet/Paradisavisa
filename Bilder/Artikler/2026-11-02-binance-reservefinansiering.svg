@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 820" role="img" aria-labelledby="t d">
+<title id="t">To separate prosesser etter kryptotyveriet</title>
+<desc id="d">Stjålne kryptoverdier kan fryses og eventuelt tilbakeføres senere. Separat oppgir Binance at SAFU, Futures Insurance Fund og egne midler brukes til reserveoppfylling. Dette er ikke samme pengestrøm.</desc>
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L8 4.5L0 9Z" fill="#b9dbe1"/></marker><pattern id="grain" width="13" height="13" patternUnits="userSpaceOnUse"><path d="M1 3h2M8 10h2" stroke="#fff" opacity=".09"/></pattern><g id="eth"><path d="M0 -20L-12 0L0 7L12 0Z" fill="#b7d8eb" stroke="#152735" stroke-width="1.5"/><path d="M0 -20V7L12 0Z" fill="#648bae"/><path d="M-12 4L0 22L12 4L0 11Z" fill="#85b4d0"/></g><g id="bin"><path d="M0 -19L10 -9L5 -4L0 -9L-5 -4L-10 -9ZM-19 0L-13 -6L-7 0L-13 6ZM19 0L13 -6L7 0L13 6ZM0 19L-10 9L-5 4L0 9L5 4L10 9ZM0 -5L5 0L0 5L-5 0Z" fill="#f0c944"/></g></defs>
+<rect width="760" height="820" rx="10" fill="#10171b"/><rect width="760" height="820" rx="10" fill="url(#grain)"/>
+<g font-family="system-ui, sans-serif" fill="#f4f2e9">
+<text x="32" y="42" font-size="18" font-weight="700" fill="#aabfc8" letter-spacing="1">BINANCE · PRINSIPPSKISSE</text>
+<text x="32" y="83" font-size="30" font-weight="750">To forskjellige pengestrømmer</text>
+<path d="M32 101H728" stroke="#48565d"/>
+<text x="32" y="140" font-size="23" font-weight="700" fill="#eaa69b">1 · Tyveri og frysing</text>
+<g stroke="#eaa69b" stroke-width="2" fill="#23292c"><rect x="32" y="158" width="211" height="171" rx="8"/><rect x="274" y="158" width="211" height="171" rx="8"/><rect x="516" y="158" width="212" height="171" rx="8" stroke="#84969f" stroke-dasharray="6 5"/></g>
+<g transform="translate(137 202)"><use href="#eth" x="-23"/><use href="#eth" x="23"/><path d="M-43 29H43" stroke="#eaa69b" stroke-width="3" stroke-dasharray="5 4"/></g>
+<g transform="translate(379 207)"><rect x="-44" y="-31" width="88" height="63" fill="#2b526b" stroke="#9bd0ec" stroke-width="2"/><use href="#eth"/><path d="M-44 -31L44 32M44 -31L-44 32" stroke="#9bd0ec" opacity=".35"/></g>
+<g transform="translate(622 209)" fill="none" stroke="#b9c4c6" stroke-width="3"><path d="M-34 -14h68v34h-68zM-21 -24h42"/><path d="M-12 4h24" stroke-dasharray="4 4"/></g>
+<g text-anchor="middle" font-size="22" font-weight="650"><text x="137" y="270">Stjålne</text><text x="137" y="296">verdier</text><text x="379" y="270">Fryste</text><text x="379" y="296">verdier</text><text x="622" y="270">Eventuell</text><text x="622" y="296">tilbakeføring</text></g>
+<path d="M247 243h21M489 243h21" stroke="#b9dbe1" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="32" y="365" font-size="21" fill="#d8e5e8">Frysing er ikke det samme som tilbakeføring.</text>
+<path d="M32 390H728" stroke="#48565d"/>
+<text x="32" y="429" font-size="23" font-weight="700" fill="#9fd6c1">2 · Selskapets reserveoppfylling</text>
+<g stroke="#77bba6" stroke-width="2" fill="#203631"><rect x="32" y="450" width="211" height="123" rx="8"/><rect x="274" y="450" width="211" height="123" rx="8"/><rect x="516" y="450" width="212" height="123" rx="8"/></g>
+<g transform="translate(137 485)" fill="none" stroke="#a8ddc6" stroke-width="2.5"><path d="M0 -19L22 -10V7Q18 23 0 29Q-18 23 -22 7V-10Z"/><path d="M-9 3L-2 10L12 -5"/></g>
+<g transform="translate(379 485)" stroke="#a8ddc6" fill="none" stroke-width="2.5"><path d="M-30 16V-18H30V16Z"/><path d="M-23 7L-9 -6L4 4L22 -11M-23 12h46"/></g>
+<g transform="translate(622 485)"><use href="#bin"/></g>
+<g text-anchor="middle" font-size="21" font-weight="700"><text x="137" y="543">SAFU</text><text x="379" y="536">Futures</text><text x="379" y="559" font-size="18">Insurance Fund</text><text x="622" y="536">Binances</text><text x="622" y="559" font-size="18">egne midler</text></g>
+<g stroke="#b9dbe1" stroke-width="2.5" fill="none"><path d="M137 575V600H379M622 575V600H379M379 575V628" marker-end="url(#arr)"/></g>
+<rect x="171" y="635" width="418" height="94" rx="8" fill="#244a43" stroke="#93cbb6" stroke-width="2"/>
+<g transform="translate(219 681)"><use href="#eth" x="-8"/><use href="#eth" x="15"/></g><text x="264" y="672" font-size="23" font-weight="700">Erstatte berørte</text><text x="264" y="699" font-size="23" font-weight="700">eiendeler i reservene</text>
+<text x="32" y="765" font-size="19" fill="#d8e5e8">Oppgitt finansiering fra Binance – ikke en</text><text x="32" y="790" font-size="19" fill="#d8e5e8">uavhengig bekreftelse på tilbakebetaling.</text>
+</g></svg>
