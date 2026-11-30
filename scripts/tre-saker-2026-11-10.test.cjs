@@ -14,7 +14,7 @@ const cardsFor=item=>item.feed==="kultur"?cultureCards:cards;
 const base="https://paradispartiet.github.io/Paradisavisa/";
 const items=[
 {article:"artikler/2026-11-10-massie-hegseth-riksrettsforslag.html",image:"Bilder/Artikler/2026-11-11-hegseth-massie-maktkonflikt.webp",sha:"51bad4a93b0eb71942a2c25fc356be1e5e25b172",sources:6,width:1280,height:720,modified:true},
-{article:"artikler/2026-11-10-hvem-skal-fa-norges-strom.html",image:"Bilder/Artikler/2026-11-10-datasentre-kraftnett.webp",sha:"b4a8b953d659da15043445a2b1cc5ca3beb9cd4f",sources:9},
+{article:"artikler/2026-11-10-hvem-skal-fa-norges-strom.html",image:"Bilder/Artikler/2026-11-10-datasentre-kraftnett.webp",frontImage:"Bilder/Artikler/2026-11-30-kampen-om-strommen.webp",sha:"b4a8b953d659da15043445a2b1cc5ca3beb9cd4f",sources:9},
 {article:"artikler/2026-11-10-nationaltheatret-gamle-munch-toyen.html",image:"Bilder/Artikler/2026-11-11-gamle-munch-arkivfoto.webp",sha:"3106e3e9fe493691d859cd810a4edca8cf9639dd",sources:11,photo:true,modified:true,modifiedDate:"2026-11-12",feed:"kultur"},
 {article:"artikler/2026-11-05-usa-valget-topartisystem-og-medier.html",image:"Bilder/Artikler/2026-11-05-usa-ludo-politisk-satire.jpg",sha:"df217d18d67963da2fdf9c6f07bdb02f09f12de2",mime:"image/jpeg"}
 ];
@@ -25,7 +25,13 @@ test("fire redaksjonsbilder er ulike og tilknyttede nyhets- og kulturkort har ri
  for(const item of items){
   const found=cardsFor(item).filter(c=>c.url===item.article);
   assert.equal(found.length,1);
-  assert.equal(found[0].image,item.image);
+  assert.equal(found[0].image,item.frontImage||item.image);
+  if(item.frontImage){
+   assert.notEqual(item.frontImage,item.image);
+   const bytes=fs.readFileSync(path.join(root,item.frontImage));
+   assert.equal(bytes.toString("ascii",0,4),"RIFF");
+   assert.equal(bytes.toString("ascii",8,12),"WEBP");
+  }
  }
 });
 for(const item of items){
