@@ -1,5 +1,5 @@
 # Paradisavisa – redaksjonell bildehåndbok
-**Versjon:** 1.9 · **Dato:** 29. november 2026 · **Bruk:** intern redaksjonell standard
+**Versjon:** 2.0 · **Dato:** 30. november 2026 · **Bruk:** intern redaksjonell standard
 
 > **Hovedregel:** Ett gjennomarbeidet motiv med ekte rom, lys og mening er bedre enn ti ikoner. Illustrasjonen skal vise idéen – ikke skrive den. Et bilde som er godkjent i samtalen, skal publiseres som den faktiske godkjente bildefilen; et nytt SVG-utkast er ikke samme bilde.
 
@@ -31,6 +31,29 @@ Les hele artikkelen og velg sammenhenger der et bilde kan tilføre innsikt. Finn
 
 - Sammenlign motiv, komposisjon og uttrykk med de tre siste illustrerte sakene før du bestiller et nytt bilde. Se særlig etter gjentatte skrivebord, saksmapper, forstørrelsesglass, telefoner, serverrom og piler. Bruk slike gjenstander når de har en presis rolle i akkurat denne saken.
 - Varier utsnitt, perspektiv, lys, palett og teknikk. En stedsskildring, et fotoessay, en gjennomskjæring, en dokumentcollage og en sekvens kan alle passe i Paradisavisa. Velg bare de grepene som hjelper leseren i den aktuelle saken.
+
+### Godkjent stilreferanse: surrealistisk redaksjonelt triptykon (30. november 2026)
+
+Redaktøren godkjente uttrykket i illustrasjonen til «Den friksjonsløse hjernen» og ba om at stilen huskes. [Se godkjent stilreferanse](stilreferanser/surrealistisk-triptykon.webp) (WebP av det faktisk godkjente bildet, 2172 × 724). Dette er en stilreferanse, ikke en mal for å gjenta de samme motivene i andre artikler.
+
+- Nesten sort grunnflate; dempet, rik palett med dyp blå, rust, oker og krem. Matt, taktil oljemalerisk tekstur; diskret chiaroscuro uten glimmer.
+- Surrealistiske, gjennomarbeidede billedmetaforer, romlig dybde og mange konkrete, artikkelspesifikke gjenstander. Lite menneskelig nærvær; symboler bærer fortellingen.
+- Tre horisontalt sammenstilte selvstendige motiver, med smale lyse skillelinjer. Hver stripe skal fungere som en lesbar enhet i artikkelens flyt.
+- Korte norske titler eller miniingresser i klassisk, lesbar serif, kremfarget mot sort, med god luft. Ikke lange tekstblokker, plakater med sjekklister eller overdrevent mange etiketter.
+- Illustrer reelle sammenhenger fra artikkelen. Variér metaforer og komposisjon fra sak til sak; ikke kopier byster, maskiner, bøker, timeglass eller andre gjenstander bare fordi de forekommer i referansen. Unngå generisk nevroteknologi, falske forskningsbilder og fakta som artikkelen ikke støtter.
+- Bruk stilen særlig til filosofi, kultur, teknologi og komplekse samfunnsanalyser, men bevar øvrige godkjente stiler og eksisterende bilder. Før nye bilder produseres, les hele artikkelen og velg motiver ut fra saken.
+
+### Godkjente stilreferanser fra kommentararkivet (30. november 2026)
+
+Redaktøren trakk frem tre eksisterende forsidebilder som gode eksempler på kunstnerisk variasjon. Behold originalene og bruk formspråket som inspirasjon, ikke som en fast mal.
+
+| Referanse | Formspråk | Når uttrykket kan passe |
+| --- | --- | --- |
+| [Smågutta boys og det farlige](../Nyhetshjul/smagutta.PNG) | Mørkt, atmosfærisk maleri; oker og jordfarger, kornet tekstur, konsentrert lys, figurer i silhuett og romlig bakgrunn. | Kommentarer om oppvekst, utenforskap og alvorlige samfunnsdilemmaer. Vis atmosfære, ikke identifiserbare mindreårige eller konstruert dokumentasjon av faktiske hendelser. |
+| [Politijakt – uansvarlig praksis](../Nyhetshjul/politijakt.PNG) | Ren grafisk illustrasjon; store, presise fargeflater, skarpt perspektiv, dyp blå mot rødt lys og tydelig silhuett. | Konflikter, tempo og risikovurdering der forenklede former gjør poenget lesbart. Ikke bruk formspråket til å romantisere farlig atferd. |
+| [Eiendomsmeglerens selvbedrag eller korrupsjon?](../Nyhetshjul/Hattifnatter.PNG) | Naivistisk, surrealistisk blyanttegning; myke linjer, lys papirtekstur, gjentatte figurer, poetisk og indirekte satire. | Kommentarer om gruppetenkning, økonomiske insentiver og sosialpsykologi der en visuell metafor kan åpne flere tolkninger. |
+
+Kommentarillustrasjoner kan være friere enn nyhetsillustrasjoner. Sort er en viktig stilretning, men ikke et absolutt krav: det lyse blyantmotivet er også en godkjent referanse. Korte kommenterende miniingresser kan brukes når de tilfører en tanke, men de er ikke obligatoriske i alle motiver. Behold gode eksisterende bilder, også når de avviker fra nyere stilpreferanser. Ikke gjenta motivene mekanisk.
 
 ### Stilbank for redaksjonelle illustrasjoner
 
