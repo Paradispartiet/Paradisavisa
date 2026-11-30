@@ -43,6 +43,18 @@ Redaktøren godkjente uttrykket i illustrasjonen til «Den friksjonsløse hjerne
 - Illustrer reelle sammenhenger fra artikkelen. Variér metaforer og komposisjon fra sak til sak; ikke kopier byster, maskiner, bøker, timeglass eller andre gjenstander bare fordi de forekommer i referansen. Unngå generisk nevroteknologi, falske forskningsbilder og fakta som artikkelen ikke støtter.
 - Bruk stilen særlig til filosofi, kultur, teknologi og komplekse samfunnsanalyser, men bevar øvrige godkjente stiler og eksisterende bilder. Før nye bilder produseres, les hele artikkelen og velg motiver ut fra saken.
 
+### Godkjente stilreferanser fra kommentararkivet (30. november 2026)
+
+Redaktøren trakk frem tre eksisterende forsidebilder som gode eksempler på kunstnerisk variasjon. Behold originalene og bruk formspråket som inspirasjon, ikke som en fast mal.
+
+| Referanse | Formspråk | Når uttrykket kan passe |
+| --- | --- | --- |
+| [Smågutta boys og det farlige](../Nyhetshjul/smagutta.PNG) | Mørkt, atmosfærisk maleri; oker og jordfarger, kornet tekstur, konsentrert lys, figurer i silhuett og romlig bakgrunn. | Kommentarer om oppvekst, utenforskap og alvorlige samfunnsdilemmaer. Vis atmosfære, ikke identifiserbare mindreårige eller konstruert dokumentasjon av faktiske hendelser. |
+| [Politijakt – uansvarlig praksis](../Nyhetshjul/politijakt.PNG) | Ren grafisk illustrasjon; store, presise fargeflater, skarpt perspektiv, dyp blå mot rødt lys og tydelig silhuett. | Konflikter, tempo og risikovurdering der forenklede former gjør poenget lesbart. Ikke bruk formspråket til å romantisere farlig atferd. |
+| [Eiendomsmeglerens selvbedrag eller korrupsjon?](../Nyhetshjul/Hattifnatter.PNG) | Naivistisk, surrealistisk blyanttegning; myke linjer, lys papirtekstur, gjentatte figurer, poetisk og indirekte satire. | Kommentarer om gruppetenkning, økonomiske insentiver og sosialpsykologi der en visuell metafor kan åpne flere tolkninger. |
+
+Kommentarillustrasjoner kan være friere enn nyhetsillustrasjoner. Sort er en viktig stilretning, men ikke et absolutt krav: det lyse blyantmotivet er også en godkjent referanse. Korte kommenterende miniingresser kan brukes når de tilfører en tanke, men de er ikke obligatoriske i alle motiver. Behold gode eksisterende bilder, også når de avviker fra nyere stilpreferanser. Ikke gjenta motivene mekanisk.
+
 ### Stilbank for redaksjonelle illustrasjoner
 
 - **Retrostil:** Bruk for eksempel plakatspråk, silketrykk eller rastrert avistrykk når formspråket har en forbindelse til tidsepoken eller temaet. Merk nye illustrasjoner tydelig slik at de ikke fremstår som arkivmateriale.
