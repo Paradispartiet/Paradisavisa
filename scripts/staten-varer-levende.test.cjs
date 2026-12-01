@@ -39,7 +39,19 @@ test("Politisk forslag skilles fra etablert virksomhet; kildene er transparente"
 test("Levende kommentar: originalgrafikk, liten zoom, forklaring, faktaboks og lokal avstemning",()=>{
  const strips=(html.match(/<figure class="av-tegneseriestripe"/g)||[]).length;
  assert.equal(strips,3);
- assert.equal((html.match(/<figure\b/g)||[]).length-strips,2);
+ assert.equal((html.match(/<figure\b/g)||[]).length-strips,3);
+ assert.equal((html.match(/<figure\b[^>]*id="kvalitet-ma-proves"/g)||[]).length,1);
+ assert.equal((html.match(/<figure\b[^>]*class="hero av-figur av-hovedbilde"/g)||[]).length,1);
+ assert.equal((html.match(/<figure\b[^>]*aria-labelledby="offentlig-ansvar-caption"/g)||[]).length,1);
+ const qualityFigure=html.match(/<figure\b[^>]*id="kvalitet-ma-proves"[^>]*>[\s\S]*?<\/figure>/)?.[0];
+ assert.ok(qualityFigure);
+ assert.match(qualityFigure,/<img\b[^>]*src="\.\.\/Bilder\/Artikler\/2026-12-01-kvalitet-ma-proves\.webp"[^>]*width="1672" height="941"/);
+ assert.match(qualityFigure,/<a href="\.\.\/Bilder\/Artikler\/2026-12-01-kvalitet-ma-proves\.webp"/);
+ assert.match(qualityFigure,/ikke en gjennomført test/);
+ const quality=fs.readFileSync(path.join(__dirname,"..","Bilder/Artikler/2026-12-01-kvalitet-ma-proves.webp"));
+ assert.equal(quality.length,747784);
+ assert.equal(quality.subarray(0,4).toString(),"RIFF");
+ assert.equal(quality.subarray(8,12).toString(),"WEBP");
  assert.match(svg,/<title id="svgtitle">/);
  assert.match(svg,/<desc id="svgdesc">/);
  assert.match(svg,/ikke en allerede vedtatt ordning/);
