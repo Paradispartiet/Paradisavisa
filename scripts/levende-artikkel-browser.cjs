@@ -314,7 +314,15 @@ async function run(){
       const basicDims=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth}));
       assert.ok(basicDims.width<=basicDims.viewport+2,name+": grunnsortiment-kommentar har sidelengs scroll "+JSON.stringify(basicDims));
       assert.equal(await page.locator("article figure.av-tegneseriestripe img").count(),3);
-      assert.equal(await page.locator("article figure:not(.av-tegneseriestripe) img").count(),2);
+      assert.equal(await page.locator("article figure:not(.av-tegneseriestripe) img").count(),3);
+      assert.equal(await page.locator("article figure.av-hovedbilde img").count(),1);
+      assert.equal(await page.locator('article figure[aria-labelledby="offentlig-ansvar-caption"] img').count(),1);
+      const qualityImage=page.locator("article #kvalitet-ma-proves img");
+      assert.equal(await qualityImage.count(),1);
+      assert.match(await qualityImage.getAttribute("src"),/2026-12-01-kvalitet-ma-proves\.webp$/);
+      assert.match(await page.locator("article #kvalitet-ma-proves a").first().getAttribute("href"),/2026-12-01-kvalitet-ma-proves\.webp$/);
+      await qualityImage.scrollIntoViewIfNeeded();
+      await page.waitForFunction(()=>{const img=document.querySelector("#kvalitet-ma-proves img");return img&&img.complete&&img.naturalWidth===1672&&img.naturalHeight===941;});
       const basicImages=page.locator("article figure img");
       for(let i=0;i<await basicImages.count();i++){
         await basicImages.nth(i).scrollIntoViewIfNeeded();
