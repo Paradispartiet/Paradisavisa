@@ -225,7 +225,19 @@ def profile_refresh():
         position = str(row.get("position", "center"))
         percentages = [int(n)/100 for n in re.findall(r"(\d{1,3})%", position)]
         center = percentages[:2] if len(percentages) >= 2 else [0.5, percentages[0] if percentages else 0.5]
-        post = {"id": Path(article).stem, "image": row["image"], "title": title,
+        # De fire nyere hovedbildene har innbakt tekst som blir avskåret.
+        # Bruk visuelt kontrollerte, tekstfrie redaksjonelle alternativer.
+        alternatives = {
+            "artikler/2026-11-10-hvem-skal-fa-norges-strom.html": ("Bilder/Artikler/2026-11-10-datasentre-kraftnett.webp", [0.5, 0.5]),
+            "artikler/2026-11-10-norden-teknologigigantene.html": ("Bilder/Artikler/feature07-nordisk-digital-suverenitet-hovedbilde-2026.webp", [0.5, 0.5]),
+            "artikler/2026-11-10-bankene-tjener-milliarder.html": ("Bilder/Artikler/feature06-bankene-hovedbilde-2026.webp", [0.5, 0.5]),
+            "artikler/2026-11-05-oljeprisfall-usa-valg-norge.html": ("Bilder/Artikler/2026-11-05-oljeprisen-norge-godkjent.webp", [0.5, 0.5]),
+        }
+        image_path = row["image"]
+        if article in alternatives:
+            image_path, center = alternatives[article]
+            credit = "Redaksjonell illustrasjon, ikke dokumentarfotografi. Endelig kreditering må kontrolleres før publisering."
+        post = {"id": Path(article).stem, "image": image_path, "title": title,
                 "excerpt": excerpt, "center": center, "ig_url": None,
                 "image_credit": credit or "Bildekreditering må kontrolleres før publisering."}
         item = render(post)
