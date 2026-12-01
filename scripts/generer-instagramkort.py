@@ -192,5 +192,65 @@ def main() -> None:
     print("MERK: Bare bildefiler. Ingen Instagram-innlegg er endret eller publisert.")
 
 
+
+# Separat, manuelt utvalgt profilpulje. Ingen automatisk kontopublisering.
+PROFILE_SELECTION = [
+    ("Nyhetshjul.json", "artikler/2026-11-20-likestilling-gutter-og-menn.html", "Likestilling for gutter og menn", "Regjeringens melding tar opp skole, menns helse og fedres rolle."),
+    ("Nyhetshjul.json", "artikler/2026-11-10-hvem-skal-fa-norges-strom.html", "Hvem skal få Norges strøm?", "Statnett setter nye datasenterreservasjoner på pause. Vi ser på reglene for store strømkunder."),
+    ("Nyhetshjul2.json", "artikler/2026-11-10-norden-teknologigigantene.html", "Nordisk digital selvstendighet", "Norden og Baltikum vil gjøre det enklere å flytte offentlige tjenester mellom teknologileverandører."),
+    ("Nyhetshjul2.json", "artikler/2026-11-10-bankene-tjener-milliarder.html", "Bankenes milliardoverskudd", "Paradisavisa undersøker bankenes marginer, kundevilkår og økonomisk trygghet."),
+    ("Nyhetshjul.json", "artikler/2026-11-05-oljeprisfall-usa-valg-norge.html", "Oljeprisen og Norge", "Hva betyr fallende oljepris for statens inntekter og for bilistene?"),
+    ("Sportshjul.json", "artikler/2026-11-05-ronaldo-landslagsavskjed.html", "Ronaldo – og laget rundt ham", "En analyse av angrepsspill, presspill og landslagskarrieren."),
+    ("Kulturhjul.json", "artikler/2026-11-10-nationaltheatret-gamle-munch-toyen.html", "Nationaltheatret på Tøyen", "Gamle Munch skal tas i bruk mens Nationaltheatrets hovedbygning rehabiliteres."),
+    ("Nyhetshjul.json", "artikler/2026-11-10-massie-hegseth-riksrettsforslag.html", "Riksrettsforslaget mot Hegseth", "Saken ble sendt til en komité i Representantenes hus. Les bakgrunnen i avisa."),
+    ("Sportshjul.json", "artikler/2026-11-09-tribunekollaps-tromso.html", "Tribunen som ga etter", "Paradisavisa ser på hendelsen i Tromsø og kontrollen av tribunegulvet."),
+]
+
+
+def profile_refresh():
+    import re
+    import html
+    global OUT
+    OUT = ROOT / "Bilder" / "Instagram" / "profilfornyelse-20261201"
+    items = []
+    for feed, article, title, excerpt in PROFILE_SELECTION:
+        rows = json.loads((ROOT / feed).read_text(encoding="utf-8"))
+        row = next(r for r in rows if r["url"] == article)
+        source = (ROOT / article).read_text(encoding="utf-8")
+        if re.search(r'<meta[^>]*name=["\']robots["\'][^>]*content=["\'][^"\']*noindex', source, re.I) or "REDAKSJONELT UTKAST" in source:
+            raise ValueError("Utkast: " + article)
+        captions = re.findall(r"<figcaption\b[^>]*>([\s\S]*?)</figcaption>", source, re.I)
+        credit = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", c)).strip() for c in captions)
+        credit = re.sub(r"\s+", " ", credit).strip()
+        position = str(row.get("position", "center"))
+        percentages = [int(n)/100 for n in re.findall(r"(\d{1,3})%", position)]
+        center = percentages[:2] if len(percentages) >= 2 else [0.5, percentages[0] if percentages else 0.5]
+        post = {"id": Path(article).stem, "image": row["image"], "title": title,
+                "excerpt": excerpt, "center": center, "ig_url": None,
+                "image_credit": credit or "Bildekreditering må kontrolleres før publisering."}
+        item = render(post)
+        item.update({"article": article, "article_date": row["date"],
+                     "article_title": row["title"], "article_excerpt": row["excerpt"],
+                     "status": "review_required",
+                     "caption_draft": title + "\n\n" + excerpt + "\n\nFra Paradisavisas arkiv, " + row["date"] + ". Les saken via lenken i bio.\n\nBilde: " + post["image_credit"]})
+        items.append(item)
+    overview = Image.new("RGB", (972, 1197), "#17191d")
+    for index, item in enumerate(items):
+        with Image.open(ROOT / item["output"]) as card:
+            thumb = card.convert("RGB").resize((300, 375), Image.Resampling.LANCZOS)
+        overview.paste(thumb, (18 + (index % 3)*318, 18 + (index // 3)*393))
+    overview.save(OUT / "oversikt.jpg", quality=90)
+    (OUT / "kilderegister.json").write_text(json.dumps({
+        "format": "Instagram 4:5", "status": "review_required",
+        "note": "Arkivsaker med nye delingskort; ingen kontopublisering. Kontroller bildekreditering og fakta før utsending.",
+        "items": items}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print("Klargjorte profilkort:", len(items))
+
+
 if __name__ == "__main__":
-    main()
+    import os
+    import sys
+    if "--profile-refresh" in sys.argv or os.environ.get("GITHUB_REF_NAME", "").startswith("instagram-profilfornyelse-"):
+        profile_refresh()
+    else:
+        main()
