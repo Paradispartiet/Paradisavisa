@@ -219,15 +219,13 @@ def profile_refresh():
         source = (ROOT / article).read_text(encoding="utf-8")
         if re.search(r'<meta[^>]*name=["\']robots["\'][^>]*content=["\'][^"\']*noindex', source, re.I) or "REDAKSJONELT UTKAST" in source:
             raise ValueError("Utkast: " + article)
-        captions = re.findall(r"<figcaption\b[^>]*>([\s\S]*?)</figcaption>", source, re.I)
-        credit = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", c)).strip() for c in captions)
-        credit = re.sub(r"\s+", " ", credit).strip()
         position = str(row.get("position", "center"))
         percentages = [int(n)/100 for n in re.findall(r"(\d{1,3})%", position)]
         center = percentages[:2] if len(percentages) >= 2 else [0.5, percentages[0] if percentages else 0.5]
-        # De fire nyere hovedbildene har innbakt tekst som blir avskåret.
-        # Bruk visuelt kontrollerte, tekstfrie redaksjonelle alternativer.
+        # Velg tekstfrie artikkelmotiver med dokumentert, bildespesifikk kreditering.
         alternatives = {
+            "artikler/2026-11-20-likestilling-gutter-og-menn.html": ("Bilder/Artikler/2026-11-20-likestilling-gutter-og-menn.webp", [0.5, 0.5]),
+            "artikler/2026-11-05-ronaldo-landslagsavskjed.html": ("Bilder/Artikler/2026-11-07-ronaldo-hovedbilde-portrett.webp", [0.5, 0.5]),
             "artikler/2026-11-10-hvem-skal-fa-norges-strom.html": ("Bilder/Artikler/2026-11-10-datasentre-kraftnett.webp", [0.5, 0.5]),
             "artikler/2026-11-10-norden-teknologigigantene.html": ("Bilder/Artikler/feature07-nordisk-digital-suverenitet-hovedbilde-2026.webp", [0.5, 0.5]),
             "artikler/2026-11-10-bankene-tjener-milliarder.html": ("Bilder/Artikler/feature06-bankene-hovedbilde-2026.webp", [0.5, 0.5]),
@@ -236,7 +234,20 @@ def profile_refresh():
         image_path = row["image"]
         if article in alternatives:
             image_path, center = alternatives[article]
-            credit = "Redaksjonell illustrasjon, ikke dokumentarfotografi. Endelig kreditering må kontrolleres før publisering."
+        credit = ""
+        for figure in re.findall(r"<figure\b[^>]*>[\s\S]*?</figure>", source, re.I):
+            if not re.search(r'<img\b[^>]*\bsrc=["\']\.\./' + re.escape(image_path) + r'["\']', figure, re.I):
+                continue
+            match = re.search(r"<figcaption\b[^>]*>([\s\S]*?)</figcaption>", figure, re.I)
+            if match:
+                credit = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", match[1]))).strip()
+                break
+        if not credit:
+            raise ValueError("Mangler bildespesifikk kreditering: " + image_path)
+        if image_path.endswith("gamle-munch-arkivfoto.webp"):
+            license_text = (ROOT / "Bilder/Artikler/2026-11-11-gamle-munch-arkivfoto-LISENS.md").read_text(encoding="utf-8")
+            notice = license_text.split("Copyright ©", 1)[1].split("\n\nFotografnavnet", 1)[0].strip()
+            credit += "\nBeskåret. Kilde: https://commons.wikimedia.org/wiki/File:Munch_museet_T%C3%B8yen_18jun2005.jpg\n\nCopyright ©" + notice
         post = {"id": Path(article).stem, "image": image_path, "title": title,
                 "excerpt": excerpt, "center": center, "ig_url": None,
                 "image_credit": credit or "Bildekreditering må kontrolleres før publisering."}
@@ -245,6 +256,8 @@ def profile_refresh():
                      "article_title": row["title"], "article_excerpt": row["excerpt"],
                      "status": "review_required",
                      "caption_draft": title + "\n\n" + excerpt + "\n\nFra Paradisavisas arkiv, " + row["date"] + ". Les saken via lenken i bio.\n\nBilde: " + post["image_credit"]})
+        if len(item["caption_draft"]) > 2200:
+            raise ValueError("Instagram-tekst overskrider 2200 tegn: " + article)
         items.append(item)
     overview = Image.new("RGB", (972, 1197), "#17191d")
     for index, item in enumerate(items):
