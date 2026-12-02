@@ -55,3 +55,13 @@ test("Sekundærillustrasjonen forklarer prosess, er original og merket",()=>{
  assert.match(html,/2026-11-11-skriveprosess-forklaringsgrafikk\.svg/);
  assert.match(html,/anbefalt ansvarsfordeling, ikke en dokumentert framstilling/);
 });
+
+test("Penn- og akvarellillustrasjonen supplerer de opprinnelige bildene",()=>{
+ assert.equal((html.match(/<figure class="av-tegneseriestripe"/g)||[]).length,3);
+ for(const n of ["01","02","03"]) assert.ok(html.includes(`ki-skriving-illustrasjon-${n}.webp`));
+ assert.match(html,/<img src="\.\.\/Bilder\/Artikler\/2026-11-11-ki-skriving-penn-akvarell\.webp"/);
+ const image=fs.readFileSync(path.join(root,"Bilder/Artikler/2026-11-11-ki-skriving-penn-akvarell.webp"));
+ assert.equal(image.toString("ascii",0,4),"RIFF");
+ assert.equal(image.toString("ascii",8,12),"WEBP");
+ assert.equal(require("node:crypto").createHash("sha256").update(image).digest("hex"),"841b2484fe75f2dd2aa661cd3d19fb35f5e970ec5e22f92575fb4db5eaf2bfae");
+});
