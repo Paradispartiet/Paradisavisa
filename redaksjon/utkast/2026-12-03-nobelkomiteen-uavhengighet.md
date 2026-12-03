@@ -9,6 +9,8 @@ Arbeiderpartiets stortingsgruppe innstilte 2. desember Sturla Stålsett som kand
 
 Saken fikk bred internasjonal omtale, og 3. desember kommenterte USAs president Donald Trump komiteens politiske tilknytning. Hans karakteristikk er et politisk standpunkt, ikke bevis for at regjeringen bestemmer prisvinnerne.
 
+Fremskrittspartiet har samtidig foreslått Kenneth Svendsen som etterfølger etter Anne Enger. Ifølge NTB kan dette gi komiteen et borgerlig flertall etter den vanlige partipolitiske inndelingen. Det sier ikke hvordan medlemmene vil stemme i konkrete prissaker. Komiteen velger selv leder og nestleder for ett kalenderår av gangen.
+
 ## To spørsmål som må holdes fra hverandre
 
 Debatten om Frydnes' egnethet, herunder kritikken av hans tidligere arbeid ved Utøya, må skilles fra spørsmålet om oppnevningssystemet. Det er mulig å forsvare et medlemsskifte og samtidig mene at prosessen bør reformeres. Det foreligger ikke her dokumentasjon for at bestemte fredspristildelinger er årsaken til vrakingen. Originalgranskingen av Utøya er ikke kontrollert i sin helhet, og denne teksten fremsetter derfor ingen konklusjoner om omstridte økonomiske forhold.
@@ -39,5 +41,6 @@ Fredsprisens troverdighet avhenger ikke bare av komitémedlemmenes integritet, m
 - Aftenposten, 2. desember, innstillingen: https://www.aftenposten.no/norge/politikk/i/3B95W0/sturla-staalsett-er-arbeiderpartiets-kandidat-til-nobelkomiteen
 - Dagsavisen/NTB, 3. desember, internasjonal omtale: https://www.dagsavisen.no/nyheter/nobel-vraking-vekker-oppsikt-internasjonalt-sjokk-grep/10664604
 - DN/NTB, 3. desember, Trumps kommentar: https://www.dn.no/innenriks/trump-om-nobelkomiteen-svart-politisk-og-politisk-kontrollert/2-1-2083698
+- NTB, 2. desember, nominasjoner og komiteens sammensetning: https://radioh.no/sturla-stalsett-er-arbeiderpartiets-kandidat-til-nobelkomiteen/
 
 **Før publisering:** Kontroller formelt medlemsvalg og historiske årstall mot Nobelkomiteens dokumentasjon; innhent eventuelt tilsvar dersom personkritikk utvides. Illustrasjon: testament, fem stoler, politisk oppnevning, den tomme stolen i 2010 og gjenvalgets dilemma. Ikke bruk KI-bilder som dokumentarfoto.
