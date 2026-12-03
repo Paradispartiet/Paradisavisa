@@ -19,6 +19,8 @@ Kina er Nord-Koreas viktigste registrerte handelspartner. Forbindelser over Yalu
 
 Kina kan ha interesse av en stabil nordkoreansk stat langs sin grense, men også av å unngå regional opprustning. Russland har interesse av strategisk og militær støtte. Nord-Koreas ledelse søker sikkerhetsgarantier, ressurser og politisk handlefrihet. Dette er analytiske beskrivelser av interesser, ikke dokumentasjon av ledernes private motiver.
 
+Reuters rapporterte 3. desember at de offentlige omtalene av samtalene ikke tydelig avklarte partenes syn på atomnedrustning. Sør-Koreas presidentkontor understreket at kinesisk taushet ikke må tolkes som formell aksept av Nord-Korea som atomvåpenstat. Dette er en viktig forskjell mellom diplomatisk samarbeid og dokumentert enighet om sikkerhetspolitikk.
+
 ## Ingen samlet forsvarsallianse
 
 De tre landene samarbeider, men har ikke en felles trilateral forsvarstraktat eller en felles militær kommandostruktur. Å omtale dem som en enhetlig blokk kan derfor skjule viktige motsetninger.
@@ -38,5 +40,6 @@ Nord-Koreas økte strategiske betydning viser hvordan en mindre stat kan vinne d
 - FNs vetoregister: https://www.un.org/depts/dhl/resguide/scact_veto_table_en.htm
 - WFP: https://www.wfp.org/countries/democratic-peoples-republic-korea
 - HRW: https://www.hrw.org/world-report/2026/country-chapters/north-korea
+- Reuters, 3. desember, oppsummering av statsbesøket: https://www.internazionale.it/ultime-notizie-reuters/2026/12/03/takeaways-from-north-korean-leader-kim-s-second-and-third-days-in-china
 
 **Før publisering:** Hent traktattekstene, primærkilder for handelstall og uavhengig regionfaglig vurdering. Ingen usikre handelstall oppgis her. Illustrasjon: handelsbroer, infrastruktur, traktater og historiske kart.
