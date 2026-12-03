@@ -39,7 +39,7 @@ function fixture(options={}) {
   write(metadataFile,JSON.stringify({arbeidsflyt:"fortlopende",artikler:[article,another]},null,2));
   write(feedFile,"[]");
   write("Nyhetshjul2.json","[]");
-  const webp=Buffer.from("UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAAAfQ//73v/+BiOh/AAA=","base64");
+  const webp=Buffer.from("UklGRhoAAABXRUJQVlA4TA4AAAAvAUAAAAcQEf0PRET/Aw==","base64");
   if(options.webp)write(article.bilde,options.invalid?Buffer.from("invalid"):webp);
   else write(article.bilde,'<svg xmlns="http://www.w3.org/2000/svg"></svg>');
   if(options.secondary&&!options.missing)write("utkast/2026-10-30/bilder/sekundar.webp",webp);
