@@ -17,9 +17,13 @@ RSA er et kjent eksempel på kryptografi knyttet til vanskeligheten ved faktoris
 
 Shors algoritme fra 1994 viste hvordan en tilstrekkelig kraftig kvantedatamaskin i prinsippet kan løse problemer som ligger bak RSA og elliptisk kurve-kryptografi. Dette er ikke en generell påstand om at kvantedatamaskiner løser alle problemer raskere.
 
-NIST standardiserte i 2024 ML-KEM for nøkkelutveksling, ML-DSA for signaturer og SLH-DSA for hashbaserte signaturer. De to første bygger på gitterbasert matematikk.
+NIST standardiserte i 2024 ML-KEM for innkapsling av kryptografiske nøkler, ML-DSA for signaturer og SLH-DSA for hashbaserte signaturer. De to første bygger på gitterbasert matematikk.
 
-Den nye forskningen omfatter en teoretisk kvantebasert angrepsmetode. Bedre asymptotisk skalering er ikke nødvendigvis bedre ytelse for praktiske nøkkelstørrelser. Ifølge NCSC er ressursbehovet ved de standardiserte parameterne så stort at resultatene ikke gir grunnlag for å endre dagens anbefalte migrasjonsplaner.
+Den nye forskningen omfatter en teoretisk kvantebasert angrepsmetode for visse problemer i strukturerte gitter. I sin foreløpige vurdering 30. november forklarer Cryptography Incident Review Group (CIRG) at metoden gir bedre skalering når dimensjonen i de strukturerte komponentene vokser. Ved parameterne i ML-KEM og ML-DSA krever den derimot vesentlig mer beregning enn tidligere kjente angrep, som også er utenfor praktisk rekkevidde.
+
+Dette er ikke det samme som at all gitterbasert kryptografi er svekket. CIRG peker også på at andre resultater gir teoretisk støtte til sikkerheten i systemer basert på ustrukturerte gitter. Fagmiljøet etterlyser videre forskning på om den nye metoden kan forbedres slik at den blir relevant ved praktiske parameterstørrelser.
+
+Britiske NCSC bekreftet 1. desember at rådene om overgang til postkvantekryptografi er uendret. For britiske virksomheter er 2031 fortsatt en viktig milepæl for høyt prioriterte systemer. Dette er en britisk anbefaling, ikke en generell norsk lovfrist.
 
 ## Hva betyr dette for sikkerheten?
 
@@ -38,5 +42,7 @@ Saken reiser også et spørsmål om teknologisk makt. Dersom noen få selskaper 
 - NISTs postkvanteprogram: https://csrc.nist.gov/Projects/Post-Quantum-Cryptography
 - NCSC-vurdering omtalt av ITPro 2. desember: https://www.itpro.com/cybersecurity/encryption/anthropic-research-does-not-threaten-post-quantum-cryptography-says-ncsc
 - Nasjonal sikkerhetsmyndighets anbefalinger: https://nsm.no/fagomrader/digital-sikkerhet/kryptosikkerhet/kryptografiske-anbefalinger/
+- NCSC, original uttalelse 1. desember: https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research
+- CIRG, uavhengig foreløpig fagvurdering 30. november: https://cirg.org/statements/1/
 
-**Før publisering:** Kontroller originalarbeidene, hent direkte uttalelse fra NCSC og ekstern kryptografisk vurdering. Lean-bevisene er ikke kjørt av redaksjonen. Ikke framstill teoretisk forskning som et praktisk angrep. Illustrasjon: digitale signaturer, matematiske gitter, kvanteprosessorer og utskiftbare sikkerhetslag.
+**Før publisering:** Originaluttalelsen fra NCSC og CIRGs foreløpige vurdering er kontrollert. Kontroller også originalarbeidenes tekniske detaljer og eventuelle senere vurderinger. Lean-bevisene er ikke kjørt av redaksjonen. Ikke framstill teoretisk forskning som et praktisk angrep. Illustrasjon: digitale signaturer, matematiske gitter, kvanteprosessorer og utskiftbare sikkerhetslag.
