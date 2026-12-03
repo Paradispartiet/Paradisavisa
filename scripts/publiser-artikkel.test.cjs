@@ -196,3 +196,25 @@ for(const options of [{webp:true,invalid:true},{webp:true,secondary:true,missing
   }finally{f.cleanup();}
  });
 }
+
+test("Intern returlenke til dybdesakenes oversikt fjernes, ikke publiseres",()=>{
+ const f=fixture({extraHtml:'<p><a href="index.html">Tilbake til de fem dybdesakene</a></p>'});
+ try{
+  const result=f.run(true);
+  assert.equal(result.status,0,result.stderr);
+  assert.doesNotMatch(f.read(filename),/Tilbake til de fem dybdesakene/);
+  assert.doesNotMatch(f.read(filename),/href="index\.html"/);
+  assert.match(f.read(sourceFile),/Tilbake til de fem dybdesakene/);
+ }finally{f.cleanup();}
+});
+test("Andre lenker til intern oversikt skal fortsatt stoppes",()=>{
+ const f=fixture({extraHtml:'<a href="index.html">Se upubliserte saker</a>'});
+ try{
+  const before=f.read(metadataFile);
+  const result=f.run(true);
+  assert.notEqual(result.status,0);
+  assert.match(result.stderr,/lenker til upubliserte artikler/);
+  assert.equal(f.read(metadataFile),before);
+  assert.equal(f.exists(filename),false);
+ }finally{f.cleanup();}
+});

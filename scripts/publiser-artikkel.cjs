@@ -27,7 +27,9 @@ if(a.status!=="godkjent"||a.godkjent!==true||a.faktasjekk!=="godkjent")
 if(!/^utkast\/\d{4}-\d{2}-\d{2}\/[a-z0-9-]+\.html$/.test(a.artikkel)||
    !/^utkast\/\d{4}-\d{2}-\d{2}\/bilder\/[a-z0-9-]+\.(?:svg|webp)$/.test(a.bilde))
  stop("Ugyldig filbane");
-const draft=read(a.artikkel);
+// Fjern bare den eksakte interne navigasjonslinjen i dybdesakenes utkast.
+// Alle øvrige lenker til upubliserte artikler skal fortsatt avvises.
+const draft=read(a.artikkel).replace('<p><a href="index.html">Tilbake til de fem dybdesakene</a></p>',"");
 if(!draft.includes("REDAKSJONELT UTKAST")||!draft.includes("Kilder og dokumentasjon"))
  stop("Utkastet mangler tydelig merking eller kilder");
 function imageBytes(relative){
