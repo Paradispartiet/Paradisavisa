@@ -17,6 +17,12 @@ En regjering kan godkjennes dersom flere representanter stemmer for enn mot den,
 
 Al Jazeera rapporterte 3. desember at en avtale med både UTJ og Ra’am fortsatt ble diskutert. Deres til sammen 15 mandater kunne, gitt støtte fra hele den opprinnelige blokken på 48, gi et flertall på 63. Dette er et betinget regneeksempel, ikke en inngått koalisjonsavtale.
 
+## Verneplikten kan avgjøre regjeringsdannelsen
+
+Associated Press meldte torsdag kveld at et nytt avtaleutkast mellom Eisenkots parti og United Torah Judaism vurderes av rabbinerne Dov Lando og Moshe Hillel Hirsch. De har ifølge AP avvist to tidligere utkast. Partiets sju representanter er derfor ikke en avklart støtte for Eisenkot.
+
+Striden gjelder militærtjenesten for ultraortodokse menn. Eisenkot har lovet bredere verneplikt, mens UTJ vil beskytte religiøse studenter. Høyesteretts avgjørelse i 2024 mot det daværende fritaket begrenser handlingsrommet. En avtale må derfor vurderes både mot forsvarets personellbehov, likhet for loven og religiøs frihet. Det er ennå ikke kjent hva et kompromiss vil inneholde.
+
 ## Militær bakgrunn og politiske forskjeller
 
 Eisenkot var forsvarssjef fra 2015 til 2019 og medlem av krigskabinettet etter oktober 2023. Han er et alternativ til Netanyahu, men ikke en politiker som nødvendigvis bryter med den grunnleggende israelske sikkerhetsdoktrinen.
@@ -39,5 +45,6 @@ Israels sikkerhet og palestinernes rettigheter må være del av en varig løsnin
 - Reuters, 2. desember, koalisjonsalternativene: https://www.reuters.com/world/middle-east/eisenkots-path-ousting-netanyahu-narrows-coalition-ally-sets-new-demand-2026-12-02/
 - UNICEF, humanitær situasjon: https://www.unicef.org/sop/reports/gaza-strip-and-west-bank-situation-update-and-humanitarian-response
 - Al Jazeera, 3. desember, koalisjonsalternativer og fristen: https://www.aljazeera.com/amp/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks
+- AP, 3. desember, kveld, verneplikt og religiøse lederes rolle: https://apnews.com/article/c3c451618d4538910a905083b0e44f83
 
 **Før publisering:** Kontroller siste koalisjonsstatus og stemmetall, primærkilder for regjeringsdannelsen og partienes konkrete standpunkter. Innhent palestinske kilder. Ikke gjenbruk valgillustrasjonen som om den viser en ny inngått koalisjon.
