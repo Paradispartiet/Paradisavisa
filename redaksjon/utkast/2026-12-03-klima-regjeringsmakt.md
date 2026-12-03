@@ -23,6 +23,8 @@ Ifølge VG mener Ap og SV at avtalen reduserer utslippene med 700 000 tonn i per
 
 ## Kan regjeringen falle?
 
+Aftenposten meldte 3. desember at Stortingets presidentskap undersøker mulige løsninger dersom budsjettet ikke er vedtatt før nyttår. Dette er en undersøkelse av parlamentariske alternativer, ikke et vedtak om en bestemt løsning.
+
 Et nederlag i en budsjettavstemning er ikke automatisk et mistillitsvedtak. Dersom statsministeren stiller kabinettsspørsmål og taper, må regjeringen gå av. Et eventuelt alternativt regjeringsgrunnlag må avklares parlamentarisk. Regjeringsskiftet er ikke en automatisk konsekvens av at MDG avviser den foreliggende avtalen.
 
 I 2000 gikk Bondevik I-regjeringen av etter kabinettsspørsmålet om gasskraftverk. Historien viser at miljøpolitikk kan bli avgjørende for regjeringsmakten.
@@ -36,5 +38,6 @@ En fungerende parlamentarisme krever kompromisser. Men dersom et støtteparti al
 - VG, oppdatert 1. desember, de motstridende utslippsberegningene: https://www.vg.no/nyheter/i/PvRRz5/ny-klima-krig-mellom-mdg-og-regjeringen
 - Aftenposten/NTB, 26. november, mandater og dieselavgift: https://www.aftenposten.no/norge/politikk/i/ez89dR/mdg-fortsetter-budsjettforhandlingene-med-stoere
 - Aftenposten, 30. november, finanskomiteens innstilling: https://www.aftenposten.no/norge/politikk/i/yzR6E2/budsjettavtalen-avgitt-uten-flertall-moflag-gir-ikke-opp
+- Aftenposten, oppdatert 3. desember, presidentskapets vurdering: https://www.aftenposten.no/norge/i/g3WzWJ/en-gammel-og-nesten-ubrukt-budsjett-finte-kan-gi-stoere-en-vei-ut
 
 **Før publisering:** Oppdater forhandlingsstatus; kontroller beregningsgrunnlag og verneplan; innhent uavhengig faglig vurdering. Illustrasjonsutkast finnes i redaksjonell chat, men godkjent bildefil er ikke lagt inn her.
