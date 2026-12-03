@@ -15,7 +15,9 @@ En alternativ tilnærming er å kompensere mennesker for omstillingens kostnader
 
 ## To klimaregnskap
 
-Ifølge VG mener Ap og SV at avtalen reduserer utslippene med 700 000 tonn i perioden 2027–2030, mens MDG anslår en økning på 107 000 tonn. Dette er politisk omstridte beregninger, ikke observerte utslipp. Forskjellen handler blant annet om forutsetningene for varigheten av avgiftskutt og effekten av øvrige tiltak. Uten sammenlignbare referansebaner og underlagsdata kan vi ikke avgjøre hvilket anslag som er mest treffende.
+Ap og SV viser til klimaministerens beregning av rundt 700 000 tonn ekstra utslippskutt i perioden 2027–2030 sammenlignet med regjeringens opprinnelige budsjettforslag. MDG oppgir på sin side et anslag om 107 000 tonn økte utslipp, gjengitt av VG 30. november. Dette er politisk omstridte beregninger, ikke observerte utslipp. Forskjellen handler blant annet om forutsetningene for varigheten av avgiftskutt og effekten av øvrige tiltak. Uten sammenlignbare referansebaner og underlagsdata kan vi ikke avgjøre hvilket anslag som er mest treffende.
+
+SSBs endelige utslippstall, publisert 4. november, viser at norske klimagassutslipp i 2025 var 44,0 millioner tonn CO₂-ekvivalenter, 14,1 prosent under 1990-nivået. Dette er målte og beregnede nasjonale utslipp, ikke samme størrelse som den anslåtte effekten av nye budsjettforslag. Tallene alene avgjør heller ikke om Norge vil oppfylle sine internasjonale klimaforpliktelser.
 
 ## Olje og Arktis
 
@@ -24,6 +26,8 @@ Ifølge VG mener Ap og SV at avtalen reduserer utslippene med 700 000 tonn i per
 ## Kan regjeringen falle?
 
 Aftenposten meldte 3. desember at Stortingets presidentskap undersøker mulige løsninger dersom budsjettet ikke er vedtatt før nyttår. Dette er en undersøkelse av parlamentariske alternativer, ikke et vedtak om en bestemt løsning.
+
+Stortingets egen redegjørelse presiserer at det ved manglende budsjettvedtak før årsskiftet som et minimum må vedtas nødvendige skatter og avgifter for 2027 og fullmakter til å sikre statens drift fra 1. januar. Dette beskriver et mulig rettslig og parlamentarisk handlingsrom, ikke et vedtak om en konkret midlertidig ordning.
 
 Et nederlag i en budsjettavstemning er ikke automatisk et mistillitsvedtak. Dersom statsministeren stiller kabinettsspørsmål og taper, må regjeringen gå av. Et eventuelt alternativt regjeringsgrunnlag må avklares parlamentarisk. Regjeringsskiftet er ikke en automatisk konsekvens av at MDG avviser den foreliggende avtalen.
 
@@ -39,5 +43,9 @@ En fungerende parlamentarisme krever kompromisser. Men dersom et støtteparti al
 - Aftenposten/NTB, 26. november, mandater og dieselavgift: https://www.aftenposten.no/norge/politikk/i/ez89dR/mdg-fortsetter-budsjettforhandlingene-med-stoere
 - Aftenposten, 30. november, finanskomiteens innstilling: https://www.aftenposten.no/norge/politikk/i/yzR6E2/budsjettavtalen-avgitt-uten-flertall-moflag-gir-ikke-opp
 - Aftenposten, oppdatert 3. desember, presidentskapets vurdering: https://www.aftenposten.no/norge/i/g3WzWJ/en-gammel-og-nesten-ubrukt-budsjett-finte-kan-gi-stoere-en-vei-ut
+- Stortinget, hva skjer hvis budsjettet ikke vedtas før nyttår?: https://www.stortinget.no/no/Saker-og-publikasjoner/Statsbudsjettet/statsbudsjettet-2027/hva-skjer-hvis-statsbudsjettet-ikke-blir-vedtatt-for-nyttar/
+- SSB, endelige utslippstall 2025, 4. november: https://www.ssb.no/natur-og-miljo/forurensning-og-klima/statistikk/utslipp-til-luft
+- VG, 28. november, regjeringens beregning og MDGs innvendinger: https://www.vg.no/nyheter/i/wde6Qd/ap-og-sv-budsjettet-gir-700-000-tonn-klimakutt
+- Store norske leksikon, mandatfordeling 2025–2029: https://snl.no/Stortingsrepresentantene_2025%E2%80%932029
 
 **Før publisering:** Oppdater forhandlingsstatus; kontroller beregningsgrunnlag og verneplan; innhent uavhengig faglig vurdering. Tre originale illustrasjonsstriper er integrert til redaksjonell vurdering. Første stripe brukes midlertidig som købilde; endelig hovedbilde og publiseringsgodkjenning gjenstår.
