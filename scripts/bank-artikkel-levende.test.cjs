@@ -50,3 +50,13 @@ test("Grafens 2025-verdier er beregnet fra SSBs publiserte differanser",()=>{
  assert.match(html,/63,4<\/td><td>69,4/);
  assert.match(html,/103,4<\/td><td>100,3/);
 });
+
+test("Kubistisk sekundærillustrasjon supplerer originalbildene",()=>{
+ assert.equal((html.match(/<figure class="av-tegneseriestripe"/g)||[]).length,3);
+ for(const n of ["01","02","03"]) assert.ok(html.includes(`bankene-illustrasjon-${n}.webp`));
+ assert.match(html,/<img src="\.\.\/Bilder\/Artikler\/2026-11-10-bankene-kubisme\.webp"/);
+ const image=fs.readFileSync(path.join(root,"Bilder/Artikler/2026-11-10-bankene-kubisme.webp"));
+ assert.equal(image.toString("ascii",0,4),"RIFF");
+ assert.equal(image.toString("ascii",8,12),"WEBP");
+ assert.equal(require("node:crypto").createHash("sha256").update(image).digest("hex"),"35a1298f5d885d1db640cd49fe6a13c42eb4c280ddaa3a2ea484a94e61d36519");
+});
