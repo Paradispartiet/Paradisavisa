@@ -19,26 +19,30 @@ function fixture(options={}) {
   const write=(relative,text)=>{
     const absolute=path.join(folder,relative);
     fs.mkdirSync(path.dirname(absolute),{recursive:true});
-    fs.writeFileSync(absolute,text,"utf8");
+    fs.writeFileSync(absolute,text);
   };
   const article={
     id:"faktatest",
     tittel:"En fiktiv artikkel for regresjonstest",
-    kategori:"Samfunn",
+    kategori:options.kategori||"Samfunn",
     geografi:options.geografi===undefined?"innenriks":options.geografi,
     status:options.approved===false?"utkast":"godkjent",
     faktasjekk:options.approved===false?"kreves":"godkjent",
     godkjent:options.approved!==false,
     publisert:false,
     artikkel:sourceFile,
-    bilde:"utkast/2026-10-30/bilder/faktatest.svg"
+    bilde:"utkast/2026-10-30/bilder/faktatest."+(options.webp?"webp":"svg")
   };
   const another={...article,id:"annen-sak",tittel:"En annen sak i redaksjonell kø",status:"utkast",faktasjekk:"kreves",godkjent:false,artikkel:"utkast/2026-10-30/annen-sak.html",bilde:"utkast/2026-10-30/bilder/annen-sak.svg"};
   write("scripts/publiser-artikkel.cjs",fs.readFileSync(path.join(root,"scripts/publiser-artikkel.cjs"),"utf8"));
   write("scripts/redaksjonelle-sperrer.cjs",fs.readFileSync(path.join(root,"scripts/redaksjonelle-sperrer.cjs"),"utf8"));
   write(metadataFile,JSON.stringify({arbeidsflyt:"fortlopende",artikler:[article,another]},null,2));
   write(feedFile,"[]");
-  write("utkast/2026-10-30/bilder/faktatest.svg",'<svg xmlns="http://www.w3.org/2000/svg"></svg>');
+  write("Nyhetshjul2.json","[]");
+  const webp=Buffer.from("UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAAAfQ//73v/+BiOh/AAA=","base64");
+  if(options.webp)write(article.bilde,options.invalid?Buffer.from("invalid"):webp);
+  else write(article.bilde,'<svg xmlns="http://www.w3.org/2000/svg"></svg>');
+  if(options.secondary&&!options.missing)write("utkast/2026-10-30/bilder/sekundar.webp",webp);
   write(sourceFile,[
     '<!doctype html><html lang="no"><head>',
     '<meta name="robots" content="noindex, nofollow">',
@@ -49,7 +53,8 @@ function fixture(options={}) {
     '<a href="../../index.html">Forside</a>',
     '<p class="utkast-etikett">REDAKSJONELT UTKAST – IKKE PUBLISERT</p>',
     '<p class="utkast-kategori">Samfunn · Utkast</p>',
-    '<h1>Fiktiv sak</h1><img src="bilder/faktatest.svg">',
+    '<h1>Fiktiv sak</h1><img src="bilder/faktatest.'+(options.webp?"webp":"svg")+'">',
+    options.secondary?'<img src="bilder/sekundar.webp">':"",
     '<aside><h2>Kilder og dokumentasjon</h2>',
     '<ul><li><a href="https://example.org/rapport">Offentlig kilde</a></li></ul>',
     '<p><strong>Kildesjekk 1. november 2026:</strong> Internt notat</p>',
@@ -158,3 +163,36 @@ test("simulert publisering avviser ukontrollert utkast",()=>{
     assert.deepEqual(f.json(feedFile),[]);
   } finally { f.cleanup(); }
 });
+
+test("WebP og mellombilder kopieres byteidentisk til riktig featurestrøm",()=>{
+ const f=fixture({webp:true,secondary:true,kategori:"Feature · Vitenskap"});
+ try{
+  const before=f.read(metadataFile);
+  assert.equal(f.run(false).status,0);
+  assert.equal(f.read(metadataFile),before);
+  assert.equal(f.exists(filename),false);
+  const result=f.run(true);
+  assert.equal(result.status,0,result.stderr);
+  const main="Bilder/Artikler/"+publicationDate+"-faktatest.webp";
+  const second="Bilder/Artikler/"+publicationDate+"-faktatest-illustrasjon-1.webp";
+  assert.deepEqual(fs.readFileSync(path.join(f.folder,main)),fs.readFileSync(path.join(f.folder,"utkast/2026-10-30/bilder/faktatest.webp")));
+  assert.deepEqual(fs.readFileSync(path.join(f.folder,second)),fs.readFileSync(path.join(f.folder,"utkast/2026-10-30/bilder/sekundar.webp")));
+  assert.ok(f.read(filename).includes('src="../'+main+'"'));
+  assert.ok(f.read(filename).includes('src="../'+second+'"'));
+  assert.deepEqual(f.json(feedFile),[]);
+  assert.equal(f.json("Nyhetshjul2.json")[0].image,main);
+  assert.equal(f.json("Nyhetshjul2.json")[0].geografi,"innenriks");
+ }finally{f.cleanup();}
+});
+for(const options of [{webp:true,invalid:true},{webp:true,secondary:true,missing:true}]){
+ test("Ugyldig eller manglende illustrasjon stanser publisering uten filendringer: "+JSON.stringify(options),()=>{
+  const f=fixture(options);
+  try{
+   const before=f.read(metadataFile);
+   assert.notEqual(f.run(true).status,0);
+   assert.equal(f.read(metadataFile),before);
+   assert.equal(f.exists(filename),false);
+   assert.deepEqual(f.json(feedFile),[]);
+  }finally{f.cleanup();}
+ });
+}

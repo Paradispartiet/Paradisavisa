@@ -9,7 +9,7 @@ const [id,date,flag]=process.argv.slice(2);
 function stop(msg){console.error("Publisering avvist: "+msg);process.exit(1)}
 function read(p){return fs.readFileSync(path.join(root,p),"utf8")}
 function json(p){return JSON.parse(read(p))}
-function write(p,src){const name=path.join(root,p);fs.mkdirSync(path.dirname(name),{recursive:true});fs.writeFileSync(name,src,"utf8")}
+function write(p,src){const name=path.join(root,p);fs.mkdirSync(path.dirname(name),{recursive:true});fs.writeFileSync(name,src)}
 function validDate(d){
  if(!/^\d{4}-\d{2}-\d{2}$/.test(d||""))return false;
  const t=new Date(d+"T12:00:00Z");
@@ -25,25 +25,38 @@ if(a.publisert||a.status==="publisert")stop("Allerede publisert");
 if(a.status!=="godkjent"||a.godkjent!==true||a.faktasjekk!=="godkjent")
  stop("Artikkelen krever individuell kildekontroll og eksplisitt redaksjonell godkjenning");
 if(!/^utkast\/\d{4}-\d{2}-\d{2}\/[a-z0-9-]+\.html$/.test(a.artikkel)||
-   !/^utkast\/\d{4}-\d{2}-\d{2}\/bilder\/[a-z0-9-]+\.svg$/.test(a.bilde))
+   !/^utkast\/\d{4}-\d{2}-\d{2}\/bilder\/[a-z0-9-]+\.(?:svg|webp)$/.test(a.bilde))
  stop("Ugyldig filbane");
-const draft=read(a.artikkel),image=read(a.bilde);
+const draft=read(a.artikkel);
 if(!draft.includes("REDAKSJONELT UTKAST")||!draft.includes("Kilder og dokumentasjon"))
  stop("Utkastet mangler tydelig merking eller kilder");
-if(!image.startsWith("<svg")||!image.trimEnd().endsWith("</svg>"))stop("Ugyldig SVG");
+function imageBytes(relative){
+ const bytes=fs.readFileSync(path.join(root,relative));
+ if(relative.endsWith(".svg")){
+  const svg=bytes.toString("utf8").trim();
+  if(!svg.startsWith("<svg")||!svg.endsWith("</svg>"))stop("Ugyldig SVG: "+relative);
+ }else if(relative.endsWith(".webp")){
+  if(bytes.length<20||bytes.toString("ascii",0,4)!=="RIFF"||
+     bytes.toString("ascii",8,12)!=="WEBP"||bytes.readUInt32LE(4)+8!==bytes.length||
+     !["VP8 ","VP8L","VP8X"].includes(bytes.toString("ascii",12,16)))
+   stop("Ugyldig WebP: "+relative);
+ }else stop("Ukjent bildeformat: "+relative);
+ return bytes;
+}
 const upubliserteLenker=finnLenkerTilUtkast(draft,a.artikkel);
 if(upubliserteLenker.length)
  stop("Utkastet lenker til upubliserte artikler: "+upubliserteLenker.join(", "));
 const publicHtml="artikler/"+date+"-"+id+".html";
-const publicImage="Bilder/Artikler/"+date+"-"+id+".svg";
+const publicImage="Bilder/Artikler/"+date+"-"+id+path.extname(a.bilde);
 if(fs.existsSync(path.join(root,publicHtml))||fs.existsSync(path.join(root,publicImage)))
  stop("En av publiseringsfilene eksisterer allerede");
 const category=String(a.kategori||"").toLocaleLowerCase("nb-NO");
-const feed=/kultur|film|musikk|scenekunst/.test(category)?"Kulturhjul.json":
+const feed=/^feature\b/.test(category)?"Nyhetshjul2.json":
+ /kultur|film|musikk|scenekunst/.test(category)?"Kulturhjul.json":
  /sport|idrett/.test(category)?"Sportshjul.json":
  /kommentar|mening/.test(category)?"kommentarer.json":"Nyhetshjul.json";
 // Innenriks/Utenriks er redaksjonell merking, ikke gjetting fra overskriften.
-if(feed==="Nyhetshjul.json" && !["innenriks","utenriks"].includes(a.geografi))
+if(["Nyhetshjul.json","Nyhetshjul2.json"].includes(feed) && !["innenriks","utenriks"].includes(a.geografi))
  stop("Nyhetsartikkelen må ha geografi: innenriks eller utenriks");
 const articles=json(feed);
 if(!Array.isArray(articles)||articles.some(x=>x.title===a.tittel||x.url===publicHtml))
@@ -51,7 +64,20 @@ if(!Array.isArray(articles)||articles.some(x=>x.title===a.tittel||x.url===public
 const excerpt=(draft.match(/<meta name="description" content="([^"]+)"/)||[])[1];
 if(!excerpt)stop("Ingen ingress i utkastet");
 const imageName=a.bilde.split("/").slice(-2).join("/");
-if(!draft.includes('src="'+imageName+'"'))stop("Bildebanen i utkastet stemmer ikke");
+const draftDir=path.posix.dirname(a.artikkel);
+if(path.posix.dirname(a.bilde)!==draftDir+"/bilder")stop("Hovedbildet må ligge i artikkelens bildemappe");
+const refs=[...draft.matchAll(/<img\b[^>]*?\s+src\s*=\s*(["'])(.*?)\1/gi)].map(m=>m[2]);
+if(!refs.includes(imageName))stop("Bildebanen i utkastet stemmer ikke");
+const images=new Map();
+for(const src of [imageName,...refs]){
+ if(images.has(src))continue;
+ if(!/^bilder\/[a-z0-9-]+\.(?:svg|webp)$/.test(src))stop("Ugyldig illustrasjonsbane: "+src);
+ const relative=draftDir+"/"+src;
+ if(!fs.existsSync(path.join(root,relative)))stop("Mangler illustrasjon: "+relative);
+ const destination=src===imageName?publicImage:"Bilder/Artikler/"+date+"-"+id+"-illustrasjon-"+images.size+path.extname(src);
+ if(fs.existsSync(path.join(root,destination)))stop("En av publiseringsfilene eksisterer allerede");
+ images.set(src,{destination,bytes:imageBytes(relative)});
+}
 const pretty=new Intl.DateTimeFormat("nb-NO",{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"}).format(new Date(date+"T12:00:00Z"));
 let html=draft.replace(/<meta name="robots" content="noindex\s*,\s*nofollow">/,
  '<meta name="robots" content="index, follow">\n<meta property="article:published_time" content="'+date+'">')
@@ -59,7 +85,8 @@ let html=draft.replace(/<meta name="robots" content="noindex\s*,\s*nofollow">/,
  .replaceAll('href="../../styles.css"','href="../styles.css"')
  .replaceAll('href="../2026-10-28/redaksjon.css"','href="../utkast/2026-10-28/redaksjon.css"')
  .replaceAll('href="redaksjon.css"','href="../utkast/2026-10-28/redaksjon.css"')
- .replace('src="'+imageName+'"','src="../'+publicImage+'"')
+ .replace(/(<img\b[^>]*?\s+src\s*=\s*)(["'])(.*?)\2/gi,(_,prefix,quote,src)=>prefix+quote+"../"+images.get(src).destination+quote)
+ .replaceAll('href="../../artikkel.css','href="../artikkel.css')
  .replace(/<p class="utkast-etikett">REDAKSJONELT UTKAST[^<]*<\/p>/,"")
  .replace(/<p class="utkast-kategori">([^<]*)<\/p>/,
   (_,label)=>'<p class="utkast-kategori">'+label.split("·")[0].trim()+' · <time datetime="'+date+'">Publisert '+pretty+'</time></p>')
@@ -76,16 +103,16 @@ if(/noindex\s*,\s*nofollow/.test(html)||html.includes("REDAKSJONELT UTKAST")||
  stop("Publiseringskopien bestod ikke grunnkontrollen");
 const record={title:a.tittel,excerpt:excerpt.replaceAll("&quot;",'"').replaceAll("&amp;","&"),
  image:publicImage,url:publicHtml,date};
-if(feed==="Nyhetshjul.json")record.geografi=a.geografi;
+if(["Nyhetshjul.json","Nyhetshjul2.json"].includes(feed))record.geografi=a.geografi;
 if(flag!=="--publiser"){
  console.log("FORHÅNDSVISNING – ingen filer er endret");
- console.log(JSON.stringify({artikkel:id,html:publicHtml,bilde:publicImage,nyhetsstrom:feed,metadata:record},null,2));
+ console.log(JSON.stringify({artikkel:id,html:publicHtml,bilde:publicImage,illustrasjoner:[...images.values()].map(x=>x.destination),nyhetsstrom:feed,metadata:record},null,2));
  process.exit(0);
 }
 const copy=JSON.parse(JSON.stringify(queue));
 const item=copy.artikler.find(x=>x.id===id);
 item.status="publisert";item.publisert=true;item.publisert_dato=date;item.publisert_url=publicHtml;
-write(publicImage,image);
+for(const {destination,bytes} of images.values())write(destination,bytes);
 write(publicHtml,html);
 write(feed,JSON.stringify([record,...articles],null,2)+"\n");
 write(source,JSON.stringify(copy,null,2)+"\n");
