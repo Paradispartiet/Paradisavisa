@@ -16,4 +16,4 @@ Dette er en mottaksmappe for de allerede produserte WebP-filene. Ingen av filene
 3. Registrer klimasaken som upublisert utkast i ordinær kø når korrekt hovedbilde er valgt og eksisterer. Bevar alle tidligere oppføringer og deres status.
 4. Kjør artikkelkontroll og visuell kontroll. Oppdater nyhetsstatus og gjennomfør separat manuell faktakontroll før publisering.
 
-Status: Bildepakken er klargjort, men rasterfilene er ikke overført i denne commit.
+Status: De tre WebP-stripene er overført, integrert og lest tilbake fra GitHub med identiske bildedata som i den lokale forhåndsvisningen. Git-blob-ID-er: `25fcbf63d259dc5aa5019b86aee89c4c33fa3c8a`, `2db959cf27bc68dfedb010b504227b59b7432e42`, `b4faa25ff76c838285ebccf97cdf1754f308c4f4`. Samleoversikten er ennå ikke overført. Stripe 01 brukes foreløpig som købilde, ikke som godkjent offentlig hovedbilde. Regjeringssaken er registrert som upublisert utkast.

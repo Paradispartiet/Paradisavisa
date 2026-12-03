@@ -40,4 +40,4 @@ En fungerende parlamentarisme krever kompromisser. Men dersom et støtteparti al
 - Aftenposten, 30. november, finanskomiteens innstilling: https://www.aftenposten.no/norge/politikk/i/yzR6E2/budsjettavtalen-avgitt-uten-flertall-moflag-gir-ikke-opp
 - Aftenposten, oppdatert 3. desember, presidentskapets vurdering: https://www.aftenposten.no/norge/i/g3WzWJ/en-gammel-og-nesten-ubrukt-budsjett-finte-kan-gi-stoere-en-vei-ut
 
-**Før publisering:** Oppdater forhandlingsstatus; kontroller beregningsgrunnlag og verneplan; innhent uavhengig faglig vurdering. Illustrasjonsutkast finnes i redaksjonell chat, men godkjent bildefil er ikke lagt inn her.
+**Før publisering:** Oppdater forhandlingsstatus; kontroller beregningsgrunnlag og verneplan; innhent uavhengig faglig vurdering. Tre originale illustrasjonsstriper er integrert til redaksjonell vurdering. Første stripe brukes midlertidig som købilde; endelig hovedbilde og publiseringsgodkjenning gjenstår.
