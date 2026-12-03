@@ -27,6 +27,12 @@ Tildelingen av fredsprisen for 1935 til Carl von Ossietzky, kunngjort i 1936, ut
 
 Da Liu Xiaobo fikk fredsprisen i 2010, oppstod en diplomatisk konflikt med Kina. Norske myndigheter understreket at prisavgjørelsen var komiteens egen. Episoden illustrerer hvordan utenlandske regjeringer kan knytte en uavhengig prisavgjørelse til norsk statsmakt.
 
+## Gjenvalgets innebygde dilemma
+
+Nobelkomiteens egen dokumentasjon fastslår at medlemmene velges for seks år, med mulighet for ett gjenvalg. Stortinget velger vekselvis tre og to medlemmer hvert tredje år. Dette gir både kontinuitet og regelmessig politisk innflytelse over hvem som oppnevnes.
+
+Et medlem som ønsker å fortsette, er avhengig av en ny oppnevning. Dette er en mulig institusjonell sårbarhet, ikke dokumentasjon på at et bestemt medlem har latt seg påvirke. Frydnes-saken viser hvorfor det er viktig å skille den formelle uavhengigheten i prisavgjørelsene fra mekanismen som avgjør hvem som får sitte i komiteen.
+
 ## Hvordan kan uavhengigheten styrkes?
 
 En faglig nominasjonskomité kan gi større vekt til kompetanse på fredsarbeid og konfliktløsning, men vil også reise spørsmål om hvem som velger nominasjonskomiteen. En lengre periode uten gjenvalg kan minske avhengigheten av ny politisk støtte, men fjerner muligheten for å beholde dyktige medlemmer. Åpnere nominasjonsprosesser kan gjøre begrunnelsene etterprøvbare, samtidig som de kan gjøre persondebattene mer politiske.
