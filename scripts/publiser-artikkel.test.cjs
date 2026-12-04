@@ -36,6 +36,8 @@ function fixture(options={}) {
   const another={...article,id:"annen-sak",tittel:"En annen sak i redaksjonell kø",status:"utkast",faktasjekk:"kreves",godkjent:false,artikkel:"utkast/2026-10-30/annen-sak.html",bilde:"utkast/2026-10-30/bilder/annen-sak.svg"};
   write("scripts/publiser-artikkel.cjs",fs.readFileSync(path.join(root,"scripts/publiser-artikkel.cjs"),"utf8"));
   write("scripts/redaksjonelle-sperrer.cjs",fs.readFileSync(path.join(root,"scripts/redaksjonelle-sperrer.cjs"),"utf8"));
+  for(const name of ["header.html","artikkel-header.css","artikkel-header.js"])
+    write(name,fs.readFileSync(path.join(root,name),"utf8"));
   write(metadataFile,JSON.stringify({arbeidsflyt:"fortlopende",artikler:[article,another]},null,2));
   write(feedFile,"[]");
   write("Nyhetshjul2.json","[]");
@@ -101,6 +103,13 @@ test("simulert publisering endrer bare godkjent artikkel og riktig nyhetsstrøm"
     assert.doesNotMatch(html,/Kildesjekk 1\. november/);
     assert.doesNotMatch(html,/Før publisering/);
     assert.match(html,/Kilder og dokumentasjon/);
+    assert.equal((html.match(/class="avisa-article-fallback"/g)||[]).length,1);
+    assert.match(html,/<details class="pa-menu">/);
+    assert.match(html,/<nav aria-label="Hovedmeny">/);
+    assert.ok(html.includes('href="../artikkel-header.css"'));
+    assert.ok(html.includes('src="../artikkel-header.js"'));
+    for(const [,href] of f.read("header.html").matchAll(/<a\s+href="([^"]+)"/g))
+      assert.ok(html.includes('href="../'+href+'"'),"Mangler "+href);
     assert.match(html,/href="\.\.\/styles\.css"/);
     assert.match(html,/src="\.\.\/Bilder\/Artikler\/2026-11-03-faktatest\.svg"/);
     assert.equal(f.exists(imageFile),true);
@@ -204,7 +213,9 @@ test("Intern returlenke til dybdesakenes oversikt fjernes, ikke publiseres",()=>
   assert.equal(result.status,0,result.stderr);
   assert.doesNotMatch(f.read(filename),/Tilbake til de fem dybdesakene/);
   assert.doesNotMatch(f.read(filename),/href="index\.html"/);
-  assert.match(f.read(sourceFile),/Tilbake til de fem dybdesakene/);
+  assert.doesNotMatch(f.read(sourceFile),/Tilbake til de fem dybdesakene/);
+  assert.ok(f.read(sourceFile).includes('href="../../'+filename+'"'));
+  assert.match(f.read(sourceFile),/content="noindex, nofollow"/);
  }finally{f.cleanup();}
 });
 test("Andre lenker til intern oversikt skal fortsatt stoppes",()=>{
@@ -216,5 +227,20 @@ test("Andre lenker til intern oversikt skal fortsatt stoppes",()=>{
   assert.match(result.stderr,/lenker til upubliserte artikler/);
   assert.equal(f.read(metadataFile),before);
   assert.equal(f.exists(filename),false);
+ }finally{f.cleanup();}
+});
+
+ test("Manglende felles meny stopper publisering uten filendringer",()=>{
+ const f=fixture();
+ try{
+  f.write("header.html","<nav></nav>");
+  const before=f.read(metadataFile),draft=f.read(sourceFile);
+  const result=f.run(true);
+  assert.notEqual(result.status,0);
+  assert.match(result.stderr,/Felles hovedmeny mangler/);
+  assert.equal(f.read(metadataFile),before);
+  assert.equal(f.read(sourceFile),draft);
+  assert.equal(f.exists(filename),false);
+  assert.deepEqual(f.json(feedFile),[]);
  }finally{f.cleanup();}
 });

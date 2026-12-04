@@ -29,7 +29,9 @@ if(!/^utkast\/\d{4}-\d{2}-\d{2}\/[a-z0-9-]+\.html$/.test(a.artikkel)||
  stop("Ugyldig filbane");
 // Fjern bare den eksakte interne navigasjonslinjen i dybdesakenes utkast.
 // Alle øvrige lenker til upubliserte artikler skal fortsatt avvises.
-const draft=read(a.artikkel).replace('<p><a href="index.html">Tilbake til de fem dybdesakene</a></p>',"");
+const archivedDraft=read(a.artikkel);
+const overviewLink='<p><a href="index.html">Tilbake til de fem dybdesakene</a></p>';
+const draft=archivedDraft.replace(overviewLink,"");
 if(!draft.includes("REDAKSJONELT UTKAST")||!draft.includes("Kilder og dokumentasjon"))
  stop("Utkastet mangler tydelig merking eller kilder");
 function imageBytes(relative){
@@ -97,6 +99,28 @@ let html=draft.replace(/<meta name="robots" content="noindex\s*,\s*nofollow">/,
  .replace(/\s*\| Paradisavisa – (?:intern forhåndsvisning|redaksjonelt utkast|utkast)/g," | Paradisavisa")
  .replace(/<p>Ingen originale intervjuer er gjennomført[^<]*<\/p>/g,"");
 html=fjernInterneNotater(html);
+// Bruk samme navigasjonskilde som resten av avisen, med meny også uten JS.
+const nav=(read("header.html").match(/<nav\b[^>]*aria-label="Hovedmeny"[^>]*>([\s\S]*?)<\/nav>/)||[])[1];
+if(!nav)stop("Felles hovedmeny mangler");
+const links=[...nav.matchAll(/<a\s+href="([a-z0-9-]+\.html(?:#[a-z0-9-]+)?)">([^<]+)<\/a>/gi)];
+if(links.length<10||links.length!==(nav.match(/<a\b/g)||[]).length)stop("Ugyldig felles hovedmeny");
+if(!["artikkel-header.css","artikkel-header.js"].every(f=>fs.existsSync(path.join(root,f))))stop("Felles artikkelmeny mangler filer");
+const fallback='<header class="avisa-article-fallback"><div class="pa-header-inner"><div class="pa-header-brand"><a href="../index.html">PARADISAVISA</a><p>Objektivt sett, fra vår synsvinkel.</p></div><div class="pa-header-actions"><a href="../index.html">Forsiden</a><details class="pa-menu"><summary>Meny</summary><nav aria-label="Hovedmeny">'+links.map(([,href,label])=>'<a href="../'+href+'">'+label+'</a>').join("")+'</nav></details></div></div></header>';
+if(/<header class="utkast-masthead">[\s\S]*?<\/header>/.test(html)){
+ html=html.replace(/<header class="utkast-masthead">[\s\S]*?<\/header>/,fallback);
+}else{
+ html=html.replace(/<body\b[^>]*>/i,m=>m+fallback);
+}
+html=html.replace("</head>",'<link rel="stylesheet" href="../artikkel-header.css"></head>')
+ .replace("</body>",'<script defer src="../artikkel-header.js"></script></body>');
+if((html.match(/class="avisa-article-fallback"/g)||[]).length!==1||
+ !html.includes('<details class="pa-menu">')||
+ !links.every(([,href])=>html.includes('href="../'+href+'"'))||
+ !html.includes('href="../artikkel-header.css"')||!html.includes('src="../artikkel-header.js"'))
+ stop("Publiseringskopien mangler felles artikkelmeny");
+// Arkivert utkast skal ikke lenger lenke til oversikten over upubliserte saker.
+const publishedDraft=archivedDraft.replace(overviewLink,'<p><a href="../../'+publicHtml+'">Les den publiserte artikkelen</a></p>');
+if(finnLenkerTilUtkast(publishedDraft,a.artikkel).length)stop("Arkivert utkast har intern utkastlenke");
 if(/noindex\s*,\s*nofollow/.test(html)||html.includes("REDAKSJONELT UTKAST")||
    html.includes("Dette er et upublisert redaksjonelt utkast")||
    html.includes("Før eventuell publisering:")||
@@ -116,6 +140,7 @@ const item=copy.artikler.find(x=>x.id===id);
 item.status="publisert";item.publisert=true;item.publisert_dato=date;item.publisert_url=publicHtml;
 for(const {destination,bytes} of images.values())write(destination,bytes);
 write(publicHtml,html);
+if(publishedDraft!==archivedDraft)write(a.artikkel,publishedDraft);
 write(feed,JSON.stringify([record,...articles],null,2)+"\n");
 write(source,JSON.stringify(copy,null,2)+"\n");
 console.log("Klargjort ÉN godkjent artikkel lokalt: "+publicHtml);
