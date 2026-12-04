@@ -628,6 +628,48 @@ async function run(){
       }
       await page.screenshot({path:path.join(root,"qa-screenshots","felles-header-"+name+".png"),fullPage:false});
 
+      // Åpne de faktiske språkutkastene, ikke bare kortene i arbeidskøen.
+      const sprakUtkast=[
+        ["samme-bat-ulik-risiko","Samme båt, ulik risiko",1],
+        ["effektivisering-for-hvem","Effektivisering – for hvem?",2],
+        ["nar-nodvendig-avslutter-diskusjonen","Når «nødvendig» avslutter diskusjonen",1],
+        ["sannheten-ligger-ikke-i-midten","Sannheten ligger ikke nødvendigvis i midten",1]
+      ];
+      for(const [slug,tittel,antallBilder] of sprakUtkast){
+        const label=name+": "+slug;
+        const response=await page.goto(base+"/utkast/2026-12-04/"+slug+".html",{waitUntil:"load"});
+        assert.ok(response.ok(),label+": artikkelen må kunne åpnes");
+        assert.equal(await page.locator("h1").count(),1,label);
+        assert.equal(await page.locator("h1").textContent(),tittel,label);
+        assert.match(await page.locator('meta[name="robots"]').getAttribute("content"),/noindex/,label);
+        assert.match(await page.locator(".av-kategori").textContent(),/REDAKSJONELT UTKAST/,label);
+        const images=page.locator("article img");
+        assert.equal(await images.count(),antallBilder,label+": bildeantall");
+        for(const img of await images.all()){
+          await img.scrollIntoViewIfNeeded();
+          const info=await img.evaluate(async el=>{
+            await el.decode();
+            const r=el.getBoundingClientRect();
+            return {w:el.naturalWidth,h:el.naturalHeight,alt:el.alt,
+              declaredW:Number(el.getAttribute("width")),declaredH:Number(el.getAttribute("height")),
+              renderedW:r.width,left:r.left,right:r.right,viewport:innerWidth};
+          });
+          assert.ok(info.w>0&&info.h>0&&info.alt.trim(),label+": bilde eller alttekst mangler");
+          assert.equal(info.w,info.declaredW,label+": bildebredde");
+          assert.equal(info.h,info.declaredH,label+": bildehøyde");
+          assert.ok(info.renderedW>0&&info.left>=-2&&info.right<=info.viewport+2,label+": bilde utenfor skjermen");
+        }
+        assert.ok(await page.locator(".av-kilder-samlet a[href^='https://']").count()>=6,label+": kilder mangler");
+        const width=await page.evaluate(()=>({doc:document.documentElement.scrollWidth,view:innerWidth}));
+        assert.ok(width.doc<=width.view+2,label+": horisontal scroll "+JSON.stringify(width));
+        await page.evaluate(()=>scrollTo(0,0));
+        await page.screenshot({path:path.join(root,"qa-screenshots","sprak-"+slug+"-"+name+".png")});
+        await page.getByRole("link",{name:"Til språkseksjonen",exact:true}).click();
+        assert.equal(new URL(page.url()).pathname,"/sprak.html",label+": retur til språk");
+        assert.equal(await page.locator("h1").textContent(),"Språk",label);
+      }
+      console.log("OK: fire språkutkast med fem bilder, kilder og navigasjon på "+name);
+
       await context.close();
       console.log("OK: Ronaldo-sportanalyse på "+name+" med originalbilder, pressdiagram, tidslinje og poll");
       console.log("OK: datasenteranalyse på "+name+" med kilder, køgraf, beslutningskart, tidslinje og poll");
