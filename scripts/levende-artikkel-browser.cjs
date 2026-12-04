@@ -633,7 +633,8 @@ async function run(){
         ["samme-bat-ulik-risiko","Samme båt, ulik risiko",1,4],
         ["effektivisering-for-hvem","Effektivisering – for hvem?",2,8],
         ["nar-nodvendig-avslutter-diskusjonen","Når «nødvendig» avslutter diskusjonen",1,8],
-        ["sannheten-ligger-ikke-i-midten","Sannheten ligger ikke nødvendigvis i midten",1,6]
+        ["sannheten-ligger-ikke-i-midten","Sannheten ligger ikke nødvendigvis i midten",1,6],
+        ["vi-ma-ta-ansvar","«Vi må ta ansvar» – men hvem har ansvaret?",1,10]
       ];
       for(const [slug,tittel,antallBilder,antallKilder] of sprakUtkast){
         const label=name+": "+slug;
@@ -668,7 +669,7 @@ async function run(){
         assert.equal(new URL(page.url()).pathname,"/sprak.html",label+": retur til språk");
         assert.equal(await page.locator("h1").textContent(),"Språk",label);
       }
-      console.log("OK: fire språkutkast med fem bilder, kilder og navigasjon på "+name);
+      console.log("OK: fem språkutkast med seks bilder, kilder og navigasjon på "+name);
 
       await context.close();
       console.log("OK: Ronaldo-sportanalyse på "+name+" med originalbilder, pressdiagram, tidslinje og poll");
