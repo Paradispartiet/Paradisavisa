@@ -22,6 +22,14 @@ Det er en reell konflikt om begrensede ressurser. Samtidig forteller ikke begrun
 
 «Ansvarlig» er også et vurderingsord. Å føre en økonomisk politikk som begrenser prispress kan være ansvarlig. Å bevare viktige tjenester og investeringer kan også være ansvarlig. Ved konflikt mellom hensyn må politikken forklare hvordan de veies mot hverandre.
 
+## Når et parti ikke ser noe alternativ
+
+I [Stortingets finansdebatt 5. desember 2024](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2024-2025/refs-202425-12-05/?m=2) sa Tuva Moflag (Ap), som svar på kritikk fra Tina Bru (H), at «for Arbeiderpartiet vil det ikke være noe alternativ å bryte handlingsregelen». Her er avgrensningen viktig: Hun beskriver partiets politiske forpliktelse, ikke en fysisk umulighet.
+
+I samme ordskifte utfordret Bru måten budsjettet prioriterte på. Hun argumenterte for at økte bevilgninger også burde ledsages av omprioriteringer, mens Moflag forsvarte budsjettets fordelingsvalg. Enighet om en overordnet regel innebærer ikke nødvendigvis enighet om konkrete tiltak.
+
+I [Nasjonalbudsjettet 2027, kapittel 3](https://www.regjeringen.no/no/dokumenter/meld.-st.-1-20262027/id3175768/?ch=3) beskrives handlingsregelen som en langsiktig rettesnor, med rom for å tilpasse pengebruken til økonomiske svingninger. Det er derfor viktig å skille mellom å fravike den langsiktige regelen og å bruke fleksibiliteten som ligger i den. Poenget er ikke å argumentere for økt eller redusert oljepengebruk, men å gjøre forskjellen mellom økonomiske begrensninger, politiske forpliktelser og konkrete budsjettvalg synlig.
+
 ## Når rammen kommer ovenfra
 
 I [Bydel Nordstrands pressemelding 6. november 2025](https://aktuelt.oslo.kommune.no/sammen-for-en-god-bydel) omtales arbeidet som en «krevende, men nødvendig budsjettprosess». Bydelen opplyser at den hadde funnet omstillinger for mer enn 60 millioner kroner. Direktøren erkjenner at endringene også omfatter kutt, og understreker at ansatte i tjenestene ikke fastsetter de økonomiske rammene. Innbyggerne oppfordres samtidig til å fortsette å stille krav.
@@ -64,6 +72,6 @@ Ordet nødvendig behøver ikke forsvinne fra språket. Det bør åpne en begrunn
 
 ---
 
-**Kildegrunnlag:** Seks kildesider lenket i teksten, kontrollert 4. desember 2026. Budsjettforslaget, ministerinnlegget og pressemeldingen brukes som dokumentasjon på ordbruk og oppgitte begrunnelser, ikke uavhengig bekreftelse på at tiltakene er optimale. Ingen påstand om avsendernes skjulte motiver eller målt effekt på debatten.
+**Kildegrunnlag:** Åtte kildesider lenket i teksten, kontrollert 4. desember 2026. Budsjettforslaget, ministerinnlegget og pressemeldingen brukes som dokumentasjon på ordbruk og oppgitte begrunnelser, ikke uavhengig bekreftelse på at tiltakene er optimale. Ingen påstand om avsendernes skjulte motiver eller målt effekt på debatten.
 
 **Illustrasjonsidé etter tekstgodkjenning:** Matt, mørk redaksjonell kollasj. Et budsjettark og en vekt, en strømnettkø med flere forskjellige tilkoblingspunkter og et sykehus med begrenset kapasitet. Flere synlige veier ut fra hvert dilemma, noen fysisk stengt og andre valgt bort. En overliggende stempelplate merket NØDVENDIG skjuler deler av beslutningstreet. Ingen oppdiktede statistiske tall. Hold motivet ulikt båtmotivet og effektiviseringsregnskapet.
