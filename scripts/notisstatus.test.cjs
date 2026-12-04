@@ -50,7 +50,8 @@ test("Rapporten gir samme tre-dagersperiode som nettleserradioen", () => {
   assert.equal(analyseNotiser([lang], "2026-11-15").aktive, 1);
   assert.equal(analyseNotiser([lang], "2026-11-16").utlopte, 1);
   const over = {...note, expires:"2026-11-30"};
-  assert.equal(analyseNotiser([over], "2026-11-16").utlopte, 1);
+  assert.equal(analyseNotiser([over], "2026-11-22").aktive, 1);
+  assert.equal(analyseNotiser([over], "2026-11-23").utlopte, 1);
 });
 
 test("Duplikater, manglende kilde og feil i holdbarhet er tekniske avvik", () => {
