@@ -35,7 +35,8 @@ class PilotTest(unittest.TestCase):
         self.assertFalse(mod.er_aktuell(note, dt.date(2026, 11, 12)))
         self.assertFalse(mod.er_aktuell({**note, "expires":"2026-11-10"}, day))
         self.assertTrue(mod.er_aktuell({**note, "expires":"2026-11-14"}, dt.date(2026, 11, 14)))
-        self.assertFalse(mod.er_aktuell({**note, "expires":"2026-11-30"}, dt.date(2026, 11, 16)))
+        self.assertTrue(mod.er_aktuell({**note, "expires":"2026-11-30"}, dt.date(2026, 11, 22)))
+        self.assertFalse(mod.er_aktuell({**note, "expires":"2026-11-30"}, dt.date(2026, 11, 23)))
 
     def test_publisert_og_arkiv_bare_uttale(self):
         d = dt.date(2026, 11, 9)
