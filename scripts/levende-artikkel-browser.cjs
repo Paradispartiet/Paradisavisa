@@ -630,12 +630,12 @@ async function run(){
 
       // Åpne de faktiske språkutkastene, ikke bare kortene i arbeidskøen.
       const sprakUtkast=[
-        ["samme-bat-ulik-risiko","Samme båt, ulik risiko",1],
-        ["effektivisering-for-hvem","Effektivisering – for hvem?",2],
-        ["nar-nodvendig-avslutter-diskusjonen","Når «nødvendig» avslutter diskusjonen",1],
-        ["sannheten-ligger-ikke-i-midten","Sannheten ligger ikke nødvendigvis i midten",1]
+        ["samme-bat-ulik-risiko","Samme båt, ulik risiko",1,4],
+        ["effektivisering-for-hvem","Effektivisering – for hvem?",2,8],
+        ["nar-nodvendig-avslutter-diskusjonen","Når «nødvendig» avslutter diskusjonen",1,8],
+        ["sannheten-ligger-ikke-i-midten","Sannheten ligger ikke nødvendigvis i midten",1,6]
       ];
-      for(const [slug,tittel,antallBilder] of sprakUtkast){
+      for(const [slug,tittel,antallBilder,antallKilder] of sprakUtkast){
         const label=name+": "+slug;
         const response=await page.goto(base+"/utkast/2026-12-04/"+slug+".html",{waitUntil:"load"});
         assert.ok(response.ok(),label+": artikkelen må kunne åpnes");
@@ -659,7 +659,7 @@ async function run(){
           assert.equal(info.h,info.declaredH,label+": bildehøyde");
           assert.ok(info.renderedW>0&&info.left>=-2&&info.right<=info.viewport+2,label+": bilde utenfor skjermen");
         }
-        assert.ok(await page.locator(".av-kilder-samlet a[href^='https://']").count()>=6,label+": kilder mangler");
+        assert.equal(await page.locator(".av-kilder-samlet a[href^='https://']").count(),antallKilder,label+": kildeantall");
         const width=await page.evaluate(()=>({doc:document.documentElement.scrollWidth,view:innerWidth}));
         assert.ok(width.doc<=width.view+2,label+": horisontal scroll "+JSON.stringify(width));
         await page.evaluate(()=>scrollTo(0,0));
