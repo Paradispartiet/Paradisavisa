@@ -18,3 +18,13 @@ CIRG og Anthropics forskningsarkiv er åpnet på nytt. NIST-standardene og NCSC/
 - NIST, standardene fra 2024: https://csrc.nist.gov/News/2024/postquantum-cryptography-fips-approved/
 - NCSC, 2. desember: https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography
 - NCSC, migrasjonstidsplan: https://www.ncsc.gov.uk/guidance/pqc-migration-timelines
+
+## Illustrasjonskandidater 4. desember
+
+Tre striper fra ny 3 × 3-kollasj, integrert som upubliserte vurderingsbilder. Eksisterende oversiktsstripe beholdes. Bildetekstene presiserer at Lean-koden er symbolsk, at beregningsmessig utilgjengelighet ikke er et bevis på uløselighet, og at Kyber, Dilithium og SPHINCS+ er forløpernavn. Før offentlig publisering kreves redaksjonell bildegodkjenning og vurdering av om de misvisende etikettene bør korrigeres i selve bildet. Ingen godkjenningsflagg endret.
+
+| Fil | Dimensjon | SHA-256 |
+|---|---|---|
+| ki-kryptografi-stripe-01.webp | 1536 × 343 | 73c1c249aaa941108925fa4d5788236b2cb25fd0fb18e6c7b442db77092d98a1 |
+| ki-kryptografi-stripe-02.webp | 1536 × 332 | d6b651270c17e161792a8a41a391b12154ee06b94e8e9ab1b4b23dba2ebeb641 |
+| ki-kryptografi-stripe-03.webp | 1536 × 344 | 9498b44842acff7ab6f03c383f8455d8e29397d15ce2e5d30de61e08bc66ce1e |
