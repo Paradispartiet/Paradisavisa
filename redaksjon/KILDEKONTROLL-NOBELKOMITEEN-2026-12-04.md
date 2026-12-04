@@ -3,7 +3,7 @@
 Status: bearbeidet utkast, ikke publiseringsgodkjent. Nominasjonene 2. desember er dokumentert, formelt nytt medlemsvalg ikke bekreftet i kontrollen. Historikken 1936, 1977 og 2017 og seksårsperiodene med ett gjenvalg er kontrollert mot komiteens egen dokumentasjon. Nye etikkregler og tidligere stortingsbehandling er dokumentert; ingen påstand om at reformforslaget ble vedtatt. Personkritikk knyttet til Utøya er fjernet fordi grunnlagsdokument og tilsvar ikke er kontrollert. Eksisterende bilde beholdes uendret. Ingen endringer i artikkelkø eller publisering.
 
 - Aftenposten, 2. desember: Aps nominasjon: https://www.aftenposten.no/norge/politikk/i/3B95W0/sturla-staalsett-er-arbeiderpartiets-kandidat-til-nobelkomiteen
-- VG, 2. desember: komiteens bekymring og Aps svar: https://www.vg.no/nyheter/i/PvRjB7/sturla-staalsett-blir-arbeiderpartiets-nobel-kandidat
+- VG, 2. desember: komiteens bekymring og Aps svar: https://www.vg.no/nyheter/i/nLA4Vo/nobelkomiteen-advarer-mot-politisert-oppnevningsprosess
 - Aftenposten, 2. desember: Frps nominasjon: https://www.aftenposten.no/norge/politikk/i/EbpRJG/frp-foreslaar-kenneth-svendsen-til-nobelkomiteen
 - Stortinget, medlemsvalg 2021–2026: https://www.stortinget.no/no/Stortinget-og-demokratiet/Valg-og-konstituering/Valgkomiteen/Valg-av-medlemmer-til-Nobelkomiteen/
 - Nobelkomiteen, historikk og medlemmer: https://www.nobelpeaceprize.org/om-oss/nobelkomiteen/
@@ -16,3 +16,7 @@ Status: bearbeidet utkast, ikke publiseringsgodkjent. Nominasjonene 2. desember 
 - Regjeringen, Meld. St. 27 (2016–2017), normalisering med Kina: https://www.regjeringen.no/no/dokumenter/meld.-st.-27-20162017/id2546209/?ch=2
 - Nobelkomiteen, nye etikkregler 31. mars 2026: https://www.nobelpeaceprize.org/press/press-releases/the-norwegian-nobel-committee-s-ethical-framework
 - Stortinget, representantforslag om endrede valgkriterier, behandlet 18. juni 2026: https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200051
+
+## Presisering ved ny gjennomgang 4. desember
+
+Komiteens pressemelding 31. mars offentliggjør de nye etikkreglene. VG 2. desember opplyser uttrykkelig at avisen ikke har sett originalbrevet; Ap bekrefter mottak av punkter om uavhengighet. Kilde: https://www.vg.no/nyheter/i/nLA4Vo/nobelkomiteen-advarer-mot-politisert-oppnevningsprosess. Stortingets tidligere valg gjelder til 31. desember 2026; nye nominasjoner er ikke i seg selv et formelt medlemsvalg. Ingen endring av godkjenningsstatus.

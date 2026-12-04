@@ -13,7 +13,7 @@ Fremskrittspartiet foreslo 2. desember Kenneth Svendsen som nytt medlem. Anne En
 
 ## To spørsmål som må holdes fra hverandre
 
-Det er viktig å skille partiets vurdering av en kandidat fra spørsmålet om oppnevningsordningen. VG rapporterer at komiteen advarte Ap mot konsekvensene av en politisert prosess, og at Ap bekreftet å ha mottatt notatet. Ap-representant Andreas Bjelland Eriksen uttrykte samtidig anerkjennelse for Frydnes' arbeid. Det er ikke dokumentert her at konkrete fredspristildelinger var årsaken til at han ikke ble nominert på nytt.
+Det er viktig å skille partiets vurdering av en kandidat fra spørsmålet om oppnevningsordningen. VG rapporterer at komiteen advarte Ap mot konsekvensene av en politisert prosess. VG hadde ikke sett originalbrevet, men Ap bekreftet å ha mottatt punkter om uavhengighet. Ap-representant Andreas Bjelland Eriksen sa at stortingsgruppen delte målet om å ivareta komiteens uavhengighet. Det er ikke dokumentert her at konkrete fredspristildelinger var årsaken til at han ikke ble nominert på nytt.
 
 ## Testamentet og den politiske oppnevningen
 
@@ -35,7 +35,7 @@ Et medlem som ønsker å fortsette, er avhengig av en ny oppnevning. Dette er en
 
 ## Hvordan kan uavhengigheten styrkes?
 
-Komiteen innførte 31. mars 2026 nye etiske regler med krav til offentliggjøring av verv, økonomiske interesser, gaver og reiser, og bedre dokumentasjon. Det er et konkret tiltak for å styrke tilliten til komiteens arbeid. Åpenhet om habilitet er likevel noe annet enn å offentliggjøre prisnominasjoner og interne drøftelser, som er underlagt 50 års taushet.
+Komiteen offentliggjorde 31. mars 2026 nye etiske regler med krav til offentliggjøring av verv, økonomiske interesser, gaver og reiser, og bedre dokumentasjon. Det er et konkret tiltak for å styrke tilliten til komiteens arbeid. Åpenhet om habilitet er likevel noe annet enn å offentliggjøre prisnominasjoner og interne drøftelser, som er underlagt 50 års taushet.
 
 Spørsmålet om oppnevningskriterier er allerede tatt opp politisk. Stortinget behandlet 18. juni 2026 et representantforslag fra MDG om endrede kriterier for valg til Nobelkomiteen. Det viser at reformdebatten ikke begynte med det aktuelle medlemsskiftet.
 
@@ -52,7 +52,7 @@ Fredsprisens troverdighet avhenger ikke bare av komitémedlemmenes integritet, m
 - Dagsavisen/NTB, 3. desember, internasjonal omtale: https://www.dagsavisen.no/nyheter/nobel-vraking-vekker-oppsikt-internasjonalt-sjokk-grep/10664604
 - DN/NTB, 3. desember, Trumps kommentar: https://www.dn.no/innenriks/trump-om-nobelkomiteen-svart-politisk-og-politisk-kontrollert/2-1-2083698
 - NTB, 2. desember, nominasjoner og komiteens sammensetning: https://radioh.no/sturla-stalsett-er-arbeiderpartiets-kandidat-til-nobelkomiteen/
-- VG, 2. desember: komiteens bekymring og Aps svar: https://www.vg.no/nyheter/i/PvRjB7/sturla-staalsett-blir-arbeiderpartiets-nobel-kandidat
+- VG, 2. desember: komiteens bekymring og Aps svar: https://www.vg.no/nyheter/i/nLA4Vo/nobelkomiteen-advarer-mot-politisert-oppnevningsprosess
 - Aftenposten, 2. desember: Frps nominasjon: https://www.aftenposten.no/norge/politikk/i/EbpRJG/frp-foreslaar-kenneth-svendsen-til-nobelkomiteen
 - Nobelkomiteen, oppnevningsreglene: https://www.nobelpeaceprize.org/nobel-committee/
 - Associated Press, 3.–4. desember: internasjonal omtale: https://apnews.com/article/cdeb7ac7df2dd19981601fc9460407a8
