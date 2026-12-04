@@ -31,7 +31,9 @@ if(!/^utkast\/\d{4}-\d{2}-\d{2}\/[a-z0-9-]+\.html$/.test(a.artikkel)||
 // Alle øvrige lenker til upubliserte artikler skal fortsatt avvises.
 const archivedDraft=read(a.artikkel);
 const overviewLink='<p><a href="index.html">Tilbake til de fem dybdesakene</a></p>';
-const draft=archivedDraft.replace(overviewLink,"");
+const sprakFooter='<footer class="av-artikkel-footer"><a href="../../sprak.html">Til språkseksjonen</a> · <a href="../index.html">Til artikkelkøen</a></footer>';
+const publicSprakFooter='<footer class="av-artikkel-footer"><a href="../sprak.html">Til språkseksjonen</a></footer>';
+const draft=archivedDraft.replace(overviewLink,"").replace(sprakFooter,publicSprakFooter);
 if(!draft.includes("REDAKSJONELT UTKAST")||!draft.includes("Kilder og dokumentasjon"))
  stop("Utkastet mangler tydelig merking eller kilder");
 function imageBytes(relative){
@@ -87,6 +89,12 @@ let html=draft.replace(/<meta name="robots" content="noindex\s*,\s*nofollow">/,
  '<meta name="robots" content="index, follow">\n<meta property="article:published_time" content="'+date+'">')
  .replaceAll('href="../../index.html"','href="../index.html"')
  .replaceAll('href="../../styles.css"','href="../styles.css"')
+ .replaceAll('href="../../favicon.PNG"','href="../favicon.PNG"')
+ .replaceAll('href="../../sprak.html"','href="../sprak.html"')
+ .replace(/<p class="av-kategori">REDAKSJONELT UTKAST · ([^<]+)<\/p>/,
+  (_,label)=>'<p class="av-kategori">'+label+'</p>')
+ .replace(/<p class="av-byline">([^<]+) · Ikke publisert<\/p>/,
+  (_,label)=>'<p class="av-byline">'+label+' · <time datetime="'+date+'">Publisert '+pretty+'</time></p>')
  .replaceAll('href="../2026-10-28/redaksjon.css"','href="../utkast/2026-10-28/redaksjon.css"')
  .replaceAll('href="redaksjon.css"','href="../utkast/2026-10-28/redaksjon.css"')
  .replace(/(<img\b[^>]*?\s+src\s*=\s*)(["'])(.*?)\2/gi,(_,prefix,quote,src)=>prefix+quote+"../"+images.get(src).destination+quote)
@@ -108,6 +116,8 @@ if(!["artikkel-header.css","artikkel-header.js"].every(f=>fs.existsSync(path.joi
 const fallback='<header class="avisa-article-fallback"><div class="pa-header-inner"><div class="pa-header-brand"><a href="../index.html">PARADISAVISA</a><p>Objektivt sett, fra vår synsvinkel.</p></div><div class="pa-header-actions"><a href="../index.html">Forsiden</a><details class="pa-menu"><summary>Meny</summary><nav aria-label="Hovedmeny">'+links.map(([,href,label])=>'<a href="../'+href+'">'+label+'</a>').join("")+'</nav></details></div></div></header>';
 if(/<header class="utkast-masthead">[\s\S]*?<\/header>/.test(html)){
  html=html.replace(/<header class="utkast-masthead">[\s\S]*?<\/header>/,fallback);
+}else if(/<header class="av-artikkel-topp">[\s\S]*?<\/header>/.test(html)){
+ html=html.replace(/<header class="av-artikkel-topp">[\s\S]*?<\/header>/,fallback);
 }else{
  html=html.replace(/<body\b[^>]*>/i,m=>m+fallback);
 }
@@ -119,12 +129,15 @@ if((html.match(/class="avisa-article-fallback"/g)||[]).length!==1||
  !html.includes('href="../artikkel-header.css"')||!html.includes('src="../artikkel-header.js"'))
  stop("Publiseringskopien mangler felles artikkelmeny");
 // Arkivert utkast skal ikke lenger lenke til oversikten over upubliserte saker.
-const publishedDraft=archivedDraft.replace(overviewLink,'<p><a href="../../'+publicHtml+'">Les den publiserte artikkelen</a></p>');
+const publishedDraft=archivedDraft.replace(overviewLink,'<p><a href="../../'+publicHtml+'">Les den publiserte artikkelen</a></p>')
+ .replace(sprakFooter,'<footer class="av-artikkel-footer"><a href="../../sprak.html">Til språkseksjonen</a> · <a href="../../'+publicHtml+'">Les den publiserte artikkelen</a></footer>');
 if(finnLenkerTilUtkast(publishedDraft,a.artikkel).length)stop("Arkivert utkast har intern utkastlenke");
 if(/noindex\s*,\s*nofollow/.test(html)||html.includes("REDAKSJONELT UTKAST")||
    html.includes("Dette er et upublisert redaksjonelt utkast")||
    html.includes("Før eventuell publisering:")||
    html.includes("Før publisering:")||
+   /<p class="av-byline">[^<]*Ikke publisert/.test(html)||
+   html.includes('>Til artikkelkøen</a>')||finnLenkerTilUtkast(html,publicHtml).length>0||
    !html.includes('href="../styles.css"')||!html.includes('src="../'+publicImage+'"'))
  stop("Publiseringskopien bestod ikke grunnkontrollen");
 const record={title:a.tittel,excerpt:excerpt.replaceAll("&quot;",'"').replaceAll("&amp;","&"),
