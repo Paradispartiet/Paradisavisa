@@ -63,4 +63,4 @@ Fredsprisens troverdighet avhenger ikke bare av komitémedlemmenes integritet, m
 - Nobelkomiteen, nye etikkregler 31. mars 2026: https://www.nobelpeaceprize.org/press/press-releases/the-norwegian-nobel-committee-s-ethical-framework
 - Stortinget, representantforslag om endrede valgkriterier, behandlet 18. juni 2026: https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200051
 
-**Før publisering:** Sjekk endelig medlemsvalg og ferskhet på publiseringsdagen. Personkritikk om Utøya er utelatt fordi originalgranskingen og tilsvar ikke er kontrollert fullt ut. Eksisterende illustrasjonsstripe er bevart; endelig bildegodkjenning og individuell publiseringsgodkjenning gjenstår.
+**Før publisering:** Sjekk endelig medlemsvalg og ferskhet på publiseringsdagen. Personkritikk om Utøya er utelatt fordi originalgranskingen og tilsvar ikke er kontrollert fullt ut. Eksisterende oversiktsstripe er bevart; tre nye godkjente illustrasjonsstriper er integrert. Endelig hovedbildevalg og individuell publiseringsgodkjenning gjenstår.

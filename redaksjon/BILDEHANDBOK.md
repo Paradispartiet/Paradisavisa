@@ -1,7 +1,11 @@
 # Paradisavisa – redaksjonell bildehåndbok
-**Versjon:** 1.9 · **Dato:** 29. november 2026 · **Bruk:** intern redaksjonell standard
+**Versjon:** 2.0 · **Dato:** 4. desember 2026 · **Bruk:** intern redaksjonell standard
 
 > **Hovedregel:** Ett gjennomarbeidet motiv med ekte rom, lys og mening er bedre enn ti ikoner. Illustrasjonen skal vise idéen – ikke skrive den. Et bilde som er godkjent i samtalen, skal publiseres som den faktiske godkjente bildefilen; et nytt SVG-utkast er ikke samme bilde.
+
+## Informasjonsverdi og motivvariasjon – 4. desember 2026
+
+Ved 3 × 3-illustrasjoner skal hver rute tilføre et selvstendig, kildeforankret poeng. Lag en motivmatrise før produksjon: rute, konkret opplysning, visuell referanse og relevant avsnitt. Ikke bruk samme dominerende motiv flere ganger i samme bilde, mellom stripene eller som standardmotiv fra sak til sak. En relevant institusjon kan vises i ulike sammenhenger, men ikke som identisk dekorasjon. Varier gjenstander, komposisjon, perspektiv og forklaringsgrep. Prioriter konkrete mekanismer, dokumenterte hendelser, konflikter og alternativer fremfor generiske symboler. Korte, korrekte begreper, årstall og etiketter er ønsket der de tilfører informasjon; ikke dikt opp dokumenttekst, statistikk eller sitater. Kontroller alle etiketter mot artikkelen. Bevar eksisterende illustrasjoner og legg nye ved de avsnittene de forklarer.
 
 ## Obligatorisk saksanalyse før illustrasjon – 29. november 2026
 
@@ -19,7 +23,7 @@
 
 Knytt hvert vesentlig motiv til et bestemt poeng i artikkelteksten. Et bilde skal forklare en sammenheng eller konflikt, ikke bare pynte med løse symboler. Prioriter gjenkjennelige artikkelspesifikke referanser over universelle hvelv, nøkler, bøker, vekter, piler, planter og forstørrelsesglass. Bruk generelle metaforer bare når de faktisk tilfører innsikt. Ikke gjenta samme visuelle vokabular fra de siste tre sakene. Navngitte aktører og autentiske symboler brukes bare når relevante og korrekt fremstilt; ukjente gjerningspersoner visualiseres ikke som identifiserte individer. Skille mellom attribusjon, dokumentasjon, påstander, forslag og hypotetiske scener skal også framgå av bildeteksten.
 
-Fordel fortellingen på tre selvstendige illustrasjoner med flere informative delmotiver når stoffet gir grunnlag for det. Hver illustrasjon skal tilføre et nytt lag: for eksempel konflikt og hendelse, mekanisme og mulige løsninger, konsekvens og usikkerhet. Ingen fast ruteplikt dersom en annen komposisjon forklarer bedre. Behold eksisterende publiserte bilder, og vurder nye kandidater kritisk før publisering. Bruk rikere, varierte farger, matt tekstur og tydelig lesbarhet, ikke en ensartet gullpalett. Ingen oppdiktede tall eller generert journalistisk tekst i bildeflaten.
+Fordel fortellingen på tre selvstendige illustrasjoner med flere informative delmotiver når stoffet gir grunnlag for det. Hver illustrasjon skal tilføre et nytt lag: for eksempel konflikt og hendelse, mekanisme og mulige løsninger, konsekvens og usikkerhet. Ingen fast ruteplikt dersom en annen komposisjon forklarer bedre. Behold eksisterende publiserte bilder, og vurder nye kandidater kritisk før publisering. Bruk rikere, varierte farger, matt tekstur og tydelig lesbarhet, ikke en ensartet gullpalett. Ingen oppdiktede tall, sitater eller journalistiske brødtekster i bildeflaten. Korte, faktakontrollerte etiketter er tillatt.
 
 **Kontroll før godkjenning:** Kan redaksjonen identifisere saken fra bildets referanser uten overskriften? Viser bildet minst én reell, artikkelspesifikk sammenheng? Kan hvert viktig motiv begrunnes fra teksten? Hvis ikke, revider motivet før publisering.
 
