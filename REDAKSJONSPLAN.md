@@ -16,6 +16,8 @@ Paradisavisa er en selvstendig nettavis, ikke et partiorgan. Stoffvalg kan ha et
 
 ## Kultur → Språk
 
+Detaljert arbeidsflyt, kildeversjoner og tekstforarbeid: [Språkredaksjonen](redaksjon/SPRAK.md).
+
 Språk er en fast redaksjonell underseksjon av Kultur, med egen inngang fra forsiden, kulturarkivet og menyen. Seksjonen undersøker hvordan språket former tenkning og samfunnsforståelse.
 
 - Språkartikler: språkets utvikling, historie, kultur og samfunnsrolle.
