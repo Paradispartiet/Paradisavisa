@@ -8,13 +8,21 @@
 
 ## Et ord som allerede har avsagt dommen
 
-Å effektivisere betyr å gjøre noe mer effektivt. Men når en beslutning på forhånd kalles en effektivisering, har man også gitt den en positiv karakteristikk før resultatet er kjent. En nedbemanning er en nedbemanning. En digitalisering er en endring av arbeidsmåten. Om disse tiltakene gir bedre ressursutnyttelse, er et spørsmål som må undersøkes.
+[Det Norske Akademis ordbok](https://naob.no/ordbok/effektivisere) forklarer verbet effektivisere som «gjøre (mer) effektiv». Når en beslutning omtales som en gjennomført effektivisering før resultatet er kjent, får den en positiv karakteristikk som ennå ikke er dokumentert. Å uttrykke et mål om effektivisering er derimot legitimt. En nedbemanning er en nedbemanning. En digitalisering er en endring av arbeidsmåten. Om disse tiltakene gir bedre ressursutnyttelse, er et spørsmål som må undersøkes.
 
 Det er forskjell på å si at en organisasjon skal redusere utgiftene, og å si at den skal bli mer effektiv. Den første formuleringen handler om en bestemt størrelse i et regnskap. Den andre forutsetter et forhold mellom ressursene som brukes og resultatet som oppnås.
 
+## Fra mål til budsjettkutt
+
+I [budsjettforslaget for 2027](https://www.regjeringen.no/no/dokumenter/prop.-1-s-20262027/id3175298/?ch=1) beskriver Digitaliserings- og forvaltningsdepartementet automatisering som en mulighet til å opprettholde tjenestenivået og frigjøre ansatte til mer krevende oppgaver, forutsatt at gevinstene realiseres. Her er forbeholdet viktig: mulighet er ikke det samme som resultat.
+
+I samme proposisjon, [kapittel 1540, post 25](https://www.regjeringen.no/no/dokumenter/prop.-1-s-20262027/id3175298/?ch=2), beskrives medfinansieringsordningen for digitaliseringsprosjekter. Virksomhetene som mottar midler, skal tilbakeføre halvparten av sine interne nettogevinster som budsjettreduksjoner. Det er en konkret mekanisme som gjør beregnede eller realiserte gevinster relevante for budsjettene. Den gjelder denne ordningen, ikke all offentlig digitalisering.
+
+Et slikt krav kan bidra til at reelle gevinster faktisk tas ut. Samtidig må man undersøke om gevinstene er oppnådd, og om innsparingene er forenlige med tjenestens kvalitet. Det er forskjell på å frigjøre kapasitet og å redusere kapasitet.
+
 ## Samme system, forskjellige resultater
 
-Helseplattformen viser hvorfor det er viktig å spesifisere hvem man snakker om. [Riksrevisjonens undersøkelse fra 24. oktober 2024](https://www.riksrevisjonen.no/rapporter-mappe/no-2024-2025/helseplattformen-i-midt-norge/) fant at innføringen ved St. Olavs hospital og i Trondheim kommune hadde svekket effektiviteten i pasientbehandlingen og truet pasientsikkerheten. Den samme undersøkelsen beskrev potensialet for bedre informasjonsdeling, samt forbedringer i testing og opplæring ved senere innføring i Møre og Romsdal.
+Helseplattformen viser hvorfor det er viktig å spesifisere hvem man snakker om. [Riksrevisjonens undersøkelse fra 24. oktober 2024](https://www.riksrevisjonen.no/rapporter-mappe/no-2024-2025/helseplattformen-i-midt-norge/) fant at innføringen ved St. Olavs hospital og i Trondheim kommune hadde svekket effektiviteten i pasientbehandlingen og truet pasientsikkerheten. Den samme undersøkelsen beskrev potensialet for bedre informasjonsdeling, samt forbedringer i testing og opplæring ved senere innføring i Møre og Romsdal. Riksrevisjonen gjenga dessuten at St. Olavs hospital i september 2024 selv vurderte pasientsikkerhetsrisikoen som tilbake på nivået før innføringen, etter forbedringer og risikoreduserende tiltak.
 
 En [senere utredning publisert av regjeringen, kapittel 7.4](https://www.regjeringen.no/no/dokumenter/analyse-av-fordeler-og-ulemper-ved-helseplattformen/id3143739/?ch=11), beskriver et sammensatt bilde: ansatte på sykehus opplevde blant annet tidkrevende informasjonsleting, mens hjemmetjenesten hadde nytte av å kunne dokumentere underveis i pasientbesøkene i stedet for i etterkant.
 
@@ -59,6 +67,6 @@ Ordet effektivisering behøver ikke fjernes. Det bør brukes om et resultat som 
 
 ---
 
-**Kildegrunnlag:** Fem offentlige kildesider lenket i teksten. Tallene om ID-porten er estimater; tallene om eID-bruk og sykepleiere er gjengitt fra Sivilombudets uttalelse. Ingen ny effektmåling er utført av Paradisavisa.
+**Kildegrunnlag:** Åtte kildesider lenket i teksten (syv offentlige dokument-/informasjonssider og NAOB). Kildene kontrollert 4. desember 2026. Budsjettproposisjonen er et forslag, ikke dokumentasjon på resultatet av nye tiltak. Tallene om ID-porten er estimater; tallene om eID-bruk og sykepleiere er gjengitt fra Sivilombudets uttalelse. Ingen ny effektmåling er utført av Paradisavisa.
 
 **Illustrasjonsidé etter tekstgodkjenning:** En mørk, matt redaksjonell kollasj: et digitalt regnskap med færre arbeidstimer på én side og skjemaer, klokker, en telefon og ekstra oppgaver på den andre. Tre ulike mekanismer i hver sin del av motivet: arbeid som faktisk forsvinner, tjeneste som blir dårligere, arbeid som flyttes. Ingen udokumenterte tall i bildet.
