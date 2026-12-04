@@ -52,4 +52,4 @@ Nord-Koreas økte strategiske betydning viser hvordan en mindre stat kan vinne d
 - FN, Sikkerhetsrådets møte 9591, 28. mars 2024: https://research.un.org/en/docs/sc/quick/meetings/2024
 - Security Council Report, avstemning og partenes begrunnelser: https://www.securitycouncilreport.org/whatsinblue/2024/03/dprk-north-korea-vote-on-panel-of-experts-mandate-renewal.php
 
-**Før publisering:** Kontrollert 4. desember. Kinesisk traktattekst, sørkoreansk gjennomgang av Russland-avtalen og FNs møteoversikt er tilgjengelige. Kinesisk tollstatistikk er gjengitt av Reuters, ikke hentet som rådata. Originaltekst til Russland-avtalen fra 2024 er ikke selvstendig verifisert i full lengde. Nye illustrasjoner og individuell godkjenning gjenstår.
+**Før publisering:** Kontrollert 4. desember. Kinesisk traktattekst, sørkoreansk gjennomgang av Russland-avtalen og FNs møteoversikt er tilgjengelige. Kinesisk tollstatistikk er gjengitt av Reuters, ikke hentet som rådata. Originaltekst til Russland-avtalen fra 2024 er ikke selvstendig verifisert i full lengde. Tre nye illustrasjonsstriper er integrert som vurderingsbilder; individuell bilde- og publiseringsgodkjenning gjenstår.

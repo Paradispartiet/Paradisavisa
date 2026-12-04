@@ -11,3 +11,13 @@ Utkast, ikke godkjent. Reuters 4. desember oppgir hjemkomst med KCNA som kilde. 
 - FN, Sikkerhetsrådets møte 9591, 28. mars 2024: https://research.un.org/en/docs/sc/quick/meetings/2024
 - Security Council Report, avstemning og partenes begrunnelser: https://www.securitycouncilreport.org/whatsinblue/2024/03/dprk-north-korea-vote-on-panel-of-experts-mandate-renewal.php
 - Verdens matvareprogram, Nord-Korea: https://www.wfp.org/countries/democratic-peoples-republic-korea
+
+## Illustrasjoner – vurderingsversjon 4. desember
+
+Tre striper fra revidert KI-assistert 3 × 3-kollasj, uten oppskalering. Den eksisterende oversiktsstripen er bevart. FN-ruten gjengir 13 for, Russland imot, Kina avsto; matsikkerhetsruten gjør virkningen av økt handel usikker. Russland-avtalen er bilateral. Handelsstolpene i bildeflaten er illustrative, ikke målestokkriktige, og må ikke brukes som statistisk graf; perioden januar–oktober 2026 er ikke et fullstendig år. Tegnede traktatdokumenter er ikke faksimiler. Kildedokumentasjon, etiketter og bildene skal vurderes før endelig godkjenning. Ingen publisering.
+
+| Fil | Dimensjon | SHA-256 |
+|---|---|---|
+| kina-russland-nord-korea-stripe-01.webp | 1536 × 340 | 899f26936037a5140eaec8b8c51b1fd750cd539836170ffe230286c09cb3780d |
+| kina-russland-nord-korea-stripe-02.webp | 1536 × 319 | 4221002532ddfd04a17bf679aa8ced5c0f729c56eb64148438d96ab309f9c0ea |
+| kina-russland-nord-korea-stripe-03.webp | 1536 × 354 | 80665923e8ee24422e0ba7a9da56414bb7adfdc531ae1ed18e829a8f03515c57 |
