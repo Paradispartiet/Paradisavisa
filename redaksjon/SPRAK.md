@@ -22,6 +22,6 @@ Tekstforarbeid er foreløpig lagret under `redaksjon/sprak/`, ikke i offentlig a
 
 | ID | Tema | Status |
 | --- | --- | --- |
-| kl-00079 | Vi er alle i samme båt | [Tekstutkast](sprak/samme-bat.md), ikke godkjent |
+| kl-00079 | Vi er alle i samme båt | [Kildekontrollert tekstutkast](sprak/samme-bat.md), ikke godkjent |
 | — | Effektivisering – for hvem? | Idé; konkrete kilder må finnes |
 | — | Når «nødvendig» avslutter diskusjonen | Idé; konkrete kilder må finnes |
