@@ -13,7 +13,7 @@ Fremskrittspartiet foreslo 2. desember Kenneth Svendsen som nytt medlem. Anne En
 
 ## To spørsmål som må holdes fra hverandre
 
-Det er viktig å skille partiets vurdering av en kandidat fra spørsmålet om oppnevningsordningen. VG rapporterer at komiteen advarte Ap mot konsekvensene av en politisert prosess. VG hadde ikke sett originalbrevet, men Ap bekreftet å ha mottatt punkter om uavhengighet. Ap-representant Andreas Bjelland Eriksen sa at stortingsgruppen delte målet om å ivareta komiteens uavhengighet. Det er ikke dokumentert her at konkrete fredspristildelinger var årsaken til at han ikke ble nominert på nytt.
+Det er viktig å skille partiets vurdering av en kandidat fra spørsmålet om oppnevningsordningen. VG rapporterer at komiteen advarte Ap mot konsekvensene av en politisert prosess. VG hadde ikke sett originalbrevet, men Ap bekreftet å ha mottatt punkter om uavhengighet. Ap-representant Andreas Bjelland Eriksen sa at stortingsgruppen delte målet om å ivareta komiteens uavhengighet. Det er ikke dokumentert her at konkrete fredspristildelinger var årsaken til at han ikke ble nominert på nytt. Ap har begrunnet valget av Stålsett med hans erfaring fra samfunnsarbeid og humanitære spørsmål, og takket Frydnes for innsatsen. Det er ikke det samme som en fullstendig offentlig begrunnelse for hvorfor Frydnes ikke ble gjenoppnevnt.
 
 ## Testamentet og den politiske oppnevningen
 
@@ -63,4 +63,4 @@ Fredsprisens troverdighet avhenger ikke bare av komitémedlemmenes integritet, m
 - Nobelkomiteen, nye etikkregler 31. mars 2026: https://www.nobelpeaceprize.org/press/press-releases/the-norwegian-nobel-committee-s-ethical-framework
 - Stortinget, representantforslag om endrede valgkriterier, behandlet 18. juni 2026: https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200051
 
-**Før publisering:** Sjekk endelig medlemsvalg og ferskhet på publiseringsdagen. Personkritikk om Utøya er utelatt fordi originalgranskingen og tilsvar ikke er kontrollert fullt ut. Eksisterende oversiktsstripe er bevart; tre nye godkjente illustrasjonsstriper er integrert. Endelig hovedbildevalg og individuell publiseringsgodkjenning gjenstår.
+**Før publisering:** Sjekk endelig medlemsvalg og ferskhet på publiseringsdagen. Personkritikk om Utøya er utelatt fordi originalgranskingen og tilsvar ikke er kontrollert fullt ut. Første godkjente stripe er valgt som hovedbilde; tidligere oversiktsstripe beholdes som supplement. Individuell publiseringsgodkjenning gjenstår. Forny kildekontrollen ved publisering.
