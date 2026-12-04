@@ -629,23 +629,33 @@ async function run(){
       await page.screenshot({path:path.join(root,"qa-screenshots","felles-header-"+name+".png"),fullPage:false});
 
       // Åpne de faktiske språkutkastene, ikke bare kortene i arbeidskøen.
-      const sprakUtkast=[
-        ["samme-bat-ulik-risiko","Samme båt, ulik risiko",1,4],
-        ["effektivisering-for-hvem","Effektivisering – for hvem?",2,8],
-        ["nar-nodvendig-avslutter-diskusjonen","Når «nødvendig» avslutter diskusjonen",1,8],
-        ["sannheten-ligger-ikke-i-midten","Sannheten ligger ikke nødvendigvis i midten",1,6],
-        ["vi-ma-ta-ansvar","«Vi må ta ansvar» – men hvem har ansvaret?",1,10]
-      ];
-      for(const [slug,tittel,antallBilder,antallKilder] of sprakUtkast){
-        const label=name+": "+slug;
-        const response=await page.goto(base+"/utkast/2026-12-04/"+slug+".html",{waitUntil:"load"});
+      const katalog=JSON.parse(fs.readFileSync(path.join(root,"utkast/artikler.json"),"utf8"));
+      const sprakUtkast=katalog.artikler.filter(a=>/^Kultur · Språk(?: · |$)/.test(a.kategori)&&!a.publisert&&["utkast","godkjent"].includes(a.status));
+      // Kjente minima beskytter eksisterende illustrasjoner og kildehenvisninger.
+      const sprakMinima={
+        "samme-bat-ulik-risiko-20261204":[1,4],
+        "effektivisering-for-hvem-20261204":[2,8],
+        "nar-nodvendig-avslutter-diskusjonen-20261204":[1,8],
+        "sannheten-ligger-ikke-i-midten-20261204":[1,6],
+        "vi-ma-ta-ansvar-20261204":[1,10],
+        "robust-nar-mennesket-skal-tilpasses-systemet-20261204":[1,11]
+      };
+      for(const a of sprakUtkast){
+        const {id,tittel,artikkel,bilde}=a;
+        const [antallBilder,antallKilder]=sprakMinima[id]||[1,1];
+        const slug=path.basename(artikkel,".html");
+        const label=name+": "+id;
+        const response=await page.goto(base+"/"+artikkel,{waitUntil:"load"});
         assert.ok(response.ok(),label+": artikkelen må kunne åpnes");
         assert.equal(await page.locator("h1").count(),1,label);
         assert.equal(await page.locator("h1").textContent(),tittel,label);
         assert.match(await page.locator('meta[name="robots"]').getAttribute("content"),/noindex/,label);
         assert.match(await page.locator(".av-kategori").textContent(),/REDAKSJONELT UTKAST/,label);
         const images=page.locator("article img");
-        assert.equal(await images.count(),antallBilder,label+": bildeantall");
+        assert.ok(await images.count()>=antallBilder,label+": bildeantall");
+        const hero=page.locator("article .av-hovedbilde img");
+        assert.equal(await hero.count(),1,label+": ett hovedbilde");
+        assert.equal(await hero.evaluate(el=>new URL(el.src).pathname),"/"+bilde,label+": hovedbilde må stemme med registeret");
         for(const img of await images.all()){
           await img.scrollIntoViewIfNeeded();
           const info=await img.evaluate(async el=>{
@@ -660,16 +670,16 @@ async function run(){
           assert.equal(info.h,info.declaredH,label+": bildehøyde");
           assert.ok(info.renderedW>0&&info.left>=-2&&info.right<=info.viewport+2,label+": bilde utenfor skjermen");
         }
-        assert.equal(await page.locator(".av-kilder-samlet a[href^='https://']").count(),antallKilder,label+": kildeantall");
+        assert.ok(await page.locator(".av-kilder-samlet a[href^='https://']").count()>=antallKilder,label+": kildeantall");
         const width=await page.evaluate(()=>({doc:document.documentElement.scrollWidth,view:innerWidth}));
         assert.ok(width.doc<=width.view+2,label+": horisontal scroll "+JSON.stringify(width));
         await page.evaluate(()=>scrollTo(0,0));
-        await page.screenshot({path:path.join(root,"qa-screenshots","sprak-"+slug+"-"+name+".png")});
+        await page.screenshot({path:path.join(root,"qa-screenshots","sprak-"+id+"-"+name+".png")});
         await page.getByRole("link",{name:"Til språkseksjonen",exact:true}).click();
         assert.equal(new URL(page.url()).pathname,"/sprak.html",label+": retur til språk");
         assert.equal(await page.locator("h1").textContent(),"Språk",label);
       }
-      console.log("OK: fem språkutkast med seks bilder, kilder og navigasjon på "+name);
+      console.log("OK: "+sprakUtkast.length+" språkutkast med bilder, kilder og navigasjon på "+name);
 
       await context.close();
       console.log("OK: Ronaldo-sportanalyse på "+name+" med originalbilder, pressdiagram, tidslinje og poll");
