@@ -138,6 +138,26 @@ for(const article of catalog.artikler||[]){
   }
   inspected++;
 }
+// Kontroller også de fem forhåndsvisningene før de har godkjente hovedbilder.
+const batchDir="utkast/2026-12-03";
+if(fs.existsSync(path.join(root,batchDir,"index.html"))){
+  const overview=read(batchDir+"/index.html");
+  expect(/<meta[^>]*name="robots"[^>]*noindex/.test(overview),"Dybdesakenes oversikt må være noindex");
+  for(const slug of ["klima-regjeringsmakt","nobelkomiteen-uavhengighet","ki-kryptografi","kina-russland-nord-korea","israel-regjeringsdannelse"]){
+    const filename=batchDir+"/"+slug+".html";
+    const html=read(filename);
+    expect(overview.includes('href="'+slug+'.html"'),"Forhåndsvisning mangler i oversikt: "+slug);
+    expect((html.match(/<h1\b/g)||[]).length===1 && html.includes("</html>"),"Ufullstendig forhåndsvisning: "+slug);
+    expect(/<meta[^>]*name="robots"[^>]*noindex/.test(html),"Forhåndsvisning må være noindex: "+slug);
+    expect(html.includes("Kilder og dokumentasjon") && (html.match(/<a href="https:\/\//g)||[]).length>=3,"Kilder mangler i forhåndsvisning: "+slug);
+    expect(html.includes('href="index.html"'),"Returlenke mangler: "+slug);
+    for(const match of html.matchAll(/<img\b[^>]*\bsrc="([^"]+)"/g)){
+      const imageFile=path.resolve(root,batchDir,match[1]);
+      expect(imageFile.startsWith(root+path.sep)&&fs.existsSync(imageFile),"Illustrasjon mangler: "+slug+" "+match[1]);
+    }
+  }
+  console.log("Kontrollert fem separate redaksjonelle forhåndsvisninger.");
+}
 for(const name of ["Nyhetshjul.json","Nyhetshjul2.json","Kulturhjul.json","Sportshjul.json","kommentarer.json"]){
   const src=read(name);
   let feed=[];
