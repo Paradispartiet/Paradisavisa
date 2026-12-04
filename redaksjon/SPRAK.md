@@ -22,8 +22,8 @@ Tekstforarbeid er foreløpig lagret under `redaksjon/sprak/`, ikke i offentlig a
 
 | ID | Tema | Status |
 | --- | --- | --- |
-| kl-00079 | Vi er alle i samme båt | [Artikkelutkast](../utkast/2026-12-04/samme-bat-ulik-risiko.html), illustrasjon godkjent, endelig artikkelgodkjenning gjenstår |
-| — | Effektivisering – for hvem? | [Artikkelutkast med illustrasjon](../utkast/2026-12-04/effektivisering-for-hvem.html); redaksjonell godkjenning og publisering gjenstår |
+| kl-00079 | Vi er alle i samme båt | [Artikkelutkast](../utkast/2026-12-04/samme-bat-ulik-risiko.html), illustrasjon godkjent, endelig artikkelgodkjenning gjenstår; WebP i full oppløsning, PNG-originaler bevart |
+| — | Effektivisering – for hvem? | [Artikkelutkast med illustrasjon](../utkast/2026-12-04/effektivisering-for-hvem.html); redaksjonell godkjenning og publisering gjenstår; WebP i full oppløsning, PNG-originaler bevart |
 | — | Når «nødvendig» avslutter diskusjonen | [HTML-utkast](../utkast/2026-12-04/nar-nodvendig-avslutter-diskusjonen.html) fra [tekstutkast](sprak/nar-nodvendig-avslutter-diskusjonen.md); åtte kildelenker; original-PNG [arkivert i Drive](https://drive.google.com/file/d/1AtpBJlrvlSnP-NVTs9x2CirWnDjcwaSD/view), SHA-256 kontrollert; WebP integrert i full oppløsning; artikkelkø registrert; godkjenning gjenstår |
 | kl-00005 | Sannheten ligger ikke nødvendigvis i midten | [HTML-utkast](../utkast/2026-12-04/sannheten-ligger-ikke-i-midten.html) fra [tekstutkast](sprak/sannheten-ligger-ikke-i-midten.md); seks eksterne kilder; original-PNG [arkivert i Drive](https://drive.google.com/file/d/1UB-m23Hvjfa8OC1bCWlQibsoXyj7GnFR/view), SHA-256 kontrollert; WebP integrert i full oppløsning; artikkelkø registrert; godkjenning gjenstår |
 | kl-00078 | «Vi må ta ansvar» – men hvem har ansvaret? | [HTML-utkast](../utkast/2026-12-04/vi-ma-ta-ansvar.html) fra [tekstutkast](sprak/vi-ma-ta-ansvar.md); ni eksterne kilder og én AHA-referanse; [original-PNG i Drive](https://drive.google.com/file/d/1RRopxPbV_BJ_hdkeyZZgTiCDacUm1U1E/view), SHA-256 fb2908cf56000de87e39925cf654bb61107bc36ceb96048a2c98fbdd5158dcda; WebP i full oppløsning; artikkelkø registrert; godkjenning gjenstår |
