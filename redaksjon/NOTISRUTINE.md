@@ -1,7 +1,7 @@
 # Paradisavisa – daglig notisarbeid og Paradisradioen
 
 **Gjelder:** `notiser.json` og den lokale Web Speech-opplesningen i Paradisradioen.
-**Siste redaksjonelle oppdatering:** 11. november 2026.
+**Siste redaksjonelle oppdatering:** 4. desember 2026.
 **Publiseringsprinsipp:** Fortløpende, etter kontroll av **hver enkelt notis**. Ingen bundling eller faste publiseringsklokkeslett. Se `REDAKSJONSPLAN.md`.
 
 ## Formål
@@ -32,7 +32,7 @@ Ikke behandl en pressemelding som uavhengig bekreftelse. Ved alvorlige, usikre e
 påstander: oppgi tydelig hvem som hevder hva, og kontroller helst mot flere uavhengige kilder.
 Skriv ikke som om et forslag er et vedtak, en avtale er gjennomført, eller en siktelse er en dom.
 
-## Holdbarhetsregel – vedtatt 11. november 2026
+## Holdbarhetsregel – revidert 4. desember 2026
 
 **Standard: tre kalenderdager totalt**, altså publiseringsdagen og de to påfølgende
 dagene. En notis datert 11. november kan derfor normalt leses til og med
@@ -45,9 +45,12 @@ Redaksjonen kan fastsette `expires` som eksplisitt unntak når hendelsen krever 
 - **3 dager (standard):** Vanlige nyheter innen samfunn, politikk, økonomi og sport.
 - **5–7 dager:** Dokumenterte forskningsresultater, større beslutninger og nyheter med
   varig informasjonsverdi – bare når redaktøren har vurdert sakens aktualitet.
+- **10–14 dager:** Ekstraordinært viktige og særlig gode notiser med dokumentert,
+  vedvarende nyhetsverdi. Krever individuell redaksjonell vurdering og ny kildekontroll
+  ved vesentlig utvikling. Ikke forleng automatisk.
 
 `expires` er en **inkluderende sluttdato** (`YYYY-MM-DD`) og overstyrer
-standardperioden. Selv med `expires` kan notisen vises i høyst **sju kalenderdager**
+standardperioden. Selv med `expires` kan notisen vises i høyst **14 kalenderdager**
 fra opprinnelig dato. Ikke flytt `date` for å forlenge levetiden, og ikke bruk maksimal
 utløpstid på alle nyheter. Kontrollér om de faktiske forholdene har endret seg.
 
@@ -66,7 +69,7 @@ Før en notis blir en ny oppføring i `notiser.json`:
    teksten etter kildesjekk. Endre ikke en gammel sak til en annen sak med samme ID.
 6. Utelat `expires` ved normal levetid på tre kalenderdager. Angi
    `expires` når en konkret nyhet trenger **kortere eller lengre holdbarhet**
-   (maks sju dager), f.eks. før en kamp, ved pågående hendelser eller for
+   (maks 14 dager), f.eks. før en kamp, ved pågående hendelser eller for
    forskning og større vedtak. Utløpsdatoen er inklusive den angitte dagen.
 7. Ikke lag `speechText` med andre fakta enn det redaksjonelt godkjente innholdet.
    Dersom uttale krever tilpasning, kontroller at ordlyden bevarer meningen.
