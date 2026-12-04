@@ -1,7 +1,7 @@
 {
   "arbeidsflyt": "fortlopende",
   "beskrivelse": "Hver artikkel behandles og publiseres enkeltvis når den er faktakontrollert og godkjent. Datoen registrert angir arbeidsmappen, ikke publiseringsdato eller utgave.",
-  "oppdatert": "2026-12-03",
+  "oppdatert": "2026-12-04",
   "artikler": [
     {
       "id": "israel-regjeringsdannelse-20261203",
@@ -518,6 +518,18 @@
       "artikkel": "utkast/2026-11-02/fiskeri-okokrim.html",
       "bilde": "utkast/2026-11-02/bilder/fiskeri-papirspor-2026.jpg",
       "registrert": "2026-11-02",
+      "status": "utkast",
+      "faktasjekk": "kreves",
+      "godkjent": false,
+      "publisert": false
+    },
+    {
+      "id": "samme-bat-ulik-risiko-20261204",
+      "tittel": "Samme båt, ulik risiko",
+      "kategori": "Kultur · Språk · Klisjeanalyse",
+      "artikkel": "utkast/2026-12-04/samme-bat-ulik-risiko.html",
+      "bilde": "utkast/2026-12-04/bilder/samme-bat-ulik-risiko.png",
+      "registrert": "2026-12-04",
       "status": "utkast",
       "faktasjekk": "kreves",
       "godkjent": false,
