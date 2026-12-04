@@ -20,3 +20,10 @@ Status: bearbeidet utkast, ikke publiseringsgodkjent. Nominasjonene 2. desember 
 ## Presisering ved ny gjennomgang 4. desember
 
 Komiteens pressemelding 31. mars offentliggjør de nye etikkreglene. VG 2. desember opplyser uttrykkelig at avisen ikke har sett originalbrevet; Ap bekrefter mottak av punkter om uavhengighet. Kilde: https://www.vg.no/nyheter/i/nLA4Vo/nobelkomiteen-advarer-mot-politisert-oppnevningsprosess. Stortingets tidligere valg gjelder til 31. desember 2026; nye nominasjoner er ikke i seg selv et formelt medlemsvalg. Ingen endring av godkjenningsstatus.
+
+## Redaksjonell sluttkontroll 4. desember
+
+NTB/Dagsavisen 2. desember bekrefter begge nominasjonene og gjengir Aps begrunnelse for Stålsetts kandidatur. Aps takksigelse til Frydnes er ikke en full begrunnelse for manglende gjenoppnevning. Nytt formelt medlemsvalg ikke funnet i kontrollen. Nobelkomiteens etikkpressemelding 31. mars er lest på nytt. Første godkjente stripe er valgt som hovedbilde; tre nye striper og eksisterende oversikt beholdes. Ingen godkjenningsflagg endret.
+
+- https://www.dagsavisen.no/nyheter/ap-vraker-frydnes-foreslar-sturla-staalsett-til-nobelkomiteen/10663537
+- https://www.nobelpeaceprize.org/press/press-releases/the-norwegian-nobel-committee-s-ethical-framework
