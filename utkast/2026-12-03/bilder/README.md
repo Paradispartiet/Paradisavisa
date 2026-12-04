@@ -17,3 +17,13 @@ Dette er en mottaksmappe for de allerede produserte WebP-filene. Ingen av filene
 4. Kjør artikkelkontroll og visuell kontroll. Oppdater nyhetsstatus og gjennomfør separat manuell faktakontroll før publisering.
 
 Status: De tre WebP-stripene er overført, integrert og lest tilbake fra GitHub med identiske bildedata som i den lokale forhåndsvisningen. Git-blob-ID-er: `25fcbf63d259dc5aa5019b86aee89c4c33fa3c8a`, `2db959cf27bc68dfedb010b504227b59b7432e42`, `b4faa25ff76c838285ebccf97cdf1754f308c4f4`. Samleoversikten er ennå ikke overført. Stripe 01 brukes foreløpig som købilde, ikke som godkjent offentlig hovedbilde. Regjeringssaken er registrert som upublisert utkast.
+
+## Nobelkomiteen – 4. desember 2026
+
+Godkjent 3 × 3-kollasj delt i tre horisontale striper uten oppskalering, WebP. Eksisterende oversiktsstripe beholdes. De tre nye bildene er integrert ved historikk, gjenvalg og reformdiskusjon. Artikkelen er fortsatt et utkast.
+
+| Fil | Dimensjon | Git-blob |
+|---|---|---|
+| nobelkomiteen-uavhengighet-stripe-01.webp | 1535 × 335 | 956e4d7a742e6abe0e045706ea1dcfdc28848fa8 |
+| nobelkomiteen-uavhengighet-stripe-02.webp | 1535 × 330 | 3458059baffe395fafb3b07f3b9a50b1f129e79c |
+| nobelkomiteen-uavhengighet-stripe-03.webp | 1535 × 359 | 9a6ba73876072bdf3578dec593373c2b59cb1add |
