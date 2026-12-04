@@ -150,7 +150,18 @@ if(fs.existsSync(path.join(root,batchDir,"index.html"))){
     expect((html.match(/<h1\b/g)||[]).length===1 && html.includes("</html>"),"Ufullstendig forhåndsvisning: "+slug);
     expect(/<meta[^>]*name="robots"[^>]*noindex/.test(html),"Forhåndsvisning må være noindex: "+slug);
     expect(html.includes("Kilder og dokumentasjon") && (html.match(/<a href="https:\/\//g)||[]).length>=3,"Kilder mangler i forhåndsvisning: "+slug);
-    expect(html.includes('href="index.html"'),"Returlenke mangler: "+slug);
+    const entry=(catalog.artikler||[]).find(a=>a.artikkel===filename);
+    if(entry?.publisert===true && entry.status==="publisert"){
+      const publicPath=entry.publisert_url;
+      expect(typeof publicPath==="string" &&
+        /^artikler\/[a-z0-9-]+\.html$/.test(publicPath) &&
+        html.includes('href="../../'+publicPath+'"') &&
+        fs.existsSync(path.join(root,publicPath)),
+        "Lenke til publisert artikkel mangler: "+slug);
+      expect(!html.includes('href="index.html"'),"Publisert sak har intern returlenke: "+slug);
+    }else{
+      expect(html.includes('href="index.html"'),"Returlenke mangler: "+slug);
+    }
     for(const match of html.matchAll(/<img\b[^>]*\bsrc="([^"]+)"/g)){
       const imageFile=path.resolve(root,batchDir,match[1]);
       expect(imageFile.startsWith(root+path.sep)&&fs.existsSync(imageFile),"Illustrasjon mangler: "+slug+" "+match[1]);
