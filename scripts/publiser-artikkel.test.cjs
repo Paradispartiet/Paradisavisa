@@ -283,9 +283,19 @@ test("Språkartikkel: publiser nyere artikkelmal med riktig kulturstrøm, meny o
   assert.ok(html.includes("https://example.org/rapport"));
   assert.ok(html.includes("faktatest-illustrasjon-1.webp"));
   assert.equal(f.json("Kulturhjul.json")[0].url,filename);
+  assert.equal(f.json("Kulturhjul.json")[0].seksjon,"sprak");
   assert.deepEqual(f.json(feedFile),[]);
   assert.match(f.read(sourceFile),/noindex, nofollow/);
   assert.ok(f.read(sourceFile).includes('href="../../'+filename+'"'));
   assert.doesNotMatch(f.read(sourceFile),/Til artikkelkøen/);
+ }finally{f.cleanup();}
+});
+
+test("Kultur uten språkmerking får ikke språkseksjon",()=>{
+ const f=fixture({kategori:"Kultur · Film"});
+ try{
+  const result=f.run(true);
+  assert.equal(result.status,0,result.stderr);
+  assert.equal(f.json("Kulturhjul.json")[0].seksjon,undefined);
  }finally{f.cleanup();}
 });

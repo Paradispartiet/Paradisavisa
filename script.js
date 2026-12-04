@@ -13,6 +13,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if (document.getElementById("nyhetshjul2-grid")) loadNyhetshjul2();
   if (document.getElementById("sportshjul-grid")) loadSportshjul();
   if (document.getElementById("kulturhjul-grid")) loadKulturhjul();
+  if (document.getElementById("sprakartikler-grid")) loadSprakartikler();
   if (document.getElementById("kommentarhjul-grid")) loadKommentarer();
   if (document.querySelector(".debatt-innlegg")) loadDebatt();
   if (document.querySelector("[data-artikkelkategori]")) loadCategoryArchive();
@@ -1461,7 +1462,7 @@ function renderFourFrontPageCards(grid, cards) {
   update();
 }
 
-function loadArticleFeed(filename, gridId, geografi = null) {
+function loadArticleFeed(filename, gridId, geografi = null, section = null) {
   const grid = document.getElementById(gridId);
   if (!grid) return;
   return fetch(filename, {cache:"no-store"})
@@ -1474,6 +1475,7 @@ function loadArticleFeed(filename, gridId, geografi = null) {
       const items=raw
         .filter(item=>item && item.url && item.title)
         .filter(item => !geografi || item.geografi === geografi)
+        .filter(item => !section || (item.seksjon === section && /^artikler\/[a-z0-9-]+\.html$/.test(item.url)))
         .sort((a,b)=>String(b.date||"").localeCompare(String(a.date||"")));
       const cards = items.map(buildArticleCard).filter(Boolean);
       if (document.body.classList.contains("avis-forside")) {
@@ -1507,6 +1509,7 @@ function loadNyhetshjul() {
 function loadNyhetshjul2() { return loadArticleFeed("Nyhetshjul2.json","nyhetshjul2-grid"); }
 function loadSportshjul() { return loadArticleFeed("Sportshjul.json","sportshjul-grid"); }
 function loadKulturhjul() { return loadArticleFeed("Kulturhjul.json","kulturhjul-grid"); }
+function loadSprakartikler() { return loadArticleFeed("Kulturhjul.json","sprakartikler-grid",null,"sprak"); }
 function loadKommentarer() { return loadArticleFeed("kommentarer.json","kommentarhjul-grid"); }
 
 /* ---------- Debatt ---------- */

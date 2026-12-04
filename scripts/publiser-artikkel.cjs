@@ -143,6 +143,7 @@ if(/noindex\s*,\s*nofollow/.test(html)||html.includes("REDAKSJONELT UTKAST")||
 const record={title:a.tittel,excerpt:excerpt.replaceAll("&quot;",'"').replaceAll("&amp;","&"),
  image:publicImage,url:publicHtml,date};
 if(["Nyhetshjul.json","Nyhetshjul2.json"].includes(feed))record.geografi=a.geografi;
+if(feed==="Kulturhjul.json" && /^kultur\s*·\s*språk(?:\s*·|$)/.test(category))record.seksjon="sprak";
 if(flag!=="--publiser"){
  console.log("FORHÅNDSVISNING – ingen filer er endret");
  console.log(JSON.stringify({artikkel:id,html:publicHtml,bilde:publicImage,illustrasjoner:[...images.values()].map(x=>x.destination),nyhetsstrom:feed,metadata:record},null,2));

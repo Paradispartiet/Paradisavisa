@@ -680,6 +680,22 @@ async function run(){
         assert.equal(await page.locator("h1").textContent(),"Språk",label);
       }
       console.log("OK: "+sprakUtkast.length+" språkutkast med bilder, kilder og navigasjon på "+name);
+      // Test språkfilteret med fiktive kort, aldri med offentliggjøring av reelle utkast.
+      const kulturUrl=base+"/Kulturhjul.json";
+      await context.route(kulturUrl,route=>route.fulfill({json:[
+        {title:"QA publisert språk",url:"artikler/qa-sprak.html",seksjon:"sprak",date:"2026-01-01"},
+        {title:"QA annen kultur",url:"artikler/qa-kultur.html",date:"2026-01-01"},
+        {title:"QA internt utkast",url:"utkast/2026-12-04/qa.html",seksjon:"sprak",date:"2026-01-01"}
+      ]}));
+      try{
+        await page.goto(base+"/sprak.html",{waitUntil:"load"});
+        const cards=page.locator("#sprakartikler-grid .hjul-card");
+        await cards.first().waitFor();
+        assert.equal(await cards.count(),1,name+": språkfilter");
+        assert.equal(await cards.locator("h3").textContent(),"QA publisert språk",name+": feil språkinnhold");
+        assert.equal(await cards.evaluate(el=>new URL(el.href).pathname),"/artikler/qa-sprak.html");
+      }finally{await context.unroute(kulturUrl);}
+
 
       await context.close();
       console.log("OK: Ronaldo-sportanalyse på "+name+" med originalbilder, pressdiagram, tidslinje og poll");
