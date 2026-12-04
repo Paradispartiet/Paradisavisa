@@ -25,3 +25,4 @@ Tekstforarbeid er foreløpig lagret under `redaksjon/sprak/`, ikke i offentlig a
 | kl-00079 | Vi er alle i samme båt | [Artikkelutkast](../utkast/2026-12-04/samme-bat-ulik-risiko.html), illustrasjon godkjent, endelig artikkelgodkjenning gjenstår |
 | — | Effektivisering – for hvem? | [Artikkelutkast med illustrasjon](../utkast/2026-12-04/effektivisering-for-hvem.html); redaksjonell godkjenning og publisering gjenstår |
 | — | Når «nødvendig» avslutter diskusjonen | [HTML-utkast](../utkast/2026-12-04/nar-nodvendig-avslutter-diskusjonen.html) fra [tekstutkast](sprak/nar-nodvendig-avslutter-diskusjonen.md); åtte kildelenker; bildeforslag vist, original-PNG må overføres og verifiseres før artikkelkø og publisering |
+| kl-00005 | Sannheten ligger ikke nødvendigvis i midten | [Kildebelagt tekstutkast](sprak/sannheten-ligger-ikke-i-midten.md); seks eksterne kilder; tekstgodkjenning før illustrasjon |
