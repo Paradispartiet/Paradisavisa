@@ -1561,6 +1561,74 @@ function toggleBox(id) {
 }
 
 /* ---------- Notisside: enkeltvisning, kilde og arkiv ---------- */
+
+/* Notisbilder: lokale, redaksjonelt registrerte bilder først.
+   En tydelig merket, symbolsk kategoriillustrasjon dekker også eldre arkivposter. */
+function notisIllustrasjonKategori(notis) {
+  const k = String(notis?.category || "").toLowerCase();
+  if (/natur|miljø|klima|vær|verdensarv/.test(k)) return "natur";
+  if (/helse|medisin|ernæring|vitenskap|forskning/.test(k)) return "vitenskap";
+  if (/teknologi|digital|energi|romfart/.test(k)) return "teknologi";
+  if (/økonomi|næringsliv|industri|forbruker|innkjøp/.test(k)) return "okonomi";
+  if (/litteratur|utdanning|historie/.test(k)) return "kunnskap";
+  if (/kunst|kultur|musikk|film|underholdning|medier/.test(k)) return "kultur";
+  if (/sport|idrett/.test(k)) return "sport";
+  if (/samferdsel|reise|transport/.test(k)) return "transport";
+  if (/rett|kriminalitet|beredskap/.test(k)) return "rett";
+  if (/politikk|verden|utenriks|europa|usa|asia|afrika|brasil/.test(k)) return "verden";
+  return "samfunn";
+}
+
+function notisBildeData(notis) {
+  const bilde = notis?.image;
+  if (bilde && typeof bilde.src === "string" &&
+      /^bilder\/notiser\/[a-zA-Z0-9_-]+\.(?:avif|webp|png|jpe?g|svg)$/.test(bilde.src) &&
+      ["foto", "illustrasjon"].includes(bilde.type) &&
+      typeof bilde.alt === "string" && bilde.alt.trim() &&
+      typeof bilde.caption === "string" && bilde.caption.trim() &&
+      typeof bilde.credit === "string" && bilde.credit.trim()) {
+    return {src:bilde.src, alt:bilde.alt, caption:bilde.caption, credit:bilde.credit, type:bilde.type};
+  }
+  const tema = notisIllustrasjonKategori(notis);
+  const motiv = {
+    natur: ["#183b35","#a5c8a0",'<circle cx="606" cy="112" r="48"/><path d="M0 340L230 130 385 315 550 180 800 365V450H0Z" fill="#335d51"/><path d="M0 390Q200 270 400 390T800 370V450H0Z"/><path d="M400 370V150M400 240Q315 150 270 190Q290 265 400 270M400 205Q470 125 530 165Q510 240 400 245" stroke="#e9d8a4" stroke-width="12" fill="none"/>'],
+    vitenskap: ["#192e46","#8dc6d3",'<ellipse cx="400" cy="225" rx="220" ry="80" fill="none" stroke-width="9"/><ellipse cx="400" cy="225" rx="220" ry="80" transform="rotate(60 400 225)" fill="none" stroke-width="9"/><ellipse cx="400" cy="225" rx="220" ry="80" transform="rotate(-60 400 225)" fill="none" stroke-width="9"/><circle cx="400" cy="225" r="34" fill="#f5dda1"/><circle cx="620" cy="225" r="17"/>'],
+    teknologi: ["#182b42","#86b4d0",'<rect x="282" y="115" width="236" height="220" rx="22" fill="none" stroke-width="12"/><rect x="335" y="166" width="130" height="118" rx="9"/><path d="M282 165H160L100 105M282 225H120M282 285H160L100 345M518 165H640L700 105M518 225H680M518 285H640L700 345" fill="none" stroke-width="10"/><circle cx="100" cy="105" r="15"/><circle cx="700" cy="345" r="15"/>'],
+    okonomi: ["#3d3022","#d8bb76",'<path d="M150 350H670" stroke-width="7"/><rect x="190" y="245" width="80" height="105"/><rect x="315" y="192" width="80" height="158"/><rect x="440" y="230" width="80" height="120"/><rect x="565" y="125" width="80" height="225"/><path d="M165 205L290 147 405 180 605 73" fill="none" stroke="#f7e4b5" stroke-width="9"/>'],
+    kunnskap: ["#3b2838","#d9b8a0",'<path d="M400 143Q260 70 110 130V330Q270 280 400 350Q530 280 690 330V130Q540 70 400 143Z" fill="none" stroke-width="12"/><path d="M400 143V350M155 175Q255 145 350 190M155 220Q255 190 350 235M450 190Q545 145 645 175M450 235Q545 190 645 220" fill="none" stroke-width="8"/>'],
+    kultur: ["#3b273a","#dfb67a",'<rect x="178" y="70" width="320" height="310" rx="8" fill="none" stroke-width="12"/><circle cx="275" cy="162" r="44"/><path d="M200 330L340 190 475 330Z" fill="#bf7986"/><path d="M560 105V310Q560 348 520 348Q475 348 475 318Q475 280 550 280V105L690 74V265Q690 307 648 307Q605 307 605 274Q605 236 680 236V105Z"/>'],
+    sport: ["#28413b","#cad2a1",'<circle cx="400" cy="225" r="145" fill="none" stroke-width="12"/><path d="M400 160L460 205 438 275H362L340 205Z"/><path d="M400 160V80M460 205L535 174M438 275L480 340M362 275L320 340M340 205L265 174" stroke-width="9" fill="none"/>'],
+    transport: ["#243647","#b2c6cc",'<path d="M90 370H710M170 400H630" stroke-width="8"/><rect x="160" y="115" width="480" height="205" rx="48" fill="none" stroke-width="14"/><rect x="215" y="150" width="165" height="95" rx="10"/><rect x="420" y="150" width="165" height="95" rx="10"/><circle cx="260" cy="325" r="27"/><circle cx="540" cy="325" r="27"/>'],
+    rett: ["#302c38","#d1bd94",'<path d="M400 100V350M290 350H510M180 155H620M200 155L115 280H285ZM600 155L515 280H685Z" stroke-width="10" fill="none"/><circle cx="400" cy="105" r="28"/>'],
+    verden: ["#1e3943","#a9c2b4",'<circle cx="400" cy="225" r="153" fill="none" stroke-width="10"/><ellipse cx="400" cy="225" rx="70" ry="153" fill="none" stroke-width="8"/><path d="M247 225H553M278 135Q400 185 522 135M278 315Q400 265 522 315" fill="none" stroke-width="8"/>'],
+    samfunn: ["#3d3329","#d9c6a0",'<circle cx="400" cy="145" r="56"/><circle cx="245" cy="195" r="45"/><circle cx="555" cy="195" r="45"/><path d="M300 350V290Q300 215 400 215Q500 215 500 290V350ZM125 350V300Q125 247 245 247Q275 247 290 265V350ZM510 350V265Q525 247 555 247Q675 247 675 300V350Z"/>']
+  }[tema];
+  const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450"><rect width="800" height="450" fill="'+motiv[0]+'"/><g fill="'+motiv[1]+'" stroke="'+motiv[1]+'" stroke-linecap="round" stroke-linejoin="round">'+motiv[2]+'</g></svg>';
+  const kategori = String(notis?.category || "Nyheter");
+  return {src:"data:image/svg+xml,"+encodeURIComponent(svg),alt:"Symbolsk illustrasjon for "+kategori,caption:"Kategoriillustrasjon – "+kategori,credit:"Paradisavisa",type:"illustrasjon"};
+}
+
+function lagNotisBilde(notis, detalj = false) {
+  const figur = document.createElement("figure");
+  figur.className = "notis-bilde";
+  const img = document.createElement("img");
+  const caption = document.createElement("figcaption");
+  img.width = 800;
+  img.height = 450;
+  img.loading = detalj ? "eager" : "lazy";
+  img.decoding = "async";
+  const vis = data => {
+    img.alt = data.alt;
+    caption.textContent = (data.type === "foto" ? "Foto" : "Illustrasjon") + " · " + data.caption + " · " + data.credit;
+    img.src = data.src;
+  };
+  const data = notisBildeData(notis);
+  if (!data.src.startsWith("data:")) img.addEventListener("error", () => vis(notisBildeData({...notis,image:null})), {once:true});
+  vis(data);
+  figur.append(img,caption);
+  return figur;
+}
+
 function lagNotisKildelenke(notis) {
   const holder = document.createElement("span");
   holder.className = "notis-kilde";
@@ -1631,7 +1699,7 @@ function tegnNotisDetalj(container, notis) {
   kildeTittel.textContent = "Kilde";
   kilder.append(kildeTittel, lagNotisKildelenke(notis));
 
-  container.append(metadata, overskrift, innhold, kilder);
+  container.append(metadata, overskrift, lagNotisBilde(notis, true), innhold, kilder);
   if (!isNotisAktuell(notis)) {
     const arkivMerknad = document.createElement("p");
     arkivMerknad.className = "notis-detalj-arkiv";
@@ -1684,7 +1752,7 @@ function loadNotisarkiv() {
       egenSide.textContent = "Les notisen";
       lenker.append(egenSide, lagNotisKildelenke(item));
       header.append(category, date);
-      card.append(header, description, lenker);
+      card.append(lagNotisBilde(item), header, description, lenker);
       container.appendChild(card);
     });
   };
