@@ -24,4 +24,4 @@ Tekstforarbeid er foreløpig lagret under `redaksjon/sprak/`, ikke i offentlig a
 | --- | --- | --- |
 | kl-00079 | Vi er alle i samme båt | [Artikkelutkast](../utkast/2026-12-04/samme-bat-ulik-risiko.html), illustrasjon godkjent, endelig artikkelgodkjenning gjenstår |
 | — | Effektivisering – for hvem? | [Artikkelutkast med illustrasjon](../utkast/2026-12-04/effektivisering-for-hvem.html); redaksjonell godkjenning og publisering gjenstår |
-| — | Når «nødvendig» avslutter diskusjonen | [Kildebelagt tekstutkast](sprak/nar-nodvendig-avslutter-diskusjonen.md); åtte kildesider kontrollert, tekstgodkjenning før illustrasjon |
+| — | Når «nødvendig» avslutter diskusjonen | [HTML-utkast](../utkast/2026-12-04/nar-nodvendig-avslutter-diskusjonen.html) fra [tekstutkast](sprak/nar-nodvendig-avslutter-diskusjonen.md); åtte kildelenker; bildeforslag vist, original-PNG må overføres og verifiseres før artikkelkø og publisering |
