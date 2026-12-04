@@ -136,3 +136,7 @@ Daglig notisarbeid må ikke endre denne beslutningen eller åpne MP3-publisering
 **Ferdigkriterium for én notis:** faktisk hendelse, riktig dato, korrekt kilde,
 presis formulering, eventuelt utløp, unikt ID, redaksjonell godkjenning, grønne tester,
 og kontrollert offentlig visning etter merge.
+
+## 6. Illustrasjonsbilder for notiser
+
+Alle notiser skal ha bilde i oversikten og på sin egen notisside, ikke i det rullende notisbåndet. Bruk helst et særskilt motiv for saken, med avklarte rettigheter og korrekt beskrivelse. Lokale bilder legges i `bilder/notiser/` og registreres i `image` med feltene `src`, `type` (foto eller illustrasjon), `alt`, `caption` og `credit`. Merk genererte motiver som illustrasjoner, aldri dokumentarfoto. Ikke fremstille hypotetiske hendelser som faktiske bilder. Eldre saker og saker uten ferdig motiv får en tydelig merket symbolsk kategoriillustrasjon. Denne er en reserve, ikke en erstatning for individuell bildeproduksjon. Behold originalkilde og publiseringsdato.
