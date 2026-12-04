@@ -75,7 +75,7 @@ Et samfunn blir ikke nødvendigvis mer robust av at hver enkelt må tåle stadig
 
 ---
 
-**Kildegrunnlag:** Ni eksterne kildesider lenket i teksten, kontrollert 4. desember 2026. Retningslinjer, regelverk, forskningsfunn og politiske planer er holdt fra hverandre. Artikkelen er en begrepsanalyse, ikke en undersøkelse av hvor utbredt individualiserende språkbruk er.
+**Kildegrunnlag:** Ti eksterne kildesider lenket i teksten, kontrollert 4. desember 2026. Retningslinjer, regelverk, forskningsfunn og politiske planer er holdt fra hverandre. Artikkelen er en begrepsanalyse, ikke en undersøkelse av hvor utbredt individualiserende språkbruk er.
 
 **AHA-referanser:** [Versjonsfestet klisjébibliotek](https://github.com/Paradispartiet/EchoNet/blob/89059781a420b92065f5153276e2d73640f2fcce/knowledge/klisjebibliotek/nb.json), kl-00003 og kl-00080, revisjon 89059781a420b92065f5153276e2d73640f2fcce. Interne arbeidsutkast, kun tematisk inspirasjon.
 
