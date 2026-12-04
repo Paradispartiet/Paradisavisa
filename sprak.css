@@ -7,3 +7,6 @@
 .sprak-side .sprak-grid p { margin: .25rem 0; line-height: 1.5; }
 .sprak-side .sprak-etikett { font-size: .75rem; text-transform: uppercase; letter-spacing: .09em; }
 @media (max-width: 560px) { .sprak-side .sprak-grid { grid-template-columns: minmax(0, 1fr); } }
+
+.avis-forside .sprak-forside { margin-top: 2rem; border-top: 1px solid currentColor; padding-top: 1rem; }
+.avis-forside .sprak-forside h3 { margin: .3rem 0; font-family: Georgia, serif; font-size: clamp(1.5rem, 3vw, 2.3rem); color: inherit; }
