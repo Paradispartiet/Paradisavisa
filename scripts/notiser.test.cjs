@@ -56,7 +56,7 @@ test("Notissiden har to områder også i arkivet og beholder individuelle kildev
   assert.match(html, /id="eldre-notisgrid"/);
   assert.match(html, /id="eldre-utenriks-notisgrid"/);
   assert.match(html, /id="notis-detalj"/);
-  assert.match(html, /script\.js\?v=48/);
+  assert.match(html, /script\.js\?v=49/);
   assert.match(css, /\.notiser-side \.notis-omrader/);
   assert.match(script, /tegn\(grid, innenriks\(ferske\)\)/);
   assert.match(script, /tegn\(utenriksGrid, utenriks\(ferske\)\)/);
@@ -81,7 +81,7 @@ test("Hver nåværende og historiske notis har én stabil intern lenke", () => {
   const browser = {
     Date, URL,
     document: { addEventListener() {}, scripts: [
-      { src:"https://paradispartiet.github.io/Paradisavisa/script.js?v=48" }
+      { src:"https://paradispartiet.github.io/Paradisavisa/script.js?v=49" }
     ] },
     window: { location: { href:"https://paradispartiet.github.io/Paradisavisa/artikler/eksempel.html" } }
   };
@@ -121,7 +121,7 @@ test("Notisbåndet åpner interne notissider, med separat klikkbar og trygg orig
   assert.match(script, /document\.title = tittel \+ " \| Paradisavisa"/);
   assert.match(html, /id="notis-oversikt"/);
   assert.match(html, /id="notis-detalj"[^>]*hidden/);
-  assert.match(html, /src="script\.js\?v=48"/);
+  assert.match(html, /src="script\.js\?v=49"/);
   assert.match(css, /\.notiser-side \.notis-detalj-kilder a/);
 });
 
@@ -235,8 +235,9 @@ test("Tre kalenderdager er standard, mens godkjent expires kan overstyre", () =>
   assert.equal(fersk({ ...note, expires:"2026-11-10" }, new Date(2026, 10, 11)), false);
   assert.equal(fersk({ ...note, expires:"2026-11-13" }, new Date(2026, 10, 13)), true);
   assert.equal(fersk({ ...note, expires:"2026-11-15" }, new Date(2026, 10, 15)), true);
-  assert.equal(fersk({ ...note, expires:"2026-11-16" }, new Date(2026, 10, 16)), false,
-    "Sju kalenderdager er en hard grense selv med senere expires");
+  assert.equal(fersk({ ...note, expires:"2026-11-30" }, new Date(2026, 10, 22)), true);
+  assert.equal(fersk({ ...note, expires:"2026-11-30" }, new Date(2026, 10, 23)), false,
+    "14 kalenderdager er en hard grense selv med senere expires");
   assert.equal(fersk({ ...note, expires:"2026-11-31" }, new Date(2026, 10, 9)), false);
 });
 
@@ -349,7 +350,7 @@ test("Seks nyheter har originalkilde, riktig dato og redaksjonelt avgrenset hold
   assert.equal(items.find(x => x.id === keys[2]).expires, "2026-11-14");
   assert.equal(items.find(x => x.id === keys[3]).expires, "2026-11-16");
   assert.equal(fersk(items.find(x => x.id === keys[3]), new Date(2026, 10, 17)), false,
-    "Selv framtidige møter må ikke beholde foreldet notis utover sju dager");
+    "Selv framtidige møter må ikke beholde foreldet notis utover eksplisitt utløpsdato");
 });
 
 test("Posten-streiken har riktig klokkeslett, kildelenke og dato", () => {
@@ -855,4 +856,19 @@ test("Radiosiden er ryddig, men beholder begge uavhengige fartvalg", () => {
   assert.match(script, /const fartvalg = \[2, 4, 5\]/);
   assert.match(script, /ytring\.rate = valgtTaletempo/);
   assert.match(css, /radio-gjenoppta\[hidden\]/);
+});
+
+test("Notisbilder dekker også arkivet og skiller lokale bilder fra kategoriillustrasjon", () => {
+  const bilde = vm.runInContext("notisBildeData", sandbox);
+  const fallback = bilde({category:"Natur"});
+  assert.equal(fallback.type,"illustrasjon");
+  assert.match(fallback.src,/^data:image\/svg\+xml,/);
+  assert.match(fallback.caption,/Kategoriillustrasjon/);
+  assert.notEqual(fallback.src,bilde({category:"Sport"}).src);
+  const image = {src:"bilder/notiser/test.webp",type:"foto",alt:"Motiv",caption:"Beskrivelse",credit:"Fotograf"};
+  assert.equal(bilde({image}).src,image.src);
+  assert.equal(bilde({image:{...image,src:"https://example.org/test.webp"}}).type,"illustrasjon");
+  assert.equal(bilde({image:{...image,credit:""}}).type,"illustrasjon");
+  assert.match(script,/container\.append\(metadata, overskrift, lagNotisBilde\(notis, true\), innhold, kilder\)/);
+  assert.match(script,/card\.append\(lagNotisBilde\(item\), header, description, lenker\)/);
 });
