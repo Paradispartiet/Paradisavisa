@@ -76,6 +76,59 @@ Den språklige fallgruven er å utelate forutsetningene når et modellresultat g
 
 En annen relevant avveining er hvordan produktivitetsgevinster skal brukes: til høyere produksjon og inntekt, bedre tjenester, mer fritid eller en kombinasjon. Det er ikke bare et teknisk regnestykke, men også et spørsmål om politiske prioriteringer.
 
+## Da produktivitetsveksten også ga oss fritid
+
+Å øke produksjonen er ikke den eneste måten å bruke teknologisk framgang på. Den kan også gi mulighet til å redusere arbeidstiden. Historien viser at arbeidstid ikke er en naturkonstant.
+
+Ifølge [Store norske leksikons historikk om arbeidstid](https://snl.no/arbeidstid) og [SSBs gjennomgang av arbeidstidsreformen i 1987](https://www.ssb.no/arbeid-og-lonn/artikler-og-publikasjoner/arbeid--31081) har norske arbeidstidsreformer gradvis gitt kortere normalarbeidsuker:
+
+| År | Normalarbeidstid per uke |
+| --- | --- |
+| 1915 | 54 timer |
+| 1919 | 48 timer |
+| 1959 | 45 timer |
+| 1968 | 42,5 timer |
+| 1977 | 40 timer (arbeidsmiljølovens hovedgrense) |
+| 1987 | 37,5 timer (avtalt normalarbeidstid etter tariffreformen) |
+
+De historiske reformene omfattet ikke alle yrkesgrupper samtidig. Tallene beskriver normalarbeidstid, ikke faktisk arbeidstid for alle sysselsatte. [Arbeidstilsynets veiledning](https://www.arbeidstilsynet.no/arbeidstid-og-organisering/arbeidstid/) skiller fortsatt mellom lovens ordinære ukesgrense på 40 timer og kortere avtalt arbeidstid, ofte 37,5 timer.
+
+Fra 48 til 37,5 timer utgjør reduksjonen 10,5 timer i uken, eller om lag 22 prosent. Dette er ikke i seg selv bevis for at en ny arbeidstidsreform vil være økonomisk uproblematisk. Historikken viser at fordelingen mellom arbeid og fritid har vært gjenstand for politiske beslutninger og forhandlinger.
+
+## SSBs alternativ: mindre materialistisk vekst
+
+I 2014 publiserte SSB rapporten [Må vi jobbe mer? Konsekvenser av mindre materialistisk vekst](https://www.ssb.no/nasjonalregnskap-og-konjunkturer/artikler-og-publikasjoner/ma-vi-jobbe-mer-konsekvenser-av-mindre-materialistisk-vekst), av Erling Holmøy og Birger Strøm. Forskerne sammenlignet to modellforløp fram mot 2060, hvorav det ene innebar en gradvis reduksjon fra 7,5 til 6 timers arbeidsdag.
+
+I forløpet med redusert arbeidstid ville privat forbruk per innbygger i 2060 være 32 prosent lavere enn i forløpet uten reduksjonen. Likevel ville det være nesten dobbelt så høyt som på rapportens daværende utgangspunkt. Forutsetningene inkluderte en årlig produktivitetsvekst på 2 prosent i privat sektor og 0,5 prosent i offentlig sektor.
+
+Rapporten fant samtidig at en videreføring av velferdsordningene ville kreve betydelig høyere skatter i forløpet med kortere arbeidstid. Den fant altså ikke en kostnadsfri løsning. Den illustrerte en mulig avveining mellom privat forbruk, fritid og finansiering av velferdsstaten.
+
+Dette er et historisk modellscenario, ikke en oppdatert prognose. SSBs antakelser om vekst kan ikke uten videre overføres til dagens økonomi.
+
+## Perspektivmeldingen 2024: det er ikke bare et spørsmål om penger
+
+[Perspektivmeldingen 2024, kapittel 5](https://www.regjeringen.no/no/dokumenter/meld.-st.-31-20232024/id3049290/?ch=5) legger til grunn svakere produktivitetsvekst enn SSBs scenario fra 2014: 1 prosent årlig i markedsrettede fastlandsnæringer og 0,6 prosent i offentlig sektor. Modellene er fra forskjellige år og har ulik avgrensning.
+
+Meldingen illustrerer dessuten en konkret utfordring med arbeidskraft i helse og omsorg. I referanseforløpet øker sysselsettingen i sektoren med drøyt 180 000 personer fram mot 2060, mens samlet sysselsetting øker med rundt 75 000. Det innebærer behov for omstilling mellom næringer hvis forutsetningene slår til.
+
+I et alternativt forløp med høyere offentlig produktivitetsvekst begrenses økningen i helse- og omsorgssysselsetting til rundt 135 000. Dette forløpet fordeler gevinstene mellom tjenestestandard og redusert arbeidskraftbruk. Tallene er modellillustrasjoner, ikke sikre prognoser eller faktiske ledige stillinger.
+
+Det er derfor utilstrekkelig å forestille seg at penger alene løser problemet. En kommune kan ha penger til en sykepleierstilling uten å finne en kvalifisert person til den. Og teknologien kan avlaste en del oppgaver uten å erstatte behovet for menneskelig omsorg.
+
+## Hvem får tiden som teknologien frigjør?
+
+Tenk deg en arbeidsplass som på 37,5 timer produserer 100 enheter av samme kvalitet. Med 25 prosent høyere produksjon per time vil den, alt annet likt, kunne produsere 125 enheter på samme tid eller 100 enheter på 30 timer.
+
+| Forenklet scenario | Timer | Produksjon |
+| --- | --- | --- |
+| Utgangspunkt | 37,5 | 100 |
+| Gevinsten tas ut som produksjon | 37,5 | 125 |
+| Gevinsten tas ut som tid | 30 | 100 |
+
+Dette er et konstruert regneeksempel. Det forutsetter konstant timeproduktivitet, sammenlignbar kvalitet og uendrede øvrige innsatsfaktorer. Det sier ikke noe om finansiering, lønnsnivå, investeringer, fordeling eller faktisk bemanningsbehov.
+
+Poenget er å synliggjøre valget. Høyere produktivitet kan gi større produksjon, kortere arbeidstid, bedre kvalitet eller en kombinasjon. Men hvem som får gevinsten, og om den kan brukes til redusert arbeidstid i en gitt sektor, krever en egen vurdering. Når debatten bare spør hvordan vi kan få mennesker til å jobbe mer, kan spørsmålet om hva vi vil bruke den frigjorte tiden til, forsvinne.
+
 ## Den samme morgenen, ulike politiske budskap
 
 I [finanstalen 6. oktober 2023](https://www.regjeringen.no/no/aktuelt/finanstalen2/id2998891/) sier finansminister Trygve Slagsvold Vedum (Sp): «Derfor må det lønne seg å stå opp om morgenen.» Talen handler blant annet om skatter, sysselsetting, fordeling og trygghet for dem som ikke kan arbeide. I [finanstalen 7. oktober 2024](https://www.regjeringen.no/no/aktuelt/statsbudsjettet-2025-finanstalen/id3055855/) vender han tilbake til samme morgenbilde.
@@ -129,7 +182,7 @@ Vi bør kunne diskutere arbeidslinjen uten å forveksle en ledig stilling med en
 
 ---
 
-**Kildegrunnlag:** 29 eksterne kildesider lenket i teksten, gjennomgått 5. desember 2026. Talene dokumenterer offentlige formuleringer, partienes egne sider dokumenterer deres oppgitte standpunkter, SSB dokumenterer avgrensede statistiske mål, og IPS-evalueringen gjelder en konkret studie. Ingen påstand om målt frekvens av politiske uttrykk, alle partiers nåværende politikk eller årsakssammenheng mellom retorikk og helse.
+**Kildegrunnlag:** 34 eksterne kildesider lenket i teksten, gjennomgått 5. desember 2026. Talene dokumenterer offentlige formuleringer, partienes egne sider dokumenterer deres oppgitte standpunkter, SSB dokumenterer avgrensede statistiske mål, og IPS-evalueringen gjelder en konkret studie. Ingen påstand om målt frekvens av politiske uttrykk, alle partiers nåværende politikk eller årsakssammenheng mellom retorikk og helse.
 
 **Forhold til Robust:** Denne saken utdyper språkets historie, forskjellene mellom politiske begrunnelser, statistikkens definisjoner og konkrete tiltak. Den eksisterende Robust-artikkelen beholdes uendret.
 
