@@ -28,7 +28,7 @@ En [oppfølgingsstudie fra 2021](https://repository.library.noaa.gov/view/noaa/6
 
 [FNs klimapanels synteserapport fra 2023](https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/) konkluderer med at menneskelig aktivitet har forårsaket den globale oppvarmingen. Det betyr ikke at alle klimaspørsmål er avklart, eller at vitenskapen alene avgjør hvilke politiske virkemidler et land bør velge.
 
-En [studie av amerikansk TV-dekning av klimapolitikk (2026)](https://doi.org/10.1088/2515-7620/ae6b10) skiller nettopp mellom balanse i omtale av vitenskapelige spørsmål og dekning av politiske valg. Politikk inneholder verdier og avveininger som ikke avgjøres av naturvitenskapelige fakta alene.
+En [studie av amerikansk TV-dekning av klimapolitikk (2026)](https://repository.library.noaa.gov/view/noaa/77182) undersøkte hvordan positive og negative syn på klimatiltak ble gjengitt på sju store TV-nettverk, sammenlignet med holdningene i befolkningen. Samlet var dekningen omtrent proporsjonal med opinionen, men flere kanaler hadde tydelig polariserte fremstillinger. Dette målet på balanse handler om representasjon av politiske syn, ikke om sannhetsgehalten i vitenskapelige påstander. Politikk inneholder verdier og avveininger som ikke avgjøres av naturvitenskapelige fakta alene.
 
 Å presentere to meninger som like godt dokumenterte er noe annet enn å gi plass til reell politisk uenighet.
 

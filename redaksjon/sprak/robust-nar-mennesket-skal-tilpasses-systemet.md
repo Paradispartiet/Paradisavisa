@@ -20,7 +20,7 @@ Fra 1. januar 2026 ble kravene til psykososialt arbeidsmiljø presisert. I [fors
 
 [Arbeidstilsynets veiledning](https://www.arbeidstilsynet.no/arbeidsmiljo/psykososialt-arbeidsmiljo/) viser hvorfor flere belastninger må vurderes sammen: for eksempel høye emosjonelle krav, vedvarende tidspress og utilstrekkelig støtte eller hvile. Et krevende arbeid er ikke i seg selv uforsvarlig. Belastningen må vurderes i lys av hvordan arbeidet faktisk er organisert.
 
-[Verdens helseorganisasjons retningslinjer fra 2022](https://www.who.int/publications/b/63912) omfatter både tiltak rettet mot organiseringen av arbeidet og tiltak som støtter den enkelte, samt opplæring av ledere og ansatte. Alternativene er altså ikke begrenset til enten å forbedre arbeidsplassen eller å hjelpe arbeidstakeren.
+[Verdens helseorganisasjons retningslinjer fra 2022](https://www.who.int/publications/i/item/9789240053052) omfatter både tiltak rettet mot organiseringen av arbeidet og tiltak som støtter den enkelte, samt opplæring av ledere og ansatte. Alternativene er altså ikke begrenset til enten å forbedre arbeidsplassen eller å hjelpe arbeidstakeren.
 
 Tenk deg et kundesenter der antallet samtidige oppgaver øker mens tiden mellom henvendelsene blir kortere. Et kurs i å håndtere stress kan være nyttig. Men om problemet hovedsakelig skyldes urealistisk oppgavemengde, er det også nødvendig å undersøke bemanning, arbeidsflyt og forventninger. Dette er et konstruert eksempel, ikke en beskrivelse av en bestemt arbeidsplass.
 
@@ -36,7 +36,7 @@ En elev som utsettes for krenkelser, trenger ikke bare redskaper for å håndter
 
 [Utdanningsdirektoratets omtale av EDUCATE-rapporten fra 2023](https://www.udir.no/tall-og-forskning/finn-forskning/rapporter/2023/a-mestre-livet-i-8.-klasse---perspektiver-pa-livsmestring-i-klasserommet-i-sju-fag) beskriver tre forskjellige måter å arbeide med livsmestring på: gjennom faglige temaer, elevenes mestring av fagene og utvikling av et inkluderende læringsmiljø. Lærere opplevde dessuten begrepet som uklart. Dette er funn fra den undersøkte undervisningen, ikke en måling av hvordan alle skoler arbeider.
 
-I en [forskningsartikkel fra 2025](https://utdanningsforskning.no/artikler/2025/folkehelse-og-livsmestring-i-skolen--kompetanse-eller-danning/) om folkehelse, livsmestring og danning framgår det at lærere og skoleledere som deltok i fokusgruppene, advarte mot et ensidig individuelt perspektiv og knyttet temaet til både fellesskap og skolens samfunnsrolle. Studien nyanserer dermed kritikken av individualisering. Den dokumenterer ikke at enhver livsmestringsundervisning har samme virkning.
+I en [forskningsartikkel fra 2025](https://utdanningsforskning.no/artikler/2025/folkehelse-og-livsmestring-i-skolen--kompetanse-eller-danning/) om folkehelse, livsmestring og danning beskrives fokusgrupper ved fire skoler med skoleansatte og samarbeidspartnere. Alle gruppene knyttet temaet til skolens samfunnsmandat og betydningen av fellesskapet; flere deltakere i ungdomsskolens gruppe advarte mot at individperspektivet skulle dominere. Studien nyanserer dermed kritikken av individualisering. Den dokumenterer ikke at enhver livsmestringsundervisning har samme virkning.
 
 ## Når robusthet faktisk er en systemegenskap
 

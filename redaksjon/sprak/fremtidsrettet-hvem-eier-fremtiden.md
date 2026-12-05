@@ -28,7 +28,7 @@ Et mer presist spørsmål er derfor ikke bare hvor digital en tjeneste er, men h
 
 ## Innovasjon er ikke en medalje
 
-I [OECD og Eurostats Oslo-manual fra 2018](https://www.oecd.org/en/publications/2018/10/oslo-manual-2018_g1g9373b/full-report/component-9.html) defineres innovasjon i næringslivet gjennom vesentlig nye eller endrede produkter og prosesser som er gjort tilgjengelige eller tatt i bruk. Dette er en definisjon for statistikk og forskning, ikke en moralsk karakteristikk av virksomheten.
+I [OECD og Eurostats Oslo-manual fra 2018](https://www.oecd.org/en/publications/2018/10/oslo-manual-2018_g1g9373b/full-report/component-9.html) defineres innovasjon i næringslivet som nye eller forbedrede produkter eller forretningsprosesser som skiller seg vesentlig fra virksomhetens tidligere løsninger, og som er gjort tilgjengelige for brukerne eller tatt i bruk i virksomheten. Dette er en definisjon for statistikk og forskning, ikke en moralsk karakteristikk av virksomheten.
 
 Det er nyttig å skille mellom en idé, et gjennomført tiltak og virkningene av tiltaket. En ny løsning kan være en innovasjon uten å være økonomisk vellykket eller nyttig for alle berørte. En forbedring kan på sin side være verdifull uten at den er så omfattende at den kvalifiserer som en innovasjon etter en bestemt statistisk definisjon.
 

@@ -40,9 +40,9 @@ Men det ville være en annen påstand å si at alle innbyggere har samme praktis
 
 [Riksrevisjonens undersøkelse av årsaker til utfordringer i barnevernet, offentliggjort 24. april 2025](https://www.riksrevisjonen.no/rapporter-mappe/no-2024-2025/arsaker-til-utfordringer-i-barnevernet/), undersøkte blant annet forholdet mellom det kommunale barnevernet og det statlige Bufetat.
 
-Undersøkelsen dokumenterte omfattende problemer knyttet til Bufetats bistandsplikt og utfordringer som har vedvart til tross for tiltak. Riksrevisjonen anbefalte også oppfølging av kommunenes ansvar for individuell plan for barn med sammensatte tjenestebehov.
+Undersøkelsen dokumenterte omfattende problemer knyttet til Bufetats bistandsplikt og utfordringer som har vedvart til tross for tiltak. Riksrevisjonen anbefalte også oppfølging av kommunenes ansvar for individuell plan for barn med behov for langvarige og sammensatte tjenester.
 
-[Riksrevisjonens oppfølgende undersøkelse](https://www.riksrevisjonen.no/kommende-rapporter/bufetats-bistandsplikt-ved-plassering-av-barn-i-barnevernsinstitusjon/) handler særskilt om bistandsplikten ved institusjonsplassering. På den kontrollerte siden var rapporten varslet vinteren 2026/2027; den er derfor ikke brukt som en ferdig undersøkelse.
+[Riksrevisjonens oppfølgende undersøkelse](https://www.riksrevisjonen.no/kommende-rapporter/bufetats-bistandsplikt-ved-plassering-av-barn-i-barnevernsinstitusjon/) omfatter bistandsplikten ved plassering i institusjon eller i beredskapshjem etter akuttvedtak. På den kontrollerte siden var rapporten varslet vinteren 2027; den er derfor ikke brukt som en ferdig undersøkelse.
 
 Her er det utilstrekkelig å vise til at alle instanser må samarbeide. Samarbeid forutsetter at det finnes en identifiserbar oppgavefordeling, at ressursene er tilgjengelige og at noen følger opp når en oppgave ikke blir løst. Undersøkelsen er dokumentasjon på konkrete forvaltningsproblemer i den undersøkte perioden, ikke bevis for at en bestemt talemåte forårsaket dem.
 
