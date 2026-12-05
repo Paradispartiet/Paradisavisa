@@ -46,6 +46,48 @@ const server=http.createServer((req,res)=>{
   });
 });
 const check=(ok,what)=>{if(!ok){errors.push(what);console.error("AVVIK: "+what);}};
+// Språk er en offentlig underseksjon, men utkast skal ikke lekke inn i den.
+async function checkSprak(page,base,label){
+  const culture=JSON.parse(fs.readFileSync(path.join(root,"Kulturhjul.json"),"utf8"));
+  const published=culture.filter(x=>x?.seksjon==="sprak"&&/^artikler\/[a-z0-9-]+\.html$/.test(x.url||"")&&x.title);
+  await page.goto(base+"/kultur.html",{waitUntil:"domcontentloaded"});
+  check(await page.locator('a[href="sprak.html"]').count()>0,label+": inngang til Språk mangler");
+  await page.goto(base+"/sprak.html",{waitUntil:"domcontentloaded"});
+  const grid=page.locator("#sprakartikler-grid");
+  if(published.length){
+    await grid.locator(".hjul-card").first().waitFor({timeout:12000});
+  }else{
+    await grid.getByText("Ingen publiserte saker i denne kategorien ennå.",{exact:true}).waitFor({timeout:12000});
+  }
+  check(await grid.locator(".hjul-card").count()===published.length,label+": feil antall publiserte språkartikler");
+  check(await grid.locator('a[href*="utkast/"]').count()===0,label+": utkast lekket til offentlig språkseksjon");
+  check(await page.locator("main h1").textContent()==="Språk",label+": feil seksjonstittel");
+  const sectionWidth=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth}));
+  check(sectionWidth.width<=sectionWidth.viewport+4,label+": horisontalt overløp i Språk");
+  await page.screenshot({path:path.join(output,"sprak-"+label+".png"),fullPage:true});
+  const drafts=artikkelkatalog.artikler.filter(a=>/^Kultur\s*·\s*Språk(?:\s*·|$)/i.test(a.kategori||"")&&a.status==="utkast");
+  for(const a of drafts){
+    const response=await page.goto(base+"/"+a.artikkel,{waitUntil:"domcontentloaded"});
+    check(response?.ok(),label+": utkast returnerte feil: "+a.id);
+    check(await page.locator("main h1").count()===1,label+": feil antall overskrifter: "+a.id);
+    check((await page.locator('meta[name="robots"]').getAttribute("content")||"").includes("noindex"),label+": utkast mangler noindex: "+a.id);
+    check(await page.locator(".av-kilder-samlet a[href^='https://']").count()>0,label+": kildeliste mangler: "+a.id);
+    const images=await page.locator("article img").evaluateAll(async imgs=>{
+      imgs.forEach(img=>img.loading="eager");
+      await Promise.race([Promise.all(imgs.map(img=>img.decode().catch(()=>null))),new Promise(resolve=>setTimeout(resolve,8000))]);
+      return imgs.map(img=>({src:img.getAttribute("src"),alt:img.getAttribute("alt"),loaded:img.complete&&img.naturalWidth>0}));
+    });
+    const main=a.bilde.split("/").slice(-2).join("/");
+    check(images.some(img=>img.src===main&&img.loaded),label+": hovedbilde mangler: "+a.id);
+    check(images.every(img=>img.loaded&&img.alt?.trim()),label+": brutt illustrasjon eller manglende alternativtekst: "+a.id);
+    check(await page.locator('footer a[href="../../sprak.html"]').count()===1,label+": returlenke mangler: "+a.id);
+    const bounds=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth}));
+    check(bounds.width<=bounds.viewport+4,label+": horisontalt overløp i "+a.id);
+    if(a===drafts[drafts.length-1])await page.screenshot({path:path.join(output,"sprak-siste-utkast-"+label+".png"),fullPage:true});
+  }
+  console.log(label+": Språk og "+drafts.length+" språkartikkelutkast kontrollert.");
+}
+
 async function run(){
   fs.mkdirSync(output,{recursive:true});
   await new Promise(resolve=>server.listen(0,"127.0.0.1",resolve));
@@ -820,6 +862,7 @@ async function run(){
           await page.screenshot({path:path.join(output,name.replace(".html","")+"-"+label+".png"),fullPage:true});
         }
       }
+      await checkSprak(page,base,label);
       // Én løpende artikkelkø. Ingen mandag/onsdag/fredag-utgaver.
       await page.goto(base+"/utkast/index.html",{waitUntil:"domcontentloaded"});
       await page.locator(".katalog .sak").first().waitFor({timeout:12000});
@@ -847,6 +890,15 @@ async function run(){
         label+": feil artikkel vises som arkivert");
       await context.close();
     }
+
+    // Målrettet iPad-test uten å kjøre hele avisens suite på nytt.
+    const ipad=await browser.newContext({viewport:{width:834,height:1194},deviceScaleFactor:1,serviceWorkers:"block",hasTouch:true,isMobile:true});
+    const ipadPage=await ipad.newPage();
+    ipadPage.on("pageerror",err=>errors.push("ipad: JavaScript-feil: "+err.message));
+    await ipad.route("https://fonts.googleapis.com/**",route=>route.abort());
+    await ipad.route("https://fonts.gstatic.com/**",route=>route.abort());
+    await checkSprak(ipadPage,base,"ipad");
+    await ipad.close();
 
     const nojs=await browser.newContext({viewport:{width:390,height:844},javaScriptEnabled:false});
     const page=await nojs.newPage();

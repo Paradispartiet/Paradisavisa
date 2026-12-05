@@ -136,6 +136,20 @@ for(const article of catalog.artikler||[]){
     const relative=imagePath.replace(/^utkast\/\d{4}-\d{2}-\d{2}\//,"");
     expect(html.includes('src="'+relative+'"'),"Artikkel mangler bilde: "+htmlPath);
   }
+  if(/^Kultur\s*·\s*Språk(?:\s*·|$)/i.test(article.kategori||"")&&article.status==="utkast"){
+    expect(html.includes('href="../../sprak.html"'),"Språkutkast mangler returlenke: "+htmlPath);
+    expect(html.includes('class="av-kilder-samlet"'),"Språkutkast mangler samlet kildeliste: "+htmlPath);
+    expect(html.includes("<figcaption>"),"Språkutkast mangler bildetekst: "+htmlPath);
+    for(const img of html.matchAll(/<img\b[^>]*>/g)){
+      const src=(img[0].match(/\bsrc="([^"]+)"/)||[])[1];
+      const alt=(img[0].match(/\balt="([^"]+)"/)||[])[1];
+      expect(typeof alt==="string"&&alt.trim().length>0,"Språkillustrasjon mangler alternativtekst: "+htmlPath);
+      if(src){
+        const resolved=path.resolve(root,path.dirname(htmlPath),src);
+        expect(resolved.startsWith(root+path.sep)&&fs.existsSync(resolved),"Språkillustrasjon mangler: "+htmlPath+" "+src);
+      }else errors.push("Språkillustrasjon mangler src: "+htmlPath);
+    }
+  }
   inspected++;
 }
 // Kontroller også de fem forhåndsvisningene før de har godkjente hovedbilder.
@@ -169,6 +183,8 @@ if(fs.existsSync(path.join(root,batchDir,"index.html"))){
   }
   console.log("Kontrollert fem separate redaksjonelle forhåndsvisninger.");
 }
+expect(read("kultur.html").includes('href="sprak.html"'),"Kultur mangler inngang til Språk");
+expect(read("sprak.html").includes('id="sprakartikler-grid"'),"Språk mangler offentlig artikkelgrid");
 for(const name of ["Nyhetshjul.json","Nyhetshjul2.json","Kulturhjul.json","Sportshjul.json","kommentarer.json"]){
   const src=read(name);
   let feed=[];
