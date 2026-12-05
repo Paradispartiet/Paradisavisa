@@ -1,7 +1,20 @@
 # Paradisavisa – redaksjonell bildehåndbok
-**Versjon:** 2.0 · **Dato:** 4. desember 2026 · **Bruk:** intern redaksjonell standard
+**Versjon:** 2.1 · **Dato:** 5. desember 2026 · **Bruk:** intern redaksjonell standard
 
 > **Hovedregel:** Ett gjennomarbeidet motiv med ekte rom, lys og mening er bedre enn ti ikoner. Illustrasjonen skal vise idéen – ikke skrive den. Et bilde som er godkjent i samtalen, skal publiseres som den faktiske godkjente bildefilen; et nytt SVG-utkast er ikke samme bilde.
+
+## Visuell variasjon er et godkjenningskrav – 5. desember 2026
+
+Tilbakemelding fra redaksjonen: De siste språkillustrasjonene ble for like. Nye saksord og nye objekter er ikke tilstrekkelig dersom komposisjonen, typografien og fargene gjentas.
+
+- Sammenlign kandidaten med de tre siste illustrerte sakene som faktiske bilder, ikke bare briefene. Noter hovedmotiv, medium, utsnitt/komposisjon, palett og tekstmengde.
+- Velg en ny billedidé og endre minst to av medium, komposisjon, perspektiv og palett når den foregående serien er ensartet. Det skal merkes også som små forsidekort.
+- Gulnede tekstplakater, retroavistrykk, avkryssingslister, røde/grønne kryss, stempler, piler og panelstriper skal ikke være standardmal. Bruk dem bare når akkurat den visuelle mekanismen krever det. Artikkelens overskrift og ingress står normalt i HTML, ikke i illustrasjonen.
+- Velg heller én sammenhengende scene, en nærstudie av en gjenstand, abstrakt maleri, kulltegning, fotostilleben, arkitektonisk snitt eller en særskilt forklaringsgrafikk, avhengig av saken. Bevar mørk grunn og matt uttrykk når det passer, uten å låse alle bilder til samme okerpalett.
+- Avvis en kandidat som fortsatt ser ut som den foregående serien, også dersom prompten var annerledes. Lag en ny brief med konkret medium og komposisjon. Arkiver tidligere kandidater; fjern ikke allerede publiserte eller godkjente bilder uten særskilt beslutning.
+- Informative kortetiketter er fortsatt tillatt når nødvendig. Ikke erstatt faktisk forklaringsverdi med dekorativ minimalisme. Data eller setninger som må leses, kan heller stå som tilgjengelig HTML ved siden av bildet.
+
+Før godkjenning: Hva forstår leseren av bildet alene? Hvorfor tilhører akkurat dette motivet saken? Ser det tydelig annerledes ut enn de siste tre? Registrer status som kandidat inntil den konkrete filen er godkjent.
 
 ## Informasjonsverdi og motivvariasjon – 4. desember 2026
 

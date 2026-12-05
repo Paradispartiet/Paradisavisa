@@ -14,6 +14,19 @@ Nyhetshjulene på forsiden oppdateres når en enkelt sak publiseres. De viser fa
 
 Paradisavisa er en selvstendig nettavis, ikke et partiorgan. Stoffvalg kan ha et gjenkjennelig redaksjonelt blikk, men nyheter skal bygge på etterprøvbare fakta – ikke på Paradispartiets standpunkter. Kommentarer, analyser og debattinnlegg merkes tydelig.
 
+## Kultur → Språk
+
+Detaljert arbeidsflyt, kildeversjoner og tekstforarbeid: [Språkredaksjonen](redaksjon/SPRAK.md).
+
+Språk er en fast redaksjonell underseksjon av Kultur, med egen inngang fra forsiden, kulturarkivet og menyen. Seksjonen undersøker hvordan språket former tenkning og samfunnsforståelse.
+
+- Språkartikler: språkets utvikling, historie, kultur og samfunnsrolle.
+- Språkkommentarer: tydelig merkede analyser og vurderinger av samtidens språkbruk.
+- Klisjébiblioteket: redaksjonelt utvalgte uttrykk fra AHA/EchoNet. Kontroller originaloppføring, versjon og kilde før gjenbruk; ingen automatisk publisering eller avhengighet av en upublisert gren.
+- Språklige avdekkinger: maktspråk, retorikk, eufemismer, begrepsforskyvninger, tvetydigheter og skjulte premisser.
+
+Bruk konkrete, dokumenterte eksempler i samtidssaker. Gjengi utsagn i kontekst, skill fakta fra tolkning og undersøk når et uttrykk er treffende, ikke bare når det svikter. Samarbeid med Skrivekunstakademiet om språkets virkemidler. Alle artikler følger samme artikkelstandard og individuelle godkjenningsløp som resten av avisen. Planlagte emner skal ikke presenteres som publiserte artikler.
+
 ## Daglige notiser og Paradisradioen
 
 For kortnyheter bruker vi samme redaksjonelle prinsipp: hver notis blir kontrollert og kan publiseres individuelt. Arbeidsbeskrivelse, kildesjekk, utløpsregler og den daglige **lese- og statusrapporten** ligger i [`redaksjon/NOTISRUTINE.md`](redaksjon/NOTISRUTINE.md). Rapporten henter ikke nyheter og publiserer ingenting automatisk.
