@@ -15,6 +15,8 @@
 
 Ingen av konstruksjonene beviser at avsenderen forsøker å skjule noe.
 
+En aktiv setning er heller ikke alltid presis. «Vi gjorde en feil» forteller mer om avsenderens erkjennelse enn den passive formuleringen, men kan fortsatt være uklar dersom det ikke framgår hvem «vi» omfatter. Å gjøre en aktør synlig er ikke det samme som å fastslå skyld.
+
 ## Når språket skaper tolkningstvil
 
 Språkrådet bruker et eksempel fra juridisk språk der formuleringen om hvem merutgifter til en oppnevnt advokat kan kreves av, kan gi to ulike lesemåter. Rådet foreslår å presisere at personen som får advokaten oppnevnt, kan bli pålagt å betale merutgiftene. Forskjellen handler ikke bare om stil, men om å gjøre pliktsubjektet tydelig.
@@ -35,7 +37,7 @@ Eksempelet viser verdien av presis ansvarsplassering. Det viser ikke at grammati
 
 ## Vedtaket som må kunne etterprøves
 
-I [Sivilombudets undersøkelse av begrunnelser i vedtak fra Nav](https://www.sivilombudet.no/uttalelser/begrunnelser-i-vedtak-fra-nav-rapport-fra-undersokelse-av-eget-tiltak/) beskrives hvordan mangelfulle begrunnelser kan gjøre det vanskeligere for mottakeren å forstå avgjørelsen, vurdere om det er grunn til å klage og få saken prøvd. Rapporten peker også på mulig merarbeid for forvaltningen.
+I [Sivilombudets undersøkelse av begrunnelser i vedtak fra Nav](https://www.sivilombudet.no/uttalelser/begrunnelser-i-vedtak-fra-nav-rapport-fra-undersokelse-av-eget-tiltak/) beskrives hvordan mangelfulle begrunnelser kan gjøre det vanskeligere for mottakeren å forstå avgjørelsen, vurdere om det er grunn til å klage og få saken prøvd. Rapporten peker også på mulig merarbeid for forvaltningen. Undersøkelsen omfattet 100 avslagsvedtak om sykepenger og uføretrygd, samt 30 nyere avslagsvedtak i en kontrollgruppe. Ombudet undersøkte begrunnelsene, ikke om selve vedtakene var materielt riktige.
 
 I [en uttalelse om reduksjon i brukerstyrt personlig assistanse](https://www.sivilombudet.no/uttalelser/reduksjon-i-bpa-om-saksforberedelse-i-klagesak-og-krav-til-begrunnelse/) fant ombudet at Statsforvalterens begrunnelse ikke tilfredsstilte kravene. Blant annet var det uklart hvilke konkrete vurderinger av hjelpebehovet som lå til grunn. Statsforvalteren opplyste at klagerens anførsler var vurdert, selv om det ikke framgikk uttrykkelig av vedtaket.
 
@@ -72,4 +74,4 @@ Det er ikke nok å fortelle at noe gikk galt. Vi må også kunne forstå hvordan
 
 **Kildegrunnlag:** Sju eksterne kildesider kontrollert 5. desember 2026. Språkrådets veiledning, offentlige utredninger og Sivilombudets undersøkelser er ulike typer dokumentasjon. Ingen egen måling av forekomsten av tilslørende språk eller påstand om at grammatikk i seg selv forårsaket de dokumenterte feilene.
 
-**Illustrasjonsbrief etter tekstgodkjenning:** En klassisk, matt redaksjonell kollasj på nesten sort bakgrunn. Hovedmotiv: en setning satt med løse boktrykkerbokstaver der plassen til den handlende aktøren står tom. Andre motiver: en saksmappe med synlige forbindelser mellom institusjonelle roller, et vedtaksbrev med blank begrunnelsesflate og en separat, tydelig handlingskjede fra oppdaget feil til oppretting. Bruk korte etiketter, ingen falske offentlige dokumenter eller segl, ingen personportretter og ingen påståtte sitater fra konkrete saker. Unngå gjentakelse av vektskåler, veiskilt, sjekklister og store tekstplakater.
+**Illustrasjonsbrief, revidert 5. desember:** Én sammenhengende monokrom makroscene med metalliske boktrykkerbokstaver i en satsramme. Et tomrom og en løs type visualiserer utelatelsen av en handlende aktør. Ingen tekstplakater eller sjekklister. De to første retrokollasjene ble ikke valgt videre fordi uttrykket gjentok den tidligere serien. Ny kandidat skal godkjennes separat.
