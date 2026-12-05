@@ -41,6 +41,41 @@ Det interessante er hvordan ordene kan få forskjellige funksjoner:
 
 Dette er en analyse av uttrykkenes mulige funksjoner, ikke en påstand om skjulte motiver. Det dokumenterte materialet viser tilbakevendende temaer, men gir ikke grunnlag for å si hvor ofte Solberg brukte dem i alle sine taler.
 
+## Fremtiden som begrunnelse for mer arbeid
+
+Det er forskjell på å få flere mennesker inn i arbeidslivet og å øke mengden lønnsarbeid gjennom lengre arbeidsdager eller flere yrkesaktive år. Solberg har over tid argumentert for flere av disse veiene.
+
+I [VGs omtale 8. februar 2012](https://www.vg.no/nyheter/i/n812Q/solberg-vil-oeke-pensjonsalderen) støttet hun budskapet om lengre yrkesliv, med et uttrykkelig forbehold om frivillighet. Under fremleggingen av Perspektivmeldingen i 2017 argumenterte hun i [et intervju med E24](https://e24.no/norsk-oekonomi/i/m6bPQq/kan-gaa-150-mrd-i-minus-i-2060-slik-vil-erna-lukke-gapet) for større arbeidsinnsats fremfor økte skatter. Hun pekte blant annet på overgang fra deltid til heltid og senere avgang fra arbeidslivet.
+
+På Arendalsuka 14. august 2018 presenterte Solberg et regneeksempel der normalarbeidsuken måtte øke fra 37,5 til 43 timer dersom sysselsettingsandelen ikke steg og finansieringsbehovet skulle dekkes gjennom arbeidsinnsats. [NTBs samtidige omtale](https://frifagbevegelse.no/nyheter/solberg-advarer-43-timers-arbeidsuke-hvis-ikke-flere-begynner-a-jobbe-6.158.572772.3d92aab896) dokumenterer utspillet. Den 23. august [presiserte hun](https://www.frifagbevegelse.no/forside/solberg-ingen-onsker-43-timers-normalarbeidsuke/393478) at dette var en illustrasjon, ikke et forslag om lengre normalarbeidsuke. Hun ville primært øke sysselsettingen og effektivisere offentlig sektor.
+
+I [Stortingets spørretime 4. oktober 2018](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2018-2019/refs-201819-10-04/?m=1&t-id=111948-JSEJ) sa hun: «Man kan jobbe mindre, men det betyr en stor velferdsnedgang og mindre pensjoner i fremtiden.» Hun svarte på en diskusjon om kortere arbeidstid, med henvisning til svakere produktivitetsvekst og befolkningens aldring. Hun åpnet også for at høyere produktivitetsvekst kunne gi rom for et valg mellom arbeid og fritid.
+
+I [Stortingets spørretime 17. februar 2021](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2020-2021/refs-202021-02-17/?m=1) framhevet hun økt sysselsetting og et pensjonssystem som stimulerer til arbeid, samtidig som hun understreket at flere virkemidler enn pensjonsendringer var relevante for fremtidens finansieringsbehov.
+
+På [Høyres landsmøte 24. mars 2023](https://hoyre.no/2023/03/24/erna-solberg-vi-vet-at-det-er-mulig-a-skape-et-bedre-norge/) omformulerte hun det tradisjonelle slagordet om arbeid til alle: «Arbeidskraft til alle er jobb nummer én.» Forskjellen er språklig interessant: Den første formuleringen tar utgangspunkt i menneskers tilgang til jobb, den andre i virksomheters og samfunnets tilgang til arbeidskraft. I samme tale argumenterte hun for inkludering og fleksible ordninger for eldre som ønsket å fortsette i jobb.
+
+I [Abelias referat fra HR-konferansen i november 2023](https://www.abelia.no/nyheter/2023/november/-vi-ma-bruke-seniorene/) beskrives Solbergs ønske om tidligere inngang i arbeidslivet, lengre yrkesliv og bedre bruk av seniorenes kompetanse. Hun framhevet også produktivitet og digitalisering, ikke bare økt arbeidsmengde.
+
+## Når et regneeksempel blir en nødvendighet
+
+[Perspektivmeldingen 2017, kapittel 11](https://www.regjeringen.no/no/dokumenter/meld.-st.-29-20162017/id2546674/?ch=11), inneholder et scenario hvor antall arbeidstimer per innbygger må øke med 13 prosent fra utgangspunktet i 2017 til 2060 dersom hele det beregnede finansieringsbehovet skal møtes med økt arbeidsinnsats. Dette er ikke et ubetinget krav til hver enkelt arbeidstaker, og heller ikke en måling av fremtidens faktiske behov.
+
+| Uttrykk | Hva det kan bety i praksis |
+| --- | --- |
+| Flere i jobb | Høyere sysselsettingsandel, med eller uten endring i arbeidstiden. |
+| Jobbe mer | Flere timer per sysselsatt, for eksempel mer heltid. |
+| Jobbe lenger | Flere yrkesaktive år, for eksempel senere pensjonering. |
+| Bruke arbeidskraften bedre | Endret organisering, kompetanse, teknologi eller produktivitet. |
+
+Disse størrelsene kan påvirke hverandre, men er ikke synonymer. Den samme økningen i samlet arbeidsinnsats kan fordeles på svært forskjellige måter.
+
+Perspektivmeldingen vurderte også offentlig effektivisering, prioritering og skattealternativer. Den understreket at ett virkemiddel neppe ville være tilstrekkelig. Meldingen forklarte dessuten hvorfor produktivitetsvekst i privat sektor ikke automatisk løser hele det offentlige finansieringsproblemet: Lønnsvekst kan samtidig øke offentlige utgifter. Produktivitetsforbedringer i offentlig tjenesteyting kan derimot gi større handlingsrom.
+
+Den språklige fallgruven er å utelate forutsetningene når et modellresultat gjengis. Et scenario som gjelder dersom ett bestemt virkemiddel alene brukes, kan da oppfattes som en ufravikelig beskrivelse av fremtiden. Det er legitimt å argumentere for økt arbeidsinnsats, men det må være mulig å diskutere forutsetningene, andre finansieringsmåter og fordelingen av arbeidsbelastningen.
+
+En annen relevant avveining er hvordan produktivitetsgevinster skal brukes: til høyere produksjon og inntekt, bedre tjenester, mer fritid eller en kombinasjon. Det er ikke bare et teknisk regnestykke, men også et spørsmål om politiske prioriteringer.
+
 ## Den samme morgenen, ulike politiske budskap
 
 I [finanstalen 6. oktober 2023](https://www.regjeringen.no/no/aktuelt/finanstalen2/id2998891/) sier finansminister Trygve Slagsvold Vedum (Sp): «Derfor må det lønne seg å stå opp om morgenen.» Talen handler blant annet om skatter, sysselsetting, fordeling og trygghet for dem som ikke kan arbeide. I [finanstalen 7. oktober 2024](https://www.regjeringen.no/no/aktuelt/statsbudsjettet-2025-finanstalen/id3055855/) vender han tilbake til samme morgenbilde.
@@ -94,7 +129,7 @@ Vi bør kunne diskutere arbeidslinjen uten å forveksle en ledig stilling med en
 
 ---
 
-**Kildegrunnlag:** 20 eksterne kildesider lenket i teksten, gjennomgått 5. desember 2026. Talene dokumenterer offentlige formuleringer, partienes egne sider dokumenterer deres oppgitte standpunkter, SSB dokumenterer avgrensede statistiske mål, og IPS-evalueringen gjelder en konkret studie. Ingen påstand om målt frekvens av politiske uttrykk, alle partiers nåværende politikk eller årsakssammenheng mellom retorikk og helse.
+**Kildegrunnlag:** 29 eksterne kildesider lenket i teksten, gjennomgått 5. desember 2026. Talene dokumenterer offentlige formuleringer, partienes egne sider dokumenterer deres oppgitte standpunkter, SSB dokumenterer avgrensede statistiske mål, og IPS-evalueringen gjelder en konkret studie. Ingen påstand om målt frekvens av politiske uttrykk, alle partiers nåværende politikk eller årsakssammenheng mellom retorikk og helse.
 
 **Forhold til Robust:** Denne saken utdyper språkets historie, forskjellene mellom politiske begrunnelser, statistikkens definisjoner og konkrete tiltak. Den eksisterende Robust-artikkelen beholdes uendret.
 
