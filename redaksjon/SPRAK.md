@@ -33,3 +33,18 @@ Tekstforarbeid er foreløpig lagret under `redaksjon/sprak/`, ikke i offentlig a
 | — | «Bærekraftig» – hva er det egentlig som skal vare? | [HTML-utkast](../utkast/2026-12-04/baerekraftig-hva-skal-vare.html) fra [tekstutkast](sprak/baerekraftig-hva-skal-vare.md); ni eksterne kilder, ny kildekontroll 5. desember; [original-PNG i Drive](https://drive.google.com/file/d/1zAPRUUWQnmtI0kiMaIXiKlliJK1-qaAj/view), lokal SHA-256 8c240a77ce376f36abd67167cd2af1774f2f9ace616340172d677a23c7c501af; WebP SHA-256 690fd304f63f031911487660e28a58b527f1f25edaadf74447872aa0c61e88c1; artikkelkø registrert; illustrasjon er kandidat, endelig bilde- og tekstgodkjenning gjenstår |
 | — | «Det ble gjort feil» – når den som handler, forsvinner fra setningen | [HTML-utkast](../utkast/2026-12-05/det-ble-gjort-feil.html) fra [tekstutkast](sprak/det-ble-gjort-feil.md); sju eksterne kilder kontrollert 5. desember; ny monokrom bildekandidat, [original-PNG i Drive](https://drive.google.com/file/d/1_mvTP1kp4NKn55HmjvOZa0b3KIovFh7f/view), SHA-256 107ffd59462ebd452e9b508838f4349234e3a45f76a2b80750c5fa0690424e2f; WebP SHA-256 5aed1cd885ffa15f22b9ad72aab41230820f30e01759c62ae7e7344fa8e31a57; artikkelkø registrert; endelig tekst- og bildegodkjenning gjenstår |
 | — | «Stå opp om morran» – arbeidslinjens språk | [Selvstendig tekstutkast](sprak/sta-opp-om-morran.md); 20 eksterne kildesider; historisk og tverrpolitisk retorikkanalyse, SSB og IPS-evaluering; tekstgodkjenning og illustrasjon gjenstår |
+
+## Publiseringskandidater – 5. desember 2026
+
+Alle ti språkartiklene er klargjort på arbeidsgrenen etter brukerens instruks om ferdigstilling. Artikkelkøen og Kulturhjul.json er oppdatert; originalillustrasjonene er bevart med identiske Git-blob-ID-er. Status «publisert» i køen gjelder kandidatfilene, ikke en bekreftet produksjonsutrulling. Publiseringsdatoen må samsvare med faktisk utrulling. CI, merge og produksjonskontroll gjenstår.
+
+- [Samme båt, ulik risiko](../artikler/2026-12-05-samme-bat-ulik-risiko-20261204.html)
+- [Effektivisering – for hvem?](../artikler/2026-12-05-effektivisering-for-hvem-20261204.html)
+- [Når «nødvendig» avslutter diskusjonen](../artikler/2026-12-05-nar-nodvendig-avslutter-diskusjonen-20261204.html)
+- [Sannheten ligger ikke nødvendigvis i midten](../artikler/2026-12-05-sannheten-ligger-ikke-i-midten-20261204.html)
+- [«Vi må ta ansvar» – men hvem har ansvaret?](../artikler/2026-12-05-vi-ma-ta-ansvar-20261204.html)
+- [«Robust» – når mennesket skal tilpasses systemet](../artikler/2026-12-05-robust-nar-mennesket-skal-tilpasses-systemet-20261204.html)
+- [«Det er viktig å lytte» – men blir noen hørt?](../artikler/2026-12-05-det-er-viktig-a-lytte-20261204.html)
+- [«Fremtidsrettet» – hvem eier fremtiden?](../artikler/2026-12-05-fremtidsrettet-hvem-eier-fremtiden-20261204.html)
+- [«Bærekraftig» – hva er det egentlig som skal vare?](../artikler/2026-12-05-baerekraftig-hva-skal-vare-20261204.html)
+- [«Det ble gjort feil» – når den som handler, forsvinner fra setningen](../artikler/2026-12-05-det-ble-gjort-feil-20261205.html)
