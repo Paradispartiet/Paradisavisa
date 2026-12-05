@@ -85,7 +85,57 @@ async function checkSprak(page,base,label){
     check(bounds.width<=bounds.viewport+4,label+": horisontalt overløp i "+a.id);
     if(a===drafts[drafts.length-1])await page.screenshot({path:path.join(output,"sprak-siste-utkast-"+label+".png"),fullPage:true});
   }
-  console.log(label+": Språk og "+drafts.length+" språkartikkelutkast kontrollert.");
+  // Publiseringsstatus skal ikke føre til at artikkelen faller ut av testen.
+  // Bruk både artikkelkøen og den offentlige kulturstrømmen som fasit.
+  const publicEntries=artikkelkatalog.artikler.filter(a=>/^Kultur\s*·\s*Språk(?:\s*·|$)/i.test(a.kategori||"")&&a.status==="publisert");
+  check(new Set(published.map(a=>a.url)).size===published.length,label+": duplisert språklenke i Kulturhjul");
+  check(publicEntries.length===published.length,label+": artikkelkø og språkstrøm har ulikt antall publiserte saker");
+  for(const a of publicEntries){
+    check(a.publisert===true&&a.godkjent===true&&a.faktasjekk==="godkjent",label+": ugyldig publiseringsstatus: "+a.id);
+    check(published.some(x=>x.url===a.publisert_url&&x.title===a.tittel),label+": språkartikkel mangler i offentlig strøm: "+a.id);
+  }
+  let tested=0;
+  for(const a of published){
+    await page.goto(base+"/sprak.html",{waitUntil:"domcontentloaded"});
+    const card=page.locator('#sprakartikler-grid a.hjul-card').filter({has:page.getByRole("heading",{name:a.title,exact:true})});
+    await card.first().waitFor({timeout:12000});
+    check(await card.count()===1,label+": feil antall artikkelkort: "+a.title);
+    check(await card.first().getAttribute("href")===base+"/"+a.url,label+": feil artikkellenke: "+a.title);
+    check(await card.first().locator("time").getAttribute("datetime")===a.date,label+": feil kortdato: "+a.title);
+    const cover=await card.first().locator("img").evaluate(async img=>{
+      img.loading="eager";
+      await Promise.race([img.decode().catch(()=>null),new Promise(resolve=>setTimeout(resolve,8000))]);
+      return {src:img.src,loaded:img.complete&&img.naturalWidth>0};
+    });
+    check(cover.loaded&&cover.src===base+"/"+a.image,label+": kortbilde mangler eller er feil: "+a.title);
+    // Klikk gjennom den faktiske inngangen, ikke bare åpne en kjent filsti.
+    await Promise.all([page.waitForURL(base+"/"+a.url,{waitUntil:"domcontentloaded"}),card.first().click()]);
+    check(await page.locator("main h1").count()===1,label+": feil antall overskrifter: "+a.title);
+    check((await page.locator("main h1").textContent()).trim()===a.title,label+": artikkeltittel avviker fra kortet: "+a.title);
+    const robots=await page.locator('meta[name="robots"]').getAttribute("content");
+    check(robots==="index, follow",label+": feil robotsmetadata: "+a.title);
+    check(await page.locator('meta[property="article:published_time"]').getAttribute("content")===a.date,label+": feil publiseringsdato: "+a.title);
+    check(await page.locator(".av-kilder-samlet a[href^='https://']").count()>0,label+": kildeliste mangler: "+a.title);
+    check(await page.locator("article").getByText(/REDAKSJONELT UTKAST|Ikke publisert/).count()===0,label+": utkastmerking i publisert artikkel: "+a.title);
+    const images=await page.locator("article img").evaluateAll(async imgs=>{
+      imgs.forEach(img=>img.loading="eager");
+      await Promise.race([Promise.all(imgs.map(img=>img.decode().catch(()=>null))),new Promise(resolve=>setTimeout(resolve,8000))]);
+      return imgs.map(img=>({src:img.src,alt:img.getAttribute("alt"),loaded:img.complete&&img.naturalWidth>0}));
+    });
+    check(images.some(img=>img.src===base+"/"+a.image&&img.loaded),label+": publisert hovedbilde mangler: "+a.title);
+    check(images.every(img=>img.loaded&&img.alt?.trim()),label+": brutt publisert illustrasjon eller alternativtekst: "+a.title);
+    check(await page.locator('article a[href*="utkast/"], footer a[href*="utkast/"]').count()===0,label+": intern utkastlenke i publisert artikkel: "+a.title);
+    const bounds=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth}));
+    check(bounds.width<=bounds.viewport+4,label+": horisontalt overløp i publisert artikkel: "+a.title);
+    const back=page.locator('footer a[href="../sprak.html"]');
+    check(await back.count()===1,label+": returlenke mangler: "+a.title);
+    if(tested===0||tested===published.length-1)await page.screenshot({path:path.join(output,"sprak-publisert-"+label+"-"+tested+".png"),fullPage:true});
+    await Promise.all([page.waitForURL(base+"/sprak.html",{waitUntil:"domcontentloaded"}),back.click()]);
+    tested++;
+  }
+  check(tested===published.length,label+": ikke alle publiserte språkartikler besøkt");
+  console.log(label+": Språk, "+drafts.length+" utkast og "+tested+" publiserte språkartikler kontrollert.");
+
 }
 
 async function run(){
