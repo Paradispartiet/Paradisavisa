@@ -7,7 +7,7 @@
 
 ## Et ord med flere regnskap
 
-[FNs omtale av Brundtlandkommisjonens definisjon fra 1987](https://www.un.org/en/node/82190) knytter bærekraftig utvikling til dagens og kommende generasjoners mulighet til å dekke sine behov. Det innebærer et perspektiv som strekker seg utover den enkelte virksomheten og dens neste regnskapsperiode.
+[FNs omtale av Brundtlandkommisjonens definisjon fra 1987](https://www.un.org/sustainabledevelopment/development-goals/) knytter bærekraftig utvikling til dagens og kommende generasjoners mulighet til å dekke sine behov. Det innebærer et perspektiv som strekker seg utover den enkelte virksomheten og dens neste regnskapsperiode.
 
 Ordet bærekraft brukes imidlertid også i mer avgrensede betydninger. En kommune kan snakke om bærekraftige finanser, en arbeidsgiver om bærekraftige arbeidsforhold og en produsent om bærekraftige produkter. Hver formulering kan være meningsfull dersom den presiseres.
 
@@ -47,7 +47,7 @@ I [Perspektivmeldingen 2024, kapittel 7](https://www.regjeringen.no/no/dokumente
 
 Dette er en legitim, avgrenset bruk av bærekraftbegrepet. Men en finanspolitisk modell er ikke et fullstendig regnskap over samfunnets langsiktige tilstand. En reduksjon i vedlikeholdsutgiftene kan bedre årets budsjett og samtidig skape et større framtidig vedlikeholdsbehov. Det må undersøkes, ikke forutsettes.
 
-Meldingen gir selv et bredere perspektiv i [kapittel 9 om nasjonalformuen](https://www.regjeringen.no/no/dokumenter/meld.-st.-31-20232024/id3049290/?ch=9). Der påpekes at flere forhold av betydning for velferden, blant annet naturmangfold og helse, ideelt sett burde omfattes av formuesberegningen.
+Meldingen gir selv et bredere perspektiv i [vedlegg 1 om beregning av nasjonalformuen](https://www.regjeringen.no/no/dokumenter/meld.-st.-31-20232024/id3049290/?ch=9). Der påpekes at flere forhold av betydning for velferden, blant annet naturmangfold og helse, ideelt sett burde omfattes av formuesberegningen.
 
 Det viktige skillet går derfor mellom bærekraften i et finansieringssystem og bærekraften i det samfunnet som systemet skal tjene.
 
@@ -80,7 +80,7 @@ En mer bærekraftig egenskap er ikke nødvendigvis et bærekraftig produkt. En m
 
 ---
 
-**Kildegrunnlag:** Ni eksterne kildesider identifisert 4. desember 2026. Dokumenter om politiske mål, lovforslag, internasjonale regler og regnskapsmetoder brukes med avgrensningene angitt i teksten. Endelig faktasjekk før publisering, særlig norsk ikrafttredelse av markedsføringsreglene dersom den senere omtales. Ingen egen effektmåling eller vurdering av bestemte kommersielle produkter.
+**Kildegrunnlag:** Ni eksterne kildesider kontrollert på nytt 5. desember 2026. FN-lenken er oppdatert, og henvisningen til Perspektivmeldingens vedlegg 1 er presisert. EU-direktivet er kontrollert mot EUR-Lex' indekserte tekst; direkte åpning var blokkert. Dokumenter om politiske mål, lovforslag, internasjonale regler og regnskapsmetoder brukes med avgrensningene angitt i teksten. Endelig redaksjonell kontroll før publisering, særlig norsk ikrafttredelse av markedsføringsreglene dersom den senere omtales. Ingen egen effektmåling eller vurdering av bestemte kommersielle produkter.
 
 **AHA:** Ingen direkte relevant oppføring om bærekraft i den kontrollerte revisjonen av klisjébiblioteket; ingen kunstig kobling.
 
