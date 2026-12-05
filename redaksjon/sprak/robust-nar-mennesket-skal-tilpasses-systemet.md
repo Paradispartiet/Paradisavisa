@@ -2,7 +2,7 @@
 
 **Sjanger:** Begrepskritikk / Kultur → Språk  
 **Status:** Kildebelagt tekstutkast, ikke godkjent eller publisert.  
-**Avgrensning:** Begrepsbruk i arbeidsmiljø, norsk skole og samfunnsberedskap.
+**Avgrensning:** Begrepsbruk i arbeidsmiljø, arbeidslinjens politiske språk, norsk skole og samfunnsberedskap.
 
 **Ingress:** Vi skal bli mer robuste, mestre motgang og tåle omstilling. Men når menneskers motstandskraft blir et mål i seg selv, risikerer vi å overse forholdene som gjør hverdagen unødvendig belastende. Kanskje er det noen ganger systemet som trenger å bli mer robust.
 
@@ -25,6 +25,38 @@ Fra 1. januar 2026 ble kravene til psykososialt arbeidsmiljø presisert. I [fors
 Tenk deg et kundesenter der antallet samtidige oppgaver øker mens tiden mellom henvendelsene blir kortere. Et kurs i å håndtere stress kan være nyttig. Men om problemet hovedsakelig skyldes urealistisk oppgavemengde, er det også nødvendig å undersøke bemanning, arbeidsflyt og forventninger. Dette er et konstruert eksempel, ikke en beskrivelse av en bestemt arbeidsplass.
 
 Språklig kan en organisatorisk utfordring bli gjort om til et individuelt utviklingsmål. «Vi trenger mer robuste medarbeidere» svarer ikke på spørsmålet om belastningen er forsvarlig. Det betyr ikke at den som bruker uttrykket, nødvendigvis har til hensikt å skyve fra seg ansvar.
+
+## En jobb å gå til – arbeidslinjen som språk
+
+I norsk politikk er lønnsarbeid både et økonomisk spørsmål og et spørsmål om deltakelse. Men arbeidsevne, faktisk sysselsetting og menneskeverd er forskjellige størrelser. En person kan ønske å arbeide uten å finne en tilgjengelig jobb, og en person kan bidra til fellesskapet uten å være lønnsmottaker.
+
+Erna Solbergs formuleringer over flere år viser hvordan arbeidsdeltakelse får en sentral plass i politisk argumentasjon. [Høyres omtale av Solbergs arbeidslivspolitikk i 2016](https://hoyre.no/arkiv/nye-jobber-og-flere-i-arbeid/) framhever tilgang til arbeid som regjeringens viktigste oppgave. I [Høyres landsmøtereferat 17. mars 2019](https://hoyre.no/arkiv/hoyre-kommuner-skal-vaere-ja-kommuner/) omtales skillet mellom personer med og uten jobb som det største i Norge. I tilknytning til forslaget om utvidet aktivitetsplikt bruker hun også uttrykket «Å stille er å bry seg».
+
+I [Høyres omtale av Solbergs tale 13. juni 2021](https://hoyre.no/2021/06/13/erna-med-hoyres-plan-for-flere-jobber/) sier Solberg: «Jeg mener at alle som kan jobbe, bør jobbe.» I [Stortingets referat 3. oktober 2024](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2024-2025/refs-202425-10-03/?m=1&t-id=154631-ELW) sier hun: «Vi må stimulere til at folk kommer raskere tilbake i jobb.» Den siste formuleringen kommer i en diskusjon om sykelønn og om hvordan arbeidsgivere kan få sterkere insentiver til å tilrettelegge.
+
+Utsagnene har forskjellige funksjoner. Det første prioriterer en politisk oppgave, det neste setter et sosialt skille i sentrum, mens de øvrige uttrykker forventninger om deltakelse, aktivitet eller tilbakevending. Det er ikke det samme som at Solberg har sagt at mennesker uten lønnsarbeid har mindre verdi. Spørsmålet for språkanalysen er hvilke andre former for deltakelse som blir mindre synlige dersom jobb gjøres til den dominerende målestokken.
+
+Uttrykket «Å stille er å bry seg» setter krav og omsorg i forbindelse med hverandre. Et tilpasset krav kan være del av god oppfølging. Men om det faktisk hjelper, avhenger av den enkeltes situasjon, kvaliteten på tilbudet og hva som skjer dersom kravet ikke kan oppfylles. Formuleringen i seg selv kan ikke avgjøre dette.
+
+## Stå opp om morran – et uttrykk på tvers av partier
+
+I [Vedums finanstale 6. oktober 2023](https://www.regjeringen.no/no/aktuelt/finanstalen2/id2998891/) og [Støres landsmøtetale 3. april 2025](https://www.arbeiderpartiet.no/arrangementer/landsmote/landsmote-2025/jonas-gahr-stores-tale-til-landsmotet-3-april-2025/) finner vi samme formulering: «Derfor må det lønne seg å stå opp om morgenen.» Vedum knytter den til arbeid, inntekt og et sikkerhetsnett for dem som ikke kan jobbe. Støre bruker den i en argumentasjon om lønn, fordeling og kjøpekraft. Formuleringen er ikke dokumentert som et Solberg-sitat i dette kildeutvalget.
+
+Den muntlige varianten «stå opp om morran» gjør en sammensatt økonomisk og sosial problemstilling til et hverdagsbilde. Bildet kan fungere som anerkjennelse av arbeidsinnsats. Det kan også oppfattes som en motsetning mellom dem som står opp og gjør sin plikt, og dem som ikke gjør det. Det siste er en mulig tolkning av metaforen, ikke et bevis for avsenderens hensikt. [FriFagbevegelses intervju med Tonje Brenna i 2024](https://www.frifagbevegelse.no/hk-nytt/tonje-brenna-jobbet-pa-bensinstasjon-og-hun-elsket-det/300733) viser dessuten at Brenna avviser å ha bedt folk om å stå opp om morran; uttrykket bør derfor ikke gjengis som hennes direkte oppfordring.
+
+Arbeidslinjen er ikke bare et slagord. [Meld. St. 33 (2023–2024), kapittel 3](https://www.regjeringen.no/no/dokumenter/meld.-st.-33-20232024/id3052167/?ch=3) begrunner høy sysselsetting med blant annet inntekt, velferdsfinansiering og framtidig tilgang til arbeidskraft. Meldingen drøfter også arbeidsmarkedstiltak og støtte til inkludering. I [FrPs omtale av arbeidsinsentiver i 2024](https://www.frp.no/nyheter/den-norske-modellen-har-blitt-en-fattigdomsfelle) vektlegger FrP økonomiske insentiver og risikoen for at overgang fra ytelser til arbeid kan gi lavere inntekt i enkelte tilfeller.
+
+Det finnes likevel reell uenighet om hvor mye vi bør arbeide og hvordan deltakelse skal organiseres. [MDGs arbeidslivspolitikk](https://mdg.no/politikk/arbeidsliv) framhever blant annet forsøk med kortere arbeidstid og bedre tilpasning til ulike livssituasjoner. De dokumenterte eksemplene viser et bredt politisk fokus på arbeid, men er ikke en fullstendig kartlegging av alle partier eller hvor ofte formuleringene brukes.
+
+## Arbeid uten lønn – og arbeid som må kunne vare
+
+Det er forskjell på å stå opp, å utføre arbeid og å være registrert som sysselsatt. En som pleier et sykt familiemedlem, følger opp et barn med omfattende hjelpebehov eller gjør frivillig arbeid, kan ha en krevende hverdag uten at innsatsen gir en lønnsslipp.
+
+I [SSBs levekårsundersøkelse om ulønnet omsorgsarbeid, 2019](https://www.ssb.no/helse/artikler-og-publikasjoner/ufore-og-deltidsansatte-gjor-mest-ulonnet-omsorgsarbeid), publisert i 2020 med tall fra 2019, var andelen som regelmessig ga ulønnet hjelp eller tilsyn 25 prosent i kategorien ufør eller ikke i stand til å arbeide, 23 prosent blant deltidsarbeidende og 17 prosent blant heltidsarbeidende. Undersøkelsen påviser ikke at omsorgsarbeid er årsaken til forskjellene eller at de samme personene har kapasitet til ordinært lønnsarbeid. Den synliggjør likevel en form for aktivitet som ikke kan leses direkte ut av sysselsettingstallene.
+
+Når arbeid er viktig både for den enkelte og for samfunnets finansiering, er det også relevant å spørre hvilke arbeidsplasser folk skal inn i. Finnes det oppgaver som er tilpasset funksjonsevnen? Er arbeidstiden, tempoet og kravene forsvarlige? Kan mennesker delta over tid uten at helsen forverres? Disse spørsmålene handler om arbeidslivets robusthet, ikke bare om den enkeltes.
+
+Et mer presist språk skiller derfor mellom muligheten til å arbeide, ønsket om å arbeide, plikten til å medvirke, verdien av ulønnet innsats og retten til inntektssikring. Det gjør det mulig å diskutere både arbeidslinjens økonomiske begrunnelser og dens praktiske konsekvenser, uten å bruke arbeidsstatus som mål på menneskeverd.
 
 ## Livsmestring – en ferdighet eller et miljø?
 
@@ -75,7 +107,7 @@ Et samfunn blir ikke nødvendigvis mer robust av at hver enkelt må tåle stadig
 
 ---
 
-**Kildegrunnlag:** Ti eksterne kildesider lenket i teksten, kontrollert 4. desember 2026. Retningslinjer, regelverk, forskningsfunn og politiske planer er holdt fra hverandre. Artikkelen er en begrepsanalyse, ikke en undersøkelse av hvor utbredt individualiserende språkbruk er.
+**Kildegrunnlag:** 21 eksterne kildesider lenket i teksten. Elleve nye kildesider om arbeidslinjen og ulønnet arbeid er gjennomgått 5. desember 2026. Politiske utsagn og programtekster dokumenterer argumentasjon og prioriteringer, ikke effekten av politikken. Retningslinjer, regelverk, forskningsfunn og politiske planer er holdt fra hverandre. Artikkelen er en begrepsanalyse, ikke en undersøkelse av hvor utbredt individualiserende språkbruk er.
 
 **AHA-referanser:** [Versjonsfestet klisjébibliotek](https://github.com/Paradispartiet/EchoNet/blob/89059781a420b92065f5153276e2d73640f2fcce/knowledge/klisjebibliotek/nb.json), kl-00003 og kl-00080, revisjon 89059781a420b92065f5153276e2d73640f2fcce. Interne arbeidsutkast, kun tematisk inspirasjon.
 
