@@ -60,7 +60,7 @@ class PlanleggLydTest(unittest.TestCase):
         self.assertNotIn("audioUrl", result["items"][0])
         self.assertNotIn("speechText", result["items"][0])
 
-    def test_redaksjonell_holdbarhet_en_til_sju_dager(self):
+    def test_redaksjonell_holdbarhet_en_til_fjorten_dager(self):
         original = sample()
         _, _, _, publisert, expiry, _ = module.kontroller_kilde(original)
         self.assertEqual(expiry, dt.date(2026, 11, 12))
@@ -68,7 +68,9 @@ class PlanleggLydTest(unittest.TestCase):
             ("2026-11-10", "2026-11-10"),
             ("2026-11-14", "2026-11-14"),
             ("2026-11-16", "2026-11-16"),
-            ("2026-11-17", "2026-11-16"),
+            ("2026-11-17", "2026-11-17"),
+            ("2026-11-23", "2026-11-23"),
+            ("2026-11-24", "2026-11-23"),
         ]:
             row = {**original, "expires": exp}
             self.assertEqual(module.kontroller_kilde(row)[4].isoformat(), forventet)

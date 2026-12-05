@@ -65,7 +65,7 @@ test("Kun intern D2-lydpakke og stengt release-gate aksepteres",()=>{
   assert.throws(()=>verifyPrivateManifest(manifest([{...row("a"),
       candidateFile:"lyd/../../hemmelig.mp3"}]),gate));
   assert.throws(()=>verifyPrivateManifest(manifest([{...row("a"),audioUrl:"https://evil.example.org"}]),gate));
-  assert.throws(()=>verifyPrivateManifest(manifest([{...row("a"),expires:"2026-11-20"}]),gate));
+  assert.throws(()=>verifyPrivateManifest(manifest([{...row("a"),expires:"2026-11-24"}]),gate));
   assert.throws(()=>verifyPrivateManifest(manifest([{...row("a"),date:"2026-02-30"}]),gate));
 });
 
@@ -75,6 +75,8 @@ test("Dato følger Oslo, inklusive ved midnatt og sesongtid",()=>{
   assert.equal(current(row("a","2026-11-10","2026-11-16"),"2026-11-16"),true);
   assert.equal(current(row("a","2026-11-10","2026-11-16"),"2026-11-17"),false);
   assert.equal(current(row("a","2026-11-10","2026-11-16"),"2026-11-09"),false);
+  assert.equal(current(row("a","2026-11-10","2026-11-23"),"2026-11-23"),true);
+  assert.equal(current(row("a","2026-11-10","2026-11-24"),"2026-11-24"),false);
 });
 
 test("Ikke autoplay; brukerklikk starter første aktuelle MP3 med riktig metadata",async()=>{

@@ -26,9 +26,9 @@ def er_aktuell(notis: dict, idag: dt.date) -> bool:
     try:
         publisert = dt.date.fromisoformat(notis["date"])
         # Speil den publiserte radioens tre-dagersstandard.
-        # Redaksjonell expires kan utvide til maks sju kalenderdager.
+        # Redaksjonell expires kan utvide til maks 14 kalenderdager.
         alder = (idag - publisert).days
-        if alder not in range(7 if notis.get("expires") else 3):
+        if alder not in range(14 if notis.get("expires") else 3):
             return False
         if notis.get("expires") and idag > dt.date.fromisoformat(notis["expires"]):
             return False

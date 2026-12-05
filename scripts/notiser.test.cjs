@@ -232,8 +232,9 @@ test("Tre kalenderdager er standard, mens godkjent expires kan overstyre", () =>
   assert.equal(fersk({ ...note, expires:"2026-11-10" }, new Date(2026, 10, 11)), false);
   assert.equal(fersk({ ...note, expires:"2026-11-13" }, new Date(2026, 10, 13)), true);
   assert.equal(fersk({ ...note, expires:"2026-11-15" }, new Date(2026, 10, 15)), true);
-  assert.equal(fersk({ ...note, expires:"2026-11-16" }, new Date(2026, 10, 16)), false,
-    "Sju kalenderdager er en hard grense selv med senere expires");
+  assert.equal(fersk({ ...note, expires:"2026-11-30" }, new Date(2026, 10, 22)), true);
+  assert.equal(fersk({ ...note, expires:"2026-11-30" }, new Date(2026, 10, 23)), false,
+    "14 kalenderdager er en hard grense selv med senere expires");
   assert.equal(fersk({ ...note, expires:"2026-11-31" }, new Date(2026, 10, 9)), false);
 });
 
@@ -346,7 +347,7 @@ test("Seks nyheter har originalkilde, riktig dato og redaksjonelt avgrenset hold
   assert.equal(items.find(x => x.id === keys[2]).expires, "2026-11-14");
   assert.equal(items.find(x => x.id === keys[3]).expires, "2026-11-16");
   assert.equal(fersk(items.find(x => x.id === keys[3]), new Date(2026, 10, 17)), false,
-    "Selv framtidige møter må ikke beholde foreldet notis utover sju dager");
+    "Selv framtidige møter må ikke beholde foreldet notis utover eksplisitt utløpsdato");
 });
 
 test("Posten-streiken har riktig klokkeslett, kildelenke og dato", () => {

@@ -15,7 +15,7 @@
 
 ## 2. Bekreftet utgangspunkt
 
-- `script.js` henter `notiser.json`, filtrerer etter `isNotisAktuell()` (datert, gyldig og under syv dager; valgfritt `expires`) og tilbyr allerede Web Speech.
+- `script.js` henter `notiser.json`, filtrerer etter `isNotisAktuell()` (datert, gyldig, tre dager normalt; eksplisitt `expires` maks 14 dager) og tilbyr allerede Web Speech.
 - Nåværende radio bruker `SpeechSynthesisUtterance` og `speechSynthesis.getVoices()`, setter `lang = "nb-NO"`, leser i serie og sjekker kilden mellom rundene.
 - Radio stoppes på `pagehide`; Web Speech er derfor **ikke** en stabil løsning ved sidetransisjon/låseskjerm.
 - GitHub Pages gir statisk levering, ikke et kontinuerlig lydsignal. GitHub oppgir maks 1 GB publisert nettsted og myk månedsgrense på 100 GB trafikk (sjekk før skalering).
@@ -90,7 +90,7 @@ Godkjente notiser (notiser.json)
 
 1. Kjør lydgenerering **etter godkjent endring på main** og manuelt via `workflow_dispatch`, ikke på vilkårlige nyhetsutkast.
 2. Bruk en låst modellversjon og kontroller lisens, hash, dato, `expires`, filstørrelse og den faktiske notisteksten.
-3. Generer bare endret lyd; behold kun ferskt innhold i **publisert nettstedspakke** (normalt sju dager eller kortere ved `expires`).
+3. Generer bare endret lyd; behold kun ferskt innhold i **publisert nettstedspakke** (normalt tre dager; individuelt `expires` maks 14 dager).
 4. Unngå å committe en stadig voksende lydhistorikk til `main`. Utred bygging av en Pages-artifakt med lyd og manifest fra Action-jobben. Migrer ikke eksisterende Pages-publisering før separat kontroll har bevist at hele avisa fortsatt leveres.
 5. Ha en fungerende rollback til tidligere nettstedspakke og Web Speech som fallback hvis lydbygget feiler.
 6. Mål nettstedstørrelse og trafikk; stopp og vurder annen gratis distribusjon før Pages-grenser overskrides.

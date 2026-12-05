@@ -26,7 +26,7 @@ function current(item,day) {
   if(!item||!validDate(day)||!validDate(item.date)||!validDate(item.expires))return false;
   const t=Date.parse(day+"T00:00:00Z"),a=Date.parse(item.date+"T00:00:00Z");
   const b=Date.parse(item.expires+"T00:00:00Z");
-  return t>=a&&t<=b&&t-a<=6*86400000;
+  return t>=a&&t<=b&&t-a<=13*86400000;
 }
 function verifyPrivateManifest(manifest,gate) {
   if(!gate||gate.publicAudioEnabled!==false||gate.modelRightsStatus!=="PENDING"||
@@ -53,7 +53,7 @@ function verifyPrivateManifest(manifest,gate) {
       throw Error("Utrygg, ugyldig eller duplisert MP3-post");
     const span=(Date.parse(item.expires+"T00:00:00Z")-
                 Date.parse(item.date+"T00:00:00Z"))/86400000;
-    if(span<0||span>6)throw Error("Lydposten er gyldig for lenge");
+    if(span<0||span>13)throw Error("Lydposten er gyldig for lenge");
     ids.add(item.id);files.add(item.candidateFile);
     return Object.freeze({id:item.id,category:item.category,date:item.date,
       expires:item.expires,candidateFile:item.candidateFile,

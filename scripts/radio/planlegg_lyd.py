@@ -55,9 +55,9 @@ def kontroller_kilde(item: dict) -> tuple[str, str, str, dt.date, dt.date, str]:
         raise ValueError("Ugyldig redaksjonelt speechText")
     published = streng_dato(item.get("date"))
     # Tre kalenderdager er standard; eksplisitt redaksjonelt utløp
-    # kan kortes ned eller forlenges til maks sju kalenderdager.
+    # kan kortes ned eller forlenges til maks 14 kalenderdager.
     expires = streng_dato(item["expires"]) if item.get("expires") else published + dt.timedelta(days=2)
-    expires = min(expires, published + dt.timedelta(days=6))
+    expires = min(expires, published + dt.timedelta(days=13))
     if expires < published:
         raise ValueError("Notisens utløpsdato er før publiseringsdato")
     return category.strip(), text.strip(), url, published, expires, tilpass_uttale(item)

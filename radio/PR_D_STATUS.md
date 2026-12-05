@@ -8,7 +8,7 @@ Ved endringer i den publiserte kilden notiser.json på main (eller manuell workf
 
 - Leser kildekontrollerte notiser fra samme fil som nettavisa bruker.
 - Validerer kategori, tekst, dato, HTTPS-kilde og eventuelt redaksjonelt speechText.
-- Tar bare med notiser som fortsatt er aktuelle **på norsk lokal dato** (Europe/Oslo), maks syv kalenderdager og eventuelt kortere ved expires.
+- Tar bare med notiser som fortsatt er aktuelle **på norsk lokal dato** (Europe/Oslo), normalt tre kalenderdager, individuelt expires maks 14 kalenderdager.
 - Lager stabile notis-ID-er fra kategori/dato/kilde. Endringer i uttaletekst gir ny **contentHash** og nytt filnavn for lyden, men beholder samme ID.
 - Bruker låst stemmerevisjon og versjonert kvalitetsprofil, slik at skifte av stemme eller synteseoppsett gir nye lydfiler.
 - Produserer bare **privat kandidatliste** (radio-kandidat/manifest.json) lagret som GitHub Actions-artifakt i syv dager.
