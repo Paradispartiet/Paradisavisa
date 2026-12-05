@@ -47,9 +47,13 @@ Det er forskjell på å få flere mennesker inn i arbeidslivet og å øke mengde
 
 I [VGs omtale 8. februar 2012](https://www.vg.no/nyheter/i/n812Q/solberg-vil-oeke-pensjonsalderen) støttet hun budskapet om lengre yrkesliv, med et uttrykkelig forbehold om frivillighet. Under fremleggingen av Perspektivmeldingen i 2017 argumenterte hun i [et intervju med E24](https://e24.no/norsk-oekonomi/i/m6bPQq/kan-gaa-150-mrd-i-minus-i-2060-slik-vil-erna-lukke-gapet) for større arbeidsinnsats fremfor økte skatter. Hun pekte blant annet på overgang fra deltid til heltid og senere avgang fra arbeidslivet.
 
+På NHOs årskonferanse 9. januar 2018 brukte Solberg en annen metafor. Ifølge [E24s samtidige referat](https://e24.no/karriere-og-ledelse/i/xRBmR8/solberg-kvinner-som-jobber-heltid-kan-vaere-en-gullgruve-for-norge) sa hun: «Kvinner som jobber heltid kan være en gullgruve for det norske samfunnet». Hun viste til en beregning der overgang fra deltid til heltid blant kvinner kunne øke de samlede arbeidstimene med åtte prosent. Hun oppfordret samtidig arbeidsgiverne til å skape jobber og inkludere mennesker med nedsatt funksjonsevne, utenlandsk bakgrunn eller hull i CV-en.
+
+Gullgruvemetaforen framhever den økonomiske verdien av mer lønnet arbeid. Men den sier ikke hva som skjer med omsorgsoppgaver, restitusjon eller annen ulønnet aktivitet når arbeidstiden øker. Heltid kan gi bedre inntekt og pensjonsopptjening, og er ønsket av mange. Det er likevel forskjell på å tilby heltid til personer som ønsker det, og å legge til grunn at alle deltidsansatte kan eller bør arbeide full tid.
+
 På Arendalsuka 14. august 2018 presenterte Solberg et regneeksempel der normalarbeidsuken måtte øke fra 37,5 til 43 timer dersom sysselsettingsandelen ikke steg og finansieringsbehovet skulle dekkes gjennom arbeidsinnsats. [NTBs samtidige omtale](https://frifagbevegelse.no/nyheter/solberg-advarer-43-timers-arbeidsuke-hvis-ikke-flere-begynner-a-jobbe-6.158.572772.3d92aab896) dokumenterer utspillet. Den 23. august [presiserte hun](https://www.frifagbevegelse.no/forside/solberg-ingen-onsker-43-timers-normalarbeidsuke/393478) at dette var en illustrasjon, ikke et forslag om lengre normalarbeidsuke. Hun ville primært øke sysselsettingen og effektivisere offentlig sektor.
 
-I [Stortingets spørretime 4. oktober 2018](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2018-2019/refs-201819-10-04/?m=1&t-id=111948-JSEJ) sa hun: «Man kan jobbe mindre, men det betyr en stor velferdsnedgang og mindre pensjoner i fremtiden.» Hun svarte på en diskusjon om kortere arbeidstid, med henvisning til svakere produktivitetsvekst og befolkningens aldring. Hun åpnet også for at høyere produktivitetsvekst kunne gi rom for et valg mellom arbeid og fritid.
+I [trontaledebatten på Stortinget 4. oktober 2018](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2018-2019/refs-201819-10-04/?m=1&t-id=111948-JSEJ) sa hun: «Man kan jobbe mindre, men det betyr en stor velferdsnedgang og mindre pensjoner i fremtiden.» Hun svarte på en diskusjon om kortere arbeidstid, med henvisning til svakere produktivitetsvekst og befolkningens aldring. Hun åpnet også for at høyere produktivitetsvekst kunne gi rom for et valg mellom arbeid og fritid.
 
 I [Stortingets spørretime 17. februar 2021](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2020-2021/refs-202021-02-17/?m=1) framhevet hun økt sysselsetting og et pensjonssystem som stimulerer til arbeid, samtidig som hun understreket at flere virkemidler enn pensjonsendringer var relevante for fremtidens finansieringsbehov.
 
@@ -59,7 +63,7 @@ I [Abelias referat fra HR-konferansen i november 2023](https://www.abelia.no/nyh
 
 ## Når et regneeksempel blir en nødvendighet
 
-[Perspektivmeldingen 2017, kapittel 11](https://www.regjeringen.no/no/dokumenter/meld.-st.-29-20162017/id2546674/?ch=11), inneholder et scenario hvor antall arbeidstimer per innbygger må øke med 13 prosent fra utgangspunktet i 2017 til 2060 dersom hele det beregnede finansieringsbehovet skal møtes med økt arbeidsinnsats. Dette er ikke et ubetinget krav til hver enkelt arbeidstaker, og heller ikke en måling av fremtidens faktiske behov.
+[Perspektivmeldingen 2017, kapittel 11](https://www.regjeringen.no/no/dokumenter/meld.-st.-29-20162017/id2546674/?ch=11), inneholder et scenario hvor antall arbeidstimer per innbygger i alderen 15–74 år må øke med 13 prosent fra utgangspunktet i 2017 til 2060 dersom hele det beregnede finansieringsbehovet skal møtes med økt arbeidsinnsats. Dette er ikke et ubetinget krav til hver enkelt arbeidstaker, og heller ikke en måling av fremtidens faktiske behov.
 
 | Uttrykk | Hva det kan bety i praksis |
 | --- | --- |
@@ -101,7 +105,7 @@ I 2014 publiserte SSB rapporten [Må vi jobbe mer? Konsekvenser av mindre materi
 
 I forløpet med redusert arbeidstid ville privat forbruk per innbygger i 2060 være 32 prosent lavere enn i forløpet uten reduksjonen. Likevel ville det være nesten dobbelt så høyt som på rapportens daværende utgangspunkt. Forutsetningene inkluderte en årlig produktivitetsvekst på 2 prosent i privat sektor og 0,5 prosent i offentlig sektor.
 
-Rapporten fant samtidig at en videreføring av velferdsordningene ville kreve betydelig høyere skatter i forløpet med kortere arbeidstid. Den fant altså ikke en kostnadsfri løsning. Den illustrerte en mulig avveining mellom privat forbruk, fritid og finansiering av velferdsstaten.
+Rapporten fant samtidig at en videreføring av velferdsordningene ville kreve betydelig høyere skatter i forløpet med kortere arbeidstid. Den illustrerte skattesatsen på husholdningenes inntekter måtte i 2060 ligge ti prosentpoeng over satsen i forløpet uten arbeidstidsreduksjon. Dette er en beregnet modellskatt, ikke et forslag til en bestemt endring i dagens inntektsskatt. Den fant altså ikke en kostnadsfri løsning. Den illustrerte en mulig avveining mellom privat forbruk, fritid og finansiering av velferdsstaten.
 
 Dette er et historisk modellscenario, ikke en oppdatert prognose. SSBs antakelser om vekst kan ikke uten videre overføres til dagens økonomi.
 
@@ -113,7 +117,15 @@ Meldingen illustrerer dessuten en konkret utfordring med arbeidskraft i helse og
 
 I et alternativt forløp med høyere offentlig produktivitetsvekst begrenses økningen i helse- og omsorgssysselsetting til rundt 135 000. Dette forløpet fordeler gevinstene mellom tjenestestandard og redusert arbeidskraftbruk. Tallene er modellillustrasjoner, ikke sikre prognoser eller faktiske ledige stillinger.
 
+[Nasjonalbudsjettet 2025, kapittel 3](https://www.regjeringen.no/no/dokumenter/meld.-st.-1-20242025/id3056833/?ch=3) omtaler om lag 100 000 deltidsarbeidende som ønsket lengre arbeidstid. Dette illustrerer at økt arbeidsinnsats også kan handle om å møte arbeidstakernes egne ønsker, ikke bare å stille sterkere krav. Tallet er et anslag fra budsjettets kildeperiode, ikke en opptelling for 2026.
+
 Det er derfor utilstrekkelig å forestille seg at penger alene løser problemet. En kommune kan ha penger til en sykepleierstilling uten å finne en kvalifisert person til den. Og teknologien kan avlaste en del oppgaver uten å erstatte behovet for menneskelig omsorg.
+
+## Velferd betyr mer enn inntekt
+
+I [Perspektivmeldingen 2024, kapittel 6](https://www.regjeringen.no/no/dokumenter/meld.-st.-31-20232024/id3049290/?ch=6), skiller regjeringen mellom materielle goder og en bredere forståelse av velferd som også omfatter helse, trygghet, sosiale nettverk og naturgoder. Meldingen påpeker at mer tid med familien kan være et gode selv om valget innebærer lavere inntekt og i enkelte tilfeller større målt økonomisk ulikhet.
+
+Dermed er heller ikke de offentlige langtidsanalysene begrenset til tanken om at størst mulig lønnsarbeid alltid gir størst mulig velferd. Det er forskjell på offentlig finansiering, materiell levestandard og opplevd livskvalitet. Endringer i den ene størrelsen sier ikke alene hvordan de andre utvikler seg.
 
 ## Hvem får tiden som teknologien frigjør?
 
@@ -182,7 +194,7 @@ Vi bør kunne diskutere arbeidslinjen uten å forveksle en ledig stilling med en
 
 ---
 
-**Kildegrunnlag:** 34 eksterne kildesider lenket i teksten, gjennomgått 5. desember 2026. Talene dokumenterer offentlige formuleringer, partienes egne sider dokumenterer deres oppgitte standpunkter, SSB dokumenterer avgrensede statistiske mål, og IPS-evalueringen gjelder en konkret studie. Ingen påstand om målt frekvens av politiske uttrykk, alle partiers nåværende politikk eller årsakssammenheng mellom retorikk og helse.
+**Kildegrunnlag:** 37 eksterne kildesider lenket i teksten. Ny kontroll 5. desember 2026 av Solbergs 2018-uttalelser, arbeidstidshistorikken, Perspektivmeldingene 2017 og 2024 og SSBs modellscenario fra 2014. Redaksjonell sluttkontroll av øvrige kildeadresser og ordrette sitater gjenstår. Talene dokumenterer offentlige formuleringer, partienes egne sider dokumenterer deres oppgitte standpunkter, SSB dokumenterer avgrensede statistiske mål, og IPS-evalueringen gjelder en konkret studie. Ingen påstand om målt frekvens av politiske uttrykk, alle partiers nåværende politikk eller årsakssammenheng mellom retorikk og helse.
 
 **Forhold til Robust:** Denne saken utdyper språkets historie, forskjellene mellom politiske begrunnelser, statistikkens definisjoner og konkrete tiltak. Den eksisterende Robust-artikkelen beholdes uendret.
 
