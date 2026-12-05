@@ -22,9 +22,9 @@ En metafor kan gjøre denne politikken lettere å formidle, men kan ikke erstatt
 
 ## Erna Solberg: arbeid, frihet, fellesskap
 
-I talen [Kunnskap og konkurransekraft fra 2012](https://www.virksommeord.no/talar/kunnskap-og-konkurransekraft) knytter Erna Solberg arbeid til frihet, evner, sosial tilhørighet og finansiering av fellesgoder. Hun bruker også skippertaket som et positivt bilde på kollektiv innsats.
+I talen [Kunnskap og konkurransekraft fra 2012](https://www.virksommeord.no/talar/kunnskap-og-konkurransekraft) knytter Erna Solberg arbeid til frihet, evner, sosial tilhørighet og finansiering av fellesgoder.
 
-I [regjeringens tiltredelseserklæring 18. oktober 2013](https://www.regjeringen.no/no/aktuelt/tiltredelseserklaring-fra-regjeringen-so/id744122/) sier hun at en jobb gir utvikling, fellesskap og trygghet. Hun knytter samtidig sysselsetting til velferdssamfunnets finansiering og bruker formuleringen «verdier må skapes før de kan deles».
+I [regjeringens tiltredelseserklæring 18. oktober 2013](https://www.regjeringen.no/no/aktuelt/tiltredelseserklaring-fra-regjeringen-so/id744122/) sier hun at en jobb gir utvikling, fellesskap og trygghet. Hun knytter samtidig sysselsetting til finansieringen av velferden og bruker formuleringen «verdier må skapes før de kan deles». Erklæringen fremhever også økt bruk av aktivitetskrav og at det skal lønne seg å jobbe, sammen med et mål om et arbeidsliv der også funksjonshemmede kan delta.
 
 I [omtalen av Perspektivkonferansen i 2016](https://hoyre.no/arkiv/nye-jobber-og-flere-i-arbeid/) framhever hun jobbskaping som regjeringens viktigste oppgave. I [nyttårstalen samme år](https://hoyre.no/arkiv/nyttaarstale-2016-statsminister-erna-solberg/) oppfordrer hun også arbeidsgivere til å gi personer med hull i CV-en og flyktninger en sjanse. Arbeidsgivernes ansvar er altså også synlig i dette materialet.
 
@@ -51,11 +51,13 @@ På NHOs årskonferanse 9. januar 2018 brukte Solberg en annen metafor. Ifølge 
 
 Gullgruvemetaforen framhever den økonomiske verdien av mer lønnet arbeid. Men den sier ikke hva som skjer med omsorgsoppgaver, restitusjon eller annen ulønnet aktivitet når arbeidstiden øker. Heltid kan gi bedre inntekt og pensjonsopptjening, og er ønsket av mange. Det er likevel forskjell på å tilby heltid til personer som ønsker det, og å legge til grunn at alle deltidsansatte kan eller bør arbeide full tid.
 
-På Arendalsuka 14. august 2018 presenterte Solberg et regneeksempel der normalarbeidsuken måtte øke fra 37,5 til 43 timer dersom sysselsettingsandelen ikke steg og finansieringsbehovet skulle dekkes gjennom arbeidsinnsats. [NTBs samtidige omtale](https://frifagbevegelse.no/nyheter/solberg-advarer-43-timers-arbeidsuke-hvis-ikke-flere-begynner-a-jobbe-6.158.572772.3d92aab896) dokumenterer utspillet. Den 23. august [presiserte hun](https://www.frifagbevegelse.no/forside/solberg-ingen-onsker-43-timers-normalarbeidsuke/393478) at dette var en illustrasjon, ikke et forslag om lengre normalarbeidsuke. Hun ville primært øke sysselsettingen og effektivisere offentlig sektor.
+På Arendalsuka 14. august 2018 presenterte Solberg et regneeksempel der normalarbeidsuken måtte øke fra 37,5 til 43 timer dersom sysselsettingsandelen ikke steg og finansieringsbehovet skulle dekkes gjennom arbeidsinnsats. [NTBs samtidige omtale](https://frifagbevegelse.no/nyheter/solberg-advarer-43-timers-arbeidsuke-hvis-ikke-flere-begynner-a-jobbe-6.158.572772.3d92aab896) dokumenterer utspillet. Den 23. august [presiserte hun](https://www.frifagbevegelse.no/forside/solberg-ingen-onsker-43-timers-normalarbeidsuke/393478) at dette var en illustrasjon, ikke et forslag om lengre normalarbeidsuke. Hun ville primært øke sysselsettingen og effektivisere offentlig sektor. [Høyres eget referat fra Arendalsuka](https://hoyre.no/arkiv/arbeid-sikrer-fremtidens-velferd/) gir et utfyllende bilde av talen: Solberg argumenterte også for kompetanseutvikling og inkludering i et arbeidsmarked i endring. Dermed er det nødvendig å skille retorikken om økt arbeidsinnsats fra virkemidlene som skal gjøre deltakelse mulig.
 
 I [trontaledebatten på Stortinget 4. oktober 2018](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2018-2019/refs-201819-10-04/?m=1&t-id=111948-JSEJ) sa hun: «Man kan jobbe mindre, men det betyr en stor velferdsnedgang og mindre pensjoner i fremtiden.» Hun svarte på en diskusjon om kortere arbeidstid, med henvisning til svakere produktivitetsvekst og befolkningens aldring. Hun åpnet også for at høyere produktivitetsvekst kunne gi rom for et valg mellom arbeid og fritid.
 
-I [Stortingets spørretime 17. februar 2021](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2020-2021/refs-202021-02-17/?m=1) framhevet hun økt sysselsetting og et pensjonssystem som stimulerer til arbeid, samtidig som hun understreket at flere virkemidler enn pensjonsendringer var relevante for fremtidens finansieringsbehov.
+I [Stortingets muntlige spørretime 17. februar 2021](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2020-2021/refs-202021-02-17/?m=1) beskrev Solberg selv budskapet om skillet mellom dem med og uten jobb som et «mantraet jeg har gjentatt i mange år fra denne talerstolen». Det gir et særskilt belegg for at dette var en bevisst tilbakevendende formulering, selv om det ikke angir hvor ofte hun brukte den. Senere i samme spørretime begrunnet hun arbeidsinsentivene i pensjonssystemet blant annet med at yngre generasjoner ville måtte stå lenger i arbeid, og understreket at også andre tiltak for å øke sysselsettingen var nødvendige.
+
+I [Høyres omtale av Solbergs sentralstyretale i juni 2021](https://hoyre.no/2021/06/13/erna-med-hoyres-plan-for-flere-jobber/) sier hun dessuten: «Jeg mener at alle som kan jobbe, bør jobbe.» Uttrykket bør leses med forbeholdet hun selv setter: arbeidsevne. Men hva det betyr å kunne jobbe, kan avhenge av oppgaven, helsen, graden av tilrettelegging og hvilke stillinger som finnes.
 
 På [Høyres landsmøte 24. mars 2023](https://hoyre.no/2023/03/24/erna-solberg-vi-vet-at-det-er-mulig-a-skape-et-bedre-norge/) omformulerte hun det tradisjonelle slagordet om arbeid til alle: «Arbeidskraft til alle er jobb nummer én.» Forskjellen er språklig interessant: Den første formuleringen tar utgangspunkt i menneskers tilgang til jobb, den andre i virksomheters og samfunnets tilgang til arbeidskraft. I samme tale argumenterte hun for inkludering og fleksible ordninger for eldre som ønsket å fortsette i jobb.
 
@@ -93,7 +95,7 @@ Ifølge [Store norske leksikons historikk om arbeidstid](https://snl.no/arbeidst
 | 1959 | 45 timer |
 | 1968 | 42,5 timer |
 | 1977 | 40 timer (arbeidsmiljølovens hovedgrense) |
-| 1987 | 37,5 timer (avtalt normalarbeidstid etter tariffreformen) |
+| 1987 | 37,5 timer (avtalt normalarbeidstid etter tariffoppgjøret i 1986) |
 
 De historiske reformene omfattet ikke alle yrkesgrupper samtidig. Tallene beskriver normalarbeidstid, ikke faktisk arbeidstid for alle sysselsatte. [Arbeidstilsynets veiledning](https://www.arbeidstilsynet.no/arbeidstid-og-organisering/arbeidstid/) skiller fortsatt mellom lovens ordinære ukesgrense på 40 timer og kortere avtalt arbeidstid, ofte 37,5 timer.
 
@@ -105,7 +107,7 @@ I 2014 publiserte SSB rapporten [Må vi jobbe mer? Konsekvenser av mindre materi
 
 I forløpet med redusert arbeidstid ville privat forbruk per innbygger i 2060 være 32 prosent lavere enn i forløpet uten reduksjonen. Likevel ville det være nesten dobbelt så høyt som på rapportens daværende utgangspunkt. Forutsetningene inkluderte en årlig produktivitetsvekst på 2 prosent i privat sektor og 0,5 prosent i offentlig sektor.
 
-Rapporten fant samtidig at en videreføring av velferdsordningene ville kreve betydelig høyere skatter i forløpet med kortere arbeidstid. Den illustrerte skattesatsen på husholdningenes inntekter måtte i 2060 ligge ti prosentpoeng over satsen i forløpet uten arbeidstidsreduksjon. Dette er en beregnet modellskatt, ikke et forslag til en bestemt endring i dagens inntektsskatt. Den fant altså ikke en kostnadsfri løsning. Den illustrerte en mulig avveining mellom privat forbruk, fritid og finansiering av velferdsstaten.
+Rapporten fant samtidig at en videreføring av velferdsordningene ville kreve betydelig høyere skatter i forløpet med kortere arbeidstid. Den illustrerte skattesatsen på husholdningenes inntekter måtte i 2060 ligge ti prosentpoeng over satsen i forløpet uten arbeidstidsreduksjon. Dette er en beregnet modellskatt, ikke et forslag til en bestemt endring i dagens inntektsskatt. Rapporten fant altså ikke en kostnadsfri løsning, men illustrerte en mulig avveining mellom privat forbruk, fritid og finansiering av velferdsstaten.
 
 Dette er et historisk modellscenario, ikke en oppdatert prognose. SSBs antakelser om vekst kan ikke uten videre overføres til dagens økonomi.
 
@@ -151,7 +153,7 @@ Likheten i ordvalg betyr ikke at skattepolitikken eller de konkrete forslagene e
 
 Morgenbildet er likevel interessant fordi det kan flytte oppmerksomheten fra ordningenes utforming til den enkeltes innsats. Hvis poenget er at disponibel inntekt bør stige ved overgang til arbeid, kan vi undersøke lønn, skatt, avkorting av ytelser, transport og barnepass. Et slagord gir ikke svaret på det regnestykket.
 
-## Alle partier – men ikke én arbeidslinje
+## Et bredt politisk mål – men ikke én arbeidslinje
 
 Det finnes brede politiske mål om arbeidsdeltakelse, men partiene begrunner og utformer dem forskjellig. Utvalget nedenfor viser variasjonen; det er ikke en fullstendig sammenligning av alle partiprogrammer.
 
@@ -165,7 +167,7 @@ Disse tekstene dokumenterer prioriteringer, ikke virkninger. Det er mulig å øn
 
 [SSBs arbeidskraftundersøkelse](https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen) regner blant annet personer med minst én times inntektsgivende arbeid i referanseuka som sysselsatte, samt personer som midlertidig er borte fra jobben sin. Det er en nyttig statistisk kategori, ikke en karakteristikk av menneskets totale innsats.
 
-I [SSBs levekårsundersøkelse med 2019-tall, publisert i 2020](https://www.ssb.no/helse/artikler-og-publikasjoner/ufore-og-deltidsansatte-gjor-mest-ulonnet-omsorgsarbeid) ga om lag én av seks i befolkningen regelmessig ulønnet omsorg til syke, eldre eller personer med funksjonsnedsettelser. Blant uføre og deltidsarbeidende var andelen omtrent én av fire. Tallene sier ikke at de som gir slik hjelp, dermed kan utføre ordinært lønnsarbeid.
+I [SSBs levekårsundersøkelse med 2019-tall, publisert i 2020](https://www.ssb.no/helse/artikler-og-publikasjoner/ufore-og-deltidsansatte-gjor-mest-ulonnet-omsorgsarbeid) ga om lag én av seks i befolkningen regelmessig ulønnet omsorg til syke, eldre eller personer med funksjonsnedsettelser. Blant personer kategorisert som uføre eller ikke i stand til å arbeide var andelen 25 prosent, og blant deltidsarbeidende 23 prosent. I befolkningen samlet var den 16 prosent. Tallene sier ikke at de som gir slik hjelp, dermed kan utføre ordinært lønnsarbeid.
 
 [SSBs tidsbruksundersøkelse 2022](https://www.ssb.no/kultur-og-fritid/tids-og-mediebruk/statistikk/tidsbruksundersokelsen/artikler/vi-bruker-stadig-mindre-tid-pa-husarbeid) viser dessuten at personer i alderen 16–74 år bruker litt over tre timer daglig på husholdsarbeid i gjennomsnitt. Kategorien omfatter mer enn husarbeid, blant annet omsorg, innkjøp og vedlikehold.
 
@@ -194,7 +196,7 @@ Vi bør kunne diskutere arbeidslinjen uten å forveksle en ledig stilling med en
 
 ---
 
-**Kildegrunnlag:** 37 eksterne kildesider lenket i teksten. Ny kontroll 5. desember 2026 av Solbergs 2018-uttalelser, arbeidstidshistorikken, Perspektivmeldingene 2017 og 2024 og SSBs modellscenario fra 2014. Redaksjonell sluttkontroll av øvrige kildeadresser og ordrette sitater gjenstår. Talene dokumenterer offentlige formuleringer, partienes egne sider dokumenterer deres oppgitte standpunkter, SSB dokumenterer avgrensede statistiske mål, og IPS-evalueringen gjelder en konkret studie. Ingen påstand om målt frekvens av politiske uttrykk, alle partiers nåværende politikk eller årsakssammenheng mellom retorikk og helse.
+**Kildegrunnlag:** 39 eksterne kildesider lenket i teksten. Kildekontroll 5. desember 2026 av historikken, sentrale Solberg-sitater, Vedums og Støres taler, partienes standpunkter, økonomiske scenarier, SSBs omsorgsdata og Navs IPS-evaluering. NTB-omtalen av Arendalsuka ble bekreftet gjennom indeksert tekst og Solbergs etterfølgende presisering; direkte tekstuttrekk var ustabilt. Kildegrunnlaget er kontrollert for de sentrale påstandene, ikke en uttømmende kontroll av alle underordnede detaljer. Talene dokumenterer offentlige formuleringer, partienes egne sider dokumenterer deres oppgitte standpunkter, SSB dokumenterer avgrensede statistiske mål, og IPS-evalueringen gjelder en konkret studie. Ingen påstand om målt frekvens av politiske uttrykk, alle partiers nåværende politikk eller årsakssammenheng mellom retorikk og helse.
 
 **Forhold til Robust:** Denne saken utdyper språkets historie, forskjellene mellom politiske begrunnelser, statistikkens definisjoner og konkrete tiltak. Den eksisterende Robust-artikkelen beholdes uendret.
 
