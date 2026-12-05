@@ -53,7 +53,7 @@ test("Notissiden har to områder også i arkivet og beholder individuelle kildev
   assert.match(html, /id="eldre-notisgrid"/);
   assert.match(html, /id="eldre-utenriks-notisgrid"/);
   assert.match(html, /id="notis-detalj"/);
-  assert.match(html, /script\.js\?v=48/);
+  assert.match(html, /script\.js\?v=49/);
   assert.match(css, /\.notiser-side \.notis-omrader/);
   assert.match(script, /tegn\(grid, innenriks\(ferske\)\)/);
   assert.match(script, /tegn\(utenriksGrid, utenriks\(ferske\)\)/);
@@ -78,7 +78,7 @@ test("Hver nåværende og historiske notis har én stabil intern lenke", () => {
   const browser = {
     Date, URL,
     document: { addEventListener() {}, scripts: [
-      { src:"https://paradispartiet.github.io/Paradisavisa/script.js?v=48" }
+      { src:"https://paradispartiet.github.io/Paradisavisa/script.js?v=49" }
     ] },
     window: { location: { href:"https://paradispartiet.github.io/Paradisavisa/artikler/eksempel.html" } }
   };
@@ -118,7 +118,7 @@ test("Notisbåndet åpner interne notissider, med separat klikkbar og trygg orig
   assert.match(script, /document\.title = tittel \+ " \| Paradisavisa"/);
   assert.match(html, /id="notis-oversikt"/);
   assert.match(html, /id="notis-detalj"[^>]*hidden/);
-  assert.match(html, /src="script\.js\?v=48"/);
+  assert.match(html, /src="script\.js\?v=49"/);
   assert.match(css, /\.notiser-side \.notis-detalj-kilder a/);
 });
 
@@ -853,4 +853,19 @@ test("Radiosiden er ryddig, men beholder begge uavhengige fartvalg", () => {
   assert.match(script, /const fartvalg = \[2, 4, 5\]/);
   assert.match(script, /ytring\.rate = valgtTaletempo/);
   assert.match(css, /radio-gjenoppta\[hidden\]/);
+});
+
+test("Notisbilder dekker også arkivet og skiller lokale bilder fra kategoriillustrasjon", () => {
+  const bilde = vm.runInContext("notisBildeData", sandbox);
+  const fallback = bilde({category:"Natur"});
+  assert.equal(fallback.type,"illustrasjon");
+  assert.match(fallback.src,/^data:image\/svg\+xml,/);
+  assert.match(fallback.caption,/Kategoriillustrasjon/);
+  assert.notEqual(fallback.src,bilde({category:"Sport"}).src);
+  const image = {src:"bilder/notiser/test.webp",type:"foto",alt:"Motiv",caption:"Beskrivelse",credit:"Fotograf"};
+  assert.equal(bilde({image}).src,image.src);
+  assert.equal(bilde({image:{...image,src:"https://example.org/test.webp"}}).type,"illustrasjon");
+  assert.equal(bilde({image:{...image,credit:""}}).type,"illustrasjon");
+  assert.match(script,/container\.append\(metadata, overskrift, lagNotisBilde\(notis, true\), innhold, kilder\)/);
+  assert.match(script,/card\.append\(lagNotisBilde\(item\), header, description, lenker\)/);
 });
