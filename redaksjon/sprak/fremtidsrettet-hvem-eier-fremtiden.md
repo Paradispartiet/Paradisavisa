@@ -40,7 +40,7 @@ I [Klimamelding 2035, kapittel 11.3.2](https://www.regjeringen.no/no/dokumenter/
 
 Meldingen gjengir en beregning der mindre riving og mer rehabilitering kan redusere globale årlige utslipp med i underkant av én million tonn CO₂-ekvivalenter i 2035. Beregningen er usikker og beskriver et potensial, ikke et oppnådd resultat.
 
-I [forslaget til skatter og avgifter for 2027](https://www.regjeringen.no/no/dokumenter/prop.-1-ls-20262027/id3176120/?ch=3) diskuteres dessuten hvordan reglene for dokumentavgift kan påvirke valget mellom rehabilitering og nybygg. Departementet beskriver hvordan en utvidelse av en særregel kan endre insentivene i favør av rehabilitering. Dette er dokumentasjon på en utredet mekanisme i proposisjonen, ikke en påstand om hva som er endelig vedtatt.
+I [forslaget til skatter og avgifter for 2027](https://www.regjeringen.no/no/dokumenter/prop.-1-ls-20262027/id3176120/?ch=3) diskuteres dessuten hvordan reglene for dokumentavgift kan påvirke valget mellom rehabilitering og nybygg. Departementet drøfter hvordan en utvidelse av en særregel kan endre insentivene i favør av rehabilitering, men peker også på nye vridninger og administrative utfordringer. I punkt 20.5 konkluderer departementet med at det ikke foreslår endringer i dokumentavgiften. Dette er en utredet mekanisme, ikke et forslag om å utvide særregelen.
 
 Det betyr ikke at gamle bygninger alltid skal bevares. Brannsikkerhet, universell utforming, energibruk, funksjon, tilstand og kostnader må undersøkes. Men alternativene må vurderes etter sammenlignbare kriterier, ikke etter hvilken fasade som ser mest moderne ut.
 
