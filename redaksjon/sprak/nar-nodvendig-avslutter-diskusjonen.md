@@ -32,7 +32,7 @@ I [Nasjonalbudsjettet 2027, kapittel 3](https://www.regjeringen.no/no/dokumenter
 
 ## Når rammen kommer ovenfra
 
-I [Bydel Nordstrands pressemelding 6. november 2025](https://aktuelt.oslo.kommune.no/sammen-for-en-god-bydel) omtales arbeidet som en «krevende, men nødvendig budsjettprosess». Pressemeldingen oppgir ulike beløp: over 50 millioner kroner i direktørens sitat og over 60 millioner kroner i oppsummeringen. Det er derfor ikke grunnlag for å fastslå ett entydig beløp ut fra denne kilden alene. Direktøren erkjenner at endringene også omfatter kutt, og understreker at ansatte i tjenestene ikke fastsetter de økonomiske rammene. Innbyggerne oppfordres samtidig til å fortsette å stille krav.
+I [Bydel Nordstrands pressemelding 6. november 2025](https://aktuelt.oslo.kommune.no/sammen-for-en-god-bydel) omtales arbeidet som en «krevende, men nødvendig budsjettprosess». Bydelsdirektøren beskriver først omstillinger for over 50 millioner kroner, deretter løsninger for ytterligere 10 millioner. Pressemeldingens oppsummering angir gjennomførte omstillinger for over 60 millioner kroner. Direktøren erkjenner at endringene også omfatter kutt, og understreker at ansatte i tjenestene ikke fastsetter de økonomiske rammene. Innbyggerne oppfordres samtidig til å fortsette å stille krav.
 
 Dette siste er viktig: pressemeldingen lukker ikke uttrykkelig diskusjonen. Den viser snarere hvorfor vi bør skille mellom hvem som har myndighet til å endre en ramme, hvem som velger tiltak innenfor rammen og hvem som møter konsekvensene. En ansatt kan reelt mangle alternativer som en folkevalgt beslutningstaker fortsatt har.
 
