@@ -1,0 +1,101 @@
+# «Stå opp om morran» – arbeidslinjens språk
+
+**Sjanger:** Retorikk og begrepskritikk / Kultur → Språk  
+**Status:** Tekstutkast, ikke godkjent eller publisert.  
+**Avgrensning:** Norsk arbeidslinjepolitikk fra 1990-tallet og et utvalg offentlige taler og partitekster. Ikke en kvantitativ undersøkelse av politisk språkbruk.
+
+**Ingress:** Når politikere vil at det skal lønne seg å stå opp om morgenen, snakker de sjelden om søvn. De snakker om lønn, plikt og deltakelse. Men en morgen kan også begynne med å stelle en syk forelder, følge et barn til behandling eller komme seg gjennom en smertefull dag. Hva skjer når én bestemt form for arbeid blir stående som bilde på all samfunnsinnsats?
+
+## Før arbeidsdagen begynner
+
+En nattevakt er på vei hjem. En far lager frokost til barna. En arbeidsledig leter etter en ledig stilling. En ufør prøver å få kroppen til å fungere. Fire konstruerte eksempler, fire forskjellige morgener. Ingen av dem forteller oss alene hvor stort bidrag et menneske yter.
+
+Når uttrykket «stå opp om morran» brukes om arbeidsdeltakelse, blir klokkeslettet en metafor for innsats. Det kan gi anerkjennelse til dem som arbeider. Men kontrasten kan også bli misvisende: Ikke alle som mangler en jobb, mangler vilje til å bidra.
+
+## Fra arbeidslinje til hverdagsfortelling
+
+[NOU 1999:13, Kvinners helse i Norge](https://www.regjeringen.no/no/dokumenter/nou-1999-13/id141704/?ch=12) plasserer innføringen av arbeidslinjen som strategi i Attføringsmeldingen i 1992 og videreutviklingen i Velferdsmeldingen i 1995. [Meld. St. 46 (2012–2013), Flere i arbeid, punkt 1.4](https://www.regjeringen.no/no/dokumenter/meld-st-46-20122013/id733259/?ch=1) beskriver flere sider av prinsippet: aktiv arbeidsmarkedspolitikk, kvalifisering, tilrettelegging og økonomiske ordninger som støtter arbeidsdeltakelse. Meldingen understreker også behovet for inntektssikring.
+
+Arbeidslinjen er dermed ikke synonym med å redusere trygder eller stille aktivitetskrav. Den kan begrunne både hjelp til å få en jobb, økonomiske insentiver og plikter. Hvilke virkemidler som faktisk blir valgt, er et politisk spørsmål. Om de virker, er et empirisk spørsmål.
+
+En metafor kan gjøre denne politikken lettere å formidle, men kan ikke erstatte undersøkelsen av hva den innebærer.
+
+## Erna Solberg: arbeid, frihet, fellesskap
+
+I talen [Kunnskap og konkurransekraft fra 2012](https://www.virksommeord.no/talar/kunnskap-og-konkurransekraft) knytter Erna Solberg arbeid til frihet, evner, sosial tilhørighet og finansiering av fellesgoder. Hun bruker også skippertaket som et positivt bilde på kollektiv innsats.
+
+I [regjeringens tiltredelseserklæring 18. oktober 2013](https://www.regjeringen.no/no/aktuelt/tiltredelseserklaring-fra-regjeringen-so/id744122/) sier hun at en jobb gir utvikling, fellesskap og trygghet. Hun knytter samtidig sysselsetting til velferdssamfunnets finansiering og bruker formuleringen «verdier må skapes før de kan deles».
+
+I [omtalen av Perspektivkonferansen i 2016](https://hoyre.no/arkiv/nye-jobber-og-flere-i-arbeid/) framhever hun jobbskaping som regjeringens viktigste oppgave. I [nyttårstalen samme år](https://hoyre.no/arkiv/nyttaarstale-2016-statsminister-erna-solberg/) oppfordrer hun også arbeidsgivere til å gi personer med hull i CV-en og flyktninger en sjanse. Arbeidsgivernes ansvar er altså også synlig i dette materialet.
+
+Ved [Høyres landsmøte i 2019](https://hoyre.no/arkiv/hoyre-kommuner-skal-vaere-ja-kommuner/) beskriver Solberg skillet mellom mennesker med og uten jobb som det største i Norge. Hun bruker dette som begrunnelse for utvidet aktivitetsplikt og sier: «Å stille er å bry seg».
+
+Det interessante er hvordan ordene kan få forskjellige funksjoner:
+
+| Språklig mønster | Hva det framhever | Hva formuleringen alene ikke avklarer |
+| --- | --- | --- |
+| Arbeid som frihet | Selvstendighet og handlingsrom | Om vilkårene på den aktuelle arbeidsplassen gir slik frihet |
+| En jobb å gå til | Stabilitet og fellesskap | Andre kilder til trygghet og tilhørighet |
+| Verdier må skapes før de deles | Finansiering og produksjon | Hvilken verdiskaping som regnes med, og hvordan den fordeles |
+| Å stille er å bry seg | Krav som del av oppfølging | Om kravet er gjennomførbart og faktisk hjelper |
+
+Dette er en analyse av uttrykkenes mulige funksjoner, ikke en påstand om skjulte motiver. Det dokumenterte materialet viser tilbakevendende temaer, men gir ikke grunnlag for å si hvor ofte Solberg brukte dem i alle sine taler.
+
+## Den samme morgenen, ulike politiske budskap
+
+I [finanstalen 6. oktober 2023](https://www.regjeringen.no/no/aktuelt/finanstalen2/id2998891/) sier finansminister Trygve Slagsvold Vedum (Sp): «Derfor må det lønne seg å stå opp om morgenen.» Talen handler blant annet om skatter, sysselsetting, fordeling og trygghet for dem som ikke kan arbeide. I [finanstalen 7. oktober 2024](https://www.regjeringen.no/no/aktuelt/statsbudsjettet-2025-finanstalen/id3055855/) vender han tilbake til samme morgenbilde.
+
+I [Jonas Gahr Støres landsmøtetale 3. april 2025](https://www.arbeiderpartiet.no/arrangementer/landsmote/landsmote-2025/jonas-gahr-stores-tale-til-landsmotet-3-april-2025/) finner vi samme setning som Vedum brukte i 2023. Her knyttes den til fordeling av verdiskapingen, lønnsvekst og kjøpekraft.
+
+Likheten i ordvalg betyr ikke at skattepolitikken eller de konkrete forslagene er identiske. Det betyr heller ikke at de eksplisitt anklager mennesker uten arbeid for å sove for lenge. Den muntlige varianten i artikkelens tittel er ikke dokumentert som et ordrett Solberg-sitat.
+
+Morgenbildet er likevel interessant fordi det kan flytte oppmerksomheten fra ordningenes utforming til den enkeltes innsats. Hvis poenget er at disponibel inntekt bør stige ved overgang til arbeid, kan vi undersøke lønn, skatt, avkorting av ytelser, transport og barnepass. Et slagord gir ikke svaret på det regnestykket.
+
+## Alle partier – men ikke én arbeidslinje
+
+Det finnes brede politiske mål om arbeidsdeltakelse, men partiene begrunner og utformer dem forskjellig. Utvalget nedenfor viser variasjonen; det er ikke en fullstendig sammenligning av alle partiprogrammer.
+
+[FrPs omtale av arbeidsinsentiver i 2024](https://www.frp.no/nyheter/den-norske-modellen-har-blitt-en-fattigdomsfelle) argumenterer for å unngå økonomiske feller ved overgang til arbeid. [Venstres program 2025–2029](https://www.venstre.no/politikk/partiprogram/program-2025-2029/) framhever muligheter for dem som kan jobbe og bedre kombinasjon av arbeid og trygd.
+
+[Rødt om inkluderende arbeidsliv](https://roedt.no/inkluderende-arbeidsliv) legger vekt på tilrettelegging og oppfølging, samtidig som [partiets arbeidstidspolitikk](https://roedt.no/sekstimersdag) går inn for å bruke mer av produktivitetsveksten til kortere arbeidsdager. [MDGs arbeidstidsvedtak fra 2024](https://mdg.no/politikk/resolusjoner/vedtak/lm24-arbeidstid) legger også vekt på forsøk og mer fritid. [KrFs familiepolitikk](https://krf.no/politikk/familien-forst/) kritiserer uttrykkelig at hensynet til arbeidslinjen har gått foran familiens behov.
+
+Disse tekstene dokumenterer prioriteringer, ikke virkninger. Det er mulig å ønske høy sysselsetting og samtidig mene at kortere arbeidsdager, mer tid til familien eller bedre inntektssikring bør få større plass.
+
+## Hva teller som arbeid?
+
+[SSBs arbeidskraftundersøkelse](https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen) regner blant annet personer med minst én times inntektsgivende arbeid i referanseuka som sysselsatte, samt personer som midlertidig er borte fra jobben sin. Det er en nyttig statistisk kategori, ikke en karakteristikk av menneskets totale innsats.
+
+I [SSBs levekårsundersøkelse med 2019-tall, publisert i 2020](https://www.ssb.no/helse/artikler-og-publikasjoner/ufore-og-deltidsansatte-gjor-mest-ulonnet-omsorgsarbeid) ga om lag én av seks i befolkningen regelmessig ulønnet omsorg til syke, eldre eller personer med funksjonsnedsettelser. Blant uføre og deltidsarbeidende var andelen omtrent én av fire. Tallene sier ikke at de som gir slik hjelp, dermed kan utføre ordinært lønnsarbeid.
+
+[SSBs tidsbruksundersøkelse 2022](https://www.ssb.no/kultur-og-fritid/tids-og-mediebruk/statistikk/tidsbruksundersokelsen/artikler/vi-bruker-stadig-mindre-tid-pa-husarbeid) viser dessuten at personer i alderen 16–74 år bruker litt over tre timer daglig på husholdsarbeid i gjennomsnitt. Kategorien omfatter mer enn husarbeid, blant annet omsorg, innkjøp og vedlikehold.
+
+Tenk deg at en datter gir faren sin praktisk hjelp hjemme. Dersom samme oppgave senere utføres av en ansatt i en hjemmetjeneste, er den blitt lønnet. Oppgavens betydning for faren kan være den samme, selv om organiseringen, finansieringen og registreringen av arbeidet er endret. Det er en prinsippskisse, ikke et anslag over verdien av familieomsorgen.
+
+## Fra motivasjon til mulighet
+
+Et viktig moteksempel til en rent språklig kritikk er at gode arbeidstiltak faktisk kan hjelpe mennesker som ønsker jobb.
+
+[Navs omtale av effektevalueringen av individuell jobbstøtte (IPS) fra 2016](https://www.nav.no/no/nav-og-samfunn/kunnskap/forskningsrapporter-og-evalueringer-finansiert-av-nav/arbeidsinkludering-rapportarkiv/effektevaluering-av-individuell-jobbstotte-ips) beskriver en randomisert studie med 410 deltakere med moderate eller alvorlige psykiske lidelser. Etter 18 måneder var 37 prosent av dem som fikk IPS i jobb, mot 27 prosent i kontrollgruppen som fikk ordinær oppfølging av høy kvalitet. Resultatet gjelder tiltaket og den undersøkte gruppen, ikke alle stønadsmottakere.
+
+Forskjellen er vesentlig for språkdebatten. Å gjøre arbeid mulig gjennom individuell støtte er noe annet enn å anta at arbeid uteblir på grunn av manglende vilje. Ulike tiltak må vurderes hver for seg.
+
+## Fire spørsmål bak vekkerklokken
+
+* Er problemet mangel på jobber, helse, tilrettelegging, kompetanse, økonomiske insentiver eller noe annet?
+* Hvilken betydning har arbeidsgivernes valg og arbeidsplassens utforming?
+* Hvordan tar vi hensyn til mennesker som ikke kan arbeide, og til ulønnet arbeid?
+* Hvilke resultater måles: jobb, varig inntekt, helse, livskvalitet eller flere av disse?
+
+Spørsmålene erstatter ikke en politisk avveining, men gjør den tydeligere.
+
+En velferdsstat trenger finansiering, og mange mennesker ønsker en trygg jobb. Det er gode grunner til å diskutere arbeid og deltakelse. Men sysselsetting er et mål på arbeidsmarkedstilknytning. Den er ikke en målestokk for all menneskelig verdi.
+
+Vi bør kunne diskutere arbeidslinjen uten å forveksle en ledig stilling med en ledig kropp, et fravær av lønnsslipp med et fravær av innsats, eller et økonomisk insentiv med en moralsk dom.
+
+---
+
+**Kildegrunnlag:** 20 eksterne kildesider lenket i teksten, gjennomgått 5. desember 2026. Talene dokumenterer offentlige formuleringer, partienes egne sider dokumenterer deres oppgitte standpunkter, SSB dokumenterer avgrensede statistiske mål, og IPS-evalueringen gjelder en konkret studie. Ingen påstand om målt frekvens av politiske uttrykk, alle partiers nåværende politikk eller årsakssammenheng mellom retorikk og helse.
+
+**Forhold til Robust:** Denne saken utdyper språkets historie, forskjellene mellom politiske begrunnelser, statistikkens definisjoner og konkrete tiltak. Den eksisterende Robust-artikkelen beholdes uendret.
+
+**Illustrasjonsbrief etter tekstgodkjenning:** Én sammenhengende scene i et mørkt bygårdssnitt ved daggry. En liten mekanisk vekkerklokke på en kommode; synlige vinduer med fire forskjellige hverdager: nattevakt på vei hjem, matpakker og omsorgsutstyr, en arbeidsplass med tilpasset utstyr, et kjøkken med en person som hviler. La gjenstandene fortelle, uten moraliserende kontrast mellom menneskene. Matt retro bokillustrasjon, dempet blågrått, oker og tegl, ingen stempler, talerstoler, vektskåler eller infografikk. Ingen portrettlikhet med politikere, ingen falske sitater eller tall i bildet.
