@@ -11,17 +11,20 @@ vm.createContext(sandbox);
 vm.runInContext(script, sandbox);
 const fersk = (note, now = new Date(2026, 10, 9)) => vm.runInContext("isNotisAktuell", sandbox)(note, now);
 
-test("Innenriks og Utenriks dekker alle 91 notiser uten å endre radiokøen", () => {
+test("Innenriks og Utenriks dekker alle notiser uten å endre radiokøen", () => {
   const active = JSON.parse(fs.readFileSync(path.join(root, "notiser.json"), "utf8"));
   const archive = JSON.parse(fs.readFileSync(path.join(root, "arkiv/notiser-2025-10.json"), "utf8"));
   const all = [...active, ...archive];
-  assert.equal(active.length, 65);
+  const legacy = active.filter(n => !n.date || n.date <= "2026-11-16");
+  const legacyAll = [...legacy, ...archive];
+  assert.equal(legacy.length, 65, "Novembergrunnlaget skal bevares");
   assert.equal(archive.length, 26);
-  assert.equal(all.length, 91);
+  assert.equal(legacyAll.length, 91);
   assert.ok(all.every(n => ["innenriks", "utenriks"].includes(n.geografi)),
     "Ingen notis kan forsvinne mellom de to seksjonene");
-  assert.equal(all.filter(n => n.geografi === "innenriks").length, 46);
-  assert.equal(all.filter(n => n.geografi === "utenriks").length, 45);
+  assert.equal(legacyAll.filter(n => n.geografi === "innenriks").length, 46);
+  assert.equal(legacyAll.filter(n => n.geografi === "utenriks").length, 45);
+  assert.equal(all.filter(n => n.geografi === "innenriks").length + all.filter(n => n.geografi === "utenriks").length, all.length);
 
   const urls = new Set(), id = vm.runInContext("notisVisningsId", sandbox);
   for (const note of all) {
@@ -175,7 +178,7 @@ test("Seks notiser fra 16. november har korrekte kilder, internside og tre-dager
     "notis-vadehavet-unesco-fareliste-20261116",
     "notis-xi-trump-putin-shenzhen-mote-20261116"
   ];
-  assert.equal(notes.length, 65, "59 tidligere notiser skal beholdes og seks nye legges til");
+  assert.equal(notes.filter(n => !n.date || n.date <= "2026-11-16").length, 65, "59 tidligere notiser og seks novembernotiser skal beholdes");
   const named = notes.filter(n => n.id);
   assert.equal(new Set(named.map(n => n.id)).size, named.length, "Unike notis-ID-er");
   assert.equal(new Set(notes.map(n => n.url)).size, notes.length, "Ingen doble kilde-URL-er");
