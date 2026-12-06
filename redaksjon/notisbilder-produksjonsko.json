@@ -14,7 +14,7 @@
       "category": "Kriminalitet",
       "title": "Tyver rygget bil inn i Hermès i Oslo",
       "imagePath": "bilder/notiser/notis-hermes-innbrudd-oslo-20261116.webp",
-      "status": "github-ready",
+      "status": "integrated",
       "localImage": {
         "bytes": 186702,
         "sha256": "e80065d5a28c0ca16dd64c8823df49b1c182e43bbfd4051c29b7e08e356f1a2e",
@@ -30,7 +30,7 @@
       "category": "Offentlige innkjøp",
       "title": "Pizzaramme på 100 millioner vekker debatt",
       "imagePath": "bilder/notiser/notis-pizza-rammeavtale-100-millioner-20261116.webp",
-      "status": "github-ready",
+      "status": "integrated",
       "localImage": {
         "bytes": 158350,
         "sha256": "e4c4a51d8ba09b0fc739d611fb32d39d3425589d3dc50d840be82eb411563033",
@@ -46,7 +46,12 @@
       "category": "Litteratur",
       "title": "Ny bølge av svindelforsøk mot norske forfattere",
       "imagePath": "bilder/notiser/notis-svindelforsok-mot-forfattere-20261116.webp",
-      "status": "pending"
+      "status": "github-ready",
+      "localImage": {
+        "bytes": 215436,
+        "sha256": "b9838b242016c22fdbb855a6665efa160afe5f3d9239303f341ef424646be744",
+        "gitSha1": "c6f190a7b0e31263f2396e446d688df6f66945e8"
+      }
     },
     {
       "order": 4,
