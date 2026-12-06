@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "description": "Produksjonsregister for individuelle illustrasjoner. Ingen publiseringsdatoer eller notis-ID-er endres. Status local-approved betyr visuelt godkjent lokalt, ikke publisert.",
+  "description": "Produksjonsregister for individuelle illustrasjoner. Ingen publiseringsdatoer eller notis-ID-er endres. github-ready betyr bildefil og metadata klargjort i produksjonsgren; faktisk integrering verifiseres mot main.",
   "sourceCommit": "13988177d73a79bed500998ce43756c6a76aaff7",
   "sourceNotices": 109,
   "alreadyIntegrated": 18,
@@ -14,7 +14,7 @@
       "category": "Kriminalitet",
       "title": "Tyver rygget bil inn i Hermès i Oslo",
       "imagePath": "bilder/notiser/notis-hermes-innbrudd-oslo-20261116.webp",
-      "status": "local-approved",
+      "status": "github-ready",
       "localImage": {
         "bytes": 186702,
         "sha256": "e80065d5a28c0ca16dd64c8823df49b1c182e43bbfd4051c29b7e08e356f1a2e",
@@ -30,7 +30,7 @@
       "category": "Offentlige innkjøp",
       "title": "Pizzaramme på 100 millioner vekker debatt",
       "imagePath": "bilder/notiser/notis-pizza-rammeavtale-100-millioner-20261116.webp",
-      "status": "local-approved",
+      "status": "github-ready",
       "localImage": {
         "bytes": 158350,
         "sha256": "e4c4a51d8ba09b0fc739d611fb32d39d3425589d3dc50d840be82eb411563033",
