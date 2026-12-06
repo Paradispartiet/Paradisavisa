@@ -1,5 +1,13 @@
 # Paradisavisa – promptbibliotek for redaksjonelle bilder
-**Versjon:** 2.0 · **Dato:** 4. desember 2026 · Brukes sammen med [Bildehåndboken](BILDEHANDBOK.md).
+**Versjon:** 2.1 · **Dato:** 5. desember 2026 · Brukes sammen med [Bildehåndboken](BILDEHANDBOK.md).
+
+## Før hver bestilling: bryt gjentakelsen – 5. desember 2026
+
+Følg [variasjonskravet i bildehåndboken](BILDEHANDBOK.md). Vurder de tre siste faktiske bildene og angi konkret hva som skal skille det nye. Bruk ikke én felles retroplakat som utgangspunkt for alle saker. Ingen gjenbruk av standard sjekklister, piler, gulnede papirlapper, overskrifter, veiskilt eller stempler. Velg format og stil fra selve artikkelen.
+
+**Eksempel på selvstendig bildebrief for språk/maktspråk:** Et monokromt kullstilleben av metalliske boktrykkerbokstaver. Et tomrom i en ferdig sats viser den utelatte aktøren, og løse typer ligger utenfor linjen. Én scene i makroperspektiv, kaldt sidelys, nesten sort grunn, ingen innramming, ingen andre gjenstander, ingen overskrift eller forklaringsplakat. Bildeteksten forklarer at dette er en metafor for utelatt handlende aktør, ikke et historisk foto.
+
+Vurder det genererte resultatet, ikke bare bestillingen. Dersom bildet likevel består av retroplakater og sjekklister, er det en kandidat som ikke skal godkjennes som en vellykket variasjon.
 
 ## Informasjonsverdi og motivvariasjon – 4. desember 2026
 

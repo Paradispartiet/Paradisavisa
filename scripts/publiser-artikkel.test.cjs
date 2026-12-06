@@ -41,6 +41,7 @@ function fixture(options={}) {
   write(metadataFile,JSON.stringify({arbeidsflyt:"fortlopende",artikler:[article,another]},null,2));
   write(feedFile,"[]");
   write("Nyhetshjul2.json","[]");
+  write("Kulturhjul.json","[]");
   const webp=Buffer.from("UklGRhoAAABXRUJQVlA4TA4AAAAvAUAAAAcQEf0PRET/Aw==","base64");
   if(options.webp)write(article.bilde,options.invalid?Buffer.from("invalid"):webp);
   else write(article.bilde,'<svg xmlns="http://www.w3.org/2000/svg"></svg>');
@@ -242,5 +243,59 @@ test("Andre lenker til intern oversikt skal fortsatt stoppes",()=>{
   assert.equal(f.read(sourceFile),draft);
   assert.equal(f.exists(filename),false);
   assert.deepEqual(f.json(feedFile),[]);
+ }finally{f.cleanup();}
+});
+
+
+test("Språkartikkel: publiser nyere artikkelmal med riktig kulturstrøm, meny og footer",()=>{
+ const f=fixture({webp:true,secondary:true,kategori:"Kultur · Språk · Begrepskritikk"});
+ try{
+  f.write(sourceFile,[
+   '<!doctype html><html lang="nb"><head>',
+   '<meta name="robots" content="noindex, nofollow">',
+   '<meta name="description" content="En språkartikkel">',
+   '<link rel="icon" href="../../favicon.PNG"><link rel="stylesheet" href="../../styles.css"><link rel="stylesheet" href="../../artikkel.css?v=20261111b">',
+   '</head><body><header class="av-artikkel-topp"><a href="../../index.html">PARADISAVISA</a></header>',
+   '<main><article class="av-artikkel"><p class="av-kategori">REDAKSJONELT UTKAST · KULTUR / SPRÅK / BEGREPSKRITIKK</p>',
+   '<h1>Språkprøve</h1><p class="av-byline">Paradisavisa · Begrepskritikk · Ikke publisert</p>',
+   '<figure><img src="bilder/faktatest.webp"><figcaption>Symbolsk illustrasjon</figcaption></figure>',
+   '<figure><img src="bilder/sekundar.webp"></figure>',
+   '<section><h2>Kilder og dokumentasjon</h2><a href="https://example.org/rapport">Kilde</a></section></article></main>',
+   '<footer class="av-artikkel-footer"><a href="../../sprak.html">Til språkseksjonen</a> · <a href="../index.html">Til artikkelkøen</a></footer>',
+   '</body></html>'
+  ].join("\n"));
+  const before=f.read(metadataFile),draft=f.read(sourceFile);
+  const preview=f.run(false);
+  assert.equal(preview.status,0,preview.stderr);
+  assert.equal(f.read(metadataFile),before);
+  assert.equal(f.read(sourceFile),draft);
+  assert.equal(f.exists(filename),false);
+  const result=f.run(true);
+  assert.equal(result.status,0,result.stderr);
+  const html=f.read(filename);
+  assert.doesNotMatch(html,/REDAKSJONELT UTKAST|Ikke publisert|Til artikkelkøen|av-artikkel-topp/);
+  assert.match(html,/class="av-kategori">KULTUR \/ SPRÅK/);
+  assert.match(html,/<time datetime="2026-11-03">Publisert/);
+  for(const link of ["../favicon.PNG","../styles.css","../artikkel.css?v=20261111b","../sprak.html"])
+   assert.ok(html.includes('href="'+link+'"'),link);
+  assert.equal((html.match(/class="avisa-article-fallback"/g)||[]).length,1);
+  assert.ok(html.includes("Symbolsk illustrasjon"));
+  assert.ok(html.includes("https://example.org/rapport"));
+  assert.ok(html.includes("faktatest-illustrasjon-1.webp"));
+  assert.equal(f.json("Kulturhjul.json")[0].url,filename);
+  assert.equal(f.json("Kulturhjul.json")[0].seksjon,"sprak");
+  assert.deepEqual(f.json(feedFile),[]);
+  assert.match(f.read(sourceFile),/noindex, nofollow/);
+  assert.ok(f.read(sourceFile).includes('href="../../'+filename+'"'));
+  assert.doesNotMatch(f.read(sourceFile),/Til artikkelkøen/);
+ }finally{f.cleanup();}
+});
+
+test("Kultur uten språkmerking får ikke språkseksjon",()=>{
+ const f=fixture({kategori:"Kultur · Film"});
+ try{
+  const result=f.run(true);
+  assert.equal(result.status,0,result.stderr);
+  assert.equal(f.json("Kulturhjul.json")[0].seksjon,undefined);
  }finally{f.cleanup();}
 });

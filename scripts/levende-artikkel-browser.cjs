@@ -628,6 +628,75 @@ async function run(){
       }
       await page.screenshot({path:path.join(root,"qa-screenshots","felles-header-"+name+".png"),fullPage:false});
 
+      // Åpne de faktiske språkutkastene, ikke bare kortene i arbeidskøen.
+      const katalog=JSON.parse(fs.readFileSync(path.join(root,"utkast/artikler.json"),"utf8"));
+      const sprakUtkast=katalog.artikler.filter(a=>/^Kultur · Språk(?: · |$)/.test(a.kategori)&&!a.publisert&&["utkast","godkjent"].includes(a.status));
+      // Kjente minima beskytter eksisterende illustrasjoner og kildehenvisninger.
+      const sprakMinima={
+        "samme-bat-ulik-risiko-20261204":[1,4],
+        "effektivisering-for-hvem-20261204":[2,8],
+        "nar-nodvendig-avslutter-diskusjonen-20261204":[1,8],
+        "sannheten-ligger-ikke-i-midten-20261204":[1,6],
+        "vi-ma-ta-ansvar-20261204":[1,10],
+        "robust-nar-mennesket-skal-tilpasses-systemet-20261204":[1,11]
+      };
+      for(const a of sprakUtkast){
+        const {id,tittel,artikkel,bilde}=a;
+        const [antallBilder,antallKilder]=sprakMinima[id]||[1,1];
+        const slug=path.basename(artikkel,".html");
+        const label=name+": "+id;
+        const response=await page.goto(base+"/"+artikkel,{waitUntil:"load"});
+        assert.ok(response.ok(),label+": artikkelen må kunne åpnes");
+        assert.equal(await page.locator("h1").count(),1,label);
+        assert.equal(await page.locator("h1").textContent(),tittel,label);
+        assert.match(await page.locator('meta[name="robots"]').getAttribute("content"),/noindex/,label);
+        assert.match(await page.locator(".av-kategori").textContent(),/REDAKSJONELT UTKAST/,label);
+        const images=page.locator("article img");
+        assert.ok(await images.count()>=antallBilder,label+": bildeantall");
+        const hero=page.locator("article .av-hovedbilde img");
+        assert.equal(await hero.count(),1,label+": ett hovedbilde");
+        assert.equal(await hero.evaluate(el=>new URL(el.src).pathname),"/"+bilde,label+": hovedbilde må stemme med registeret");
+        for(const img of await images.all()){
+          await img.scrollIntoViewIfNeeded();
+          const info=await img.evaluate(async el=>{
+            await el.decode();
+            const r=el.getBoundingClientRect();
+            return {w:el.naturalWidth,h:el.naturalHeight,alt:el.alt,
+              declaredW:Number(el.getAttribute("width")),declaredH:Number(el.getAttribute("height")),
+              renderedW:r.width,left:r.left,right:r.right,viewport:innerWidth};
+          });
+          assert.ok(info.w>0&&info.h>0&&info.alt.trim(),label+": bilde eller alttekst mangler");
+          assert.equal(info.w,info.declaredW,label+": bildebredde");
+          assert.equal(info.h,info.declaredH,label+": bildehøyde");
+          assert.ok(info.renderedW>0&&info.left>=-2&&info.right<=info.viewport+2,label+": bilde utenfor skjermen");
+        }
+        assert.ok(await page.locator(".av-kilder-samlet a[href^='https://']").count()>=antallKilder,label+": kildeantall");
+        const width=await page.evaluate(()=>({doc:document.documentElement.scrollWidth,view:innerWidth}));
+        assert.ok(width.doc<=width.view+2,label+": horisontal scroll "+JSON.stringify(width));
+        await page.evaluate(()=>scrollTo(0,0));
+        await page.screenshot({path:path.join(root,"qa-screenshots","sprak-"+id+"-"+name+".png")});
+        await page.getByRole("link",{name:"Til språkseksjonen",exact:true}).click();
+        assert.equal(new URL(page.url()).pathname,"/sprak.html",label+": retur til språk");
+        assert.equal(await page.locator("h1").textContent(),"Språk",label);
+      }
+      console.log("OK: "+sprakUtkast.length+" språkutkast med bilder, kilder og navigasjon på "+name);
+      // Test språkfilteret med fiktive kort, aldri med offentliggjøring av reelle utkast.
+      const kulturUrl=base+"/Kulturhjul.json";
+      await context.route(kulturUrl,route=>route.fulfill({json:[
+        {title:"QA publisert språk",url:"artikler/qa-sprak.html",seksjon:"sprak",date:"2026-01-01"},
+        {title:"QA annen kultur",url:"artikler/qa-kultur.html",date:"2026-01-01"},
+        {title:"QA internt utkast",url:"utkast/2026-12-04/qa.html",seksjon:"sprak",date:"2026-01-01"}
+      ]}));
+      try{
+        await page.goto(base+"/sprak.html",{waitUntil:"load"});
+        const cards=page.locator("#sprakartikler-grid .hjul-card");
+        await cards.first().waitFor();
+        assert.equal(await cards.count(),1,name+": språkfilter");
+        assert.equal(await cards.locator("h3").textContent(),"QA publisert språk",name+": feil språkinnhold");
+        assert.equal(await cards.evaluate(el=>new URL(el.href).pathname),"/artikler/qa-sprak.html");
+      }finally{await context.unroute(kulturUrl);}
+
+
       await context.close();
       console.log("OK: Ronaldo-sportanalyse på "+name+" med originalbilder, pressdiagram, tidslinje og poll");
       console.log("OK: datasenteranalyse på "+name+" med kilder, køgraf, beslutningskart, tidslinje og poll");
