@@ -1,18 +1,22 @@
-# Desemberpulje 1 – 15 valgte saker
+# Desemberpulje 1 – revidert 7. desember 2026
 
-Redaksjonell utkastpakke, 7. desember 2026. 12 artikkelutkast og 3 notisutkast. Ikke publisert. Dato viser nyhetshendelse eller kildens publiseringsdag. Alle bilder er foreløpig motivbeskrivelser. Ingen eksisterende publiseringsregistre endres. Artiklene krever sluttredigering og bildelisenser før publisering.
+12 artikkelutkast og 3 notiser. Ikke publisert. Bilder og endelig redaksjonell godkjenning gjenstår.
 
 ## 1. Fem partier enige om statsbudsjettet i siste liten
 
-**Dato:** 2026-12-07 · **Format:** Artikkelutkast
+**Dato:** 2026-12-07
 
-Arbeiderpartiet, Senterpartiet, SV, Rødt og MDG kom mandag morgen til enighet om statsbudsjettet for 2027. Forhandlingene fortsatte gjennom natten og ble avsluttet like før finansdebatten på Stortinget.
+Arbeiderpartiet, Senterpartiet, SV, Rødt og MDG kom mandag morgen til enighet om statsbudsjettet for 2027, kort tid før finansdebatten på Stortinget. Forhandlingene hadde fortsatt gjennom natten.
 
-Striden om hvor det skal åpnes for ny oljevirksomhet i Barentshavet var blant de siste hindringene. Avtalen gir de fem partiene et felles grunnlag for budsjettbehandlingen. Den politiske enigheten må skilles fra Stortingets formelle budsjettvedtak.
+Ap, Sp, SV og Rødt ble enige allerede 25. november, men trengte også MDGs stemmer. De siste forhandlingene dreide seg særlig om oljeleting og klimautslipp.
 
-Forliket viser hvor avhengig regjeringen er av å finne kompromisser mellom partier med ulike prioriteringer i energi-, fordelings- og distriktspolitikken.
+Forliket gir fylkene mulighet til å tilby billigere månedskort på kollektivtransport. Finansministerens innlegg i Stortinget viser at uttaket fra oljefondet ligger på 2,7 prosent, som i regjeringens opprinnelige budsjettforslag.
+
+Norsk Industri har kritisert at rammevilkårene for petroleumsvirksomheten endres gjennom budsjettforhandlingene. Begrensningene på ny oljeleting var et sentralt krav fra miljøpartiene.
 
 **Kilder**
+- https://www.regjeringen.no/no/aktuelt/innlegg-i-stortingets-debatt-om-statsbudsjettet/id3196002/
+- https://www.norskindustri.no/artikler/enighet-om-statsbudsjettet-i-tolvte-time/
 - https://www.vg.no/nyheter/i/vkApyB/statsbudsjettet-roedgroenne-enige
 - https://stortinget.no/no/Saker-og-publikasjoner/Statsbudsjettet/statsbudsjettet-2027/
 
@@ -22,15 +26,18 @@ Forliket viser hvor avhengig regjeringen er av å finne kompromisser mellom part
 
 ## 2. Iskantsonen utvides – større havområder skjermes mot oljeleting
 
-**Dato:** 2026-12-07 · **Format:** Artikkelutkast
+**Dato:** 2026-12-07
 
-Budsjettavtalen endrer grensen for hvor det kan tildeles nye petroleumslisenser i Barentshavet. Områder med minst 0,5 prosent isfrekvens i april, beregnet for perioden 1995–2024, skal skjermes mot nye lisenser.
+Budsjettavtalen begrenser hvor det kan tildeles nye petroleumslisenser i Barentshavet. Grensen knyttes til områder med minst 0,5 prosent isfrekvens i april, beregnet over årene 1995–2024.
 
-Iskantsonen er et bevegelig overgangsområde mellom åpent hav og havis. WWF anslår at den nye avgrensningen øker arealet som beskyttes mot oljeaktivitet fra 6,5 til 17 prosent av Barentshavet. Det er organisasjonens beregning, ikke et mål på hele havområdets formelle naturvern.
+Iskantsonen er overgangen fra åpent hav til havis. Den varierer gjennom året og mellom år. I 2028 skal avgrensningen oppdateres med nyere målinger. Den nye grensen er en begrensning i petroleumspolitikken, ikke opprettelsen av et ordinært marint verneområde.
 
-Norsk Industri har kritisert fremgangsmåten i forhandlingene. Konflikten handler både om naturhensyn og om forutsigbarheten for petroleumsnæringen. Avtalen innebærer ikke et generelt forbud mot eksisterende oljevirksomhet.
+WWF anslår at arealet som skjermes mot oljevirksomhet øker fra 6,5 til 17 prosent av Barentshavet. Organisasjonen påpeker samtidig at store deler av Arktis fortsatt vil være åpne for oljevirksomhet.
+
+Norsk Industri mener endringer i rammevilkårene gjennom budsjettforhandlinger svekker forutsigbarheten. Nye lisenser må skilles fra håndteringen av allerede tildelte lisenser.
 
 **Kilder**
+- https://www.wwf.no/nyheter/det-er-mulig-%C3%A5-flytte-norsk-oljepolitikk
 - https://www.vg.no/nyheter/i/vkApyB/statsbudsjettet-roedgroenne-enige
 - https://api.kommunikasjon.ntb.no/pressemelding/19167682/kampen-for-arktis-har-bare-sa-vidt-begynt?lang=no&publisherId=17847174
 - https://www.norskindustri.no/artikler/enighet-om-statsbudsjettet-i-tolvte-time/
@@ -41,15 +48,19 @@ Norsk Industri har kritisert fremgangsmåten i forhandlingene. Konflikten handle
 
 ## 5. Norge knuste Wales og sikret VM-plassen
 
-**Dato:** 2026-12-05 · **Format:** Artikkelutkast
+**Dato:** 2026-12-05
 
-Norge vant 7–0 over Wales på Ullevaal lørdag 5. desember og kvalifiserte seg til fotball-VM i Brasil i 2027.
+Norge vant 7–0 mot Wales på Ullevaal lørdag 5. desember. Etter 2–1-seieren i Cardiff tirsdag endte oppgjøret 9–1 sammenlagt, og Norge er klare for VM i Brasil i 2027.
 
-Etter tapet 1–2 i Cardiff fire dager tidligere måtte Norge snu oppgjøret på hjemmebane. Den store seieren ga et sammenlagtresultat på 8–2.
+Thea Bjelde scoret først, før Caroline Graham Hansen doblet ledelsen. Ada Hegerberg og Lisa Naalsund scoret to ganger hver, og Elisabeth Terland fastsatte sluttresultatet. 8 751 tilskuere fulgte kampen på Ullevaal.
 
-Mesterskapet i Brasil blir dermed neste store internasjonale oppgave for det norske kvinnelandslaget.
+Norge har deltatt i alle offisielle verdensmesterskap for kvinner siden 1991. I 1995 slo landslaget Tyskland 2–0 i finalen i Sverige.
+
+VM spilles fra 24. juni til 25. juli 2027. Gruppene trekkes i Rio de Janeiro 11. desember. Mesterskapet samler 32 landslag i åtte grupper.
 
 **Kilder**
+- https://www.fotball.no/landslag/mesterskap/vm-2027/artikler/kamp/vm-klare-etter-7-0-seier-pa-ullevaal/
+- https://www.fotball.no/fotballdata/kamp/?fiksId=9239063
 - https://www.fotball.no/landslag/norge-a-kvinner/
 - https://www.brann.no/nyheter/slik-gikk-det-for-brann-spillerne-i-vm-kvalifiseringen
 
@@ -59,18 +70,18 @@ Mesterskapet i Brasil blir dermed neste store internasjonale oppgave for det nor
 
 ## 6. Roman-teleskopet åpner et nytt vindu mot universet
 
-**Dato:** 2026-12-07 · **Format:** Artikkelutkast
+**Dato:** 2026-12-07
 
-NASA presenterte mandag de første vitenskapelige bildene fra romteleskopet Nancy Grace Roman. Bildene viser blant annet områder i Melkeveien og fjerne galakser.
+NASA presenterer de første bildene fra Nancy Grace Roman-romteleskopet 7. desember. Reuters omtaler bilder av Melkeveiens sentrale områder, Den store magellanske skyen og fjerne galakser.
 
-Observatoriet er utviklet for å kartlegge store deler av himmelen med høy detaljrikdom. De brede observasjonene skal gi forskere bedre grunnlag for å studere universets utvikling, mørk materie, mørk energi og planeter utenfor solsystemet.
+Observatoriets store synsfelt gjør det mulig å kartlegge store stjernefelt og galaksepopulasjoner i sammenheng. Forskerne skal undersøke universets utvikling, mørk materie, mørk energi og planeter rundt andre stjerner.
 
-Romteleskopet ble skutt opp 30. august 2026. Det nye observatoriet er oppkalt etter astronomen Nancy Grace Roman. Bildeserien markerer overgangen til et nytt stadium i teleskopets vitenskapelige virksomhet.
+Mørk energi er betegnelsen på det som i dagens kosmologiske modeller forbindes med universets akselererende utvidelse. De første bildene demonstrerer observatoriets muligheter, mens forskningsspørsmålene skal undersøkes gjennom de kommende observasjonene.
 
 **Kilder**
+- https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/romans-first-images-to-be-revealed/
 - https://www.nasa.gov/romanfirstimages/
 - https://www.reuters.com/science/nasa-release-first-images-nancy-grace-roman-space-telescope-2026-12-07/
-- https://www.youtube.com/watch?v=sdqmf-ZuWJ4
 
 **Bildemotiv:** Prioriter autentisk NASA-bilde med kontrollert kreditering; ikke generer falske teleskopobservasjoner.
 
@@ -78,7 +89,7 @@ Romteleskopet ble skutt opp 30. august 2026. Det nye observatoriet er oppkalt et
 
 ## 8. Klæbo historisk med 115 verdenscupseire
 
-**Dato:** 2026-12-06 · **Format:** Artikkelutkast
+**Dato:** 2026-12-06
 
 Johannes Høsflot Klæbo vant skiathlon i Granåsen søndag og tok sin 115. individuelle verdenscupseier. Dermed passerte han Marit Bjørgen, som står med 114.
 
@@ -96,13 +107,13 @@ Rekorden gjelder individuelle verdenscupseire i langrenn, ikke antallet mestersk
 
 ## 9. Løkkeveien kan bli Oslos fredsaveny
 
-**Dato:** 2026-12-05 · **Format:** Artikkelutkast
+**Dato:** 2026-12-05
 
-Løkkeveien er foreslått som en fredsaveny i Oslo. Tanken er å gjøre byens tilknytning til Nobels fredspris mer synlig i byrommet.
+Løkkeveien er foreslått som en fredsaveny i Oslo. Aftenposten omtalte 5. desember ideen om å gjøre byens tilknytning til Nobels fredspris mer synlig i byrommet.
 
-Aftenposten meldte lørdag at byrådsleder Eirik Lae Solberg støtter ideen. Forslaget kommer i dagene før fredsprisutdelingen i Oslo rådhus 10. desember.
+I tillegg til den årlige utdelingen i Oslo rådhus finnes det flere institusjoner knyttet til prisen i byen, blant dem Nobels Fredssenter og Det Norske Nobelinstitutt.
 
-En fredsaveny vil kunne gi fredsprisen en mer synlig plass i byen også utenfor den årlige Nobel-uken. Det foreligger ikke grunnlag her for å omtale gaten som ferdig omdøpt eller anlagt.
+En fredsaveny kan knytte denne historien til en gate som brukes til daglig. Hvordan gaten eventuelt skal utformes, og om navnet skal endres, må avgjøres gjennom videre behandling. Forslaget kommer i forkant av årets prisutdeling 10. desember.
 
 **Kilder**
 - https://www.aftenposten.no/oslo/i/wde9m5/loekkeveien-kan-bli-oslos-nye-fredsaveny
@@ -113,15 +124,20 @@ En fredsaveny vil kunne gi fredsprisen en mer synlig plass i byen også utenfor 
 
 ## 10. Navi Pillay – et liv i den internasjonale rettens tjeneste
 
-**Dato:** 2026-12-07 · **Format:** Artikkelutkast
+**Dato:** 2026-12-07
 
-Den sørafrikanske juristen Navanethem «Navi» Pillay kommer til Norge denne uken for å motta Nobels fredspris. Ankomsten er planlagt 8. desember, utdelingen skjer 10. desember og dagen etter møter hun Stortingets president og utenriks- og forsvarskomiteen.
+Den sørafrikanske juristen Navanethem «Navi» Pillay skal motta Nobels fredspris i Oslo rådhus 10. desember. Nobelkomiteen fremhever hennes arbeid for fred og internasjonal rett.
 
-Pillay har arbeidet som dommer i Sør-Afrika og ved internasjonale straffedomstoler, blant annet Rwanda-domstolen. Hun har også vært FNs høykommissær for menneskerettigheter. Nobelkomiteen begrunner prisen med arbeidet hennes for fred og internasjonal rett.
+Pillay har vært dommer i Sør-Afrika og ved FNs internasjonale straffedomstol for Rwanda. Hun har også vært FNs høykommissær for menneskerettigheter.
 
-Prisen løfter frem betydningen av rettslige institusjoner og individuelt ansvar for alvorlige internasjonale forbrytelser. Tildelingen har også møtt kritikk: enkelte norske stortingspolitikere har varslet at de ikke vil delta på seremonien. Uenigheten om Pillays arbeid må skilles fra den dokumenterte prisbegrunnelsen.
+Internasjonale straffedomstoler gir et rettslig rammeverk for å holde enkeltpersoner ansvarlige for alvorlige internasjonale forbrytelser. Nobelkomiteen fremhever sammenhengen mellom internasjonal rettsorden og fred.
+
+Fredsprisuken omfatter også møter med norske institusjoner. Ifølge Nobelkomiteens program skal Pillay møte statsministeren og besøke Høyesterett 11. desember.
 
 **Kilder**
+- https://www.un.org/en/about-us/nobel-peace-prize/navi-pillay-2026
+- https://www.nobelpeaceprize.org/press/events/nobel-peace-prize-award-ceremony?instance=0
+- https://www.nobelpeaceprize.org/presse/arrangementer/meeting-norwegian-parliament-and-prime-minister?instance=0
 - https://www.nobelpeaceprize.org/prisvinnere/2026
 - https://www.nobelpeaceprize.org/press/events/
 - https://stortinget.no/no/Hva-skjer-pa-Stortinget/Nyhetsarkiv/Pressemeldingsarkiv/2026-2027/fredsprisvinner-navi-pillay-besoker-stortinget-11.-desember/
@@ -133,13 +149,13 @@ Prisen løfter frem betydningen av rettslige institusjoner og individuelt ansvar
 
 ## 11. En ny epoke for Aschehoug
 
-**Dato:** 2026-12-07 · **Format:** Artikkelutkast
+**Dato:** 2026-12-07
 
-Amediastiftelsen overtok formelt Aschehoug fredag 4. desember. Mandag kunngjorde forlaget endringer i styre og konsernledelse.
+Amediastiftelsen overtok formelt Aschehoug fredag 4. desember. Mandag kunngjorde forlaget endringer i styret og konsernledelsen.
 
-Overtakelsen avslutter familien Nygaards eierskap i forlagshuset. Amediastiftelsen beskriver eierskiftet som et grunnlag for langsiktig drift.
+Amediastiftelsen ble etablert i 2016 av Sparebankstiftelsen DNB for å eie mediekonsernet Amedia. Nå utvides eierskapet til å omfatte et av Norges største forlagshus.
 
-Forlagsbransjens eierskap har betydning for rammevilkårene rundt litteraturproduksjon, distribusjon og redaksjonell selvstendighet. Det gjenstår å se hvordan den nye eieren vil forvalte Aschehougs virksomhet i praksis.
+Aschehoug utgir skjønnlitteratur, sakprosa og læremidler. Amediastiftelsen fremhever langsiktig eierskap som begrunnelse for overtakelsen.
 
 **Kilder**
 - https://api.kommunikasjon.ntb.no/pressemelding/19167349/nytt-styre-og-ny-konsernsjef-amediastiftelsen-har-overtatt-aschehoug?lang=no&publisherId=17849480
@@ -150,7 +166,7 @@ Forlagsbransjens eierskap har betydning for rammevilkårene rundt litteraturprod
 
 ## 13. Nye eiere på vei inn i Liverpool
 
-**Dato:** 2026-12-07 · **Format:** Artikkelutkast
+**Dato:** 2026-12-07
 
 Premier League har godkjent at investeringsgruppen 1892 Holdings kjøper en eierandel på 38 prosent i Liverpool FC. Klubben bekrefter mandag at nødvendige regulatoriske godkjenninger foreligger.
 
@@ -159,6 +175,7 @@ Gruppen ledes av Amit Bhatia. Blant investorene finnes et fond der Amazon-grunnl
 Transaksjonen viser hvordan store internasjonale kapitalmiljøer deltar i eierskapet til europeiske fotballklubber. Den umiddelbare nyheten er godkjenningen av minoritetsinvesteringen; videre endringer i eierskapet må omtales som separate hendelser.
 
 **Kilder**
+- https://www.theguardian.com/football/2026/dec/07/liverpool-premier-league-amazon-stake-jeff-bezos-amit-bhatia
 - https://www.premierleague.com/en/news/4789084/premier-league-statement-on-liverpool-stake-acquisition
 - https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals
 - https://www.liverpoolfc.com/news/fsg-announces-strategic-minority-investment-in-liverpool-fc
@@ -169,7 +186,7 @@ Transaksjonen viser hvordan store internasjonale kapitalmiljøer deltar i eiersk
 
 ## 26. Juleroser – en levende norsk juletradisjon
 
-**Dato:** 2026-12-03 · **Format:** Artikkelutkast
+**Dato:** 2026-12-03
 
 Herborg Kråkevik tar igjen juleheftet Juleroser til scenen på Det Norske Teatret. Blant bidragsyterne denne desemberen er Espen Lind, Erlend Loe og Musti.
 
@@ -188,13 +205,13 @@ Forestillingene samler litteratur og musikk i en tradisjon som viderefører jule
 
 ## 27. Norske kommuner får innføre cruiseavgift
 
-**Dato:** 2026-12-04 · **Format:** Artikkelutkast
+**Dato:** 2026-12-04
 
-Fra 2027 kan kommuner med særlig stor belastning fra reiselivet innføre en avgift på 50 kroner per cruisepassasjer. Nærings- og fiskeridepartementet presenterte ordningen fredag.
+Fra 2027 kan kommuner med særlig stor belastning fra reiselivet innføre en avgift på 50 kroner per cruisepassasjer. Nærings- og fiskeridepartementet presenterte ordningen 4. desember.
 
-Avgiften gjelder kommuner som selv vedtar å ta ordningen i bruk, og kan kreves per påbegynte 24-timersperiode ved havneanløp eller ilandsetting av passasjerer. Den er ikke en landsdekkende obligatorisk avgift.
+Avgiften er frivillig for kommunene og kan kreves per passasjer for hver påbegynte 24-timersperiode cruiseskipet ligger i havn eller setter passasjerer i land. Passasjerskip i fast rute er unntatt.
 
-Ordningen skal gi besøkskommuner bedre muligheter til å håndtere presset på fellesgoder og lokal infrastruktur. Kommunene må følge kravene til lokal forskrift og plan for bruk av inntektene.
+Kommuner som innfører avgiften må vedta en lokal forskrift og lage en plan for bruken av inntektene. For ordninger som skal tre i kraft i 2027, må planen sendes departementet senest 31. januar 2027.
 
 **Kilder**
 - https://www.regjeringen.no/no/aktuelt/kommunene-kan-innfore-cruiseavgift/id3195815/
@@ -206,13 +223,13 @@ Ordningen skal gi besøkskommuner bedre muligheter til å håndtere presset på 
 
 ## 28. Filmåret 2026 – kritikernes favoritter
 
-**Dato:** 2026-12-04 · **Format:** Artikkelutkast
+**Dato:** 2026-12-04
 
-Associated Press publiserte fredag filmkritikernes personlige årslister. You Can See Everything og The Odyssey er blant filmene som fremheves i oppsummeringen.
+Associated Press publiserte 4. desember filmkritikernes personlige årslister. Dokumentarfilmen You Can See Everything og storfilmen The Odyssey topper hver sin liste.
 
-Årslister er kritiske vurderinger, ikke rangeringer basert på billettsalg eller publikumsstemmer. De gir et utgangspunkt for å oppdage filmer fra et år med både store kinoproduksjoner og mindre filmsatsinger.
+You Can See Everything, av Nathan Fielder og Lance Oppenheim, utfordrer grensene mellom dokumentar og iscenesettelse. The Odyssey bygger på et klassisk litterært verk.
 
-Paradisavisa kan bruke årssluttlisten som grunnlag for videre filmomtaler. Fullstendig liste, norsk distribusjon og selvstendige anmeldelser må kontrolleres før eventuelle egne anbefalinger publiseres.
+Årslistene er kritikernes personlige vurderinger, ikke statistikk over kinobesøk eller billettinntekter. De representerer heller ikke selvstendige filmanmeldelser fra Paradisavisa.
 
 **Kilder**
 - https://apnews.com/article/011072959d6703bf734fc5e766db5650
@@ -223,9 +240,9 @@ Paradisavisa kan bruke årssluttlisten som grunnlag for videre filmomtaler. Full
 
 ## 17. Nye midler til Oslofjorden og naturrestaurering
 
-**Dato:** 2026-12-07 · **Format:** Notis
+**Dato:** 2026-12-07
 
-Budsjettavtalen mellom de fem rødgrønne partiene viderefører satsingen på å bedre miljøtilstanden i Oslofjorden. WWF fremhever bevilgninger til rensing og naturrestaurering. Endelig beløpsfordeling må kontrolleres mot budsjettvedtaket før konkrete summer oppgis.
+Budsjettavtalen for 2027 setter av midler til rensing av Oslofjorden og naturrestaurering, ifølge WWF. Organisasjonen trekker dette frem som et miljøgjennomslag i avtalen mellom Ap, Sp, SV, Rødt og MDG.
 
 **Kilder**
 - https://www.wwf.no/nyheter/det-er-mulig-%C3%A5-flytte-norsk-oljepolitikk
@@ -236,11 +253,12 @@ Budsjettavtalen mellom de fem rødgrønne partiene viderefører satsingen på å
 
 ## 19. Håndballjentene klare for hovedrunden
 
-**Dato:** 2026-12-06 · **Format:** Notis
+**Dato:** 2026-12-06
 
-Norge slo Sveits 38–20 i EM søndag 6. desember. Seieren sikret norsk plass i hovedrunden. Nord-Makedonia er neste motstander i gruppespillet tirsdag 8. desember.
+Norge vant 38–20 mot Sveits i håndball-EM søndag 6. desember og sikret plass i hovedrunden. Ved pause ledet Norge 19–14. Siste kamp i gruppespillet er mot Nord-Makedonia tirsdag 8. desember.
 
 **Kilder**
+- https://www.handball.no/nyheter/2026/12/handballjentene-klare-for-hovedrunde-etter-storseier/
 - https://www.handball.no/regioner/nhf-sentralt/kampaktivitet/landslag/handballjentene/
 
 **Bildemotiv:** Håndball på parkett og rødt draktstoff, ikke et rekonstruert kampfoto.
@@ -249,7 +267,7 @@ Norge slo Sveits 38–20 i EM søndag 6. desember. Seieren sikret norsk plass i 
 
 ## 22. Porsche tilbakekaller Panamera og 911
 
-**Dato:** 2026-12-07 · **Format:** Notis
+**Dato:** 2026-12-07
 
 Porsche tilbakekaller biler i Norge etter hendelser der kollisjonsputen har blitt utløst utilsiktet. Tilbakekallingen omfatter berørte Panamera fra 2024 og nyere samt 911 produsert i 2025 og 2026. Eiere bør kontrollere chassisnummeret hos Porsche eller forhandleren.
 
