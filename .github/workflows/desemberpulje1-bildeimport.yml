@@ -1,0 +1,33 @@
+name: Desemberpulje 1 – lokal bildeimport
+on:
+  push:
+    branches:
+      - redaksjon/desemberpulje-1-2026-12-07
+    paths:
+      - scripts/import_desemberpulje1_bilder.py
+permissions:
+  contents: read
+jobs:
+  importer:
+    if: github.ref == 'refs/heads/redaksjon/desemberpulje-1-2026-12-07'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0
+      - run: python scripts/import_desemberpulje1_bilder.py --self-test
+      - run: python scripts/import_desemberpulje1_bilder.py
+      - name: Kontroll og lagring på produksjonsgren
+        run: |
+          git diff --check
+          git add utkast/2026-12-07 redaksjon/utkast/2026-12-07-desemberpulje-1-bilder.json redaksjon/utkast/2026-12-07-desemberpulje-1-kontroll.json redaksjon/utkast/2026-12-07-desemberpulje-1-notiser.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Lagre kontrollerte lokale desemberbilder uten publisering"
+          git push origin HEAD:refs/heads/redaksjon/desemberpulje-1-2026-12-07
