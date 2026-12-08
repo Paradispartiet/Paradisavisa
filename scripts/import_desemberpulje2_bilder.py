@@ -1,4 +1,4 @@
-"""Import only explicitly cleared editorial portraits into the December 2 draft branch."""
+"""Import only explicitly cleared portraits; use the publisher-linked public JPEG variant when the original fails."""
 import hashlib, html, io, json, sys, urllib.request
 from pathlib import Path
 from urllib.parse import quote, urlsplit
