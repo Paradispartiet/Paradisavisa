@@ -8,7 +8,7 @@ António Guterres går av 31. desember. Etter ti uavklarte avstemninger planlegg
 
 ### En fastlåst utvelgelse
 
-FNs generalsekretær skal etter planen tiltre 1. januar 2027. Reuters meldte 8. desember at diplomatene tar sikte på en ellevte avstemningsrunde, muligens fredag. Tidspunktet er ikke endelig. Costa Ricas Rebeca Grynspan og De forente arabiske emiraters Lana Nusseibeh er blant kandidatene. Ifølge diplomatiske kilder omtalt av Reuters fikk sistnevnte åtte støttestemmer i runden 30. november.
+FNs generalsekretær skal etter planen tiltre 1. januar 2027. Reuters meldte 8. desember at diplomatene tar sikte på en ellevte avstemningsrunde, muligens fredag. Tidspunktet er ikke endelig. Costa Ricas Rebeca Grynspan og De forente arabiske emiraters Lana Nusseibeh er blant kandidatene. I den uformelle avstemningen 30. november fikk Grynspan elleve støttestemmer og Nusseibeh åtte, ifølge The National. Begge møtte fortsatt motstand blant de faste medlemmene. Tallene er fra den uformelle sonderingen og representerer ikke et formelt vedtak.
 
 ### Hvorfor kan én stormakt stanse prosessen?
 
@@ -39,7 +39,7 @@ En midlertidig ordning eller en forlengelse av mandatperioden diskuteres i FN-mi
 
 ## 10. New York Times går til sak mot selskapet bak Grok
 
-New York Times har saksøkt SpaceXSI i en føderal domstol i San Francisco. Avisen mener selskapet har brukt journalistikken dens ulovlig i utviklingen av KI-tjenesten Grok. Saken reiser spørsmål om hvordan journalistikk skal finansieres når språkmodeller kan formidle innhold fra den.
+New York Times har saksøkt SpaceXSI i en føderal domstol i San Francisco. Avisen mener Elon Musks selskap har krenket opphavsretten ved å bruke artiklene dens i utviklingen av KI-tjenesten Grok. Saken reiser spørsmål om hvordan journalistikk skal finansieres når språkmodeller kan formidle innhold fra den.
 
 ### Avisens krav
 
@@ -77,7 +77,7 @@ US Copyright Office har utredet opphavsrettslige problemstillinger ved KI-trenin
 
 ## 1. NRK flytter rundt 100 årsverk ut av Oslo
 
-NRK legger om organisasjonen fra ni til sju divisjoner. Den nye modellen ble presentert 8. desember og skal etter planen være på plass høsten 2027. Tromsø får større ansvar for forsvars- og sikkerhetsdekning, Trondheim for radio og teknologi, og Bergen for TV-produksjon. NRK Sápmi fortsetter som egen divisjon.
+Kringkastingssjef Vibeke Fürst Haugen presenterte en omorganisering av NRK 8. desember. Antallet divisjoner reduseres fra ni til sju, og rundt 100 årsverk flyttes ut av Oslo. Tromsø får større ansvar for forsvars- og sikkerhetsdekningen, Trondheim for radio og teknologi, og Bergen for TV-produksjon. NRK Sápmi beholder sin egen divisjon. Planen er å gjennomføre omorganiseringen innen høsten 2027.
 
 
 
@@ -95,7 +95,7 @@ NRK legger om organisasjonen fra ni til sju divisjoner. Den nye modellen ble pre
 
 ## 2. 311 ansatte i private barnehager streiker
 
-Ansatte ved 26 private barnehager gikk ut i streik 8. desember etter brudd hos Riksmekleren. Fagforbundet, Delta og Utdanningsforbundet ønsker å tariffeste hybridpensjon. NHO Geneo vil beholde barnehagenes mulighet til å velge pensjonsordning. Ytterligere 337 ansatte ved 30 barnehager kan bli tatt ut 14. desember dersom konflikten fortsetter.
+311 ansatte ved 26 private barnehager gikk ut i streik 8. desember. Utdanningsforbundets forhandlingsleder Ann Mari Milo Lorentzen vil bevare hybridpensjonen. Fagforbundet og Delta støtter kravet om å sikre pensjonsordningen, mens NHO Geneo vil at barnehagene skal kunne velge pensjonsmodell. Ytterligere 337 ansatte ved 30 barnehager er varslet tatt ut 14. desember dersom konflikten fortsetter.
 
 
 
@@ -114,7 +114,7 @@ Ansatte ved 26 private barnehager gikk ut i streik 8. desember etter brudd hos R
 
 ## 3. Fornyet debatt om milliardkostnadene på Fornebubanen
 
-En usikkerhetsanalyse fra Metier anslår at Fornebubanen med 85 prosent sannsynlighet vil koste 34,8 milliarder kroner eller mindre. Det er 3,6 milliarder over vedtatt kostnadsramme. Analysen ble offentliggjort 17. november og er aktualisert gjennom ny omtale 7. desember. En høyere kostnadsramme er ikke bekreftet vedtatt.
+Metiers analyse fra 17. november anslår 85 prosent sannsynlighet for en sluttkostnad på høyst 34,8 milliarder kroner, mot en vedtatt ramme på 31,2 milliarder. Samferdselsbyråd Marit Vea (V) har understreket at terskelen for en ny rammeøkning er høy. Saken ble aktualisert på nytt 7. desember. En økning av rammen er ikke bekreftet vedtatt.
 
 
 
@@ -148,3 +148,9 @@ Gadi Eisenkot meldte 6. desember til president Isaac Herzog at han hadde dannet 
 **Oppdatert 8. desember:** [The Guardian – utkast til koalisjonsavtale](https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel).
 
 **Gjenstående:** Kontroller endelig avtale og tillitsavstemning.
+
+
+## Supplerende kilder fra sluttkontroll
+
+- https://www.thenationalnews.com/news/us/2026/12/01/uaes-nusseibeh-makes-gains-in-race-to-become-next-un-leader/
+- https://www.vg.no/nyheter/i/j3dKq9/budsjettsprekk-for-fornebubanen-kan-bli-3-milliarder-dyrere-enn-ventet
