@@ -46,6 +46,10 @@ Egen del under Kultur → Språk. `klisjemeter/timeline.json` har 17 daterte pun
 
 Utvidet fra 17 til 42 daterte punkter med 37 unike AHA-ID-er, fordelt på de samme åtte epokene. 25 nye punkter er hentet fra allerede registrerte AHA-kildebelegg. Fire språkhistoriske kildesider er kontrollert på nytt (Descartes, tråd, hjul, nede); øvrige originale verk og avisutgaver er ikke kontrollert på nytt. Moderne visningsform må ikke leses som ordrett historisk sitat. Tre eldre punkter er presisert for å unngå usikre historiske ordformer og boktitler. Boksemetaforen nede for telling vises både i fotball (1972) og politikk (1985). Dette er daterte eksempler, ikke bevis for opphav eller frekvens.
 
+## Klisjétidslinjen – V3: 100 punkter
+
+Milepælen på 100 kuraterte historiske punkter er nådd: 91 unike AHA-ID-er, åtte epoker. 58 nye punkter bygger på tidligere registrerte AHA-kildebelegg; originalutgaver er ikke kontrollert på nytt i denne runden. Antikke og engelske forbilder, norske daterte belegg, historiske varianter og bokstavelig bruk er eksplisitt atskilt. Antikkens datering er omtrentlig. Fagbegreper og filosofiske utsagn er ikke automatisk klisjeer. Utvalget må ikke brukes som frekvensstatistikk eller dokumentasjon av når uttrykkene ble klisjeer. Epokefordeling: 2, 1, 4, 23, 25, 32, 8, 5. Videre prioritet: underrepresenterte eldre epoker, KI-alderen og tematisk sammenlikning av metaforer.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
