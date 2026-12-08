@@ -89,6 +89,28 @@ function renderSelf(data){
  }
  root.append(node("p","AHA "+data.revision.slice(0,12)+" · kildeversjon "+data.source_revision.slice(0,12)));
 }
+function initTimeline(data){
+ const filter=$("km-era"),root=$("km-timeline");
+ for(const p of data.periods){const opt=node("option",p.label);opt.value=p.id;filter.append(opt);}
+ function draw(){
+  root.replaceChildren(node("p",data.method));
+  for(const p of data.periods){
+   if(filter.value&&filter.value!==p.id)continue;
+   const list=node("ol","");list.className="km-timeline-list";
+   for(const o of data.entries.filter(e=>e.period===p.id).sort((a,b)=>a.year-b.year)){
+    const item=node("li",""),heading=node("h4",""),entry=byId.get(o.entry_id);
+    heading.append(node("mark",o.display));
+    item.append(node("p",o.date+" · "+o.kind),heading,node("p",o.note));
+    if(entry)item.append(node("p","AHA: "+entry.expression+" ("+entry.id+")"));
+    for(const s of o.sources){const url=window.Klisjemeter.safeHttps(s.url);if(!url)continue;const a=node("a",s.title);a.href=url;a.target="_blank";a.rel="noopener noreferrer";const line=node("p","");line.append(a);item.append(line);}
+    list.append(item);
+   }
+   root.append(node("h3",p.label),list);
+  }
+  root.append(node("p","AHA-register: "+data.revision.slice(0,12)));
+ }
+ filter.addEventListener("change",draw);draw();
+}
 function renderObservations(data){
  const root=$("km-observations");root.replaceChildren();
  root.append(node("p",data.selection));
@@ -111,6 +133,7 @@ fetch("klisjemeter/register.json",{credentials:"same-origin"}).then(r=>{if(!r.ok
  byId=new Map(data.entries.map(e=>[e.id,e]));matcher=window.AHAKlisjebibliotek.createMatcher(data.entries);revision=data.revision;
  $("km-status").textContent=data.entries.length+" uttrykk · "+data.entries.reduce((n,e)=>n+e.variants.length,0)+" varianter · AHA "+revision.slice(0,12)+" · faglige utkast";
  $("km-run").disabled=false;
+ fetch("klisjemeter/timeline.json",{credentials:"same-origin"}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(initTimeline).catch(()=>{$("km-timeline").textContent="Tidslinjen kunne ikke lastes.";});
  fetch("klisjemeter/external-audit.json",{credentials:"same-origin"}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(d=>renderPilot(d,"km-external")).catch(()=>{$("km-external").textContent="Målingen kunne ikke lastes.";});
  fetch("klisjemeter/self-audit.json",{credentials:"same-origin"}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(renderSelf).catch(()=>{$("km-self").textContent="Egenkontrollen kunne ikke lastes.";});
  fetch("klisjemeter/pilot.json",{credentials:"same-origin"}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(renderPilot).catch(()=>{$("km-pilot").textContent="Pilotmålingene kunne ikke lastes.";});
