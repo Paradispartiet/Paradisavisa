@@ -1,0 +1,16 @@
+const assert=require("node:assert/strict");
+const {createMatcher}=require("../klisjemeter/ahaKlisjebibliotek.js");
+const {measure,summarize}=require("../klisjemeter/measure.js");
+const data=require("../klisjemeter/register.json");
+assert.equal(data.entries.length,1000);
+assert.equal(data.entries.reduce((n,e)=>n+e.variants.length,0),816);
+assert.equal(new Set(data.entries.map(e=>e.id)).size,1000);
+const matcher=createMatcher([{id:"a",expression:"i samme båt",variants:["i samme båt"]},{id:"b",expression:"samme båt",variants:[]}]);
+const r=measure("Vi er i samme båt. I samme båt!",matcher);
+assert.equal(r.words,8);assert.equal(r.hits.length,2);assert.equal(r.density,25);
+assert.equal(r.hits[0].text,"i samme båt");assert.deepEqual(r.hits[0].alternatives,["b"]);
+assert.deepEqual(summarize(r,new Set([0])),{count:1,unique:1,density:12.5});
+assert.equal(measure("",matcher).density,null);
+assert.equal(measure("i samme. båt",matcher).hits.length,0);
+assert.equal(measure("Tiden leger alle sår",createMatcher(data.entries)).hits.some(h=>h.entry_id==="kl-00001"),true);
+console.log("Klisjemeter: regression checks passed");
