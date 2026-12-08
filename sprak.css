@@ -10,3 +10,18 @@
 
 .avis-forside .sprak-forside { margin-top: 2rem; border-top: 1px solid currentColor; padding-top: 1rem; }
 .avis-forside .sprak-forside h3 { margin: .3rem 0; font-family: Georgia, serif; font-size: clamp(1.5rem, 3vw, 2.3rem); color: inherit; }
+
+/* Klisjémeteret: lokal analyse, avgrenset til språkseksjonen. */
+.sprak-side .km-panel { background: #101010; color: #f5f3ed; border: 1px solid #555; padding: clamp(1rem, 3vw, 1.75rem); }
+.sprak-side .km-panel label { display: block; margin-block: .75rem .4rem; }
+.sprak-side .km-panel textarea { display:block; box-sizing:border-box; width:100%; background:#080808; color:inherit; font:inherit; border:1px solid #888; padding:.8rem; resize:vertical; }
+.sprak-side .km-actions { display:flex; flex-wrap:wrap; gap:.75rem; margin-block:1rem; }
+.sprak-side .km-actions button { font:inherit; padding:.65rem 1rem; color:#111; background:#e9d6a0; border:1px solid #bfa66b; cursor:pointer; }
+.sprak-side .km-actions button:disabled { opacity:.5; cursor:default; }
+.sprak-side .km-marked { white-space:pre-wrap; overflow-wrap:anywhere; line-height:1.8; padding:1rem; border:1px solid #666; }
+.sprak-side .km-marked mark { color:#17130a; background:#ecd38b; border-radius:2px; }
+.sprak-side .km-marked mark.km-confirmed { color:#0c2011; background:#a8d6ae; }
+.sprak-side #km-review { padding-inline-start:1.5rem; }
+.sprak-side #km-review li { margin-block:1rem; overflow-wrap:anywhere; }
+.sprak-side #km-review a { color:#ecd38b; }
+.sprak-side .km-panel [hidden] { display:none !important; }
