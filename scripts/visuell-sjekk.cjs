@@ -884,6 +884,21 @@ async function run(){
           await page.locator("#eldre-notiser:not([hidden]) summary").waitFor({timeout:10000});
           check(!(await page.locator("#eldre-notiser").evaluate(el=>el.open)),
             label+": historiske notiser skal være lukket");
+          // Long source and license URLs in photo credits must wrap, not widen the archive.
+          const overflowingCaptions=await page.locator(".notis-rute .notis-bilde figcaption").evaluateAll(captions=>
+            captions.filter(el=>el.getClientRects().length && el.scrollWidth>el.clientWidth+2)
+              .map(el=>el.textContent.slice(0,100)));
+          check(!overflowingCaptions.length,
+            label+": notisbildetekster går utenfor kortet: "+overflowingCaptions.join(", "));
+          const creditStress=await page.locator(".notis-rute .notis-bilde figcaption:visible").first().evaluate(el=>{
+            const original=el.textContent;
+            try{
+              el.textContent="Foto · CC BY-SA · https://commons.wikimedia.org/wiki/File:"+ "LangtKildenavn".repeat(24)+".jpg";
+              return {scroll:el.scrollWidth,width:el.clientWidth,document:document.documentElement.scrollWidth,viewport:innerWidth};
+            }finally{el.textContent=original;}
+          });
+          check(creditStress.scroll<=creditStress.width+2 && creditStress.document<=creditStress.viewport+4,
+            label+": lange kildelenker i bildekrediteringen må kunne brytes");
         }
         if(name==="nyheter.html"||name==="kultur.html"){
           await page.locator("[data-artikkelkategori] a.hjul-card").first().waitFor({timeout:10000});
