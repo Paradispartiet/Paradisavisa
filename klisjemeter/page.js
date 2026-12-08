@@ -61,6 +61,20 @@ $("km-add").addEventListener("click",()=>{
  $("km-add-status").textContent="Artikkelen er lagt til i øktens sammenligning.";renderComparison();
 });
 renderComparison();
+function renderObservations(data){
+ const root=$("km-observations");root.replaceChildren();
+ root.append(node("p",data.selection));
+ for(const o of data.observations){
+  const e=byId.get(o.entry_id),url=window.Klisjemeter.safeHttps(o.url);
+  if(!e||!url)continue;
+  const article=node("article",""),heading=node("h4",""),mark=node("mark",o.quote),link=node("a","Les originalkilden");
+  heading.append(mark);link.href=url;link.target="_blank";link.rel="noopener noreferrer";
+  article.className="km-observation";
+  article.append(heading,node("p",o.medium+" · "+(o.published||"Dato ikke bekreftet")+" · "+o.placement),node("p",o.voice),node("p",o.context),node("p",o.analysis),node("p","AHA: "+e.expression+" ("+o.entry_id+")"),link);
+  root.append(article);
+ }
+ root.append(node("p","Kilder kontrollert: "+data.checked_at));
+}
 $("km-run").addEventListener("click",run);
 $("km-text").addEventListener("input",clear);
 $("km-clear").addEventListener("click",()=>{$("km-text").value="";clear();$("km-text").focus();});
@@ -69,5 +83,6 @@ fetch("klisjemeter/register.json",{credentials:"same-origin"}).then(r=>{if(!r.ok
  byId=new Map(data.entries.map(e=>[e.id,e]));matcher=window.AHAKlisjebibliotek.createMatcher(data.entries);revision=data.revision;
  $("km-status").textContent=data.entries.length+" uttrykk · "+data.entries.reduce((n,e)=>n+e.variants.length,0)+" varianter · AHA "+revision.slice(0,12)+" · faglige utkast";
  $("km-run").disabled=false;
+ fetch("klisjemeter/observations.json",{credentials:"same-origin"}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(renderObservations).catch(()=>{$("km-observations").textContent="Eksemplene kunne ikke lastes.";});
 }).catch(()=>{$("km-status").textContent="Registeret kunne ikke lastes. Last siden på nytt for å prøve igjen.";});
 })();
