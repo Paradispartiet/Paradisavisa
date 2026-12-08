@@ -99,6 +99,7 @@ def main():
     c["limitations"]=f"{len(confirmed)}/6 lokale filer verifisert. Visuell kontroll og redaktørgodkjenning gjenstår. Blokkerte motiver er ikke importert. Ingen publisering."
     write(P,p);write(C,c);write(N,n)
     print("LOCAL",confirmed,"ERRORS",errors)
+    # 2026-12-08: retry the exact public press-image URL after the download endpoint returned HTML.
 def selftest():
     b=io.BytesIO();Image.new("RGB",(1200,1800)).save(b,"PNG")
     d,w,h=convert(b.getvalue())
