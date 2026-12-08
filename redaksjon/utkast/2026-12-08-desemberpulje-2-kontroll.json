@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "status": "utkast",
+  "status": "klar-for-redaksjonell-sluttkontroll",
   "selection": {
     "articles": [
       6,
@@ -117,7 +117,7 @@
         "https://www.kampanje.com/premium/kaller-inn-nrk-ansatte-til-allmote/1048447"
       ],
       "imageMotif": "Vibeke Fürst Haugen – Portrett eller autentisk arkivfoto fra NRK. Ikke bruk Commons-gruppekategori alene som identitetsgrunnlag.",
-      "imageReady": false,
+      "imageReady": true,
       "approved": false,
       "remaining": "Direkte tilgang til NRKs egen pressemelding blokkert; kildegrunnlaget er medienes gjengivelse.",
       "imagePlan": {
@@ -126,17 +126,17 @@
         "role": "Kringkastingssjef",
         "source": "https://kommunikasjon.ntb.no/pressemelding/17928953/vibeke-furst-haugen-blir-ny-kringkastingssjef?publisherId=89389",
         "license": "NRK-pressefoto – kun redaksjonell omtale av NRK",
-        "status": "lokalt-lagret-ikke-visuelt-godkjent",
+        "status": "visuelt-kontrollert-ikke-redaktor-godkjent",
         "caption": "Vibeke Fürst Haugen. Pressefoto offentliggjort 17. mars 2022, ikke fra dagens presentasjon.",
         "composition": "Portrett eller autentisk arkivfoto fra NRK. Ikke bruk Commons-gruppekategori alene som identitetsgrunnlag.",
         "motifType": "personmotiv",
         "localFileVerified": true,
-        "imageReady": false,
+        "imageReady": true,
         "approved": false,
         "credit": "Anne Liv Ekroll / NRK",
         "downloadCandidate": "https://kommunikasjon.ntb.no/data/images/00945/be102319-9d49-4d1f-8bd0-41f7e5aaef2a-w_720.jpeg",
         "importAllowed": true,
-        "rightsNote": "NRKs FAQ oppgir at pressebilder kan brukes i redaksjonelle saker om NRK. Denne notisen om NRKs omorganisering faller innenfor dette formålet. Filen er lagt ut med fotograf og nedlastingslenke i NRKs egen pressemelding fra 17. mars 2022. Ingen generell gjenbrukslisens. Nedlastingen må fortsatt lykkes.",
+        "rightsNote": "NRKs FAQ oppgir at pressebilder kan brukes i redaksjonelle saker om NRK. Denne notisen om NRKs omorganisering faller innenfor dette formålet. Filen er lagt ut med fotograf og nedlastingslenke i NRKs egen pressemelding fra 17. mars 2022. Ingen generell gjenbrukslisens. Offentlig 720-pikselvariant nedlastet.",
         "alternativeSource": "https://commons.wikimedia.org/wiki/Category:Vibeke_F%C3%BCrst_Haugen",
         "licenseUrl": "https://info.nrk.no/presse/faq/",
         "rightsSource": "https://info.nrk.no/presse/faq/",
@@ -148,7 +148,11 @@
         "sourceSha256": "33f709efd767ab395acf3f8474aa069d8aea323a1b3543ae229b6879c5a7a6af",
         "bytes": 18806,
         "width": 720,
-        "height": 480
+        "height": 480,
+        "localVisualChecked": true,
+        "localVisualCheckDate": "2026-12-08",
+        "gitBlobSha": "a3754fa003c40bee58675d9d9c1a33eb46f04175",
+        "visualNote": "Lokal fil åpnet; motiv og komposisjon kontrollert. Personnavnet følger dokumentasjonen fra NRKs pressemelding."
       }
     },
     {
@@ -246,7 +250,8 @@
       "sources": [
         "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-says-vote-on-eisenkot-government-to-take-place-within-week/",
         "https://www.timesofisrael.com/liveblog_entry/utj-spiritual-leader-tells-lawmakers-to-advance-coalition-talks-with-eisenkots-yashar/",
-        "https://www.investing.com/news/world-news/explainerisraels-netanyahu-closer-to-losing-power-but-rival-eisenkot-still-faces-hurdles-5070710"
+        "https://www.investing.com/news/world-news/explainerisraels-netanyahu-closer-to-losing-power-but-rival-eisenkot-still-faces-hurdles-5070710",
+        "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel"
       ],
       "imageMotif": "Gadi Eisenkot – Portrett uten å framstille ham som allerede innsatt.",
       "imageReady": true,
@@ -284,5 +289,5 @@
       }
     }
   ],
-  "limitations": "6/6 lokale filer verifisert; 5/6 visuelt kontrollert. Redaktørgodkjenning og nettleserkontroll gjenstår. Ingen publisering."
+  "limitations": "6/6 lokale bilder verifisert og åpnet direkte fra GitHub. 6/6 bruksvilkår dokumentert, inkludert begrenset NRK-pressebruk. Forhåndsvisning uten beskjæring. 2 artikler registrert som upubliserte utkast. Original stevning ikke tilgjengelig. Full CI, sluttkontroll og eksplisitt redaktørgodkjenning gjenstår."
 }

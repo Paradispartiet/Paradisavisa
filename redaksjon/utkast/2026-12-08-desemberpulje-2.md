@@ -132,7 +132,7 @@ En usikkerhetsanalyse fra Metier anslår at Fornebubanen med 85 prosent sannsynl
 
 ## 7. Eisenkot nærmer seg en avstemning om ny regjering
 
-Gadi Eisenkot meldte søndag 6. desember til president Isaac Herzog at han hadde dannet en regjering. Knesset skal holde tillitsavstemning senest 14. desember. Tirsdag meldte Times of Israel om framgang i forhandlingene med det ultraortodokse partiet United Torah Judaism. Benjamin Netanyahu leder fortsatt den sittende regjeringen inntil et eventuelt regjeringsskifte.
+Gadi Eisenkot meldte 6. desember til president Isaac Herzog at han hadde dannet en regjering. Knesset skal holde tillitsavstemning senest 14. desember. Eisenkot bekreftet 8. desember at partiet hans arbeider med et utkast til koalisjonsavtale med United Torah Judaism, som har sju representanter. En endelig avtale og parlamentarisk godkjenning gjenstår. Benjamin Netanyahu leder fortsatt den sittende regjeringen.
 
 
 
@@ -145,4 +145,6 @@ Gadi Eisenkot meldte søndag 6. desember til president Isaac Herzog at han hadde
 
 **Bildekilde:** https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_(R_H_3639).jpg
 
-**Gjenstående:** Ny tillitsavstemning eller koalisjonsavtale krever oppdatering.
+**Oppdatert 8. desember:** [The Guardian – utkast til koalisjonsavtale](https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel).
+
+**Gjenstående:** Kontroller endelig avtale og tillitsavstemning.
