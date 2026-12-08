@@ -59,10 +59,10 @@ assert.equal(ext.articles.length,1);
 for(const p of ext.articles){assert.ok(safeHttps(p.url));for(const hit of p.editorial_candidates)assert.ok(createMatcher(data.entries)(hit.quote).some(h=>h.entry_id===hit.entry_id));}
 const timeline=require("../klisjemeter/timeline.json");
 assert.equal(timeline.revision,data.revision);
-assert.equal(timeline.entries.length,125);
-assert.equal(new Set(timeline.entries.map(e=>e.id)).size,125);
-assert.equal(new Set(timeline.entries.map(e=>e.entry_id+':'+e.year)).size,125);
-assert.equal(new Set(timeline.entries.map(e=>e.entry_id)).size,114);
+assert.equal(timeline.entries.length,150);
+assert.equal(new Set(timeline.entries.map(e=>e.id)).size,150);
+assert.equal(new Set(timeline.entries.map(e=>e.entry_id+':'+e.year)).size,150);
+assert.equal(new Set(timeline.entries.map(e=>e.entry_id)).size,135);
 assert.ok(timeline.entries.every((e,i)=>i===0||timeline.entries[i-1].year<=e.year));
 assert.equal(timeline.periods.length,8);
 for(const e of timeline.entries){
@@ -76,5 +76,10 @@ assert.equal(timeline.families.length,9);
 assert.equal(new Set(timeline.families.map(f=>f.id)).size,9);
 const historicalIds=new Set(timeline.entries.map(e=>e.entry_id));
 for(const f of timeline.families){assert.ok(f.label&&f.description);assert.equal(new Set(f.entry_ids).size,f.entry_ids.length);for(const id of f.entry_ids)assert.ok(historicalIds.has(id));}
-assert.equal(new Set(timeline.families.flatMap(f=>f.entry_ids)).size,77);
+assert.equal(new Set(timeline.families.flatMap(f=>f.entry_ids)).size,96);
+assert.equal(timeline.journeys.length,6);
+assert.equal(new Set(timeline.journeys.map(j=>j.id)).size,6);
+assert.equal(timeline.journeys.reduce((n,j)=>n+j.steps.length,0),15);
+const points=new Map(timeline.entries.map(e=>[e.id,e]));
+for(const j of timeline.journeys){assert.ok(j.title&&j.description&&j.steps.length>=2);assert.equal(new Set(j.steps.map(s=>s.point_id)).size,j.steps.length);let year=-Infinity;for(const s of j.steps){const p=points.get(s.point_id);assert.ok(p&&s.role);assert.ok(p.year>=year);year=p.year;}}
 console.log("Klisjemeter: regression checks passed");
