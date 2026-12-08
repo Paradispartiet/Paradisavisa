@@ -157,6 +157,8 @@ Amediastiftelsen ble etablert i 2016 av Sparebankstiftelsen DNB for å eie medie
 
 Aschehoug utgir skjønnlitteratur, sakprosa og læremidler. Amediastiftelsen fremhever langsiktig eierskap som begrunnelse for overtakelsen.
 
+Styret har utnevnt Tone Krohn Clausen til ny konsernsjef. Hun tiltrer i løpet av første kvartal 2027. André Støylen, daglig leder i Amediastiftelsen, er valgt til styreleder.
+
 **Kilder**
 - https://api.kommunikasjon.ntb.no/pressemelding/19167349/nytt-styre-og-ny-konsernsjef-amediastiftelsen-har-overtatt-aschehoug?lang=no&publisherId=17849480
 
@@ -232,7 +234,7 @@ You Can See Everything, av Nathan Fielder og Lance Oppenheim, utfordrer grensene
 Årslistene er kritikernes personlige vurderinger, ikke statistikk over kinobesøk eller billettinntekter. De representerer heller ikke selvstendige filmanmeldelser fra Paradisavisa.
 
 **Kilder**
-- https://apnews.com/article/011072959d6703bf734fc5e766db5650
+- https://apnews.com/article/top-movies-2026-011072959d6703bf734fc5e766db5650
 
 **Bildemotiv:** Kinolerret, tomme seter og lys fra en filmprojektor.
 
@@ -269,7 +271,7 @@ Norge vant 38–20 mot Sveits i håndball-EM søndag 6. desember og sikret plass
 
 **Dato:** 2026-12-07
 
-Porsche tilbakekaller biler i Norge etter hendelser der kollisjonsputen har blitt utløst utilsiktet. Tilbakekallingen omfatter berørte Panamera fra 2024 og nyere samt 911 produsert i 2025 og 2026. Eiere bør kontrollere chassisnummeret hos Porsche eller forhandleren.
+Porsche tilbakekaller 73 biler i Norge, ifølge Motor. En kabel som kommer i klem i rattet, kan utløse førerens kollisjonspute uten sammenstøt. Det gjelder berørte Panamera fra 2024 og nyere samt 911 produsert i 2025 og 2026. Kontakt Porsche eller forhandleren for å avklare om bilen omfattes.
 
 **Kilder**
 - https://www.motor.no/aktuelt/porsche-tilbakekaller-panamera-og-911-i-norge/376896

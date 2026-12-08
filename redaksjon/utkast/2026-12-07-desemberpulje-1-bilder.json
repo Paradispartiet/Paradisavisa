@@ -1,5 +1,5 @@
 {
-  "status": "lokale-filer-kontrollert",
+  "status": "lokale-bilder-visuelt-kontrollert",
   "assets": [
     {
       "id": 1,
@@ -19,7 +19,9 @@
       "bytes": 424478,
       "width": 1280,
       "height": 857,
-      "modifications": "Nedskalert og konvertert til WebP; ingen beskjæring."
+      "modifications": "Nedskalert og konvertert til WebP; ingen beskjæring.",
+      "localVisualChecked": true,
+      "localVisualCheckDate": "2026-12-08"
     },
     {
       "id": 2,
@@ -39,7 +41,9 @@
       "bytes": 603478,
       "width": 1280,
       "height": 1208,
-      "modifications": "Nedskalert og konvertert til WebP; ingen beskjæring."
+      "modifications": "Nedskalert og konvertert til WebP; ingen beskjæring.",
+      "localVisualChecked": true,
+      "localVisualCheckDate": "2026-12-08"
     },
     {
       "id": 6,
@@ -47,7 +51,7 @@
       "source": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
       "license": "NASA editorial media guidelines; partnerrettigheter må kontrolleres før endelig publisering",
       "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "credit": "NASA, STScI, Caltech/IPAC; bildebehandling: Alyssa Pagan, Joseph DePasquale (STScI), Robert Hurt, Dario Fadda (Caltech/IPAC), Maxime Rizzo (NASA-GSFC)",
+      "credit": "NASA, STScI, Caltech/IPAC; bildebehandling: Alyssa Pagan, Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC)",
       "date": "2026-12-07",
       "alt": "Galaksene Fornax A og NGC 1317 omgitt av lysende stjerner og fjerne galakser.",
       "caption": "Fornax A og NGC 1317 i et av de første offentliggjorte bildene fra Roman, 7. desember 2026. Vitenskapelig bildebehandling, ikke KI-generert illustrasjon.",
@@ -59,7 +63,9 @@
       "bytes": 261632,
       "width": 1536,
       "height": 864,
-      "modifications": "Nedskalert og konvertert til WebP; ingen beskjæring."
+      "modifications": "Nedskalert og konvertert til WebP; ingen beskjæring.",
+      "localVisualChecked": true,
+      "localVisualCheckDate": "2026-12-08"
     },
     {
       "id": 9,
@@ -79,7 +85,9 @@
       "bytes": 368968,
       "width": 1280,
       "height": 852,
-      "modifications": "Nedskalert og konvertert til WebP; ingen beskjæring."
+      "modifications": "Nedskalert og konvertert til WebP; ingen beskjæring.",
+      "localVisualChecked": true,
+      "localVisualCheckDate": "2026-12-08"
     },
     {
       "id": 10,
@@ -99,7 +107,9 @@
       "bytes": 194892,
       "width": 1280,
       "height": 873,
-      "modifications": "Nedskalert og konvertert til WebP; ingen beskjæring."
+      "modifications": "Nedskalert og konvertert til WebP; ingen beskjæring.",
+      "localVisualChecked": true,
+      "localVisualCheckDate": "2026-12-08"
     },
     {
       "id": 5,
@@ -120,7 +130,9 @@
       "sourceSha256": "956497e851b32a6f51f3a09f5ce0787ba2597aa3ba8dc71f51613ff7b4abaeeb",
       "bytes": 426986,
       "width": 1280,
-      "height": 891
+      "height": 891,
+      "localVisualChecked": true,
+      "localVisualCheckDate": "2026-12-08"
     },
     {
       "id": 8,
@@ -141,7 +153,9 @@
       "sourceSha256": "1d5e2daa1c3023a51c6f4ae1a295d319e626c86a400b5ab167cc5457854fd508",
       "bytes": 146314,
       "width": 1280,
-      "height": 854
+      "height": 854,
+      "localVisualChecked": true,
+      "localVisualCheckDate": "2026-12-08"
     },
     {
       "id": 11,
@@ -162,7 +176,9 @@
       "sourceSha256": "0162136744fef5b148191ebeacb6c1d9c53f165132b3e1e3cd072474841e30f6",
       "bytes": 126428,
       "width": 960,
-      "height": 720
+      "height": 720,
+      "localVisualChecked": true,
+      "localVisualCheckDate": "2026-12-08"
     },
     {
       "id": 13,
@@ -183,7 +199,9 @@
       "sourceSha256": "2163d81970029035339f379587370d4103b889a22e05014c6a040c2574b87ff7",
       "bytes": 520846,
       "width": 1280,
-      "height": 959
+      "height": 959,
+      "localVisualChecked": true,
+      "localVisualCheckDate": "2026-12-08"
     },
     {
       "id": 26,
@@ -204,7 +222,9 @@
       "sourceSha256": "7b06b654437fe06debca59da09a23206dadeaa6e21521faf980a558a2a5b2b11",
       "bytes": 368192,
       "width": 1280,
-      "height": 960
+      "height": 960,
+      "localVisualChecked": true,
+      "localVisualCheckDate": "2026-12-08"
     },
     {
       "id": 27,
@@ -225,7 +245,9 @@
       "sourceSha256": "3228a191fba306534fe5d92c1848cb2a01911e9144c134620c8dc16545a8a7a3",
       "bytes": 424398,
       "width": 1280,
-      "height": 853
+      "height": 853,
+      "localVisualChecked": true,
+      "localVisualCheckDate": "2026-12-08"
     },
     {
       "id": 17,
@@ -246,7 +268,9 @@
       "sourceSha256": "b8b0cdbde2bdacb2ffd8016ced4dc3a9e6bc277bc1e5dbc3468116f2480e1c30",
       "bytes": 283412,
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "localVisualChecked": true,
+      "localVisualCheckDate": "2026-12-08"
     },
     {
       "id": 19,
@@ -267,7 +291,9 @@
       "sourceSha256": "e23cc86121a9e5e18e2c3e662b35f37a8f6b83f3b2e7d7f3ba2bc28b4318e506",
       "bytes": 224086,
       "width": 1280,
-      "height": 960
+      "height": 960,
+      "localVisualChecked": true,
+      "localVisualCheckDate": "2026-12-08"
     },
     {
       "id": 22,
@@ -288,7 +314,9 @@
       "sourceSha256": "349d1f3c72371374ca0636d4b9daba0323f78d2d767e406e07da035a9972afb4",
       "bytes": 219956,
       "width": 1280,
-      "height": 960
+      "height": 960,
+      "localVisualChecked": true,
+      "localVisualCheckDate": "2026-12-08"
     },
     {
       "id": 28,
@@ -309,7 +337,9 @@
       "sourceSha256": "6c18fc68bbb45b308e1d30dac4357b1c84c6a01590dd8917c8f305cbd0b6f5d1",
       "bytes": 155244,
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "localVisualChecked": true,
+      "localVisualCheckDate": "2026-12-08"
     }
   ],
   "pendingIds": [],
