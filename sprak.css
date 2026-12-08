@@ -36,3 +36,10 @@
 .sprak-side .km-observation h4 { font-size:1.15rem; margin:.25rem 0; }
 .sprak-side .km-observation mark { background:#ecd38b; color:#17130a; padding:.1em .2em; }
 .sprak-side .km-observation a { color:#ecd38b; }
+
+.sprak-side #km-era { box-sizing:border-box; width:100%; color:inherit; background:#151515; border:1px solid #888; padding:.6rem; font:inherit; }
+.sprak-side .km-timeline-list { list-style:none; border-left:2px solid #bfa66b; padding-left:1.25rem; margin-left:.5rem; }
+.sprak-side .km-timeline-list li { position:relative; margin-block:1.2rem; overflow-wrap:anywhere; }
+.sprak-side .km-timeline-list li::before { content:""; position:absolute; left:-1.65rem; top:.5rem; width:.65rem; height:.65rem; border-radius:50%; background:#ecd38b; }
+.sprak-side .km-timeline-list mark { background:#ecd38b; color:#17130a; padding:.1em .2em; }
+.sprak-side .km-timeline-list a { color:#ecd38b; }
