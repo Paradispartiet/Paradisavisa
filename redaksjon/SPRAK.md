@@ -1,12 +1,26 @@
 # Språkredaksjonen – arbeidsflyt
 
-Språk er en fast underseksjon av Kultur. Den har fire stoffområder: språkartikler, språkkommentarer, klisjébiblioteket og språklige avdekkinger.
+Språk er en fast underseksjon av Kultur. Den har fem stoffområder: språkartikler, språkkommentarer, klisjébiblioteket, Klisjémeteret og språklige avdekkinger.
 
 ## Forbindelse til AHA
 
 Kanonisk register: EchoNet, `knowledge/klisjebibliotek/nb.json`. Ved kontroll 4. desember 2026 lå registeret på utviklingsgrenen `feat/klisjebibliotek`, ikke på main. [Kontrollert revisjon](https://github.com/Paradispartiet/EchoNet/blob/89059781a420b92065f5153276e2d73640f2fcce/knowledge/klisjebibliotek/nb.json) inneholder 100 oppføringer; samtlige har status utkast, fem har registrerte kilder. Dette er en intern kilde til artikkelideer, ikke en autoritativ språkhistorisk kilde.
 
 For hvert utvalg registreres ID, kildeversjon (commit), kontrollstatus, valgt sjanger og artikkelens egen analyse. Bevar originalens ID. Ikke bygg en separat redigerbar kopi av biblioteket i avisen. Ingen nettleseravhengighet av utviklingsgrenen; ingen automatisk import eller publisering. Når en stabil versjon er godkjent, vurder en kontrollert import av referanser.
+
+## Klisjémeteret – fast redaksjonell satsing
+
+Klisjémeteret hører til Kultur → Språk. Formålet er å synliggjøre klisjebruk i offentligheten, med særlig oppmerksomhet på artikler og medier med høy dokumentert klisjétetthet. AHA skal levere den felles analysemotoren og et versjonert, kanonisk bibliotek; avisen publiserer selvstendige redaksjonelle vurderinger.
+
+- Registrer originaladresse, medium, dato, sjanger, forfatter der kjent, analysetidspunkt, avgrensning og bibliotek-/motorversjon. Analyser brødtekst uten navigasjon, annonser og relaterte saker.
+- Marker uttrykk i korte, nødvendige sitater med lenke til originalen. Ikke republiser hele eksterne artikler uten tillatelse. Skill journalistens egen tekst fra gjengitte sitater og intervjuobjekters ord.
+- Skill automatiske kandidattreff fra redaksjonelt bekreftede klisjeer. Vurder bokstavelig bruk, ironi, kritisk omtale, relevante faguttrykk og om formuleringen er treffende. Tell overlappende varianter bare én gang.
+- Oppgi antall ord, kandidattreff, bekreftede treff, unike uttrykk og bekreftede treff per 100 ord (100 × treff / ord). Ingen score for tom tekst. Ingen påstand om innholdstomhet eller originalitet basert på treff alene.
+- Prioriter særlig tette tekster for nærlesning. Ved sammenligning av medier: sammenlign samme sjanger og tidsrom, oppgi utvalgsmetode, antall tekster og samlet ordmengde; ikke generaliser fra enkeltartikler. Ikke kall et medium klisjétungt uten representativt grunnlag. Kalibrer eventuelle terskler på et dokumentert sammenligningsgrunnlag før publisering.
+- Bruk samme metode på Paradisavisas egne artikler. Vis korreksjoner åpent.
+- Ingen automatisk publisering av treff eller rangeringer. Redaksjonell kilde- og kontekstkontroll kreves.
+
+Første leveranse er plassering og metode. Videre arbeid: kobling til AHA, markering med stabile uttrykks-ID-er, test av måling og overlapp, analysevisning med kildehenvisninger og redaksjonelt godkjente eksempelartikler. Nettadresseimport må håndtere tilgang, opphavsrett og personvern; ingen omgåelse av betalingsmurer.
 
 ## Produksjonsrekkefølge
 
