@@ -119,6 +119,27 @@ function initTimeline(data){
   root.append(node("p","AHA-register: "+data.revision.slice(0,12)));
  }
  filter.addEventListener("change",draw);family.addEventListener("change",draw);draw();
+ const journeySelect=$("km-journey-select"),journeyRoot=$("km-journeys"),journeys=data.journeys||[];
+ const points=new Map(data.entries.map(e=>[e.id,e]));
+ for(const journey of journeys){const opt=node("option",journey.title);opt.value=journey.id;journeySelect.append(opt);}
+ function drawJourneys(){
+  journeyRoot.replaceChildren();
+  for(const journey of journeys.filter(j=>!journeySelect.value||j.id===journeySelect.value)){
+   const article=node("article","");article.className="km-observation";
+   article.append(node("h4",journey.title),node("p",journey.description));
+   const list=node("ol","");list.className="km-timeline-list";
+   for(const step of journey.steps){
+    const point=points.get(step.point_id);if(!point)continue;
+    const li=node("li",""),heading=node("h5","");
+    heading.append(node("mark",point.display));
+    li.append(node("p",point.date+" · "+step.role),heading,node("p",point.note));
+    for(const s of point.sources){const url=window.Klisjemeter.safeHttps(s.url);if(!url)continue;const a=node("a",s.title);a.href=url;a.target="_blank";a.rel="noopener noreferrer";const line=node("p","");line.append(a);li.append(line);}
+    list.append(li);
+   }
+   article.append(list);journeyRoot.append(article);
+  }
+ }
+ journeySelect.addEventListener("change",drawJourneys);drawJourneys();
 }
 function renderObservations(data){
  const root=$("km-observations");root.replaceChildren();
