@@ -20,7 +20,7 @@ Klisjémeteret hører til Kultur → Språk. Formålet er å synliggjøre klisje
 - Bruk samme metode på Paradisavisas egne artikler. Vis korreksjoner åpent.
 - Ingen automatisk publisering av treff eller rangeringer. Redaksjonell kilde- og kontekstkontroll kreves.
 
-Første leveranse er plassering og metode. Videre arbeid: kobling til AHA, markering med stabile uttrykks-ID-er, test av måling og overlapp, analysevisning med kildehenvisninger og redaksjonelt godkjente eksempelartikler. Nettadresseimport må håndtere tilgang, opphavsrett og personvern; ingen omgåelse av betalingsmurer.
+V1 importerer en avledet, ikke-redigerbar distribusjonskopi fra [AHA-revisjon 7e3c74c](https://github.com/EchoNetAHA/AHA-EchoNet/tree/7e3c74cfc7852b566c1f96699c94791589b60dda): 1 000 uttrykk, 816 varianter og 700 oppføringer med kilder. Dette erstatter den eldre registerplasseringen beskrevet ovenfor som historisk notat. `klisjemeter/register.json` inneholder stabil ID, uttrykk, varianter, analysefelt, kildeantall og opphavsrevisjon; den uendrede AHA-matcheren er lokal. Oppdater kun ved kontrollert ny import fra AHA, ikke ved manuell redigering av kopien. Måleadapteren løser overlapp med lengste tekstspenn først, deretter tidligste posisjon og ID; alternative kandidater synliggjøres. Gul markering er automatisk kandidat, grønn er brukerbekreftet. Tekst behandles lokalt uten lagring i verktøyet. Test: `node tests/klisjemeter.test.cjs`. Videre arbeid: mediesammenligning, fullstendige kildehenvisninger per treff, nettadresseimport og redaksjonelt godkjente eksempelartikler. Nettadresseimport må håndtere tilgang, opphavsrett og personvern; ingen omgåelse av betalingsmurer.
 
 ## Produksjonsrekkefølge
 
