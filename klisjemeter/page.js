@@ -61,6 +61,20 @@ $("km-add").addEventListener("click",()=>{
  $("km-add-status").textContent="Artikkelen er lagt til i øktens sammenligning.";renderComparison();
 });
 renderComparison();
+function renderPilot(data){
+ const root=$("km-pilot");root.replaceChildren();root.append(node("p",data.method));
+ for(const o of data.articles){
+  const article=node("article",""),url=window.Klisjemeter.safeHttps(o.url),link=node(url?"a":"span",o.title);
+  if(url){link.href=url;link.target="_blank";link.rel="noopener noreferrer";}
+  const h=node("h4","");h.append(link);
+  article.className="km-observation";
+  article.append(h,node("p",o.medium+" · "+(o.published||"Dato ikke bekreftet")),node("p","Journalistens tekst: "+o.editorial_words+" ord · "+o.editorial_candidates.length+" kandidater ("+format(100*o.editorial_candidates.length/o.editorial_words)+" per 100 ord)"),node("p","Direkte sitater: "+o.quote_words+" ord · "+o.quote_candidates.length+" kandidater"));
+  for(const hit of [...o.editorial_candidates,...o.quote_candidates]){const p=node("p","");p.append(node("mark",hit.quote),document.createTextNode(" · "+hit.entry_id));article.append(p);}
+  if(o.missing_candidates.length)article.append(node("p","Mulige uttrykk som registeret ikke fanget: "+o.missing_candidates.join("; ")));
+  article.append(node("p",o.note));root.append(article);
+ }
+ root.append(node("p","Kontrollert "+data.checked_at+" · AHA "+data.revision.slice(0,12)));
+}
 function renderObservations(data){
  const root=$("km-observations");root.replaceChildren();
  root.append(node("p",data.selection));
@@ -83,6 +97,7 @@ fetch("klisjemeter/register.json",{credentials:"same-origin"}).then(r=>{if(!r.ok
  byId=new Map(data.entries.map(e=>[e.id,e]));matcher=window.AHAKlisjebibliotek.createMatcher(data.entries);revision=data.revision;
  $("km-status").textContent=data.entries.length+" uttrykk · "+data.entries.reduce((n,e)=>n+e.variants.length,0)+" varianter · AHA "+revision.slice(0,12)+" · faglige utkast";
  $("km-run").disabled=false;
+ fetch("klisjemeter/pilot.json",{credentials:"same-origin"}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(renderPilot).catch(()=>{$("km-pilot").textContent="Pilotmålingene kunne ikke lastes.";});
  fetch("klisjemeter/observations.json",{credentials:"same-origin"}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(renderObservations).catch(()=>{$("km-observations").textContent="Eksemplene kunne ikke lastes.";});
 }).catch(()=>{$("km-status").textContent="Registeret kunne ikke lastes. Last siden på nytt for å prøve igjen.";});
 })();
