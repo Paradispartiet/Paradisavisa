@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "revision": "a7028ea78508f0caaa159592fc01ab90c65ded91",
-  "method": "Kuraterte historiske bruksbelegg og tradisjoner fra AHA. Dateringen gjelder kilden eller den omtalte tradisjonen, ikke nødvendigvis opphav, første norske bruk eller tidspunktet da uttrykket ble en klisjé. Utvalget er ikke et frekvensmål. Moderne visningsformer er ikke alltid ordrette historiske sitater; beleggets type og kilde vises for hvert punkt. Temafamiliene er redaksjonelle forbindelser mellom billedområder og bruk, ikke påstander om sikkert felles opphav. Ett uttrykk kan høre til flere familier.",
+  "method": "Kuraterte historiske bruksbelegg og tradisjoner fra AHA. Dateringen gjelder kilden eller den omtalte tradisjonen, ikke nødvendigvis opphav, første norske bruk eller tidspunktet da uttrykket ble en klisjé. Utvalget er ikke et frekvensmål. Moderne visningsformer er ikke alltid ordrette historiske sitater; beleggets type og kilde vises for hvert punkt. Temafamiliene er redaksjonelle forbindelser mellom billedområder og bruk, ikke påstander om sikkert felles opphav. Ett uttrykk kan høre til flere familier. Betydningsvandring viser daterte eksempler på beslektet og overført bruk, ikke bevis på lineær språkutvikling.",
   "periods": [
     {
       "id": "ancient",
@@ -202,6 +202,22 @@
       ]
     },
     {
+      "id": "time-126",
+      "period": "literature",
+      "year": 1861,
+      "date": "1861",
+      "entry_id": "kl-00674",
+      "kind": "datert bruksbelegg",
+      "display": "Å gjøre noen til syndebukk",
+      "note": "Camilla Collett dokumenterer syndebukkbildet i overført betydning. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – syndebukk",
+          "url": "https://naob.no/ordbok/syndebukk"
+        }
+      ]
+    },
+    {
       "id": "time-019",
       "period": "literature",
       "year": 1866,
@@ -266,6 +282,22 @@
       ]
     },
     {
+      "id": "time-127",
+      "period": "literature",
+      "year": 1873,
+      "date": "1873",
+      "entry_id": "kl-00517",
+      "kind": "datert bruksbelegg",
+      "display": "Å slå i bordet",
+      "note": "Ibsen-utgave dokumenterer uttrykket i betydningen å markere autoritet. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – bord",
+          "url": "https://naob.no/ordbok/adlydt"
+        }
+      ]
+    },
+    {
       "id": "time-005",
       "period": "literature",
       "year": 1874,
@@ -326,6 +358,54 @@
         {
           "title": "Det Norske Akademis ordbok – skikk",
           "url": "https://naob.no/ordbok/skikken"
+        }
+      ]
+    },
+    {
+      "id": "time-128",
+      "period": "literature",
+      "year": 1874,
+      "date": "1874",
+      "entry_id": "kl-00522",
+      "kind": "datert bruksbelegg",
+      "display": "Å sette ting på spissen",
+      "note": "Peer Gynt-utgaven dokumenterer bruk om å føre en påstand til sin ytterste konsekvens. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – spiss",
+          "url": "https://naob.no/ordbok/spitze"
+        }
+      ]
+    },
+    {
+      "id": "time-129",
+      "period": "literature",
+      "year": 1874,
+      "date": "1874",
+      "entry_id": "kl-00625",
+      "kind": "beslektet form",
+      "display": "En venn i nøden er en venn i sannhet",
+      "note": "Peer Gynt, s. 13, har en beslektet formulering om vennskap og nød. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – nød",
+          "url": "https://naob.no/ordbok/N%C3%B8d"
+        }
+      ]
+    },
+    {
+      "id": "time-130",
+      "period": "literature",
+      "year": 1874,
+      "date": "1874",
+      "entry_id": "kl-00658",
+      "kind": "variant",
+      "display": "Den ene hånden vasker den andre",
+      "note": "Ibsens De unges forbund har eldre hånd-form. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – vaske",
+          "url": "https://naob.no/ordbok/vaske"
         }
       ]
     },
@@ -502,6 +582,22 @@
         {
           "title": "Det Norske Akademis ordbok – kam",
           "url": "https://naob.no/ordbok/kam"
+        }
+      ]
+    },
+    {
+      "id": "time-131",
+      "period": "literature",
+      "year": 1885,
+      "date": "1885",
+      "entry_id": "kl-00532",
+      "kind": "variant",
+      "display": "Å sette alt på ett kort",
+      "note": "Ibsens Brand-utgave har en variant av kortspillbildet. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – kort",
+          "url": "https://naob.no/ordbok/kort_2"
         }
       ]
     },
@@ -730,6 +826,22 @@
       ]
     },
     {
+      "id": "time-132",
+      "period": "early-modern",
+      "year": 1914,
+      "date": "1914",
+      "entry_id": "kl-00519",
+      "kind": "datert bruksbelegg",
+      "display": "Å stikke hånden i et vepsebol",
+      "note": "NAOB dokumenterer idiomet om å utløse sterke motreaksjoner. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – vepsebol",
+          "url": "https://naob.no/ordbok/vepsebol"
+        }
+      ]
+    },
+    {
       "id": "time-090",
       "period": "early-modern",
       "year": 1916,
@@ -778,6 +890,22 @@
       ]
     },
     {
+      "id": "time-133",
+      "period": "early-modern",
+      "year": 1917,
+      "date": "1917",
+      "entry_id": "kl-00683",
+      "kind": "datert bruksbelegg",
+      "display": "Å bære nag",
+      "note": "Hamsuns Markens grøde dokumenterer uttrykket. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – nag",
+          "url": "https://naob.no/ordbok/nag"
+        }
+      ]
+    },
+    {
       "id": "time-028",
       "period": "early-modern",
       "year": 1918,
@@ -810,6 +938,22 @@
       ]
     },
     {
+      "id": "time-134",
+      "period": "early-modern",
+      "year": 1920,
+      "date": "1920",
+      "entry_id": "kl-00507",
+      "kind": "datert bruksbelegg",
+      "display": "Å komme på kant med",
+      "note": "Peter Egge, s. 141, dokumenterer grunnuttrykket om konflikt. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – kant",
+          "url": "https://naob.no/ordbok/kanter"
+        }
+      ]
+    },
+    {
       "id": "time-055",
       "period": "early-modern",
       "year": 1922,
@@ -838,6 +982,38 @@
         {
           "title": "Det Norske Akademis ordbok – fanden",
           "url": "https://naob.no/ordbok/fanden"
+        }
+      ]
+    },
+    {
+      "id": "time-135",
+      "period": "early-modern",
+      "year": 1925,
+      "date": "1925",
+      "entry_id": "kl-00541",
+      "kind": "bokstavelig bruk",
+      "display": "Å stå med lua i hånda",
+      "note": "Oskar Braaten beskriver den konkrete gesten; dette er ikke belegg for overført bruk. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – lue",
+          "url": "https://naob.no/ordbok/lue_1"
+        }
+      ]
+    },
+    {
+      "id": "time-136",
+      "period": "early-modern",
+      "year": 1925,
+      "date": "1925",
+      "entry_id": "kl-00648",
+      "kind": "datert bruksbelegg",
+      "display": "Å ha en klump i halsen",
+      "note": "Amundsen mfl., Gjennem luften til 88° nord, dokumenterer uttrykket. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – klump",
+          "url": "https://naob.no/ordbok/klump"
         }
       ]
     },
@@ -906,6 +1082,22 @@
       ]
     },
     {
+      "id": "time-137",
+      "period": "early-modern",
+      "year": 1929,
+      "date": "1929",
+      "entry_id": "kl-00546",
+      "kind": "datert bruksbelegg",
+      "display": "Å få noe på hjernen",
+      "note": "A-magasinet dokumenterer idiomet om en dominerende tanke. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – hjerne",
+          "url": "https://naob.no/ordbok/hjerne"
+        }
+      ]
+    },
+    {
       "id": "time-008",
       "period": "early-modern",
       "year": 1930,
@@ -954,6 +1146,22 @@
       ]
     },
     {
+      "id": "time-138",
+      "period": "early-modern",
+      "year": 1932,
+      "date": "1932",
+      "entry_id": "kl-00674",
+      "kind": "datert bruksbelegg",
+      "display": "Å gjøre noen til syndebukk",
+      "note": "Morgenbladet bruker syndebukkbildet om Hoover og økonomisk elendighet. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – syndebukk",
+          "url": "https://naob.no/ordbok/syndebukk"
+        }
+      ]
+    },
+    {
       "id": "time-009",
       "period": "early-modern",
       "year": 1933,
@@ -982,6 +1190,22 @@
         {
           "title": "Det Norske Akademis ordbok – spille",
           "url": "https://naob.no/ordbok/spille_2"
+        }
+      ]
+    },
+    {
+      "id": "time-139",
+      "period": "early-modern",
+      "year": 1933,
+      "date": "1933",
+      "entry_id": "kl-00523",
+      "kind": "datert bruksbelegg",
+      "display": "Å trekke en rød tråd",
+      "note": "Morgenbladet dokumenterer norsk bruk av trådmetaforen. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – rød",
+          "url": "https://naob.no/ordbok/r%C3%B8d"
         }
       ]
     },
@@ -1034,6 +1258,22 @@
       ]
     },
     {
+      "id": "time-140",
+      "period": "early-modern",
+      "year": 1935,
+      "date": "1935",
+      "entry_id": "kl-00548",
+      "kind": "variant",
+      "display": "Å få en kald skulder",
+      "note": "Aftenposten dokumenterer eldre skrivemåte for avvisningsmetaforen. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – skulder",
+          "url": "https://naob.no/ordbok/skulder"
+        }
+      ]
+    },
+    {
       "id": "time-092",
       "period": "early-modern",
       "year": 1936,
@@ -1062,6 +1302,22 @@
         {
           "title": "Det Norske Akademis ordbok – storm",
           "url": "https://naob.no/ordbok/storm"
+        }
+      ]
+    },
+    {
+      "id": "time-141",
+      "period": "early-modern",
+      "year": 1938,
+      "date": "1938",
+      "entry_id": "kl-00656",
+      "kind": "datert bruksbelegg",
+      "display": "Å stå i takknemlighetsgjeld",
+      "note": "Sonja Henies Mitt livs eventyr, s. 66, dokumenterer uttrykket. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – takknemlighetsgjeld",
+          "url": "https://naob.no/ordbok/takknemlighetsgjeld"
         }
       ]
     },
@@ -1130,6 +1386,38 @@
       ]
     },
     {
+      "id": "time-142",
+      "period": "postwar",
+      "year": 1946,
+      "date": "1946",
+      "entry_id": "kl-00630",
+      "kind": "datert bruksbelegg",
+      "display": "Å være på bølgelengde",
+      "note": "VG 7. mars bruker bølgelengdebildet om Stortinget og folket. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – bølgelengde",
+          "url": "https://naob.no/ordbok/b%C3%B8lgelengde"
+        }
+      ]
+    },
+    {
+      "id": "time-143",
+      "period": "postwar",
+      "year": 1947,
+      "date": "1947",
+      "entry_id": "kl-00597",
+      "kind": "bokstavelig bruk",
+      "display": "Å være nede for telling",
+      "note": "VG dokumenterer konkret boksebruk, før de registrerte overførte eksemplene. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – nede",
+          "url": "https://naob.no/ordbok/nede"
+        }
+      ]
+    },
+    {
       "id": "time-010",
       "period": "postwar",
       "year": 1948,
@@ -1190,6 +1478,22 @@
         {
           "title": "Det Norske Akademis ordbok – mel",
           "url": "https://naob.no/ordbok/mel_2"
+        }
+      ]
+    },
+    {
+      "id": "time-144",
+      "period": "postwar",
+      "year": 1950,
+      "date": "1950",
+      "entry_id": "kl-00667",
+      "kind": "datert bruksbelegg",
+      "display": "En hvit løgn",
+      "note": "Verdens Gang 8. juni dokumenterer uttrykket. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – løgn",
+          "url": "https://naob.no/ordbok/l%C3%B8gn"
         }
       ]
     },
@@ -1322,6 +1626,22 @@
       ]
     },
     {
+      "id": "time-145",
+      "period": "postwar",
+      "year": 1968,
+      "date": "1968",
+      "entry_id": "kl-00543",
+      "kind": "datert bruksbelegg",
+      "display": "Å få kalde føtter",
+      "note": "Bergens Arbeiderblad dokumenterer idiomet om å bli engstelig for å fortsette. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – fot",
+          "url": "https://naob.no/ordbok/fot"
+        }
+      ]
+    },
+    {
       "id": "time-035",
       "period": "postwar",
       "year": 1969,
@@ -1354,6 +1674,22 @@
       ]
     },
     {
+      "id": "time-146",
+      "period": "postwar",
+      "year": 1969,
+      "date": "1969",
+      "entry_id": "kl-00671",
+      "kind": "datert bruksbelegg",
+      "display": "Å feie noe under teppet",
+      "note": "Dagbladet bruker teppemetaforen om Pentagon. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – feie",
+          "url": "https://naob.no/ordbok/feie"
+        }
+      ]
+    },
+    {
       "id": "time-095",
       "period": "postwar",
       "year": 1970,
@@ -1382,6 +1718,22 @@
         {
           "title": "Det Norske Akademis ordbok – nede",
           "url": "https://naob.no/ordbok/nede"
+        }
+      ]
+    },
+    {
+      "id": "time-147",
+      "period": "postwar",
+      "year": 1975,
+      "date": "1975",
+      "entry_id": "kl-00522",
+      "kind": "datert bruksbelegg",
+      "display": "Å sette ting på spissen",
+      "note": "Bjørg Vik dokumenterer konfliktbetydningen av spissmetaforen. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – spiss",
+          "url": "https://naob.no/ordbok/spitze"
         }
       ]
     },
@@ -1558,6 +1910,22 @@
         {
           "title": "Det Norske Akademis ordbok – bord",
           "url": "https://naob.no/ordbok/adlydt"
+        }
+      ]
+    },
+    {
+      "id": "time-148",
+      "period": "postwar",
+      "year": 1989,
+      "date": "1989",
+      "entry_id": "kl-00537",
+      "kind": "datert bruksbelegg",
+      "display": "Å gå i bresjen",
+      "note": "Tove Nilsen dokumenterer bresjeuttrykket. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – bresje",
+          "url": "https://naob.no/ordbok/bresje"
         }
       ]
     },
@@ -1770,6 +2138,22 @@
       ]
     },
     {
+      "id": "time-149",
+      "period": "digital",
+      "year": 2005,
+      "date": "2005",
+      "entry_id": "kl-00541",
+      "kind": "datert bruksbelegg",
+      "display": "Å stå med lua i hånda",
+      "note": "Inge Eidsvåg dokumenterer overført bruk om underdanighet. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – lue",
+          "url": "https://naob.no/ordbok/lue_1"
+        }
+      ]
+    },
+    {
       "id": "time-119",
       "period": "digital",
       "year": 2007,
@@ -1878,6 +2262,22 @@
         {
           "title": "NAOB – fremoverlent",
           "url": "https://naob.no/ordbok/fremoverlent"
+        }
+      ]
+    },
+    {
+      "id": "time-150",
+      "period": "digital",
+      "year": 2014,
+      "date": "2014",
+      "entry_id": "kl-00533",
+      "kind": "datert bruksbelegg",
+      "display": "Å spille på lag",
+      "note": "NAOB dokumenterer overført bruk i Stavanger Aftenblad og Bergens Tidende. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – spille",
+          "url": "https://naob.no/ordbok/spille_3"
         }
       ]
     },
@@ -2058,7 +2458,8 @@
         "kl-00326",
         "kl-00194",
         "kl-00132",
-        "kl-00515"
+        "kl-00515",
+        "kl-00519"
       ]
     },
     {
@@ -2073,7 +2474,8 @@
         "kl-00589",
         "kl-00780",
         "kl-00526",
-        "kl-00527"
+        "kl-00527",
+        "kl-00523"
       ]
     },
     {
@@ -2084,7 +2486,8 @@
         "kl-00763",
         "kl-00538",
         "kl-00066",
-        "kl-00067"
+        "kl-00067",
+        "kl-00630"
       ]
     },
     {
@@ -2097,7 +2500,11 @@
         "kl-00597",
         "kl-00054",
         "kl-00845",
-        "kl-00530"
+        "kl-00530",
+        "kl-00517",
+        "kl-00537",
+        "kl-00533",
+        "kl-00532"
       ]
     },
     {
@@ -2116,7 +2523,12 @@
         "kl-00359",
         "kl-00368",
         "kl-00540",
-        "kl-00514"
+        "kl-00514",
+        "kl-00648",
+        "kl-00546",
+        "kl-00548",
+        "kl-00543",
+        "kl-00658"
       ]
     },
     {
@@ -2127,7 +2539,8 @@
         "kl-00525",
         "kl-00844",
         "kl-00777",
-        "kl-00530"
+        "kl-00530",
+        "kl-00532"
       ]
     },
     {
@@ -2144,7 +2557,11 @@
         "kl-00009",
         "kl-00736",
         "kl-00713",
-        "kl-00171"
+        "kl-00171",
+        "kl-00674",
+        "kl-00625",
+        "kl-00667",
+        "kl-00683"
       ]
     },
     {
@@ -2164,7 +2581,8 @@
         "kl-00931",
         "kl-00307",
         "kl-00325",
-        "kl-00305"
+        "kl-00305",
+        "kl-00630"
       ]
     },
     {
@@ -2184,7 +2602,114 @@
         "kl-00069",
         "kl-00121",
         "kl-00570",
-        "kl-00488"
+        "kl-00488",
+        "kl-00656",
+        "kl-00541",
+        "kl-00671"
+      ]
+    }
+  ],
+  "journeys": [
+    {
+      "id": "boxing",
+      "title": "Fra bokseringen til politikken",
+      "description": "Konkret sportsbruk og senere overførte eksempler. Beleggene viser bruksområder, ikke hele spredningshistorien.",
+      "steps": [
+        {
+          "point_id": "time-143",
+          "role": "Boksing – konkret"
+        },
+        {
+          "point_id": "time-036",
+          "role": "Fotball – overført"
+        },
+        {
+          "point_id": "time-038",
+          "role": "Politikk – overført"
+        }
+      ]
+    },
+    {
+      "id": "storm",
+      "title": "Fra publikum til internett",
+      "description": "En eldre stormmetafor får en digital anvendelse; moderne nettordlyd må ikke tilbakeføres til 1938.",
+      "steps": [
+        {
+          "point_id": "time-060",
+          "role": "Publikum – beslektet uttrykk"
+        },
+        {
+          "point_id": "time-015",
+          "role": "Internett – dokumentert overskrift"
+        }
+      ]
+    },
+    {
+      "id": "blood-genes",
+      "title": "Fra blod til gener",
+      "description": "To beslektede metaforer for arv og tilhørighet; ingen påstand om direkte språkhistorisk avstamning.",
+      "steps": [
+        {
+          "point_id": "time-007",
+          "role": "Blod – litterær formulering"
+        },
+        {
+          "point_id": "time-037",
+          "role": "Gener – pressebelegg"
+        },
+        {
+          "point_id": "time-040",
+          "role": "Gener – kritisk drøfting"
+        },
+        {
+          "point_id": "time-074",
+          "role": "Gener – litterær bruk"
+        }
+      ]
+    },
+    {
+      "id": "responsibility",
+      "title": "Fra religiøst bilde til samfunnskritikk",
+      "description": "Syndebukkbildet brukes overført i litteratur og politisk-økonomisk omtale. Den religiøse billedbakgrunnen dateres ikke her.",
+      "steps": [
+        {
+          "point_id": "time-126",
+          "role": "Litteratur – overført"
+        },
+        {
+          "point_id": "time-138",
+          "role": "Økonomi og politikk – overført"
+        }
+      ]
+    },
+    {
+      "id": "gesture",
+      "title": "Fra konkret gest til underdanighet",
+      "description": "Konkret og overført bruk er dokumentert. En direkte utviklingslinje mellom beleg­gene er ikke påvist.",
+      "steps": [
+        {
+          "point_id": "time-135",
+          "role": "Konkret gest"
+        },
+        {
+          "point_id": "time-149",
+          "role": "Overført sosial betydning"
+        }
+      ]
+    },
+    {
+      "id": "load",
+      "title": "Fra samarbeid til politisk fellesskap",
+      "description": "Samarbeidsvarianter av dra lasset er dokumentert i to aviser.",
+      "steps": [
+        {
+          "point_id": "time-059",
+          "role": "Samarbeidsvariant"
+        },
+        {
+          "point_id": "time-062",
+          "role": "Politisk anvendelse"
+        }
       ]
     }
   ]
