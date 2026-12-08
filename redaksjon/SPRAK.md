@@ -42,6 +42,10 @@ V1 importerer en avledet, ikke-redigerbar distribusjonskopi fra [AHA-revisjon 7e
 
 Egen del under Kultur → Språk. `klisjemeter/timeline.json` har 17 daterte punkter fordelt på åtte epoker, med 14 stabile AHA-ID-er. Skill ordrett belegg, variant, beslektet form, tradisjon og omstridt datering. Ikke tolk kildeår som opphav, første norske bruk eller tidspunkt for klisjéstatus. Historiske sitater er ofte kontrollert via ordbok eller sekundærkilde, ikke originalutgave. Wessels dikt har motstridende årstall i SNL og NAOB, begge vises. Én oppføring kan ha flere historiske punkter. Epokefilter gir kronologisk visning; utvalget er ikke frekvensstatistikk.
 
+## Klisjétidslinjen – V2
+
+Utvidet fra 17 til 42 daterte punkter med 37 unike AHA-ID-er, fordelt på de samme åtte epokene. 25 nye punkter er hentet fra allerede registrerte AHA-kildebelegg. Fire språkhistoriske kildesider er kontrollert på nytt (Descartes, tråd, hjul, nede); øvrige originale verk og avisutgaver er ikke kontrollert på nytt. Moderne visningsform må ikke leses som ordrett historisk sitat. Tre eldre punkter er presisert for å unngå usikre historiske ordformer og boktitler. Boksemetaforen nede for telling vises både i fotball (1972) og politikk (1985). Dette er daterte eksempler, ikke bevis for opphav eller frekvens.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
