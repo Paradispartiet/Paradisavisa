@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "revision": "a7028ea78508f0caaa159592fc01ab90c65ded91",
-  "method": "Kuraterte historiske bruksbelegg og tradisjoner fra AHA. Dateringen gjelder kilden eller den omtalte tradisjonen, ikke nødvendigvis opphav, første norske bruk eller tidspunktet da uttrykket ble en klisjé. Utvalget er ikke et frekvensmål. Moderne visningsformer er ikke alltid ordrette historiske sitater; beleggets type og kilde vises for hvert punkt.",
+  "method": "Kuraterte historiske bruksbelegg og tradisjoner fra AHA. Dateringen gjelder kilden eller den omtalte tradisjonen, ikke nødvendigvis opphav, første norske bruk eller tidspunktet da uttrykket ble en klisjé. Utvalget er ikke et frekvensmål. Moderne visningsformer er ikke alltid ordrette historiske sitater; beleggets type og kilde vises for hvert punkt. Temafamiliene er redaksjonelle forbindelser mellom billedområder og bruk, ikke påstander om sikkert felles opphav. Ett uttrykk kan høre til flere familier.",
   "periods": [
     {
       "id": "ancient",
@@ -38,6 +38,22 @@
   ],
   "entries": [
     {
+      "id": "time-101",
+      "period": "ancient",
+      "year": -400,
+      "date": "Antikken, ca. 400 f.Kr.",
+      "entry_id": "kl-00009",
+      "kind": "beslektet tanke",
+      "display": "Historien gjentar seg",
+      "note": "Kilden viser til Thukydids Historia 1,22,4. Omtrentlig plassering av den antikke tanketradisjonen, ikke ordrett norsk belegg. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Store norske leksikon – historien gjentar seg",
+          "url": "https://snl.no/historien_gjentar_seg"
+        }
+      ]
+    },
+    {
       "id": "time-083",
       "period": "ancient",
       "year": -40,
@@ -66,6 +82,38 @@
         {
           "title": "Det Norske Akademis ordbok – profet",
           "url": "https://naob.no/ordbok/profet"
+        }
+      ]
+    },
+    {
+      "id": "time-102",
+      "period": "ancient",
+      "year": 1,
+      "date": "Bibelsk tradisjon",
+      "entry_id": "kl-00192",
+      "kind": "tradisjon",
+      "display": "Man skal vende det andre kinnet til",
+      "note": "Matt 5,39 er oppgitt som religiøst forbilde. Norsk ordlyd er ikke datert her. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – kinn",
+          "url": "https://naob.no/ordbok/kinn"
+        }
+      ]
+    },
+    {
+      "id": "time-103",
+      "period": "ancient",
+      "year": 1,
+      "date": "Bibelsk tradisjon",
+      "entry_id": "kl-00194",
+      "kind": "tradisjon",
+      "display": "Tro kan flytte fjell",
+      "note": "Matt 17,20 og korinterbrevets fjellmetafor er oppgitt som forbilder, ikke norsk attestasjon. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – tro",
+          "url": "https://naob.no/ordbok/tro_6"
         }
       ]
     },
@@ -250,6 +298,38 @@
       ]
     },
     {
+      "id": "time-104",
+      "period": "literature",
+      "year": 1874,
+      "date": "1874-utgaven",
+      "entry_id": "kl-00032",
+      "kind": "beslektet form",
+      "display": "Eplet faller ikke langt fra stammen",
+      "note": "Ibsens De unges forbund, s. 134, har et beslektet bilde om opphav og avkom. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – eple",
+          "url": "https://naob.no/ordbok/eplet"
+        }
+      ]
+    },
+    {
+      "id": "time-105",
+      "period": "literature",
+      "year": 1874,
+      "date": "1874-utgaven",
+      "entry_id": "kl-00410",
+      "kind": "variant",
+      "display": "Skikk og bruk",
+      "note": "Eldre ortografisk form i Ibsens Peer Gynt, s. 75. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – skikk",
+          "url": "https://naob.no/ordbok/skikken"
+        }
+      ]
+    },
+    {
       "id": "time-020",
       "period": "literature",
       "year": 1877,
@@ -326,6 +406,22 @@
         {
           "title": "Det Norske Akademis ordbok – hånd",
           "url": "https://naob.no/ordbok/h%C3%A5nd"
+        }
+      ]
+    },
+    {
+      "id": "time-106",
+      "period": "literature",
+      "year": 1879,
+      "date": "1879",
+      "entry_id": "kl-00233",
+      "kind": "beslektet form",
+      "display": "Hva vil folk si",
+      "note": "Ibsens Et dukkehjem, s. 170, har en beslektet formulering. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – folk",
+          "url": "https://naob.no/ordbok/folk"
         }
       ]
     },
@@ -538,6 +634,38 @@
       ]
     },
     {
+      "id": "time-107",
+      "period": "early-modern",
+      "year": 1903,
+      "date": "1903",
+      "entry_id": "kl-00352",
+      "kind": "beslektet form",
+      "display": "Storm av reaksjoner",
+      "note": "Hans E. Kinck dokumenterer stormmetaforen, ikke eksakt moderne formulering. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – storm",
+          "url": "https://naob.no/ordbok/storm"
+        }
+      ]
+    },
+    {
+      "id": "time-108",
+      "period": "early-modern",
+      "year": 1905,
+      "date": "1905",
+      "entry_id": "kl-00171",
+      "kind": "beslektet form",
+      "display": "Tale er sølv, taushet er gull",
+      "note": "Christian Koren-Wiberg snur den vanlige rangeringen av tale og taushet. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – gull",
+          "url": "https://naob.no/ordbok/gull_2"
+        }
+      ]
+    },
+    {
       "id": "time-026",
       "period": "early-modern",
       "year": 1908,
@@ -586,6 +714,22 @@
       ]
     },
     {
+      "id": "time-109",
+      "period": "early-modern",
+      "year": 1912,
+      "date": "1912",
+      "entry_id": "kl-00069",
+      "kind": "variant",
+      "display": "Å bite i det sure eplet",
+      "note": "Ove Arthur Ansteinsson, Det røde vælde, s. 228, dokumenterer eldre ordlyd. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – eple",
+          "url": "https://naob.no/ordbok/eple"
+        }
+      ]
+    },
+    {
       "id": "time-090",
       "period": "early-modern",
       "year": 1916,
@@ -598,6 +742,22 @@
         {
           "title": "Det Norske Akademis ordbok – maskineri (betydning 2)",
           "url": "https://naob.no/ordbok/maskineri"
+        }
+      ]
+    },
+    {
+      "id": "time-110",
+      "period": "early-modern",
+      "year": 1916,
+      "date": "1916",
+      "entry_id": "kl-00192",
+      "kind": "datert bruksbelegg",
+      "display": "Man skal vende det andre kinnet til",
+      "note": "Hans E. Kinck, Renæssansemennesker, dokumenterer eldre norsk bruk. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – kinn",
+          "url": "https://naob.no/ordbok/kinn"
         }
       ]
     },
@@ -778,6 +938,22 @@
       ]
     },
     {
+      "id": "time-111",
+      "period": "early-modern",
+      "year": 1931,
+      "date": "1931",
+      "entry_id": "kl-00132",
+      "kind": "beslektet form",
+      "display": "Vilje flytter fjell",
+      "note": "Jon Sørensen, Fridtjof Nansens saga, dokumenterer et beslektet bilde om viljekraft. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – tro",
+          "url": "https://naob.no/ordbok/tro_6"
+        }
+      ]
+    },
+    {
       "id": "time-009",
       "period": "early-modern",
       "year": 1933,
@@ -906,6 +1082,22 @@
       ]
     },
     {
+      "id": "time-112",
+      "period": "early-modern",
+      "year": 1942,
+      "date": "1942",
+      "entry_id": "kl-00178",
+      "kind": "variant",
+      "display": "Det gamle er eldst",
+      "note": "Paul Lorck Eidem, En herre på nye veier, s. 88, bruker flertallsformen. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – gammel",
+          "url": "https://naob.no/ordbok/gammel"
+        }
+      ]
+    },
+    {
       "id": "time-061",
       "period": "early-modern",
       "year": 1945,
@@ -982,6 +1174,22 @@
         {
           "title": "Det Norske Akademis ordbok – hest",
           "url": "https://naob.no/ordbok/hest"
+        }
+      ]
+    },
+    {
+      "id": "time-113",
+      "period": "postwar",
+      "year": 1950,
+      "date": "1950",
+      "entry_id": "kl-00121",
+      "kind": "beslektet form",
+      "display": "Har man rent mel i posen, har man ingenting å frykte",
+      "note": "Aksel Sandemose bruker grunnuttrykket om rent mel i posen, ikke hele hovedsetningen. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – mel",
+          "url": "https://naob.no/ordbok/mel_2"
         }
       ]
     },
@@ -1338,6 +1546,22 @@
       ]
     },
     {
+      "id": "time-114",
+      "period": "postwar",
+      "year": 1986,
+      "date": "1986",
+      "entry_id": "kl-00228",
+      "kind": "beslektet form",
+      "display": "Det er ikke mitt bord",
+      "note": "Philip Houm, Kjærlighet og kamp, dokumenterer positiv mitt bord-form. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – bord",
+          "url": "https://naob.no/ordbok/adlydt"
+        }
+      ]
+    },
+    {
       "id": "time-069",
       "period": "postwar",
       "year": 1991,
@@ -1370,6 +1594,22 @@
       ]
     },
     {
+      "id": "time-115",
+      "period": "postwar",
+      "year": 1995,
+      "date": "1995",
+      "entry_id": "kl-00332",
+      "kind": "datert bruksbelegg",
+      "display": "Ha stor takhøyde",
+      "note": "Jan Brøgger bruker takhøydemetaforen om teologisk debatt i Aftenposten. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "NAOB – takhøyde",
+          "url": "https://naob.no/ordbok/takh%C3%B8yde"
+        }
+      ]
+    },
+    {
       "id": "time-070",
       "period": "postwar",
       "year": 1996,
@@ -1382,6 +1622,22 @@
         {
           "title": "Det Norske Akademis ordbok – frontalangrep",
           "url": "https://naob.no/ordbok/frontalangrep"
+        }
+      ]
+    },
+    {
+      "id": "time-116",
+      "period": "postwar",
+      "year": 1996,
+      "date": "1996",
+      "entry_id": "kl-00013",
+      "kind": "datert bruksbelegg",
+      "display": "Morgenstund har gull i munn",
+      "note": "Bergljot Hobæk Haff, Skammen, dokumenterer norsk bruk. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – morgenstund",
+          "url": "https://naob.no/ordbok/morgenstund"
         }
       ]
     },
@@ -1434,6 +1690,22 @@
       ]
     },
     {
+      "id": "time-117",
+      "period": "postwar",
+      "year": 1998,
+      "date": "1998",
+      "entry_id": "kl-00067",
+      "kind": "datert bruksbelegg",
+      "display": "Bygge broer",
+      "note": "Espen Haavardsholm dokumenterer bro-metaforen i overført betydning. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – bro",
+          "url": "https://naob.no/ordbok/bro_1"
+        }
+      ]
+    },
+    {
       "id": "time-040",
       "period": "digital",
       "year": 2002,
@@ -1482,6 +1754,38 @@
       ]
     },
     {
+      "id": "time-118",
+      "period": "digital",
+      "year": 2004,
+      "date": "2004",
+      "entry_id": "kl-00194",
+      "kind": "ordrett",
+      "display": "Tro kan flytte fjell",
+      "note": "Sissel Lange-Nielsen dokumenterer moderne norsk bruk. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – tro",
+          "url": "https://naob.no/ordbok/tro_6"
+        }
+      ]
+    },
+    {
+      "id": "time-119",
+      "period": "digital",
+      "year": 2007,
+      "date": "2007",
+      "entry_id": "kl-00317",
+      "kind": "ordrett",
+      "display": "Alle skal med",
+      "note": "Partiets egen historiske oversikt dokumenterer slagordet. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Arbeiderpartiet – Historiske slagord og plakater",
+          "url": "https://www.arbeiderpartiet.no/om/historien-om-arbeiderpartiet/slagord/"
+        }
+      ]
+    },
+    {
       "id": "time-072",
       "period": "digital",
       "year": 2008,
@@ -1510,6 +1814,22 @@
         {
           "title": "VG – Kommentar: Kosekontroversen",
           "url": "https://www.vg.no/rampelys/i/6xzWz/kommentar-kosekontroversen"
+        }
+      ]
+    },
+    {
+      "id": "time-120",
+      "period": "digital",
+      "year": 2012,
+      "date": "2012",
+      "entry_id": "kl-00054",
+      "kind": "variant",
+      "display": "Skyte spurv med kanoner",
+      "note": "Brønnøysunds Avis 29. mars, s. 5, bruker entallsformen om vekterkrav. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – kanon",
+          "url": "https://naob.no/ordbok/kanon_3"
         }
       ]
     },
@@ -1546,6 +1866,22 @@
       ]
     },
     {
+      "id": "time-121",
+      "period": "digital",
+      "year": 2014,
+      "date": "2014",
+      "entry_id": "kl-00305",
+      "kind": "datert bruksbelegg",
+      "display": "Være fremoverlent",
+      "note": "NAOB dokumenterer overført bruk i arbeidsliv og presse. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "NAOB – fremoverlent",
+          "url": "https://naob.no/ordbok/fremoverlent"
+        }
+      ]
+    },
+    {
       "id": "time-015",
       "period": "digital",
       "year": 2015,
@@ -1574,6 +1910,22 @@
         {
           "title": "NOU 2020: 2 – Fremtidige kompetansebehov III",
           "url": "https://www.regjeringen.no/no/dokumenter/nou-2020-2/id2689744/?ch=7"
+        }
+      ]
+    },
+    {
+      "id": "time-122",
+      "period": "present",
+      "year": 2020,
+      "date": "2020",
+      "entry_id": "kl-00036",
+      "kind": "ordrett",
+      "display": "Handling sier mer enn ord",
+      "note": "Leserinnlegg 14. oktober med uttrykket i overskriften, om budsjettprioriteringer. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "LO Innlandet – Iver Erling Støen, Handling sier mer enn ord (14.10.2020)",
+          "url": "https://www.lo.no/hvem-vi-er/regioner/innlandet/uttalelser2/uttalelser-fra-lo-innlandets-regonkontor/handling-sier-mer-enn-ord/"
         }
       ]
     },
@@ -1626,6 +1978,22 @@
       ]
     },
     {
+      "id": "time-123",
+      "period": "present",
+      "year": 2024,
+      "date": "2024",
+      "entry_id": "kl-00326",
+      "kind": "ordrett",
+      "display": "Høste erfaringer",
+      "note": "Stortingsvedtak nr. 459 om pilotprosjekt for klimatilpasningsnettverk. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Regjeringen – Meld. St. 4 (2024–2025), kapittel 10",
+          "url": "https://www.regjeringen.no/no/dokumenter/meld.-st.-4-20242025/id3056808/?ch=10"
+        }
+      ]
+    },
+    {
       "id": "time-042",
       "period": "present",
       "year": 2025,
@@ -1639,6 +2007,184 @@
           "title": "Regjeringen – Prop. 56 S (2024–2025), Den internasjonale kaffeavtalen",
           "url": "https://www.regjeringen.no/no/dokumenter/prop.-56-s-20242025/id3091932/"
         }
+      ]
+    },
+    {
+      "id": "time-124",
+      "period": "present",
+      "year": 2025,
+      "date": "2025",
+      "entry_id": "kl-00307",
+      "kind": "ordrett",
+      "display": "Rigge oss for fremtiden",
+      "note": "Deloitte bruker uttrykket i pressemelding om omorganisering 10. november. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Deloitte – Organisasjonsendringer i Deloitte",
+          "url": "https://kommunikasjon.ntb.no/pressemelding/18713062/organisasjonsendringer-i-deloitte?lang=no&publisherId=89288"
+        }
+      ]
+    },
+    {
+      "id": "time-125",
+      "period": "present",
+      "year": 2026,
+      "date": "2026",
+      "entry_id": "kl-00325",
+      "kind": "ordrett",
+      "display": "Raske gevinster",
+      "note": "Digdir omtaler forventede gevinster i klarspråk- og KI-prosjekt, ikke påvist effekt. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Digdir – Fra språkbarriere til trygg dialog: Slik utforsker politiet KI for å forstå alle",
+          "url": "https://www.digdir.no/stimulab/fra-sprakbarriere-til-trygg-dialog-slik-utforsker-politiet-ki-forsta-alle/7862"
+        }
+      ]
+    }
+  ],
+  "families": [
+    {
+      "id": "agriculture",
+      "label": "Jordbruk og natur",
+      "description": "Metaforer fra dyr, avling, landskap og fysisk arbeid.",
+      "entry_ids": [
+        "kl-00032",
+        "kl-00026",
+        "kl-00078",
+        "kl-00521",
+        "kl-00570",
+        "kl-00241",
+        "kl-00065",
+        "kl-00326",
+        "kl-00194",
+        "kl-00132",
+        "kl-00515"
+      ]
+    },
+    {
+      "id": "craft",
+      "label": "Håndverk og industri",
+      "description": "Redskap, maskiner, produksjon og håndverksbilder.",
+      "entry_ids": [
+        "kl-00068",
+        "kl-00175",
+        "kl-00152",
+        "kl-00142",
+        "kl-00589",
+        "kl-00780",
+        "kl-00526",
+        "kl-00527"
+      ]
+    },
+    {
+      "id": "navigation",
+      "label": "Sjøfart og forbindelser",
+      "description": "Ror, anløp, broer og fysiske forbindelser; ikke nødvendigvis felles etymologi.",
+      "entry_ids": [
+        "kl-00763",
+        "kl-00538",
+        "kl-00066",
+        "kl-00067"
+      ]
+    },
+    {
+      "id": "conflict",
+      "label": "Kamp og konkurranse",
+      "description": "Kamp-, våpen- og sportsbilder som kan brukes i andre sammenhenger.",
+      "entry_ids": [
+        "kl-00500",
+        "kl-00355",
+        "kl-00597",
+        "kl-00054",
+        "kl-00845",
+        "kl-00530"
+      ]
+    },
+    {
+      "id": "body",
+      "label": "Kropp og helse",
+      "description": "Kropp, arv og biologiske bilder.",
+      "entry_ids": [
+        "kl-00414",
+        "kl-00415",
+        "kl-00508",
+        "kl-00033",
+        "kl-00601",
+        "kl-00071",
+        "kl-00542",
+        "kl-00547",
+        "kl-00359",
+        "kl-00368",
+        "kl-00540",
+        "kl-00514"
+      ]
+    },
+    {
+      "id": "stage",
+      "label": "Scene, spill og styring",
+      "description": "Dukketeater, skuespill og sosial påvirkning.",
+      "entry_ids": [
+        "kl-00525",
+        "kl-00844",
+        "kl-00777",
+        "kl-00530"
+      ]
+    },
+    {
+      "id": "faith",
+      "label": "Religion, moral og visdom",
+      "description": "Ord­tak, religiøse forbilder og filosofiske utsagn; ikke automatisk klisjeer.",
+      "entry_ids": [
+        "kl-00075",
+        "kl-00091",
+        "kl-00192",
+        "kl-00194",
+        "kl-00193",
+        "kl-00493",
+        "kl-00009",
+        "kl-00736",
+        "kl-00713",
+        "kl-00171"
+      ]
+    },
+    {
+      "id": "tech",
+      "label": "Teknologi, medier og omstilling",
+      "description": "Digital spredning, teknologiske metaforer og nyere omstillingsspråk.",
+      "entry_ids": [
+        "kl-00368",
+        "kl-00369",
+        "kl-01008",
+        "kl-00861",
+        "kl-00868",
+        "kl-00922",
+        "kl-00925",
+        "kl-00926",
+        "kl-00928",
+        "kl-00931",
+        "kl-00307",
+        "kl-00325",
+        "kl-00305"
+      ]
+    },
+    {
+      "id": "economy",
+      "label": "Økonomi og husholdning",
+      "description": "Penger, mat, knapphet og økonomiske prioriteringer.",
+      "entry_ids": [
+        "kl-00549",
+        "kl-00566",
+        "kl-00556",
+        "kl-00200",
+        "kl-00564",
+        "kl-00012",
+        "kl-00057",
+        "kl-00243",
+        "kl-01006",
+        "kl-00069",
+        "kl-00121",
+        "kl-00570",
+        "kl-00488"
       ]
     }
   ]
