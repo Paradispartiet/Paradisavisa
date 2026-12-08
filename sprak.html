@@ -26,6 +26,13 @@
       <p>Analysene skal vise kilde, antall treff per 100 ord, hvem som faktisk bruker uttrykkene, og hva de gjør med teksten. Et treff er ikke i seg selv bevis på dårlig språk.</p>
       <div class="km-panel">
         <p id="km-status" role="status">Laster AHA-registeret …</p>
+        <div class="km-meta">
+          <label for="km-title">Artikkeltittel</label><input id="km-title" maxlength="240" type="text">
+          <label for="km-medium">Medium</label><input id="km-medium" maxlength="120" type="text">
+          <label for="km-url">Originaladresse (https)</label><input id="km-url" maxlength="2000" type="url">
+          <label for="km-genre">Sjanger</label><select id="km-genre"><option value="">Velg</option><option>Nyhet</option><option>Kommentar</option><option>Leder</option><option>Kronikk</option><option>Intervju</option><option>Annet</option></select>
+          <label for="km-date">Publiseringsdato</label><input id="km-date" type="date">
+        </div>
         <label for="km-text">Lim inn teksten du vil undersøke</label>
         <textarea id="km-text" rows="7" maxlength="50000" placeholder="Artikkel, tale eller annen tekst"></textarea>
         <div class="km-actions"><button id="km-run" type="button" disabled>Analyser tekst</button><button id="km-clear" type="button">Tøm</button></div>
@@ -39,7 +46,17 @@
           <h3>Vurder uttrykkene</h3>
           <p id="km-review-note"></p>
           <ol id="km-review"></ol>
+          <label><input type="checkbox" id="km-reviewed"> Jeg har gjennomgått alle kandidattreff og analysert hele brødteksten.</label>
+          <button type="button" id="km-add" disabled>Legg til i sammenligning</button>
+          <p id="km-add-status" role="status"></p>
         </div>
+        <section aria-labelledby="km-compare-title">
+          <h3 id="km-compare-title">Klisjéjakten – sammenlign artikler</h3>
+          <p>Kun manuelt gjennomgåtte artikler i denne økten. Sortert etter bekreftede treff per 100 ord. Utvalget er ikke en representativ medierangering.</p>
+          <label for="km-filter">Vis sjanger</label><select id="km-filter"><option value="">Alle</option><option>Nyhet</option><option>Kommentar</option><option>Leder</option><option>Kronikk</option><option>Intervju</option><option>Annet</option></select>
+          <div id="km-comparison" aria-live="polite"></div>
+          <button type="button" id="km-reset-comparison">Tøm sammenligning</button>
+        </section>
         <noscript><p>JavaScript må være aktivert for lokal tekstanalyse.</p></noscript>
       </div>
       <p><em>Ingen målte medieresultater er publisert her ennå.</em></p>
