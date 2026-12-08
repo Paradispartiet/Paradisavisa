@@ -30,6 +30,10 @@ V1 importerer en avledet, ikke-redigerbar distribusjonskopi fra [AHA-revisjon 7e
 
 `klisjemeter/pilot-audit.json` sammenligner seks tidligere oversette uttrykk i publisert AHA-register og utviklingskandidaten fra [AHA PR #1256](https://github.com/EchoNetAHA/AHA-EchoNet/pull/1256). Resultat: 0/6 mot 6/6. Dette er uttrykkskontroll, ikke ny helartikkelmåling. Kandidaten importeres først fra merget revisjon. Direkte oppslag av to av pilotartiklene var utilgjengelig ved etterkontroll; tidligere ordmengder kan derfor ikke bekreftes på nytt. Indekserte utdrag bekrefter enkelte uttrykk. To ytterligere bruksbelegg er kontrollert i åpne originaltekster fra forskning.no (2002) og VG (2012).
 
+## V7 – ny publisert AHA-revisjon
+
+[AHA PR #1256](https://github.com/EchoNetAHA/AHA-EchoNet/pull/1256) er merget. Ny distribusjonskopi fra commit `a7028ea78508f0caaa159592fc01ab90c65ded91`: 1 005 oppføringer, 836 varianter, 706 med kilder, 856 kildehenvisninger. Alle eldre ID-er, varianter og kildehenvisninger bevart. Pilotens tidligere målinger beholdes med sin opprinnelige revisjon og markeres som historiske, ikke som ny måling. Seks tidligere oversette uttrykk gjenkjennes i det nye registeret.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
