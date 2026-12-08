@@ -59,8 +59,10 @@ assert.equal(ext.articles.length,1);
 for(const p of ext.articles){assert.ok(safeHttps(p.url));for(const hit of p.editorial_candidates)assert.ok(createMatcher(data.entries)(hit.quote).some(h=>h.entry_id===hit.entry_id));}
 const timeline=require("../klisjemeter/timeline.json");
 assert.equal(timeline.revision,data.revision);
-assert.equal(timeline.entries.length,17);
-assert.equal(new Set(timeline.entries.map(e=>e.id)).size,17);
+assert.equal(timeline.entries.length,42);
+assert.equal(new Set(timeline.entries.map(e=>e.id)).size,42);
+assert.equal(new Set(timeline.entries.map(e=>e.entry_id+':'+e.year)).size,42);
+assert.equal(new Set(timeline.entries.map(e=>e.entry_id)).size,37);
 assert.equal(timeline.periods.length,8);
 for(const e of timeline.entries){
  assert.ok(timeline.periods.some(p=>p.id===e.period));
