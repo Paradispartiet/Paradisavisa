@@ -38,6 +38,10 @@ V1 importerer en avledet, ikke-redigerbar distribusjonskopi fra [AHA-revisjon 7e
 
 `self-audit.json` dokumenterer alle tolv nyhetstekstene i desemberpuljen (916 brødtekstord, null kandidattreff, ett overskriftstreff). `external-audit.json` dokumenterer én åpen forskning.no-artikkel (537 journalistord, 33 sitatord, ett kandidattreff). Begge bruker den nye AHA-revisjonen. Det tidligere utvalget på tre artikler beholder sin historiske revisjon. Ingen sammenstilling av tetthet på tvers av målemetoder, sjangre og tidsperioder.
 
+## Klisjétidslinjen – V1
+
+Egen del under Kultur → Språk. `klisjemeter/timeline.json` har 17 daterte punkter fordelt på åtte epoker, med 14 stabile AHA-ID-er. Skill ordrett belegg, variant, beslektet form, tradisjon og omstridt datering. Ikke tolk kildeår som opphav, første norske bruk eller tidspunkt for klisjéstatus. Historiske sitater er ofte kontrollert via ordbok eller sekundærkilde, ikke originalutgave. Wessels dikt har motstridende årstall i SNL og NAOB, begge vises. Én oppføring kan ha flere historiske punkter. Epokefilter gir kronologisk visning; utvalget er ikke frekvensstatistikk.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
