@@ -22,4 +22,13 @@ assert.deepEqual(rankArticles(rows).map(r=>r.title),["C","B","A"]);
 assert.equal(safeHttps("javascript:alert(1)"),null);
 assert.equal(safeHttps("https://user:pass@example.org"),null);
 assert.equal(safeHttps("https://example.org/sak"),"https://example.org/sak");
+const observations=require("../klisjemeter/observations.json");
+assert.equal(observations.observations.length,4);
+assert.equal(new Set(observations.observations.map(o=>o.id)).size,4);
+for(const o of observations.observations){
+ assert.ok(safeHttps(o.url));
+ assert.ok(data.entries.some(e=>e.id===o.entry_id));
+ assert.ok(createMatcher(data.entries)(o.quote).some(h=>h.entry_id===o.entry_id));
+ assert.ok(o.voice&&o.placement&&o.analysis);
+}
 console.log("Klisjemeter: regression checks passed");
