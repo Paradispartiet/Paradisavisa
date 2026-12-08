@@ -54,6 +54,10 @@ Milepælen på 100 kuraterte historiske punkter er nådd: 91 unike AHA-ID-er, å
 
 125 historiske punkter, 114 uttrykk, ni redaksjonelle temafamilier. 77 uttrykk tematisk sortert, 37 foreløpig uten temafamilie. Ett uttrykk kan inngå i flere familier. Epoke og temafamilie kan kombineres i visningen. De 25 nye punktene bygger på eksisterende AHA-kilder, ikke ny kontroll av originalutgaver. Temafamiliene er redaksjonelle billed- og bruksforbindelser, ikke etymologiske slektstrær. Datering av antikk og bibelsk tradisjon er omtrentlig.
 
+## Klisjétidslinjen – V5: betydningsvandring
+
+150 historiske punkter, 135 unike uttrykk, ni familier med 96 tematisk sorterte uttrykk. Seks kuraterte betydningsvandringer med 15 referanser til eksisterende historiske punkter. Visningen lar leseren velge en vandring og se daterte belegg med kilde og bruksrolle. Vandringene er redaksjonelle sammenstillinger, ikke dokumentasjon av direkte historisk avstamning eller første bruk. 25 nye punkter bygger på allerede registrerte AHA-kilder; originalutgavene er ikke kontrollert på nytt.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
