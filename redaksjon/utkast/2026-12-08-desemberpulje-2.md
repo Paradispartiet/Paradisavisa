@@ -29,7 +29,9 @@ En midlertidig ordning eller en forlengelse av mandatperioden diskuteres i FN-mi
 - [Just Security, 7. desember – juridisk analyse](https://www.justsecurity.org/167098/un-secretary-general-selection-stalls-options/)
 - [Inter Press Service, 8. desember – overgangsalternativer](https://www.globalissues.org/news/2026/12/08/44785)
 
-**Bildemotiv:** Autentisk arkivfoto av Sikkerhetsrådets sal, med bordet og veggmaleriet. Ikke et bilde påstått å vise den kommende avstemningen.
+**Bildemotiv:** António Guterres – Portrett; bevar ansikt og naturlig miljø. Ikke framstill som foto fra en ny avstemning.
+
+**Bildekilde:** https://commons.wikimedia.org/wiki/File:Ant%C3%B3nio_Guterres,_23.03.23.jpg
 
 **Gjenstående:** Kontroller resultatet av ellevte runde hvis den gjennomføres før publisering.
 
@@ -65,7 +67,9 @@ US Copyright Office har utredet opphavsrettslige problemstillinger ved KI-trenin
 - [US Copyright Office – KI og opphavsrett](https://www.copyright.gov/ai/)
 - [US Copyright Office – fair use](https://www.copyright.gov/fair-use/)
 
-**Bildemotiv:** Redaksjonell illustrasjon av en avisartikkel, datastrøm og rettsvesen, eller lisensiert arkivfoto av New York Times-bygningen. Ingen falsk skjermdump fra Grok.
+**Bildemotiv:** Elon Musk – Portrett uten falsk rettssituasjon. Bevar originalens komposisjon.
+
+**Bildekilde:** https://commons.wikimedia.org/wiki/File:Elon_Musk_Royal_Society.jpg
 
 **Gjenstående:** Original stevning ikke tilgjengelig ved direkte oppslag i Reuters-lenken; søksmålsdetaljene er attribuert til Reuters. Kontroller saksnummer og eventuelt tilsvar før publisering.
 
@@ -81,7 +85,9 @@ NRK legger om organisasjonen fra ni til sju divisjoner. Den nye modellen ble pre
 - [VG, 8. desember](https://www.vg.no/rampelys/i/oMAa7K/nrk-skal-presentere-ny-modell-for-organiseringen-av-kringkasteren)
 - [Kampanje, 8. desember](https://www.kampanje.com/premium/kaller-inn-nrk-ansatte-til-allmote/1048447)
 
-**Bildemotiv:** NRK-bygningen på Marienlyst, arkivfoto.
+**Bildemotiv:** Vibeke Fürst Haugen – Portrett eller autentisk arkivfoto fra NRK. Ikke bruk Commons-gruppekategori alene som identitetsgrunnlag.
+
+**Bildekilde:** https://kommunikasjon.ntb.no/pressemelding/17928953/vibeke-furst-haugen-blir-ny-kringkastingssjef?publisherId=89389
 
 **Gjenstående:** Direkte tilgang til NRKs egen pressemelding blokkert; kildegrunnlaget er medienes gjengivelse.
 
@@ -98,7 +104,9 @@ Ansatte ved 26 private barnehager gikk ut i streik 8. desember etter brudd hos R
 - [NHO Geneo, 8. desember](https://www.nhogeneo.no/artikler/2026/streik-i-private-barnehager-nho-geneo-sier-nei-til-pensjonstvang/)
 - [Aftenposten, 8. desember](https://www.aftenposten.no/norge/i/ARlMEM/hundrevis-av-barnehageansatte-i-streik)
 
-**Bildemotiv:** Tom barnehagelekeplass med vinterlys, symbolsk motiv uten identifiserbare barn.
+**Bildemotiv:** Ann Mari Milo Lorentzen – Portrett. Teksten må fortsatt dekke begge parters syn.
+
+**Bildekilde:** https://kommunikasjon.ntb.no/pressemelding/18195285/historisk-lorentzen-inn-i-ei-styret?lang=no&publisherId=17848795
 
 **Gjenstående:** Oppdater ved eventuell løsning eller endret streikeuttak.
 
@@ -114,7 +122,9 @@ En usikkerhetsanalyse fra Metier anslår at Fornebubanen med 85 prosent sannsynl
 - [Oslo kommune, 17. november](https://aktuelt.oslo.kommune.no/ny-analyse-fornebubanen-kan-koste-mer)
 - [Finansavisen, 7. desember](https://www.finansavisen.no/bygg-og-anlegg/2026/12/07/8401316/fornebubanen-det-er-ikke-rart-det-blir-dyrt)
 
-**Bildemotiv:** Arkivfoto av et dokumentert anleggsområde for Fornebubanen, ikke ferdig bane.
+**Bildemotiv:** Marit Kristine Vea – Portrett; anleggsmotiv kan supplere. Ikke antyd personlig skyld.
+
+**Bildekilde:** https://commons.wikimedia.org/wiki/File:Marit_Kristine_Vea.jpg
 
 **Gjenstående:** Ikke framstill analysen som et nytt formelt bevilgningsvedtak.
 
@@ -131,6 +141,8 @@ Gadi Eisenkot meldte søndag 6. desember til president Isaac Herzog at han hadde
 - [Times of Israel, 8. desember – koalisjonssamtaler](https://www.timesofisrael.com/liveblog_entry/utj-spiritual-leader-tells-lawmakers-to-advance-coalition-talks-with-eisenkots-yashar/)
 - [Reuters, 7. desember – bakgrunn](https://www.investing.com/news/world-news/explainerisraels-netanyahu-closer-to-losing-power-but-rival-eisenkot-still-faces-hurdles-5070710)
 
-**Bildemotiv:** Lisensiert arkivfoto av Knesset, ikke en rekonstruert regjeringsinnsettelse.
+**Bildemotiv:** Gadi Eisenkot – Portrett uten å framstille ham som allerede innsatt.
+
+**Bildekilde:** https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_(R_H_3639).jpg
 
 **Gjenstående:** Ny tillitsavstemning eller koalisjonsavtale krever oppdatering.
