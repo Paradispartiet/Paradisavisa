@@ -90,28 +90,35 @@ function renderSelf(data){
  root.append(node("p","AHA "+data.revision.slice(0,12)+" · kildeversjon "+data.source_revision.slice(0,12)));
 }
 function initTimeline(data){
- const filter=$("km-era"),root=$("km-timeline");
+ const filter=$("km-era"),family=$("km-family"),root=$("km-timeline");
+ const families=data.families||[];
+ for(const f of families){const opt=node("option",f.label);opt.value=f.id;family.append(opt);}
+ const tagged=new Set(families.flatMap(f=>f.entry_ids));
  for(const p of data.periods){const opt=node("option",p.label);opt.value=p.id;filter.append(opt);}
  function draw(){
   root.replaceChildren(node("p",data.method));
-  const visible=data.entries.filter(e=>!filter.value||e.period===filter.value);
+  const selected=families.find(f=>f.id===family.value);
+  $("km-family-description").textContent=selected?selected.description:family.value==="untagged"?"Uttrykk som ennå ikke er tematisk sortert.": "Familiene viser billedområder, ikke sikkert felles opphav.";
+  const visible=data.entries.filter(e=>(!filter.value||e.period===filter.value)&&(!family.value||(family.value==="untagged"?!tagged.has(e.entry_id):selected?.entry_ids.includes(e.entry_id))));
   root.append(node("p",visible.length+" historiske punkter · "+new Set(visible.map(e=>e.entry_id)).size+" unike uttrykk"));
   for(const p of data.periods){
    if(filter.value&&filter.value!==p.id)continue;
    const list=node("ol","");list.className="km-timeline-list";
-   for(const o of data.entries.filter(e=>e.period===p.id).sort((a,b)=>a.year-b.year)){
+   for(const o of visible.filter(e=>e.period===p.id).sort((a,b)=>a.year-b.year)){
     const item=node("li",""),heading=node("h4",""),entry=byId.get(o.entry_id);
     heading.append(node("mark",o.display));
     item.append(node("p",o.date+" · "+o.kind),heading,node("p",o.note));
     if(entry)item.append(node("p","AHA: "+entry.expression+" ("+entry.id+")"));
+    const tags=families.filter(f=>f.entry_ids.includes(o.entry_id)).map(f=>f.label);if(tags.length)item.append(node("p","Temafamilier: "+tags.join(" · ")));
     for(const s of o.sources){const url=window.Klisjemeter.safeHttps(s.url);if(!url)continue;const a=node("a",s.title);a.href=url;a.target="_blank";a.rel="noopener noreferrer";const line=node("p","");line.append(a);item.append(line);}
     list.append(item);
    }
-   root.append(node("h3",p.label+" ("+list.children.length+")"),list);
+   if(list.children.length)root.append(node("h3",p.label+" ("+list.children.length+")"),list);
   }
+  if(!visible.length)root.append(node("p","Ingen historiske punkter i denne kombinasjonen."));
   root.append(node("p","AHA-register: "+data.revision.slice(0,12)));
  }
- filter.addEventListener("change",draw);draw();
+ filter.addEventListener("change",draw);family.addEventListener("change",draw);draw();
 }
 function renderObservations(data){
  const root=$("km-observations");root.replaceChildren();
