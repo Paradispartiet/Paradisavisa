@@ -63,6 +63,7 @@ $("km-add").addEventListener("click",()=>{
 renderComparison();
 function renderPilot(data){
  const root=$("km-pilot");root.replaceChildren();root.append(node("p",data.method));
+ if(data.revision!==revision)root.append(node("p","Historisk måling med eldre AHA-register. Nåværende register gjenkjenner de seks tidligere oversette formene; artikkelresultatene er ikke målt på nytt."));
  for(const o of data.articles){
   const article=node("article",""),url=window.Klisjemeter.safeHttps(o.url),link=node(url?"a":"span",o.title);
   if(url){link.href=url;link.target="_blank";link.rel="noopener noreferrer";}
@@ -70,7 +71,7 @@ function renderPilot(data){
   article.className="km-observation";
   article.append(h,node("p",o.medium+" · "+(o.published||"Dato ikke bekreftet")),node("p","Journalistens tekst: "+o.editorial_words+" ord · "+o.editorial_candidates.length+" kandidater ("+format(100*o.editorial_candidates.length/o.editorial_words)+" per 100 ord)"),node("p","Direkte sitater: "+o.quote_words+" ord · "+o.quote_candidates.length+" kandidater"));
   for(const hit of [...o.editorial_candidates,...o.quote_candidates]){const p=node("p","");p.append(node("mark",hit.quote),document.createTextNode(" · "+hit.entry_id));article.append(p);}
-  if(o.missing_candidates.length)article.append(node("p","Mulige uttrykk som registeret ikke fanget: "+o.missing_candidates.join("; ")));
+  if(o.missing_candidates.length)article.append(node("p","Mulige uttrykk som det daværende registeret ikke fanget: "+o.missing_candidates.join("; ")));
   article.append(node("p",o.note));root.append(article);
  }
  root.append(node("p","Kontrollert "+data.checked_at+" · AHA "+data.revision.slice(0,12)));
