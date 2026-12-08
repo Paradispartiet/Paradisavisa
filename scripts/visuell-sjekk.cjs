@@ -938,7 +938,7 @@ async function run(){
           check(info.loaded&&info.fit==="contain",label+": portrett lastes ikke eller beskjæres "+url);
         }
         check(await page.locator("main h1").count()===1,label+": artikkeloverskrift mangler "+url);
-        check(await page.locator(".avisa-article-fallback").count()===1,label+": felles artikkelmeny mangler "+url);
+        check(await page.locator(".avisa-article-fallback, .avisa-artikkel-injisert").count()===1,label+": felles artikkelmeny mangler "+url);
         const width=await page.evaluate(()=>({doc:document.documentElement.scrollWidth,view:innerWidth}));
         check(width.doc<=width.view+4,label+": overløp i desembersak "+url);
       }
