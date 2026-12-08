@@ -3,7 +3,7 @@
   "checked_at": "2026-12-08",
   "revision": "a7028ea78508f0caaa159592fc01ab90c65ded91",
   "source_revision": "f3d9cd19a1a20a04eff33a9f2682acc01f59c6bc",
-  "method": "Egenkontroll av alle tolv nyhetstekstene i den identifiserte desemberpuljen på hovedgrenen. Måler av-prosa sine avsnitt før Kilder og dokumentasjon, uten overskrift, ingress, bildetekst, mellomtitler eller kildeliste. Kandidattreff er automatiske og direkte sitater er ikke skilt ut; derfor ikke direkte sammenlignbart med første pilot. Lenker peker til kildefiler, ikke bekreftet produksjonsutrulling.",
+  "method": "Egenkontroll av alle tolv nyhetstekstene i den identifiserte desemberpuljen på hovedgrenen. Måler av-prosa sine avsnitt før Kilder og dokumentasjon, uten overskrift, ingress, bildetekst, mellomtitler eller kildeliste. Kandidattreff er automatiske og direkte sitater er ikke skilt ut; derfor ikke direkte sammenlignbart med første pilot. Lenker peker til kildefiler, ikke bekreftet produksjonsutrulling. Overskriftene er i tillegg målt separat med samme register.",
   "articles": [
     {
       "id": "pa-01",
@@ -17,7 +17,9 @@
       "paragraphs": 3,
       "candidates": [],
       "quotes_present": false,
-      "note": "Automatiske treff, ikke kontekstbekreftet. Direkte sitater er ikke skilt ut i denne målingen."
+      "note": "Automatiske treff, ikke kontekstbekreftet. Direkte sitater er ikke skilt ut i denne målingen.",
+      "headline_words": 5,
+      "headline_candidates": []
     },
     {
       "id": "pa-02",
@@ -31,7 +33,9 @@
       "paragraphs": 2,
       "candidates": [],
       "quotes_present": false,
-      "note": "Automatiske treff, ikke kontekstbekreftet. Direkte sitater er ikke skilt ut i denne målingen."
+      "note": "Automatiske treff, ikke kontekstbekreftet. Direkte sitater er ikke skilt ut i denne målingen.",
+      "headline_words": 5,
+      "headline_candidates": []
     },
     {
       "id": "pa-03",
@@ -45,7 +49,9 @@
       "paragraphs": 2,
       "candidates": [],
       "quotes_present": false,
-      "note": "Automatiske treff, ikke kontekstbekreftet. Direkte sitater er ikke skilt ut i denne målingen."
+      "note": "Automatiske treff, ikke kontekstbekreftet. Direkte sitater er ikke skilt ut i denne målingen.",
+      "headline_words": 4,
+      "headline_candidates": []
     },
     {
       "id": "pa-04",
@@ -59,7 +65,9 @@
       "paragraphs": 3,
       "candidates": [],
       "quotes_present": false,
-      "note": "Automatiske treff, ikke kontekstbekreftet. Direkte sitater er ikke skilt ut i denne målingen."
+      "note": "Automatiske treff, ikke kontekstbekreftet. Direkte sitater er ikke skilt ut i denne målingen.",
+      "headline_words": 7,
+      "headline_candidates": []
     },
     {
       "id": "pa-05",
@@ -73,7 +81,9 @@
       "paragraphs": 2,
       "candidates": [],
       "quotes_present": true,
-      "note": "Automatiske treff, ikke kontekstbekreftet. Direkte sitater er ikke skilt ut i denne målingen."
+      "note": "Automatiske treff, ikke kontekstbekreftet. Direkte sitater er ikke skilt ut i denne målingen.",
+      "headline_words": 5,
+      "headline_candidates": []
     },
     {
       "id": "pa-06",
@@ -87,7 +97,9 @@
       "paragraphs": 2,
       "candidates": [],
       "quotes_present": false,
-      "note": "Automatiske treff, ikke kontekstbekreftet. Direkte sitater er ikke skilt ut i denne målingen."
+      "note": "Automatiske treff, ikke kontekstbekreftet. Direkte sitater er ikke skilt ut i denne målingen.",
+      "headline_words": 5,
+      "headline_candidates": []
     },
     {
       "id": "pa-07",
@@ -101,7 +113,9 @@
       "paragraphs": 2,
       "candidates": [],
       "quotes_present": false,
-      "note": "Automatiske treff, ikke kontekstbekreftet. Direkte sitater er ikke skilt ut i denne målingen."
+      "note": "Automatiske treff, ikke kontekstbekreftet. Direkte sitater er ikke skilt ut i denne målingen.",
+      "headline_words": 7,
+      "headline_candidates": []
     },
     {
       "id": "pa-08",
@@ -115,7 +129,9 @@
       "paragraphs": 2,
       "candidates": [],
       "quotes_present": false,
-      "note": "Automatiske treff, ikke kontekstbekreftet. Direkte sitater er ikke skilt ut i denne målingen."
+      "note": "Automatiske treff, ikke kontekstbekreftet. Direkte sitater er ikke skilt ut i denne målingen.",
+      "headline_words": 5,
+      "headline_candidates": []
     },
     {
       "id": "pa-09",
@@ -129,7 +145,9 @@
       "paragraphs": 3,
       "candidates": [],
       "quotes_present": false,
-      "note": "Automatiske treff, ikke kontekstbekreftet. Direkte sitater er ikke skilt ut i denne målingen."
+      "note": "Automatiske treff, ikke kontekstbekreftet. Direkte sitater er ikke skilt ut i denne målingen.",
+      "headline_words": 9,
+      "headline_candidates": []
     },
     {
       "id": "pa-10",
@@ -143,7 +161,9 @@
       "paragraphs": 3,
       "candidates": [],
       "quotes_present": false,
-      "note": "Automatiske treff, ikke kontekstbekreftet. Direkte sitater er ikke skilt ut i denne målingen."
+      "note": "Automatiske treff, ikke kontekstbekreftet. Direkte sitater er ikke skilt ut i denne målingen.",
+      "headline_words": 7,
+      "headline_candidates": []
     },
     {
       "id": "pa-11",
@@ -157,7 +177,9 @@
       "paragraphs": 4,
       "candidates": [],
       "quotes_present": false,
-      "note": "Automatiske treff, ikke kontekstbekreftet. Direkte sitater er ikke skilt ut i denne målingen."
+      "note": "Automatiske treff, ikke kontekstbekreftet. Direkte sitater er ikke skilt ut i denne målingen.",
+      "headline_words": 8,
+      "headline_candidates": []
     },
     {
       "id": "pa-12",
@@ -171,7 +193,14 @@
       "paragraphs": 3,
       "candidates": [],
       "quotes_present": false,
-      "note": "Automatiske treff, ikke kontekstbekreftet. Direkte sitater er ikke skilt ut i denne målingen."
+      "note": "Automatiske treff, ikke kontekstbekreftet. Direkte sitater er ikke skilt ut i denne målingen.",
+      "headline_words": 8,
+      "headline_candidates": [
+        {
+          "entry_id": "kl-00965",
+          "quote": "i siste liten"
+        }
+      ]
     }
   ]
 }
