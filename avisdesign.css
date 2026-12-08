@@ -871,6 +871,6 @@ body.sport-side,body.notiser-side {padding-top:0}
 /* Notisbilder: kun oversikt og enkeltvisning, ikke notisbåndet. */
 .notiser-side .notis-bilde {margin:0 0 .85rem}
 .notiser-side .notis-bilde img {display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#292824;border-radius:3px}
-.notiser-side .notis-bilde figcaption {margin:.45rem 0 0;color:#bcb4a6;font:400 .73rem/1.5 Inter,system-ui,sans-serif}
+.notiser-side .notis-bilde figcaption {margin:.45rem 0 0;color:#bcb4a6;font:400 .73rem/1.5 Inter,system-ui,sans-serif;max-width:100%;min-width:0;white-space:normal;overflow-wrap:anywhere;word-break:normal}
 .notiser-side .notis-detalj .notis-bilde {margin:0 0 1.8rem}
 .notiser-side .notis-detalj .notis-bilde img {object-fit:contain}
