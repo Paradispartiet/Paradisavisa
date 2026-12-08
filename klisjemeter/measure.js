@@ -16,7 +16,13 @@ function summarize(result,confirmed){
   const hits=result.hits.filter((_,i)=>confirmed.has(i));
   return {count:hits.length,unique:new Set(hits.map(h=>h.entry_id)).size,density:result.words?100*hits.length/result.words:null};
 }
-const api={measure,summarize};
+function rankArticles(rows,genre=""){
+ return rows.filter(r=>(!genre||r.genre===genre)&&r.words>0&&Number.isFinite(r.confirmedDensity)).slice().sort((a,b)=>b.confirmedDensity-a.confirmedDensity||b.confirmedCount-a.confirmedCount||a.title.localeCompare(b.title,"nb"));
+}
+function safeHttps(value){
+ try{const u=new URL(value);return u.protocol==="https:"&&!u.username&&!u.password?u.href:null;}catch{return null;}
+}
+const api={measure,summarize,rankArticles,safeHttps};
 root.Klisjemeter=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })(typeof window!=="undefined"?window:globalThis);
