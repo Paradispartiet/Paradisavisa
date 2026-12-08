@@ -93,14 +93,16 @@ function initTimeline(data){
  const filter=$("km-era"),family=$("km-family"),root=$("km-timeline");
  const families=data.families||[];
  for(const f of families){const opt=node("option",f.label);opt.value=f.id;family.append(opt);}
- const tagged=new Set(families.flatMap(f=>f.entry_ids));
+ let page=0;
  for(const p of data.periods){const opt=node("option",p.label);opt.value=p.id;filter.append(opt);}
  function draw(){
   root.replaceChildren(node("p",data.method));
   const selected=families.find(f=>f.id===family.value);
   $("km-family-description").textContent=selected?selected.description:family.value==="untagged"?"Uttrykk som ennå ikke er tematisk sortert.": "Familiene viser billedområder, ikke sikkert felles opphav.";
-  const visible=data.entries.filter(e=>(!filter.value||e.period===filter.value)&&(!family.value||(family.value==="untagged"?!tagged.has(e.entry_id):selected?.entry_ids.includes(e.entry_id))));
-  root.append(node("p",visible.length+" historiske punkter · "+new Set(visible.map(e=>e.entry_id)).size+" unike uttrykk"));
+  const result=window.Klisjemeter.paginateTimeline(data,filter.value,family.value,page),visible=result.items;page=result.index;
+  $("km-time-prev").disabled=page===0;$("km-time-next").disabled=page>=result.pageCount-1;
+  $("km-time-page").textContent="Side "+(page+1)+" av "+result.pageCount;
+  root.append(node("p",result.total+" historiske punkter · "+result.unique+" unike uttrykk"+(result.total?" · Viser "+(page*20+1)+"–"+(page*20+visible.length):"")));
   for(const p of data.periods){
    if(filter.value&&filter.value!==p.id)continue;
    const list=node("ol","");list.className="km-timeline-list";
@@ -118,7 +120,10 @@ function initTimeline(data){
   if(!visible.length)root.append(node("p","Ingen historiske punkter i denne kombinasjonen."));
   root.append(node("p","AHA-register: "+data.revision.slice(0,12)));
  }
- filter.addEventListener("change",draw);family.addEventListener("change",draw);draw();
+ const reset=()=>{page=0;draw();};
+ filter.addEventListener("change",reset);family.addEventListener("change",reset);
+ $("km-time-prev").addEventListener("click",()=>{page--;draw();});
+ $("km-time-next").addEventListener("click",()=>{page++;draw();});draw();
  const journeySelect=$("km-journey-select"),journeyRoot=$("km-journeys"),journeys=data.journeys||[];
  const points=new Map(data.entries.map(e=>[e.id,e]));
  for(const journey of journeys){const opt=node("option",journey.title);opt.value=journey.id;journeySelect.append(opt);}
@@ -139,6 +144,7 @@ function initTimeline(data){
    article.append(list);journeyRoot.append(article);
   }
  }
+ if(journeys.length)journeySelect.value=journeys[0].id;
  journeySelect.addEventListener("change",drawJourneys);drawJourneys();
 }
 function renderObservations(data){
