@@ -12,3 +12,8 @@ PR #306 ble merget etter bestått artikkel- og nettleserkontroll. To artikler og
 - notis-eisenkot-regjeringsdannelse-20261208
 
 Nyhetsregister: 20 → 22. Notisregister: 86 → 90. 63 øvrige artikkelregisteroppføringer bevares. Før merge kreves ordinær CI, inkludert målrettet test av nye artikkelsider og portrettvisning. Offentlig utrulling kontrolleres separat.
+
+
+## Rettelse etter CI 8. desember
+
+Jobb 48133059759 feilet på radiokravet i scripts/notiser.test.cjs: Eisenkot-notisen hadde 414 tegn (maks 400). Notisen er forkortet til 371 tegn, med datoer, forhandlingsstatus, parlamentarisk frist og sittende statsminister bevart. Teksten er synkronisert i offentlig kandidat, redaksjonelt utkast og forhåndsvisning. Alle øvrige notiser er bevart uendret. Kontrollkravet er ikke endret. Ny CI må bekrefte rettelsen før merge.
