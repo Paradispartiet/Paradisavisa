@@ -26,6 +26,10 @@ V1 importerer en avledet, ikke-redigerbar distribusjonskopi fra [AHA-revisjon 7e
 
 `klisjemeter/pilot.json` dokumenterer tre målrettet valgte nettartikler, med journalisttekst og sitater målt separat. Overskrifter og ingresser er utelatt. Tekst fra eksterne artikler er ikke lagret i sin helhet; bare målt ordmengde, korte uttrykk, kilde og metode. Tallene er basert på manuelt avgrenset synlig brødtekst og må etterprøves ved nye målinger. Ett automatisk kandidattreff og seks mulige registerhull ble identifisert. Null treff er ikke bevis på fravær av klisjeer. Registerhullene skal vurderes i AHA før en ny versjon importeres. Ingen medie- eller kvalitetsrangering før dekningsgrad, utvalg og kontekstkontroll er tilfredsstillende.
 
+## Etterkontroll av mediepiloten
+
+`klisjemeter/pilot-audit.json` sammenligner seks tidligere oversette uttrykk i publisert AHA-register og utviklingskandidaten fra [AHA PR #1256](https://github.com/EchoNetAHA/AHA-EchoNet/pull/1256). Resultat: 0/6 mot 6/6. Dette er uttrykkskontroll, ikke ny helartikkelmåling. Kandidaten importeres først fra merget revisjon. Direkte oppslag av to av pilotartiklene var utilgjengelig ved etterkontroll; tidligere ordmengder kan derfor ikke bekreftes på nytt. Indekserte utdrag bekrefter enkelte uttrykk. To ytterligere bruksbelegg er kontrollert i åpne originaltekster fra forskning.no (2002) og VG (2012).
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
