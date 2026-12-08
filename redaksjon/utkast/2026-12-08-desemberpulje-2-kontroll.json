@@ -126,11 +126,11 @@
         "role": "Kringkastingssjef",
         "source": "https://kommunikasjon.ntb.no/pressemelding/17928953/vibeke-furst-haugen-blir-ny-kringkastingssjef?publisherId=89389",
         "license": "NRK-pressefoto – kun redaksjonell omtale av NRK",
-        "status": "klar-for-import-av-kildens-offentlige-720px-versjon",
+        "status": "lokalt-lagret-ikke-visuelt-godkjent",
         "caption": "Vibeke Fürst Haugen. Pressefoto offentliggjort 17. mars 2022, ikke fra dagens presentasjon.",
         "composition": "Portrett eller autentisk arkivfoto fra NRK. Ikke bruk Commons-gruppekategori alene som identitetsgrunnlag.",
         "motifType": "personmotiv",
-        "localFileVerified": false,
+        "localFileVerified": true,
         "imageReady": false,
         "approved": false,
         "credit": "Anne Liv Ekroll / NRK",
@@ -141,7 +141,14 @@
         "licenseUrl": "https://info.nrk.no/presse/faq/",
         "rightsSource": "https://info.nrk.no/presse/faq/",
         "previousDownloadCandidate": "https://kommunikasjon.ntb.no/data/images/00945/be102319-9d49-4d1f-8bd0-41f7e5aaef2a.jpeg",
-        "downloadNote": "Originalens nedlastingslenke ga Non-image response. Det offentlige 720x480-bildet er lenket direkte fra hovedillustrasjonen i NRKs pressemelding 17.03.2022 og kontrollert som faktisk JPEG i kildeoppslag. Samme fotograf og begrensede pressevilkår. Ingen omgåelse av tilgangskontroll."
+        "downloadNote": "Originalens nedlastingslenke ga Non-image response. Det offentlige 720x480-bildet er lenket direkte fra hovedillustrasjonen i NRKs pressemelding 17.03.2022 og kontrollert som faktisk JPEG i kildeoppslag. Samme fotograf og begrensede pressevilkår. Ingen omgåelse av tilgangskontroll.",
+        "src": "https://kommunikasjon.ntb.no/data/images/00945/be102319-9d49-4d1f-8bd0-41f7e5aaef2a-w_720.jpeg",
+        "localPath": "utkast/2026-12-08/bilder/desemberpulje-2-01.webp",
+        "sha256": "a8694448a2c35208d058ed35b8e74821713d2abe8e571222d038429eca8381b4",
+        "sourceSha256": "33f709efd767ab395acf3f8474aa069d8aea323a1b3543ae229b6879c5a7a6af",
+        "bytes": 18806,
+        "width": 720,
+        "height": 480
       }
     },
     {
@@ -277,5 +284,5 @@
       }
     }
   ],
-  "limitations": "5/6 lokale filer visuelt kontrollert; NRK-originalens nedlastingslenke returnerte ikke bilde. Offentlig 720-pikselvariant fra samme pressemelding er funnet og klargjort. Publisering ikke aktivert."
+  "limitations": "6/6 lokale filer verifisert; 5/6 visuelt kontrollert. Redaktørgodkjenning og nettleserkontroll gjenstår. Ingen publisering."
 }
