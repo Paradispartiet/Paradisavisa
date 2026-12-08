@@ -2,9 +2,9 @@
 "use strict";
 const $=id=>document.getElementById(id);
 const node=(tag,text)=>{const el=document.createElement(tag);el.textContent=text;return el;};
-let matcher,byId,revision,result,confirmed=new Set();
+let matcher,byId,revision,result,confirmed=new Set(),comparison=[];
 const format=n=>n===null?"—":n.toLocaleString("nb-NO",{maximumFractionDigits:2});
-function clear(){result=null;confirmed.clear();$("km-result").hidden=true;$("km-marked").replaceChildren();$("km-review").replaceChildren();}
+function clear(){result=null;confirmed.clear();$("km-reviewed").checked=false;$("km-add").disabled=true;$("km-add-status").textContent="";$("km-result").hidden=true;$("km-marked").replaceChildren();$("km-review").replaceChildren();}
 function update(){const s=window.Klisjemeter.summarize(result,confirmed);$("km-confirmed").textContent=s.count+" bekreftet · "+s.unique+" unike · "+format(s.density)+" per 100 ord";}
 function run(){
  clear();const input=$("km-text").value;
@@ -14,18 +14,53 @@ function run(){
   target.append(document.createTextNode(input.slice(end,h.start)));
   const mark=node("mark",h.text);mark.id="km-hit-"+i;target.append(mark);end=h.end;
   const e=byId.get(h.entry_id), item=node("li",""),label=node("label",""),check=document.createElement("input");
-  check.type="checkbox";check.addEventListener("change",()=>{if(check.checked)confirmed.add(i);else confirmed.delete(i);mark.classList.toggle("km-confirmed",check.checked);update();});
+  check.type="checkbox";check.addEventListener("change",()=>{if(check.checked)confirmed.add(i);else confirmed.delete(i);mark.classList.toggle("km-confirmed",check.checked);$("km-reviewed").checked=false;toggleAdd();update();});
   label.append(check,document.createTextNode(" Bekreft klisjé i denne konteksten"));
   const link=node("a",h.text);link.href="#"+mark.id;
   item.append(link,node("p",e.expression+" · "+e.id+" · "+e.category+" · "+e.source_count+" registrerte kilder"),node("p",e.critical_analysis||""),label);
   if(h.alternatives.length)item.append(node("p","Overlappende kandidater: "+h.alternatives.map(id=>byId.get(id)?.expression||id).join("; ")));
-  list.append(item);
+  const details=node("details","");details.append(node("summary","Kildegrunnlag ("+e.source_count+")"));
+  if(!e.sources?.length)details.append(node("p","Ingen registrerte kilder."));
+  for(const source of e.sources||[]){
+    const p=node("p",""),url=window.Klisjemeter.safeHttps(source.url),link=node(url?"a":"span",source.title||"Kilde");
+    if(url){link.href=url;link.target="_blank";link.rel="noopener noreferrer";}
+    p.append(link,document.createTextNode(" · "+(source.verification==="verified"?"Kontrollert i AHA":"Må etterkontrolleres")));
+    if(source.evidence_note)p.append(node("span"," — "+source.evidence_note));
+    details.append(p);
+  }
+  item.append(details);list.append(item);
  });
  target.append(document.createTextNode(input.slice(end)));
  $("km-count").textContent=result.hits.length+" kandidattreff · "+new Set(result.hits.map(h=>h.entry_id)).size+" unike · "+result.words+" ord · "+format(result.density)+" treff per 100 ord";
  $("km-review-note").textContent=result.hits.length?"Vurder hvert treff i kontekst. Bekreft bare reelle klisjeer.":"Ingen registrerte uttrykk funnet.";
  update();$("km-result").hidden=false;
 }
+function toggleAdd(){$("km-add").disabled=!(result&&result.words&&$("km-reviewed").checked);}
+function renderComparison(){
+ const root=$("km-comparison");root.replaceChildren();
+ const rows=window.Klisjemeter.rankArticles(comparison,$("km-filter").value);
+ if(!rows.length){root.append(node("p","Ingen artikler i dette utvalget."));return;}
+ const list=node("ol","");
+ for(const r of rows){
+   const item=node("li",""),a=node("a",r.title);a.href=r.url;a.target="_blank";a.rel="noopener noreferrer";
+   const bar=node("progress","");bar.max=Math.max(1,rows[0].confirmedDensity);bar.value=r.confirmedDensity;bar.setAttribute("aria-label",format(r.confirmedDensity)+" bekreftede treff per 100 ord");
+   item.append(a,node("p",r.medium+" · "+r.genre+" · "+r.date),node("p",format(r.confirmedDensity)+" bekreftede treff per 100 ord · "+r.confirmedCount+" av "+r.candidates+" kandidater · "+r.words+" ord"),bar);list.append(item);
+ }
+ root.append(list);
+}
+$("km-reviewed").addEventListener("change",toggleAdd);
+$("km-filter").addEventListener("change",renderComparison);
+$("km-reset-comparison").addEventListener("click",()=>{comparison=[];renderComparison();});
+$("km-add").addEventListener("click",()=>{
+ if(!result||!result.words||!$("km-reviewed").checked)return;
+ const title=$("km-title").value.trim(),medium=$("km-medium").value.trim(),url=window.Klisjemeter.safeHttps($("km-url").value.trim()),genre=$("km-genre").value,date=$("km-date").value;
+ if(!title||!medium||!url||!genre||!date){$("km-add-status").textContent="Fyll inn tittel, medium, gyldig HTTPS-adresse, sjanger og publiseringsdato.";return;}
+ const s=window.Klisjemeter.summarize(result,confirmed);
+ comparison=comparison.filter(r=>r.url!==url);
+ comparison.push({title,medium,url,genre,date,words:result.words,candidates:result.hits.length,confirmedCount:s.count,confirmedDensity:s.density,revision});
+ $("km-add-status").textContent="Artikkelen er lagt til i øktens sammenligning.";renderComparison();
+});
+renderComparison();
 $("km-run").addEventListener("click",run);
 $("km-text").addEventListener("input",clear);
 $("km-clear").addEventListener("click",()=>{$("km-text").value="";clear();$("km-text").focus();});
