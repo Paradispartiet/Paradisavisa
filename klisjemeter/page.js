@@ -61,8 +61,8 @@ $("km-add").addEventListener("click",()=>{
  $("km-add-status").textContent="Artikkelen er lagt til i øktens sammenligning.";renderComparison();
 });
 renderComparison();
-function renderPilot(data){
- const root=$("km-pilot");root.replaceChildren();root.append(node("p",data.method));
+function renderPilot(data,target="km-pilot"){
+ const root=$(target);root.replaceChildren();root.append(node("p",data.method));
  if(data.revision!==revision)root.append(node("p","Historisk måling med eldre AHA-register. Nåværende register gjenkjenner de seks tidligere oversette formene; artikkelresultatene er ikke målt på nytt."));
  for(const o of data.articles){
   const article=node("article",""),url=window.Klisjemeter.safeHttps(o.url),link=node(url?"a":"span",o.title);
@@ -75,6 +75,19 @@ function renderPilot(data){
   article.append(node("p",o.note));root.append(article);
  }
  root.append(node("p","Kontrollert "+data.checked_at+" · AHA "+data.revision.slice(0,12)));
+}
+function renderSelf(data){
+ const root=$("km-self");root.replaceChildren();
+ const total=data.articles.reduce((a,x)=>a+x.words,0),hits=data.articles.reduce((a,x)=>a+x.candidates.length,0),heads=data.articles.reduce((a,x)=>a+x.headline_candidates.length,0);
+ root.append(node("p",data.articles.length+" artikler · "+total+" ord i brødtekst · "+hits+" automatiske kandidattreff · "+heads+" i overskrifter"),node("p",data.method),node("p","Null registrerte treff betyr ikke at teksten er klisjéfri."));
+ for(const o of data.articles){
+  const article=node("article",""),url=window.Klisjemeter.safeHttps(o.url),a=node(url?"a":"span",o.title);
+  if(url){a.href=url;a.target="_blank";a.rel="noopener noreferrer";}
+  article.className="km-observation";article.append(a,node("p",o.words+" ord · "+o.candidates.length+" treff i brødtekst"));
+  for(const hit of o.headline_candidates){const p=node("p","Overskrift: ");p.append(node("mark",hit.quote));article.append(p);}
+  root.append(article);
+ }
+ root.append(node("p","AHA "+data.revision.slice(0,12)+" · kildeversjon "+data.source_revision.slice(0,12)));
 }
 function renderObservations(data){
  const root=$("km-observations");root.replaceChildren();
@@ -98,6 +111,8 @@ fetch("klisjemeter/register.json",{credentials:"same-origin"}).then(r=>{if(!r.ok
  byId=new Map(data.entries.map(e=>[e.id,e]));matcher=window.AHAKlisjebibliotek.createMatcher(data.entries);revision=data.revision;
  $("km-status").textContent=data.entries.length+" uttrykk · "+data.entries.reduce((n,e)=>n+e.variants.length,0)+" varianter · AHA "+revision.slice(0,12)+" · faglige utkast";
  $("km-run").disabled=false;
+ fetch("klisjemeter/external-audit.json",{credentials:"same-origin"}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(d=>renderPilot(d,"km-external")).catch(()=>{$("km-external").textContent="Målingen kunne ikke lastes.";});
+ fetch("klisjemeter/self-audit.json",{credentials:"same-origin"}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(renderSelf).catch(()=>{$("km-self").textContent="Egenkontrollen kunne ikke lastes.";});
  fetch("klisjemeter/pilot.json",{credentials:"same-origin"}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(renderPilot).catch(()=>{$("km-pilot").textContent="Pilotmålingene kunne ikke lastes.";});
  fetch("klisjemeter/observations.json",{credentials:"same-origin"}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(renderObservations).catch(()=>{$("km-observations").textContent="Eksemplene kunne ikke lastes.";});
 }).catch(()=>{$("km-status").textContent="Registeret kunne ikke lastes. Last siden på nytt for å prøve igjen.";});
