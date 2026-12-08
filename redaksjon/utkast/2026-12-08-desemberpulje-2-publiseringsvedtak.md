@@ -17,3 +17,8 @@ Nyhetsregister: 20 → 22. Notisregister: 86 → 90. 63 øvrige artikkelregister
 ## Rettelse etter CI 8. desember
 
 Jobb 48133059759 feilet på radiokravet i scripts/notiser.test.cjs: Eisenkot-notisen hadde 414 tegn (maks 400). Notisen er forkortet til 371 tegn, med datoer, forhandlingsstatus, parlamentarisk frist og sittende statsminister bevart. Teksten er synkronisert i offentlig kandidat, redaksjonelt utkast og forhåndsvisning. Alle øvrige notiser er bevart uendret. Kontrollkravet er ikke endret. Ny CI må bekrefte rettelsen før merge.
+
+
+## Nettleserrettelse etter kansellert jobb 48145837821
+
+Mobilforsiden ble kontrollert før kjøringen stoppet. To nye bildeavkodingskontroller manglet avgrensning; lazy bilder utenfor synsfeltet kan vente ubegrenset. Begge setter nå loading=eager og bruker samme avgrensede decode-mønster som eksisterende kontroller (8 sekunder), og krever fortsatt fullført innlasting, naturalWidth > 0 og object-fit: contain. Start og avslutning logges. Årsakssammenhengen er foreløpig en teknisk hypotese; ny nettleserjobb må bekrefte rettelsen. Ingen endringer i de seks sakene eller publiseringsregistrene.

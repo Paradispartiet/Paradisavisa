@@ -928,13 +928,18 @@ async function run(){
         }
       }
       // Desemberpulje 2: offentlige enkeltsider og portretter uten beskjæring.
+      console.log(label+": starter særskilt portrettkontroll for desemberpulje 2");
       for(const url of ["artikler/2026-12-08-fn-generalsekretaer-20261208.html","artikler/2026-12-08-new-york-times-grok-soksmal-20261208.html"]){
         const response=await page.goto(base+"/"+url,{waitUntil:"domcontentloaded"});
         check(response?.ok(),label+": desembersak mangler "+url);
         const picture=page.locator("figure.av-hovedbilde img");
         check(await picture.count()===1,label+": hovedbilde mangler "+url);
         if(await picture.count()===1){
-          const info=await picture.evaluate(async im=>{await im.decode().catch(()=>null);return {loaded:im.naturalWidth>0,fit:getComputedStyle(im).objectFit}});
+          const info=await picture.evaluate(async im=>{
+          im.loading="eager";
+          await Promise.race([im.decode().catch(()=>null),new Promise(resolve=>setTimeout(resolve,8000))]);
+          return {loaded:im.complete&&im.naturalWidth>0,fit:getComputedStyle(im).objectFit};
+        });
           check(info.loaded&&info.fit==="contain",label+": portrett lastes ikke eller beskjæres "+url);
         }
         check(await page.locator("main h1").count()===1,label+": artikkeloverskrift mangler "+url);
@@ -956,9 +961,14 @@ async function run(){
         if(!item)continue;
         const pic=page.locator('img[src$="/'+src.split("/").pop()+'"]');
         await pic.first().waitFor({timeout:10000});
-        const info=await pic.first().evaluate(async im=>{await im.decode().catch(()=>null);return {loaded:im.naturalWidth>0,fit:getComputedStyle(im).objectFit}});
+        const info=await pic.first().evaluate(async im=>{
+          im.loading="eager";
+          await Promise.race([im.decode().catch(()=>null),new Promise(resolve=>setTimeout(resolve,8000))]);
+          return {loaded:im.complete&&im.naturalWidth>0,fit:getComputedStyle(im).objectFit};
+        });
         check(info.loaded&&info.fit==="contain",label+": notisportrett mangler eller beskjæres "+src);
       }
+      console.log(label+": særskilt portrettkontroll avsluttet");
       await checkSprak(page,base,label);
       // Én løpende artikkelkø. Ingen mandag/onsdag/fredag-utgaver.
       await page.goto(base+"/utkast/index.html",{waitUntil:"domcontentloaded"});
