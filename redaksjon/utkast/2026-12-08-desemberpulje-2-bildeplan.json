@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "status": "fem-visuelt-kontrollert-en-klar-for-import",
+  "status": "delvis-lokal-import",
   "assets": [
     {
       "id": 6,
@@ -175,7 +175,12 @@
       "visualNote": "Den lokale GitHub-filen er åpnet og vurdert for lesbarhet og komposisjon; personnavnet følger kildebildets dokumentasjon, ikke ansiktsgjenkjenning."
     }
   ],
-  "importErrors": [],
+  "importErrors": [
+    {
+      "id": 1,
+      "error": "Non-image response"
+    }
+  ],
   "confirmedIds": [
     6,
     10,
