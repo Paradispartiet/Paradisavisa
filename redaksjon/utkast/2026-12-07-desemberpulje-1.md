@@ -1,6 +1,6 @@
 # Desemberpulje 1 – revidert 7. desember 2026
 
-12 artikkelutkast og 3 notiser. Ikke publisert. Bilder og endelig redaksjonell godkjenning gjenstår.
+12 artikkelutkast og 3 notiser. Ikke publisert. Lokale bilder er visuelt kontrollert; endelig redaksjonell godkjenning gjenstår.
 
 ## 1. Fem partier enige om statsbudsjettet i siste liten
 
@@ -19,6 +19,7 @@ Norsk Industri har kritisert at rammevilkårene for petroleumsvirksomheten endre
 - https://www.norskindustri.no/artikler/enighet-om-statsbudsjettet-i-tolvte-time/
 - https://www.vg.no/nyheter/i/vkApyB/statsbudsjettet-roedgroenne-enige
 - https://stortinget.no/no/Saker-og-publikasjoner/Statsbudsjettet/statsbudsjettet-2027/
+- https://www.sv.no/wp-content/uploads/2026/12/enighet-budsjettenighet.pdf
 
 **Bildemotiv:** Stortingets fasade i vinterlys; ingen konstruert pressekonferanse.
 
@@ -28,9 +29,9 @@ Norsk Industri har kritisert at rammevilkårene for petroleumsvirksomheten endre
 
 **Dato:** 2026-12-07
 
-Budsjettavtalen begrenser hvor det kan tildeles nye petroleumslisenser i Barentshavet. Grensen knyttes til områder med minst 0,5 prosent isfrekvens i april, beregnet over årene 1995–2024.
+Budsjettavtalen begrenser hvor det kan tildeles nye petroleumslisenser i Barentshavet. Ifølge den endelige avtalen gjelder begrensningen områder hvor havis forekommer mer enn 0,5 prosent av aprildagene, basert på data fra 1996–2025.
 
-Iskantsonen er overgangen fra åpent hav til havis. Den varierer gjennom året og mellom år. I 2028 skal avgrensningen oppdateres med nyere målinger. Den nye grensen er en begrensning i petroleumspolitikken, ikke opprettelsen av et ordinært marint verneområde.
+Iskantsonen er overgangen fra åpent hav til havis. Den varierer gjennom året og mellom år. Partiene vil i inneværende stortingsperiode verken utvide TFO-området til disse områdene eller lyse ut slike arealer i ordinære konsesjonsrunder. Den samme måleperioden skal ligge til grunn ved neste revisjon av havforvaltningsplanene. Den nye grensen er en begrensning i petroleumspolitikken, ikke opprettelsen av et ordinært marint verneområde.
 
 WWF anslår at arealet som skjermes mot oljevirksomhet øker fra 6,5 til 17 prosent av Barentshavet. Organisasjonen påpeker samtidig at store deler av Arktis fortsatt vil være åpne for oljevirksomhet.
 
@@ -41,6 +42,7 @@ Norsk Industri mener endringer i rammevilkårene gjennom budsjettforhandlinger s
 - https://www.vg.no/nyheter/i/vkApyB/statsbudsjettet-roedgroenne-enige
 - https://api.kommunikasjon.ntb.no/pressemelding/19167682/kampen-for-arktis-har-bare-sa-vidt-begynt?lang=no&publisherId=17847174
 - https://www.norskindustri.no/artikler/enighet-om-statsbudsjettet-i-tolvte-time/
+- https://www.sv.no/wp-content/uploads/2026/12/enighet-budsjettenighet.pdf#page=2
 
 **Bildemotiv:** Havis i overgang til mørkt åpent hav, symbolsk arktisk landskap.
 
@@ -63,6 +65,7 @@ VM spilles fra 24. juni til 25. juli 2027. Gruppene trekkes i Rio de Janeiro 11.
 - https://www.fotball.no/fotballdata/kamp/?fiksId=9239063
 - https://www.fotball.no/landslag/norge-a-kvinner/
 - https://www.brann.no/nyheter/slik-gikk-det-for-brann-spillerne-i-vm-kvalifiseringen
+- https://www.fotball.no/landslag/norge-a-kvinner/2026/her-er-norges-lag-mot-wales/
 
 **Bildemotiv:** Røde fotballdrakter og flomlys over en stadion; ikke fremstilt som autentisk kampfoto.
 
@@ -82,6 +85,7 @@ Mørk energi er betegnelsen på det som i dagens kosmologiske modeller forbindes
 - https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/romans-first-images-to-be-revealed/
 - https://www.nasa.gov/romanfirstimages/
 - https://www.reuters.com/science/nasa-release-first-images-nancy-grace-roman-space-telescope-2026-12-07/
+- https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/
 
 **Bildemotiv:** Prioriter autentisk NASA-bilde med kontrollert kreditering; ikke generer falske teleskopobservasjoner.
 
@@ -100,6 +104,7 @@ Rekorden gjelder individuelle verdenscupseire i langrenn, ikke antallet mestersk
 **Kilder**
 - https://www.vg.no/sport/i/g3Wx2q/johannes-hoesflot-klaebo-slo-tilbake-med-seier-i-trondheim
 - https://www.langrenn.com/langrenn-allround/tilbake-pa-topp/
+- https://www.fis-ski.com/cross-country/news/2026-27/klaebo-breaks-bjorgen-s-record-in-trondheim-with-115th-world-cup-win
 
 **Bildemotiv:** Symbolsk langrennsspor og skiløper i Granåsen-inspirert vinterlandskap.
 
@@ -244,10 +249,11 @@ You Can See Everything, av Nathan Fielder og Lance Oppenheim, utfordrer grensene
 
 **Dato:** 2026-12-07
 
-Budsjettavtalen for 2027 setter av midler til rensing av Oslofjorden og naturrestaurering, ifølge WWF. Organisasjonen trekker dette frem som et miljøgjennomslag i avtalen mellom Ap, Sp, SV, Rødt og MDG.
+I budsjettavtalen for 2027 er det satt av 50 millioner kroner til vannmiljøtiltak i Oslofjorden, 50 millioner til bevaring av friluftsområder ved fjorden og 25 millioner til kommunal planlegging og prosjektering av nitrogenfjerning. Avtalen har også tre generelle poster til naturrestaurering på til sammen 200 millioner kroner.
 
 **Kilder**
 - https://www.wwf.no/nyheter/det-er-mulig-%C3%A5-flytte-norsk-oljepolitikk
+- https://www.sv.no/wp-content/uploads/2026/12/enighet-budsjettenighet.pdf#page=8
 
 **Bildemotiv:** Oslofjordens grunne sjøbunn med ålegras, symbolsk naturmotiv.
 
