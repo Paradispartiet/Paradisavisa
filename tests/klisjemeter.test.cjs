@@ -49,4 +49,12 @@ for(const c of audit.cases){
 }
 assert.equal(audit.source_checks.length,4);
 for(const s of audit.source_checks)assert.ok(safeHttps(s.url));
+const self=require("../klisjemeter/self-audit.json"),ext=require("../klisjemeter/external-audit.json");
+assert.equal(self.revision,data.revision);assert.equal(ext.revision,data.revision);
+assert.equal(self.articles.length,12);
+assert.equal(self.articles.reduce((n,x)=>n+x.words,0),916);
+assert.equal(self.articles.reduce((n,x)=>n+x.headline_candidates.length,0),1);
+for(const p of self.articles){assert.ok(safeHttps(p.url));assert.ok(p.words>0);for(const hit of p.headline_candidates)assert.ok(createMatcher(data.entries)(p.title).some(h=>h.entry_id===hit.entry_id));}
+assert.equal(ext.articles.length,1);
+for(const p of ext.articles){assert.ok(safeHttps(p.url));for(const hit of p.editorial_candidates)assert.ok(createMatcher(data.entries)(hit.quote).some(h=>h.entry_id===hit.entry_id));}
 console.log("Klisjemeter: regression checks passed");
