@@ -39,4 +39,13 @@ for(const p of pilot.articles){
  for(const hit of [...p.editorial_candidates,...p.quote_candidates])assert.ok(createMatcher(data.entries)(hit.quote).some(h=>h.entry_id===hit.entry_id));
  for(const phrase of p.missing_candidates)assert.equal(createMatcher(data.entries)(phrase).length,0);
 }
+const audit=require("../klisjemeter/pilot-audit.json");
+assert.equal(audit.baseline_revision,data.revision);
+assert.equal(audit.cases.length,6);
+for(const c of audit.cases){
+ assert.equal(createMatcher(data.entries)(c.phrase).length,0);
+ assert.equal(c.old.length,0);assert.ok(c.candidate.length>0);
+}
+assert.equal(audit.source_checks.length,4);
+for(const s of audit.source_checks)assert.ok(safeHttps(s.url));
 console.log("Klisjemeter: regression checks passed");
