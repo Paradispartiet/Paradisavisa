@@ -1,0 +1,3 @@
+# Lokal bildeimport – desemberpulje 1
+
+Importen er begrenset til produksjonsgrenen og utkastmappen. Den laster bare fra tre eksplisitt godkjente bildeverter, verifiserer MIME og bildekoding, kontrollerer størrelse og lagrer WebP med bevart bildeutsnitt. Originalkilde, lisens og kreditering beholdes. SHA-256 for original og lokal fil registreres. Importen oppdaterer aldri main, posts.json, notiser.json eller andre offentlige registre. imageReady forblir false fram til visuell sluttkontroll og godkjenning. Feil rapporteres per motiv. NASA-krediteringen skal kontrolleres mot https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/ (Dario Fadda: STScI). Ingen importresultater kan bekreftes før kjøringen er avsluttet.
