@@ -59,10 +59,10 @@ assert.equal(ext.articles.length,1);
 for(const p of ext.articles){assert.ok(safeHttps(p.url));for(const hit of p.editorial_candidates)assert.ok(createMatcher(data.entries)(hit.quote).some(h=>h.entry_id===hit.entry_id));}
 const timeline=require("../klisjemeter/timeline.json");
 assert.equal(timeline.revision,data.revision);
-assert.equal(timeline.entries.length,100);
-assert.equal(new Set(timeline.entries.map(e=>e.id)).size,100);
-assert.equal(new Set(timeline.entries.map(e=>e.entry_id+':'+e.year)).size,100);
-assert.equal(new Set(timeline.entries.map(e=>e.entry_id)).size,91);
+assert.equal(timeline.entries.length,125);
+assert.equal(new Set(timeline.entries.map(e=>e.id)).size,125);
+assert.equal(new Set(timeline.entries.map(e=>e.entry_id+':'+e.year)).size,125);
+assert.equal(new Set(timeline.entries.map(e=>e.entry_id)).size,114);
 assert.ok(timeline.entries.every((e,i)=>i===0||timeline.entries[i-1].year<=e.year));
 assert.equal(timeline.periods.length,8);
 for(const e of timeline.entries){
@@ -72,4 +72,9 @@ for(const e of timeline.entries){
  for(const s of e.sources){assert.ok(safeHttps(s.url));assert.ok(row.sources.some(x=>x.url===s.url&&x.verification==="verified"));}
 }
 assert.ok(timeline.entries.some(e=>e.kind==="omstridt datering"));
+assert.equal(timeline.families.length,9);
+assert.equal(new Set(timeline.families.map(f=>f.id)).size,9);
+const historicalIds=new Set(timeline.entries.map(e=>e.entry_id));
+for(const f of timeline.families){assert.ok(f.label&&f.description);assert.equal(new Set(f.entry_ids).size,f.entry_ids.length);for(const id of f.entry_ids)assert.ok(historicalIds.has(id));}
+assert.equal(new Set(timeline.families.flatMap(f=>f.entry_ids)).size,77);
 console.log("Klisjemeter: regression checks passed");
