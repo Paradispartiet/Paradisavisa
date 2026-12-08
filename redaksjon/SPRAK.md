@@ -62,6 +62,10 @@ Milepælen på 100 kuraterte historiske punkter er nådd: 91 unike AHA-ID-er, å
 
 175 historiske punkter, 155 unike uttrykk, ti temafamilier med 121 tematisk sorterte uttrykk. Ny familie Makt, politikk og ansvar omfatter 29 uttrykk, uten automatisk å vurdere deres bruk som misvisende. Ni betydningsvandringer med 21 referanser til tidslinjepunkter; tre nye sammenstillinger om kollektiv innsats, nasjonalt slagord og arbeidslinjen. De 25 nye punktene bygger på eksisterende AHA-kildebelegg; originalkildene er ikke kontrollert på nytt. Actons to formuleringer stammer fra samme engelske brevveksling og må ikke regnes som uavhengige kilder.
 
+## Klisjétidslinjen – V7: 200 punkter og styringsspråk
+
+200 historiske punkter, 176 unike uttrykk, elleve familier med 142 tematisk sorterte uttrykk. Styring, omstilling og KI omfatter 30 uttrykk. Tolv betydningsvandringer med 27 referanser. De 25 nye punktene bygger på eksisterende AHA-kildebelegg; originalkildene er ikke kontrollert på nytt. Perioder i dokumenttitler vises som intervaller, ikke eksakte utgivelsesdatoer. Nettleser-CI for V6 feilet på 12 sekunders skjermbildetidsgrense i Språk, ikke på en innholdsassertion. V7 viser 20 historiske punkter per side, bevarer alle filtre og lar leseren bla gjennom hele datasettet. Første betydningsvandring vises som standard; alle kan fortsatt velges. Ny nettleser-CI må bekrefte reparasjonen.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
