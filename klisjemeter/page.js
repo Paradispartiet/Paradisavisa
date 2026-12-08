@@ -94,6 +94,8 @@ function initTimeline(data){
  for(const p of data.periods){const opt=node("option",p.label);opt.value=p.id;filter.append(opt);}
  function draw(){
   root.replaceChildren(node("p",data.method));
+  const visible=data.entries.filter(e=>!filter.value||e.period===filter.value);
+  root.append(node("p",visible.length+" historiske punkter · "+new Set(visible.map(e=>e.entry_id)).size+" unike uttrykk"));
   for(const p of data.periods){
    if(filter.value&&filter.value!==p.id)continue;
    const list=node("ol","");list.className="km-timeline-list";
@@ -105,7 +107,7 @@ function initTimeline(data){
     for(const s of o.sources){const url=window.Klisjemeter.safeHttps(s.url);if(!url)continue;const a=node("a",s.title);a.href=url;a.target="_blank";a.rel="noopener noreferrer";const line=node("p","");line.append(a);item.append(line);}
     list.append(item);
    }
-   root.append(node("h3",p.label),list);
+   root.append(node("h3",p.label+" ("+list.children.length+")"),list);
   }
   root.append(node("p","AHA-register: "+data.revision.slice(0,12)));
  }
