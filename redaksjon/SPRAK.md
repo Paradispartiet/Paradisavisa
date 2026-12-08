@@ -34,6 +34,10 @@ V1 importerer en avledet, ikke-redigerbar distribusjonskopi fra [AHA-revisjon 7e
 
 [AHA PR #1256](https://github.com/EchoNetAHA/AHA-EchoNet/pull/1256) er merget. Ny distribusjonskopi fra commit `a7028ea78508f0caaa159592fc01ab90c65ded91`: 1 005 oppføringer, 836 varianter, 706 med kilder, 856 kildehenvisninger. Alle eldre ID-er, varianter og kildehenvisninger bevart. Pilotens tidligere målinger beholdes med sin opprinnelige revisjon og markeres som historiske, ikke som ny måling. Seks tidligere oversette uttrykk gjenkjennes i det nye registeret.
 
+## V7 – egenkontroll og ny ekstern måling
+
+`self-audit.json` dokumenterer alle tolv nyhetstekstene i desemberpuljen (916 brødtekstord, null kandidattreff, ett overskriftstreff). `external-audit.json` dokumenterer én åpen forskning.no-artikkel (537 journalistord, 33 sitatord, ett kandidattreff). Begge bruker den nye AHA-revisjonen. Det tidligere utvalget på tre artikler beholder sin historiske revisjon. Ingen sammenstilling av tetthet på tvers av målemetoder, sjangre og tidsperioder.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
