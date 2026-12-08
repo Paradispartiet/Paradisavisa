@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "revision": "a7028ea78508f0caaa159592fc01ab90c65ded91",
+  "method": "Kuraterte historiske bruksbelegg og tradisjoner fra AHA. Dateringen gjelder kilden eller den omtalte tradisjonen, ikke nødvendigvis opphav, første norske bruk eller tidspunktet da uttrykket ble en klisjé. Utvalget er ikke et frekvensmål. Moderne visningsformer er ikke alltid ordrette historiske sitater; beleggets type og kilde vises for hvert punkt.",
+  "periods": [
+    {
+      "id": "ancient",
+      "label": "Antikken og bibelsk tradisjon"
+    },
+    {
+      "id": "medieval",
+      "label": "Middelalderen"
+    },
+    {
+      "id": "early",
+      "label": "1600–1700-tallet"
+    },
+    {
+      "id": "literature",
+      "label": "1800-tallet"
+    },
+    {
+      "id": "early-modern",
+      "label": "1900–1945"
+    },
+    {
+      "id": "postwar",
+      "label": "1946–1999"
+    },
+    {
+      "id": "digital",
+      "label": "2000–2019"
+    },
+    {
+      "id": "present",
+      "label": "2020-tallet"
+    }
+  ],
+  "entries": [
+    {
+      "id": "time-001",
+      "period": "ancient",
+      "year": 1,
+      "date": "Bibelsk tradisjon (første århundre)",
+      "entry_id": "kl-00075",
+      "kind": "tradisjon",
+      "display": "Ingen blir profet i sitt eget land",
+      "note": "Matteus 13,57 og Lukas 4,24 er oppgitt som forbilder. Ikke belegg for norsk språkbruk i antikken.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – profet",
+          "url": "https://naob.no/ordbok/profet"
+        }
+      ]
+    },
+    {
+      "id": "time-002",
+      "period": "medieval",
+      "year": 1100,
+      "date": "1100-tallet",
+      "entry_id": "kl-00029",
+      "kind": "tradisjon",
+      "display": "Rom ble ikke bygd på én dag",
+      "note": "NAOB daterer den internasjonale ordtakstradisjonen til 1100-tallet, ikke den norske ordlyden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – bygge",
+          "url": "https://naob.no/ordbok/bygge_2"
+        }
+      ]
+    },
+    {
+      "id": "time-003",
+      "period": "early",
+      "year": 1665,
+      "date": "1665",
+      "entry_id": "kl-00170",
+      "kind": "beslektet form",
+      "display": "Thomm kaar slamra mäst",
+      "note": "Svensk ordtaksform gjengitt av en sekundærkilde. Originalutgaven er ikke kontrollert.",
+      "sources": [
+        {
+          "title": "Hans A. Tvedt – Tomme tønner ramler mest, Klisjeer (2015, oppdatert 2019)",
+          "url": "https://klisjeer.no/2015/10/02/tomme-tonner-ramler-mest/"
+        }
+      ]
+    },
+    {
+      "id": "time-004",
+      "period": "early",
+      "year": 1777,
+      "date": "1777 eller 1784",
+      "entry_id": "kl-00068",
+      "kind": "omstridt datering",
+      "display": "Rette baker for smed",
+      "note": "Wessels dikt er opphavsreferansen. SNL oppgir 1777; NAOB oppgir 1784. Dateringen gjelder diktet, ikke første bruk av dagens uttrykk.",
+      "sources": [
+        {
+          "title": "NAOB – rette, uttrykket rette baker for smed",
+          "url": "https://naob.no/ordbok/r%C3%A9tta"
+        },
+        {
+          "title": "Store norske leksikon – rette baker for smed",
+          "url": "https://snl.no/rette_baker_for_smed"
+        }
+      ]
+    },
+    {
+      "id": "time-005",
+      "period": "literature",
+      "year": 1874,
+      "date": "1874-utgaven",
+      "entry_id": "kl-00075",
+      "kind": "variant",
+      "display": "Ingen blir profet i sit eget land",
+      "note": "NAOB gjengir Ibsens Peer Gynt. Eldre skrivemåte; originalutgaven er ikke kontrollert.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – profet",
+          "url": "https://naob.no/ordbok/profet"
+        }
+      ]
+    },
+    {
+      "id": "time-006",
+      "period": "literature",
+      "year": 1879,
+      "date": "1879",
+      "entry_id": "kl-00152",
+      "kind": "variant",
+      "display": "Smi mens jernet er varmt",
+      "note": "Eldre skrivemåte dokumentert hos Asbjørnsen gjennom NAOB; ikke første bruk.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – jern",
+          "url": "https://naob.no/ordbok/jern"
+        }
+      ]
+    },
+    {
+      "id": "time-007",
+      "period": "literature",
+      "year": 1879,
+      "date": "1879",
+      "entry_id": "kl-00414",
+      "kind": "ordrett",
+      "display": "Det ligger i blodet",
+      "note": "Ibsens Et dukkehjem, side 14, gjengitt i NAOB. Originalutgaven er ikke kontrollert.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – blod",
+          "url": "https://naob.no/ordbok/blod"
+        }
+      ]
+    },
+    {
+      "id": "time-008",
+      "period": "early-modern",
+      "year": 1930,
+      "date": "1930",
+      "entry_id": "kl-00012",
+      "kind": "variant",
+      "display": "Få både i pose og sekk",
+      "note": "Morgenbladet 1. oktober, gjengitt i NAOB, i omtale av billettordninger. Ikke hele moderne hovedsetningen.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – sekk",
+          "url": "https://naob.no/ordbok/sekk"
+        }
+      ]
+    },
+    {
+      "id": "time-009",
+      "period": "early-modern",
+      "year": 1933,
+      "date": "1933",
+      "entry_id": "kl-00408",
+      "kind": "beslektet form",
+      "display": "Man skal ikke tro man er noe",
+      "note": "Sandemoses Jantelov har du-form. SNL dokumenterer den litterære sammenhengen, ikke første bruk av man-formen.",
+      "sources": [
+        {
+          "title": "Store norske leksikon – Janteloven",
+          "url": "https://snl.no/Janteloven"
+        }
+      ]
+    },
+    {
+      "id": "time-010",
+      "period": "postwar",
+      "year": 1948,
+      "date": "1948",
+      "entry_id": "kl-00423",
+      "kind": "variant",
+      "display": "De gode, gamle dager",
+      "note": "Ironisk formulering om fortidens medisinske praksis i Verdens Gang 20. juli, sitert i NAOB.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – likfett",
+          "url": "https://naob.no/ordbok/likfett"
+        }
+      ]
+    },
+    {
+      "id": "time-011",
+      "period": "postwar",
+      "year": 1963,
+      "date": "1963",
+      "entry_id": "kl-00152",
+      "kind": "ordrett",
+      "display": "Smi mens jernet er varmt",
+      "note": "Elisabeth Dored, Den fønikiske trappen, gjengitt i NAOB. Viser videre bruk av eldre håndverksmetafor.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – jern",
+          "url": "https://naob.no/ordbok/jern"
+        }
+      ]
+    },
+    {
+      "id": "time-012",
+      "period": "postwar",
+      "year": 1983,
+      "date": "1983",
+      "entry_id": "kl-00029",
+      "kind": "variant",
+      "display": "Rom ble ikke bygget på en dag",
+      "note": "Aftenposten 2. november om Willoch-regjeringen, sitert i NAOB. Norsk politisk bruk av eldre ordtak.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – bygge",
+          "url": "https://naob.no/ordbok/bygge_2"
+        }
+      ]
+    },
+    {
+      "id": "time-013",
+      "period": "digital",
+      "year": 2012,
+      "date": "2012",
+      "entry_id": "kl-01008",
+      "kind": "ordrett",
+      "display": "All PR er god PR",
+      "note": "VG-kommentar oppdatert 21. juni. Dokumentert bruk, ikke påvist opphav.",
+      "sources": [
+        {
+          "title": "VG – Kommentar: Kosekontroversen",
+          "url": "https://www.vg.no/rampelys/i/6xzWz/kommentar-kosekontroversen"
+        }
+      ]
+    },
+    {
+      "id": "time-014",
+      "period": "digital",
+      "year": 2013,
+      "date": "2013",
+      "entry_id": "kl-00368",
+      "kind": "variant",
+      "display": "Gått viralt",
+      "note": "NAOB gjengir Bergens Tidende 21. juni om spredning av en YouTube-video. Engelsk forbilde.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – viral",
+          "url": "https://naob.no/ordbok/viral"
+        }
+      ]
+    },
+    {
+      "id": "time-015",
+      "period": "digital",
+      "year": 2015,
+      "date": "2015",
+      "entry_id": "kl-00369",
+      "kind": "ordrett",
+      "display": "Tar nettet med storm",
+      "note": "VG-overskrift 5. oktober. En eldre stormmetafor anvendes på internett.",
+      "sources": [
+        {
+          "title": "VG – Rørende etterlysning tar nettet med storm (05.10.2015)",
+          "url": "https://www.vg.no/nyheter/i/GklMV/roerende-etterlysning-tar-nettet-med-storm-42-aar-senere-leter-krigsveteranen-fortsatt-etter-kvinnen-som-reddet-livet-hans"
+        }
+      ]
+    },
+    {
+      "id": "time-016",
+      "period": "present",
+      "year": 2020,
+      "date": "2020",
+      "entry_id": "kl-00922",
+      "kind": "variant",
+      "display": "Det grønne skiftet",
+      "note": "NOU 2020:2 bruker og definerer begrepet som omstilling mot lavutslippssamfunnet i rapportens sammenheng.",
+      "sources": [
+        {
+          "title": "NOU 2020: 2 – Fremtidige kompetansebehov III",
+          "url": "https://www.regjeringen.no/no/dokumenter/nou-2020-2/id2689744/?ch=7"
+        }
+      ]
+    },
+    {
+      "id": "time-017",
+      "period": "present",
+      "year": 2022,
+      "date": "2022",
+      "entry_id": "kl-00925",
+      "kind": "ordrett",
+      "display": "Bærekraft som konkurransefortrinn",
+      "note": "Avtaletekst i jordbruksoppgjøret 16. mai. Dokumenterer institusjonell språkbruk, ikke faktisk konkurransegevinst.",
+      "sources": [
+        {
+          "title": "Regjeringen – Prop. 120 S (2021–2022), Jordbruksoppgjøret 2022, vedlegg",
+          "url": "https://www.regjeringen.no/no/dokumenter/prop.-120-s-20212022/id2913926/?ch=11"
+        }
+      ]
+    }
+  ]
+}
