@@ -31,3 +31,8 @@
 .sprak-side #km-comparison li { margin-block:1rem; overflow-wrap:anywhere; }
 .sprak-side #km-comparison a { color:#ecd38b; }
 .sprak-side #km-comparison progress { width:100%; accent-color:#d9b867; }
+
+.sprak-side .km-observation { border-top:1px solid #666; margin-top:1rem; padding-top:1rem; }
+.sprak-side .km-observation h4 { font-size:1.15rem; margin:.25rem 0; }
+.sprak-side .km-observation mark { background:#ecd38b; color:#17130a; padding:.1em .2em; }
+.sprak-side .km-observation a { color:#ecd38b; }
