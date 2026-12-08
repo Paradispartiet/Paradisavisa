@@ -57,4 +57,16 @@ assert.equal(self.articles.reduce((n,x)=>n+x.headline_candidates.length,0),1);
 for(const p of self.articles){assert.ok(safeHttps(p.url));assert.ok(p.words>0);for(const hit of p.headline_candidates)assert.ok(createMatcher(data.entries)(p.title).some(h=>h.entry_id===hit.entry_id));}
 assert.equal(ext.articles.length,1);
 for(const p of ext.articles){assert.ok(safeHttps(p.url));for(const hit of p.editorial_candidates)assert.ok(createMatcher(data.entries)(hit.quote).some(h=>h.entry_id===hit.entry_id));}
+const timeline=require("../klisjemeter/timeline.json");
+assert.equal(timeline.revision,data.revision);
+assert.equal(timeline.entries.length,17);
+assert.equal(new Set(timeline.entries.map(e=>e.id)).size,17);
+assert.equal(timeline.periods.length,8);
+for(const e of timeline.entries){
+ assert.ok(timeline.periods.some(p=>p.id===e.period));
+ const row=data.entries.find(x=>x.id===e.entry_id);assert.ok(row);
+ assert.ok(e.date&&e.kind&&e.note&&e.sources.length);
+ for(const s of e.sources){assert.ok(safeHttps(s.url));assert.ok(row.sources.some(x=>x.url===s.url&&x.verification==="verified"));}
+}
+assert.ok(timeline.entries.some(e=>e.kind==="omstridt datering"));
 console.log("Klisjemeter: regression checks passed");
