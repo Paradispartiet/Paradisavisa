@@ -50,6 +50,10 @@ Utvidet fra 17 til 42 daterte punkter med 37 unike AHA-ID-er, fordelt på de sam
 
 Milepælen på 100 kuraterte historiske punkter er nådd: 91 unike AHA-ID-er, åtte epoker. 58 nye punkter bygger på tidligere registrerte AHA-kildebelegg; originalutgaver er ikke kontrollert på nytt i denne runden. Antikke og engelske forbilder, norske daterte belegg, historiske varianter og bokstavelig bruk er eksplisitt atskilt. Antikkens datering er omtrentlig. Fagbegreper og filosofiske utsagn er ikke automatisk klisjeer. Utvalget må ikke brukes som frekvensstatistikk eller dokumentasjon av når uttrykkene ble klisjeer. Epokefordeling: 2, 1, 4, 23, 25, 32, 8, 5. Videre prioritet: underrepresenterte eldre epoker, KI-alderen og tematisk sammenlikning av metaforer.
 
+## Klisjétidslinjen – V4
+
+125 historiske punkter, 114 uttrykk, ni redaksjonelle temafamilier. 77 uttrykk tematisk sortert, 37 foreløpig uten temafamilie. Ett uttrykk kan inngå i flere familier. Epoke og temafamilie kan kombineres i visningen. De 25 nye punktene bygger på eksisterende AHA-kilder, ikke ny kontroll av originalutgaver. Temafamiliene er redaksjonelle billed- og bruksforbindelser, ikke etymologiske slektstrær. Datering av antikk og bibelsk tradisjon er omtrentlig.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
