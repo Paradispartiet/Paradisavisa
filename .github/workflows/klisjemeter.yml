@@ -1,0 +1,30 @@
+name: Klisjemeter – regresjonskontroll
+on:
+  pull_request:
+    paths:
+      - 'klisjemeter/**'
+      - 'tests/klisjemeter.test.cjs'
+      - 'sprak.html'
+      - 'sprak.css'
+      - '.github/workflows/klisjemeter.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'klisjemeter/**'
+      - 'tests/klisjemeter.test.cjs'
+      - 'sprak.html'
+      - 'sprak.css'
+      - '.github/workflows/klisjemeter.yml'
+permissions:
+  contents: read
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tests/klisjemeter.test.cjs
+      - run: node --check klisjemeter/page.js
