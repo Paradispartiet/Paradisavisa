@@ -89,14 +89,14 @@ def main():
             else:
                 note=next(y for y in n if y["selectionId"]==i)
                 note["imageCandidate"]={**a,"motif":x["imageMotif"]}
-            x["imagePlan"]=a;x["imageReady"]=False
+            x["imagePlan"]=a;x["imageReady"]=bool(a.get("localVisualChecked"))
             confirmed.append(i)
         except Exception as e:
             a["localFileVerified"]=False
             errors.append({"id":i,"error":str(e)})
     p["importErrors"]=errors;p["confirmedIds"]=confirmed
     p["status"]="lokal-import-kontrollert" if len(confirmed)==6 else "delvis-lokal-import"
-    c["limitations"]=f"{len(confirmed)}/6 lokale filer verifisert. Visuell kontroll og redaktørgodkjenning gjenstår. Blokkerte motiver er ikke importert. Ingen publisering."
+    c["limitations"]=f"{len(confirmed)}/6 lokale filer verifisert; {sum(bool(a.get('localVisualChecked')) for a in p['assets'])}/6 visuelt kontrollert. Redaktørgodkjenning og nettleserkontroll gjenstår. Ingen publisering."
     write(P,p);write(C,c);write(N,n)
     print("LOCAL",confirmed,"ERRORS",errors)
     # 2026-12-08: retry the exact public press-image URL after the download endpoint returned HTML.
