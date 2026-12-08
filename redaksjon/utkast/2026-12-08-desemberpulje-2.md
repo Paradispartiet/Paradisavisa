@@ -132,7 +132,7 @@ Metiers analyse fra 17. november anslår 85 prosent sannsynlighet for en sluttko
 
 ## 7. Eisenkot nærmer seg en avstemning om ny regjering
 
-Gadi Eisenkot meldte 6. desember til president Isaac Herzog at han hadde dannet en regjering. Knesset skal holde tillitsavstemning senest 14. desember. Eisenkot bekreftet 8. desember at partiet hans arbeider med et utkast til koalisjonsavtale med United Torah Judaism, som har sju representanter. En endelig avtale og parlamentarisk godkjenning gjenstår. Benjamin Netanyahu leder fortsatt den sittende regjeringen.
+Gadi Eisenkot meldte 6. desember til president Isaac Herzog at han hadde dannet en regjering. Knesset skal holde tillitsavstemning senest 14. desember. Eisenkot bekreftet 8. desember arbeidet med en koalisjonsavtale med United Torah Judaism, som har sju representanter. Endelig avtale og parlamentarisk godkjenning gjenstår. Benjamin Netanyahu leder fortsatt regjeringen.
 
 
 

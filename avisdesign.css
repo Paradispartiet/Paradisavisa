@@ -874,3 +874,17 @@ body.sport-side,body.notiser-side {padding-top:0}
 .notiser-side .notis-bilde figcaption {margin:.45rem 0 0;color:#bcb4a6;font:400 .73rem/1.5 Inter,system-ui,sans-serif;max-width:100%;min-width:0;white-space:normal;overflow-wrap:anywhere;word-break:normal}
 .notiser-side .notis-detalj .notis-bilde {margin:0 0 1.8rem}
 .notiser-side .notis-detalj .notis-bilde img {object-fit:contain}
+
+/* Desemberpulje 2: vis hele kildebelagte portretter i kort; ingen ansiktsbeskjæring. */
+.avis-forside #hovedinnhold .hjul-card img[src$="/2026-12-08-fn-generalsekretaer-20261208.webp"],
+.arkiv-side .kategori-artikler-grid .hjul-card img[src$="/2026-12-08-fn-generalsekretaer-20261208.webp"],
+.avis-forside #hovedinnhold .hjul-card img[src$="/2026-12-08-new-york-times-grok-soksmal-20261208.webp"],
+.arkiv-side .kategori-artikler-grid .hjul-card img[src$="/2026-12-08-new-york-times-grok-soksmal-20261208.webp"],
+.notiser-side .notis-bilde img[src$="/notis-nrk-omorganisering-20261208.webp"],
+.notiser-side .notis-bilde img[src$="/notis-barnehagestreik-20261208.webp"],
+.notiser-side .notis-bilde img[src$="/notis-fornebubanen-kostnadsramme-20261208.webp"],
+.notiser-side .notis-bilde img[src$="/notis-eisenkot-regjeringsdannelse-20261208.webp"] {
+  object-fit: contain;
+  object-position: center;
+  background: #202020;
+}

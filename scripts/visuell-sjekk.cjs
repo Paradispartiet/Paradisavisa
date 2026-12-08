@@ -927,6 +927,48 @@ async function run(){
           await page.screenshot({path:path.join(output,name.replace(".html","")+"-"+label+".png"),fullPage:true});
         }
       }
+      // Desemberpulje 2: offentlige enkeltsider og portretter uten beskjæring.
+      console.log(label+": starter særskilt portrettkontroll for desemberpulje 2");
+      for(const url of ["artikler/2026-12-08-fn-generalsekretaer-20261208.html","artikler/2026-12-08-new-york-times-grok-soksmal-20261208.html"]){
+        const response=await page.goto(base+"/"+url,{waitUntil:"domcontentloaded"});
+        check(response?.ok(),label+": desembersak mangler "+url);
+        const picture=page.locator("figure.av-hovedbilde img");
+        check(await picture.count()===1,label+": hovedbilde mangler "+url);
+        if(await picture.count()===1){
+          const info=await picture.evaluate(async im=>{
+          im.loading="eager";
+          await Promise.race([im.decode().catch(()=>null),new Promise(resolve=>setTimeout(resolve,8000))]);
+          return {loaded:im.complete&&im.naturalWidth>0,fit:getComputedStyle(im).objectFit};
+        });
+          check(info.loaded&&info.fit==="contain",label+": portrett lastes ikke eller beskjæres "+url);
+        }
+        check(await page.locator("main h1").count()===1,label+": artikkeloverskrift mangler "+url);
+        check(await page.locator(".avisa-article-fallback, .avisa-artikkel-injisert").count()===1,label+": felles artikkelmeny mangler "+url);
+        const width=await page.evaluate(()=>({doc:document.documentElement.scrollWidth,view:innerWidth}));
+        check(width.doc<=width.view+4,label+": overløp i desembersak "+url);
+      }
+      await page.goto(base+"/nyheter.html",{waitUntil:"domcontentloaded"});
+      await page.locator("[data-artikkelkategori] a.hjul-card").first().waitFor({timeout:10000});
+      for(const src of ["Bilder/Artikler/2026-12-08-fn-generalsekretaer-20261208.webp","Bilder/Artikler/2026-12-08-new-york-times-grok-soksmal-20261208.webp"]){
+        const pic=page.locator('img[src$="/'+src.split("/").pop()+'"]');
+        check(await pic.count()>0,label+": portrett mangler i nyhetsarkiv "+src);
+        if(await pic.count())check(await pic.first().evaluate(im=>getComputedStyle(im).objectFit)==="contain",label+": nyhetsportrett beskjæres "+src);
+      }
+      await page.goto(base+"/notiser.html",{waitUntil:"domcontentloaded"});
+      await page.locator("#notisgrid, #utenriks-notisgrid").first().waitFor({timeout:10000});
+      for(const src of ["bilder/notiser/notis-nrk-omorganisering-20261208.webp","bilder/notiser/notis-barnehagestreik-20261208.webp","bilder/notiser/notis-fornebubanen-kostnadsramme-20261208.webp","bilder/notiser/notis-eisenkot-regjeringsdannelse-20261208.webp"]){
+        const item=aktuelleNotiser.find(n=>n.image?.src===src);
+        if(!item)continue;
+        const pic=page.locator('img[src$="/'+src.split("/").pop()+'"]');
+        await pic.first().waitFor({timeout:10000});
+        const info=await pic.first().evaluate(async im=>{
+          im.loading="eager";
+          await Promise.race([im.decode().catch(()=>null),new Promise(resolve=>setTimeout(resolve,8000))]);
+          return {loaded:im.complete&&im.naturalWidth>0,fit:getComputedStyle(im).objectFit};
+        });
+        check(info.loaded&&info.fit==="contain",label+": notisportrett mangler eller beskjæres "+src);
+      }
+      console.log(label+": særskilt portrettkontroll avsluttet");
       await checkSprak(page,base,label);
       // Én løpende artikkelkø. Ingen mandag/onsdag/fredag-utgaver.
       await page.goto(base+"/utkast/index.html",{waitUntil:"domcontentloaded"});
