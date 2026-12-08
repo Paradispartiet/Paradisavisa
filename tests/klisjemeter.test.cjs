@@ -31,4 +31,12 @@ for(const o of observations.observations){
  assert.ok(createMatcher(data.entries)(o.quote).some(h=>h.entry_id===o.entry_id));
  assert.ok(o.voice&&o.placement&&o.analysis);
 }
+const pilot=require("../klisjemeter/pilot.json");
+assert.equal(pilot.revision,data.revision);
+assert.equal(pilot.articles.length,3);
+for(const p of pilot.articles){
+ assert.ok(safeHttps(p.url));assert.ok(p.editorial_words>0);assert.ok(p.quote_words>=0);
+ for(const hit of [...p.editorial_candidates,...p.quote_candidates])assert.ok(createMatcher(data.entries)(hit.quote).some(h=>h.entry_id===hit.entry_id));
+ for(const phrase of p.missing_candidates)assert.equal(createMatcher(data.entries)(phrase).length,0);
+}
 console.log("Klisjemeter: regression checks passed");
