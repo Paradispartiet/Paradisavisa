@@ -1039,6 +1039,29 @@ async function run(){
         const width=await page.evaluate(()=>({doc:document.documentElement.scrollWidth,view:innerWidth}));
         check(width.doc<=width.view+4,label+": horisontalt overløp "+url);
       }
+      // Desemberpulje 4: offentlig publiseringskopi.
+      for(const url of ["artikler/2026-12-09-norske-kritiske-raavarer-20261209.html","artikler/2026-12-09-pressefrihet-rsf-20261209.html","artikler/2026-12-09-spotify-nedbemanning-20261209.html","artikler/2026-12-09-flyruter-midtosten-20261209.html"]){
+        const res=await page.goto(base+"/"+url,{waitUntil:"domcontentloaded"});
+        check(res?.ok(),label+": publisert sak mangler "+url);
+        check(await page.locator("main h1").count()===1,label+": offentlig overskrift "+url);
+        check(await page.locator(".avisa-article-fallback, .avisa-artikkel-injisert").count()===1,label+": artikkelmeny "+url);
+        const im=page.locator("figure.av-hovedbilde img");
+        check(await im.count()===1,label+": offentlig hovedbilde "+url);
+        if(await im.count()===1){const info=await im.evaluate(async x=>{x.loading="eager";await Promise.race([x.decode().catch(()=>null),new Promise(r=>setTimeout(r,8000))]);return {loaded:x.complete&&x.naturalWidth>0,fit:getComputedStyle(x).objectFit};});check(info.loaded&&info.fit==="contain",label+": offentlig bilde feil "+url);}
+        const size=await page.evaluate(()=>({doc:document.documentElement.scrollWidth,view:innerWidth}));check(size.doc<=size.view+4,label+": overløp offentlig sak "+url);
+      }
+      await page.goto(base+"/nyheter.html",{waitUntil:"domcontentloaded"});
+      await page.locator("[data-artikkelkategori] a.hjul-card").first().waitFor({timeout:10000});
+      for(const name of ["2026-12-09-norske-kritiske-raavarer-20261209.webp","2026-12-09-pressefrihet-rsf-20261209.webp","2026-12-09-spotify-nedbemanning-20261209.webp","2026-12-09-flyruter-midtosten-20261209.webp"]){
+        const im=page.locator('img[src$="/'+name+'"]');check(await im.count()>0,label+": desemberpulje 4 mangler nyhetskort "+name);
+        if(await im.count())check(await im.first().evaluate(x=>getComputedStyle(x).objectFit)==="contain",label+": nyhetskort beskjæres "+name);
+      }
+      for(const n of [{"id":"notis-okologisk-jordbruk-20261209","name":"notis-okologisk-jordbruk-20261209.webp"},{"id":"notis-hongkong-tordenvaer-20261209","name":"notis-hongkong-tordenvaer-20261209.webp"}]){
+        if(!aktuelleNotiser.some(x=>x.id===n.id))continue;
+        await page.goto(base+"/notiser.html",{waitUntil:"domcontentloaded"});
+        const im=page.locator('img[src$="/'+n.name+'"]');await im.first().waitFor({timeout:10000});
+        const info=await im.first().evaluate(async x=>{x.loading="eager";await Promise.race([x.decode().catch(()=>null),new Promise(r=>setTimeout(r,8000))]);return {loaded:x.complete&&x.naturalWidth>0,fit:getComputedStyle(x).objectFit};});check(info.loaded&&info.fit==="contain",label+": notisbilde "+n.id);
+      }
       await checkSprak(page,base,label);
       // Én løpende artikkelkø. Ingen mandag/onsdag/fredag-utgaver.
       await page.goto(base+"/utkast/index.html",{waitUntil:"domcontentloaded"});
