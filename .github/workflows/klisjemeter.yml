@@ -17,6 +17,10 @@ on:
       - '.github/workflows/klisjemeter.yml'
 permissions:
   contents: read
+# Cancel only superseded runs for the same PR; preserve main checks.
+concurrency:
+  group: klisjemeter-${{ github.event_name }}-${{ github.event_name == 'pull_request' && github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
   measure:
     runs-on: ubuntu-latest
