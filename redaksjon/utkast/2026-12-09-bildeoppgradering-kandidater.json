@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "status": "kandidater-ikke-publisert",
+  "status": "importert-avventer-visuell-kontroll",
   "budget": {
     "status": "originalfil-utilgjengelig",
     "source": "https://mediearkiv.stortinget.no/1516303/Search/?c=68593",
@@ -22,8 +22,14 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "caption": "Lisa Nandy på Labour-partiets konferanse 26. september 2022. Arkivfoto; ikke fra kunngjøringen om aldersgrensen.",
-      "localFileVerified": false,
-      "approved": false
+      "localFileVerified": true,
+      "approved": false,
+      "localPath": "redaksjon/forhandsvisning/bildeoppgradering-2026-12-09/nandy.webp",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 134214,
+      "sha256": "77a2f8c2fd64288b76417ac56f5b728da295496adbb34b228df1bf2704eacd44",
+      "sourceSha256": "73a51cb453fd9f4a2fcb97c5ccc99546a03de744034e681cea1c24f8adadaca2"
     },
     {
       "id": "guterres",
@@ -33,8 +39,14 @@
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
       "caption": "António Guterres taler til FNs generalforsamling i New York 19. september 2017. Arkivfoto.",
-      "localFileVerified": false,
-      "approved": false
+      "localFileVerified": true,
+      "approved": false,
+      "localPath": "redaksjon/forhandsvisning/bildeoppgradering-2026-12-09/guterres.webp",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 449374,
+      "sha256": "73ed904bcb1ed3715031838d51dda6610fe2f075cb47e38c0f99d4804160e7b0",
+      "sourceSha256": "7af408224da3e3094c34a46116e69c2b9dacdd9935d0ac760570869213e6ec38"
     },
     {
       "id": "landslaget",
@@ -44,8 +56,15 @@
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "caption": "Norges landslag før kampen mot Italia 6. juni 2025. Arkivfoto, ikke fra Wales-kampen.",
-      "localFileVerified": false,
-      "approved": false
+      "localFileVerified": true,
+      "approved": false,
+      "localPath": "redaksjon/forhandsvisning/bildeoppgradering-2026-12-09/landslaget.webp",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 515178,
+      "sha256": "722562825618fe208dbbdd7cef746c0f85a5e017db9323888b37a93eb76f8162",
+      "sourceSha256": "7b2e5a77f933ae59b4710ab5f0ad2654cbaa6f8e1819371e7e16b16a1039d8cf"
     }
-  ]
+  ],
+  "importErrors": []
 }
