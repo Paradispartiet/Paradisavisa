@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "status": "importert-avventer-visuell-kontroll",
+  "status": "to-visuelt-kontrollerte-en-avvist-nye-kandidater",
   "budget": {
     "status": "originalfil-utilgjengelig",
     "source": "https://mediearkiv.stortinget.no/1516303/Search/?c=68593",
@@ -29,7 +29,11 @@
       "height": 1067,
       "bytes": 134214,
       "sha256": "77a2f8c2fd64288b76417ac56f5b728da295496adbb34b228df1bf2704eacd44",
-      "sourceSha256": "73a51cb453fd9f4a2fcb97c5ccc99546a03de744034e681cea1c24f8adadaca2"
+      "sourceSha256": "73a51cb453fd9f4a2fcb97c5ccc99546a03de744034e681cea1c24f8adadaca2",
+      "gitBlobSha": "bc7e19c7e832faa2ade71d978fe13f42b431abf3",
+      "localVisualChecked": true,
+      "visualNote": "Talersituasjon, ryddig komposisjon, tydelig britisk politisk kontekst.",
+      "status": "visuelt-kontrollert-avventer-redaktor"
     },
     {
       "id": "guterres",
@@ -46,7 +50,11 @@
       "height": 1067,
       "bytes": 449374,
       "sha256": "73ed904bcb1ed3715031838d51dda6610fe2f075cb47e38c0f99d4804160e7b0",
-      "sourceSha256": "7af408224da3e3094c34a46116e69c2b9dacdd9935d0ac760570869213e6ec38"
+      "sourceSha256": "7af408224da3e3094c34a46116e69c2b9dacdd9935d0ac760570869213e6ec38",
+      "gitBlobSha": "a1302ed387c5eb201bc3e74d65679c9a600f10a6",
+      "localVisualChecked": true,
+      "visualNote": "Bredt oversiktsmotiv av FN-salen, taleren liten men synlig på skjermene.",
+      "status": "visuelt-kontrollert-avventer-redaktor"
     },
     {
       "id": "landslaget",
@@ -63,8 +71,46 @@
       "height": 1067,
       "bytes": 515178,
       "sha256": "722562825618fe208dbbdd7cef746c0f85a5e017db9323888b37a93eb76f8162",
-      "sourceSha256": "7b2e5a77f933ae59b4710ab5f0ad2654cbaa6f8e1819371e7e16b16a1039d8cf"
+      "sourceSha256": "7b2e5a77f933ae59b4710ab5f0ad2654cbaa6f8e1819371e7e16b16a1039d8cf",
+      "gitBlobSha": "cb98cf35d37134f38eae67cd22329711948377d1",
+      "localVisualChecked": true,
+      "status": "avvist-feil-lag",
+      "visualNote": "Artikkelen gjelder kvinnelandslaget, ikke herrelandslaget. Må ikke publiseres."
     }
   ],
-  "importErrors": []
+  "importErrors": [],
+  "additionalCandidates": [
+    {
+      "id": "kvinnelandslaget",
+      "commonsFilename": "Thea Bjelde and Caroline Graham Hansen at Åråsen Stadion in 2025.jpg",
+      "credit": "Premeditated",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Thea_Bjelde_and_Caroline_Graham_Hansen_at_%C3%85r%C3%A5sen_Stadion_in_2025.jpg",
+      "caption": "Thea Bjelde og Caroline Graham Hansen på Åråsen 14. april 2026, ifølge kildebeskrivelse og EXIF. Arkivfoto; ikke fra Wales-kampen. Filnavnets årstall 2025 avviker fra opptaksdato.",
+      "localFileVerified": false,
+      "approved": false
+    },
+    {
+      "id": "musk",
+      "commonsFilename": "Meet the new boss... Same as the News boss... The Elon Musk Twitter Interview at TED 2022 (52004185747).jpg",
+      "credit": "Steve Jurvetson",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Meet_the_new_boss..._Same_as_the_News_boss..._The_Elon_Musk_Twitter_Interview_at_TED_2022_(52004185747).jpg",
+      "caption": "Elon Musk i et TED-intervju om Twitter 14. april 2022. Arkivfoto; ikke fra rettssaken om Grok.",
+      "localFileVerified": false,
+      "approved": false
+    }
+  ],
+  "juleroser": {
+    "source": "https://kommunikasjon.ntb.no/pressemelding/19156240/espen-lind-erlend-loe-og-musti-er-arets-juleroser?lang=nn&publisherId=17849256",
+    "downloadCandidate": "https://kommunikasjon.ntb.no/files/17849256/19156240/462614/nn",
+    "credit": "Ole Herman Andersen/Det Norske Teatret",
+    "licenseUrl": "https://www.detnorsketeatret.no/presse",
+    "rights": "Fri bruk bare ved ikke-kommersiell omtale av Det Norske Teatret, med begge krediteringer.",
+    "status": "visuelt-egnet-rettighetsforutsetning-ma-avklares",
+    "localFileVerified": false,
+    "approved": false
+  }
 }
