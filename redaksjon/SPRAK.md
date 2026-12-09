@@ -86,6 +86,10 @@ Milepælen på 100 kuraterte historiske punkter er nådd: 91 unike AHA-ID-er, å
 
 300 punkter, 254 unike uttrykk, 27 betydningsvandringer (59 referanser). Fire nye særskilt kildebelagte historiske punkter: Håvamål strofe 42 (UiO), Chaucer bok II 867–868 (Agnes Scott College), Plutarks karbilde og Udalls engelske oversettelse i 1542 (Wordorigins.org, sekundærkilde). Ti øvrige nye daterte punkter bygger på allerede verifiserte AHA-kilder; originalutgavene er ikke kontrollert på nytt. Alle 286 tidligere punkter og 25 vandringer bevart. Frostatingslovas formel om lov og land er ikke lagt inn fordi den ikke har egen ID i snapshotet. Full CI og produksjonskontroll gjenstår.
 
+## Klisjétidslinjen – V14: norske bruksbelegg og billedskifte
+
+310 punkter, 257 unike uttrykk, 29 betydningsvandringer (66 referanser). Ti nye daterte norske belegg kontrollert direkte i NAOBs oppslag ugle, havresekk, spade, bekk, glasshus og lov. Ordbokens sitater er kontrollert, ikke originalutgavene separat. Ugleformen fra 1822 og ulveformen fra 1829 viser samtidige varianter, ikke en omdannelsesdato. Spadevandringen er utvidet med norske belegg fra 1965 og 1976. To nye vandringer om ulv/ugle og glasshode/glasshus. Alle 300 tidligere punkter og eksisterende vandringsreferanser er bevart. 16 sider med opptil 20 punkter. Full CI og produksjonskontroll gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.

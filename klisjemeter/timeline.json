@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "revision": "a7028ea78508f0caaa159592fc01ab90c65ded91",
-  "method": "Kuraterte historiske bruksbelegg og tradisjoner fra AHA. Dateringen gjelder kilden eller den omtalte tradisjonen, ikke nødvendigvis opphav, første norske bruk eller tidspunktet da uttrykket ble en klisjé. Utvalget er ikke et frekvensmål. Moderne visningsformer er ikke alltid ordrette historiske sitater; beleggets type og kilde vises for hvert punkt. Temafamiliene er redaksjonelle forbindelser mellom billedområder og bruk, ikke påstander om sikkert felles opphav. Ett uttrykk kan høre til flere familier. Betydningsvandring viser daterte eksempler på beslektet og overført bruk, ikke bevis på lineær språkutvikling. Nye historiske kilder kontrollert direkte i tidslinjearbeidet er merket med kildeproveniens timeline_research; AHA-registerets revisjon er uendret. Utenlandske originaler og historiske paralleller belegger ikke første norske bruk. Norrøne tematiske paralleller sammenstiller en eldre tanke med et moderne uttrykk, uten å påstå språklig avstamning. Håndskriftets datering er ikke strofens tilblivelsesår.",
+  "method": "Kuraterte historiske bruksbelegg og tradisjoner fra AHA. Dateringen gjelder kilden eller den omtalte tradisjonen, ikke nødvendigvis opphav, første norske bruk eller tidspunktet da uttrykket ble en klisjé. Utvalget er ikke et frekvensmål. Moderne visningsformer er ikke alltid ordrette historiske sitater; beleggets type og kilde vises for hvert punkt. Temafamiliene er redaksjonelle forbindelser mellom billedområder og bruk, ikke påstander om sikkert felles opphav. Ett uttrykk kan høre til flere familier. Betydningsvandring viser daterte eksempler på beslektet og overført bruk, ikke bevis på lineær språkutvikling. Nye historiske kilder kontrollert direkte i tidslinjearbeidet er merket med kildeproveniens timeline_research; AHA-registerets revisjon er uendret. Utenlandske originaler og historiske paralleller belegger ikke første norske bruk. Norrøne tematiske paralleller sammenstiller en eldre tanke med et moderne uttrykk, uten å påstå språklig avstamning. Håndskriftets datering er ikke strofens tilblivelsesår. Nye norske bruksbelegg med tidslinjens egen kildeproveniens kan være ordbokens daterte sitat; kildemerknaden skiller dette fra selvstendig kontroll av originalutgaven.",
   "periods": [
     {
       "id": "ancient",
@@ -970,6 +970,44 @@
         {
           "title": "Store norske leksikon – rette baker for smed",
           "url": "https://snl.no/rette_baker_for_smed"
+        }
+      ]
+    },
+    {
+      "id": "time-301",
+      "period": "literature",
+      "year": 1822,
+      "date": "2. august 1822",
+      "entry_id": "kl-00053",
+      "kind": "bruksbelegg",
+      "display": "Ugler i mosen",
+      "note": "Morgenbladet, 2. august 1822, s. 2, sp. 1, bruker ugleformen om omstendigheter som vekker mistanke. Ordbokens daterte sitat er kontrollert; originalutgaven er ikke kontrollert separat.",
+      "sources": [
+        {
+          "title": "NAOB – ugle",
+          "url": "https://naob.no/ordbok/ugler",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Morgenbladet, 2. august 1822, s. 2, sp. 1, bruker ugleformen om omstendigheter som vekker mistanke."
+        }
+      ]
+    },
+    {
+      "id": "time-302",
+      "period": "literature",
+      "year": 1829,
+      "date": "1829 (brev, senere utgitt)",
+      "entry_id": "kl-00053",
+      "kind": "variant",
+      "display": "Ugler i mosen",
+      "note": "Et brev av Jørgen Moe er datert 1829 i NAOBs kildeangivelse og bruker ulveformen med uttrykkelig henvisning til ordtaket. NAOB forklarer ugleformen som omdannelse av eldre dansk ulve i mosen. De to daterte beleggenes rekkefølge er ikke en datering av selve omdannelsen. Ordbokens daterte sitat er kontrollert; originalutgaven er ikke kontrollert separat.",
+      "sources": [
+        {
+          "title": "NAOB – ugle",
+          "url": "https://naob.no/ordbok/ugler",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Et brev av Jørgen Moe er datert 1829 i NAOBs kildeangivelse og bruker ulveformen med uttrykkelig henvisning til ordtaket. NAOB forklarer ugleformen som omdannelse av eldre dansk ulve i mosen. De to daterte beleggenes rekkefølge er ikke en datering av selve omdannelsen."
         }
       ]
     },
@@ -3102,6 +3140,25 @@
       ]
     },
     {
+      "id": "time-306",
+      "period": "postwar",
+      "year": 1965,
+      "date": "27. desember 1965",
+      "entry_id": "kl-00072",
+      "kind": "bruksbelegg",
+      "display": "Kalle en spade for en spade",
+      "note": "VG, 27. desember 1965, s. 11, har den norske formen med for. Dette er norsk bruk, ikke et dokumentert førstebelegg eller en direkte lånevei fra Udall. Ordbokens daterte sitat er kontrollert; originalutgaven er ikke kontrollert separat.",
+      "sources": [
+        {
+          "title": "NAOB – spade",
+          "url": "https://naob.no/ordbok/spade",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "VG, 27. desember 1965, s. 11, har den norske formen med for. Dette er norsk bruk, ikke et dokumentert førstebelegg eller en direkte lånevei fra Udall."
+        }
+      ]
+    },
+    {
       "id": "time-065",
       "period": "postwar",
       "year": 1968,
@@ -3194,6 +3251,25 @@
         {
           "title": "Det Norske Akademis ordbok – kjærlighet",
           "url": "https://naob.no/ordbok/kj%C3%A6rlighet"
+        }
+      ]
+    },
+    {
+      "id": "time-304",
+      "period": "postwar",
+      "year": 1968,
+      "date": "1968",
+      "entry_id": "kl-00520",
+      "kind": "variant",
+      "display": "Å sette bukken til å passe havresekken",
+      "note": "Jens Bjørneboe, Norge, mitt Norge, s. 246, bruker en omskrevet bukk-og-havresekk-metafor med vekt på bukkens sult. Ordbokens daterte sitat er kontrollert; originalutgaven er ikke kontrollert separat.",
+      "sources": [
+        {
+          "title": "NAOB – havresekk",
+          "url": "https://naob.no/ordbok/havresekk",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Jens Bjørneboe, Norge, mitt Norge, s. 246, bruker en omskrevet bukk-og-havresekk-metafor med vekt på bukkens sult."
         }
       ]
     },
@@ -3342,6 +3418,25 @@
       ]
     },
     {
+      "id": "time-305",
+      "period": "postwar",
+      "year": 1975,
+      "date": "1975",
+      "entry_id": "kl-00520",
+      "kind": "variant",
+      "display": "Å sette bukken til å passe havresekken",
+      "note": "Georg Johannesen, Om den norske tenkemåten, s. 340, bruker metaforen i flertall om bukker satt til å passe havresekken. Ordbokens daterte sitat er kontrollert; originalutgaven er ikke kontrollert separat.",
+      "sources": [
+        {
+          "title": "NAOB – havresekk",
+          "url": "https://naob.no/ordbok/havresekk",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Georg Johannesen, Om den norske tenkemåten, s. 340, bruker metaforen i flertall om bukker satt til å passe havresekken."
+        }
+      ]
+    },
+    {
       "id": "time-066",
       "period": "postwar",
       "year": 1976,
@@ -3370,6 +3465,25 @@
         {
           "title": "Det Norske Akademis ordbok – kvantesprang",
           "url": "https://naob.no/ordbok/leap"
+        }
+      ]
+    },
+    {
+      "id": "time-307",
+      "period": "postwar",
+      "year": 1976,
+      "date": "5. februar 1976",
+      "entry_id": "kl-00072",
+      "kind": "variant",
+      "display": "Kalle en spade for en spade",
+      "note": "VG, 5. februar 1976, s. 62, bruker formen uten for i en uttalelse om kirkens holdning til papirløse ekteskap. Ordbokens daterte sitat er kontrollert; originalutgaven er ikke kontrollert separat.",
+      "sources": [
+        {
+          "title": "NAOB – spade",
+          "url": "https://naob.no/ordbok/spade",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "VG, 5. februar 1976, s. 62, bruker formen uten for i en uttalelse om kirkens holdning til papirløse ekteskap."
         }
       ]
     },
@@ -3594,6 +3708,25 @@
         {
           "title": "Det Norske Akademis ordbok – jernhånd",
           "url": "https://naob.no/ordbok/jernh%C3%A5nd"
+        }
+      ]
+    },
+    {
+      "id": "time-310",
+      "period": "postwar",
+      "year": 1986,
+      "date": "28. august 1986",
+      "entry_id": "kl-00694",
+      "kind": "variant",
+      "display": "Å ta loven i egne hender",
+      "note": "Aftenposten Aften, 28. august 1986, s. 12, bruker uttrykket i preteritum om elever som reagerer på tyveri. Ordbokens daterte sitat er kontrollert; originalutgaven er ikke kontrollert separat.",
+      "sources": [
+        {
+          "title": "NAOB – lov",
+          "url": "https://naob.no/ordbok/Murphys",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Aftenposten Aften, 28. august 1986, s. 12, bruker uttrykket i preteritum om elever som reagerer på tyveri."
         }
       ]
     },
@@ -4046,6 +4179,25 @@
       ]
     },
     {
+      "id": "time-309",
+      "period": "postwar",
+      "year": 1998,
+      "date": "1998",
+      "entry_id": "kl-00055",
+      "kind": "variant",
+      "display": "Kaste stein i glasshus",
+      "note": "Børre Qvamme, Halfdan Kjerulf og hans tid, s. 31, bruker den forkortede glasshusmetaforen ved kritikk av andre. Ingen sikker direkte avstamning fra Chaucers glasshodebilde. Ordbokens daterte sitat er kontrollert; originalutgaven er ikke kontrollert separat.",
+      "sources": [
+        {
+          "title": "NAOB – glasshus",
+          "url": "https://naob.no/ordbok/glasshus",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Børre Qvamme, Halfdan Kjerulf og hans tid, s. 31, bruker den forkortede glasshusmetaforen ved kritikk av andre. Ingen sikker direkte avstamning fra Chaucers glasshodebilde."
+        }
+      ]
+    },
+    {
       "id": "time-163",
       "period": "postwar",
       "year": 1999,
@@ -4074,6 +4226,25 @@
         {
           "title": "Det Norske Akademis ordbok – undergang",
           "url": "https://naob.no/ordbok/undergang"
+        }
+      ]
+    },
+    {
+      "id": "time-308",
+      "period": "digital",
+      "year": 2000,
+      "date": "2000",
+      "entry_id": "kl-00051",
+      "kind": "variant",
+      "display": "Gå over bekken etter vann",
+      "note": "Karin Sveen, Klassereise, s. 224, bruker uttrykket i fortidsform i sammenheng med valg mellom leksikon og bibliotek. Ordbokens daterte sitat er kontrollert; originalutgaven er ikke kontrollert separat.",
+      "sources": [
+        {
+          "title": "NAOB – bekk",
+          "url": "https://naob.no/ordbok/bekk",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Karin Sveen, Klassereise, s. 224, bruker uttrykket i fortidsform i sammenheng med valg mellom leksikon og bibliotek."
         }
       ]
     },
@@ -4186,6 +4357,25 @@
         {
           "title": "Det Norske Akademis ordbok – vegg",
           "url": "https://naob.no/ordbok/vegg"
+        }
+      ]
+    },
+    {
+      "id": "time-303",
+      "period": "digital",
+      "year": 2004,
+      "date": "2004",
+      "entry_id": "kl-00053",
+      "kind": "bruksbelegg",
+      "display": "Ugler i mosen",
+      "note": "Kim Småges Dobbeltmann bruker ugleformen i en sammenheng med mistanke. Dette er et nyere litterært belegg, ikke første bruk. Ordbokens daterte sitat er kontrollert; originalutgaven er ikke kontrollert separat.",
+      "sources": [
+        {
+          "title": "NAOB – ugle",
+          "url": "https://naob.no/ordbok/ugler",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Kim Småges Dobbeltmann bruker ugleformen i en sammenheng med mistanke. Dette er et nyere litterært belegg, ikke første bruk."
         }
       ]
     },
@@ -5733,6 +5923,14 @@
         {
           "point_id": "time-290",
           "role": "Engelsk spadebilde"
+        },
+        {
+          "point_id": "time-306",
+          "role": "Norsk bruksbelegg med for"
+        },
+        {
+          "point_id": "time-307",
+          "role": "Norsk variant uten for"
         }
       ]
     },
@@ -5748,6 +5946,40 @@
         {
           "point_id": "time-300",
           "role": "Norsk variant"
+        }
+      ]
+    },
+    {
+      "id": "wolves-and-owls",
+      "title": "Ulver og ugler i mosen",
+      "description": "NAOB beskriver ugleformen som en omdannelse av eldre dansk ulve i mosen. Beleggene fra 1822 og 1829 viser at begge former forekom; de daterer ikke når endringen skjedde.",
+      "steps": [
+        {
+          "point_id": "time-301",
+          "role": "Ugleform i Morgenbladet"
+        },
+        {
+          "point_id": "time-302",
+          "role": "Ulveform i brev"
+        },
+        {
+          "point_id": "time-303",
+          "role": "Nyere litterær ugleform"
+        }
+      ]
+    },
+    {
+      "id": "glass-vulnerability",
+      "title": "Fra glasshode til glasshus",
+      "description": "Chaucers middelengelske bilde av et glasshode og et norsk belegg med glasshusmetafor er tematisk beslektet. Direkte lånevei er ikke dokumentert.",
+      "steps": [
+        {
+          "point_id": "time-288",
+          "role": "Middelengelsk glasshode"
+        },
+        {
+          "point_id": "time-309",
+          "role": "Norsk forkortet glasshusmetafor"
         }
       ]
     }
