@@ -1,0 +1,35 @@
+name: Bildeoppgradering – Juleroser og Grok
+on:
+  push:
+    branches:
+      - redaksjon/bildeoppgradering-juleroser-grok-2026-12-09
+    paths:
+      - scripts/import_bildeoppgradering_juleroser_grok.py
+permissions:
+  contents: read
+jobs:
+  importer:
+    if: github.ref == 'refs/heads/redaksjon/bildeoppgradering-juleroser-grok-2026-12-09'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0
+      - run: python scripts/import_bildeoppgradering_juleroser_grok.py
+      - name: Lagre kandidater
+        run: |
+          git diff --check
+          git add redaksjon/utkast/2026-12-09-bildeoppgradering-juleroser-grok.json
+          if test -d redaksjon/forhandsvisning/bildeoppgradering-juleroser-grok-2026-12-09; then git add redaksjon/forhandsvisning/bildeoppgradering-juleroser-grok-2026-12-09; fi
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Importer nye kontekstbilder til Grok og Juleroser"
+            git push origin HEAD:refs/heads/redaksjon/bildeoppgradering-juleroser-grok-2026-12-09
+          fi
+          python -c 'import json; p=json.load(open("redaksjon/utkast/2026-12-09-bildeoppgradering-juleroser-grok.json")); assert not p["importErrors"],p["importErrors"]'
