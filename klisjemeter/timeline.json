@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "revision": "a7028ea78508f0caaa159592fc01ab90c65ded91",
-  "method": "Kuraterte historiske bruksbelegg og tradisjoner fra AHA. Dateringen gjelder kilden eller den omtalte tradisjonen, ikke nødvendigvis opphav, første norske bruk eller tidspunktet da uttrykket ble en klisjé. Utvalget er ikke et frekvensmål. Moderne visningsformer er ikke alltid ordrette historiske sitater; beleggets type og kilde vises for hvert punkt. Temafamiliene er redaksjonelle forbindelser mellom billedområder og bruk, ikke påstander om sikkert felles opphav. Ett uttrykk kan høre til flere familier. Betydningsvandring viser daterte eksempler på beslektet og overført bruk, ikke bevis på lineær språkutvikling.",
+  "method": "Kuraterte historiske bruksbelegg og tradisjoner fra AHA. Dateringen gjelder kilden eller den omtalte tradisjonen, ikke nødvendigvis opphav, første norske bruk eller tidspunktet da uttrykket ble en klisjé. Utvalget er ikke et frekvensmål. Moderne visningsformer er ikke alltid ordrette historiske sitater; beleggets type og kilde vises for hvert punkt. Temafamiliene er redaksjonelle forbindelser mellom billedområder og bruk, ikke påstander om sikkert felles opphav. Ett uttrykk kan høre til flere familier. Betydningsvandring viser daterte eksempler på beslektet og overført bruk, ikke bevis på lineær språkutvikling. Nye historiske kilder kontrollert direkte i tidslinjearbeidet er merket med kildeproveniens timeline_research; AHA-registerets revisjon er uendret. Utenlandske originaler og historiske paralleller belegger ikke første norske bruk.",
   "periods": [
     {
       "id": "ancient",
@@ -13,7 +13,7 @@
     },
     {
       "id": "early",
-      "label": "1600–1700-tallet"
+      "label": "Renessanse og tidlig nytid (1500–1799)"
     },
     {
       "id": "literature",
@@ -54,6 +54,38 @@
       ]
     },
     {
+      "id": "time-201",
+      "period": "ancient",
+      "year": -200,
+      "date": "Antikken, Ennius (239–169 f.Kr.)",
+      "entry_id": "kl-00625",
+      "kind": "tradisjon",
+      "display": "En venn i nøden er en venn i sannhet",
+      "note": "NAOB viser til en beslektet tanke hos Ennius, overlevert via Cicero. Året er et grovt sorteringspunkt innenfor Ennius' levetid, ikke datering av selve formuleringen. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – nød",
+          "url": "https://naob.no/ordbok/N%C3%B8d"
+        }
+      ]
+    },
+    {
+      "id": "time-202",
+      "period": "ancient",
+      "year": -50,
+      "date": "Antikken, Horats (65–8 f.Kr.)",
+      "entry_id": "kl-00183",
+      "kind": "tradisjon",
+      "display": "Godt begynt er halvt fullendt",
+      "note": "NAOB viser til Horats. Moderne norsk ordtak er ikke datert til antikken; sorteringsåret er omtrentlig. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – begynne",
+          "url": "https://naob.no/ordbok/begynne"
+        }
+      ]
+    },
+    {
       "id": "time-083",
       "period": "ancient",
       "year": -40,
@@ -66,6 +98,22 @@
         {
           "title": "Det Norske Akademis ordbok – amor",
           "url": "https://naob.no/ordbok/amor"
+        }
+      ]
+    },
+    {
+      "id": "time-203",
+      "period": "ancient",
+      "year": -23,
+      "date": "Antikken, Horats' Oder",
+      "entry_id": "kl-00275",
+      "kind": "tradisjon",
+      "display": "Grip dagen",
+      "note": "Latin carpe diem, Odes 1,11, er forbilde for den norske gjengivelsen. Omtrentlig datering av den antikke tradisjonen, ikke norsk førstebelegg. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – carpe diem",
+          "url": "https://naob.no/ordbok/carpe_diem"
         }
       ]
     },
@@ -118,6 +166,54 @@
       ]
     },
     {
+      "id": "time-204",
+      "period": "ancient",
+      "year": 1,
+      "date": "Bibelsk tradisjon",
+      "entry_id": "kl-00060",
+      "kind": "tradisjon",
+      "display": "Man skal høste som man sår",
+      "note": "Så- og høstemetaforen i bibelspråk og visdomsord er beslektet med den moderne formuleringen. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – høste",
+          "url": "https://naob.no/ordbok/h%C3%B8ste"
+        }
+      ]
+    },
+    {
+      "id": "time-205",
+      "period": "ancient",
+      "year": 1,
+      "date": "Bibelsk tradisjon",
+      "entry_id": "kl-00672",
+      "kind": "tradisjon",
+      "display": "Å vaske sine hender",
+      "note": "Matt 27,24 knyttes til håndvaskbildet. Ikke datering av norsk ordlyd. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – hånd",
+          "url": "https://naob.no/ordbok/h%C3%A5nd"
+        }
+      ]
+    },
+    {
+      "id": "time-206",
+      "period": "ancient",
+      "year": 1,
+      "date": "Bibelsk tradisjon",
+      "entry_id": "kl-00958",
+      "kind": "tradisjon",
+      "display": "I ellevte time",
+      "note": "Matt 20,6 er oppgitt som historisk billedbakgrunn; den norske idiomformen er ikke datert her. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "NAOB – ellevte",
+          "url": "https://naob.no/ordbok/ellevte"
+        }
+      ]
+    },
+    {
       "id": "time-002",
       "period": "medieval",
       "year": 1100,
@@ -130,6 +226,281 @@
         {
           "title": "Det Norske Akademis ordbok – bygge",
           "url": "https://naob.no/ordbok/bygge_2"
+        }
+      ]
+    },
+    {
+      "id": "time-226",
+      "period": "medieval",
+      "year": 1175,
+      "date": "1175 (omtrent)",
+      "entry_id": "kl-00062",
+      "kind": "utenlandsk historisk parallell",
+      "display": "Alle veier fører til Rom",
+      "note": "Alain de Lilles latinske ordtak handler om veier til Roma. Universitetets gjennomgang dokumenterer tradisjonen, ikke norsk førstebruk.",
+      "sources": [
+        {
+          "title": "University of Notre Dame – All Roads Lead to Rome",
+          "url": "https://italianstudies.nd.edu/news-events/news/all-roads-lead-to-rome-new-acquisitions-relating-to-the-eternal-city/",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Universitetets artikkel gjengir Alain de Lilles latinske formulering fra Liber Parabolarum (1175) og Chaucers engelske formulering fra Astrolabe (1391). Sekundærkilde; originalutgavene er ikke kontrollert."
+        }
+      ]
+    },
+    {
+      "id": "time-258",
+      "period": "medieval",
+      "year": 1250,
+      "date": "1200-tallet",
+      "entry_id": "kl-00156",
+      "kind": "utenlandsk historisk parallell",
+      "display": "En fugl i hånden er bedre enn ti på taket",
+      "note": "OED sammenligner det engelske ordtaket med en middelalderlatinsk variant om én fugl i hånden og to i skogen. Sorteringsåret representerer århundret, ikke et eksakt belegg.",
+      "sources": [
+        {
+          "title": "Oxford English Dictionary – bird, n.",
+          "url": "https://doi.org/10.1093/OED/1540744703",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Ordbokens søkeresultat viser eksplisitt en latinsk parallell fra 1200-tallet; fullstendig originaltekst er ikke kontrollert."
+        }
+      ]
+    },
+    {
+      "id": "time-228",
+      "period": "medieval",
+      "year": 1390,
+      "date": "Slutten av 1300-tallet",
+      "entry_id": "kl-00152",
+      "kind": "utenlandsk original",
+      "display": "Smi mens jernet er varmt",
+      "note": "The Tale of Melibee, linje 1036: håndverksbildet brukes i en diskusjon om rask gjengjeldelse. Sorteringsåret er omtrentlig; dette er middelengelsk, ikke norsk ordlyd.",
+      "sources": [
+        {
+          "title": "Harvard – The Tale of Melibee, linje 1036",
+          "url": "https://chaucer.fas.harvard.edu/pages/tale-melibee-0",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Kontrollert i Harvard-utgavens middelengelske tekst og oversettelse: handling mens jernet er varmt sammenlignes med gjengjeldelse av fersk urett."
+        },
+        {
+          "title": "Oxford University Press – The Canterbury Tales, dateringsdiskusjon",
+          "url": "https://academic.oup.com/book/46796/chapter-abstract/413422090",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Verket ble hovedsakelig skrevet fra slutten av 1380-årene til rundt 1400; enkeltfortellingenes nøyaktige datering er usikker."
+        }
+      ]
+    },
+    {
+      "id": "time-229",
+      "period": "medieval",
+      "year": 1390,
+      "date": "Slutten av 1300-tallet",
+      "entry_id": "kl-00073",
+      "kind": "utenlandsk original",
+      "display": "Det er ikke gull alt som glimrer",
+      "note": "The Canon's Yeoman's Tale, linje 962–965, bruker gullbildet sammen med et eplebilde om villedende ytre. Omtrentlig sorteringsår, ikke norsk førstebelegg.",
+      "sources": [
+        {
+          "title": "Harvard – The Canon's Yeoman's Prologue and Tale, linje 962–965",
+          "url": "https://chaucer.fas.harvard.edu/pages/canons-yeomans-prologue-and-tale",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Kontrollert i middelengelsk tekst med oversettelse, der tilsynelatende verdi settes opp mot faktisk verdi."
+        },
+        {
+          "title": "Oxford University Press – The Canterbury Tales, dateringsdiskusjon",
+          "url": "https://academic.oup.com/book/46796/chapter-abstract/413422090",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Verket ble hovedsakelig skrevet fra slutten av 1380-årene til rundt 1400; enkeltfortellingenes nøyaktige datering er usikker."
+        }
+      ]
+    },
+    {
+      "id": "time-257",
+      "period": "medieval",
+      "year": 1390,
+      "date": "Slutten av 1300-tallet",
+      "entry_id": "kl-00027",
+      "kind": "utenlandsk original",
+      "display": "Bedre sent enn aldri",
+      "note": "Chaucers The Canon’s Yeoman’s Tale, linje 1410, bruker en middelengelsk variant som råd om å slutte med tapsbringende alkymi. Sorteringsåret er omtrentlig.",
+      "sources": [
+        {
+          "title": "Harvard – The Canon's Yeoman's Prologue and Tale",
+          "url": "https://chaucer.fas.harvard.edu/pages/canons-yeomans-prologue-and-tale",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Linje 1410 gir en middelengelsk parallell til bedre sent enn aldri."
+        },
+        {
+          "title": "Oxford University Press – The Canterbury Tales, dateringsdiskusjon",
+          "url": "https://academic.oup.com/book/46796/chapter-abstract/413422090",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Samlingen dateres hovedsakelig fra slutten av 1380-årene til rundt 1400; enkeltfortellingens år er usikkert."
+        }
+      ]
+    },
+    {
+      "id": "time-227",
+      "period": "medieval",
+      "year": 1391,
+      "date": "1391",
+      "entry_id": "kl-00062",
+      "kind": "utenlandsk historisk parallell",
+      "display": "Alle veier fører til Rom",
+      "note": "Chaucers Astrolabe bruker bildet om forskjellige veier til Roma. Kilden er en faglig formidlingsartikkel som gjengir originalordlyden, ikke en kontrollert originalutgave.",
+      "sources": [
+        {
+          "title": "University of Notre Dame – All Roads Lead to Rome",
+          "url": "https://italianstudies.nd.edu/news-events/news/all-roads-lead-to-rome-new-acquisitions-relating-to-the-eternal-city/",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Universitetets artikkel gjengir Alain de Lilles latinske formulering fra Liber Parabolarum (1175) og Chaucers engelske formulering fra Astrolabe (1391). Sekundærkilde; originalutgavene er ikke kontrollert."
+        }
+      ]
+    },
+    {
+      "id": "time-251",
+      "period": "early",
+      "year": 1506,
+      "date": "1506 (trykt samling)",
+      "entry_id": "kl-00152",
+      "kind": "utenlandsk historisk parallell",
+      "display": "Smi mens jernet er varmt",
+      "note": "Dansk variant om å slå jernet mens det er hett. Eldre lag i samlingen er kjent, men alderen på dette enkelte ordtaket er ikke fastslått. Ikke norsk førstebelegg.",
+      "sources": [
+        {
+          "title": "Sproget.dk – Ordsprogssamlinger i Danmark",
+          "url": "https://sproget.dk/sprogviden/sprogtemaer/ordsprog/historien-bag-ordsprogene/ordsprogssamlinger-i-danmark/",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Dansk variant om å slå jernet mens det er hett. Formidlingskilden gjengir eksemplet fra Peder Laales samling, først trykt i 1506. Originaltrykket er ikke kontrollert."
+        }
+      ]
+    },
+    {
+      "id": "time-252",
+      "period": "early",
+      "year": 1506,
+      "date": "1506 (trykt samling)",
+      "entry_id": "kl-00041",
+      "kind": "utenlandsk historisk parallell",
+      "display": "Når én dør lukkes, åpnes en annen",
+      "note": "Dansk parallell om at en annen dør åpnes når én lukkes. Eldre lag i samlingen er kjent, men alderen på dette enkelte ordtaket er ikke fastslått. Ikke norsk førstebelegg.",
+      "sources": [
+        {
+          "title": "Sproget.dk – Ordsprogssamlinger i Danmark",
+          "url": "https://sproget.dk/sprogviden/sprogtemaer/ordsprog/historien-bag-ordsprogene/ordsprogssamlinger-i-danmark/",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Dansk parallell om at en annen dør åpnes når én lukkes. Formidlingskilden gjengir eksemplet fra Peder Laales samling, først trykt i 1506. Originaltrykket er ikke kontrollert."
+        }
+      ]
+    },
+    {
+      "id": "time-253",
+      "period": "early",
+      "year": 1506,
+      "date": "1506 (trykt samling)",
+      "entry_id": "kl-00037",
+      "kind": "utenlandsk historisk parallell",
+      "display": "Den som intet våger, intet vinner",
+      "note": "Dansk variant om at den som ikke våger, heller ikke vinner. Eldre lag i samlingen er kjent, men alderen på dette enkelte ordtaket er ikke fastslått. Ikke norsk førstebelegg.",
+      "sources": [
+        {
+          "title": "Sproget.dk – Ordsprogssamlinger i Danmark",
+          "url": "https://sproget.dk/sprogviden/sprogtemaer/ordsprog/historien-bag-ordsprogene/ordsprogssamlinger-i-danmark/",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Dansk variant om at den som ikke våger, heller ikke vinner. Formidlingskilden gjengir eksemplet fra Peder Laales samling, først trykt i 1506. Originaltrykket er ikke kontrollert."
+        }
+      ]
+    },
+    {
+      "id": "time-254",
+      "period": "early",
+      "year": 1506,
+      "date": "1506 (trykt samling)",
+      "entry_id": "kl-00030",
+      "kind": "utenlandsk historisk parallell",
+      "display": "Mange bekker små gjør en stor å",
+      "note": "Dansk ordtak om små bekker som danner en stor å. Eldre lag i samlingen er kjent, men alderen på dette enkelte ordtaket er ikke fastslått. Ikke norsk førstebelegg.",
+      "sources": [
+        {
+          "title": "Sproget.dk – Ordsprogssamlinger i Danmark",
+          "url": "https://sproget.dk/sprogviden/sprogtemaer/ordsprog/historien-bag-ordsprogene/ordsprogssamlinger-i-danmark/",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Dansk ordtak om små bekker som danner en stor å. Formidlingskilden gjengir eksemplet fra Peder Laales samling, først trykt i 1506. Originaltrykket er ikke kontrollert."
+        }
+      ]
+    },
+    {
+      "id": "time-255",
+      "period": "early",
+      "year": 1506,
+      "date": "1506 (trykt samling)",
+      "entry_id": "kl-00156",
+      "kind": "utenlandsk historisk parallell",
+      "display": "En fugl i hånden er bedre enn ti på taket",
+      "note": "Dansk variant med én fugl i hånden og fire i skogen, ikke ti på taket. Eldre lag i samlingen er kjent, men alderen på dette enkelte ordtaket er ikke fastslått. Ikke norsk førstebelegg.",
+      "sources": [
+        {
+          "title": "Sproget.dk – Ordsprogssamlinger i Danmark",
+          "url": "https://sproget.dk/sprogviden/sprogtemaer/ordsprog/historien-bag-ordsprogene/ordsprogssamlinger-i-danmark/",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Dansk variant med én fugl i hånden og fire i skogen, ikke ti på taket. Formidlingskilden gjengir eksemplet fra Peder Laales samling, først trykt i 1506. Originaltrykket er ikke kontrollert."
+        }
+      ]
+    },
+    {
+      "id": "time-256",
+      "period": "early",
+      "year": 1506,
+      "date": "1506 (trykt samling)",
+      "entry_id": "kl-00198",
+      "kind": "utenlandsk historisk parallell",
+      "display": "Man må krype før man kan gå",
+      "note": "Dansk variant om at barnet må krype før det lærer å gå. Eldre lag i samlingen er kjent, men alderen på dette enkelte ordtaket er ikke fastslått. Ikke norsk førstebelegg.",
+      "sources": [
+        {
+          "title": "Sproget.dk – Ordsprogssamlinger i Danmark",
+          "url": "https://sproget.dk/sprogviden/sprogtemaer/ordsprog/historien-bag-ordsprogene/ordsprogssamlinger-i-danmark/",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Dansk variant om at barnet må krype før det lærer å gå. Formidlingskilden gjengir eksemplet fra Peder Laales samling, først trykt i 1506. Originaltrykket er ikke kontrollert."
+        }
+      ]
+    },
+    {
+      "id": "time-230",
+      "period": "early",
+      "year": 1600,
+      "date": "1600 (første trykte utgave)",
+      "entry_id": "kl-00073",
+      "kind": "utenlandsk original",
+      "display": "Det er ikke gull alt som glimrer",
+      "note": "Shakespeares The Merchant of Venice, akt 2, scene 7, linje 1044–1045. Folger-utgaven bygger på 1600-utgaven. Formuleringen fremstilles som allerede kjent; ikke påstand om at Shakespeare oppfant ordtaket.",
+      "sources": [
+        {
+          "title": "Folger Shakespeare Library – The Merchant of Venice, akt 2, scene 7",
+          "url": "https://www.folger.edu/explore/shakespeares-works/the-merchant-of-venice/read/2/7/",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Kontrollert linje 1044–1045, ordtaket om gull og glans."
+        },
+        {
+          "title": "Folger – An Introduction to This Text",
+          "url": "https://www.folger.edu/explore/shakespeares-works/the-merchant-of-venice/an-introduction-to-this-text/",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Første trykk er datert 1600; den digitale utgaven bygger på dette trykket."
         }
       ]
     },
@@ -182,6 +553,38 @@
       ]
     },
     {
+      "id": "time-207",
+      "period": "early",
+      "year": 1748,
+      "date": "1748",
+      "entry_id": "kl-00015",
+      "kind": "utenlandsk original",
+      "display": "Tid er penger",
+      "note": "Benjamin Franklins Advice to a Young Tradesman knytter tid til mulig arbeidsinntekt; den engelske originalen dokumenterer ikke norsk førstebruk. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Benjamin Franklin – Advice to a Young Tradesman (1748), i Memoirs, bind II",
+          "url": "https://www.gutenberg.org/files/40236/40236-h/40236-h.htm"
+        }
+      ]
+    },
+    {
+      "id": "time-208",
+      "period": "early",
+      "year": 1748,
+      "date": "1748",
+      "entry_id": "kl-00559",
+      "kind": "utenlandsk original",
+      "display": "Penger avler penger",
+      "note": "Samme tekst bruker reproduksjonsmetafor om penger og avkastning; ikke et uavhengig norsk bruksbelegg. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Benjamin Franklin – Advice to a Young Tradesman (1748), i Memoirs, bind II",
+          "url": "https://www.gutenberg.org/files/40236/40236-h/40236-h.htm"
+        }
+      ]
+    },
+    {
       "id": "time-004",
       "period": "early",
       "year": 1777,
@@ -198,6 +601,22 @@
         {
           "title": "Store norske leksikon – rette baker for smed",
           "url": "https://snl.no/rette_baker_for_smed"
+        }
+      ]
+    },
+    {
+      "id": "time-209",
+      "period": "literature",
+      "year": 1831,
+      "date": "1831–1847",
+      "entry_id": "kl-00712",
+      "kind": "datert bruksbelegg",
+      "display": "Å lese mellom linjene",
+      "note": "Halfdan Kjerulfs etterlatte papirer, s. 131. Årsintervallet gjelder samlingen, ikke sikkert år for uttrykket. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – linje",
+          "url": "https://naob.no/ordbok/linje_1"
         }
       ]
     },
@@ -234,6 +653,22 @@
       ]
     },
     {
+      "id": "time-231",
+      "period": "literature",
+      "year": 1865,
+      "date": "1865",
+      "entry_id": "kl-00571",
+      "kind": "datert bruksbelegg",
+      "display": "En gullgruve",
+      "note": "H. Schulze er et datert belegg for ordet gullgruve; den konkrete eller overførte betydningen i dette enkelte belegget er ikke spesifisert i AHA-notatet. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – gullgruve",
+          "url": "https://naob.no/ordbok/gullgruve"
+        }
+      ]
+    },
+    {
       "id": "time-019",
       "period": "literature",
       "year": 1866,
@@ -246,6 +681,22 @@
         {
           "title": "Det Norske Akademis ordbok – føre",
           "url": "https://naob.no/ordbok/f%C3%B8re_2"
+        }
+      ]
+    },
+    {
+      "id": "time-210",
+      "period": "literature",
+      "year": 1869,
+      "date": "1869",
+      "entry_id": "kl-00912",
+      "kind": "utenlandsk original",
+      "display": "Den sterkeste overlever",
+      "note": "Darwins femte utgave av On the Origin of Species dokumenterer den engelske formuleringen i biologisk sammenheng. Ikke et norsk bruksbelegg eller grunnlag for en generell samfunnsregel. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Charles Darwin – On the Origin of Species, 5. utgave (1869)",
+          "url": "https://darwin-online.org.uk/content/contentblock?basepage=1&hitpage=520&itemID=F387&viewtype=text"
         }
       ]
     },
@@ -310,6 +761,38 @@
         {
           "title": "Det Norske Akademis ordbok – bord",
           "url": "https://naob.no/ordbok/adlydt"
+        }
+      ]
+    },
+    {
+      "id": "time-211",
+      "period": "literature",
+      "year": 1873,
+      "date": "1873",
+      "entry_id": "kl-00969",
+      "kind": "variant",
+      "display": "En saga blott",
+      "note": "Ibsens Kærlighedens komedie, s. 95, har en eldre skrivemåte. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "NAOB – blott",
+          "url": "https://naob.no/ordbok/blott"
+        }
+      ]
+    },
+    {
+      "id": "time-212",
+      "period": "literature",
+      "year": 1873,
+      "date": "1873",
+      "entry_id": "kl-00970",
+      "kind": "variant",
+      "display": "Det var en gang",
+      "note": "Ibsens Hærmændene på Helgeland, s. 97, dokumenterer en eldre form. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "NAOB – være",
+          "url": "https://naob.no/ordbok/v%C3%A6rt"
         }
       ]
     },
@@ -426,6 +909,102 @@
       ]
     },
     {
+      "id": "time-213",
+      "period": "literature",
+      "year": 1874,
+      "date": "1874-utgaven",
+      "entry_id": "kl-00672",
+      "kind": "variant",
+      "display": "Å vaske sine hender",
+      "note": "NAOB dokumenterer en eldre form i Ibsens Fru Inger til Østråt. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – hånd",
+          "url": "https://naob.no/ordbok/h%C3%A5nd"
+        }
+      ]
+    },
+    {
+      "id": "time-214",
+      "period": "literature",
+      "year": 1874,
+      "date": "1874-utgaven",
+      "entry_id": "kl-00731",
+      "kind": "datert bruksbelegg",
+      "display": "Å få seg en lærepenge",
+      "note": "Ibsens De unges forbund dokumenterer lærepenge-uttrykket. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – lærepenge",
+          "url": "https://naob.no/ordbok/l%C3%A6repenge"
+        }
+      ]
+    },
+    {
+      "id": "time-215",
+      "period": "literature",
+      "year": 1874,
+      "date": "1874-utgaven",
+      "entry_id": "kl-00478",
+      "kind": "beslektet form",
+      "display": "Enhver er seg selv nærmest",
+      "note": "Ibsens Peer Gynt, s. 253, har en beslektet formulering om egeninteresse. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – nærmest",
+          "url": "https://naob.no/ordbok/n%C3%A6rmest"
+        }
+      ]
+    },
+    {
+      "id": "time-232",
+      "period": "literature",
+      "year": 1874,
+      "date": "1874-utgaven",
+      "entry_id": "kl-00643",
+      "kind": "beslektet form",
+      "display": "Å ha god samvittighet",
+      "note": "Ibsens Fru Inger til Østråt, s. 94, har en beslektet formulering om god samvittighet. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – samvittighet",
+          "url": "https://naob.no/ordbok/samvittighet"
+        }
+      ]
+    },
+    {
+      "id": "time-233",
+      "period": "literature",
+      "year": 1874,
+      "date": "1874-utgaven",
+      "entry_id": "kl-00715",
+      "kind": "beslektet form",
+      "display": "Å ha det på tunga",
+      "note": "Ibsen-utgaven dokumenterer en beslektet formulering om ord som nesten blir ytret. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – tunge",
+          "url": "https://naob.no/ordbok/tungen"
+        }
+      ]
+    },
+    {
+      "id": "time-234",
+      "period": "literature",
+      "year": 1874,
+      "date": "1874-utgaven",
+      "entry_id": "kl-00746",
+      "kind": "beslektet form",
+      "display": "Å vite hvor skoen trykker",
+      "note": "Peer Gynt-utgaven er oppgitt som historisk belegg for uttrykket eller beslektet ordtak. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – sko",
+          "url": "https://naob.no/ordbok/skoen"
+        }
+      ]
+    },
+    {
       "id": "time-020",
       "period": "literature",
       "year": 1877,
@@ -522,6 +1101,22 @@
       ]
     },
     {
+      "id": "time-216",
+      "period": "literature",
+      "year": 1880,
+      "date": "1880",
+      "entry_id": "kl-00904",
+      "kind": "datert bruksbelegg",
+      "display": "Naturens orden",
+      "note": "Jonas Lies Rutland, s. 241, bruker uttrykket i forbindelse med dødelighet. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – orden",
+          "url": "https://naob.no/ordbok/orden"
+        }
+      ]
+    },
+    {
       "id": "time-047",
       "period": "literature",
       "year": 1882,
@@ -586,6 +1181,38 @@
       ]
     },
     {
+      "id": "time-217",
+      "period": "literature",
+      "year": 1884,
+      "date": "1884",
+      "entry_id": "kl-00670",
+      "kind": "beslektet motiv",
+      "display": "Å leve på en løgn",
+      "note": "Ibsens Vildanden, s. 42, viser et beslektet motiv; ikke identisk ordlyd. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – løgn",
+          "url": "https://naob.no/ordbok/l%C3%B8gn"
+        }
+      ]
+    },
+    {
+      "id": "time-235",
+      "period": "literature",
+      "year": 1884,
+      "date": "1884",
+      "entry_id": "kl-00796",
+      "kind": "datert bruksbelegg",
+      "display": "Å stå på god fot med",
+      "note": "Ibsens Vildanden er et datert litterært belegg. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – fot",
+          "url": "https://naob.no/ordbok/fot"
+        }
+      ]
+    },
+    {
       "id": "time-088",
       "period": "literature",
       "year": 1885,
@@ -630,6 +1257,22 @@
         {
           "title": "Det Norske Akademis ordbok – ord",
           "url": "https://naob.no/ordbok/ord_1"
+        }
+      ]
+    },
+    {
+      "id": "time-218",
+      "period": "literature",
+      "year": 1885,
+      "date": "1885-utgaven",
+      "entry_id": "kl-00440",
+      "kind": "beslektet form",
+      "display": "Lediggang er roten til alt ondt",
+      "note": "Ibsens Brand dokumenterer et beslektet ordtak, ikke sikkert opphav. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "NAOB – lediggang",
+          "url": "https://naob.no/ordbok/lediggang"
         }
       ]
     },
@@ -714,6 +1357,22 @@
       ]
     },
     {
+      "id": "time-219",
+      "period": "literature",
+      "year": 1891,
+      "date": "1891",
+      "entry_id": "kl-00962",
+      "kind": "beslektet form",
+      "display": "Å slå i hjel tiden",
+      "note": "Arne Garborgs Trætte Mænd, s. 90, dokumenterer en beslektet tidsmetafor. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "NAOB – i hjel, uttrykket slå i hjel, betydning 3",
+          "url": "https://naob.no/ordbok/i_hjel"
+        }
+      ]
+    },
+    {
       "id": "time-049",
       "period": "literature",
       "year": 1892,
@@ -778,6 +1437,22 @@
       ]
     },
     {
+      "id": "time-236",
+      "period": "early-modern",
+      "year": 1902,
+      "date": "1902",
+      "entry_id": "kl-00708",
+      "kind": "beslektet form",
+      "display": "Livet er en skole",
+      "note": "Hans E. Kincks Doktor Gabriel Jahr, s. 18, dokumenterer frasen livets skole, ikke hele hovedsetningen. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – liv",
+          "url": "https://naob.no/ordbok/liv"
+        }
+      ]
+    },
+    {
       "id": "time-051",
       "period": "early-modern",
       "year": 1903,
@@ -826,6 +1501,22 @@
       ]
     },
     {
+      "id": "time-220",
+      "period": "early-modern",
+      "year": 1905,
+      "date": "1905",
+      "entry_id": "kl-00984",
+      "kind": "utenlandsk original",
+      "display": "De som glemmer historien, er dømt til å gjenta den",
+      "note": "Santayanas The Life of Reason, kapittel XII, dokumenterer engelsk original. Norsk hovedform er fri gjengivelse. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "George Santayana – The Life of Reason, Reason in Common Sense (1905), kapittel XII",
+          "url": "https://www.gutenberg.org/cache/epub/15000/pg15000-images.html"
+        }
+      ]
+    },
+    {
       "id": "time-026",
       "period": "early-modern",
       "year": 1908,
@@ -838,6 +1529,22 @@
         {
           "title": "Det Norske Akademis ordbok – tråd",
           "url": "https://naob.no/ordbok/tr%C3%A5d"
+        }
+      ]
+    },
+    {
+      "id": "time-237",
+      "period": "early-modern",
+      "year": 1908,
+      "date": "1908",
+      "entry_id": "kl-00951",
+      "kind": "beslektet form",
+      "display": "Tiden flyr",
+      "note": "Hamsuns Rosa, s. 176, inneholder en beslektet form. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "NAOB – fly (verb), betydning 3.5",
+          "url": "https://naob.no/ordbok/flyge"
         }
       ]
     },
@@ -986,6 +1693,22 @@
       ]
     },
     {
+      "id": "time-238",
+      "period": "early-modern",
+      "year": 1918,
+      "date": "1918",
+      "entry_id": "kl-00978",
+      "kind": "variant",
+      "display": "Å være av den gamle skolen",
+      "note": "Rudolf Muus dokumenterer den eldre skole-formen. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – skole",
+          "url": "https://naob.no/ordbok/skole_3"
+        }
+      ]
+    },
+    {
       "id": "time-054",
       "period": "early-modern",
       "year": 1919,
@@ -1002,6 +1725,22 @@
       ]
     },
     {
+      "id": "time-239",
+      "period": "early-modern",
+      "year": 1919,
+      "date": "1919",
+      "entry_id": "kl-00989",
+      "kind": "datert bruksbelegg",
+      "display": "Et tidsskille",
+      "note": "S.C. Hammers Wilhelm II, s. 82, dokumenterer historisk bruk av ordet. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "NAOB – tidsskille",
+          "url": "https://naob.no/ordbok/tidsskille"
+        }
+      ]
+    },
+    {
       "id": "time-134",
       "period": "early-modern",
       "year": 1920,
@@ -1014,6 +1753,22 @@
         {
           "title": "Det Norske Akademis ordbok – kant",
           "url": "https://naob.no/ordbok/kanter"
+        }
+      ]
+    },
+    {
+      "id": "time-240",
+      "period": "early-modern",
+      "year": 1920,
+      "date": "1920",
+      "entry_id": "kl-00740",
+      "kind": "beslektet form",
+      "display": "Å ha et godt hode",
+      "note": "Falkbergets Bør Børson jr., s. 2, bruker substantivfrasen grepa godt hode. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – grepa",
+          "url": "https://naob.no/ordbok/grepa"
         }
       ]
     },
@@ -1114,6 +1869,22 @@
       ]
     },
     {
+      "id": "time-221",
+      "period": "early-modern",
+      "year": 1926,
+      "date": "1926",
+      "entry_id": "kl-01003",
+      "kind": "datert bruksbelegg",
+      "display": "Å slippe katten ut av sekken",
+      "note": "Språkrådet oppgir norsk bokmålsbelegg fra 1926 og antatt engelsk bakgrunn; opphavsforklaringen er usikker. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Språkrådet – Slippe katten ut av sekken",
+          "url": "https://sprakradet.no/spraksporsmal-og-svar/slippe-katten-ut-av-sekken/"
+        }
+      ]
+    },
+    {
       "id": "time-029",
       "period": "early-modern",
       "year": 1928,
@@ -1126,6 +1897,22 @@
         {
           "title": "Det Norske Akademis ordbok – hjul",
           "url": "https://naob.no/ordbok/hjul"
+        }
+      ]
+    },
+    {
+      "id": "time-241",
+      "period": "early-modern",
+      "year": 1928,
+      "date": "1928",
+      "entry_id": "kl-00913",
+      "kind": "ordrett",
+      "display": "Naturens lov",
+      "note": "Erling Winsnes' Strandhugg, s. 102, dokumenterer uttrykket; faglig og overført bruk må skilles. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "NAOB – naturlov",
+          "url": "https://naob.no/ordbok/naturlov"
         }
       ]
     },
@@ -1210,6 +1997,22 @@
       ]
     },
     {
+      "id": "time-222",
+      "period": "early-modern",
+      "year": 1930,
+      "date": "1930",
+      "entry_id": "kl-00060",
+      "kind": "beslektet form",
+      "display": "Man skal høste som man sår",
+      "note": "Bibeloversettelsen fra 1930, Galaterne 6,7, viser en beslektet norsk så- og høsteformulering. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Bibelselskapet – Galaterne 6,7 (1930)",
+          "url": "https://bibel.no/nettbibelen/les/nb-1930/GAL/GAL.6"
+        }
+      ]
+    },
+    {
       "id": "time-111",
       "period": "early-modern",
       "year": 1931,
@@ -1226,6 +2029,22 @@
       ]
     },
     {
+      "id": "time-242",
+      "period": "early-modern",
+      "year": 1931,
+      "date": "1931",
+      "entry_id": "kl-00427",
+      "kind": "beslektet form",
+      "display": "Man kan ikke skru klokken tilbake",
+      "note": "Nationen dokumenterer overført bruk om å reversere utvikling, ikke hele den nektende hovedsetningen. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – skru",
+          "url": "https://naob.no/ordbok/skru_2"
+        }
+      ]
+    },
+    {
       "id": "time-138",
       "period": "early-modern",
       "year": 1932,
@@ -1238,6 +2057,22 @@
         {
           "title": "Det Norske Akademis ordbok – syndebukk",
           "url": "https://naob.no/ordbok/syndebukk"
+        }
+      ]
+    },
+    {
+      "id": "time-243",
+      "period": "early-modern",
+      "year": 1932,
+      "date": "1932",
+      "entry_id": "kl-01007",
+      "kind": "beslektet form",
+      "display": "Klø seg i hodet",
+      "note": "Dagbladet har historisk beslektet ordlyd om fundering eller rådvillhet. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "NAOB – klø",
+          "url": "https://naob.no/ordbok/kl%C3%B8dd"
         }
       ]
     },
@@ -1418,6 +2253,22 @@
       ]
     },
     {
+      "id": "time-244",
+      "period": "early-modern",
+      "year": 1938,
+      "date": "1938",
+      "entry_id": "kl-00660",
+      "kind": "datert bruksbelegg",
+      "display": "Utakk er verdens lønn",
+      "note": "Herman Wildenveys Den nye rytmen er datert litterært belegg. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – utakk",
+          "url": "https://naob.no/ordbok/utakk"
+        }
+      ]
+    },
+    {
       "id": "time-157",
       "period": "early-modern",
       "year": 1940,
@@ -1478,6 +2329,38 @@
         {
           "title": "Det Norske Akademis ordbok – ende",
           "url": "https://naob.no/ordbok/ende_1"
+        }
+      ]
+    },
+    {
+      "id": "time-223",
+      "period": "early-modern",
+      "year": 1945,
+      "date": "1945",
+      "entry_id": "kl-00677",
+      "kind": "utenlandsk original",
+      "display": "Ansvaret stopper her",
+      "note": "Truman-biblioteket dokumenterer skiltets oversendelse 2. oktober. Engelsk parallell, ikke norsk attestasjon. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Harry S. Truman Presidential Library – The Buck Stops Here Desk sign",
+          "url": "https://www.trumanlibrary.gov/education/trivia/buck-stops-here-sign"
+        }
+      ]
+    },
+    {
+      "id": "time-245",
+      "period": "early-modern",
+      "year": 1945,
+      "date": "1945",
+      "entry_id": "kl-00604",
+      "kind": "datert bruksbelegg",
+      "display": "Å finne sin bedre halvdel",
+      "note": "Solvejg Eriksen dokumenterer norsk bruk; engelsk parallell er registrert. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – halvdel",
+          "url": "https://naob.no/ordbok/halvdel"
         }
       ]
     },
@@ -1546,6 +2429,38 @@
       ]
     },
     {
+      "id": "time-246",
+      "period": "postwar",
+      "year": 1948,
+      "date": "1948",
+      "entry_id": "kl-00620",
+      "kind": "datert bruksbelegg",
+      "display": "Å åpne sitt hjerte",
+      "note": "Amalie Christie dokumenterer overført bruk om mottakelsen av Beethoven. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – hjerte",
+          "url": "https://naob.no/ordbok/hjerte_1"
+        }
+      ]
+    },
+    {
+      "id": "time-247",
+      "period": "postwar",
+      "year": 1948,
+      "date": "1948",
+      "entry_id": "kl-00710",
+      "kind": "ordrett",
+      "display": "Livets harde skole",
+      "note": "Amalie Christies Mennesket og musikken, s. 171, bruker uttrykket om Brahms og trange oppvekstkår. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – liv",
+          "url": "https://naob.no/ordbok/liv"
+        }
+      ]
+    },
+    {
       "id": "time-032",
       "period": "postwar",
       "year": 1949,
@@ -1610,6 +2525,38 @@
       ]
     },
     {
+      "id": "time-259",
+      "period": "postwar",
+      "year": 1950,
+      "date": "1950",
+      "entry_id": "kl-00622",
+      "kind": "datert bruksbelegg",
+      "display": "Å ta noen eller noe til sitt hjerte",
+      "note": "Turistforeningens årbok dokumenterer uttrykket om å ta noe kjært imot. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – hjerte",
+          "url": "https://naob.no/ordbok/hjerte_1"
+        }
+      ]
+    },
+    {
+      "id": "time-260",
+      "period": "postwar",
+      "year": 1951,
+      "date": "1951",
+      "entry_id": "kl-00747",
+      "kind": "beslektet form",
+      "display": "Å ikke se lenger enn sin egen nesetipp",
+      "note": "Sigurd Hoels Jeg er blitt glad i en annen, s. 314, dokumenterer en beslektet variant. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – nese",
+          "url": "https://naob.no/ordbok/nese_1"
+        }
+      ]
+    },
+    {
       "id": "time-094",
       "period": "postwar",
       "year": 1952,
@@ -1622,6 +2569,22 @@
         {
           "title": "Det Norske Akademis ordbok – elfenbenstårn",
           "url": "https://naob.no/ordbok/elfenbenst%C3%A5rn"
+        }
+      ]
+    },
+    {
+      "id": "time-261",
+      "period": "postwar",
+      "year": 1954,
+      "date": "1954",
+      "entry_id": "kl-00980",
+      "kind": "variant",
+      "display": "Å være forut for sin tid",
+      "note": "Bergens Tidende 21. september bruker uttrykket om en bolig med klimaanlegg. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "NAOB – airconditioning",
+          "url": "https://naob.no/ordbok/airconditioning"
         }
       ]
     },
@@ -1654,6 +2617,38 @@
         {
           "title": "Det Norske Akademis ordbok – jorde",
           "url": "https://naob.no/ordbok/jorde_2"
+        }
+      ]
+    },
+    {
+      "id": "time-262",
+      "period": "postwar",
+      "year": 1957,
+      "date": "1957",
+      "entry_id": "kl-00654",
+      "kind": "datert bruksbelegg",
+      "display": "Adel forplikter",
+      "note": "Kristian Kristiansen dokumenterer norsk bruk; fransk forbilde er registrert. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – adel",
+          "url": "https://naob.no/ordbok/adel"
+        }
+      ]
+    },
+    {
+      "id": "time-263",
+      "period": "postwar",
+      "year": 1958,
+      "date": "1958",
+      "entry_id": "kl-00400",
+      "kind": "beslektet form",
+      "display": "Mot alle odds",
+      "note": "Aftenposten dokumenterer beslektet politisk bruk. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – odds",
+          "url": "https://naob.no/ordbok/odds"
         }
       ]
     },
@@ -1706,6 +2701,22 @@
       ]
     },
     {
+      "id": "time-264",
+      "period": "postwar",
+      "year": 1964,
+      "date": "1964",
+      "entry_id": "kl-00513",
+      "kind": "datert bruksbelegg",
+      "display": "Å slå to fluer i én smekk",
+      "note": "NAOB registrerer et eksempel fra 1964 med flue-metaforen. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – flue",
+          "url": "https://naob.no/ordbok/flue"
+        }
+      ]
+    },
+    {
       "id": "time-076",
       "period": "postwar",
       "year": 1965,
@@ -1750,6 +2761,70 @@
         {
           "title": "Det Norske Akademis ordbok – fot",
           "url": "https://naob.no/ordbok/fot"
+        }
+      ]
+    },
+    {
+      "id": "time-224",
+      "period": "postwar",
+      "year": 1968,
+      "date": "1968",
+      "entry_id": "kl-00958",
+      "kind": "datert bruksbelegg",
+      "display": "I ellevte time",
+      "note": "Farmand har et datert bruksbelegg for idiomet. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "NAOB – ellevte",
+          "url": "https://naob.no/ordbok/ellevte"
+        }
+      ]
+    },
+    {
+      "id": "time-248",
+      "period": "postwar",
+      "year": 1968,
+      "date": "1968",
+      "entry_id": "kl-00672",
+      "kind": "datert bruksbelegg",
+      "display": "Å vaske sine hender",
+      "note": "Jens Bjørneboe er et datert litterært bruksbelegg i NAOB. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – hånd",
+          "url": "https://naob.no/ordbok/h%C3%A5nd"
+        }
+      ]
+    },
+    {
+      "id": "time-265",
+      "period": "postwar",
+      "year": 1968,
+      "date": "1968",
+      "entry_id": "kl-00399",
+      "kind": "datert bruksbelegg",
+      "display": "En solskinnshistorie",
+      "note": "Dagbladet dokumenterer bruk av solskinnshistorie om lykkelig utfall. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – solskinnshistorie",
+          "url": "https://naob.no/ordbok/solskinnshistorie"
+        }
+      ]
+    },
+    {
+      "id": "time-266",
+      "period": "postwar",
+      "year": 1968,
+      "date": "1968",
+      "entry_id": "kl-00602",
+      "kind": "datert bruksbelegg",
+      "display": "Kjærlighet ved første blikk",
+      "note": "Haakon B. Nielson er datert litterært belegg. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – kjærlighet",
+          "url": "https://naob.no/ordbok/kj%C3%A6rlighet"
         }
       ]
     },
@@ -1802,6 +2877,38 @@
       ]
     },
     {
+      "id": "time-267",
+      "period": "postwar",
+      "year": 1969,
+      "date": "1969",
+      "entry_id": "kl-00506",
+      "kind": "datert bruksbelegg",
+      "display": "Å tråkke i salaten",
+      "note": "NAOB dokumenterer uttrykket om utilsiktet taktløshet. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – salat",
+          "url": "https://naob.no/ordbok/salat"
+        }
+      ]
+    },
+    {
+      "id": "time-268",
+      "period": "postwar",
+      "year": 1969,
+      "date": "1969",
+      "entry_id": "kl-00649",
+      "kind": "datert bruksbelegg",
+      "display": "Å ha sommerfugler i magen",
+      "note": "Christianssands Tidende dokumenterer sommerfuglbildet. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – sommerfugl",
+          "url": "https://naob.no/ordbok/sommerfugl"
+        }
+      ]
+    },
+    {
       "id": "time-095",
       "period": "postwar",
       "year": 1970,
@@ -1814,6 +2921,22 @@
         {
           "title": "NAOB – demonisere",
           "url": "https://naob.no/ordbok/demonisere"
+        }
+      ]
+    },
+    {
+      "id": "time-269",
+      "period": "postwar",
+      "year": 1970,
+      "date": "1970",
+      "entry_id": "kl-00694",
+      "kind": "variant",
+      "display": "Å ta loven i egne hender",
+      "note": "VG 8. august, s. 7, bruker varianten med sine hender. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – lov",
+          "url": "https://naob.no/ordbok/Murphys"
         }
       ]
     },
@@ -2010,6 +3133,38 @@
       ]
     },
     {
+      "id": "time-249",
+      "period": "postwar",
+      "year": 1984,
+      "date": "1984",
+      "entry_id": "kl-00371",
+      "kind": "datert bruksbelegg",
+      "display": "Folk er i harnisk",
+      "note": "Aftenposten 13. juli dokumenterer politisk bruk av harniskmetaforen, ikke nødvendigvis full hovedform. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – harnisk",
+          "url": "https://naob.no/ordbok/harnisk"
+        }
+      ]
+    },
+    {
+      "id": "time-270",
+      "period": "postwar",
+      "year": 1984,
+      "date": "1984",
+      "entry_id": "kl-00702",
+      "kind": "beslektet form",
+      "display": "Å begynne med blanke ark",
+      "note": "VG 16. januar dokumenterer beslektet politisk bruk av blanke ark. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – blank",
+          "url": "https://naob.no/ordbok/blank_1"
+        }
+      ]
+    },
+    {
       "id": "time-038",
       "period": "postwar",
       "year": 1985,
@@ -2058,6 +3213,38 @@
       ]
     },
     {
+      "id": "time-271",
+      "period": "postwar",
+      "year": 1988,
+      "date": "1988",
+      "entry_id": "kl-00144",
+      "kind": "beslektet form",
+      "display": "Ingen regel uten unntak",
+      "note": "Finn Carling dokumenterer en beslektet norsk formulering. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – regel",
+          "url": "https://naob.no/ordbok/regel"
+        }
+      ]
+    },
+    {
+      "id": "time-272",
+      "period": "postwar",
+      "year": 1988,
+      "date": "1988",
+      "entry_id": "kl-00572",
+      "kind": "variant",
+      "display": "Gull og grønne skoger",
+      "note": "Terje Stigen dokumenterer politisk variant av løftekonstruksjonen. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – gull",
+          "url": "https://naob.no/ordbok/gull_2"
+        }
+      ]
+    },
+    {
       "id": "time-148",
       "period": "postwar",
       "year": 1989,
@@ -2070,6 +3257,38 @@
         {
           "title": "Det Norske Akademis ordbok – bresje",
           "url": "https://naob.no/ordbok/bresje"
+        }
+      ]
+    },
+    {
+      "id": "time-250",
+      "period": "postwar",
+      "year": 1989,
+      "date": "1989",
+      "entry_id": "kl-00715",
+      "kind": "variant",
+      "display": "Å ha det på tunga",
+      "note": "Bergljot Hobæk Haff dokumenterer bøyd form av uttrykket. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – tunge",
+          "url": "https://naob.no/ordbok/tungen"
+        }
+      ]
+    },
+    {
+      "id": "time-273",
+      "period": "postwar",
+      "year": 1990,
+      "date": "1990",
+      "entry_id": "kl-00034",
+      "kind": "datert bruksbelegg",
+      "display": "Øvelse gjør mester",
+      "note": "Jan Wiese dokumenterer norsk bruk av ordtaket. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – mester",
+          "url": "https://naob.no/ordbok/mester"
         }
       ]
     },
@@ -2090,6 +3309,22 @@
       ]
     },
     {
+      "id": "time-274",
+      "period": "postwar",
+      "year": 1991,
+      "date": "1991",
+      "entry_id": "kl-00518",
+      "kind": "datert bruksbelegg",
+      "display": "Å helle bensin på bålet",
+      "note": "NAOB dokumenterer verbvarianter om å forsterke en virkning. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – bål",
+          "url": "https://naob.no/ordbok/b%C3%A5let"
+        }
+      ]
+    },
+    {
       "id": "time-160",
       "period": "postwar",
       "year": 1992,
@@ -2102,6 +3337,22 @@
         {
           "title": "Virksomme ord – Gro Harlem Brundtland, nyttårstalen 1. januar 1992",
           "url": "https://www.virksommeord.no/talar/det-er-typisk-norsk-a-vaere-god"
+        }
+      ]
+    },
+    {
+      "id": "time-225",
+      "period": "postwar",
+      "year": 1993,
+      "date": "1993",
+      "entry_id": "kl-00183",
+      "kind": "variant",
+      "display": "Godt begynt er halvt fullendt",
+      "note": "Aftenposten 6. oktober dokumenterer vel-formen. Kildebelegg fra AHA; originalkilden er ikke kontrollert på nytt i denne runden.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – begynne",
+          "url": "https://naob.no/ordbok/begynne"
         }
       ]
     },
@@ -2182,6 +3433,22 @@
         {
           "title": "Det Norske Akademis ordbok – morgenstund",
           "url": "https://naob.no/ordbok/morgenstund"
+        }
+      ]
+    },
+    {
+      "id": "time-275",
+      "period": "postwar",
+      "year": 1996,
+      "date": "1996",
+      "entry_id": "kl-00401",
+      "kind": "beslektet form",
+      "display": "Nordmenn er født med ski på beina",
+      "note": "Dag Solstads Professor Andersens natt, s. 69, bruker beslektet formulering om ski. Ikke ordrett hovedsetning. Kildebelegg fra AHA; originalutgaven er ikke kontrollert på nytt.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – ski",
+          "url": "https://naob.no/ordbok/ski"
         }
       ]
     },
@@ -3259,7 +4526,15 @@
         "kl-00194",
         "kl-00132",
         "kl-00515",
-        "kl-00519"
+        "kl-00519",
+        "kl-00060",
+        "kl-00912",
+        "kl-00904",
+        "kl-00913",
+        "kl-00156",
+        "kl-00030",
+        "kl-00513",
+        "kl-00518"
       ]
     },
     {
@@ -3287,7 +4562,9 @@
         "kl-00538",
         "kl-00066",
         "kl-00067",
-        "kl-00630"
+        "kl-00630",
+        "kl-00062",
+        "kl-00030"
       ]
     },
     {
@@ -3328,7 +4605,16 @@
         "kl-00546",
         "kl-00548",
         "kl-00543",
-        "kl-00658"
+        "kl-00658",
+        "kl-00912",
+        "kl-00620",
+        "kl-00715",
+        "kl-00740",
+        "kl-00746",
+        "kl-00796",
+        "kl-00622",
+        "kl-00602",
+        "kl-00649"
       ]
     },
     {
@@ -3361,7 +4647,22 @@
         "kl-00674",
         "kl-00625",
         "kl-00667",
-        "kl-00683"
+        "kl-00683",
+        "kl-00183",
+        "kl-00275",
+        "kl-00060",
+        "kl-00672",
+        "kl-00958",
+        "kl-00440",
+        "kl-00073",
+        "kl-00643",
+        "kl-00660",
+        "kl-00027",
+        "kl-00037",
+        "kl-00041",
+        "kl-00198",
+        "kl-00034",
+        "kl-00144"
       ]
     },
     {
@@ -3405,7 +4706,11 @@
         "kl-00488",
         "kl-00656",
         "kl-00541",
-        "kl-00671"
+        "kl-00671",
+        "kl-00015",
+        "kl-00559",
+        "kl-00571",
+        "kl-00572"
       ]
     },
     {
@@ -3441,7 +4746,16 @@
         "kl-00763",
         "kl-00408",
         "kl-00801",
-        "kl-00078"
+        "kl-00078",
+        "kl-00677",
+        "kl-00672",
+        "kl-00371",
+        "kl-00427",
+        "kl-00694",
+        "kl-00702",
+        "kl-00400",
+        "kl-00572",
+        "kl-00401"
       ]
     },
     {
@@ -3672,6 +4986,104 @@
         {
           "point_id": "time-194",
           "role": "Staten – læringskultur"
+        }
+      ]
+    },
+    {
+      "id": "harvest",
+      "title": "Fra bibelsk så- og høstebilde til norsk oversettelse",
+      "description": "Sammenstilling av billedtradisjon og norsk bibeloversettelse, ikke datering av moderne ordtak.",
+      "steps": [
+        {
+          "point_id": "time-204",
+          "role": "Bibelsk billedtradisjon"
+        },
+        {
+          "point_id": "time-222",
+          "role": "Norsk bibeloversettelse"
+        }
+      ]
+    },
+    {
+      "id": "eleventh-hour",
+      "title": "Fra bibelsk bilde til moderne tidsuttrykk",
+      "description": "Religiøs billedbakgrunn og et norsk datert idiombelegg; første norske bruk er ikke fastslått.",
+      "steps": [
+        {
+          "point_id": "time-206",
+          "role": "Bibelsk tradisjon"
+        },
+        {
+          "point_id": "time-224",
+          "role": "Norsk pressebelegg"
+        }
+      ]
+    },
+    {
+      "id": "rome-roads",
+      "title": "Mange veier til Roma",
+      "description": "Latinsk og middelengelsk parallell, gjengitt i en faglig formidlingskilde; ingen sikker norsk førstebruk.",
+      "steps": [
+        {
+          "point_id": "time-226",
+          "role": "Latinsk ordtak"
+        },
+        {
+          "point_id": "time-227",
+          "role": "Middelengelsk formulering"
+        }
+      ]
+    },
+    {
+      "id": "iron",
+      "title": "Fra middelengelsk til norsk håndverksmetafor",
+      "description": "To daterte brukstradisjoner. Dette er ikke dokumentasjon av direkte lånevei.",
+      "steps": [
+        {
+          "point_id": "time-228",
+          "role": "Chaucer – gjengjeldelse"
+        },
+        {
+          "point_id": "time-251",
+          "role": "Dansk ordtakssamling – slå jernet"
+        },
+        {
+          "point_id": "time-006",
+          "role": "Asbjørnsen – eldre norsk form"
+        },
+        {
+          "point_id": "time-011",
+          "role": "Norsk litterært belegg"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "title": "Gull og villedende ytre",
+      "description": "To engelske litteraturbelegg viser en etablert ordtakstradisjon; ingen påstand om opphav.",
+      "steps": [
+        {
+          "point_id": "time-229",
+          "role": "Chaucer – bedrag og ytre"
+        },
+        {
+          "point_id": "time-230",
+          "role": "Shakespeare – valg etter utseende"
+        }
+      ]
+    },
+    {
+      "id": "bird-in-hand",
+      "title": "Én fugl i hånden – skiftende tall",
+      "description": "To europeiske ordtaksvarianter med ulike tall. Sammenstillingen dokumenterer ikke en direkte lånevei til norsk.",
+      "steps": [
+        {
+          "point_id": "time-258",
+          "role": "Latinsk parallell – to i skogen"
+        },
+        {
+          "point_id": "time-255",
+          "role": "Dansk samling – fire i skogen"
         }
       ]
     }

@@ -112,7 +112,7 @@ function initTimeline(data){
     item.append(node("p",o.date+" · "+o.kind),heading,node("p",o.note));
     if(entry)item.append(node("p","AHA: "+entry.expression+" ("+entry.id+")"));
     const tags=families.filter(f=>f.entry_ids.includes(o.entry_id)).map(f=>f.label);if(tags.length)item.append(node("p","Temafamilier: "+tags.join(" · ")));
-    for(const s of o.sources){const url=window.Klisjemeter.safeHttps(s.url);if(!url)continue;const a=node("a",s.title);a.href=url;a.target="_blank";a.rel="noopener noreferrer";const line=node("p","");line.append(a);item.append(line);}
+    for(const s of o.sources){const url=window.Klisjemeter.safeHttps(s.url);if(!url)continue;const a=node("a",s.title+(s.provenance==="timeline_research"?" · tidslinjens kildekontroll":""));a.href=url;a.target="_blank";a.rel="noopener noreferrer";const line=node("p","");line.append(a);item.append(line);}
     list.append(item);
    }
    if(list.children.length)root.append(node("h3",p.label+" ("+list.children.length+")"),list);
@@ -138,7 +138,7 @@ function initTimeline(data){
     const li=node("li",""),heading=node("h5","");
     heading.append(node("mark",point.display));
     li.append(node("p",point.date+" · "+step.role),heading,node("p",point.note));
-    for(const s of point.sources){const url=window.Klisjemeter.safeHttps(s.url);if(!url)continue;const a=node("a",s.title);a.href=url;a.target="_blank";a.rel="noopener noreferrer";const line=node("p","");line.append(a);li.append(line);}
+    for(const s of point.sources){const url=window.Klisjemeter.safeHttps(s.url);if(!url)continue;const a=node("a",s.title+(s.provenance==="timeline_research"?" · tidslinjens kildekontroll":""));a.href=url;a.target="_blank";a.rel="noopener noreferrer";const line=node("p","");line.append(a);li.append(line);}
     list.append(li);
    }
    article.append(list);journeyRoot.append(article);
