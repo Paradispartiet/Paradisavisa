@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "status": "ikke-godkjent",
+  "status": "lokal-import-kontrollert",
   "assets": [
     {
       "id": 1,
@@ -12,8 +12,15 @@
       "commonsFilename": "Zeitz AfD Ulrich Siegmund.jpg",
       "imageReady": false,
       "approved": false,
-      "localFileVerified": false,
-      "status": "kilde-og-lisens-kontrollert-import-gjenstar"
+      "localFileVerified": true,
+      "status": "lokalt-lagret-ikke-visuelt-godkjent",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Zeitz_AfD_Ulrich_Siegmund.jpg",
+      "localPath": "utkast/2026-12-09/bilder/desemberpulje-3-01.webp",
+      "sha256": "502642ee691b04b5323e1e5ee63b82cd9e54a522ab1b54d51eedde34aa6d20ed",
+      "sourceSha256": "cc53f959babefb0e50e6b29445e53ab19ba9e1c00fce6145ca4d946a1b3d0516",
+      "bytes": 246698,
+      "width": 1600,
+      "height": 1067
     },
     {
       "id": 2,
@@ -25,8 +32,15 @@
       "commonsFilename": "Official portrait of Lisa Nandy MP.jpg",
       "imageReady": false,
       "approved": false,
-      "localFileVerified": false,
-      "status": "kilde-og-lisens-kontrollert-import-gjenstar"
+      "localFileVerified": true,
+      "status": "lokalt-lagret-ikke-visuelt-godkjent",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Official_portrait_of_Lisa_Nandy_MP.jpg",
+      "localPath": "utkast/2026-12-09/bilder/desemberpulje-3-02.webp",
+      "sha256": "e5ae6b5ec81268b673092e43bec1211ca5ba0186b774138fd9fb4cbc5c8046fd",
+      "sourceSha256": "44eb4b2eda53383155a509bec5e8ca3f09535d4984b16f523f85ce2e77537c97",
+      "bytes": 125584,
+      "width": 1200,
+      "height": 1600
     },
     {
       "id": 6,
@@ -38,8 +52,21 @@
       "commonsFilename": "United States Strategic Petroleum Reserve 012.jpg",
       "imageReady": false,
       "approved": false,
-      "localFileVerified": false,
-      "status": "kilde-og-lisens-kontrollert-import-gjenstar"
+      "localFileVerified": true,
+      "status": "lokalt-lagret-ikke-visuelt-godkjent",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/ce/United_States_Strategic_Petroleum_Reserve_012.jpg",
+      "localPath": "utkast/2026-12-09/bilder/desemberpulje-3-06.webp",
+      "sha256": "e99d5d392c49b070dac501fb4a854f838385416dc19d43858ebbc8b5749e8b88",
+      "sourceSha256": "f182c2431aa01e0b80b88145297620e2a4e0a4949adaf297dc0b4c9b0441d8e4",
+      "bytes": 401106,
+      "width": 1600,
+      "height": 1280
     }
-  ]
+  ],
+  "confirmedIds": [
+    1,
+    2,
+    6
+  ],
+  "importErrors": []
 }
