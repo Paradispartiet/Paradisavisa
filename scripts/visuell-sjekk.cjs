@@ -969,6 +969,27 @@ async function run(){
         check(info.loaded&&info.fit==="contain",label+": notisportrett mangler eller beskjæres "+src);
       }
       console.log(label+": særskilt portrettkontroll avsluttet");
+      // Desemberpulje 3: faktiske utkast med lokale bilder.
+      for(const [url,expected] of [["index.html",[1,2,6]],["afd-sachsen-anhalt.html",[1]],["storbritannia-sosiale-medier.html",[2]]]){
+        const res=await page.goto(base+"/utkast/2026-12-09/"+url,{waitUntil:"domcontentloaded"});
+        check(res?.ok(),label+": desemberpulje 3 mangler "+url);
+        check(await page.locator("main h1").count()===1,label+": feil overskrift "+url);
+        check(await page.locator("figure[data-image-id]").count()===expected.length,label+": feil bildeantall "+url);
+        for(const id of expected){
+          const f=page.locator('figure[data-image-id="'+id+'"]');
+          check(await f.count()===1,label+": mangler motiv "+id+" i "+url);
+          if(await f.count()!==1)continue;
+          const info=await f.locator("img").evaluate(async im=>{
+            im.loading="eager";
+            await Promise.race([im.decode().catch(()=>null),new Promise(r=>setTimeout(r,8000))]);
+            return {loaded:im.complete&&im.naturalWidth>0,fit:getComputedStyle(im).objectFit,alt:im.alt};
+          });
+          check(info.loaded&&info.fit==="contain"&&info.alt.length>0,label+": bilde eller alttekst feil "+url+" "+id);
+          check(await f.locator("figcaption a").count()>=2,label+": kilde eller lisens mangler "+url+" "+id);
+        }
+        const size=await page.evaluate(()=>({doc:document.documentElement.scrollWidth,view:innerWidth}));
+        check(size.doc<=size.view+4,label+": horisontalt overløp "+url);
+      }
       await checkSprak(page,base,label);
       // Én løpende artikkelkø. Ingen mandag/onsdag/fredag-utgaver.
       await page.goto(base+"/utkast/index.html",{waitUntil:"domcontentloaded"});
