@@ -59,10 +59,10 @@ assert.equal(ext.articles.length,1);
 for(const p of ext.articles){assert.ok(safeHttps(p.url));for(const hit of p.editorial_candidates)assert.ok(createMatcher(data.entries)(hit.quote).some(h=>h.entry_id===hit.entry_id));}
 const timeline=require("../klisjemeter/timeline.json");
 assert.equal(timeline.revision,data.revision);
-assert.equal(timeline.entries.length,275);
-assert.equal(new Set(timeline.entries.map(e=>e.id)).size,275);
-assert.equal(new Set(timeline.entries.map(e=>e.entry_id+':'+e.year)).size,275);
-assert.equal(new Set(timeline.entries.map(e=>e.entry_id)).size,239);
+assert.equal(timeline.entries.length,282);
+assert.equal(new Set(timeline.entries.map(e=>e.id)).size,282);
+assert.equal(new Set(timeline.entries.map(e=>e.entry_id+':'+e.year)).size,282);
+assert.equal(new Set(timeline.entries.map(e=>e.entry_id)).size,241);
 assert.ok(timeline.entries.every((e,i)=>i===0||timeline.entries[i-1].year<=e.year));
 assert.equal(timeline.periods.length,8);
 for(const e of timeline.entries){
@@ -73,7 +73,7 @@ for(const e of timeline.entries){
   assert.ok(safeHttps(s.url));
   if(s.provenance==="timeline_research"){
    assert.ok(s.title&&s.evidence&&/^\d{4}-\d{2}-\d{2}$/.test(s.checked_at));
-   assert.ok(["utenlandsk original","utenlandsk historisk parallell"].includes(e.kind));
+   assert.ok(["utenlandsk original","utenlandsk historisk parallell","norrøn tematisk parallell"].includes(e.kind));
   }else{assert.ok(row.sources.some(x=>x.url===s.url&&x.verification==="verified"));}
  }
 }
@@ -83,28 +83,32 @@ assert.equal(new Set(timeline.families.map(f=>f.id)).size,11);
 const historicalIds=new Set(timeline.entries.map(e=>e.entry_id));
 for(const f of timeline.families){assert.ok(f.label&&f.description);assert.equal(new Set(f.entry_ids).size,f.entry_ids.length);for(const id of f.entry_ids)assert.ok(historicalIds.has(id));}
 assert.equal(new Set(timeline.families.flatMap(f=>f.entry_ids)).size,184);
-assert.equal(timeline.journeys.length,18);
-assert.equal(new Set(timeline.journeys.map(j=>j.id)).size,18);
-assert.equal(timeline.journeys.reduce((n,j)=>n+j.steps.length,0),41);
+assert.equal(timeline.journeys.length,23);
+assert.equal(new Set(timeline.journeys.map(j=>j.id)).size,23);
+assert.equal(timeline.journeys.reduce((n,j)=>n+j.steps.length,0),51);
 const points=new Map(timeline.entries.map(e=>[e.id,e]));
 for(const j of timeline.journeys){assert.ok(j.title&&j.description&&j.steps.length>=2);assert.equal(new Set(j.steps.map(s=>s.point_id)).size,j.steps.length);let year=-Infinity;for(const s of j.steps){const p=points.get(s.point_id);assert.ok(p&&s.role);assert.ok(p.year>=year);year=p.year;}}
 assert.equal(timeline.families.find(f=>f.id==="power").entry_ids.length,38);
 assert.ok(timeline.journeys.some(j=>j.id==="national-slogan"));
 const {paginateTimeline}=require("../klisjemeter/measure.js");
 assert.equal(timeline.families.find(f=>f.id==="management").entry_ids.length,30);
-const pages=Array.from({length:14},(_,i)=>paginateTimeline(timeline,"","",i));
-assert.equal(pages[0].total,275);assert.equal(pages[0].pageCount,14);
-assert.ok(pages.slice(0,-1).every(p=>p.items.length===20)&&pages.at(-1).items.length===15);
+const pages=Array.from({length:15},(_,i)=>paginateTimeline(timeline,"","",i));
+assert.equal(pages[0].total,282);assert.equal(pages[0].pageCount,15);
+assert.ok(pages.slice(0,-1).every(p=>p.items.length===20)&&pages.at(-1).items.length===2);
 assert.deepEqual(pages.flatMap(p=>p.items.map(e=>e.id)),timeline.entries.map(e=>e.id));
-assert.equal(paginateTimeline(timeline,"","",99).index,13);
+assert.equal(paginateTimeline(timeline,"","",99).index,14);
 assert.equal(paginateTimeline(timeline,"","",-1).index,0);
 const filtered=paginateTimeline(timeline,"present","management",0);
 assert.ok(filtered.total>0);assert.ok(filtered.items.every(e=>e.period==="present"&&timeline.families.find(f=>f.id==="management").entry_ids.includes(e.entry_id)));
 assert.equal(paginateTimeline(timeline,"ancient","management",0).total,0);
 assert.equal(paginateTimeline(timeline,"ancient","management",0).pageCount,1);
-assert.equal(paginateTimeline(timeline,"","untagged",0).unique,55);
-assert.equal(timeline.entries.filter(e=>e.sources.some(s=>s.provenance==="timeline_research")).length,13);
-assert.equal(timeline.entries.filter(e=>e.period==="medieval").length,7);
+assert.equal(paginateTimeline(timeline,"","untagged",0).unique,57);
+assert.equal(timeline.entries.filter(e=>e.sources.some(s=>s.provenance==="timeline_research")).length,20);
+assert.equal(timeline.entries.filter(e=>e.period==="medieval").length,14);
 assert.equal(timeline.entries.filter(e=>e.year===1506&&e.sources.some(s=>s.provenance==="timeline_research")).length,6);
 assert.ok(timeline.journeys.some(j=>j.id==="bird-in-hand"));
+const norse=timeline.entries.filter(e=>e.kind==="norrøn tematisk parallell");
+assert.equal(norse.length,7);
+assert.ok(norse.every(e=>e.year===1275&&e.period==="medieval"&&e.note.includes("strofe")&&e.note.includes("sorteringsår")&&e.sources.every(s=>s.provenance==="timeline_research")));
+assert.equal(timeline.journeys.filter(j=>j.id.startsWith("havamal-")).length,5);
 console.log("Klisjemeter: regression checks passed");

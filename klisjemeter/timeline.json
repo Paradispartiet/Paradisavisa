@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "revision": "a7028ea78508f0caaa159592fc01ab90c65ded91",
-  "method": "Kuraterte historiske bruksbelegg og tradisjoner fra AHA. Dateringen gjelder kilden eller den omtalte tradisjonen, ikke nødvendigvis opphav, første norske bruk eller tidspunktet da uttrykket ble en klisjé. Utvalget er ikke et frekvensmål. Moderne visningsformer er ikke alltid ordrette historiske sitater; beleggets type og kilde vises for hvert punkt. Temafamiliene er redaksjonelle forbindelser mellom billedområder og bruk, ikke påstander om sikkert felles opphav. Ett uttrykk kan høre til flere familier. Betydningsvandring viser daterte eksempler på beslektet og overført bruk, ikke bevis på lineær språkutvikling. Nye historiske kilder kontrollert direkte i tidslinjearbeidet er merket med kildeproveniens timeline_research; AHA-registerets revisjon er uendret. Utenlandske originaler og historiske paralleller belegger ikke første norske bruk.",
+  "method": "Kuraterte historiske bruksbelegg og tradisjoner fra AHA. Dateringen gjelder kilden eller den omtalte tradisjonen, ikke nødvendigvis opphav, første norske bruk eller tidspunktet da uttrykket ble en klisjé. Utvalget er ikke et frekvensmål. Moderne visningsformer er ikke alltid ordrette historiske sitater; beleggets type og kilde vises for hvert punkt. Temafamiliene er redaksjonelle forbindelser mellom billedområder og bruk, ikke påstander om sikkert felles opphav. Ett uttrykk kan høre til flere familier. Betydningsvandring viser daterte eksempler på beslektet og overført bruk, ikke bevis på lineær språkutvikling. Nye historiske kilder kontrollert direkte i tidslinjearbeidet er merket med kildeproveniens timeline_research; AHA-registerets revisjon er uendret. Utenlandske originaler og historiske paralleller belegger ikke første norske bruk. Norrøne tematiske paralleller sammenstiller en eldre tanke med et moderne uttrykk, uten å påstå språklig avstamning. Håndskriftets datering er ikke strofens tilblivelsesår.",
   "periods": [
     {
       "id": "ancient",
@@ -264,6 +264,188 @@
           "provenance": "timeline_research",
           "checked_at": "2026-12-09",
           "evidence": "Ordbokens søkeresultat viser eksplisitt en latinsk parallell fra 1200-tallet; fullstendig originaltekst er ikke kontrollert."
+        }
+      ]
+    },
+    {
+      "id": "time-276",
+      "period": "medieval",
+      "year": 1275,
+      "date": "Andre halvdel av 1200-tallet (håndskrift)",
+      "entry_id": "kl-00090",
+      "kind": "norrøn tematisk parallell",
+      "display": "Det er bedre å være føre var enn etter snar",
+      "note": "Håvamål, strofe 7. Rådet er å observere og lytte før man taler i et ukjent lag. Den moderne formuleringen generaliserer forsiktighet; ordtakets opphav er ikke fastslått. Året 1275 er et sorteringsår for håndskriftets tidsrom; strofens tilblivelse er ikke datert.",
+      "sources": [
+        {
+          "title": "VGSkole – Håvamål, strofe 7",
+          "url": "https://www.vgskole.no/teachers/norsk/litteratur/norroent/haavamaal.php",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Rådet er å observere og lytte før man taler i et ukjent lag. Den moderne formuleringen generaliserer forsiktighet; ordtakets opphav er ikke fastslått."
+        },
+        {
+          "title": "Store norske leksikon – Den eldre Edda",
+          "url": "https://snl.no/Den_eldre_Edda",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Håndskriftet GkS 2365 4to ble skrevet på Island i andre halvdel av 1200-tallet; dette daterer overleveringen, ikke den enkelte strofen."
+        }
+      ]
+    },
+    {
+      "id": "time-277",
+      "period": "medieval",
+      "year": 1275,
+      "date": "Andre halvdel av 1200-tallet (håndskrift)",
+      "entry_id": "kl-00050",
+      "kind": "norrøn tematisk parallell",
+      "display": "Alt med måte",
+      "note": "Håvamål, strofe 19. Strofen anbefaler moderasjon ved drikking og tale. Det norske uttrykket om alt med måte omfatter langt mer enn denne situasjonen. Året 1275 er et sorteringsår for håndskriftets tidsrom; strofens tilblivelse er ikke datert.",
+      "sources": [
+        {
+          "title": "VGSkole – Håvamål, strofe 19",
+          "url": "https://www.vgskole.no/teachers/norsk/litteratur/norroent/haavamaal.php",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Strofen anbefaler moderasjon ved drikking og tale. Det norske uttrykket om alt med måte omfatter langt mer enn denne situasjonen."
+        },
+        {
+          "title": "Store norske leksikon – Den eldre Edda",
+          "url": "https://snl.no/Den_eldre_Edda",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Håndskriftet GkS 2365 4to ble skrevet på Island i andre halvdel av 1200-tallet; dette daterer overleveringen, ikke den enkelte strofen."
+        }
+      ]
+    },
+    {
+      "id": "time-278",
+      "period": "medieval",
+      "year": 1275,
+      "date": "Andre halvdel av 1200-tallet (håndskrift)",
+      "entry_id": "kl-00171",
+      "kind": "norrøn tematisk parallell",
+      "display": "Tale er sølv, taushet er gull",
+      "note": "Håvamål, strofe 29. Strofen advarer mot skadene ved ubehersket tale. Metallbildet i det moderne ordtaket finnes ikke i strofen. Året 1275 er et sorteringsår for håndskriftets tidsrom; strofens tilblivelse er ikke datert.",
+      "sources": [
+        {
+          "title": "VGSkole – Håvamål, strofe 29",
+          "url": "https://www.vgskole.no/teachers/norsk/litteratur/norroent/haavamaal.php",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Strofen advarer mot skadene ved ubehersket tale. Metallbildet i det moderne ordtaket finnes ikke i strofen."
+        },
+        {
+          "title": "Store norske leksikon – Den eldre Edda",
+          "url": "https://snl.no/Den_eldre_Edda",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Håndskriftet GkS 2365 4to ble skrevet på Island i andre halvdel av 1200-tallet; dette daterer overleveringen, ikke den enkelte strofen."
+        }
+      ]
+    },
+    {
+      "id": "time-279",
+      "period": "medieval",
+      "year": 1275,
+      "date": "Andre halvdel av 1200-tallet (håndskrift)",
+      "entry_id": "kl-00025",
+      "kind": "norrøn tematisk parallell",
+      "display": "Borte bra, hjemme best",
+      "note": "Håvamål, strofe 36. Strofen setter et beskjedent eget hjem over avhengighet av andres hushold. Dette er en parallell til hjemmets verdi, ikke samme ordlyd. Året 1275 er et sorteringsår for håndskriftets tidsrom; strofens tilblivelse er ikke datert.",
+      "sources": [
+        {
+          "title": "VGSkole – Håvamål, strofe 36",
+          "url": "https://www.vgskole.no/teachers/norsk/litteratur/norroent/haavamaal.php",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Strofen setter et beskjedent eget hjem over avhengighet av andres hushold. Dette er en parallell til hjemmets verdi, ikke samme ordlyd."
+        },
+        {
+          "title": "Store norske leksikon – Den eldre Edda",
+          "url": "https://snl.no/Den_eldre_Edda",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Håndskriftet GkS 2365 4to ble skrevet på Island i andre halvdel av 1200-tallet; dette daterer overleveringen, ikke den enkelte strofen."
+        }
+      ]
+    },
+    {
+      "id": "time-280",
+      "period": "medieval",
+      "year": 1275,
+      "date": "Andre halvdel av 1200-tallet (håndskrift)",
+      "entry_id": "kl-00013",
+      "kind": "norrøn tematisk parallell",
+      "display": "Morgenstund har gull i munn",
+      "note": "Håvamål, strofe 59. Tidlig oppstandelse forbindes med tilsyn av gårdsarbeidet og praktisk fremgang. Det moderne gullbildet finnes ikke her. Året 1275 er et sorteringsår for håndskriftets tidsrom; strofens tilblivelse er ikke datert.",
+      "sources": [
+        {
+          "title": "VGSkole – Håvamål, strofe 59",
+          "url": "https://www.vgskole.no/teachers/norsk/litteratur/norroent/haavamaal.php",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Tidlig oppstandelse forbindes med tilsyn av gårdsarbeidet og praktisk fremgang. Det moderne gullbildet finnes ikke her."
+        },
+        {
+          "title": "Store norske leksikon – Den eldre Edda",
+          "url": "https://snl.no/Den_eldre_Edda",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Håndskriftet GkS 2365 4to ble skrevet på Island i andre halvdel av 1200-tallet; dette daterer overleveringen, ikke den enkelte strofen."
+        }
+      ]
+    },
+    {
+      "id": "time-281",
+      "period": "medieval",
+      "year": 1275,
+      "date": "Andre halvdel av 1200-tallet (håndskrift)",
+      "entry_id": "kl-00433",
+      "kind": "norrøn tematisk parallell",
+      "display": "Gammel og klok",
+      "note": "Håvamål, strofe 134. Strofen ber leseren respektere eldre menneskers råd, også når deres ytre er beskjedent. Den sier ikke at alle eldre er kloke. Året 1275 er et sorteringsår for håndskriftets tidsrom; strofens tilblivelse er ikke datert.",
+      "sources": [
+        {
+          "title": "VGSkole – Håvamål, strofe 134",
+          "url": "https://www.vgskole.no/teachers/norsk/litteratur/norroent/haavamaal.php",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Strofen ber leseren respektere eldre menneskers råd, også når deres ytre er beskjedent. Den sier ikke at alle eldre er kloke."
+        },
+        {
+          "title": "Store norske leksikon – Den eldre Edda",
+          "url": "https://snl.no/Den_eldre_Edda",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Håndskriftet GkS 2365 4to ble skrevet på Island i andre halvdel av 1200-tallet; dette daterer overleveringen, ikke den enkelte strofen."
+        }
+      ]
+    },
+    {
+      "id": "time-282",
+      "period": "medieval",
+      "year": 1275,
+      "date": "Andre halvdel av 1200-tallet (håndskrift)",
+      "entry_id": "kl-00707",
+      "kind": "norrøn tematisk parallell",
+      "display": "Erfaring er den beste læremester",
+      "note": "Håvamål, strofe 18. Strofen knytter reiser og møter med andre mennesker til innsikt i egen dømmekraft. Dette er erfaringslæring, ikke en ordrett form av det moderne uttrykket. Året 1275 er et sorteringsår for håndskriftets tidsrom; strofens tilblivelse er ikke datert.",
+      "sources": [
+        {
+          "title": "VGSkole – Håvamål, strofe 18",
+          "url": "https://www.vgskole.no/teachers/norsk/litteratur/norroent/haavamaal.php",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Strofen knytter reiser og møter med andre mennesker til innsikt i egen dømmekraft. Dette er erfaringslæring, ikke en ordrett form av det moderne uttrykket."
+        },
+        {
+          "title": "Store norske leksikon – Den eldre Edda",
+          "url": "https://snl.no/Den_eldre_Edda",
+          "provenance": "timeline_research",
+          "checked_at": "2026-12-09",
+          "evidence": "Håndskriftet GkS 2365 4to ble skrevet på Island i andre halvdel av 1200-tallet; dette daterer overleveringen, ikke den enkelte strofen."
         }
       ]
     },
@@ -5084,6 +5266,81 @@
         {
           "point_id": "time-255",
           "role": "Dansk samling – fire i skogen"
+        }
+      ]
+    },
+    {
+      "id": "havamal-varsemd",
+      "title": "Fra varsomhet til føre var",
+      "description": "Tematisk sammenstilling av to dokumenterte tidspunkter; ingen direkte lånevei er fastslått.",
+      "steps": [
+        {
+          "point_id": "time-276",
+          "role": "Norrøn tematisk parallell"
+        },
+        {
+          "point_id": "time-019",
+          "role": "Senere datert belegg"
+        }
+      ]
+    },
+    {
+      "id": "havamal-matehald",
+      "title": "Måtehold – fra drikking til allmenn regel",
+      "description": "Tematisk sammenstilling av to dokumenterte tidspunkter; ingen direkte lånevei er fastslått.",
+      "steps": [
+        {
+          "point_id": "time-277",
+          "role": "Norrøn tematisk parallell"
+        },
+        {
+          "point_id": "time-047",
+          "role": "Senere datert belegg"
+        }
+      ]
+    },
+    {
+      "id": "havamal-tale",
+      "title": "Tale og taushet – fra råd til ordtak",
+      "description": "Tematisk sammenstilling av to dokumenterte tidspunkter; ingen direkte lånevei er fastslått.",
+      "steps": [
+        {
+          "point_id": "time-278",
+          "role": "Norrøn tematisk parallell"
+        },
+        {
+          "point_id": "time-108",
+          "role": "Senere datert belegg"
+        }
+      ]
+    },
+    {
+      "id": "havamal-heim",
+      "title": "Eget hjem – selvstendighet og tilhørighet",
+      "description": "Tematisk sammenstilling av to dokumenterte tidspunkter; ingen direkte lånevei er fastslått.",
+      "steps": [
+        {
+          "point_id": "time-279",
+          "role": "Norrøn tematisk parallell"
+        },
+        {
+          "point_id": "time-043",
+          "role": "Senere datert belegg"
+        }
+      ]
+    },
+    {
+      "id": "havamal-morgon",
+      "title": "Tidlig opp – fra gårdsarbeid til morgenordtak",
+      "description": "Tematisk sammenstilling av to dokumenterte tidspunkter; ingen direkte lånevei er fastslått.",
+      "steps": [
+        {
+          "point_id": "time-280",
+          "role": "Norrøn tematisk parallell"
+        },
+        {
+          "point_id": "time-116",
+          "role": "Senere datert belegg"
         }
       ]
     }
