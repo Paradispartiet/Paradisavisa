@@ -82,6 +82,10 @@ Milepælen på 100 kuraterte historiske punkter er nådd: 91 unike AHA-ID-er, å
 
 286 historiske punkter, 242 unike uttrykk, 18 middelalderpunkter, 11 temafamilier og 25 betydningsvandringer (55 referanser). Fire nye norrøne tematiske paralleller fra Håvamål, strofe 49, 22, 41 og 10. Strofene kontrollert mot VGSkoles digitale tekst; strofe 41 også mot UiOs kildegjengivelse. SNLs håndskriftdatering er brukt med uendret sorteringsår 1275, ikke som opphavsår. Kunnskapens verdi er en bred tankeparallell, ikke identisk med et utsagn om makt. Alle 282 tidligere punkter, 23 vandringer og AHA-registerets revisjon er bevart. Ny CI og produksjonskontroll gjenstår.
 
+## Klisjétidslinjen – V13: 300 historiske punkter
+
+300 punkter, 254 unike uttrykk, 27 betydningsvandringer (59 referanser). Fire nye særskilt kildebelagte historiske punkter: Håvamål strofe 42 (UiO), Chaucer bok II 867–868 (Agnes Scott College), Plutarks karbilde og Udalls engelske oversettelse i 1542 (Wordorigins.org, sekundærkilde). Ti øvrige nye daterte punkter bygger på allerede verifiserte AHA-kilder; originalutgavene er ikke kontrollert på nytt. Alle 286 tidligere punkter og 25 vandringer bevart. Frostatingslovas formel om lov og land er ikke lagt inn fordi den ikke har egen ID i snapshotet. Full CI og produksjonskontroll gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
