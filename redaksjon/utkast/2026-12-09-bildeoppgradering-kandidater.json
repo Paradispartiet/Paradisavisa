@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "status": "to-visuelt-kontrollerte-en-avvist-nye-kandidater",
+  "status": "fire-bytteforslag-klargjort-avventer-redaktor",
   "budget": {
     "status": "originalfil-utilgjengelig",
     "source": "https://mediearkiv.stortinget.no/1516303/Search/?c=68593",
@@ -33,7 +33,10 @@
       "gitBlobSha": "bc7e19c7e832faa2ade71d978fe13f42b431abf3",
       "localVisualChecked": true,
       "visualNote": "Talersituasjon, ryddig komposisjon, tydelig britisk politisk kontekst.",
-      "status": "visuelt-kontrollert-avventer-redaktor"
+      "status": "bytte-klargjort-avventer-redaktor",
+      "proposedPublicPath": "Bilder/Artikler/2026-12-09-storbritannia-sosiale-medier-20261209-situasjon.webp",
+      "proposedDraftPath": "utkast/2026-12-09/bilder/desemberpulje-3-02-situasjon.webp",
+      "previousPublicPath": "Bilder/Artikler/2026-12-09-storbritannia-sosiale-medier-20261209.webp"
     },
     {
       "id": "guterres",
@@ -54,7 +57,10 @@
       "gitBlobSha": "a1302ed387c5eb201bc3e74d65679c9a600f10a6",
       "localVisualChecked": true,
       "visualNote": "Bredt oversiktsmotiv av FN-salen, taleren liten men synlig på skjermene.",
-      "status": "visuelt-kontrollert-avventer-redaktor"
+      "status": "bytte-klargjort-avventer-redaktor",
+      "proposedPublicPath": "Bilder/Artikler/2026-12-08-fn-generalsekretaer-20261208-situasjon.webp",
+      "proposedDraftPath": "utkast/2026-12-08/bilder/desemberpulje-2-06-situasjon.webp",
+      "previousPublicPath": "Bilder/Artikler/2026-12-08-fn-generalsekretaer-20261208.webp"
     },
     {
       "id": "landslaget",
@@ -87,7 +93,7 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "source": "https://commons.wikimedia.org/wiki/File:Thea_Bjelde_and_Caroline_Graham_Hansen_at_%C3%85r%C3%A5sen_Stadion_in_2025.jpg",
-      "caption": "Thea Bjelde og Caroline Graham Hansen på Åråsen 14. april 2026, ifølge kildebeskrivelse og EXIF. Arkivfoto; ikke fra Wales-kampen. Filnavnets årstall 2025 avviker fra opptaksdato.",
+      "caption": "Thea Bjelde og Caroline Graham Hansen på Åråsen, ifølge fotografens kildebeskrivelse. Arkivfoto; ikke fra Wales-kampen. Opptaksåret er ikke entydig i kildens metadata.",
       "localFileVerified": true,
       "approved": false,
       "localPath": "redaksjon/forhandsvisning/bildeoppgradering-2026-12-09/kvinnelandslaget.webp",
@@ -95,7 +101,14 @@
       "height": 1205,
       "bytes": 329350,
       "sha256": "fdadfe61f5bb891634fcf389011a38e019dc1758e725a92db6f25261b7dc3b1c",
-      "sourceSha256": "00780215eca88281f1700e20e26c4a83df256eee860427b1e05b5f0f3b2f321c"
+      "sourceSha256": "00780215eca88281f1700e20e26c4a83df256eee860427b1e05b5f0f3b2f321c",
+      "gitBlobSha": "f6eab0a865c38a44ee5ac25a5f632e697e24bd23",
+      "localVisualChecked": true,
+      "visualNote": "To spillere sett bakfra på banen, lesbare draktnavn. Relevant arkivmotiv; bedre enn stadionfoto, men et godt kampfoto forfra er fortsatt ønskelig.",
+      "status": "bytte-klargjort-avventer-redaktor",
+      "proposedPublicPath": "Bilder/Artikler/2026-12-08-norge-wales-vm-20261205-situasjon.webp",
+      "proposedDraftPath": "utkast/2026-12-07/bilder/desemberpulje-1-05-situasjon.webp",
+      "previousPublicPath": "Bilder/Artikler/2026-12-08-norge-wales-vm-20261205.webp"
     },
     {
       "id": "musk",
@@ -112,7 +125,14 @@
       "height": 1066,
       "bytes": 89030,
       "sha256": "8c8adca82f35a502f1adf0e5dbc50f83d041ceb4a2e185ba133ee5001cbbc84a",
-      "sourceSha256": "cab3f9c56b2d840152701cccd7db6bdd66728af6d4993a501189c0cc0bd96cec"
+      "sourceSha256": "cab3f9c56b2d840152701cccd7db6bdd66728af6d4993a501189c0cc0bd96cec",
+      "gitBlobSha": "b474f8594f5f9f2a0b67419ec620940bba87be38",
+      "localVisualChecked": true,
+      "visualNote": "Bred, ryddig scene med intervju og lilla lys. Relevant mediekontekst, ikke dokumentasjon av søksmålet.",
+      "status": "bytte-klargjort-avventer-redaktor",
+      "proposedPublicPath": "Bilder/Artikler/2026-12-08-new-york-times-grok-soksmal-20261208-situasjon.webp",
+      "proposedDraftPath": "utkast/2026-12-08/bilder/desemberpulje-2-10-situasjon.webp",
+      "previousPublicPath": "Bilder/Artikler/2026-12-08-new-york-times-grok-soksmal-20261208.webp"
     }
   ],
   "juleroser": {
@@ -125,5 +145,51 @@
     "localFileVerified": false,
     "approved": false
   },
-  "additionalImportErrors": []
+  "additionalImportErrors": [],
+  "swaps": [
+    {
+      "id": "nandy",
+      "title": "Storbritannia innfører 16-årsgrense for sosiale medier",
+      "url": "artikler/2026-12-09-storbritannia-sosiale-medier-20261209.html",
+      "draft": "utkast/2026-12-09/storbritannia-sosiale-medier.html",
+      "oldPublic": "Bilder/Artikler/2026-12-09-storbritannia-sosiale-medier-20261209.webp",
+      "newPublic": "Bilder/Artikler/2026-12-09-storbritannia-sosiale-medier-20261209-situasjon.webp",
+      "oldDraft": "utkast/2026-12-09/bilder/desemberpulje-3-02.webp",
+      "newDraft": "utkast/2026-12-09/bilder/desemberpulje-3-02-situasjon.webp",
+      "sha": "bc7e19c7e832faa2ade71d978fe13f42b431abf3"
+    },
+    {
+      "id": "guterres",
+      "title": "FN risikerer å stå uten generalsekretær ved årsskiftet",
+      "url": "artikler/2026-12-08-fn-generalsekretaer-20261208.html",
+      "draft": "utkast/2026-12-08/fn-generalsekretaer.html",
+      "oldPublic": "Bilder/Artikler/2026-12-08-fn-generalsekretaer-20261208.webp",
+      "newPublic": "Bilder/Artikler/2026-12-08-fn-generalsekretaer-20261208-situasjon.webp",
+      "oldDraft": "utkast/2026-12-08/bilder/desemberpulje-2-06.webp",
+      "newDraft": "utkast/2026-12-08/bilder/desemberpulje-2-06-situasjon.webp",
+      "sha": "a1302ed387c5eb201bc3e74d65679c9a600f10a6"
+    },
+    {
+      "id": "kvinnelandslaget",
+      "title": "Norge knuste Wales og sikret VM-plassen",
+      "url": "artikler/2026-12-08-norge-wales-vm-20261205.html",
+      "draft": "utkast/2026-12-07/norge-wales-vm.html",
+      "oldPublic": "Bilder/Artikler/2026-12-08-norge-wales-vm-20261205.webp",
+      "newPublic": "Bilder/Artikler/2026-12-08-norge-wales-vm-20261205-situasjon.webp",
+      "oldDraft": "utkast/2026-12-07/bilder/desemberpulje-1-05.webp",
+      "newDraft": "utkast/2026-12-07/bilder/desemberpulje-1-05-situasjon.webp",
+      "sha": "f6eab0a865c38a44ee5ac25a5f632e697e24bd23"
+    },
+    {
+      "id": "musk",
+      "title": "New York Times går til sak mot selskapet bak Grok",
+      "url": "artikler/2026-12-08-new-york-times-grok-soksmal-20261208.html",
+      "draft": "utkast/2026-12-08/new-york-times-grok-soksmal.html",
+      "oldPublic": "Bilder/Artikler/2026-12-08-new-york-times-grok-soksmal-20261208.webp",
+      "newPublic": "Bilder/Artikler/2026-12-08-new-york-times-grok-soksmal-20261208-situasjon.webp",
+      "oldDraft": "utkast/2026-12-08/bilder/desemberpulje-2-10.webp",
+      "newDraft": "utkast/2026-12-08/bilder/desemberpulje-2-10-situasjon.webp",
+      "sha": "b474f8594f5f9f2a0b67419ec620940bba87be38"
+    }
+  ]
 }

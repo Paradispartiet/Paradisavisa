@@ -907,3 +907,13 @@ body.sport-side,body.notiser-side {padding-top:0}
 .arkiv-side .kategori-artikler-grid .hjul-card img[src$="/2026-12-09-flyruter-midtosten-20261209.webp"],
 .notiser-side .notis-bilde img[src$="/notis-okologisk-jordbruk-20261209.webp"],
 .notiser-side .notis-bilde img[src$="/notis-hongkong-tordenvaer-20261209.webp"] {object-fit:contain}
+
+/* Bildeoppgradering: behold hele det kontrollerte situasjonsmotivet. */
+.avis-forside #hovedinnhold .hjul-card img[src$="/2026-12-09-storbritannia-sosiale-medier-20261209-situasjon.webp"],
+.arkiv-side .hjul-card img[src$="/2026-12-09-storbritannia-sosiale-medier-20261209-situasjon.webp"],
+.avis-forside #hovedinnhold .hjul-card img[src$="/2026-12-08-fn-generalsekretaer-20261208-situasjon.webp"],
+.arkiv-side .hjul-card img[src$="/2026-12-08-fn-generalsekretaer-20261208-situasjon.webp"],
+.avis-forside #hovedinnhold .hjul-card img[src$="/2026-12-08-norge-wales-vm-20261205-situasjon.webp"],
+.arkiv-side .hjul-card img[src$="/2026-12-08-norge-wales-vm-20261205-situasjon.webp"],
+.avis-forside #hovedinnhold .hjul-card img[src$="/2026-12-08-new-york-times-grok-soksmal-20261208-situasjon.webp"],
+.arkiv-side .hjul-card img[src$="/2026-12-08-new-york-times-grok-soksmal-20261208-situasjon.webp"] {object-fit:contain}
