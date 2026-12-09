@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "status": "lokalt-og-visuelt-kontrollert",
+  "status": "redaktor-godkjent",
   "assets": [
     {
       "id": 1,
@@ -11,9 +11,9 @@
       "caption": "Ulrich Siegmund under et valgkamparrangement i Zeitz 25. august 2026. Arkivfoto.",
       "commonsFilename": "Zeitz AfD Ulrich Siegmund.jpg",
       "imageReady": true,
-      "approved": false,
+      "approved": true,
       "localFileVerified": true,
-      "status": "visuelt-kontrollert-ikke-redaktor-godkjent",
+      "status": "redaktor-godkjent",
       "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Zeitz_AfD_Ulrich_Siegmund.jpg",
       "localPath": "utkast/2026-12-09/bilder/desemberpulje-3-01.webp",
       "sha256": "502642ee691b04b5323e1e5ee63b82cd9e54a522ab1b54d51eedde34aa6d20ed",
@@ -24,7 +24,8 @@
       "gitBlobSha": "94371114a6fcece862029c7432fd0524ae13b3e4",
       "localVisualChecked": true,
       "localVisualCheckDate": "2026-12-09",
-      "visualNote": "Taleren er tydelig til høyre med partiets banner synlig. Ansiktet er ikke avskåret. Identitet, dato og sted følger kildebeskrivelsen."
+      "visualNote": "Taleren er tydelig til høyre med partiets banner synlig. Ansiktet er ikke avskåret. Identitet, dato og sted følger kildebeskrivelsen.",
+      "publicationPath": "Bilder/Artikler/2026-12-09-afd-sachsen-anhalt-20261209.webp"
     },
     {
       "id": 2,
@@ -35,9 +36,9 @@
       "caption": "Lisa Nandy, offisielt portrett fra 12. januar 2020. Arkivfoto.",
       "commonsFilename": "Official portrait of Lisa Nandy MP.jpg",
       "imageReady": true,
-      "approved": false,
+      "approved": true,
       "localFileVerified": true,
-      "status": "visuelt-kontrollert-ikke-redaktor-godkjent",
+      "status": "redaktor-godkjent",
       "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Official_portrait_of_Lisa_Nandy_MP.jpg",
       "localPath": "utkast/2026-12-09/bilder/desemberpulje-3-02.webp",
       "sha256": "e5ae6b5ec81268b673092e43bec1211ca5ba0186b774138fd9fb4cbc5c8046fd",
@@ -48,7 +49,8 @@
       "gitBlobSha": "ba900578459f378e1b4024026201d23d7480bafc",
       "localVisualChecked": true,
       "localVisualCheckDate": "2026-12-09",
-      "visualNote": "Skarpt vertikalt portrett med tydelig ansikt og overkropp. Identitet, dato og sted følger kildebeskrivelsen."
+      "visualNote": "Skarpt vertikalt portrett med tydelig ansikt og overkropp. Identitet, dato og sted følger kildebeskrivelsen.",
+      "publicationPath": "Bilder/Artikler/2026-12-09-storbritannia-sosiale-medier-20261209.webp"
     },
     {
       "id": 6,
@@ -59,9 +61,9 @@
       "caption": "Oljetanker ved Nederland i Texas. Arkivbilde fra USAs energidepartement, publisert 2014; ikke dokumentasjon på dagens lagernivå.",
       "commonsFilename": "United States Strategic Petroleum Reserve 012.jpg",
       "imageReady": true,
-      "approved": false,
+      "approved": true,
       "localFileVerified": true,
-      "status": "visuelt-kontrollert-ikke-redaktor-godkjent",
+      "status": "redaktor-godkjent",
       "src": "https://upload.wikimedia.org/wikipedia/commons/c/ce/United_States_Strategic_Petroleum_Reserve_012.jpg",
       "localPath": "utkast/2026-12-09/bilder/desemberpulje-3-06.webp",
       "sha256": "e99d5d392c49b070dac501fb4a854f838385416dc19d43858ebbc8b5749e8b88",
@@ -72,7 +74,8 @@
       "gitBlobSha": "7d087dd552b639c422987a2e1aa80790d1fa36a4",
       "localVisualChecked": true,
       "localVisualCheckDate": "2026-12-09",
-      "visualNote": "Oversiktsfoto med tydelige oljetanker; ikke dokumentasjon av dagens lagerbeholdning. Identitet, dato og sted følger kildebeskrivelsen."
+      "visualNote": "Oversiktsfoto med tydelige oljetanker; ikke dokumentasjon av dagens lagerbeholdning. Identitet, dato og sted følger kildebeskrivelsen.",
+      "publicationPath": "bilder/notiser/notis-eia-oljeforbruk-20261208.webp"
     }
   ],
   "confirmedIds": [
@@ -80,5 +83,11 @@
     2,
     6
   ],
-  "importErrors": []
+  "importErrors": [],
+  "editorApproval": {
+    "date": "2026-12-09",
+    "scope": "Desemberpulje 3 – sak 1, 2 og 6",
+    "decision": "Godkjenn og publiser alle tre sakene i desemberpulje 3.",
+    "approvedBy": "Redaktørens eksplisitte publiseringsvedtak"
+  }
 }
