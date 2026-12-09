@@ -28,7 +28,7 @@ jobs:
       - name: Installer Playwright
         run: npm install --no-save playwright@1.56.1
       - name: Installer Chromium og systembiblioteker
-        run: npx playwright install --with-deps chromium
+        run: npx playwright install --with-deps --only-shell chromium
       - name: Test faktiske nettsider på mobil og PC
         run: node scripts/visuell-sjekk.cjs
       - name: Test levende artikkel på mobil, iPad, PC og uten JavaScript
