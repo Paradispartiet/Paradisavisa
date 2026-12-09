@@ -82,7 +82,7 @@ assert.equal(new Set(timeline.journeys.map(j=>j.id)).size,14);
 assert.equal(timeline.journeys.reduce((n,j)=>n+j.steps.length,0),31);
 const points=new Map(timeline.entries.map(e=>[e.id,e]));
 for(const j of timeline.journeys){assert.ok(j.title&&j.description&&j.steps.length>=2);assert.equal(new Set(j.steps.map(s=>s.point_id)).size,j.steps.length);let year=-Infinity;for(const s of j.steps){const p=points.get(s.point_id);assert.ok(p&&s.role);assert.ok(p.year>=year);year=p.year;}}
-assert.equal(timeline.families.find(f=>f.id==="power").entry_ids.length,29);
+assert.equal(timeline.families.find(f=>f.id==="power").entry_ids.length,31);
 assert.ok(timeline.journeys.some(j=>j.id==="national-slogan"));
 const {paginateTimeline}=require("../klisjemeter/measure.js");
 assert.equal(timeline.families.find(f=>f.id==="management").entry_ids.length,30);
