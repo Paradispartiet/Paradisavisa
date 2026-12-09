@@ -10,6 +10,9 @@
   <link rel="stylesheet" href="avisdesign.css?v=10">
   <link rel="stylesheet" href="sprak.css">
   <script defer src="script.js?v=48"></script>
+  <script defer src="klisjemeter/ahaKlisjebibliotek.js"></script>
+  <script defer src="klisjemeter/measure.js"></script>
+  <script defer src="klisjemeter/page.js"></script>
 </head>
 <body class="arkiv-side sprak-side">
   <div id="header-placeholder"><a class="avis-fallback-link" href="index.html">← Til Paradisavisa</a></div>
@@ -17,6 +20,82 @@
     <p class="arkiv-kategori"><a href="kultur.html">Kultur</a> / Språk</p>
     <h1>Språk</h1>
     <p class="arkiv-ingress">Ordene vi bruker, forestillingene de bærer og virkeligheten de får oss til å se. Vi undersøker samtidens språk – fra hverdagens klisjeer til maktens retorikk.</p>
+    <section class="sprak-felt" aria-labelledby="sprak-klisjemeter">
+      <h2 id="sprak-klisjemeter">Klisjémeteret</h2>
+      <p>Vi undersøker klisjebruken i aviser, artikler, politiske taler og andre offentlige tekster. Vi fremhever formuleringene i kontekst og prioriterer tekster med særlig høy klisjétetthet.</p>
+      <p>Analysene skal vise kilde, antall treff per 100 ord, hvem som faktisk bruker uttrykkene, og hva de gjør med teksten. Et treff er ikke i seg selv bevis på dårlig språk.</p>
+      <div class="km-panel">
+        <p id="km-status" role="status">Laster AHA-registeret …</p>
+        <div class="km-meta">
+          <label for="km-title">Artikkeltittel</label><input id="km-title" maxlength="240" type="text">
+          <label for="km-medium">Medium</label><input id="km-medium" maxlength="120" type="text">
+          <label for="km-url">Originaladresse (https)</label><input id="km-url" maxlength="2000" type="url">
+          <label for="km-genre">Sjanger</label><select id="km-genre"><option value="">Velg</option><option>Nyhet</option><option>Kommentar</option><option>Leder</option><option>Kronikk</option><option>Intervju</option><option>Annet</option></select>
+          <label for="km-date">Publiseringsdato</label><input id="km-date" type="date">
+        </div>
+        <label for="km-text">Lim inn teksten du vil undersøke</label>
+        <textarea id="km-text" rows="7" maxlength="50000" placeholder="Artikkel, tale eller annen tekst"></textarea>
+        <div class="km-actions"><button id="km-run" type="button" disabled>Analyser tekst</button><button id="km-clear" type="button">Tøm</button></div>
+        <p>Teksten analyseres lokalt i nettleseren og lagres ikke av verktøyet. Nettadresseimport kommer senere.</p>
+        <div id="km-result" hidden>
+          <h3>Resultat</h3>
+          <p id="km-count" role="status"></p>
+          <p id="km-confirmed" aria-live="polite"></p>
+          <p>Gult: kandidattreff. Grønt: manuelt bekreftet klisjé. Treffene er ikke en kvalitetsdom.</p>
+          <div id="km-marked" class="km-marked"></div>
+          <h3>Vurder uttrykkene</h3>
+          <p id="km-review-note"></p>
+          <ol id="km-review"></ol>
+          <label><input type="checkbox" id="km-reviewed"> Jeg har gjennomgått alle kandidattreff og analysert hele brødteksten.</label>
+          <button type="button" id="km-add" disabled>Legg til i sammenligning</button>
+          <p id="km-add-status" role="status"></p>
+        </div>
+        <section aria-labelledby="km-compare-title">
+          <h3 id="km-compare-title">Klisjéjakten – sammenlign artikler</h3>
+          <p>Kun manuelt gjennomgåtte artikler i denne økten. Sortert etter bekreftede treff per 100 ord. Utvalget er ikke en representativ medierangering.</p>
+          <label for="km-filter">Vis sjanger</label><select id="km-filter"><option value="">Alle</option><option>Nyhet</option><option>Kommentar</option><option>Leder</option><option>Kronikk</option><option>Intervju</option><option>Annet</option></select>
+          <div id="km-comparison" aria-live="polite"></div>
+          <button type="button" id="km-reset-comparison">Tøm sammenligning</button>
+        </section>
+        <noscript><p>JavaScript må være aktivert for lokal tekstanalyse.</p></noscript>
+      </div>
+      <section class="km-panel" aria-labelledby="km-observations-title">
+        <h3 id="km-observations-title">Klisjéobservatoriet</h3>
+        <p>Ordrette uttrykk fra norske medier, med originalkilde og kritisk kontekst. Dette er et utvalg eksempler, ikke en måling av hele artikler eller medier.</p>
+        <div id="km-observations" aria-live="polite"><p>Laster dokumenterte eksempler …</p></div>
+      </section>
+      <section class="km-panel" aria-labelledby="km-pilot-title">
+        <h3 id="km-pilot-title">Første brødtekstmålinger</h3>
+        <p>Vi prøver ut målemetoden og viser også hvor registeret ikke fanger opp vanlige uttrykk. Dette er ikke en rangering av medier.</p>
+        <div id="km-pilot" aria-live="polite"><p>Laster pilotmålinger …</p></div>
+      </section>
+      <section class="km-panel" aria-labelledby="km-external-title">
+        <h3 id="km-external-title">Nye brødtekstmålinger</h3>
+        <div id="km-external" aria-live="polite">Laster …</div>
+      </section>
+      <section class="km-panel" aria-labelledby="km-self-title">
+        <h3 id="km-self-title">Vi måler også oss selv</h3>
+        <div id="km-self" aria-live="polite">Laster …</div>
+      </section>
+      <p><em>Ingen helartikkelrangering av medier er publisert her ennå.</em></p>
+    </section>
+    <section class="sprak-felt" aria-labelledby="sprak-timeline">
+      <h2 id="sprak-timeline">Klisjétidslinjen</h2>
+      <div class="km-panel">
+        <p>Fra gamle ordtak og litterære uttrykk til dagens politiske og digitale språk. Utforsk dokumentert bruk, varianter og historiske forbindelser.</p>
+        <label for="km-era">Epoke</label><select id="km-era"><option value="">Alle epoker</option></select>
+        <label for="km-family">Temafamilie</label><select id="km-family"><option value="">Alle familier</option><option value="untagged">Ikke tematisk sortert</option></select>
+        <p id="km-family-description"></p>
+        <div id="km-timeline" aria-live="polite">Laster tidslinjen …</div>
+        <div class="km-actions" aria-label="Tidslinjens sider"><button id="km-time-prev" type="button" disabled>Forrige</button><span id="km-time-page" role="status"></span><button id="km-time-next" type="button" disabled>Neste</button></div>
+        <section aria-labelledby="km-journey-title">
+          <h3 id="km-journey-title">Klisjeenes betydningsvandring</h3>
+          <p>Følg dokumenterte brukseksempler på tvers av tid og samfunnsområder. Forbindelsene viser ikke nødvendigvis en direkte historisk utviklingslinje.</p>
+          <label for="km-journey-select">Velg en betydningsvandring</label><select id="km-journey-select"><option value="">Alle vandringer</option></select>
+          <div id="km-journeys" aria-live="polite">Laster …</div>
+        </section>
+      </div>
+    </section>
     <section class="sprak-felt" aria-labelledby="sprak-publisert">
       <h2 id="sprak-publisert">Publiserte språkartikler</h2>
       <div class="kategori-artikler-grid" id="sprakartikler-grid" aria-live="polite">

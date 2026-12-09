@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-08",
+  "selection": "Målrettede historiske eksempler, ikke et tilfeldig eller representativt medieutvalg. Kun korte ordrette uttrykk er registrert; ingen helartikkelmåling.",
+  "observations": [
+    {
+      "id": "obs-001",
+      "entry_id": "kl-00370",
+      "medium": "Dagbladet",
+      "published": "2026-02-17",
+      "url": "https://www.dagbladet.no/nyheter/rykker-ut-etter-vill-melding/84244941",
+      "quote": "Internett koker",
+      "placement": "Ingress",
+      "voice": "Redaksjonell formulering",
+      "context": "Sak om reaksjoner på en tidligere amerikansk presidents uttalelser om utenomjordisk liv.",
+      "analysis": "Metaforen fremstiller reaksjonene som omfattende. En mer presis formulering angir plattform, omfang og hva reaksjonene består i."
+    },
+    {
+      "id": "obs-002",
+      "entry_id": "kl-00370",
+      "medium": "Børsen (Dagbladet)",
+      "published": "2025-04-03",
+      "url": "https://borsen.dagbladet.no/bolig/nettet-koker-hva-faen/82912658",
+      "quote": "Nettet koker",
+      "placement": "Overskrift",
+      "voice": "Redaksjonell formulering",
+      "context": "Boligannonse i Sheffield omtalt etter kommentarer i Facebook-grupper.",
+      "analysis": "Uttrykket utvider en avgrenset reaksjon i bestemte grupper til et bilde av hele nettet. Artikkelen gir konkrete eksempler på kommentarer, men uttrykket alene angir ikke omfanget."
+    },
+    {
+      "id": "obs-003",
+      "entry_id": "kl-00370",
+      "medium": "Dagens.no",
+      "published": null,
+      "url": "https://www.dagens.no/teknologi-0/internett-koker-dette-betyr-emojien-med-dansende-jenter",
+      "quote": "Internett koker",
+      "placement": "Overskrift",
+      "voice": "Redaksjonell formulering",
+      "context": "Sak om tolkning av en emoji, med eksempler på reaksjoner.",
+      "analysis": "Formuleringen dramatiserer et avgrenset fenomen. Publiseringsdato er ikke synlig i den kontrollerte teksten; eksemplet kan ikke brukes i daterte trendmålinger."
+    },
+    {
+      "id": "obs-004",
+      "entry_id": "kl-00383",
+      "medium": "VG",
+      "published": "2021-02-04",
+      "url": "https://www.vg.no/sport/i/dlLXPw/silje-waade-skadet-igjen-frykter-det-verste",
+      "quote": "frykter det verste",
+      "placement": "Overskrift og direkte sitat",
+      "voice": "Intervjuobjekt; redaksjonell utvelgelse i overskrift",
+      "context": "Treneren uttrykker bekymring for en mulig alvorlig idrettsskade.",
+      "analysis": "Formuleringen er i dette tilfellet en forståelig uttrykt bekymring. At redaksjonen bruker sitatet i overskriften, gjør ikke utsagnet til journalistens egne ord."
+    }
+  ]
+}

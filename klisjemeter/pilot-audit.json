@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-08",
+  "baseline_revision": "7e3c74cfc7852b566c1f96699c94791589b60dda",
+  "candidate_revision": "53c9d918fa83d158118601cbc077f6c3e3b01ae0",
+  "status": "development_candidate",
+  "scope": "Isolert gjenkjenning av seks tidligere registrerte uttrykk, ikke ny brødtekstmåling. Kandidatregisteret er ikke importert. To av pilotens originalartikler var utilgjengelige ved direkte oppslag; indekserte utdrag bekrefter enkelte uttrykk, men ikke fullstendige ordmengder. Ny helartikkelmåling krever ny tilgang.",
+  "cases": [
+    {
+      "article_id": "pilot-001",
+      "phrase": "sperre opp øynene",
+      "old": [],
+      "candidate": [
+        "kl-01004"
+      ]
+    },
+    {
+      "article_id": "pilot-002",
+      "phrase": "i skrivende stund",
+      "old": [],
+      "candidate": [
+        "kl-01005"
+      ]
+    },
+    {
+      "article_id": "pilot-002",
+      "phrase": "tar kaka",
+      "old": [],
+      "candidate": [
+        "kl-01006"
+      ]
+    },
+    {
+      "article_id": "pilot-002",
+      "phrase": "klør seg i hodet",
+      "old": [],
+      "candidate": [
+        "kl-01007"
+      ]
+    },
+    {
+      "article_id": "pilot-002",
+      "phrase": "vakt internasjonal oppsikt",
+      "old": [],
+      "candidate": [
+        "kl-00374"
+      ]
+    },
+    {
+      "article_id": "pilot-002",
+      "phrase": "All PR er god PR",
+      "old": [],
+      "candidate": [
+        "kl-01008"
+      ]
+    }
+  ],
+  "source_checks": [
+    {
+      "phrase": "vakt internasjonal oppsikt",
+      "url": "https://www.forskning.no/alzheimer-bioteknologi-celler/omprogrammerer-celler-uten-kloning/1088824",
+      "medium": "forskning.no",
+      "date": "2002-05-02",
+      "placement": "Brødtekst",
+      "access": "Åpen originaltekst",
+      "entry_id": "kl-00374",
+      "old_match": false,
+      "candidate_match": true
+    },
+    {
+      "phrase": "All PR er god PR",
+      "url": "https://www.vg.no/rampelys/i/6xzWz/kommentar-kosekontroversen",
+      "medium": "VG",
+      "date": "2012-06-21",
+      "placement": "Ingress i kommentar",
+      "access": "Åpen originaltekst",
+      "entry_id": "kl-01008",
+      "old_match": false,
+      "candidate_match": true
+    },
+    {
+      "phrase": "sperre opp øynene",
+      "url": "https://www.dagbladet.no/nyheter/rykker-ut-etter-vill-melding/84244941",
+      "medium": "Dagbladet",
+      "date": "2026-02-17",
+      "placement": "Synlig indeksert artikkeltekst",
+      "access": "Indeksert tekst; direkte oppslag utilgjengelig",
+      "entry_id": "kl-01004",
+      "old_match": false,
+      "candidate_match": true
+    },
+    {
+      "phrase": "klør seg i hodet",
+      "url": "https://borsen.dagbladet.no/bolig/nettet-koker-hva-faen/82912658",
+      "medium": "Børsen",
+      "date": "2025-04-03",
+      "placement": "Synlig indeksert artikkeltekst",
+      "access": "Indeksert tekst; direkte oppslag utilgjengelig",
+      "entry_id": "kl-01007",
+      "old_match": false,
+      "candidate_match": true
+    }
+  ]
+}

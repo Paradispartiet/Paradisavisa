@@ -1,12 +1,70 @@
 # Språkredaksjonen – arbeidsflyt
 
-Språk er en fast underseksjon av Kultur. Den har fire stoffområder: språkartikler, språkkommentarer, klisjébiblioteket og språklige avdekkinger.
+Språk er en fast underseksjon av Kultur. Den har fem stoffområder: språkartikler, språkkommentarer, klisjébiblioteket, Klisjémeteret og språklige avdekkinger.
 
 ## Forbindelse til AHA
 
 Kanonisk register: EchoNet, `knowledge/klisjebibliotek/nb.json`. Ved kontroll 4. desember 2026 lå registeret på utviklingsgrenen `feat/klisjebibliotek`, ikke på main. [Kontrollert revisjon](https://github.com/Paradispartiet/EchoNet/blob/89059781a420b92065f5153276e2d73640f2fcce/knowledge/klisjebibliotek/nb.json) inneholder 100 oppføringer; samtlige har status utkast, fem har registrerte kilder. Dette er en intern kilde til artikkelideer, ikke en autoritativ språkhistorisk kilde.
 
 For hvert utvalg registreres ID, kildeversjon (commit), kontrollstatus, valgt sjanger og artikkelens egen analyse. Bevar originalens ID. Ikke bygg en separat redigerbar kopi av biblioteket i avisen. Ingen nettleseravhengighet av utviklingsgrenen; ingen automatisk import eller publisering. Når en stabil versjon er godkjent, vurder en kontrollert import av referanser.
+
+## Klisjémeteret – fast redaksjonell satsing
+
+Klisjémeteret hører til Kultur → Språk. Formålet er å synliggjøre klisjebruk i offentligheten, med særlig oppmerksomhet på artikler og medier med høy dokumentert klisjétetthet. AHA skal levere den felles analysemotoren og et versjonert, kanonisk bibliotek; avisen publiserer selvstendige redaksjonelle vurderinger.
+
+- Registrer originaladresse, medium, dato, sjanger, forfatter der kjent, analysetidspunkt, avgrensning og bibliotek-/motorversjon. Analyser brødtekst uten navigasjon, annonser og relaterte saker.
+- Marker uttrykk i korte, nødvendige sitater med lenke til originalen. Ikke republiser hele eksterne artikler uten tillatelse. Skill journalistens egen tekst fra gjengitte sitater og intervjuobjekters ord.
+- Skill automatiske kandidattreff fra redaksjonelt bekreftede klisjeer. Vurder bokstavelig bruk, ironi, kritisk omtale, relevante faguttrykk og om formuleringen er treffende. Tell overlappende varianter bare én gang.
+- Oppgi antall ord, kandidattreff, bekreftede treff, unike uttrykk og bekreftede treff per 100 ord (100 × treff / ord). Ingen score for tom tekst. Ingen påstand om innholdstomhet eller originalitet basert på treff alene.
+- Prioriter særlig tette tekster for nærlesning. Ved sammenligning av medier: sammenlign samme sjanger og tidsrom, oppgi utvalgsmetode, antall tekster og samlet ordmengde; ikke generaliser fra enkeltartikler. Ikke kall et medium klisjétungt uten representativt grunnlag. Kalibrer eventuelle terskler på et dokumentert sammenligningsgrunnlag før publisering.
+- Bruk samme metode på Paradisavisas egne artikler. Vis korreksjoner åpent.
+- Ingen automatisk publisering av treff eller rangeringer. Redaksjonell kilde- og kontekstkontroll kreves.
+
+V1 importerer en avledet, ikke-redigerbar distribusjonskopi fra [AHA-revisjon 7e3c74c](https://github.com/EchoNetAHA/AHA-EchoNet/tree/7e3c74cfc7852b566c1f96699c94791589b60dda): 1 000 uttrykk, 816 varianter og 700 oppføringer med kilder. Dette erstatter den eldre registerplasseringen beskrevet ovenfor som historisk notat. `klisjemeter/register.json` inneholder stabil ID, uttrykk, varianter, analysefelt, kildeantall, 849 kildehenvisninger med kontrollstatus og kildeforklaring, samt opphavsrevisjon; den uendrede AHA-matcheren er lokal. Oppdater kun ved kontrollert ny import fra AHA, ikke ved manuell redigering av kopien. Måleadapteren løser overlapp med lengste tekstspenn først, deretter tidligste posisjon og ID; alternative kandidater synliggjøres. Gul markering er automatisk kandidat, grønn er brukerbekreftet. Tekst behandles lokalt uten lagring i verktøyet. Test: `node tests/klisjemeter.test.cjs`. V2: Kildegrunnlaget åpnes per treff. Klisjéjakten rangerer brukerens manuelt gjennomgåtte artikler i den aktuelle nettleserøkten; originaladresse, medium, dato og sjanger kreves, sjangerfilter støttes. Ingen tekst eller sammenligning lagres permanent. Sammenligningen er et utvalg artikler, ikke en representativ medierangering. V3: `klisjemeter/observations.json` inneholder fire kildekontrollerte historiske uttrykk med kilde, publiseringsdato der bekreftet, plassering, stemme/avsender og egen analyse. Tre redaksjonelle formuleringer og ett sitat med redaksjonell overskriftsbruk. Dette er målrettet eksempelutvalg, ikke helartikkelmåling eller grunnlag for medierangering. Videre arbeid: nettadresseimport, representativt medieutvalg, tidsavgrensning og systematisk helartikkelmåling med skille mellom journalistens språk og sitater. Nettadresseimport må håndtere tilgang, opphavsrett og personvern; ingen omgåelse av betalingsmurer.
+
+## Pilot av brødtekstmåling – 8. desember 2026
+
+`klisjemeter/pilot.json` dokumenterer tre målrettet valgte nettartikler, med journalisttekst og sitater målt separat. Overskrifter og ingresser er utelatt. Tekst fra eksterne artikler er ikke lagret i sin helhet; bare målt ordmengde, korte uttrykk, kilde og metode. Tallene er basert på manuelt avgrenset synlig brødtekst og må etterprøves ved nye målinger. Ett automatisk kandidattreff og seks mulige registerhull ble identifisert. Null treff er ikke bevis på fravær av klisjeer. Registerhullene skal vurderes i AHA før en ny versjon importeres. Ingen medie- eller kvalitetsrangering før dekningsgrad, utvalg og kontekstkontroll er tilfredsstillende.
+
+## Etterkontroll av mediepiloten
+
+`klisjemeter/pilot-audit.json` sammenligner seks tidligere oversette uttrykk i publisert AHA-register og utviklingskandidaten fra [AHA PR #1256](https://github.com/EchoNetAHA/AHA-EchoNet/pull/1256). Resultat: 0/6 mot 6/6. Dette er uttrykkskontroll, ikke ny helartikkelmåling. Kandidaten importeres først fra merget revisjon. Direkte oppslag av to av pilotartiklene var utilgjengelig ved etterkontroll; tidligere ordmengder kan derfor ikke bekreftes på nytt. Indekserte utdrag bekrefter enkelte uttrykk. To ytterligere bruksbelegg er kontrollert i åpne originaltekster fra forskning.no (2002) og VG (2012).
+
+## V7 – ny publisert AHA-revisjon
+
+[AHA PR #1256](https://github.com/EchoNetAHA/AHA-EchoNet/pull/1256) er merget. Ny distribusjonskopi fra commit `a7028ea78508f0caaa159592fc01ab90c65ded91`: 1 005 oppføringer, 836 varianter, 706 med kilder, 856 kildehenvisninger. Alle eldre ID-er, varianter og kildehenvisninger bevart. Pilotens tidligere målinger beholdes med sin opprinnelige revisjon og markeres som historiske, ikke som ny måling. Seks tidligere oversette uttrykk gjenkjennes i det nye registeret.
+
+## V7 – egenkontroll og ny ekstern måling
+
+`self-audit.json` dokumenterer alle tolv nyhetstekstene i desemberpuljen (916 brødtekstord, null kandidattreff, ett overskriftstreff). `external-audit.json` dokumenterer én åpen forskning.no-artikkel (537 journalistord, 33 sitatord, ett kandidattreff). Begge bruker den nye AHA-revisjonen. Det tidligere utvalget på tre artikler beholder sin historiske revisjon. Ingen sammenstilling av tetthet på tvers av målemetoder, sjangre og tidsperioder.
+
+## Klisjétidslinjen – V1
+
+Egen del under Kultur → Språk. `klisjemeter/timeline.json` har 17 daterte punkter fordelt på åtte epoker, med 14 stabile AHA-ID-er. Skill ordrett belegg, variant, beslektet form, tradisjon og omstridt datering. Ikke tolk kildeår som opphav, første norske bruk eller tidspunkt for klisjéstatus. Historiske sitater er ofte kontrollert via ordbok eller sekundærkilde, ikke originalutgave. Wessels dikt har motstridende årstall i SNL og NAOB, begge vises. Én oppføring kan ha flere historiske punkter. Epokefilter gir kronologisk visning; utvalget er ikke frekvensstatistikk.
+
+## Klisjétidslinjen – V2
+
+Utvidet fra 17 til 42 daterte punkter med 37 unike AHA-ID-er, fordelt på de samme åtte epokene. 25 nye punkter er hentet fra allerede registrerte AHA-kildebelegg. Fire språkhistoriske kildesider er kontrollert på nytt (Descartes, tråd, hjul, nede); øvrige originale verk og avisutgaver er ikke kontrollert på nytt. Moderne visningsform må ikke leses som ordrett historisk sitat. Tre eldre punkter er presisert for å unngå usikre historiske ordformer og boktitler. Boksemetaforen nede for telling vises både i fotball (1972) og politikk (1985). Dette er daterte eksempler, ikke bevis for opphav eller frekvens.
+
+## Klisjétidslinjen – V3: 100 punkter
+
+Milepælen på 100 kuraterte historiske punkter er nådd: 91 unike AHA-ID-er, åtte epoker. 58 nye punkter bygger på tidligere registrerte AHA-kildebelegg; originalutgaver er ikke kontrollert på nytt i denne runden. Antikke og engelske forbilder, norske daterte belegg, historiske varianter og bokstavelig bruk er eksplisitt atskilt. Antikkens datering er omtrentlig. Fagbegreper og filosofiske utsagn er ikke automatisk klisjeer. Utvalget må ikke brukes som frekvensstatistikk eller dokumentasjon av når uttrykkene ble klisjeer. Epokefordeling: 2, 1, 4, 23, 25, 32, 8, 5. Videre prioritet: underrepresenterte eldre epoker, KI-alderen og tematisk sammenlikning av metaforer.
+
+## Klisjétidslinjen – V4
+
+125 historiske punkter, 114 uttrykk, ni redaksjonelle temafamilier. 77 uttrykk tematisk sortert, 37 foreløpig uten temafamilie. Ett uttrykk kan inngå i flere familier. Epoke og temafamilie kan kombineres i visningen. De 25 nye punktene bygger på eksisterende AHA-kilder, ikke ny kontroll av originalutgaver. Temafamiliene er redaksjonelle billed- og bruksforbindelser, ikke etymologiske slektstrær. Datering av antikk og bibelsk tradisjon er omtrentlig.
+
+## Klisjétidslinjen – V5: betydningsvandring
+
+150 historiske punkter, 135 unike uttrykk, ni familier med 96 tematisk sorterte uttrykk. Seks kuraterte betydningsvandringer med 15 referanser til eksisterende historiske punkter. Visningen lar leseren velge en vandring og se daterte belegg med kilde og bruksrolle. Vandringene er redaksjonelle sammenstillinger, ikke dokumentasjon av direkte historisk avstamning eller første bruk. 25 nye punkter bygger på allerede registrerte AHA-kilder; originalutgavene er ikke kontrollert på nytt.
+
+## Klisjétidslinjen – V6: maktens språk
+
+175 historiske punkter, 155 unike uttrykk, ti temafamilier med 121 tematisk sorterte uttrykk. Ny familie Makt, politikk og ansvar omfatter 29 uttrykk, uten automatisk å vurdere deres bruk som misvisende. Ni betydningsvandringer med 21 referanser til tidslinjepunkter; tre nye sammenstillinger om kollektiv innsats, nasjonalt slagord og arbeidslinjen. De 25 nye punktene bygger på eksisterende AHA-kildebelegg; originalkildene er ikke kontrollert på nytt. Actons to formuleringer stammer fra samme engelske brevveksling og må ikke regnes som uavhengige kilder.
+
+## Klisjétidslinjen – V7: 200 punkter og styringsspråk
+
+200 historiske punkter, 176 unike uttrykk, elleve familier med 142 tematisk sorterte uttrykk. Styring, omstilling og KI omfatter 30 uttrykk. Tolv betydningsvandringer med 27 referanser. De 25 nye punktene bygger på eksisterende AHA-kildebelegg; originalkildene er ikke kontrollert på nytt. Perioder i dokumenttitler vises som intervaller, ikke eksakte utgivelsesdatoer. Nettleser-CI for V6 feilet på 12 sekunders skjermbildetidsgrense i Språk, ikke på en innholdsassertion. V7 viser 20 historiske punkter per side, bevarer alle filtre og lar leseren bla gjennom hele datasettet. Første betydningsvandring vises som standard; alle kan fortsatt velges. Ny nettleser-CI må bekrefte reparasjonen.
 
 ## Produksjonsrekkefølge
 

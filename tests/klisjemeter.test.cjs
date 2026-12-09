@@ -1,0 +1,100 @@
+const assert=require("node:assert/strict");
+const {createMatcher}=require("../klisjemeter/ahaKlisjebibliotek.js");
+const {measure,summarize,rankArticles,safeHttps}=require("../klisjemeter/measure.js");
+const data=require("../klisjemeter/register.json");
+assert.equal(data.entries.length,1005);
+assert.equal(data.entries.reduce((n,e)=>n+e.variants.length,0),836);
+assert.equal(new Set(data.entries.map(e=>e.id)).size,1005);
+const matcher=createMatcher([{id:"a",expression:"i samme båt",variants:["i samme båt"]},{id:"b",expression:"samme båt",variants:[]}]);
+const r=measure("Vi er i samme båt. I samme båt!",matcher);
+assert.equal(r.words,8);assert.equal(r.hits.length,2);assert.equal(r.density,25);
+assert.equal(r.hits[0].text,"i samme båt");assert.deepEqual(r.hits[0].alternatives,["b"]);
+assert.deepEqual(summarize(r,new Set([0])),{count:1,unique:1,density:12.5});
+assert.equal(measure("",matcher).density,null);
+assert.equal(measure("i samme. båt",matcher).hits.length,0);
+assert.equal(measure("Tiden leger alle sår",createMatcher(data.entries)).hits.some(h=>h.entry_id==="kl-00001"),true);
+assert.equal(data.entries.reduce((n,e)=>n+e.sources.length,0),856);
+assert.equal(data.entries.filter(e=>e.sources.length).length,706);
+assert.ok(data.entries.every(e=>e.source_count===e.sources.length));
+const rows=[{title:"A",genre:"Nyhet",words:100,confirmedCount:3,confirmedDensity:3},{title:"B",genre:"Nyhet",words:200,confirmedCount:8,confirmedDensity:4},{title:"C",genre:"Kommentar",words:100,confirmedCount:10,confirmedDensity:10}];
+assert.deepEqual(rankArticles(rows,"Nyhet").map(r=>r.title),["B","A"]);
+assert.deepEqual(rankArticles(rows).map(r=>r.title),["C","B","A"]);
+assert.equal(safeHttps("javascript:alert(1)"),null);
+assert.equal(safeHttps("https://user:pass@example.org"),null);
+assert.equal(safeHttps("https://example.org/sak"),"https://example.org/sak");
+const observations=require("../klisjemeter/observations.json");
+assert.equal(observations.observations.length,4);
+assert.equal(new Set(observations.observations.map(o=>o.id)).size,4);
+for(const o of observations.observations){
+ assert.ok(safeHttps(o.url));
+ assert.ok(data.entries.some(e=>e.id===o.entry_id));
+ assert.ok(createMatcher(data.entries)(o.quote).some(h=>h.entry_id===o.entry_id));
+ assert.ok(o.voice&&o.placement&&o.analysis);
+}
+const pilot=require("../klisjemeter/pilot.json");
+assert.notEqual(pilot.revision,data.revision);
+assert.equal(pilot.articles.length,3);
+for(const p of pilot.articles){
+ assert.ok(safeHttps(p.url));assert.ok(p.editorial_words>0);assert.ok(p.quote_words>=0);
+ for(const hit of [...p.editorial_candidates,...p.quote_candidates])assert.ok(createMatcher(data.entries)(hit.quote).some(h=>h.entry_id===hit.entry_id));
+ for(const phrase of p.missing_candidates)assert.ok(createMatcher(data.entries)(phrase).length>0);
+}
+const audit=require("../klisjemeter/pilot-audit.json");
+assert.equal(audit.baseline_revision,pilot.revision);
+assert.notEqual(audit.baseline_revision,data.revision);
+assert.equal(audit.cases.length,6);
+for(const c of audit.cases){
+ assert.deepEqual(createMatcher(data.entries)(c.phrase).map(h=>h.entry_id),c.candidate);
+ assert.equal(c.old.length,0);assert.ok(c.candidate.length>0);
+}
+assert.equal(audit.source_checks.length,4);
+for(const s of audit.source_checks)assert.ok(safeHttps(s.url));
+const self=require("../klisjemeter/self-audit.json"),ext=require("../klisjemeter/external-audit.json");
+assert.equal(self.revision,data.revision);assert.equal(ext.revision,data.revision);
+assert.equal(self.articles.length,12);
+assert.equal(self.articles.reduce((n,x)=>n+x.words,0),916);
+assert.equal(self.articles.reduce((n,x)=>n+x.headline_candidates.length,0),1);
+for(const p of self.articles){assert.ok(safeHttps(p.url));assert.ok(p.words>0);for(const hit of p.headline_candidates)assert.ok(createMatcher(data.entries)(p.title).some(h=>h.entry_id===hit.entry_id));}
+assert.equal(ext.articles.length,1);
+for(const p of ext.articles){assert.ok(safeHttps(p.url));for(const hit of p.editorial_candidates)assert.ok(createMatcher(data.entries)(hit.quote).some(h=>h.entry_id===hit.entry_id));}
+const timeline=require("../klisjemeter/timeline.json");
+assert.equal(timeline.revision,data.revision);
+assert.equal(timeline.entries.length,200);
+assert.equal(new Set(timeline.entries.map(e=>e.id)).size,200);
+assert.equal(new Set(timeline.entries.map(e=>e.entry_id+':'+e.year)).size,200);
+assert.equal(new Set(timeline.entries.map(e=>e.entry_id)).size,176);
+assert.ok(timeline.entries.every((e,i)=>i===0||timeline.entries[i-1].year<=e.year));
+assert.equal(timeline.periods.length,8);
+for(const e of timeline.entries){
+ assert.ok(timeline.periods.some(p=>p.id===e.period));
+ const row=data.entries.find(x=>x.id===e.entry_id);assert.ok(row);
+ assert.ok(e.date&&e.kind&&e.note&&e.sources.length);
+ for(const s of e.sources){assert.ok(safeHttps(s.url));assert.ok(row.sources.some(x=>x.url===s.url&&x.verification==="verified"));}
+}
+assert.ok(timeline.entries.some(e=>e.kind==="omstridt datering"));
+assert.equal(timeline.families.length,11);
+assert.equal(new Set(timeline.families.map(f=>f.id)).size,11);
+const historicalIds=new Set(timeline.entries.map(e=>e.entry_id));
+for(const f of timeline.families){assert.ok(f.label&&f.description);assert.equal(new Set(f.entry_ids).size,f.entry_ids.length);for(const id of f.entry_ids)assert.ok(historicalIds.has(id));}
+assert.equal(new Set(timeline.families.flatMap(f=>f.entry_ids)).size,142);
+assert.equal(timeline.journeys.length,12);
+assert.equal(new Set(timeline.journeys.map(j=>j.id)).size,12);
+assert.equal(timeline.journeys.reduce((n,j)=>n+j.steps.length,0),27);
+const points=new Map(timeline.entries.map(e=>[e.id,e]));
+for(const j of timeline.journeys){assert.ok(j.title&&j.description&&j.steps.length>=2);assert.equal(new Set(j.steps.map(s=>s.point_id)).size,j.steps.length);let year=-Infinity;for(const s of j.steps){const p=points.get(s.point_id);assert.ok(p&&s.role);assert.ok(p.year>=year);year=p.year;}}
+assert.equal(timeline.families.find(f=>f.id==="power").entry_ids.length,29);
+assert.ok(timeline.journeys.some(j=>j.id==="national-slogan"));
+const {paginateTimeline}=require("../klisjemeter/measure.js");
+assert.equal(timeline.families.find(f=>f.id==="management").entry_ids.length,30);
+const pages=Array.from({length:10},(_,i)=>paginateTimeline(timeline,"","",i));
+assert.equal(pages[0].total,200);assert.equal(pages[0].pageCount,10);
+assert.ok(pages.every(p=>p.items.length===20));
+assert.deepEqual(pages.flatMap(p=>p.items.map(e=>e.id)),timeline.entries.map(e=>e.id));
+assert.equal(paginateTimeline(timeline,"","",99).index,9);
+assert.equal(paginateTimeline(timeline,"","",-1).index,0);
+const filtered=paginateTimeline(timeline,"present","management",0);
+assert.ok(filtered.total>0);assert.ok(filtered.items.every(e=>e.period==="present"&&timeline.families.find(f=>f.id==="management").entry_ids.includes(e.entry_id)));
+assert.equal(paginateTimeline(timeline,"ancient","management",0).total,0);
+assert.equal(paginateTimeline(timeline,"ancient","management",0).pageCount,1);
+assert.equal(paginateTimeline(timeline,"","untagged",0).unique,34);
+console.log("Klisjemeter: regression checks passed");

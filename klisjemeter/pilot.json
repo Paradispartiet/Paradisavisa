@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-08",
+  "revision": "7e3c74cfc7852b566c1f96699c94791589b60dda",
+  "method": "Målrettet pilot med tre tilgjengelige nettartikler valgt fra tidligere observasjoner. Synlig brødtekst er manuelt avgrenset; overskrift, ingress, mellomtitler, bilde-/videotekst, reklame og relaterte lenker er utelatt. Journalistens tekst (inkludert kildeintroduksjoner og gruppenavn) er skilt fra direkte sitater. Tekstsegmenter er avskilt med linjeskift. Kun kandidatmålinger; ingen kvalitetsdom eller medierangering. Tall gjelder den kontrollerte nettversjonen, ikke nødvendigvis en annen versjon av samme artikkel.",
+  "articles": [
+    {
+      "id": "pilot-001",
+      "medium": "Dagbladet",
+      "title": "Rykker ut etter vill melding",
+      "url": "https://www.dagbladet.no/nyheter/rykker-ut-etter-vill-melding/84244941",
+      "published": "2026-02-17",
+      "editorial_words": 112,
+      "quote_words": 99,
+      "editorial_candidates": [
+        {
+          "entry_id": "kl-00368",
+          "quote": "gått viralt"
+        }
+      ],
+      "quote_candidates": [],
+      "missing_candidates": [
+        "sperre opp øynene"
+      ],
+      "note": "Overskrift og ingress er ikke med i målingen. «Internett koker» finnes i ingressen. Den registrerte formuleringen om viral spredning kan også være en relevant beskrivelse; omfang og kontekst må vurderes før en klisjé bekreftes."
+    },
+    {
+      "id": "pilot-002",
+      "medium": "Børsen",
+      "title": "Nettet koker: - Hva faen?",
+      "url": "https://borsen.dagbladet.no/bolig/nettet-koker-hva-faen/82912658",
+      "published": "2025-04-03",
+      "editorial_words": 369,
+      "quote_words": 88,
+      "editorial_candidates": [],
+      "quote_candidates": [],
+      "missing_candidates": [
+        "i skrivende stund",
+        "tar kaka",
+        "klør seg i hodet",
+        "vakt internasjonal oppsikt",
+        "All PR er god PR"
+      ],
+      "note": "Siste uttrykk står i et direkte sitat, ikke journalistens egen tekst. Null automatiske treff betyr ikke at teksten er fri for klisjeer. Overskrift og ingress er utelatt."
+    },
+    {
+      "id": "pilot-003",
+      "medium": "Dagens.no",
+      "title": "Internett koker: Dette betyr emojien med «dansende jenter»",
+      "url": "https://www.dagens.no/teknologi-0/internett-koker-dette-betyr-emojien-med-dansende-jenter",
+      "published": null,
+      "editorial_words": 233,
+      "quote_words": 89,
+      "editorial_candidates": [],
+      "quote_candidates": [],
+      "missing_candidates": [],
+      "note": "Publiseringsdato ikke bekreftet. Overskriften inneholder et registrert uttrykk, men overskrifter er ikke en del av denne brødtekstmålingen."
+    }
+  ]
+}
