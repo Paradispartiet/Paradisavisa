@@ -94,6 +94,10 @@ Milepælen på 100 kuraterte historiske punkter er nådd: 91 unike AHA-ID-er, å
 
 326 historiske punkter, 263 unike uttrykk, 33 betydningsvandringer (77 referanser). Ni nye bibelske tradisjonspunkter, fire daterte oversettelses-/språkhistoriske punkter og tre norske bruksbelegg. Fem nye punkter med særskilt tidslinjeproveniens fra Bibelselskapet og SNL; øvrige bygger på tidligere verifiserte AHA-kilder. Sorteringsår 1 er en teknisk plassering, ikke tekstens opphavsår. Bispemøtets uttalelse fra 2007 er kontrollert via SNL, ikke originalprotokollen. Alle 310 tidligere punkter og 29 vandringer bevart. Fire nye vandringer. 17 sider med opptil 20 punkter. Full CI og produksjonskontroll gjenstår.
 
+## Klisjétidslinjen – V16: Shakespeare og La Fontaines fabler
+
+338 punkter, 274 unike uttrykk, 34 vandringer (79 referanser). Fem nye tidligmoderne litterære punkter direkte kontrollert i Folger Shakespeare Library og Institut de France: to i The Merchant of Venice (første trykk 1600), grønnøyd sjalusi i Othello (første trykk 1622, digital utgave med varianter), to fabler fra La Fontaines samling i 1668. Syv øvrige daterte norske litterære og journalistiske belegg fra AHA uten ny kontroll av originalutgavene. Ingen nye påstander om første forekomst eller direkte lånevei til norsk. Alle 326 tidligere punkter og 33 vandringer bevart. Full CI og produksjonskontroll gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
