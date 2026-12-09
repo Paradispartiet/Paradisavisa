@@ -90,6 +90,10 @@ Milepælen på 100 kuraterte historiske punkter er nådd: 91 unike AHA-ID-er, å
 
 310 punkter, 257 unike uttrykk, 29 betydningsvandringer (66 referanser). Ti nye daterte norske belegg kontrollert direkte i NAOBs oppslag ugle, havresekk, spade, bekk, glasshus og lov. Ordbokens sitater er kontrollert, ikke originalutgavene separat. Ugleformen fra 1822 og ulveformen fra 1829 viser samtidige varianter, ikke en omdannelsesdato. Spadevandringen er utvidet med norske belegg fra 1965 og 1976. To nye vandringer om ulv/ugle og glasshode/glasshus. Alle 300 tidligere punkter og eksisterende vandringsreferanser er bevart. 16 sider med opptil 20 punkter. Full CI og produksjonskontroll gjenstår.
 
+## Klisjétidslinjen – V15: bibelsk billedtradisjon og oversettelseshistorie
+
+326 historiske punkter, 263 unike uttrykk, 33 betydningsvandringer (77 referanser). Ni nye bibelske tradisjonspunkter, fire daterte oversettelses-/språkhistoriske punkter og tre norske bruksbelegg. Fem nye punkter med særskilt tidslinjeproveniens fra Bibelselskapet og SNL; øvrige bygger på tidligere verifiserte AHA-kilder. Sorteringsår 1 er en teknisk plassering, ikke tekstens opphavsår. Bispemøtets uttalelse fra 2007 er kontrollert via SNL, ikke originalprotokollen. Alle 310 tidligere punkter og 29 vandringer bevart. Fire nye vandringer. 17 sider med opptil 20 punkter. Full CI og produksjonskontroll gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
