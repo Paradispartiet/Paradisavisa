@@ -78,6 +78,10 @@ Milepælen på 100 kuraterte historiske punkter er nådd: 91 unike AHA-ID-er, å
 
 275 historiske punkter, 239 uttrykk, 184 tematisk sorterte uttrykk, 11 familier, 18 betydningsvandringer (41 referanser). Åtte nye punkter med særskilt tidslinjekildeproveniens: seks danske paralleller gjengitt på Sproget.dk fra Peder Laales samling (trykt 1506; ikke datering av hvert ordtak til 1300-tallet), ett middelengelsk belegg hos Chaucer (Harvard, linje 1410), én middelalderlatinsk parallell fra OEDs søkeresultat (ikke full originalkontroll). 17 øvrige nye punkter fra eksisterende AHA-kilder. 250 tidligere punkter bevart. Viser 14 sider. Ulike tall i fugleordtakets latinske og danske former vises som varianter, ikke bevis for en lånevei. Ingen nye norske førstebelegg påstås.
 
+## Klisjétidslinjen – V12: klær, gjensidighet og klokskap
+
+286 historiske punkter, 242 unike uttrykk, 18 middelalderpunkter, 11 temafamilier og 25 betydningsvandringer (55 referanser). Fire nye norrøne tematiske paralleller fra Håvamål, strofe 49, 22, 41 og 10. Strofene kontrollert mot VGSkoles digitale tekst; strofe 41 også mot UiOs kildegjengivelse. SNLs håndskriftdatering er brukt med uendret sorteringsår 1275, ikke som opphavsår. Kunnskapens verdi er en bred tankeparallell, ikke identisk med et utsagn om makt. Alle 282 tidligere punkter, 23 vandringer og AHA-registerets revisjon er bevart. Ny CI og produksjonskontroll gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
