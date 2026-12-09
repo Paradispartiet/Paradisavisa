@@ -1,0 +1,35 @@
+name: Desemberpulje 4 – lokal bildeimport
+on:
+  push:
+    branches:
+      - redaksjon/desemberpulje-4-2026-12-09
+    paths:
+      - scripts/import_desemberpulje4_bilder.py
+permissions:
+  contents: read
+jobs:
+  importer:
+    if: github.ref == 'refs/heads/redaksjon/desemberpulje-4-2026-12-09'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0
+      - run: python scripts/import_desemberpulje4_bilder.py --self-test
+      - run: python scripts/import_desemberpulje4_bilder.py
+      - name: Lagre kun utkastfiler
+        run: |
+          git diff --check
+          git add utkast/2026-12-09/desemberpulje-4 redaksjon/utkast/2026-12-09-desemberpulje-4-bildeplan.json redaksjon/utkast/2026-12-09-desemberpulje-4-notiser.json
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Importer lisensavklarte bilder til desemberpulje 4"
+            git push origin HEAD:refs/heads/redaksjon/desemberpulje-4-2026-12-09
+          fi
+          python -c 'import json; p=json.load(open("redaksjon/utkast/2026-12-09-desemberpulje-4-bildeplan.json")); assert sorted(p["confirmedIds"])==[1,2,3,4,7,8],p["importErrors"]'
