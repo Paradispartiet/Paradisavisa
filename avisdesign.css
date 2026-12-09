@@ -888,3 +888,10 @@ body.sport-side,body.notiser-side {padding-top:0}
   object-position: center;
   background: #202020;
 }
+
+/* Desemberpulje 3 – behold originalkomposisjonen i kort. */
+.avis-forside #hovedinnhold .hjul-card img[src$="/2026-12-09-afd-sachsen-anhalt-20261209.webp"],
+.arkiv-side .kategori-artikler-grid .hjul-card img[src$="/2026-12-09-afd-sachsen-anhalt-20261209.webp"],
+.avis-forside #hovedinnhold .hjul-card img[src$="/2026-12-09-storbritannia-sosiale-medier-20261209.webp"],
+.arkiv-side .kategori-artikler-grid .hjul-card img[src$="/2026-12-09-storbritannia-sosiale-medier-20261209.webp"],
+.notiser-side .notis-bilde img[src$="/notis-eia-oljeforbruk-20261208.webp"] {object-fit:contain}
