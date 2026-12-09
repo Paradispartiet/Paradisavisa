@@ -70,6 +70,10 @@ Milepælen på 100 kuraterte historiske punkter er nådd: 91 unike AHA-ID-er, å
 
 225 historiske punkter, 196 uttrykk, elleve temafamilier og 14 betydningsvandringer. 25 nye punkter, blant annet antikke forbilder, bibelsk billedtradisjon, Franklin (1748), norsk litteratur og Språkrådets historiske belegg. Seks nye punkter i antikk/bibelsk tradisjon. Omtrentlige antikke sorteringsår er ikke opprinnelsesår; utenlandske originaler er ikke norske bruksbelegg. Franklin-punktene bygger på samme tekst. Alle nye punkter bygger på tidligere registrerte AHA-kilder, uten ny kontroll av originalutgavene. V7 ble merget etter tre beståtte CI-kontroller i PR #305. V8 er en separat utviklingspakke.
 
+## Klisjétidslinjen – V9: middelalder og renessanse
+
+250 historiske punkter, 216 uttrykk, 11 familier (166 tematiserte uttrykk), 17 betydningsvandringer med 38 referanser. 25 nye punkter, hvorav fem med nye kildebelegg fra Notre Dame, Harvard, Oxford University Press og Folger Shakespeare Library. Disse har eksplisitt kildeproveniens `timeline_research`, kontrolltidspunkt og beleggsnotat; AHA-snapshot er uendret. Datering og kildetype skiller utenlandske paralleller fra norske belegg. Middelalderdekningen øker fra ett til fem punkter. 20 øvrige punkter bygger på eksisterende AHA-belegg uten ny originalkontroll. 1600–1700-tallsfilteret er omdøpt til Renessanse og tidlig nytid (1500–1799). Alle eldre punkter bevart. V8-regresjonen feilet fordi maktfamiliens tidligere telling (29) ikke var oppdatert til 31; V9 har 33 og oppdatert kontroll. 13 sider med maks 20 punkter. Full CI gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
