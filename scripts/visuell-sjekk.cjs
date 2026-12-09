@@ -1019,6 +1019,26 @@ async function run(){
         const info=await im.first().evaluate(async x=>{x.loading="eager";await Promise.race([x.decode().catch(()=>null),new Promise(r=>setTimeout(r,8000))]);return {loaded:x.complete&&x.naturalWidth>0,fit:getComputedStyle(x).objectFit};});
         check(info.loaded&&info.fit==="contain",label+": oljenotisens bilde");
       }
+      // Desemberpulje 4: seks individuelle bilder og fire utkast.
+      for(const [url,expected] of [["utkast/2026-12-09/desemberpulje-4/index.html",[1,2,3,4,7,8]],["utkast/2026-12-09/norske-kritiske-raavarer.html",[1]],["utkast/2026-12-09/pressefrihet-rsf.html",[2]],["utkast/2026-12-09/spotify-nedbemanning.html",[3]],["utkast/2026-12-09/flyruter-midtosten.html",[4]]]){
+        const res=await page.goto(base+"/"+url,{waitUntil:"domcontentloaded"});
+        check(res?.ok(),label+": desemberpulje 4 mangler "+url);
+        check(await page.locator("main h1").count()===1,label+": overskrift "+url);
+        check(await page.locator("figure[data-image-id]").count()===expected.length,label+": feil bildeantall "+url);
+        for(const id of expected){
+          const fig=page.locator('figure[data-image-id="'+id+'"]');
+          check(await fig.count()===1,label+": mangler individuelt bilde "+id);
+          if(await fig.count()!==1)continue;
+          const info=await fig.locator("img").evaluate(async im=>{
+            await Promise.race([im.decode().catch(()=>null),new Promise(r=>setTimeout(r,8000))]);
+            return {loaded:im.complete&&im.naturalWidth>0,fit:getComputedStyle(im).objectFit,alt:im.alt};
+          });
+          check(info.loaded&&info.fit==="contain"&&info.alt.length>0,label+": bildefeil "+url+" "+id);
+          check(await fig.locator("figcaption a").count()>=2,label+": mangler kilde/lisens "+id);
+        }
+        const width=await page.evaluate(()=>({doc:document.documentElement.scrollWidth,view:innerWidth}));
+        check(width.doc<=width.view+4,label+": horisontalt overløp "+url);
+      }
       await checkSprak(page,base,label);
       // Én løpende artikkelkø. Ingen mandag/onsdag/fredag-utgaver.
       await page.goto(base+"/utkast/index.html",{waitUntil:"domcontentloaded"});

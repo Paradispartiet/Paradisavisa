@@ -114,6 +114,8 @@ Kilde: https://www.regjeringen.no/no/aktuelt/mote-i-nasjonal-ressursgruppe-for-o
 
 ## 8. Desemberrekord for tordenvær i Hongkong
 
-Hongkongs observatorium registrerte 9. desember tordenvær ved hovedstasjonen for første gang i desember siden den komplette måleserien begynte i 1947. Det ble også utstedt gult regnvarsel. En enkelt værhendelse er ikke tilstrekkelig til å fastslå en klimaendring.
+Hongkongs observatorium registrerte 9. desember tordenvær ved hovedstasjonen for første gang i desember siden den komplette måleserien begynte i 1947. Det ble også utstedt regnvarsel på ravgult nivå. En enkelt værhendelse er ikke tilstrekkelig til å fastslå en klimaendring.
 
 Kilde: https://www.reuters.com/business/environment/hong-kong-issues-first-december-thunderstorm-warning-record-2026-12-09/
+
+Supplerende kilder for Hongkong: https://www.info.gov.hk/gia/wr/202612/09/P2026120900248.htm og https://news.rthk.hk/rthk/en/component/k2/1880848-20261209.htm?spTabChangeable=0 .
