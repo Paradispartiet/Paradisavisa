@@ -118,3 +118,7 @@ Alle ti språkartiklene er klargjort på arbeidsgrenen etter brukerens instruks 
 - [«Fremtidsrettet» – hvem eier fremtiden?](../artikler/2026-12-05-fremtidsrettet-hvem-eier-fremtiden-20261204.html)
 - [«Bærekraftig» – hva er det egentlig som skal vare?](../artikler/2026-12-05-baerekraftig-hva-skal-vare-20261204.html)
 - [«Det ble gjort feil» – når den som handler, forsvinner fra setningen](../artikler/2026-12-05-det-ble-gjort-feil-20261205.html)
+
+## Klisjétidslinjen – V11: Håvamål og norrøne paralleller
+
+282 punkter, 241 uttrykk, 23 betydningsvandringer (51 referanser), 15 sider. Syv nye kildekontrollerte tematiske paralleller fra Håvamål, strofe 7, 19, 29, 36, 59, 134 og 18, knyttet til eksisterende AHA-ID-er. Sorteringsår 1275 representerer andre halvdel av 1200-tallet (Codex Regius); det daterer ikke diktets tilblivelse eller norske førstebelegg. Kildene er VGSkoles publiserte oversettelse og SNLs håndskriftsdatering; originalmanuskriptet er ikke kontrollert. Fem nye sammenstillinger med senere norske belegg, uten påstand om direkte lånevei. Alle 275 tidligere punkter bevart.
