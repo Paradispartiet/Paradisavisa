@@ -122,6 +122,10 @@ Milepælen på 100 kuraterte historiske punkter er nådd: 91 unike AHA-ID-er, å
 
 500 punkter og 75 vandringer beholdt. Alle punktene har riktig epoke; seks historiske visningsvarianter ble undersøkt, og time-008 ble rettet til registerets nektende hovedform etter kontroll av NAOBs siterte Morgenbladet-belegg 1. oktober 1930. Originalavisen ikke kontrollert separat. Fem øvrige visningsvarianter beholdt. Harvard Center for Hellenic Studies er lagt til som ekstra tekstkilde til Hesiods krukke. Søk i tidslinjen etter uttrykk, varianter, år, kilde og kontekst kombinert med eksisterende epoke-/familiefilter og nytt kildegrunnlagsfilter; nullstillingsknapp, søk i betydningsvandringer og alfabetisk sortering; kildegrunnlag og kontrolltidspunkt vises der det finnes. Ingen nye punkter, ingen slettinger. Full CI og nettleserkontroll gjenstår.
 
+## Klisjétidslinjen – V23: 550 punkter
+
+550 punkter, 407 unike uttrykk, 86 vandringer (196 referanser). 50 nye punkter: tolv særskilt undersøkte (Aristoteles, Johannes 8 i 1930- og 2024-oversettelsene og ni Aasen-belegg fra 1881) samt 38 tidligere verifiserte AHA-belegg. Aasens digitale tekst er ikke kollasjonert mot faksimile; G-siden er ikke korrekturlest, derfor er beleggene parafrasert. Ingen dateringer av sikre opphav. 11 nye vandringer, to eldre vandringer utvidet uten tap av referanser. Alle 500 tidligere punkter bevart. Full CI og nettleserkontroll gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
