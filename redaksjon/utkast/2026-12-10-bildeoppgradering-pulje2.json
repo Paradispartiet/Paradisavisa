@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "status": "tre-illustrasjoner-klargjort-to-hovedbilder-en-sekundaer",
+  "status": "integrert-main-avventer-offentlig-verifisering",
   "assets": [
     {
       "id": "juleroser",
@@ -18,7 +18,7 @@
       "rightsNote": "Samlagets mediebank gir uttrykkelig mediebruk for omtale av pressemeldingen, uendret og i sin helhet. Teaterets egen side begrenser fri bruk til ikke-kommersiell omtale; ikke påstå generell fri lisens. Bruk original JPEG, ingen beskjæring, ingen konvertering, ingen reklame. Endelig avklaring av anvendelighet for Paradisavisa før offentlig aktivering. Medielisensen på den konkrete originalfilen ble lest direkte 10. desember. Redaksjonell omtale av samme Juleroser-produksjon, ikke reklame. Ved annen bruk kreves særskilt tillatelse. Ikke transformer bildet.",
       "localFileVerified": true,
       "localVisualChecked": true,
-      "approved": false,
+      "approved": true,
       "localPath": "redaksjon/forhandsvisning/bildeoppgradering-2026-12-10/juleroser.jpg",
       "width": 1080,
       "height": 1080,
@@ -28,9 +28,11 @@
       "gitBlobSha": "ca07e24d4fed5f864d3bc95085fe6b56ac1ba0f1",
       "visualNote": "Tre personer i gjennomarbeidet julemiljø, med juleheftet synlig. Original JPEG identisk med nedlasting.",
       "visualCheckDate": "2026-12-10",
-      "status": "klargjort-for-redaksjonell-bruk-med-samlagets-medielisens",
+      "status": "integrert-etter-redaktorens-fullfor",
       "proposedPublicPath": "Bilder/Artikler/2026-12-08-juleroser-20261203-juleroser.jpg",
-      "proposedDraftPath": "utkast/2026-12-07/bilder/desemberpulje-1-26-juleroser.jpg"
+      "proposedDraftPath": "utkast/2026-12-07/bilder/desemberpulje-1-26-juleroser.jpg",
+      "approvedDate": "2026-12-10",
+      "mergeReference": "PR #326"
     },
     {
       "id": "heroeya",
@@ -44,7 +46,7 @@
       "role": "hovedbildekandidat",
       "localFileVerified": true,
       "localVisualChecked": true,
-      "approved": false,
+      "approved": true,
       "localPath": "redaksjon/forhandsvisning/bildeoppgradering-2026-12-10/heroeya.webp",
       "width": 1600,
       "height": 902,
@@ -54,9 +56,11 @@
       "gitBlobSha": "788bd4b62eef9f6f16292e593a72d317ec239571",
       "visualNote": "Bredt industrilandskap med speiling i vannet. Relevant for råvareproduksjon og bedre saksforankring enn portrett.",
       "visualCheckDate": "2026-12-10",
-      "status": "hovedbilde-klargjort",
+      "status": "integrert-etter-redaktorens-fullfor",
       "proposedPublicPath": "Bilder/Artikler/2026-12-09-norske-kritiske-raavarer-20261209-heroeya.webp",
-      "proposedDraftPath": "utkast/2026-12-09/bilder/desemberpulje-4-01-heroeya.webp"
+      "proposedDraftPath": "utkast/2026-12-09/bilder/desemberpulje-4-01-heroeya.webp",
+      "approvedDate": "2026-12-10",
+      "mergeReference": "PR #326"
     },
     {
       "id": "fensfeltet",
@@ -70,7 +74,7 @@
       "role": "sekundaerillustrasjon",
       "localFileVerified": true,
       "localVisualChecked": true,
-      "approved": false,
+      "approved": true,
       "localPath": "redaksjon/forhandsvisning/bildeoppgradering-2026-12-10/fensfeltet.webp",
       "width": 1600,
       "height": 1130,
@@ -80,9 +84,11 @@
       "gitBlobSha": "5c947bc00f5c4d63b40e97bf26abc31a6c84f909",
       "visualNote": "Detaljfoto av geologisk prøve, egnet i artikkelens geologiske avsnitt.",
       "visualCheckDate": "2026-12-10",
-      "status": "sekundaerillustrasjon-klargjort",
+      "status": "integrert-etter-redaktorens-fullfor",
       "proposedPublicPath": "Bilder/Artikler/2026-12-09-norske-kritiske-raavarer-20261209-fensfeltet.webp",
-      "proposedDraftPath": "utkast/2026-12-09/bilder/desemberpulje-4-01-fensfeltet.webp"
+      "proposedDraftPath": "utkast/2026-12-09/bilder/desemberpulje-4-01-fensfeltet.webp",
+      "approvedDate": "2026-12-10",
+      "mergeReference": "PR #326"
     },
     {
       "id": "flyruter",
