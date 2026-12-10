@@ -130,6 +130,10 @@ Milepælen på 100 kuraterte historiske punkter er nådd: 91 unike AHA-ID-er, å
 
 650 punkter, 475 unike uttrykk, 100 vandringer (225 referanser). 100 nye punkter: ti særskilt undersøkte litterære og ordboksbelegg fra 1877–2011, blant annet Moltke Moe, Per Sivle, Kielland, Krog, Færøvik og Winsnes, samt 90 tidligere verifiserte AHA-belegg. Digitale transkripsjoner og ordbokssitater er kontrollert, ikke originaltrykkene. AHA-kilder er ikke kontrollert på nytt. Dateringer gjelder belegg, versjoner eller tydelig markerte intervaller; ikke første forekomst. 14 nye vandringer, alle 550 tidligere punkter og 86 vandringer bevart. Full CI og produksjonskontroll gjenstår.
 
+## Klisjétidslinjen – V25: 700 punkter og 125 vandringer
+
+700 punkter, 477 unike uttrykk, 125 vandringer (283 referanser). 50 nye punkter: syv særskilt undersøkte, med Homer/Dickinson College, SNL og NAOB som kilder, og 43 tidligere verifiserte AHA-belegg. Den romerske attribusjonen til Appius Claudius dateres med et sorteringsår, ikke en påstått tekstårsdatering. Kjeldstadlis artikkeltittel fra 1978 er bibliografisk kontrollert, ikke artikkelteksten. Ordbokssitater og AHA-kilder er ikke kontrollert mot originalutgavene i denne runden. 25 nye vandringer fra både nye og eksisterende daterte punkter, uten påstand om sikker utvikling eller felles opphav. Alle 650 tidligere punkter og 100 vandringer bevart. Full CI og produksjonskontroll gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
