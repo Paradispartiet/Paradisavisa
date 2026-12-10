@@ -1,7 +1,18 @@
 # Paradisavisa – redaksjonell bildehåndbok
-**Versjon:** 2.1 · **Dato:** 5. desember 2026 · **Bruk:** intern redaksjonell standard
+**Versjon:** 2.2 · **Dato:** 9. desember 2026 · **Bruk:** intern redaksjonell standard
 
 > **Hovedregel:** Ett gjennomarbeidet motiv med ekte rom, lys og mening er bedre enn ti ikoner. Illustrasjonen skal vise idéen – ikke skrive den. Et bilde som er godkjent i samtalen, skal publiseres som den faktiske godkjente bildefilen; et nytt SVG-utkast er ikke samme bilde.
+
+## Person i sammenheng og saksnære hovedbilder – 9. desember 2026
+
+Redaktørens tilbakemelding: «Bilde skal ha personen det handler om, men må være en pent bilde eller en illustrasjon, ikke kun et bilde av person». Iskantsonen, Løkkeveien og cruiseavgiften er uttrykkelig godkjente forbilder; bildet av Stortinget utenfor budsjettforliket er uttrykkelig avvist.
+
+- Når saken har en sentral navngitt person, skal personen være med i et gjennomarbeidet motiv, helst i handling eller relevant miljø. Et nakent presseportrett er en dokumentarisk reserve, ikke ferdig hovedbilde etter denne standarden.
+- Når saken handler om et politisk forlik, en kamp eller et kulturarrangement, vis de faktiske aktørene, hendelsen eller en kildeforankret illustrasjon. Et generisk bygg er ikke tilstrekkelig når handlingen er selve nyheten.
+- Steds-, natur- og infrastruktursaker: behold saksnære landskaps- og miljøbilder med god komposisjon. Ingen automatisk utskifting av gode bilder.
+- Prioriter autentiske bilder fra hendelsen; deretter relevante arkivfoto med presis datering; deretter tydelig merket original redaksjonell illustrasjon. Ikke konstruer et falskt dokumentarfoto. Hvis et rent portrett er eneste rettighetsavklarte alternativ, behold som midlertidig reserve og registrer forbedringsbehov.
+- Vurder estetikk, rom, lys, handlingskontekst, lesbarhet i bredt kortformat og faktisk bildeinnhold. Ikke strekk bilder, fyll tomrom med KI-genererte hendelsesdetaljer eller kutt ansikter for å oppnå 16:9. Velg et bredt originalmotiv der det er mulig.
+- Før bildebytte: åpne den faktiske kandidaten i tilstrekkelig oppløsning, dokumenter rettigheter, kreditering, eventuell arkivdato og bearbeiding. Behold tidligere original og oppdater forsidekort, artikkel, delingsmetadata og utkastregister konsistent; kontroller offentlig utrulling. Ikke bruk miniatyr fra bildearkivet som fullverdig hovedbilde.
 
 ## Visuell variasjon er et godkjenningskrav – 5. desember 2026
 

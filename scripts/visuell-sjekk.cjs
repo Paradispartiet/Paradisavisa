@@ -949,7 +949,7 @@ async function run(){
       }
       await page.goto(base+"/nyheter.html",{waitUntil:"domcontentloaded"});
       await page.locator("[data-artikkelkategori] a.hjul-card").first().waitFor({timeout:10000});
-      for(const src of ["Bilder/Artikler/2026-12-08-fn-generalsekretaer-20261208.webp","Bilder/Artikler/2026-12-08-new-york-times-grok-soksmal-20261208.webp"]){
+      for(const src of ["Bilder/Artikler/2026-12-08-fn-generalsekretaer-20261208-situasjon.webp","Bilder/Artikler/2026-12-08-new-york-times-grok-soksmal-20261208-situasjon.webp"]){
         const pic=page.locator('img[src$="/'+src.split("/").pop()+'"]');
         check(await pic.count()>0,label+": portrett mangler i nyhetsarkiv "+src);
         if(await pic.count())check(await pic.first().evaluate(im=>getComputedStyle(im).objectFit)==="contain",label+": nyhetsportrett beskjæres "+src);
@@ -1007,7 +1007,7 @@ async function run(){
       }
       await page.goto(base+"/nyheter.html",{waitUntil:"domcontentloaded"});
       await page.locator("[data-artikkelkategori] a.hjul-card").first().waitFor({timeout:10000});
-      for(const name of ["2026-12-09-afd-sachsen-anhalt-20261209.webp","2026-12-09-storbritannia-sosiale-medier-20261209.webp"]){
+      for(const name of ["2026-12-09-afd-sachsen-anhalt-20261209.webp","2026-12-09-storbritannia-sosiale-medier-20261209-situasjon.webp"]){
         const im=page.locator('img[src$="/'+name+'"]');
         check(await im.count()>0,label+": desemberpulje 3 mangler nyhetskort "+name);
         if(await im.count())check(await im.first().evaluate(x=>getComputedStyle(x).objectFit)==="contain",label+": nyhetskort beskjæres "+name);
@@ -1061,6 +1061,18 @@ async function run(){
         await page.goto(base+"/notiser.html",{waitUntil:"domcontentloaded"});
         const im=page.locator('img[src$="/'+n.name+'"]');await im.first().waitFor({timeout:10000});
         const info=await im.first().evaluate(async x=>{x.loading="eager";await Promise.race([x.decode().catch(()=>null),new Promise(r=>setTimeout(r,8000))]);return {loaded:x.complete&&x.naturalWidth>0,fit:getComputedStyle(x).objectFit};});check(info.loaded&&info.fit==="contain",label+": notisbilde "+n.id);
+      }
+      // Bildeoppgradering: kontroller de fire nye situasjonsbildene.
+      for(const s of [{"url":"artikler/2026-12-09-storbritannia-sosiale-medier-20261209.html","image":"Bilder/Artikler/2026-12-09-storbritannia-sosiale-medier-20261209-situasjon.webp"},{"url":"artikler/2026-12-08-fn-generalsekretaer-20261208.html","image":"Bilder/Artikler/2026-12-08-fn-generalsekretaer-20261208-situasjon.webp"},{"url":"artikler/2026-12-08-norge-wales-vm-20261205.html","image":"Bilder/Artikler/2026-12-08-norge-wales-vm-20261205-situasjon.webp"},{"url":"artikler/2026-12-08-new-york-times-grok-soksmal-20261208.html","image":"Bilder/Artikler/2026-12-08-new-york-times-grok-soksmal-20261208-situasjon.webp"}]) {
+        const res=await page.goto(base+"/"+s.url,{waitUntil:"domcontentloaded"});
+        check(res?.ok(),label+": oppgradert artikkel mangler "+s.url);
+        const im=page.locator("figure.av-hovedbilde img");
+        check(await im.count()===1,label+": feil hovedbilde "+s.url);
+        if(await im.count()===1){
+          const info=await im.evaluate(async im=>{await Promise.race([im.decode().catch(()=>null),new Promise(r=>setTimeout(r,8000))]);return {src:im.getAttribute("src"),loaded:im.complete&&im.naturalWidth>0,fit:getComputedStyle(im).objectFit};});
+          check(info.src==="../"+s.image&&info.loaded&&info.fit==="contain",label+": oppgradert bilde feil "+s.url);
+        }
+        check(await page.locator("figure.av-hovedbilde figcaption a").count()>=2,label+": kreditering mangler "+s.url);
       }
       await checkSprak(page,base,label);
       // Én løpende artikkelkø. Ingen mandag/onsdag/fredag-utgaver.
