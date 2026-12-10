@@ -1,0 +1,5 @@
+# Publiseringsport – Pages før filverifisering
+
+10. desember 2026. Den nåværende offentlige kontrollen starter før den innebygde Pages-jobben har fullført. I kontroll 48509498496 ga verifikasjonen opp 15 minutter før Pages var ferdig; samme kontroll bestod etter utrulling. Nyere 48542117394 har samme observerte situasjon: Pages stod fortsatt i kø da kontrollen feilet.
+
+Endringen beholder eksisterende push-trigger og manuell kjøring, men avventer en vellykket Pages-jobb for eksakt SHA på main gjennom GitHubs lesbare Actions-API. Ingen endring av Pages-innstillinger, ingen avbrytelse av deployer, ingen omgåelse av byte-for-byte-kontroll. Kø kan vare opptil 70 minutter før tydelig timeout; ulempen er at verifikasjonsrunneren er opptatt under ventingen. Concurrency-regelen er uendret. Ni isolerte tester dekker feil commit, feil gren, kø, feil og vellykket utrulling, samt tidsgrensen. Ikke produksjonsaktivert før CI og integrering. Den pågående budsjettimporten og Pages-jobben er ikke endret.
