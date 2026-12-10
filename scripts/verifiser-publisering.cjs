@@ -23,6 +23,8 @@ const required = ["index.html", "styles.css", "avisdesign.css",
   "Bilder/Artikler/2026-11-07-ronaldo-hovedbilde-portrett.webp",
   "Bilder/Artikler/2026-11-06-ronaldo-symbolmettet-analyse.webp"];
 required.push(...["artikler/2026-12-09-norske-kritiske-raavarer-20261209.html","Bilder/Artikler/2026-12-09-norske-kritiske-raavarer-20261209.webp","artikler/2026-12-09-pressefrihet-rsf-20261209.html","Bilder/Artikler/2026-12-09-pressefrihet-rsf-20261209.webp","artikler/2026-12-09-spotify-nedbemanning-20261209.html","Bilder/Artikler/2026-12-09-spotify-nedbemanning-20261209.webp","artikler/2026-12-09-flyruter-midtosten-20261209.html","Bilder/Artikler/2026-12-09-flyruter-midtosten-20261209.webp","bilder/notiser/notis-okologisk-jordbruk-20261209.webp","bilder/notiser/notis-hongkong-tordenvaer-20261209.webp"]);
+// Fire godkjente hovedbilder fra PR #316.
+required.push(...["artikler/2026-12-09-storbritannia-sosiale-medier-20261209.html","Bilder/Artikler/2026-12-09-storbritannia-sosiale-medier-20261209-situasjon.webp","artikler/2026-12-08-fn-generalsekretaer-20261208.html","Bilder/Artikler/2026-12-08-fn-generalsekretaer-20261208-situasjon.webp","artikler/2026-12-08-norge-wales-vm-20261205.html","Bilder/Artikler/2026-12-08-norge-wales-vm-20261205-situasjon.webp","artikler/2026-12-08-new-york-times-grok-soksmal-20261208.html","Bilder/Artikler/2026-12-08-new-york-times-grok-soksmal-20261208-situasjon.webp"]);
 const changed = [];
 
 if (eventPath && fs.existsSync(eventPath)) {

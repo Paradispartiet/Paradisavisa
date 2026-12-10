@@ -1,0 +1,36 @@
+name: Budsjettfoto – ordinær arkivnedlasting
+on:
+  push:
+    branches:
+      - redaksjon/bildeoppgradering-restanse-2026-12-10
+    paths:
+      - scripts/hent-budsjettfoto-20261210.cjs
+permissions:
+  contents: read
+jobs:
+  kandidat:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm install --no-save playwright@1.56.1
+      - run: npx playwright install --with-deps --only-shell chromium
+      - run: python -m pip install Pillow==11.3.0
+      - run: node --check scripts/hent-budsjettfoto-20261210.cjs
+      - run: node scripts/hent-budsjettfoto-20261210.cjs
+      - run: python scripts/valider-budsjettfoto-20261210.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: budsjettfoto-kandidat-og-kontroll
+          path: |
+            qa-budsjettfoto/*.webp
+            qa-budsjettfoto/download-report.json
+          if-no-files-found: warn
+          retention-days: 7
