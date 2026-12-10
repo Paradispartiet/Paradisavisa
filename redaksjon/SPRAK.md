@@ -126,6 +126,10 @@ Milepælen på 100 kuraterte historiske punkter er nådd: 91 unike AHA-ID-er, å
 
 550 punkter, 407 unike uttrykk, 86 vandringer (196 referanser). 50 nye punkter: tolv særskilt undersøkte (Aristoteles, Johannes 8 i 1930- og 2024-oversettelsene og ni Aasen-belegg fra 1881) samt 38 tidligere verifiserte AHA-belegg. Aasens digitale tekst er ikke kollasjonert mot faksimile; G-siden er ikke korrekturlest, derfor er beleggene parafrasert. Ingen dateringer av sikre opphav. 11 nye vandringer, to eldre vandringer utvidet uten tap av referanser. Alle 500 tidligere punkter bevart. Full CI og nettleserkontroll gjenstår.
 
+## Klisjétidslinjen – V24: 650 punkter og 100 vandringer
+
+650 punkter, 475 unike uttrykk, 100 vandringer (225 referanser). 100 nye punkter: ti særskilt undersøkte litterære og ordboksbelegg fra 1877–2011, blant annet Moltke Moe, Per Sivle, Kielland, Krog, Færøvik og Winsnes, samt 90 tidligere verifiserte AHA-belegg. Digitale transkripsjoner og ordbokssitater er kontrollert, ikke originaltrykkene. AHA-kilder er ikke kontrollert på nytt. Dateringer gjelder belegg, versjoner eller tydelig markerte intervaller; ikke første forekomst. 14 nye vandringer, alle 550 tidligere punkter og 86 vandringer bevart. Full CI og produksjonskontroll gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
