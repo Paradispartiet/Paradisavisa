@@ -26,6 +26,7 @@ required.push(...["artikler/2026-12-09-norske-kritiske-raavarer-20261209.html","
 // Fire godkjente hovedbilder fra PR #316.
 required.push(...["artikler/2026-12-09-storbritannia-sosiale-medier-20261209.html","Bilder/Artikler/2026-12-09-storbritannia-sosiale-medier-20261209-situasjon.webp","artikler/2026-12-08-fn-generalsekretaer-20261208.html","Bilder/Artikler/2026-12-08-fn-generalsekretaer-20261208-situasjon.webp","artikler/2026-12-08-norge-wales-vm-20261205.html","Bilder/Artikler/2026-12-08-norge-wales-vm-20261205-situasjon.webp","artikler/2026-12-08-new-york-times-grok-soksmal-20261208.html","Bilder/Artikler/2026-12-08-new-york-times-grok-soksmal-20261208-situasjon.webp"]);
 required.push(...["artikler/2026-12-09-norske-kritiske-raavarer-20261209.html","Bilder/Artikler/2026-12-09-norske-kritiske-raavarer-20261209-heroeya.webp","Bilder/Artikler/2026-12-09-norske-kritiske-raavarer-20261209-fensfeltet.webp","artikler/2026-12-08-juleroser-20261203.html","Bilder/Artikler/2026-12-08-juleroser-20261203-juleroser.jpg"]);
+required.push(...["artikler/2026-12-08-statsbudsjettet-2027-20261207.html", "Bilder/Artikler/2026-12-08-statsbudsjettet-2027-20261207-pressekonferanse.webp"]);
 const changed = [];
 
 if (eventPath && fs.existsSync(eventPath)) {
