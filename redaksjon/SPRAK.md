@@ -102,6 +102,10 @@ Milepælen på 100 kuraterte historiske punkter er nådd: 91 unike AHA-ID-er, å
 
 350 punkter, 279 unike uttrykk, 39 vandringer (91 referanser). Åtte nye særskilt kildekontrollerte punkter: Avianus ca. 400, Plutark ca. 100, Aristoteles 300-tallet f.Kr., Babrius rundt 100, Piers Plowman B-versjonen ca. 1377–1381 og tre fabler i 1919-utgaven som Library of Congress har bearbeidet digitalt. Dateringen gjelder bevarte tekster, utgaver eller tydelig angitte sorteringsår, ikke sikre opphavsår. Avianus og Babrius kontrollert via forskningsformidling/fagartikkel, ikke originale utgaver. Fire nye norske daterte belegg fra AHA. Fem nye betydningsvandringer. Alle 338 gamle punkter og 34 vandringer bevart. Full CI og produksjonskontroll gjenstår.
 
+## Klisjétidslinjen – V18: Aasens ordtak og nordiske varianter
+
+363 punkter, 283 unike uttrykk, 43 vandringer (99 referanser). Tolv nye norske belegg fra Aasens Ordtøke (1868, Lauvduskar s. 109–112) og Norske Ordsprog (1881, B), kontrollert i digitale transkripsjoner, ikke kollasjonert mot faksimile. Syv varianter og fem norske tematiske paralleller; sistnevnte merkes særskilt og etablerer ikke direkte avstamning. Ett dansk belegg fra Grundtvigs samling 1845 via SNL, originalutgaven ikke kontrollert separat. Fire nye vandringer. Alle 350 tidligere punkter og 39 vandringer bevart. Full CI og produksjonskontroll gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
