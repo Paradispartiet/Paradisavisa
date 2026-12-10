@@ -11,12 +11,13 @@ concurrency:
 
 permissions:
   contents: read
+  actions: read
 
 jobs:
   offentlig-side:
     name: Sammenlign GitHub Pages med siste main
     runs-on: ubuntu-24.04
-    timeout-minutes: 16
+    timeout-minutes: 90
     steps:
       - name: Hent koden fra siste main
         uses: actions/checkout@v4
@@ -24,5 +25,11 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Vent på publisering og kontroller offentlig side
+      - name: Test publiseringsporten
+        run: node --test tests/vent-pa-pages.test.cjs
+      - name: Vent på vellykket Pages-utrulling for nøyaktig commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/vent-pa-pages.cjs
+      - name: Kontroller offentlig side etter utrulling
         run: node scripts/verifiser-publisering.cjs

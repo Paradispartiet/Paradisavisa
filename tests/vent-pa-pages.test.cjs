@@ -1,0 +1,14 @@
+"use strict";
+const test=require("node:test"),assert=require("node:assert/strict");
+const {decide,waitForPages}=require("../scripts/vent-pa-pages.cjs");
+const sha="a".repeat(40);
+const run=(x={})=>({id:1,head_sha:sha,head_branch:"main",name:"pages build and deployment",status:"completed",conclusion:"success",created_at:"2026-12-10T10:00:00Z",...x});
+test("missing deploy waits",()=>assert.equal(decide([],sha).state,"waiting"));
+test("other commit and other workflow never pass",()=>assert.equal(decide([run({head_sha:"b".repeat(40)}),run({name:"Artikkeltest"})],sha).state,"waiting"));
+test("PR branch does not pass",()=>assert.equal(decide([run({head_branch:"feature"})],sha).state,"waiting"));
+test("queued or running deploy waits",()=>{for(const status of ["queued","in_progress"])assert.equal(decide([run({status,conclusion:null})],sha).state,"waiting")});
+test("failed and cancelled deployments fail",()=>{for(const conclusion of ["failure","cancelled"])assert.equal(decide([run({conclusion})],sha).state,"failed")});
+test("newer run takes precedence",()=>assert.equal(decide([run(),run({id:2,status:"queued",created_at:"2026-12-10T11:00:00Z"})],sha).state,"waiting"));
+test("matching successful deployment opens gate",()=>assert.equal(decide([run()],sha).state,"ready"));
+test("wait until actual success",async()=>{let calls=0,t=0;await waitForPages({sha,getRuns:async()=>++calls===3?[run()]:[],now:()=>t,sleep:async ms=>{t+=ms},limit:100,interval:10,log:()=>{}});assert.equal(calls,3)});
+test("timeout fails, never claims success",async()=>{let t=0;await assert.rejects(waitForPages({sha,getRuns:async()=>[],now:()=>t,sleep:async ms=>{t+=ms},limit:20,interval:10,log:()=>{}}),/ikke fullført/)});
