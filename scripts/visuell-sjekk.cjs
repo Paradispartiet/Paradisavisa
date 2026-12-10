@@ -1083,6 +1083,18 @@ async function run(){
         if(await im.count()===1){const info=await im.evaluate(async x=>{await x.decode().catch(()=>null);return {src:x.getAttribute("src"),loaded:x.complete&&x.naturalWidth>0,fit:getComputedStyle(x).objectFit};});check(info.src==="../"+s.image&&info.loaded&&info.fit==="contain",label+": hovedbilde "+s.url);}
         if(s.secondary){const sec=page.locator('figure[data-secondary-image="fensfeltet"] img');check(await sec.count()===1,label+": sekundærillustrasjon");if(await sec.count()===1)check(await sec.evaluate(async x=>{await x.decode().catch(()=>null);return x.complete&&x.naturalWidth>0}),label+": sekundærillustrasjon kunne ikke lastes");}
       }
+      // Budsjettforliket: kontroller det ekte pressebildet.
+      {
+        const res=await page.goto(base+"/"+"artikler/2026-12-08-statsbudsjettet-2027-20261207.html",{waitUntil:"domcontentloaded"});
+        check(res?.ok(),label+": budsjettartikkel");
+        const im=page.locator("figure.av-hovedbilde img");
+        check(await im.count()===1,label+": budsjettbildeantall");
+        if(await im.count()===1){
+          const info=await im.evaluate(async x=>{await x.decode().catch(()=>null);return {src:x.getAttribute("src"),loaded:x.complete&&x.naturalWidth===1600&&x.naturalHeight===1068,fit:getComputedStyle(x).objectFit};});
+          check(info.loaded&&info.fit==="contain"&&info.src==="../"+"Bilder/Artikler/2026-12-08-statsbudsjettet-2027-20261207-pressekonferanse.webp",label+": budsjettbilde");
+        }
+        check((await page.locator("figure.av-hovedbilde figcaption").innerText()).includes("Peter Mydske/Stortinget"),label+": kreditering");
+      }
       await checkSprak(page,base,label);
       // Én løpende artikkelkø. Ingen mandag/onsdag/fredag-utgaver.
       await page.goto(base+"/utkast/index.html",{waitUntil:"domcontentloaded"});

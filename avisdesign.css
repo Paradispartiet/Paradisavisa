@@ -923,3 +923,7 @@ body.sport-side,body.notiser-side {padding-top:0}
 .arkiv-side .hjul-card img[src$="/2026-12-09-norske-kritiske-raavarer-20261209-heroeya.webp"],
 .avis-forside #hovedinnhold .hjul-card img[src$="/2026-12-08-juleroser-20261203-juleroser.jpg"],
 .arkiv-side .hjul-card img[src$="/2026-12-08-juleroser-20261203-juleroser.jpg"] {object-fit:contain !important;object-position:center}
+
+/* Budsjettforliket: behold hele pressefotografiet. */
+.avis-forside #hovedinnhold .hjul-card img[src$="/2026-12-08-statsbudsjettet-2027-20261207-pressekonferanse.webp"],
+.arkiv-side .hjul-card img[src$="/2026-12-08-statsbudsjettet-2027-20261207-pressekonferanse.webp"] {object-fit:contain;object-position:center}

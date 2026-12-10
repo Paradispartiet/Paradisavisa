@@ -2,7 +2,7 @@ name: Budsjettfoto – ordinær arkivnedlasting
 on:
   push:
     branches:
-      - redaksjon/bildeoppgradering-restanse-2026-12-10
+      - redaksjon/budsjettfoto-formatdialog-2026-12-10
     paths:
       - scripts/hent-budsjettfoto-20261210.cjs
 permissions:

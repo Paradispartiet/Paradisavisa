@@ -1,0 +1,39 @@
+name: Budsjettfoto – overfør verifisert pressefoto
+on:
+  push:
+    branches: ["redaksjon/budsjettfoto-formatdialog-2026-12-10"]
+    paths: ["scripts/integrer-budsjettfoto-20261210.py"]
+permissions:
+  actions: read
+  contents: read
+jobs:
+  overfor:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: budsjettfoto-kandidat-og-kontroll
+          run-id: 48547035286
+          github-token: ${{ github.token }}
+          path: qa-budsjettfoto-overforing
+      - run: python -m pip install Pillow==11.3.0
+      - run: python scripts/integrer-budsjettfoto-20261210.py
+      - name: Kontroller kode og lagre atomisk
+        run: |
+          node --check scripts/verifiser-publisering.cjs
+          node --check scripts/visuell-sjekk.cjs
+          git diff --check
+          git add "redaksjon/forhandsvisning/bildeoppgradering-2026-12-10/STT-23981.webp" "Bilder/Artikler/2026-12-08-statsbudsjettet-2027-20261207-pressekonferanse.webp" "utkast/2026-12-07/bilder/desemberpulje-1-01-pressekonferanse.webp" "artikler/2026-12-08-statsbudsjettet-2027-20261207.html" "utkast/2026-12-07/statsbudsjettet-2027.html" utkast/artikler.json Nyhetshjul.json avisdesign.css scripts/verifiser-publisering.cjs scripts/visuell-sjekk.cjs "redaksjon/utkast/2026-12-10-budsjettfoto-publiseringsplan.json"
+          git diff --cached --stat
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Integrer verifisert pressefoto av budsjettforliket på produksjonsgrenen"
+          git push origin HEAD:refs/heads/redaksjon/budsjettfoto-formatdialog-2026-12-10

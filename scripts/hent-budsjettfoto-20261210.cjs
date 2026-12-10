@@ -41,21 +41,45 @@ async function main(){
     const actions=details.filter(x=>x.visible&&(/^(Last ned fil)(?:\s+Last ned fil)?$/i.test(x.text)||x.title==="Last ned fil"||x.aria==="Last ned fil")&&(x.tag==="A"||x.tag==="BUTTON"||x.role==="button"));
     result.controls=details.filter(x=>/Last ned|download/i.test([x.title,x.aria,x.text].join(" "))).slice(0,20);
     if(actions.length!==1)throw Error("No unique visible clickable download control: "+actions.length);
-    await candidates.nth(actions[0].i).click({timeout:7000});
-    const medium=page.getByText(/Medium\s*\(JPG\).*1920\s*x\s*1281/i).filter({visible:true});
-    if(await medium.count()!==1)throw Error("No unique medium download option");
-    const evt=page.waitForEvent("download",{timeout:15000}).catch(()=>null);
-    await medium.click({timeout:7000});
-    let file=await Promise.race([evt,new Promise(r=>setTimeout(()=>r(null),2000))]);
-    if(!file){
-      const dialog=page.getByRole("dialog").filter({visible:true});
-      if(await dialog.count()===1){
-       const btn=dialog.getByRole("button",{name:/^(Last ned|Last ned fil)$/i});
-       if(await btn.count()===1)await btn.click({timeout:5000});
-      }
-      file=await evt;
+    await candidates.nth(actions[0].i).click({timeout:15000});
+    // The public format dialog contains three independent checkboxes.
+    const medium=page.getByText(/Medium\s*\(JPG\)\s*\(1920\s*x\s*1281\)/i).filter({visible:true});
+    await medium.waitFor({state:"visible",timeout:10000});
+    if(await medium.count()!==1)throw Error("No unique medium format label");
+    let dialog=medium;
+    for(let i=0;i<8;i++){
+      const t=await dialog.innerText().catch(()=> "");
+      if(t.includes("Velg formater")&&t.includes("Beskjær")&&await dialog.locator('input[type="checkbox"]').count()===3)break;
+      dialog=dialog.locator("..");
     }
-    if(!file)throw Error("Public medium download did not complete");
+    const boxes=dialog.locator('input[type="checkbox"]');
+    if(await boxes.count()!==3)throw Error("Cannot isolate format dialog");
+    const labels=await boxes.evaluateAll(es=>es.map(el=>({checked:el.checked,label:[...el.labels||[]].map(l=>l.textContent.trim()).join(" ")||el.parentElement.textContent.trim()})));
+    result.formats=labels;
+    const mi=labels.findIndex(x=>/Medium\s*\(JPG\).*1920\s*x\s*1281/i.test(x.label));
+    if(mi<0||!labels.some(x=>/^Original/i.test(x.label))||!labels.some(x=>/^Liten/i.test(x.label)))throw Error("Format labels not verified");
+    // The native inputs are hidden. Click their visible associated labels.
+    for(const i of [mi,...[0,1,2].filter(i=>i!==mi)]){
+      if(await boxes.nth(i).isChecked()===(i===mi))continue;
+      const id=await boxes.nth(i).getAttribute("id");
+      if(!id||!/^[A-Za-z0-9_-]+$/.test(id))throw Error("Unexpected checkbox id");
+      const label=dialog.locator('label[for="'+id+'"]').filter({visible:true});
+      if(await label.count()===1){
+        await label.click({timeout:7000});
+      }else{
+        const exactLabel=dialog.getByText(labels[i].label,{exact:true}).filter({visible:true});
+        if(await exactLabel.count()!==1)throw Error("No unique visible format label");
+        await exactLabel.click({timeout:7000});
+      }
+      if(await boxes.nth(i).isChecked()!==(i===mi))throw Error("Visible label did not change format selection: "+labels[i].label);
+    }
+    for(let i=0;i<3;i++)if(await boxes.nth(i).isChecked()!==(i===mi))throw Error("Unexpected format selection");
+    const download=dialog.getByText("Last ned",{exact:true}).filter({visible:true});
+    if(await download.count()!==1)throw Error("No unique final download control");
+    const evt=page.waitForEvent("download",{timeout:45000}).catch(()=>null);
+    await download.click({timeout:7000});
+    const file=await evt;
+    if(!file)throw Error("Final public download did not complete");
     await file.saveAs(path.join(out,code+".jpg"));
     result.success=true;
    }catch(error){result.error=String(error.message).slice(0,500);await page.screenshot({path:path.join(out,code+"-diagnose.png")}).catch(()=>null);}
