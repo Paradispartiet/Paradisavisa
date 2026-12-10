@@ -31,6 +31,7 @@ jobs:
           name: budsjettfoto-kandidat-og-kontroll
           path: |
             qa-budsjettfoto/*.webp
+            qa-budsjettfoto/*-diagnose.png
             qa-budsjettfoto/download-report.json
           if-no-files-found: warn
           retention-days: 7

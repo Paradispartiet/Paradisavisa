@@ -24,7 +24,7 @@ async function main(){
       let candidate=loc;
       for(let depth=0;depth<9;depth++){
        const t=await candidate.textContent().catch(()=> "");
-       if(t&&t.includes(code)&&!codes.some(other=>other!==code&&t.includes(other))&&t.includes("Last ned fil")){
+       if(t&&t.includes(code)&&[...new Set(t.match(/STT-\d{5}/g)||[])].every(other=>other===code)&&t.includes("Last ned fil")){
         target=candidate;break;
        }
        candidate=candidate.locator("..");
@@ -32,9 +32,16 @@ async function main(){
       if(target)break;
     }
     if(!target)throw Error("Could not isolate exact image record");
-    const visible=target.getByText("Last ned fil",{exact:true}).filter({visible:true});
-    if(await visible.count()!==1)throw Error("No unique visible download control");
-    await visible.click({timeout:7000});
+    // Archive repeats labels inside controls. Select only actual clickable elements
+    // in the isolated record, and record diagnostic metadata if none is unique.
+    await target.scrollIntoViewIfNeeded({timeout:7000});
+    await target.hover({timeout:7000}).catch(()=>null);
+    const candidates=target.locator('button, a, [role="button"], [title], [aria-label]');
+    const details=await candidates.evaluateAll(elements=>elements.map((el,i)=>({i,tag:el.tagName,role:el.getAttribute("role"),title:el.getAttribute("title"),aria:el.getAttribute("aria-label"),text:(el.innerText||"").trim().slice(0,100),visible:!!(el.getBoundingClientRect().width&&el.getBoundingClientRect().height&&getComputedStyle(el).visibility!=="hidden")})));
+    const actions=details.filter(x=>x.visible&&(/^(Last ned fil)(?:\s+Last ned fil)?$/i.test(x.text)||x.title==="Last ned fil"||x.aria==="Last ned fil")&&(x.tag==="A"||x.tag==="BUTTON"||x.role==="button"));
+    result.controls=details.filter(x=>/Last ned|download/i.test([x.title,x.aria,x.text].join(" "))).slice(0,20);
+    if(actions.length!==1)throw Error("No unique visible clickable download control: "+actions.length);
+    await candidates.nth(actions[0].i).click({timeout:7000});
     const medium=page.getByText(/Medium\s*\(JPG\).*1920\s*x\s*1281/i).filter({visible:true});
     if(await medium.count()!==1)throw Error("No unique medium download option");
     const evt=page.waitForEvent("download",{timeout:15000}).catch(()=>null);
@@ -51,7 +58,7 @@ async function main(){
     if(!file)throw Error("Public medium download did not complete");
     await file.saveAs(path.join(out,code+".jpg"));
     result.success=true;
-   }catch(error){result.error=String(error.message).slice(0,500);}
+   }catch(error){result.error=String(error.message).slice(0,500);await page.screenshot({path:path.join(out,code+"-diagnose.png")}).catch(()=>null);}
    records.push(result);
    if(result.success)break;
   }
