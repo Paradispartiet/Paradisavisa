@@ -106,6 +106,10 @@ Milepælen på 100 kuraterte historiske punkter er nådd: 91 unike AHA-ID-er, å
 
 363 punkter, 283 unike uttrykk, 43 vandringer (99 referanser). Tolv nye norske belegg fra Aasens Ordtøke (1868, Lauvduskar s. 109–112) og Norske Ordsprog (1881, B), kontrollert i digitale transkripsjoner, ikke kollasjonert mot faksimile. Syv varianter og fem norske tematiske paralleller; sistnevnte merkes særskilt og etablerer ikke direkte avstamning. Ett dansk belegg fra Grundtvigs samling 1845 via SNL, originalutgaven ikke kontrollert separat. Fire nye vandringer. Alle 350 tidligere punkter og 39 vandringer bevart. Full CI og produksjonskontroll gjenstår.
 
+## Klisjétidslinjen – V19: folkeeventyr, teater og ordtak
+
+375 punkter, 292 unike uttrykk, 45 vandringer (104 referanser). Seks nye punkter med særskilt tidslinjeproveniens: Asbjørnsens Verden lønner ikke annerledes (oppgitt 1871, nyere nettgjengivelse, ikke kontrollert førstetrykk), figurteater 1993 (Sceneweb), Shakespeares All’s Well That Ends Well (1623, Folger), to Aasen-varianter fra 1881 (digital side 40, ikke faksimilekollasjon). Seks daterte AHA-belegg. To nye vandringer og ett nytt ledd i en eksisterende vandring. Alle 363 tidligere punkter og tidligere vandringsreferanser bevart. Full CI og produksjonskontroll gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
