@@ -9,3 +9,7 @@ Juleroser: uendret original JPEG, kun redaksjonell omtale med Samlagets medielis
 ## Faktisk diagnostikk, tredje forsøk (artifact 16405183564)
 
 STT-23981: korrekt dialog åpnet, tre formater verifisert (Original 8192 × 5464, Medium 1920 × 1281, Liten 1080 × 720). Playwright setChecked feilet fordi native input er skjult. Skjermbildet viser de synlige etikettene og den separate nedlastingsknappen. STT-23982: innledende klikk feilet på tidsgrense. Ny korrigering bruker STT-23981 først, klikker synlige assosierte etiketter (medium først, så fjern original), bekrefter faktisk avkrysning, og klikker ordinær Last ned. Ingen skjulte klikk, direkte endring av avkrysningsstatus eller omgåelse. Ingen originalfil tilgjengelig i denne rapporten. Ny kjøring er basert på konkret ny diagnostikk.
+
+## Vellykket nedlasting og visuell kontroll
+
+Kjøring 48547035286 bestått. Artifact 16406193689 hentet og åpnet. STT-23981, original nedlastingsformat 1920 × 1281, WebP 1600 × 1068, 361334 byte. SHA-256 fd4403110f5f08aab0191e1a54dca240d382c52aff28d737e40ebf34ea4b8f73. Visuelt: de fem forhandlerne ved bordene, omgitt av pressekorps i Stortingets vandrehall. Foto Peter Mydske/Stortinget. Eksisterende originaler bevares. Ny avgrenset overføring henter nøyaktig samme artifact, kontrollerer SHA og oppdaterer bare bildehenvisninger, figurer og nødvendige kontroller. Ikke ny nedlasting fra arkivet. Ingen offentlig aktivering før PR-integrering og CI.
