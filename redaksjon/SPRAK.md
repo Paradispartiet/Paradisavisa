@@ -134,6 +134,10 @@ Milepælen på 100 kuraterte historiske punkter er nådd: 91 unike AHA-ID-er, å
 
 700 punkter, 477 unike uttrykk, 125 vandringer (283 referanser). 50 nye punkter: syv særskilt undersøkte, med Homer/Dickinson College, SNL og NAOB som kilder, og 43 tidligere verifiserte AHA-belegg. Den romerske attribusjonen til Appius Claudius dateres med et sorteringsår, ikke en påstått tekstårsdatering. Kjeldstadlis artikkeltittel fra 1978 er bibliografisk kontrollert, ikke artikkelteksten. Ordbokssitater og AHA-kilder er ikke kontrollert mot originalutgavene i denne runden. 25 nye vandringer fra både nye og eksisterende daterte punkter, uten påstand om sikker utvikling eller felles opphav. Alle 650 tidligere punkter og 100 vandringer bevart. Full CI og produksjonskontroll gjenstår.
 
+## Klisjétidslinjen – V26: 750 punkter og 150 vandringer
+
+750 punkter, 483 unike uttrykk, 150 vandringer (340 referanser til punkter), 786 kildehenvisninger, 13 temafamilier. Alle 700 tidligere punkter, 125 vandringer og 11 familier bevart uendret. 50 nye daterte belegg fra det allerede integrerte og verifiserte AHA-registeret; ingen originalkilder kontrollert på nytt. Oppdateringsdatoer, rene hendelsesdatoer og sidetall er ikke brukt som bruksår. Danske variantbelegg hos Peder Syv og Moth er sekundærbelagt; Descartes' 1644-form er latinsk, ikke norsk. 25 nye sammenstillinger av daterte belegg, uten påstand om lineær betydningsutvikling. Nye temafamilier: Tid, livsløp og erindring; Kunnskap, læring og tenkning. 226 unike uttrykk er knyttet til minst én familie. Full CI og produksjonsverifikasjon gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
