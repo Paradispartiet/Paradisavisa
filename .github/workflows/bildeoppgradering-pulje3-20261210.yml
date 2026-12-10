@@ -1,0 +1,33 @@
+name: Bildeoppgradering – Juleroser og P2-kandidater
+on:
+  push:
+    branches:
+      - redaksjon/bildeoppgradering-restanse-2026-12-10
+    paths:
+      - scripts/import_bildeoppgradering_pulje3_20261210.py
+permissions:
+  contents: read
+jobs:
+  importer:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0
+      - run: python scripts/import_bildeoppgradering_pulje3_20261210.py
+      - name: Lagre bare redaksjonelle kandidater
+        run: |
+          git diff --check
+          git add redaksjon/utkast/2026-12-10-bildeoppgradering-pulje2.json redaksjon/forhandsvisning/bildeoppgradering-2026-12-10
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Importer fire redaksjonelle bildekandidater uten offentlig aktivering"
+            git push origin HEAD:refs/heads/redaksjon/bildeoppgradering-restanse-2026-12-10
+          fi
+          python -c 'import json; p=json.load(open("redaksjon/utkast/2026-12-10-bildeoppgradering-pulje2.json")); assert not p["importErrors"],p["importErrors"]'
