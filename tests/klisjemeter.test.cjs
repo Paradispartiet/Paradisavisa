@@ -156,4 +156,25 @@ assert.equal(v21.filter(e=>e.sources.some(s=>s.provenance==="timeline_research")
 assert.ok(v21.every(e=>e.display===data.entries.find(x=>x.id===e.entry_id).expression));
 for(const j of timeline.journeys){const ids=new Set(j.steps.map(s=>points.get(s.point_id).entry_id));if(j.id==="blood-genes")assert.deepEqual([...ids],["kl-00414","kl-00415"]);else assert.equal(ids.size,1,j.id);}
 assert.equal(timeline.journeys.filter(j=>["pandora-jar","greener-fields","knowledge-power","friendship-tested","well-begun","love-conquers","prophet-home","other-cheek","faith-mountains","washing-hands","talents-giving","rome-building","experience-learning","out-of-sight","pointed-argument","full-throttle","weakest-link","waiting-good","burning-bridges","war-metaphor","sunset-day","penny-saved","short-legs","possible-politics","climate-footprint"].includes(j.id)).length,25);
+const {filterJourneys}=require("../klisjemeter/measure.js");
+const registerMap=new Map(data.entries.map(e=>[e.id,e]));
+assert.equal(points.get("time-008").display,registerMap.get("kl-00012").expression);
+assert.ok(points.get("time-411").sources.some(s=>s.url.includes("chs.harvard.edu")));
+assert.equal(paginateTimeline(timeline,"","",0,"","research",registerMap).total,85);
+assert.equal(paginateTimeline(timeline,"","",0,"","aha",registerMap).total,415);
+assert.equal(paginateTimeline(timeline,"","",0,"ZZZZ_INGEN_TREFF","",registerMap).total,0);
+assert.equal(paginateTimeline(timeline,"","",99,"ZZZZ_INGEN_TREFF","",registerMap).index,0);
+assert.ok(paginateTimeline(timeline,"ancient","",0,"Pandora","research",registerMap).items.some(e=>e.id==="time-411"));
+assert.ok(paginateTimeline(timeline,"early-modern","",0,"pose sekk 1930","aha",registerMap).items.some(e=>e.id==="time-008"));
+assert.equal(filterJourneys(timeline,"",registerMap).length,75);
+assert.equal(filterJourneys(timeline,"ZZZZ_INGEN_TREFF",registerMap).length,0);
+assert.ok(filterJourneys(timeline,"Pandora",registerMap).some(j=>j.id==="pandora-jar"));
+assert.ok(filterJourneys(timeline,"Håvamål",registerMap).some(j=>j.id==="havamal-tale"));
+assert.ok(filterJourneys(timeline,"HÅVAMÅL",registerMap).some(j=>j.id==="havamal-tale"));
+assert.ok(filterJourneys(timeline,"Ha\u030Avama\u030Al",registerMap).some(j=>j.id==="havamal-tale"));
+assert.ok(filterJourneys(timeline,"1597",registerMap).some(j=>j.id==="knowledge-power"));
+assert.ok(filterJourneys(timeline,"",registerMap).every((j,i,arr)=>!i||arr[i-1].title.localeCompare(j.title,"nb")<=0));
+assert.deepEqual(paginateTimeline(timeline,"","",0,"","",registerMap).items,paginateTimeline(timeline,"","",0).items);
+const expectedPeriod=y=>y<500?"ancient":y<1500?"medieval":y<1800?"early":y<1900?"literature":y<1946?"early-modern":y<2000?"postwar":y<2020?"digital":"present";
+assert.ok(timeline.entries.every(e=>e.period===expectedPeriod(e.year)));
 console.log("Klisjemeter: regression checks passed");

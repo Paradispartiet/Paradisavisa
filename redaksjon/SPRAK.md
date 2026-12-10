@@ -118,6 +118,10 @@ Milepælen på 100 kuraterte historiske punkter er nådd: 91 unike AHA-ID-er, å
 
 500 punkter, 371 unike uttrykk, 75 vandringer (172 referanser). 90 nye punkter samlet i én pakke: tre særskilt undersøkte historiske punkter (Hesiods krukke, Ovids åkerbilde og Bacons teologiske kunnskapsformulering) og 87 daterte, tidligere verifiserte AHA-belegg. De sistnevnte er gjenbruk av eksisterende kildekontroll, ikke ny kontroll av originalkildene. 25 nye vandringer bygget av eksisterende og nye daterte punkter; kontekstskifte, tematisk parallell og oversettelseshistorie må ikke forveksles med sikkert dokumentert betydningsendring. Samtlige 410 tidligere punkter og 50 vandringer bevart. Ny regresjonsregel kontrollerer at vandringer peker til riktig register-ID; blod/gen-vandringen er eksplisitt unntak med to beslektede ID-er. 25 sider med 20 punkter. Full CI og produksjonskontroll gjenstår.
 
+## Klisjétidslinjen – V22: søk, kildefiltre og kvalitetskontroll
+
+500 punkter og 75 vandringer beholdt. Alle punktene har riktig epoke; seks historiske visningsvarianter ble undersøkt, og time-008 ble rettet til registerets nektende hovedform etter kontroll av NAOBs siterte Morgenbladet-belegg 1. oktober 1930. Originalavisen ikke kontrollert separat. Fem øvrige visningsvarianter beholdt. Harvard Center for Hellenic Studies er lagt til som ekstra tekstkilde til Hesiods krukke. Søk i tidslinjen etter uttrykk, varianter, år, kilde og kontekst kombinert med eksisterende epoke-/familiefilter og nytt kildegrunnlagsfilter; nullstillingsknapp, søk i betydningsvandringer og alfabetisk sortering; kildegrunnlag og kontrolltidspunkt vises der det finnes. Ingen nye punkter, ingen slettinger. Full CI og nettleserkontroll gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.

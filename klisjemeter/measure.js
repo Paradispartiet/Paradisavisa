@@ -22,13 +22,29 @@ function rankArticles(rows,genre=""){
 function safeHttps(value){
  try{const u=new URL(value);return u.protocol==="https:"&&!u.username&&!u.password?u.href:null;}catch{return null;}
 }
-function paginateTimeline(data,era="",family="",page=0){
+function searchTerms(query=""){
+ return String(query).normalize("NFC").toLocaleLowerCase("nb").trim().split(/\s+/u).filter(Boolean);
+}
+function matchesTerms(parts,terms){
+ const haystack=parts.filter(v=>v!=null).join(" ").normalize("NFC").toLocaleLowerCase("nb");
+ return terms.every(term=>haystack.includes(term));
+}
+function pointSearchParts(e,register){
+ const entry=register?.get(e.entry_id);
+ return [e.display,e.entry_id,e.date,e.year,e.kind,e.note,entry?.expression,...(entry?.variants||[]),...e.sources.flatMap(s=>[s.title,s.evidence])];
+}
+function filterJourneys(data,query="",register){
+ const terms=searchTerms(query),points=new Map(data.entries.map(e=>[e.id,e]));
+ return (data.journeys||[]).filter(j=>matchesTerms([j.title,j.description,...j.steps.flatMap(s=>{const e=points.get(s.point_id);return [s.role,...(e?pointSearchParts(e,register):[])];})],terms)).slice().sort((a,b)=>a.title.localeCompare(b.title,"nb"));
+}
+function paginateTimeline(data,era="",family="",page=0,query="",provenance="",register){
  const families=data.families||[],selected=families.find(f=>f.id===family),tagged=new Set(families.flatMap(f=>f.entry_ids));
- const visible=data.entries.filter(e=>(!era||e.period===era)&&(!family||(family==="untagged"?!tagged.has(e.entry_id):selected?.entry_ids.includes(e.entry_id))));
+ const terms=searchTerms(query);
+ const visible=data.entries.filter(e=>(!era||e.period===era)&&(!family||(family==="untagged"?!tagged.has(e.entry_id):selected?.entry_ids.includes(e.entry_id)))&&(!provenance||(provenance==="research"?e.sources.some(s=>s.provenance==="timeline_research"):provenance==="aha"?!e.sources.some(s=>s.provenance==="timeline_research"):false))&&matchesTerms(pointSearchParts(e,register),terms));
  const pageSize=20,pageCount=Math.max(1,Math.ceil(visible.length/pageSize)),index=Math.min(pageCount-1,Math.max(0,Number.isInteger(page)?page:0));
  return {total:visible.length,unique:new Set(visible.map(e=>e.entry_id)).size,index,pageCount,items:visible.slice(index*pageSize,(index+1)*pageSize)};
 }
-const api={measure,summarize,rankArticles,safeHttps,paginateTimeline};
+const api={measure,summarize,rankArticles,safeHttps,paginateTimeline,filterJourneys};
 root.Klisjemeter=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })(typeof window!=="undefined"?window:globalThis);
