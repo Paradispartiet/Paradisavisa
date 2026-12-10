@@ -917,3 +917,9 @@ body.sport-side,body.notiser-side {padding-top:0}
 .arkiv-side .hjul-card img[src$="/2026-12-08-norge-wales-vm-20261205-situasjon.webp"],
 .avis-forside #hovedinnhold .hjul-card img[src$="/2026-12-08-new-york-times-grok-soksmal-20261208-situasjon.webp"],
 .arkiv-side .hjul-card img[src$="/2026-12-08-new-york-times-grok-soksmal-20261208-situasjon.webp"] {object-fit:contain}
+
+/* Bildeoppgradering 10. desember – originalkomposisjon bevares, også på kort. */
+.avis-forside #hovedinnhold .hjul-card img[src$="/2026-12-09-norske-kritiske-raavarer-20261209-heroeya.webp"],
+.arkiv-side .hjul-card img[src$="/2026-12-09-norske-kritiske-raavarer-20261209-heroeya.webp"],
+.avis-forside #hovedinnhold .hjul-card img[src$="/2026-12-08-juleroser-20261203-juleroser.jpg"],
+.arkiv-side .hjul-card img[src$="/2026-12-08-juleroser-20261203-juleroser.jpg"] {object-fit:contain !important;object-position:center}

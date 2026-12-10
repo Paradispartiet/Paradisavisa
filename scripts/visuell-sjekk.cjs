@@ -1052,7 +1052,7 @@ async function run(){
       }
       await page.goto(base+"/nyheter.html",{waitUntil:"domcontentloaded"});
       await page.locator("[data-artikkelkategori] a.hjul-card").first().waitFor({timeout:10000});
-      for(const name of ["2026-12-09-norske-kritiske-raavarer-20261209.webp","2026-12-09-pressefrihet-rsf-20261209.webp","2026-12-09-spotify-nedbemanning-20261209.webp","2026-12-09-flyruter-midtosten-20261209.webp"]){
+      for(const name of ["2026-12-09-norske-kritiske-raavarer-20261209-heroeya.webp","2026-12-09-pressefrihet-rsf-20261209.webp","2026-12-09-spotify-nedbemanning-20261209.webp","2026-12-09-flyruter-midtosten-20261209.webp"]){
         const im=page.locator('img[src$="/'+name+'"]');check(await im.count()>0,label+": desemberpulje 4 mangler nyhetskort "+name);
         if(await im.count())check(await im.first().evaluate(x=>getComputedStyle(x).objectFit)==="contain",label+": nyhetskort beskjæres "+name);
       }
@@ -1073,6 +1073,15 @@ async function run(){
           check(info.src==="../"+s.image&&info.loaded&&info.fit==="contain",label+": oppgradert bilde feil "+s.url);
         }
         check(await page.locator("figure.av-hovedbilde figcaption a").count()>=2,label+": kreditering mangler "+s.url);
+      }
+      // Andre bildeoppgraderingspulje: original JPEG og geologisk sekundærbilde.
+      for(const s of [{"url":"artikler/2026-12-09-norske-kritiske-raavarer-20261209.html","image":"Bilder/Artikler/2026-12-09-norske-kritiske-raavarer-20261209-heroeya.webp","secondary":"Bilder/Artikler/2026-12-09-norske-kritiske-raavarer-20261209-fensfeltet.webp"},{"url":"artikler/2026-12-08-juleroser-20261203.html","image":"Bilder/Artikler/2026-12-08-juleroser-20261203-juleroser.jpg","secondary":null}]) {
+        const response=await page.goto(base+"/"+s.url,{waitUntil:"domcontentloaded"});
+        check(response?.ok(),label+": oppgradert sak mangler "+s.url);
+        const im=page.locator("figure.av-hovedbilde img");
+        check(await im.count()===1,label+": hovedbildeantall "+s.url);
+        if(await im.count()===1){const info=await im.evaluate(async x=>{await x.decode().catch(()=>null);return {src:x.getAttribute("src"),loaded:x.complete&&x.naturalWidth>0,fit:getComputedStyle(x).objectFit};});check(info.src==="../"+s.image&&info.loaded&&info.fit==="contain",label+": hovedbilde "+s.url);}
+        if(s.secondary){const sec=page.locator('figure[data-secondary-image="fensfeltet"] img');check(await sec.count()===1,label+": sekundærillustrasjon");if(await sec.count()===1)check(await sec.evaluate(async x=>{await x.decode().catch(()=>null);return x.complete&&x.naturalWidth>0}),label+": sekundærillustrasjon kunne ikke lastes");}
       }
       await checkSprak(page,base,label);
       // Én løpende artikkelkø. Ingen mandag/onsdag/fredag-utgaver.
