@@ -4,6 +4,10 @@ on:
     paths:
       - 'klisjemeter/**'
       - 'tests/klisjemeter.test.cjs'
+      - 'tests/publisering-klisjemeter.test.cjs'
+      - 'scripts/publisering-klisjemeter.cjs'
+      - 'scripts/verifiser-publisering.cjs'
+      - '.github/workflows/verifiser-publisering.yml'
       - 'sprak.html'
       - 'sprak.css'
       - '.github/workflows/klisjemeter.yml'
@@ -12,6 +16,10 @@ on:
     paths:
       - 'klisjemeter/**'
       - 'tests/klisjemeter.test.cjs'
+      - 'tests/publisering-klisjemeter.test.cjs'
+      - 'scripts/publisering-klisjemeter.cjs'
+      - 'scripts/verifiser-publisering.cjs'
+      - '.github/workflows/verifiser-publisering.yml'
       - 'sprak.html'
       - 'sprak.css'
       - '.github/workflows/klisjemeter.yml'
@@ -32,3 +40,5 @@ jobs:
           node-version: '22'
       - run: node tests/klisjemeter.test.cjs
       - run: node --check klisjemeter/page.js
+      - run: node --test tests/publisering-klisjemeter.test.cjs
+      - run: node --check scripts/verifiser-publisering.cjs

@@ -1,5 +1,6 @@
 "use strict";
 const fs = require("node:fs");
+const {selectCandidates}=require("./publisering-klisjemeter.cjs");
 
 const origin = "https://paradispartiet.github.io/Paradisavisa/";
 const sha = process.env.GITHUB_SHA || "manual";
@@ -40,13 +41,9 @@ if (eventPath && fs.existsSync(eventPath)) {
   }
 }
 
-const candidates = [...new Set([...required, ...changed])].filter(file => {
-  if (!/\.(?:html|css|js|json|xml|txt|svg|png|jpe?g|webp|webmanifest)$/i.test(file)) return false;
-  if (file.split("/").some(part => part.startsWith("."))) return false;
-  if (file.startsWith("scripts/") || file.startsWith("node_modules/")) return false;
-  if (!fs.existsSync(file) || !fs.statSync(file).isFile()) return false;
-  return fs.statSync(file).size <= 2_000_000;
-});
+let candidates;
+try { candidates=selectCandidates(required,changed); }
+catch(error){console.error(error.message);process.exit(1);}
 
 if (candidates.length === 0) {
   console.error("Ingen offentlige filer å verifisere – kontrollen kan ikke godkjennes.");
