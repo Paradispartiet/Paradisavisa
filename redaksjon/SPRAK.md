@@ -110,6 +110,10 @@ Milepælen på 100 kuraterte historiske punkter er nådd: 91 unike AHA-ID-er, å
 
 375 punkter, 292 unike uttrykk, 45 vandringer (104 referanser). Seks nye punkter med særskilt tidslinjeproveniens: Asbjørnsens Verden lønner ikke annerledes (oppgitt 1871, nyere nettgjengivelse, ikke kontrollert førstetrykk), figurteater 1993 (Sceneweb), Shakespeares All’s Well That Ends Well (1623, Folger), to Aasen-varianter fra 1881 (digital side 40, ikke faksimilekollasjon). Seks daterte AHA-belegg. To nye vandringer og ett nytt ledd i en eksisterende vandring. Alle 363 tidligere punkter og tidligere vandringsreferanser bevart. Full CI og produksjonskontroll gjenstår.
 
+## Klisjétidslinjen – V20: 400-milepæl og større fagpakke
+
+410 punkter, 319 unike uttrykk, 50 vandringer (117 referanser). 35 nye daterte punkter: syv særskilt undersøkte belegg (Nietzsche 1889, Evripides, bibelsk hastverkstradisjon, Stortinget 1999 og tre daterte NAOB-sitater om kjært barn) og 28 tidligere verifiserte AHA-belegg. Fem nye vandringer. Alle 375 tidligere punkter og 45 vandringer bevart, inkludert historiske visningsvarianter. AHA-kilder og originalutgaver bak NAOB-sitater ikke kontrollert på nytt. Videre utvikling prioriterer større samlepakker, full CI før merge og produksjonskontroll. 21 sider med opptil 20 punkter.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
