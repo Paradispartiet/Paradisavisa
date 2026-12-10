@@ -59,10 +59,10 @@ assert.equal(ext.articles.length,1);
 for(const p of ext.articles){assert.ok(safeHttps(p.url));for(const hit of p.editorial_candidates)assert.ok(createMatcher(data.entries)(hit.quote).some(h=>h.entry_id===hit.entry_id));}
 const timeline=require("../klisjemeter/timeline.json");
 assert.equal(timeline.revision,data.revision);
-assert.equal(timeline.entries.length,410);
-assert.equal(new Set(timeline.entries.map(e=>e.id)).size,410);
-assert.equal(new Set(timeline.entries.map(e=>e.entry_id+':'+e.year)).size,410);
-assert.equal(new Set(timeline.entries.map(e=>e.entry_id)).size,319);
+assert.equal(timeline.entries.length,500);
+assert.equal(new Set(timeline.entries.map(e=>e.id)).size,500);
+assert.equal(new Set(timeline.entries.map(e=>e.entry_id+':'+e.year)).size,500);
+assert.equal(new Set(timeline.entries.map(e=>e.entry_id)).size,371);
 assert.ok(timeline.entries.every((e,i)=>i===0||timeline.entries[i-1].year<=e.year));
 assert.equal(timeline.periods.length,8);
 for(const e of timeline.entries){
@@ -83,27 +83,27 @@ assert.equal(new Set(timeline.families.map(f=>f.id)).size,11);
 const historicalIds=new Set(timeline.entries.map(e=>e.entry_id));
 for(const f of timeline.families){assert.ok(f.label&&f.description);assert.equal(new Set(f.entry_ids).size,f.entry_ids.length);for(const id of f.entry_ids)assert.ok(historicalIds.has(id));}
 assert.equal(new Set(timeline.families.flatMap(f=>f.entry_ids)).size,184);
-assert.equal(timeline.journeys.length,50);
-assert.equal(new Set(timeline.journeys.map(j=>j.id)).size,50);
-assert.equal(timeline.journeys.reduce((n,j)=>n+j.steps.length,0),117);
+assert.equal(timeline.journeys.length,75);
+assert.equal(new Set(timeline.journeys.map(j=>j.id)).size,75);
+assert.equal(timeline.journeys.reduce((n,j)=>n+j.steps.length,0),172);
 const points=new Map(timeline.entries.map(e=>[e.id,e]));
 for(const j of timeline.journeys){assert.ok(j.title&&j.description&&j.steps.length>=2);assert.equal(new Set(j.steps.map(s=>s.point_id)).size,j.steps.length);let year=-Infinity;for(const s of j.steps){const p=points.get(s.point_id);assert.ok(p&&s.role);assert.ok(p.year>=year);year=p.year;}}
 assert.equal(timeline.families.find(f=>f.id==="power").entry_ids.length,38);
 assert.ok(timeline.journeys.some(j=>j.id==="national-slogan"));
 const {paginateTimeline}=require("../klisjemeter/measure.js");
 assert.equal(timeline.families.find(f=>f.id==="management").entry_ids.length,30);
-const pages=Array.from({length:21},(_,i)=>paginateTimeline(timeline,"","",i));
-assert.equal(pages[0].total,410);assert.equal(pages[0].pageCount,21);
-assert.ok(pages.slice(0,-1).every(p=>p.items.length===20)&&pages.at(-1).items.length===10);
+const pages=Array.from({length:25},(_,i)=>paginateTimeline(timeline,"","",i));
+assert.equal(pages[0].total,500);assert.equal(pages[0].pageCount,25);
+assert.ok(pages.slice(0,-1).every(p=>p.items.length===20)&&pages.at(-1).items.length===20);
 assert.deepEqual(pages.flatMap(p=>p.items.map(e=>e.id)),timeline.entries.map(e=>e.id));
-assert.equal(paginateTimeline(timeline,"","",99).index,20);
+assert.equal(paginateTimeline(timeline,"","",99).index,24);
 assert.equal(paginateTimeline(timeline,"","",-1).index,0);
 const filtered=paginateTimeline(timeline,"present","management",0);
 assert.ok(filtered.total>0);assert.ok(filtered.items.every(e=>e.period==="present"&&timeline.families.find(f=>f.id==="management").entry_ids.includes(e.entry_id)));
 assert.equal(paginateTimeline(timeline,"ancient","management",0).total,0);
 assert.equal(paginateTimeline(timeline,"ancient","management",0).pageCount,1);
-assert.equal(paginateTimeline(timeline,"","untagged",0).unique,135);
-assert.equal(timeline.entries.filter(e=>e.sources.some(s=>s.provenance==="timeline_research")).length,82);
+assert.equal(paginateTimeline(timeline,"","untagged",0).unique,187);
+assert.equal(timeline.entries.filter(e=>e.sources.some(s=>s.provenance==="timeline_research")).length,85);
 assert.equal(timeline.entries.filter(e=>e.period==="medieval").length,21);
 assert.equal(timeline.entries.filter(e=>e.year===1506&&e.sources.some(s=>s.provenance==="timeline_research")).length,6);
 assert.ok(timeline.journeys.some(j=>j.id==="bird-in-hand"));
@@ -150,4 +150,10 @@ assert.equal(v20.filter(e=>e.sources.some(s=>s.provenance==="timeline_research")
 assert.equal(new Set(v20.map(e=>e.entry_id)).size,29);
 assert.ok(v20.every(e=>e.display===data.entries.find(x=>x.id===e.entry_id).expression));
 for(const j of ["nietzsche-resilience","change-delight","haste-waste","many-names","with-or-against"])assert.ok(timeline.journeys.some(x=>x.id===j));
+const v21=timeline.entries.filter(e=>Number(e.id.slice(5))>=411&&Number(e.id.slice(5))<=500);
+assert.equal(v21.length,90);
+assert.equal(v21.filter(e=>e.sources.some(s=>s.provenance==="timeline_research")).length,3);
+assert.ok(v21.every(e=>e.display===data.entries.find(x=>x.id===e.entry_id).expression));
+for(const j of timeline.journeys){const ids=new Set(j.steps.map(s=>points.get(s.point_id).entry_id));if(j.id==="blood-genes")assert.deepEqual([...ids],["kl-00414","kl-00415"]);else assert.equal(ids.size,1,j.id);}
+assert.equal(timeline.journeys.filter(j=>["pandora-jar","greener-fields","knowledge-power","friendship-tested","well-begun","love-conquers","prophet-home","other-cheek","faith-mountains","washing-hands","talents-giving","rome-building","experience-learning","out-of-sight","pointed-argument","full-throttle","weakest-link","waiting-good","burning-bridges","war-metaphor","sunset-day","penny-saved","short-legs","possible-politics","climate-footprint"].includes(j.id)).length,25);
 console.log("Klisjemeter: regression checks passed");
