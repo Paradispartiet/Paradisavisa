@@ -114,6 +114,10 @@ Milepælen på 100 kuraterte historiske punkter er nådd: 91 unike AHA-ID-er, å
 
 410 punkter, 319 unike uttrykk, 50 vandringer (117 referanser). 35 nye daterte punkter: syv særskilt undersøkte belegg (Nietzsche 1889, Evripides, bibelsk hastverkstradisjon, Stortinget 1999 og tre daterte NAOB-sitater om kjært barn) og 28 tidligere verifiserte AHA-belegg. Fem nye vandringer. Alle 375 tidligere punkter og 45 vandringer bevart, inkludert historiske visningsvarianter. AHA-kilder og originalutgaver bak NAOB-sitater ikke kontrollert på nytt. Videre utvikling prioriterer større samlepakker, full CI før merge og produksjonskontroll. 21 sider med opptil 20 punkter.
 
+## Klisjétidslinjen – V21: 500 punkter og 75 vandringer
+
+500 punkter, 371 unike uttrykk, 75 vandringer (172 referanser). 90 nye punkter samlet i én pakke: tre særskilt undersøkte historiske punkter (Hesiods krukke, Ovids åkerbilde og Bacons teologiske kunnskapsformulering) og 87 daterte, tidligere verifiserte AHA-belegg. De sistnevnte er gjenbruk av eksisterende kildekontroll, ikke ny kontroll av originalkildene. 25 nye vandringer bygget av eksisterende og nye daterte punkter; kontekstskifte, tematisk parallell og oversettelseshistorie må ikke forveksles med sikkert dokumentert betydningsendring. Samtlige 410 tidligere punkter og 50 vandringer bevart. Ny regresjonsregel kontrollerer at vandringer peker til riktig register-ID; blod/gen-vandringen er eksplisitt unntak med to beslektede ID-er. 25 sider med 20 punkter. Full CI og produksjonskontroll gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
