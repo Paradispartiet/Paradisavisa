@@ -142,6 +142,10 @@ Milepælen på 100 kuraterte historiske punkter er nådd: 91 unike AHA-ID-er, å
 
 800 punkter, 522 uttrykk, 160 vandringer (361 punktreferanser), 836 kildehenvisninger, 15 temafamilier og 249 tematisk klassifiserte uttrykk. 50 nye daterte punkter fra et separat uttrekk av verifiserte AHA-kilder i revisjon `a86cc0923c4119f22f4a263690bbdcf493ea233c` (blob `886fdc0238348d2bb2b508cb3bca8551ba28f96e`). Målegrunnlaget og historiske Klisjemeter-målinger er ikke endret. Ingen ny originalkontroll; kildenes AHA-kontrolldato, kildegrunnlag og revisjon er synlige. 10 nye sammenstillinger og to nye temafamilier, argumentasjon og kultur/fellesskap. Alle 750 punkter, 150 vandringer og 13 familier fra V26 er bevart. Full CI og produksjonsverifikasjon gjenstår.
 
+## Klisjétidslinjen – V28: 1000 historiske punkter
+
+1000 punkter, 666 unike uttrykk, 187 vandringer (426 punktreferanser), 1036 kildehenvisninger, 20 temafamilier og 363 tematisk klassifiserte uttrykk. Alle 800 tidligere punkter, 160 vandringer og 15 familier bevart uendret. 192 nye daterte punkter fra verifisert AHA-uttrekk i revisjon `a87c94a704667f8611784c207a22f7929bf1c767` (blob `76d12e5a9d0ce1cdc310e490b0da9e503810d43a`) og åtte nye kontroller av daterte sitater i NAOB (oppsikt, snu, skog); originalutgavene er ikke kollasjonert. Intervaller har eksplisitte sorteringsår, og oppdateringsdatoer og hendelsesår er ikke behandlet som separate førstebelegg. 27 nye sammenstillinger og fem temafamilier. Målegrunnlaget og tidligere Klisjemeter-målinger er ikke endret. Full CI og produksjonsverifikasjon gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
