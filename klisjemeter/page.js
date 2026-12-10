@@ -90,16 +90,24 @@ function renderSelf(data){
  root.append(node("p","AHA "+data.revision.slice(0,12)+" · kildeversjon "+data.source_revision.slice(0,12)));
 }
 function initTimeline(data){
- const filter=$("km-era"),family=$("km-family"),root=$("km-timeline");
+ const filter=$("km-era"),family=$("km-family"),root=$("km-timeline"),search=$("km-timeline-search"),provenance=$("km-provenance");
  const families=data.families||[];
  for(const f of families){const opt=node("option",f.label);opt.value=f.id;family.append(opt);}
  let page=0;
  for(const p of data.periods){const opt=node("option",p.label);opt.value=p.id;filter.append(opt);}
+ function appendSources(item,point){
+  for(const s of point.sources){
+   const url=window.Klisjemeter.safeHttps(s.url);if(!url)continue;
+   const a=node("a",s.title+(s.provenance==="timeline_research"?" · tidslinjens kildekontroll":" · AHA-kilde"));a.href=url;a.target="_blank";a.rel="noopener noreferrer";
+   const line=node("p","");line.append(a);item.append(line);
+   if(s.evidence||s.checked_at){const details=node("details","");details.className="km-source-evidence";details.append(node("summary","Kildegrunnlag"+(s.checked_at?" · "+s.checked_at:"")));if(s.evidence)details.append(node("p",s.evidence));item.append(details);}
+  }
+ }
  function draw(){
   root.replaceChildren(node("p",data.method));
   const selected=families.find(f=>f.id===family.value);
   $("km-family-description").textContent=selected?selected.description:family.value==="untagged"?"Uttrykk som ennå ikke er tematisk sortert.": "Familiene viser billedområder, ikke sikkert felles opphav.";
-  const result=window.Klisjemeter.paginateTimeline(data,filter.value,family.value,page),visible=result.items;page=result.index;
+  const result=window.Klisjemeter.paginateTimeline(data,filter.value,family.value,page,search.value,provenance.value,byId),visible=result.items;page=result.index;
   $("km-time-prev").disabled=page===0;$("km-time-next").disabled=page>=result.pageCount-1;
   $("km-time-page").textContent="Side "+(page+1)+" av "+result.pageCount;
   root.append(node("p",result.total+" historiske punkter · "+result.unique+" unike uttrykk"+(result.total?" · Viser "+(page*20+1)+"–"+(page*20+visible.length):"")));
@@ -112,7 +120,7 @@ function initTimeline(data){
     item.append(node("p",o.date+" · "+o.kind),heading,node("p",o.note));
     if(entry)item.append(node("p","AHA: "+entry.expression+" ("+entry.id+")"));
     const tags=families.filter(f=>f.entry_ids.includes(o.entry_id)).map(f=>f.label);if(tags.length)item.append(node("p","Temafamilier: "+tags.join(" · ")));
-    for(const s of o.sources){const url=window.Klisjemeter.safeHttps(s.url);if(!url)continue;const a=node("a",s.title+(s.provenance==="timeline_research"?" · tidslinjens kildekontroll":""));a.href=url;a.target="_blank";a.rel="noopener noreferrer";const line=node("p","");line.append(a);item.append(line);}
+    appendSources(item,o);
     list.append(item);
    }
    if(list.children.length)root.append(node("h3",p.label+" ("+list.children.length+")"),list);
@@ -121,14 +129,27 @@ function initTimeline(data){
   root.append(node("p","AHA-register: "+data.revision.slice(0,12)));
  }
  const reset=()=>{page=0;draw();};
- filter.addEventListener("change",reset);family.addEventListener("change",reset);
+ filter.addEventListener("change",reset);family.addEventListener("change",reset);provenance.addEventListener("change",reset);search.addEventListener("input",reset);
+ $("km-timeline-reset").addEventListener("click",()=>{filter.value="";family.value="";search.value="";provenance.value="";reset();});
  $("km-time-prev").addEventListener("click",()=>{page--;draw();});
  $("km-time-next").addEventListener("click",()=>{page++;draw();});draw();
- const journeySelect=$("km-journey-select"),journeyRoot=$("km-journeys"),journeys=data.journeys||[];
+ const journeySelect=$("km-journey-select"),journeyRoot=$("km-journeys"),journeySearch=$("km-journey-search");
  const points=new Map(data.entries.map(e=>[e.id,e]));
- for(const journey of journeys){const opt=node("option",journey.title);opt.value=journey.id;journeySelect.append(opt);}
+ let journeys=[];
+ function populateJourneys(){
+  const previous=journeySelect.value;
+  journeys=window.Klisjemeter.filterJourneys(data,journeySearch.value,byId);
+  journeySelect.replaceChildren();
+  const all=node("option","Alle treff");all.value="";journeySelect.append(all);
+  for(const journey of journeys){const opt=node("option",journey.title);opt.value=journey.id;journeySelect.append(opt);}
+  journeySelect.value=journeys.some(j=>j.id===previous)?previous:(journeys[0]?.id||"");
+  journeySelect.disabled=!journeys.length;
+  $("km-journey-count").textContent=journeys.length+" av "+(data.journeys||[]).length+" vandringer";
+  drawJourneys();
+ }
  function drawJourneys(){
   journeyRoot.replaceChildren();
+  if(!journeys.length){journeyRoot.append(node("p","Ingen betydningsvandringer matcher søket."));return;}
   for(const journey of journeys.filter(j=>!journeySelect.value||j.id===journeySelect.value)){
    const article=node("article","");article.className="km-observation";
    article.append(node("h4",journey.title),node("p",journey.description));
@@ -138,14 +159,13 @@ function initTimeline(data){
     const li=node("li",""),heading=node("h5","");
     heading.append(node("mark",point.display));
     li.append(node("p",point.date+" · "+step.role),heading,node("p",point.note));
-    for(const s of point.sources){const url=window.Klisjemeter.safeHttps(s.url);if(!url)continue;const a=node("a",s.title+(s.provenance==="timeline_research"?" · tidslinjens kildekontroll":""));a.href=url;a.target="_blank";a.rel="noopener noreferrer";const line=node("p","");line.append(a);li.append(line);}
+    appendSources(li,point);
     list.append(li);
    }
    article.append(list);journeyRoot.append(article);
   }
  }
- if(journeys.length)journeySelect.value=journeys[0].id;
- journeySelect.addEventListener("change",drawJourneys);drawJourneys();
+ journeySelect.addEventListener("change",drawJourneys);journeySearch.addEventListener("input",populateJourneys);populateJourneys();
 }
 function renderObservations(data){
  const root=$("km-observations");root.replaceChildren();
