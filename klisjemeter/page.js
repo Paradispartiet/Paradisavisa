@@ -98,9 +98,9 @@ function initTimeline(data){
  function appendSources(item,point){
   for(const s of point.sources){
    const url=window.Klisjemeter.safeHttps(s.url);if(!url)continue;
-   const a=node("a",s.title+(s.provenance==="timeline_research"?" · tidslinjens kildekontroll":" · AHA-kilde"));a.href=url;a.target="_blank";a.rel="noopener noreferrer";
+   const a=node("a",s.title+(s.provenance==="timeline_research"?" · tidslinjens kildekontroll":s.provenance==="aha_verified"?" · nyere AHA-kilde":" · AHA-kilde"));a.href=url;a.target="_blank";a.rel="noopener noreferrer";
    const line=node("p","");line.append(a);item.append(line);
-   if(s.evidence||s.checked_at){const details=node("details","");details.className="km-source-evidence";details.append(node("summary","Kildegrunnlag"+(s.checked_at?" · "+s.checked_at:"")));if(s.evidence)details.append(node("p",s.evidence));item.append(details);}
+   if(s.evidence||s.checked_at){const details=node("details","");details.className="km-source-evidence";details.append(node("summary","Kildegrunnlag"+(s.checked_at?" · "+s.checked_at:"")));if(s.evidence)details.append(node("p",s.evidence));if(s.source_revision)details.append(node("p","AHA-kilderevisjon: "+s.source_revision.slice(0,12)));item.append(details);}
   }
  }
  function draw(){

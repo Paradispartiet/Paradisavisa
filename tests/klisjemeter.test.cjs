@@ -58,11 +58,12 @@ for(const p of self.articles){assert.ok(safeHttps(p.url));assert.ok(p.words>0);f
 assert.equal(ext.articles.length,1);
 for(const p of ext.articles){assert.ok(safeHttps(p.url));for(const hit of p.editorial_candidates)assert.ok(createMatcher(data.entries)(hit.quote).some(h=>h.entry_id===hit.entry_id));}
 const timeline=require("../klisjemeter/timeline.json");
+const supplemental=require("../klisjemeter/timeline-aha-sources-v27.json");
 assert.equal(timeline.revision,data.revision);
-assert.equal(timeline.entries.length,750);
-assert.equal(new Set(timeline.entries.map(e=>e.id)).size,750);
-assert.equal(new Set(timeline.entries.map(e=>e.entry_id+':'+e.year)).size,750);
-assert.equal(new Set(timeline.entries.map(e=>e.entry_id)).size,483);
+assert.equal(timeline.entries.length,800);
+assert.equal(new Set(timeline.entries.map(e=>e.id)).size,800);
+assert.equal(new Set(timeline.entries.map(e=>e.entry_id+':'+e.year)).size,800);
+assert.equal(new Set(timeline.entries.map(e=>e.entry_id)).size,522);
 assert.ok(timeline.entries.every((e,i)=>i===0||timeline.entries[i-1].year<=e.year));
 assert.equal(timeline.periods.length,8);
 for(const e of timeline.entries){
@@ -74,35 +75,39 @@ for(const e of timeline.entries){
   if(s.provenance==="timeline_research"){
    assert.ok(s.title&&s.evidence&&/^\d{4}-\d{2}-\d{2}$/.test(s.checked_at));
    assert.ok(["utenlandsk original","utenlandsk historisk parallell","norrøn tematisk parallell","bruksbelegg","variant","tradisjon","historisk kontekst","norsk tematisk parallell"].includes(e.kind));
+   }else if(s.provenance==="aha_verified"){
+   const match=supplemental.entries.find(x=>x.entry_id===e.entry_id&&x.source.url===s.url&&x.selected_years.includes(e.year));
+   assert.ok(match&&match.expression===row.expression&&match.source.verification==="verified");
+   assert.equal(s.source_revision,supplemental.revision);assert.equal(s.evidence,match.source.evidence_note);assert.equal(s.checked_at,match.source.checked_at);assert.equal(s.title,match.source.title);
   }else{assert.ok(row.sources.some(x=>x.url===s.url&&x.verification==="verified"));}
  }
 }
 assert.ok(timeline.entries.some(e=>e.kind==="omstridt datering"));
-assert.equal(timeline.families.length,13);
-assert.equal(new Set(timeline.families.map(f=>f.id)).size,13);
+assert.equal(timeline.families.length,15);
+assert.equal(new Set(timeline.families.map(f=>f.id)).size,15);
 const historicalIds=new Set(timeline.entries.map(e=>e.entry_id));
 for(const f of timeline.families){assert.ok(f.label&&f.description);assert.equal(new Set(f.entry_ids).size,f.entry_ids.length);for(const id of f.entry_ids)assert.ok(historicalIds.has(id));}
-assert.equal(new Set(timeline.families.flatMap(f=>f.entry_ids)).size,226);
-assert.equal(timeline.journeys.length,150);
-assert.equal(new Set(timeline.journeys.map(j=>j.id)).size,150);
-assert.equal(timeline.journeys.reduce((n,j)=>n+j.steps.length,0),340);
+assert.equal(new Set(timeline.families.flatMap(f=>f.entry_ids)).size,249);
+assert.equal(timeline.journeys.length,160);
+assert.equal(new Set(timeline.journeys.map(j=>j.id)).size,160);
+assert.equal(timeline.journeys.reduce((n,j)=>n+j.steps.length,0),361);
 const points=new Map(timeline.entries.map(e=>[e.id,e]));
 for(const j of timeline.journeys){assert.ok(j.title&&j.description&&j.steps.length>=2);assert.equal(new Set(j.steps.map(s=>s.point_id)).size,j.steps.length);let year=-Infinity;for(const s of j.steps){const p=points.get(s.point_id);assert.ok(p&&s.role);assert.ok(p.year>=year);year=p.year;}}
 assert.equal(timeline.families.find(f=>f.id==="power").entry_ids.length,38);
 assert.ok(timeline.journeys.some(j=>j.id==="national-slogan"));
 const {paginateTimeline}=require("../klisjemeter/measure.js");
 assert.equal(timeline.families.find(f=>f.id==="management").entry_ids.length,30);
-const pages=Array.from({length:38},(_,i)=>paginateTimeline(timeline,"","",i));
-assert.equal(pages[0].total,750);assert.equal(pages[0].pageCount,38);
-assert.ok(pages.slice(0,-1).every(p=>p.items.length===20)&&pages.at(-1).items.length===10);
+const pages=Array.from({length:40},(_,i)=>paginateTimeline(timeline,"","",i));
+assert.equal(pages[0].total,800);assert.equal(pages[0].pageCount,40);
+assert.ok(pages.slice(0,-1).every(p=>p.items.length===20)&&pages.at(-1).items.length===20);
 assert.deepEqual(pages.flatMap(p=>p.items.map(e=>e.id)),timeline.entries.map(e=>e.id));
-assert.equal(paginateTimeline(timeline,"","",99).index,37);
+assert.equal(paginateTimeline(timeline,"","",99).index,39);
 assert.equal(paginateTimeline(timeline,"","",-1).index,0);
 const filtered=paginateTimeline(timeline,"present","management",0);
 assert.ok(filtered.total>0);assert.ok(filtered.items.every(e=>e.period==="present"&&timeline.families.find(f=>f.id==="management").entry_ids.includes(e.entry_id)));
 assert.equal(paginateTimeline(timeline,"ancient","management",0).total,0);
 assert.equal(paginateTimeline(timeline,"ancient","management",0).pageCount,1);
-assert.equal(paginateTimeline(timeline,"","untagged",0).unique,257);
+assert.equal(paginateTimeline(timeline,"","untagged",0).unique,273);
 assert.equal(timeline.entries.filter(e=>e.sources.some(s=>s.provenance==="timeline_research")).length,114);
 assert.equal(timeline.entries.filter(e=>e.period==="medieval").length,21);
 assert.equal(timeline.entries.filter(e=>e.year===1506&&e.sources.some(s=>s.provenance==="timeline_research")).length,6);
@@ -161,12 +166,12 @@ const registerMap=new Map(data.entries.map(e=>[e.id,e]));
 assert.equal(points.get("time-008").display,registerMap.get("kl-00012").expression);
 assert.ok(points.get("time-411").sources.some(s=>s.url.includes("chs.harvard.edu")));
 assert.equal(paginateTimeline(timeline,"","",0,"","research",registerMap).total,114);
-assert.equal(paginateTimeline(timeline,"","",0,"","aha",registerMap).total,636);
+assert.equal(paginateTimeline(timeline,"","",0,"","aha",registerMap).total,686);
 assert.equal(paginateTimeline(timeline,"","",0,"ZZZZ_INGEN_TREFF","",registerMap).total,0);
 assert.equal(paginateTimeline(timeline,"","",99,"ZZZZ_INGEN_TREFF","",registerMap).index,0);
 assert.ok(paginateTimeline(timeline,"ancient","",0,"Pandora","research",registerMap).items.some(e=>e.id==="time-411"));
 assert.ok(paginateTimeline(timeline,"early-modern","",0,"pose sekk 1930","aha",registerMap).items.some(e=>e.id==="time-008"));
-assert.equal(filterJourneys(timeline,"",registerMap).length,150);
+assert.equal(filterJourneys(timeline,"",registerMap).length,160);
 assert.equal(filterJourneys(timeline,"ZZZZ_INGEN_TREFF",registerMap).length,0);
 assert.ok(filterJourneys(timeline,"Pandora",registerMap).some(j=>j.id==="pandora-jar"));
 assert.ok(filterJourneys(timeline,"Håvamål",registerMap).some(j=>j.id==="havamal-tale"));
@@ -204,3 +209,12 @@ assert.equal(v26.length,50);
 assert.ok(v26.every(e=>e.note.includes("originalkilden er ikke kontrollert på nytt")&&e.sources.every(s=>!s.provenance)));
 assert.equal(timeline.journeys.filter(j=>["empty-vessels","money-circulation","not-end-of-world","hair-in-soup","inclusion-slogan","apology-flat","viral-media","cogito-languages","fuel-fire","old-maid-game","playing-together","breach-lead","taking-impact","mouth-overstatement","coin-advantage","gold-green-forests","green-envy","ingratitude-reward","living-lie","bearing-grudge","put-in-place","high-horse","lesson-cost","nose-tip","iron-hand"].includes(j.id)).length,25);
 for(const id of ["time-memory","learning-thought"]){const f=timeline.families.find(x=>x.id===id);assert.ok(f);const p=paginateTimeline(timeline,"",id,0);assert.ok(p.total>0&&p.items.every(e=>f.entry_ids.includes(e.entry_id)));}
+
+// V27: separat AHA-kildeuttrekk uten endring i måleregisteret.
+const v27=timeline.entries.filter(e=>Number(e.id.slice(5))>=751&&Number(e.id.slice(5))<=800);
+assert.equal(v27.length,50);
+assert.equal(supplemental.revision,"a86cc0923c4119f22f4a263690bbdcf493ea233c");assert.equal(supplemental.source_blob,"886fdc0238348d2bb2b508cb3bca8551ba28f96e");
+assert.equal(supplemental.entries.reduce((n,e)=>n+e.selected_years.length,0),50);
+assert.ok(v27.every(e=>e.sources.length===1&&e.sources[0].provenance==="aha_verified"&&e.note.includes("originalkilden er ikke kontrollert på nytt")));
+assert.equal(timeline.journeys.filter(j=>["play-each-other-good","up-to-you","power-of-thought","nothing-random","best-country-debate","other-times","children-heard","no-coincidence","apples-pears","same-yardstick"].includes(j.id)).length,10);
+for(const id of ["argument-reasoning","culture-community"]){const f=timeline.families.find(x=>x.id===id);assert.ok(f);const p=paginateTimeline(timeline,"",id,0);assert.ok(p.total>0&&p.items.every(e=>f.entry_ids.includes(e.entry_id)));}
