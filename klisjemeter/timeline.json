@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "revision": "a7028ea78508f0caaa159592fc01ab90c65ded91",
-  "method": "Kuraterte historiske bruksbelegg og tradisjoner fra AHA. Dateringen gjelder kilden eller den omtalte tradisjonen, ikke nødvendigvis opphav, første norske bruk eller tidspunktet da uttrykket ble en klisjé. Utvalget er ikke et frekvensmål. Moderne visningsformer er ikke alltid ordrette historiske sitater; beleggets type og kilde vises for hvert punkt. Temafamiliene er redaksjonelle forbindelser mellom billedområder og bruk, ikke påstander om sikkert felles opphav. Ett uttrykk kan høre til flere familier. Betydningsvandring viser daterte eksempler på beslektet og overført bruk, ikke bevis på lineær språkutvikling. Nye historiske kilder kontrollert direkte i tidslinjearbeidet er merket med kildeproveniens timeline_research; AHA-registerets revisjon er uendret. Utenlandske originaler og historiske paralleller belegger ikke første norske bruk. Norrøne tematiske paralleller sammenstiller en eldre tanke med et moderne uttrykk, uten å påstå språklig avstamning. Håndskriftets datering er ikke strofens tilblivelsesår. Nye norske bruksbelegg med tidslinjens egen kildeproveniens kan være ordbokens daterte sitat; kildemerknaden skiller dette fra selvstendig kontroll av originalutgaven. Bibelske tradisjonspunkter kan ha sorteringsår 1 uten at dette daterer tekstens opphav. Daterte norske bibeloversettelser og dokumenterte diskusjoner om betydningsendring registreres separat.",
+  "method": "Kuraterte historiske bruksbelegg og tradisjoner fra AHA. Dateringen gjelder kilden eller den omtalte tradisjonen, ikke nødvendigvis opphav, første norske bruk eller tidspunktet da uttrykket ble en klisjé. Utvalget er ikke et frekvensmål. Moderne visningsformer er ikke alltid ordrette historiske sitater; beleggets type og kilde vises for hvert punkt. Temafamiliene er redaksjonelle forbindelser mellom billedområder og bruk, ikke påstander om sikkert felles opphav. Ett uttrykk kan høre til flere familier. Betydningsvandring viser daterte eksempler på beslektet og overført bruk, ikke bevis på lineær språkutvikling. Nye historiske kilder kontrollert direkte i tidslinjearbeidet er merket med kildeproveniens timeline_research; AHA-registerets revisjon er uendret. Utenlandske originaler og historiske paralleller belegger ikke første norske bruk. Norrøne tematiske paralleller sammenstiller en eldre tanke med et moderne uttrykk, uten å påstå språklig avstamning. Håndskriftets datering er ikke strofens tilblivelsesår. Nye norske bruksbelegg med tidslinjens egen kildeproveniens kan være ordbokens daterte sitat; kildemerknaden skiller dette fra selvstendig kontroll av originalutgaven. Bibelske tradisjonspunkter kan ha sorteringsår 1 uten at dette daterer tekstens opphav. Daterte norske bibeloversettelser og dokumenterte diskusjoner om betydningsendring registreres separat. Kilder fra nyere AHA-register er merket aha_verified, med kontrolltidspunkt fra AHA og egen kilderevisjon; de er ikke tidslinjens nye originalkontroller. Klisjemeterets måleregister og tidligere målinger beholdes på sin egen revisjon.",
   "periods": [
     {
       "id": "ancient",
@@ -2313,6 +2313,26 @@
       ]
     },
     {
+      "id": "time-799",
+      "period": "literature",
+      "year": 1874,
+      "date": "1874",
+      "entry_id": "kl-00487",
+      "kind": "variant",
+      "display": "Måle alle med samme målestokk",
+      "note": "Datert beslektet bruksform: 1874. Beslektede litterære formuleringer om å måle alt med samme norm og dømme med en bestemt målestokk, hos Henrik Ibsen i Peer Gynt (utgave 1874, s. 122) og Brand (utgave 1885, s. 88). Dokumenterer metaforisk betydning av måle som bedømme. Ikke eksakt ordlyd eller førsteforekomst; originalutgavene ikke kontrollert separat. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – måle, betydning 2",
+          "url": "https://naob.no/ordbok/m%C3%A5le_1",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-09",
+          "evidence": "Beslektede litterære formuleringer om å måle alt med samme norm og dømme med en bestemt målestokk, hos Henrik Ibsen i Peer Gynt (utgave 1874, s. 122) og Brand (utgave 1885, s. 88). Dokumenterer metaforisk betydning av måle som bedømme. Ikke eksakt ordlyd eller førsteforekomst; originalutgavene ikke kontrollert separat."
+        }
+      ]
+    },
+    {
       "id": "time-020",
       "period": "literature",
       "year": 1877,
@@ -3039,6 +3059,26 @@
         {
           "title": "NAOB – lediggang",
           "url": "https://naob.no/ordbok/lediggang"
+        }
+      ]
+    },
+    {
+      "id": "time-800",
+      "period": "literature",
+      "year": 1885,
+      "date": "1885",
+      "entry_id": "kl-00487",
+      "kind": "variant",
+      "display": "Måle alle med samme målestokk",
+      "note": "Datert beslektet bruksform: 1885. Beslektede litterære formuleringer om å måle alt med samme norm og dømme med en bestemt målestokk, hos Henrik Ibsen i Peer Gynt (utgave 1874, s. 122) og Brand (utgave 1885, s. 88). Dokumenterer metaforisk betydning av måle som bedømme. Ikke eksakt ordlyd eller førsteforekomst; originalutgavene ikke kontrollert separat. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – måle, betydning 2",
+          "url": "https://naob.no/ordbok/m%C3%A5le_1",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-09",
+          "evidence": "Beslektede litterære formuleringer om å måle alt med samme norm og dømme med en bestemt målestokk, hos Henrik Ibsen i Peer Gynt (utgave 1874, s. 122) og Brand (utgave 1885, s. 88). Dokumenterer metaforisk betydning av måle som bedømme. Ikke eksakt ordlyd eller førsteforekomst; originalutgavene ikke kontrollert separat."
         }
       ]
     },
@@ -4912,6 +4952,26 @@
       ]
     },
     {
+      "id": "time-765",
+      "period": "postwar",
+      "year": 1950,
+      "date": "1950",
+      "entry_id": "kl-00248",
+      "kind": "variant",
+      "display": "Det er opp til deg",
+      "note": "Datert beslektet bruksform: 1950. Ordrett eksempel under være opp til noen, forklart som at avgjørelsen er overlatt til noen. Ordboka viser engelsk parallell og beslektede daterte avisbelegg fra 1950 og 1985; originalavisene ikke kontrollert. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – opp",
+          "url": "https://naob.no/ordbok/opp",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Ordrett eksempel under være opp til noen, forklart som at avgjørelsen er overlatt til noen. Ordboka viser engelsk parallell og beslektede daterte avisbelegg fra 1950 og 1985; originalavisene ikke kontrollert."
+        }
+      ]
+    },
+    {
       "id": "time-260",
       "period": "postwar",
       "year": 1951,
@@ -5676,6 +5736,26 @@
       ]
     },
     {
+      "id": "time-780",
+      "period": "postwar",
+      "year": 1977,
+      "date": "1977",
+      "entry_id": "kl-00412",
+      "kind": "bruksbelegg",
+      "display": "Andre land, andre skikker",
+      "note": "Datert bruksbelegg: 1977. Trykt side 276, notis om frimerker fra Papua Ny-Guinea, bruker eksakt uttrykk som avsluttende kommentar til kulturelle forskjeller. Originalsidens skann kontrollert. Datert bruksbelegg, ikke påstand om første forekomst. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Norsk Filatelistisk Tidsskrift nr. 8, 1977 – Speiderpike-frimerker",
+          "url": "https://www.filatelist.no/wp-content/uploads/NFT-1977-08-s257-292.pdf#page=22",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Trykt side 276, notis om frimerker fra Papua Ny-Guinea, bruker eksakt uttrykk som avsluttende kommentar til kulturelle forskjeller. Originalsidens skann kontrollert. Datert bruksbelegg, ikke påstand om første forekomst."
+        }
+      ]
+    },
+    {
       "id": "time-291",
       "period": "postwar",
       "year": 1978,
@@ -5970,6 +6050,26 @@
       ]
     },
     {
+      "id": "time-766",
+      "period": "postwar",
+      "year": 1985,
+      "date": "1985",
+      "entry_id": "kl-00248",
+      "kind": "variant",
+      "display": "Det er opp til deg",
+      "note": "Datert beslektet bruksform: 1985. Ordrett eksempel under være opp til noen, forklart som at avgjørelsen er overlatt til noen. Ordboka viser engelsk parallell og beslektede daterte avisbelegg fra 1950 og 1985; originalavisene ikke kontrollert. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – opp",
+          "url": "https://naob.no/ordbok/opp",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Ordrett eksempel under være opp til noen, forklart som at avgjørelsen er overlatt til noen. Ordboka viser engelsk parallell og beslektede daterte avisbelegg fra 1950 og 1985; originalavisene ikke kontrollert."
+        }
+      ]
+    },
+    {
       "id": "time-114",
       "period": "postwar",
       "year": 1986,
@@ -6113,6 +6213,26 @@
         {
           "title": "Det Norske Akademis ordbok – bølgelengde",
           "url": "https://naob.no/ordbok/b%C3%B8lgelengde"
+        }
+      ]
+    },
+    {
+      "id": "time-797",
+      "period": "postwar",
+      "year": 1988,
+      "date": "1988",
+      "entry_id": "kl-00486",
+      "kind": "bruksbelegg",
+      "display": "Å sammenligne epler og pærer",
+      "note": "Datert bruksbelegg: 1988. Registrert med pærer og appelsiner som varianter, om sammenligninger uten egnet felles grunnlag. Ordboka gjengir eksakt form fra Finnmark Dagblad 12.08.1988, s. 6, og med-varianten fra Ringsaker Blad 28.01.2019. Originalavisene ikke kontrollert. Engelsk parallell er ikke dokumentasjon av første norske bruk. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – sammenligne",
+          "url": "https://naob.no/ordbok/sammenligne",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Registrert med pærer og appelsiner som varianter, om sammenligninger uten egnet felles grunnlag. Ordboka gjengir eksakt form fra Finnmark Dagblad 12.08.1988, s. 6, og med-varianten fra Ringsaker Blad 28.01.2019. Originalavisene ikke kontrollert. Engelsk parallell er ikke dokumentasjon av første norske bruk."
         }
       ]
     },
@@ -6503,6 +6623,26 @@
         {
           "title": "Det Norske Akademis ordbok – blod",
           "url": "https://naob.no/ordbok/blod"
+        }
+      ]
+    },
+    {
+      "id": "time-785",
+      "period": "postwar",
+      "year": 1994,
+      "date": "1994",
+      "entry_id": "kl-00428",
+      "kind": "bruksbelegg",
+      "display": "Tiden står ikke stille",
+      "note": "Datert bruksbelegg: 1994. Gjengitt innledning til Norsk etnologisk granskings spørreliste fra 1994 bruker eksakt uttrykk om endringer siden forrige spørreliste. Transkripsjon kontrollert; arkivoriginal ikke kontrollert. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Lokalhistoriewiki – NEG S29 Spøkeri",
+          "url": "https://dev.lokalhistoriewiki.no/wiki/NEG_S29",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Gjengitt innledning til Norsk etnologisk granskings spørreliste fra 1994 bruker eksakt uttrykk om endringer siden forrige spørreliste. Transkripsjon kontrollert; arkivoriginal ikke kontrollert."
         }
       ]
     },
@@ -7190,6 +7330,66 @@
         {
           "title": "Det Norske Akademis ordbok – skole",
           "url": "https://naob.no/ordbok/skole_3"
+        }
+      ]
+    },
+    {
+      "id": "time-761",
+      "period": "digital",
+      "year": 2000,
+      "date": "2000",
+      "entry_id": "kl-00218",
+      "kind": "variant",
+      "display": "Du vrir og vender på alt",
+      "note": "Datert beslektet bruksform: 2000. Betydningen fordreie eller forvanske; litterært sitat i Kari Bøge, For alt jeg vet (2000), med han i stedet for du og avsluttende ledd om at det passer ham. Romanoriginalen ikke kontrollert. Belegger betydning og bruk, ikke førsteforekomst. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "NAOB – vende, betydning 7",
+          "url": "https://naob.no/ordbok/vendte",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-09",
+          "evidence": "Betydningen fordreie eller forvanske; litterært sitat i Kari Bøge, For alt jeg vet (2000), med han i stedet for du og avsluttende ledd om at det passer ham. Romanoriginalen ikke kontrollert. Belegger betydning og bruk, ikke førsteforekomst."
+        }
+      ]
+    },
+    {
+      "id": "time-769",
+      "period": "digital",
+      "year": 2000,
+      "date": "2000",
+      "entry_id": "kl-00257",
+      "kind": "variant",
+      "display": "Du er det du tenker",
+      "note": "Datert beslektet bruksform: 2000. Nær variant med «hva» i stedet for «det» i boktittelen Du er hva du tenker (2000). Forlagets bibliografi dokumenterer tittelen og utgivelsesåret, ikke bokas innhold, tankers helseeffekt eller uttrykkets opphav. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Cappelen Damm – Liv Serine Helgesen, bibliografi",
+          "url": "https://www.cappelendamm.no/forfatter/liv-serine-helgesen-843",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-09",
+          "evidence": "Nær variant med «hva» i stedet for «det» i boktittelen Du er hva du tenker (2000). Forlagets bibliografi dokumenterer tittelen og utgivelsesåret, ikke bokas innhold, tankers helseeffekt eller uttrykkets opphav."
+        }
+      ]
+    },
+    {
+      "id": "time-796",
+      "period": "digital",
+      "year": 2000,
+      "date": "2000",
+      "entry_id": "kl-00479",
+      "kind": "variant",
+      "display": "Det er forskjell på folk",
+      "note": "Datert beslektet bruksform: 2000. Registrert om ulikhet i rang, klasse og maktforhold. Fortidsvariant hos Tove Nilsen, Etter Kairo (2000), gjengitt i ordboka; originalromanen ikke kontrollert. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – forskjell",
+          "url": "https://naob.no/ordbok/forskjell",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Registrert om ulikhet i rang, klasse og maktforhold. Fortidsvariant hos Tove Nilsen, Etter Kairo (2000), gjengitt i ordboka; originalromanen ikke kontrollert."
         }
       ]
     },
@@ -8035,6 +8235,26 @@
       ]
     },
     {
+      "id": "time-756",
+      "period": "digital",
+      "year": 2005,
+      "date": "2005",
+      "entry_id": "kl-00113",
+      "kind": "bruksbelegg",
+      "display": "Alle vet at",
+      "note": "Datert bruksbelegg: 2005. Ordrett innledning i kunnskapsminister Øystein Djupedals svar om læringsutbytte og samordnet innsats. Dokumenterer appell til antatt felles kunnskap i politisk argumentasjon; forskningspåstandene er ikke kontrollert uavhengig. Ordrett innledning til en setning i statsråd Øystein Djupedals svar om tiltak for bedre læringsutbytte. Primærbelegg for politisk argumentasjon, ikke dokumentasjon av at alle faktisk deler oppfatningen. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Stortinget – Ordinær spørretime 23. november 2005, spørsmål 22",
+          "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2005-2006/051123/ordinarsporretime/22/",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-09",
+          "evidence": "Ordrett innledning i kunnskapsminister Øystein Djupedals svar om læringsutbytte og samordnet innsats. Dokumenterer appell til antatt felles kunnskap i politisk argumentasjon; forskningspåstandene er ikke kontrollert uavhengig. Ordrett innledning til en setning i statsråd Øystein Djupedals svar om tiltak for bedre læringsutbytte. Primærbelegg for politisk argumentasjon, ikke dokumentasjon av at alle faktisk deler oppfatningen."
+        }
+      ]
+    },
+    {
       "id": "time-177",
       "period": "digital",
       "year": 2006,
@@ -8143,6 +8363,66 @@
         {
           "title": "Det Norske Akademis ordbok – dråpe",
           "url": "https://naob.no/ordbok/dr%C3%A5per"
+        }
+      ]
+    },
+    {
+      "id": "time-759",
+      "period": "digital",
+      "year": 2006,
+      "date": "2006",
+      "entry_id": "kl-00209",
+      "kind": "bruksbelegg",
+      "display": "Du må bare komme deg videre",
+      "note": "Datert bruksbelegg: 2006. Ordrett innledning i lengre setning i anonymt informantsitat om manglende forståelse for sorg på arbeidsplassen. Trykt side 31 visuelt kontrollert. Ikke rapportens eget råd, og ikke dokumentert førsteforekomst. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Kari Dyregrov – Styrket omsorgsapparat for unge etterlatte ved selvmord (15. september 2006), s. 31",
+          "url": "https://leve.no/wp-content/uploads/2020/11/rapport-unge-etterlatte-ved-selvmord-dyregrov.pdf#page=31",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Ordrett innledning i lengre setning i anonymt informantsitat om manglende forståelse for sorg på arbeidsplassen. Trykt side 31 visuelt kontrollert. Ikke rapportens eget råd, og ikke dokumentert førsteforekomst."
+        }
+      ]
+    },
+    {
+      "id": "time-778",
+      "period": "digital",
+      "year": 2006,
+      "date": "2006",
+      "entry_id": "kl-00405",
+      "kind": "bruksbelegg",
+      "display": "Norge er verdens beste land å bo i",
+      "note": "Datert bruksbelegg: 2006. Artikkel 30.06.2006 gjengir eksakt påstand og problematiserer måling av samfunnskvalitet fra et globalt perspektiv. Ikke en oppdatert rangering. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "SSB – «Verdens beste» også til å redusere global fattigdom?",
+          "url": "https://www.ssb.no/offentlig-sektor/artikler-og-publikasjoner/verdens-beste-ogsaa-til-aa-redusere-global-fattigdom",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Artikkel 30.06.2006 gjengir eksakt påstand og problematiserer måling av samfunnskvalitet fra et globalt perspektiv. Ikke en oppdatert rangering."
+        }
+      ]
+    },
+    {
+      "id": "time-795",
+      "period": "digital",
+      "year": 2006,
+      "date": "2006",
+      "entry_id": "kl-00472",
+      "kind": "bruksbelegg",
+      "display": "Så enkelt er det",
+      "note": "Datert bruksbelegg: 2006. Ordrett selvstendig setning i statsråd Liv Signe Navarsetes svar om vegvedlikehold og budsjett. Politisk argumentasjon i primærreferat, ikke selvstendig verifikasjon av budsjettpåstandene. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Stortinget – Ordinær spørretime 10. mai 2006, spørsmål 10",
+          "url": "https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2005-2006/060510/ordinarsporretime/10/",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Ordrett selvstendig setning i statsråd Liv Signe Navarsetes svar om vegvedlikehold og budsjett. Politisk argumentasjon i primærreferat, ikke selvstendig verifikasjon av budsjettpåstandene."
         }
       ]
     },
@@ -8258,6 +8538,46 @@
         {
           "title": "Det Norske Akademis ordbok – klimanøytral",
           "url": "https://naob.no/ordbok/kliman%C3%B8ytral"
+        }
+      ]
+    },
+    {
+      "id": "time-753",
+      "period": "digital",
+      "year": 2007,
+      "date": "2007",
+      "entry_id": "kl-00088",
+      "kind": "bruksbelegg",
+      "display": "Gratis er godt",
+      "note": "Datert bruksbelegg: 2007. Ordrett mellomoverskrift på trykt side 20, visuelt kontrollert. Artikkelen omtaler valg av gratis klubbprogram og presiserer også andre viktige egenskaper ved programmet. Dokumenterer bruk i fagpresse, ikke universell kvalitetsregel eller førsteforekomst. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Bjørn Svela – SparTi har «festa grepet» på Jæren, Norsk Bridge nr. 1/2007, s. 20",
+          "url": "https://www.bridge.no/var/fckeditor/bridgeno/file/PDF/publikasjoner/norsk%20bridge/NB-2007-1.pdf#page=20",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-09",
+          "evidence": "Ordrett mellomoverskrift på trykt side 20, visuelt kontrollert. Artikkelen omtaler valg av gratis klubbprogram og presiserer også andre viktige egenskaper ved programmet. Dokumenterer bruk i fagpresse, ikke universell kvalitetsregel eller førsteforekomst."
+        }
+      ]
+    },
+    {
+      "id": "time-777",
+      "period": "digital",
+      "year": 2007,
+      "date": "2007",
+      "entry_id": "kl-00343",
+      "kind": "bruksbelegg",
+      "display": "Ha fokus på kvalitet",
+      "note": "Datert bruksbelegg: 2007. Ordrett i lokalpolitisk programtekst om kvalitet, rettssikkerhet og kostnadseffektivisering. Mål og prioritering, ikke dokumentert resultat. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Kongsvinger Venstre – Kvalitet på kommunale tjenester (27.06.2007)",
+          "url": "https://www.venstre.no/artikkel/2007/06/27/kvalitet-pa-kommunale-tjenester/",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Ordrett i lokalpolitisk programtekst om kvalitet, rettssikkerhet og kostnadseffektivisering. Mål og prioritering, ikke dokumentert resultat."
         }
       ]
     },
@@ -8566,6 +8886,46 @@
       ]
     },
     {
+      "id": "time-762",
+      "period": "digital",
+      "year": 2009,
+      "date": "2009",
+      "entry_id": "kl-00229",
+      "kind": "variant",
+      "display": "Jeg følger bare ordre",
+      "note": "Datert beslektet bruksform: 2009. Bøyd variant i preteritum, jeg fulgte bare ordre, i intervjuets drøfting av moralsk ansvar og lydighet. Gjengitt kritisk. Ikke originaldokumentasjon fra Nürnberg-prosessene. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Tidsskrift for Norsk psykologforening – Fattigdommens lukt og smak (2009)",
+          "url": "https://www.psykologtidsskriftet.no/artikkel/2009as12ae-Fattigdommens-lukt-og-smak",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-09",
+          "evidence": "Bøyd variant i preteritum, jeg fulgte bare ordre, i intervjuets drøfting av moralsk ansvar og lydighet. Gjengitt kritisk. Ikke originaldokumentasjon fra Nürnberg-prosessene."
+        }
+      ]
+    },
+    {
+      "id": "time-786",
+      "period": "digital",
+      "year": 2009,
+      "date": "2009",
+      "entry_id": "kl-00431",
+      "kind": "variant",
+      "display": "Barn skal sees, men ikke høres",
+      "note": "Datert beslektet bruksform: 2009. Beslektet kortform uten men i gjengitt forskeruttalelse om taushet og makt. Norsk journalistisk gjengivelse, ikke kontroll av originalspråklig uttalelse. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Forskning.no – Tale er sølv, taushet er … (25.12.2009)",
+          "url": "https://www.forskning.no/sprak-kjonn-og-samfunn/tale-er-solv-taushet-er/879464",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Beslektet kortform uten men i gjengitt forskeruttalelse om taushet og makt. Norsk journalistisk gjengivelse, ikke kontroll av originalspråklig uttalelse."
+        }
+      ]
+    },
+    {
       "id": "time-430",
       "period": "digital",
       "year": 2010,
@@ -8754,6 +9114,66 @@
         {
           "title": "NAOB – skrive",
           "url": "https://naob.no/ordbok/skrive"
+        }
+      ]
+    },
+    {
+      "id": "time-755",
+      "period": "digital",
+      "year": 2010,
+      "date": "2010",
+      "entry_id": "kl-00107",
+      "kind": "variant",
+      "display": "Det offentlige kan ikke drive butikk",
+      "note": "Datert beslektet bruksform: 2010. Nær variant med skal i stedet for kan og presisering om data. Anbefaling om åpne offentlige data, med uttrykkelig adgang til å ta betalt for tjenester. PDF-side 3 visuelt kontrollert; ikke en generell påstand om offentlig næringsdrift. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Teknologirådet – Referat fra rådsmøte februar 2010, PDF-side 3",
+          "url": "https://media.wpd.digital/teknologiradet/uploads/2013/08/Referat-fra-radsmote-februar-2010.pdf#page=3",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-09",
+          "evidence": "Nær variant med skal i stedet for kan og presisering om data. Anbefaling om åpne offentlige data, med uttrykkelig adgang til å ta betalt for tjenester. PDF-side 3 visuelt kontrollert; ikke en generell påstand om offentlig næringsdrift."
+        }
+      ]
+    },
+    {
+      "id": "time-760",
+      "period": "digital",
+      "year": 2010,
+      "date": "2010",
+      "entry_id": "kl-00217",
+      "kind": "variant",
+      "display": "Du misforstår med vilje",
+      "note": "Datert beslektet bruksform: 2010. Nær variant i tredje person i overskrift og ingress. Politisk anklage om bevisst misforståelse i debatt om hijab i skolen. Dokumenterer attribusjon av hensikt, ikke at hensikten faktisk er bevist. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Aftenposten – Halvorsen mener Lae misforstår med vilje (2. mars 2010)",
+          "url": "https://www.aftenposten.no/norge/i/dl86J/halvorsen-mener-lae-misforstaar-med-vilje",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-09",
+          "evidence": "Nær variant i tredje person i overskrift og ingress. Politisk anklage om bevisst misforståelse i debatt om hijab i skolen. Dokumenterer attribusjon av hensikt, ikke at hensikten faktisk er bevist."
+        }
+      ]
+    },
+    {
+      "id": "time-793",
+      "period": "digital",
+      "year": 2010,
+      "date": "2010",
+      "entry_id": "kl-00455",
+      "kind": "variant",
+      "display": "Snøballen begynner å rulle",
+      "note": "Datert beslektet bruksform: 2010. Hoveduttrykket registrert med overført betydning om at en utvikling får fart. Beslektet kausativ formulering gjengitt fra Bernt Rougthvedt (2010); originalutgaven ikke kontrollert. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – snøball",
+          "url": "https://naob.no/ordbok/sn%C3%B8ball",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Hoveduttrykket registrert med overført betydning om at en utvikling får fart. Beslektet kausativ formulering gjengitt fra Bernt Rougthvedt (2010); originalutgaven ikke kontrollert."
         }
       ]
     },
@@ -8952,6 +9372,26 @@
         {
           "title": "Det Norske Akademis ordbok – nag",
           "url": "https://naob.no/ordbok/nag"
+        }
+      ]
+    },
+    {
+      "id": "time-781",
+      "period": "digital",
+      "year": 2011,
+      "date": "2011",
+      "entry_id": "kl-00419",
+      "kind": "bruksbelegg",
+      "display": "Det er en del av kulturen",
+      "note": "Datert bruksbelegg: 2011. Ordrett innledning med tilføyelsen deres i sitert intervju med lokal politisk leder. Artikkelen problematiserer kultur som generaliserende forklaring. Trykt side 124 (PDF-side 17) kontrollert visuelt; sitatet er informantens utsagn, ikke forskerens tilslutning. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Beret Bråten – Hun oppfattes sikkert veldig som norsk, Sosiologi i dag 41 (3–4/2011), s. 124",
+          "url": "https://ojs.novus.no/index.php/SID/nb_NO/article/download/1032/1023/1023#page=17",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-09",
+          "evidence": "Ordrett innledning med tilføyelsen deres i sitert intervju med lokal politisk leder. Artikkelen problematiserer kultur som generaliserende forklaring. Trykt side 124 (PDF-side 17) kontrollert visuelt; sitatet er informantens utsagn, ikke forskerens tilslutning."
         }
       ]
     },
@@ -9228,6 +9668,26 @@
       ]
     },
     {
+      "id": "time-758",
+      "period": "digital",
+      "year": 2012,
+      "date": "2012",
+      "entry_id": "kl-00179",
+      "kind": "bruksbelegg",
+      "display": "Nytt er ikke alltid bedre",
+      "note": "Datert bruksbelegg: 2012. Ordrett som første del av overskrift i forskningsomtale publisert på nett 28.06.2012. Omtalen gjelder et konkret sammenligningsgrunnlag for væsketerapi, ikke alle nye produkter. Originalstudien er ikke kontrollert separat. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Tidsskrift for Den norske legeforening – Nytt er ikke alltid bedre ved intravenøs væsketerapi",
+          "url": "https://tidsskriftet.no/2012/08/nyheter/nytt-er-ikke-alltid-bedre-ved-intravenos-vaesketerapi",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Ordrett som første del av overskrift i forskningsomtale publisert på nett 28.06.2012. Omtalen gjelder et konkret sammenligningsgrunnlag for væsketerapi, ikke alle nye produkter. Originalstudien er ikke kontrollert separat."
+        }
+      ]
+    },
+    {
       "id": "time-014",
       "period": "digital",
       "year": 2013,
@@ -9388,6 +9848,26 @@
       ]
     },
     {
+      "id": "time-794",
+      "period": "digital",
+      "year": 2013,
+      "date": "2013",
+      "entry_id": "kl-00461",
+      "kind": "bruksbelegg",
+      "display": "Jeg tror det når jeg ser det",
+      "note": "Datert bruksbelegg: 2013. Ordrett sitert og snudd om i faglig drøfting av forventninger og observasjon. Trykt side 14 kontrollert visuelt i PDF. Kolofonen opplyser om tidligere utgave fra 1999 med samme innhold, men den utgaven er ikke kontrollert direkte. Ingen førsteforekomst påstått. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Bjørg Johnsen – Hva ser jeg når jeg ser? Og hva sier jeg at jeg ser? (HiOA Tema 2013 nr. 2, s. 14)",
+          "url": "https://skriftserien.oslomet.no/index.php/skriftserien/article/download/61/60/145#page=14",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Ordrett sitert og snudd om i faglig drøfting av forventninger og observasjon. Trykt side 14 kontrollert visuelt i PDF. Kolofonen opplyser om tidligere utgave fra 1999 med samme innhold, men den utgaven er ikke kontrollert direkte. Ingen førsteforekomst påstått."
+        }
+      ]
+    },
+    {
       "id": "time-121",
       "period": "digital",
       "year": 2014,
@@ -9512,6 +9992,66 @@
         {
           "title": "Det Norske Akademis ordbok – vegg",
           "url": "https://naob.no/ordbok/vegg"
+        }
+      ]
+    },
+    {
+      "id": "time-764",
+      "period": "digital",
+      "year": 2014,
+      "date": "2014",
+      "entry_id": "kl-00247",
+      "kind": "bruksbelegg",
+      "display": "Bare gjør det",
+      "note": "Datert bruksbelegg: 2014. Ordrett formulering som beskrivelse av elevers lesing uten aktiv strategi, koblet til Nike-slagordet i en faglig drøfting. Ikke en direkte oppfordring; viser at samme ordlyd kan brukes kritisk. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Utdanningsforskning.no – Læreres bruk av lesestrategier – En del av den tause kunnskapen (2014)",
+          "url": "https://utdanningsforskning.no/artikler/2014/lareres-bruk-av-lesestrategier---en-del-av-den-tause-kunnskapen/",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-09",
+          "evidence": "Ordrett formulering som beskrivelse av elevers lesing uten aktiv strategi, koblet til Nike-slagordet i en faglig drøfting. Ikke en direkte oppfordring; viser at samme ordlyd kan brukes kritisk."
+        }
+      ]
+    },
+    {
+      "id": "time-767",
+      "period": "digital",
+      "year": 2014,
+      "date": "2014",
+      "entry_id": "kl-00256",
+      "kind": "bruksbelegg",
+      "display": "Tankens kraft",
+      "note": "Datert bruksbelegg: 2014. Ordrett som tittel på opplysningsfilm om kognitiv terapi ved depresjon. Faglig kontekst skilles fra forestillinger om at tanker alene kan endre ytre virkelighet. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "NAPHA – Tankens kraft (12. juni 2014)",
+          "url": "https://napha.no/kunnskapsbasen/14942/tankens-kraft",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Ordrett som tittel på opplysningsfilm om kognitiv terapi ved depresjon. Faglig kontekst skilles fra forestillinger om at tanker alene kan endre ytre virkelighet."
+        }
+      ]
+    },
+    {
+      "id": "time-783",
+      "period": "digital",
+      "year": 2014,
+      "date": "2014",
+      "entry_id": "kl-00424",
+      "kind": "bruksbelegg",
+      "display": "Det var andre tider",
+      "note": "Datert bruksbelegg: 2014. Artikkel fra 2014 bruker eksakt ordsekvens i innledningen om levekår og sykehusbehandling beskrevet i en kasuistikk fra 1927. Belegget dateres til 2014, ikke 1927; originalutgaven er ikke kontrollert separat. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Tidsskrift for Den norske legeforening – Andre tider",
+          "url": "https://tidsskriftet.no/2014/09/tidligere-i-tidsskriftet/andre-tider",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Artikkel fra 2014 bruker eksakt ordsekvens i innledningen om levekår og sykehusbehandling beskrevet i en kasuistikk fra 1927. Belegget dateres til 2014, ikke 1927; originalutgaven er ikke kontrollert separat."
         }
       ]
     },
@@ -9804,6 +10344,26 @@
       ]
     },
     {
+      "id": "time-782",
+      "period": "digital",
+      "year": 2016,
+      "date": "2016",
+      "entry_id": "kl-00422",
+      "kind": "bruksbelegg",
+      "display": "Alt var enklere før",
+      "note": "Datert bruksbelegg: 2016. Eksakt åpningsformulering 16.09.2016 i humoristisk tilbakeblikk om kjønnsroller og husarbeid. Satirisk bruksbelegg, ikke historisk faktakontroll. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Dagsavisen – Helge Marcels skråblikk: Fedrenes svik",
+          "url": "https://www.dagsavisen.no/nyheter/helge-marcels-skrablikk-fedrenes-svik/4538358",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Eksakt åpningsformulering 16.09.2016 i humoristisk tilbakeblikk om kjønnsroller og husarbeid. Satirisk bruksbelegg, ikke historisk faktakontroll."
+        }
+      ]
+    },
+    {
       "id": "time-349",
       "period": "digital",
       "year": 2017,
@@ -10063,6 +10623,66 @@
       ]
     },
     {
+      "id": "time-751",
+      "period": "digital",
+      "year": 2017,
+      "date": "2017",
+      "entry_id": "kl-00043",
+      "kind": "bruksbelegg",
+      "display": "Vi må spille hverandre gode",
+      "note": "Datert bruksbelegg: 2017. Ordrett overskrift i instituttets ledertekst om konkurransekultur i akademia. Knytter uttrykket til godfot-teorien og foreslår å belønne seniorer som løfter juniorer. Sekundær omtale av fotballteorien, ikke opphavsbelegg. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Universitetet i Bergen, K2 Nytt – Vi må spille hverandre gode (10.03.2017)",
+          "url": "https://k2info.w.uib.no/nb_no/2017/03/10/vi-ma-spille-hverandre-gode/",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Ordrett overskrift i instituttets ledertekst om konkurransekultur i akademia. Knytter uttrykket til godfot-teorien og foreslår å belønne seniorer som løfter juniorer. Sekundær omtale av fotballteorien, ikke opphavsbelegg."
+        }
+      ]
+    },
+    {
+      "id": "time-771",
+      "period": "digital",
+      "year": 2017,
+      "date": "2017",
+      "entry_id": "kl-00287",
+      "kind": "bruksbelegg",
+      "display": "Det er en mening med alt",
+      "note": "Datert bruksbelegg: 2017. PDF-side 7, avsnitt Hva skal vi ikke si?, omtaler eksakt uttrykk kritisk som eksempel på trøst som kan oppleves tom. Sidebildet kontrollert; artikkelens underliggende referanser ikke kontrollert separat. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Sykepleien – Slik kan du møte mennesker i krise (2017)",
+          "url": "https://sykepleien.no/sites/default/files/pdf-export/pdf-export-63735.pdf#page=7",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "PDF-side 7, avsnitt Hva skal vi ikke si?, omtaler eksakt uttrykk kritisk som eksempel på trøst som kan oppleves tom. Sidebildet kontrollert; artikkelens underliggende referanser ikke kontrollert separat."
+        }
+      ]
+    },
+    {
+      "id": "time-784",
+      "period": "digital",
+      "year": 2017,
+      "date": "2017",
+      "entry_id": "kl-00424",
+      "kind": "bruksbelegg",
+      "display": "Det var andre tider",
+      "note": "Datert bruksbelegg: 2017. Artikkel 25.07.2017 bruker uttrykket i overskrift og forskeruttalelse om tidligere forsøkspraksis. Dokumenterer kontekstualisering av fortiden, ikke verifikasjon av forskningspåstandene. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "iLaks – Det var andre tider på 70-tallet",
+          "url": "https://ilaks.no/det-var-andre-tider-pa-70-tallet-og-det-ble-gjort-forsok-som-ikke-ville-sluppet-igjennom-med-dagens-kunnskap/",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Artikkel 25.07.2017 bruker uttrykket i overskrift og forskeruttalelse om tidligere forsøkspraksis. Dokumenterer kontekstualisering av fortiden, ikke verifikasjon av forskningspåstandene."
+        }
+      ]
+    },
+    {
       "id": "time-169",
       "period": "digital",
       "year": 2018,
@@ -10187,6 +10807,26 @@
         {
           "title": "NAOB – dato, uttrykket gå ut på dato",
           "url": "https://naob.no/ordbok/dato"
+        }
+      ]
+    },
+    {
+      "id": "time-788",
+      "period": "digital",
+      "year": 2018,
+      "date": "2018",
+      "entry_id": "kl-00438",
+      "kind": "variant",
+      "display": "Man skal gjøre sin plikt",
+      "note": "Datert beslektet bruksform: 2018. Nær variant med alle i stedet for man og utvidelse om å kreve sin rett. Flere representanter bruker eller diskuterer formuleringen i debatt om aktivitetsplikt. Politisk argumentasjon, ikke dokumentert opphav. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Stortinget – Møte 7. mai 2018, sak nr. 3",
+          "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2017-2018/refs-201718-05-07/?m=3&t-id=130818-EW",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Nær variant med alle i stedet for man og utvidelse om å kreve sin rett. Flere representanter bruker eller diskuterer formuleringen i debatt om aktivitetsplikt. Politisk argumentasjon, ikke dokumentert opphav."
         }
       ]
     },
@@ -10411,6 +11051,26 @@
         {
           "title": "Martin Fowler – Technical Debt (21.05.2019)",
           "url": "https://martinfowler.com/bliki/TechnicalDebt.html"
+        }
+      ]
+    },
+    {
+      "id": "time-798",
+      "period": "digital",
+      "year": 2019,
+      "date": "2019",
+      "entry_id": "kl-00486",
+      "kind": "variant",
+      "display": "Å sammenligne epler og pærer",
+      "note": "Datert beslektet bruksform: 2019. Registrert med pærer og appelsiner som varianter, om sammenligninger uten egnet felles grunnlag. Ordboka gjengir eksakt form fra Finnmark Dagblad 12.08.1988, s. 6, og med-varianten fra Ringsaker Blad 28.01.2019. Originalavisene ikke kontrollert. Engelsk parallell er ikke dokumentasjon av første norske bruk. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Det Norske Akademis ordbok – sammenligne",
+          "url": "https://naob.no/ordbok/sammenligne",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Registrert med pærer og appelsiner som varianter, om sammenligninger uten egnet felles grunnlag. Ordboka gjengir eksakt form fra Finnmark Dagblad 12.08.1988, s. 6, og med-varianten fra Ringsaker Blad 28.01.2019. Originalavisene ikke kontrollert. Engelsk parallell er ikke dokumentasjon av første norske bruk."
         }
       ]
     },
@@ -10651,6 +11311,46 @@
         {
           "title": "Det Norske Akademis ordbok – løgn",
           "url": "https://naob.no/ordbok/l%C3%B8gn"
+        }
+      ]
+    },
+    {
+      "id": "time-772",
+      "period": "present",
+      "year": 2020,
+      "date": "2020",
+      "entry_id": "kl-00288",
+      "kind": "bruksbelegg",
+      "display": "Ingenting er tilfeldig",
+      "note": "Datert bruksbelegg: 2020. Ordrett som innledning til en utvidet bildetekst om planleggingen av grunnlovsmarkeringen. Belegger konkret bruk, ikke en generell påstand om skjebne. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Stortinget – Stortinget tar i år frem Grunnloven på 17. mai, 13. mai 2020",
+          "url": "https://kommunikasjon.ntb.no/pressemelding/17885354/stortinget-tar-i-ar-frem-grunnloven-pa-17-mai?publisherId=16587288",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Ordrett som innledning til en utvidet bildetekst om planleggingen av grunnlovsmarkeringen. Belegger konkret bruk, ikke en generell påstand om skjebne."
+        }
+      ]
+    },
+    {
+      "id": "time-787",
+      "period": "present",
+      "year": 2020,
+      "date": "2020",
+      "entry_id": "kl-00431",
+      "kind": "bruksbelegg",
+      "display": "Barn skal sees, men ikke høres",
+      "note": "Datert bruksbelegg: 2020. Ordrett i innledningen som kritisk omtale av tidligere holdninger til barn. Artikkelen knytter endringen til barns rett til medvirkning; ikke en kontroll av gjeldende lovtekst i 2026. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Skolelederforbundet – Barns rett til å bli hørt (30.06.2020)",
+          "url": "https://www.skolelederforbundet.no/skolelederen/barns-rett-til-a-bli-hort/",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Ordrett i innledningen som kritisk omtale av tidligere holdninger til barn. Artikkelen knytter endringen til barns rett til medvirkning; ikke en kontroll av gjeldende lovtekst i 2026."
         }
       ]
     },
@@ -10975,6 +11675,86 @@
       ]
     },
     {
+      "id": "time-754",
+      "period": "present",
+      "year": 2021,
+      "date": "2021",
+      "entry_id": "kl-00099",
+      "kind": "bruksbelegg",
+      "display": "Nå snur det",
+      "note": "Datert bruksbelegg: 2021. Ordrett i overskrift om forventet økonomisk vendepunkt etter pandemien. Brødteksten angir prognoser og forutsetninger. Belegger prognosespråk, ikke at prognosen faktisk slo til. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Statistisk sentralbyrå – Nå snur det: Normalisering av norsk økonomi i vente (04.06.2021)",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/konjunkturer/statistikk/konjunkturtendensene/artikler/na-snur-det-normalisering-av-norsk-okonomi-i-vente",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Ordrett i overskrift om forventet økonomisk vendepunkt etter pandemien. Brødteksten angir prognoser og forutsetninger. Belegger prognosespråk, ikke at prognosen faktisk slo til."
+        }
+      ]
+    },
+    {
+      "id": "time-770",
+      "period": "present",
+      "year": 2021,
+      "date": "2021",
+      "entry_id": "kl-00283",
+      "kind": "bruksbelegg",
+      "display": "Mer er ikke alltid bedre",
+      "note": "Datert bruksbelegg: 2021. Ordrett overskrift og navn på publikumskampanje mot medisinsk overaktivitet. Kampanjens effekt ikke målt her. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Den norske legeforening – Mer er ikke alltid bedre (16.11.2021)",
+          "url": "https://www.legeforeningen.no/nyheter/2021/mer-er-ikke-alltid-bedre/",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Ordrett overskrift og navn på publikumskampanje mot medisinsk overaktivitet. Kampanjens effekt ikke målt her."
+        }
+      ]
+    },
+    {
+      "id": "time-789",
+      "period": "present",
+      "year": 2021,
+      "date": "2021",
+      "entry_id": "kl-00451",
+      "kind": "bruksbelegg",
+      "display": "Det er ingen tilfeldighet at",
+      "note": "Datert bruksbelegg: 2021. Ordrett innledning til Tor André Johnsens utsagn om kriminalpolitikk. Bruksbelegg, ikke verifikasjon av påstandene. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Stortinget – Møte 15. desember 2021, sak nr. 7",
+          "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2021-2022/refs-202122-12-15/?m=7&t-id=150435-MKS",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-09",
+          "evidence": "Ordrett innledning til Tor André Johnsens utsagn om kriminalpolitikk. Bruksbelegg, ikke verifikasjon av påstandene."
+        }
+      ]
+    },
+    {
+      "id": "time-792",
+      "period": "present",
+      "year": 2021,
+      "date": "2021",
+      "entry_id": "kl-00452",
+      "kind": "bruksbelegg",
+      "display": "Det ene fører til det andre",
+      "note": "Datert bruksbelegg: 2021. Ordrett i journalistisk forklaring av forskjellen mellom sammenheng og årsak. Kritisk språkbruk, ikke selvstendig kontroll av primærstudien. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Forskning.no – Det er lite trolig at allergisk sykdom fører til psykisk lidelse, ifølge ny studie (12.10.2021)",
+          "url": "https://www.forskning.no/allergi-psykiske-lidelser/det-er-lite-trolig-at-allergisk-sykdom-forer-til-psykisk-lidelse-ifolge-ny-studie/1921411",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Ordrett i journalistisk forklaring av forskjellen mellom sammenheng og årsak. Kritisk språkbruk, ikke selvstendig kontroll av primærstudien."
+        }
+      ]
+    },
+    {
       "id": "time-017",
       "period": "present",
       "year": 2022,
@@ -11163,6 +11943,66 @@
         {
           "title": "Bokklubben – Kate Helen Simonsen, Når alt kommer for en dag (2022)",
           "url": "https://www.bokklubben.no/serielitteratur/naar-alt-kommer-for-en-dag-kate-helen-simonsen/produkt.do?produktId=45900196"
+        }
+      ]
+    },
+    {
+      "id": "time-752",
+      "period": "present",
+      "year": 2022,
+      "date": "2022",
+      "entry_id": "kl-00043",
+      "kind": "bruksbelegg",
+      "display": "Vi må spille hverandre gode",
+      "note": "Datert bruksbelegg: 2022. Ordrett i overskrift; beslektet oppfordring i innleggets brødtekst om samarbeid mellom helseprofesjoner. Dokumenterer språkbruk i et meningsinnlegg, ikke en empirisk effektmåling. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Fagbladet – Helsefagarbeider Oscar: Vi må spille hverandre gode (15.01.2022)",
+          "url": "https://www.fagbladet.no/meninger/helsefagarbeider-oscar-vi-ma-spille-hverandre-gode/156962",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Ordrett i overskrift; beslektet oppfordring i innleggets brødtekst om samarbeid mellom helseprofesjoner. Dokumenterer språkbruk i et meningsinnlegg, ikke en empirisk effektmåling."
+        }
+      ]
+    },
+    {
+      "id": "time-757",
+      "period": "present",
+      "year": 2022,
+      "date": "2022",
+      "entry_id": "kl-00114",
+      "kind": "variant",
+      "display": "Ingen med vettet i behold kan mene det",
+      "note": "Datert beslektet bruksform: 2022. Beslektet formulering med ville finne på i stedet for kan mene det. Heidi Nordby Lunde siterer en VG-kommentar av Hanne Skartveit om monarki. Belegger den retoriske konstruksjonen i gjengitt tekst; originalkommentaren ikke kontrollert. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Stortinget – Referat 1. juni 2022, sak 2",
+          "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2021-2022/refs-202122-06-01/?m=2&s=hoff",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Beslektet formulering med ville finne på i stedet for kan mene det. Heidi Nordby Lunde siterer en VG-kommentar av Hanne Skartveit om monarki. Belegger den retoriske konstruksjonen i gjengitt tekst; originalkommentaren ikke kontrollert."
+        }
+      ]
+    },
+    {
+      "id": "time-775",
+      "period": "present",
+      "year": 2022,
+      "date": "2022",
+      "entry_id": "kl-00308",
+      "kind": "variant",
+      "display": "Reise en problemstilling",
+      "note": "Datert beslektet bruksform: 2022. Utvidet form med adjektivet viktig i innlegg av Marie Sneve Martinussen om jordvern. Parlamentarisk språkbruk. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Stortinget – Referat 14. juni 2022, sak 6",
+          "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2021-2022/refs-202122-06-14/?c=False&m=7",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Utvidet form med adjektivet viktig i innlegg av Marie Sneve Martinussen om jordvern. Parlamentarisk språkbruk."
         }
       ]
     },
@@ -11499,6 +12339,66 @@
         {
           "title": "Dagsavisen – Politikk er å ville (2023)",
           "url": "https://www.dagsavisen.no/kommentar/politikk-er-a-ville/7619148"
+        }
+      ]
+    },
+    {
+      "id": "time-774",
+      "period": "present",
+      "year": 2023,
+      "date": "2023",
+      "entry_id": "kl-00304",
+      "kind": "bruksbelegg",
+      "display": "Ha kunden i fokus",
+      "note": "Datert bruksbelegg: 2023. Ordrett i avsnitt om kundesentrering, fulgt av praktiske krav til leveranse og ansvar. Rådgivende fagtekst, ikke selvstendig effektstudie. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Kunnskap Kristiania – Slik oppnår du kundedrevne prosesser (2023)",
+          "url": "https://www.kristiania.no/kunnskap-kristiania/2023/01/7-steg-mot-kundedrevne-prosesser/",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Ordrett i avsnitt om kundesentrering, fulgt av praktiske krav til leveranse og ansvar. Rådgivende fagtekst, ikke selvstendig effektstudie."
+        }
+      ]
+    },
+    {
+      "id": "time-779",
+      "period": "present",
+      "year": 2023,
+      "date": "2023",
+      "entry_id": "kl-00405",
+      "kind": "bruksbelegg",
+      "display": "Norge er verdens beste land å bo i",
+      "note": "Datert bruksbelegg: 2023. Artikkel 16.05.2023 drøfter uttrykket fra flere forskerperspektiver, med eksakt ordlyd i brødtekst. Dokumenterer debatt, ikke en entydig rangering. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Morgenbladet – Er Norge verdens beste land å bo i?",
+          "url": "https://www.morgenbladet.no/aktuelt/er-norge-verdens-beste-land-a-bo-i/9042281",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Artikkel 16.05.2023 drøfter uttrykket fra flere forskerperspektiver, med eksakt ordlyd i brødtekst. Dokumenterer debatt, ikke en entydig rangering."
+        }
+      ]
+    },
+    {
+      "id": "time-790",
+      "period": "present",
+      "year": 2023,
+      "date": "2023",
+      "entry_id": "kl-00451",
+      "kind": "bruksbelegg",
+      "display": "Det er ingen tilfeldighet at",
+      "note": "Datert bruksbelegg: 2023. Ordrett i overskrift og norsk gjengivelse av journalist David Lynchs vurdering om betydningen av tomme tribuner. Belegger norsk sportsjournalistisk bruk; original lyd og årsakssammenheng ikke uavhengig kontrollert. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Liverpool FC Supporters Club Norway – Det er ingen tilfeldighet at Liverpools dårligste periode i historien kom akkurat da (september 2023)",
+          "url": "https://www.liverpool.no/podcast/2023/9/det-er-ingen-tilfeldighet-at-liverpools-daarligste-periode-i-historien-kom-akkurat-da/",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Ordrett i overskrift og norsk gjengivelse av journalist David Lynchs vurdering om betydningen av tomme tribuner. Belegger norsk sportsjournalistisk bruk; original lyd og årsakssammenheng ikke uavhengig kontrollert."
         }
       ]
     },
@@ -11845,6 +12745,46 @@
       ]
     },
     {
+      "id": "time-763",
+      "period": "present",
+      "year": 2024,
+      "date": "2024",
+      "entry_id": "kl-00231",
+      "kind": "bruksbelegg",
+      "display": "Sånn gjør vi det her",
+      "note": "Datert bruksbelegg: 2024. Ordrett i kritisk omtale av uttrykket i en kåring, med kommentar om at det kan begrense faglig autonomi. Belegger kritisk språkbruk; ikke representativ frekvensmåling av hele yrkesgruppen. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Sykepleien – Disse ordene bør du aldri si til en sykepleier (2024)",
+          "url": "https://sykepleien.no/2024/11/disse-ordene-bor-du-aldri-si-til-en-sykepleier",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Ordrett i kritisk omtale av uttrykket i en kåring, med kommentar om at det kan begrense faglig autonomi. Belegger kritisk språkbruk; ikke representativ frekvensmåling av hele yrkesgruppen."
+        }
+      ]
+    },
+    {
+      "id": "time-768",
+      "period": "present",
+      "year": 2024,
+      "date": "2024",
+      "entry_id": "kl-00256",
+      "kind": "bruksbelegg",
+      "display": "Tankens kraft",
+      "note": "Datert bruksbelegg: 2024. Ordrett i forlagets omtale av tankens kraft som selvutviklingsprinsipp. Dokumenterer markedsføringsspråk, ikke bokas ordlyd, effekt eller norsk førsteforekomst. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Bonnier Norsk Forlag – Tenk deg rik (2024)",
+          "url": "https://bonnierforlag.no/products/tenk-deg-rik",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Ordrett i forlagets omtale av tankens kraft som selvutviklingsprinsipp. Dokumenterer markedsføringsspråk, ikke bokas ordlyd, effekt eller norsk førsteforekomst."
+        }
+      ]
+    },
+    {
       "id": "time-042",
       "period": "present",
       "year": 2025,
@@ -12113,6 +13053,46 @@
         {
           "title": "Dagbladet – Skaper monsterkø (05.08.2025), lenketittel til tidligere artikkel",
           "url": "https://www.dagbladet.no/kjendis/skaper-monsterko/83422029"
+        }
+      ]
+    },
+    {
+      "id": "time-776",
+      "period": "present",
+      "year": 2025,
+      "date": "2025",
+      "entry_id": "kl-00334",
+      "kind": "bruksbelegg",
+      "display": "Komme i mål",
+      "note": "Datert bruksbelegg: 2025. Ordrett i pressemeldingens overskrift om bærekraftsmålene. Målmetafor, ikke bekreftelse av måloppnåelse. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Regjeringen.no – Norge er på god vei til å nå bærekraftsmålene – teknologi vil være en nøkkel til å komme i mål (20.06.2025)",
+          "url": "https://www.regjeringen.no/no/aktuelt/norge-er-pa-god-vei-til-a-na-barekraftsmalene-teknologi-vil-vare-en-nokkel-til-a-komme-i-mal/id3110233/",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Ordrett i pressemeldingens overskrift om bærekraftsmålene. Målmetafor, ikke bekreftelse av måloppnåelse."
+        }
+      ]
+    },
+    {
+      "id": "time-791",
+      "period": "present",
+      "year": 2025,
+      "date": "2025",
+      "entry_id": "kl-00451",
+      "kind": "bruksbelegg",
+      "display": "Det er ingen tilfeldighet at",
+      "note": "Datert bruksbelegg: 2025. Ordrett innledning til overskrift. Brødteksten argumenterer for en politisk forklaring. Bruksbelegg, ikke uavhengig verifikasjon av alle politiske påstander. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Civita – Det er ingen tilfeldighet at mediene og akademia er blitt favoritt-skyteskiver for demagogene (22. januar 2025)",
+          "url": "https://civita.no/menneskerettigheter-og-demokrati/demokrati/populisme/det-er-ingen-tilfeldighet-at-mediene-og-akademia-er-blitt-favoritt-skyteskiver-for-demagogene/",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Ordrett innledning til overskrift. Brødteksten argumenterer for en politisk forklaring. Bruksbelegg, ikke uavhengig verifikasjon av alle politiske påstander."
         }
       ]
     },
@@ -12627,6 +13607,26 @@
           "url": "https://cm.cw.no/devspace/move-fast-and-break-things-har-vi-egentlig-rad-til-det-na/2440451"
         }
       ]
+    },
+    {
+      "id": "time-773",
+      "period": "present",
+      "year": 2026,
+      "date": "2026",
+      "entry_id": "kl-00288",
+      "kind": "bruksbelegg",
+      "display": "Ingenting er tilfeldig",
+      "note": "Datert bruksbelegg: 2026. Ordrett i mellomoverskrift; intervjuet avgrenser formuleringen til planlegging av privatbudsjett. Belegger journalistisk bruk, ikke den metafysiske påstanden om at ingen hendelser er tilfeldige. Kildebelegg fra nyere, verifisert AHA-register; originalkilden er ikke kontrollert på nytt i denne runden. Dateringen gjelder belegget, ikke nødvendigvis uttrykkets opphav.",
+      "sources": [
+        {
+          "title": "Klikk – Lykke har reist i 33 land med sine tre barn (23. september 2026)",
+          "url": "https://www.klikk.no/foreldre/lykke-har-reist-i-33-land-med-sine-tre-barn-7656763",
+          "provenance": "aha_verified",
+          "source_revision": "a86cc0923c4119f22f4a263690bbdcf493ea233c",
+          "checked_at": "2026-12-08",
+          "evidence": "Ordrett i mellomoverskrift; intervjuet avgrenser formuleringen til planlegging av privatbudsjett. Belegger journalistisk bruk, ikke den metafysiske påstanden om at ingen hendelser er tilfeldige."
+        }
+      ]
     }
   ],
   "families": [
@@ -12976,6 +13976,50 @@
         "kl-00735",
         "kl-00747",
         "kl-00836"
+      ]
+    },
+    {
+      "id": "argument-reasoning",
+      "label": "Argumentasjon, slutninger og samtalemakt",
+      "description": "Retoriske uttrykk om begrunnelse, sikkerhet, uenighet og vurdering; kategorisering er ikke påstand om at hvert utsagn er en klisjé.",
+      "entry_ids": [
+        "kl-00021",
+        "kl-00005",
+        "kl-00113",
+        "kl-00114",
+        "kl-00217",
+        "kl-00218",
+        "kl-00451",
+        "kl-00452",
+        "kl-00455",
+        "kl-00461",
+        "kl-00472",
+        "kl-00486",
+        "kl-00487",
+        "kl-00108",
+        "kl-00214"
+      ]
+    },
+    {
+      "id": "culture-community",
+      "label": "Kultur, fellesskap og generasjoner",
+      "description": "Uttrykk om fellesskap, normer, nasjonal selvforståelse, generasjonsskifter og fortid.",
+      "entry_ids": [
+        "kl-00010",
+        "kl-00043",
+        "kl-00231",
+        "kl-00317",
+        "kl-00405",
+        "kl-00412",
+        "kl-00419",
+        "kl-00422",
+        "kl-00424",
+        "kl-00428",
+        "kl-00431",
+        "kl-00438",
+        "kl-00423",
+        "kl-00427",
+        "kl-00784"
       ]
     }
   ],
@@ -15387,6 +16431,160 @@
         {
           "point_id": "time-736",
           "role": "2009 – bruksbelegg"
+        }
+      ]
+    },
+    {
+      "id": "play-each-other-good",
+      "title": "Vi må spille hverandre gode",
+      "description": "Samarbeidsmetafor i akademia og helsefag. Sammenstillingen viser daterte belegg og kontekster, ikke nødvendigvis en historisk betydningsendring.",
+      "steps": [
+        {
+          "point_id": "time-751",
+          "role": "2017 – bruksbelegg"
+        },
+        {
+          "point_id": "time-752",
+          "role": "2022 – bruksbelegg"
+        }
+      ]
+    },
+    {
+      "id": "up-to-you",
+      "title": "Det er opp til deg",
+      "description": "Beslektede daterte avisbelegg om overlatelse av avgjørelser. Sammenstillingen viser daterte belegg og kontekster, ikke nødvendigvis en historisk betydningsendring.",
+      "steps": [
+        {
+          "point_id": "time-765",
+          "role": "1950 – variant"
+        },
+        {
+          "point_id": "time-766",
+          "role": "1985 – variant"
+        }
+      ]
+    },
+    {
+      "id": "power-of-thought",
+      "title": "Tankens kraft",
+      "description": "Faglig opplysningsfilm og senere markedsføring av selvutviklingsbok; kontekstene må ikke likestilles. Sammenstillingen viser daterte belegg og kontekster, ikke nødvendigvis en historisk betydningsendring.",
+      "steps": [
+        {
+          "point_id": "time-767",
+          "role": "2014 – bruksbelegg"
+        },
+        {
+          "point_id": "time-768",
+          "role": "2024 – bruksbelegg"
+        }
+      ]
+    },
+    {
+      "id": "nothing-random",
+      "title": "Ingenting er tilfeldig",
+      "description": "To daterte eksempler knyttet til praktisk planlegging. Sammenstillingen viser daterte belegg og kontekster, ikke nødvendigvis en historisk betydningsendring.",
+      "steps": [
+        {
+          "point_id": "time-772",
+          "role": "2020 – bruksbelegg"
+        },
+        {
+          "point_id": "time-773",
+          "role": "2026 – bruksbelegg"
+        }
+      ]
+    },
+    {
+      "id": "best-country-debate",
+      "title": "Norge er verdens beste land å bo i",
+      "description": "To daterte norske diskusjoner av nasjonal selvforståelse og rangering. Sammenstillingen viser daterte belegg og kontekster, ikke nødvendigvis en historisk betydningsendring.",
+      "steps": [
+        {
+          "point_id": "time-778",
+          "role": "2006 – bruksbelegg"
+        },
+        {
+          "point_id": "time-779",
+          "role": "2023 – bruksbelegg"
+        }
+      ]
+    },
+    {
+      "id": "other-times",
+      "title": "Det var andre tider",
+      "description": "To daterte formuleringer som kontekstualiserer fortid. Sammenstillingen viser daterte belegg og kontekster, ikke nødvendigvis en historisk betydningsendring.",
+      "steps": [
+        {
+          "point_id": "time-783",
+          "role": "2014 – bruksbelegg"
+        },
+        {
+          "point_id": "time-784",
+          "role": "2017 – bruksbelegg"
+        }
+      ]
+    },
+    {
+      "id": "children-heard",
+      "title": "Barn skal sees, men ikke høres",
+      "description": "Beslektet kortform i forskeruttalelse og senere kritisk omtale av eldre holdninger. Sammenstillingen viser daterte belegg og kontekster, ikke nødvendigvis en historisk betydningsendring.",
+      "steps": [
+        {
+          "point_id": "time-786",
+          "role": "2009 – variant"
+        },
+        {
+          "point_id": "time-787",
+          "role": "2020 – bruksbelegg"
+        }
+      ]
+    },
+    {
+      "id": "no-coincidence",
+      "title": "Det er ingen tilfeldighet at",
+      "description": "Formuleringer i parlamentarisk, sportsjournalistisk og politisk argumentasjon. Sammenstillingen viser daterte belegg og kontekster, ikke nødvendigvis en historisk betydningsendring.",
+      "steps": [
+        {
+          "point_id": "time-789",
+          "role": "2021 – bruksbelegg"
+        },
+        {
+          "point_id": "time-790",
+          "role": "2023 – bruksbelegg"
+        },
+        {
+          "point_id": "time-791",
+          "role": "2025 – bruksbelegg"
+        }
+      ]
+    },
+    {
+      "id": "apples-pears",
+      "title": "Å sammenligne epler og pærer",
+      "description": "Daterte avisvarianter av sammenligningsmetaforen. Sammenstillingen viser daterte belegg og kontekster, ikke nødvendigvis en historisk betydningsendring.",
+      "steps": [
+        {
+          "point_id": "time-797",
+          "role": "1988 – bruksbelegg"
+        },
+        {
+          "point_id": "time-798",
+          "role": "2019 – variant"
+        }
+      ]
+    },
+    {
+      "id": "same-yardstick",
+      "title": "Måle alle med samme målestokk",
+      "description": "Beslektede litterære formuleringer om normer og målestokker; ikke eksakt hovedform. Sammenstillingen viser daterte belegg og kontekster, ikke nødvendigvis en historisk betydningsendring.",
+      "steps": [
+        {
+          "point_id": "time-799",
+          "role": "1874 – variant"
+        },
+        {
+          "point_id": "time-800",
+          "role": "1885 – variant"
         }
       ]
     }

@@ -138,6 +138,10 @@ Milepælen på 100 kuraterte historiske punkter er nådd: 91 unike AHA-ID-er, å
 
 750 punkter, 483 unike uttrykk, 150 vandringer (340 referanser til punkter), 786 kildehenvisninger, 13 temafamilier. Alle 700 tidligere punkter, 125 vandringer og 11 familier bevart uendret. 50 nye daterte belegg fra det allerede integrerte og verifiserte AHA-registeret; ingen originalkilder kontrollert på nytt. Oppdateringsdatoer, rene hendelsesdatoer og sidetall er ikke brukt som bruksår. Danske variantbelegg hos Peder Syv og Moth er sekundærbelagt; Descartes' 1644-form er latinsk, ikke norsk. 25 nye sammenstillinger av daterte belegg, uten påstand om lineær betydningsutvikling. Nye temafamilier: Tid, livsløp og erindring; Kunnskap, læring og tenkning. 226 unike uttrykk er knyttet til minst én familie. Full CI og produksjonsverifikasjon gjenstår.
 
+## Klisjétidslinjen – V27: 800 punkter og 160 vandringer
+
+800 punkter, 522 uttrykk, 160 vandringer (361 punktreferanser), 836 kildehenvisninger, 15 temafamilier og 249 tematisk klassifiserte uttrykk. 50 nye daterte punkter fra et separat uttrekk av verifiserte AHA-kilder i revisjon `a86cc0923c4119f22f4a263690bbdcf493ea233c` (blob `886fdc0238348d2bb2b508cb3bca8551ba28f96e`). Målegrunnlaget og historiske Klisjemeter-målinger er ikke endret. Ingen ny originalkontroll; kildenes AHA-kontrolldato, kildegrunnlag og revisjon er synlige. 10 nye sammenstillinger og to nye temafamilier, argumentasjon og kultur/fellesskap. Alle 750 punkter, 150 vandringer og 13 familier fra V26 er bevart. Full CI og produksjonsverifikasjon gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
