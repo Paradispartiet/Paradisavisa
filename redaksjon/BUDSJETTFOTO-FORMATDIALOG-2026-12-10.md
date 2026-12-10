@@ -13,3 +13,7 @@ STT-23981: korrekt dialog åpnet, tre formater verifisert (Original 8192 × 5464
 ## Vellykket nedlasting og visuell kontroll
 
 Kjøring 48547035286 bestått. Artifact 16406193689 hentet og åpnet. STT-23981, original nedlastingsformat 1920 × 1281, WebP 1600 × 1068, 361334 byte. SHA-256 fd4403110f5f08aab0191e1a54dca240d382c52aff28d737e40ebf34ea4b8f73. Visuelt: de fem forhandlerne ved bordene, omgitt av pressekorps i Stortingets vandrehall. Foto Peter Mydske/Stortinget. Eksisterende originaler bevares. Ny avgrenset overføring henter nøyaktig samme artifact, kontrollerer SHA og oppdaterer bare bildehenvisninger, figurer og nødvendige kontroller. Ikke ny nedlasting fra arkivet. Ingen offentlig aktivering før PR-integrering og CI.
+
+## Overføring og Git-integritet
+
+Overføringsjobb 48552098705 bestått. Tre identiske Git-blobber (kandidat, hovedbilde, utkast): a6e68d532f6227167a93c7cfc997a99f9471afc1. Begge gamle budsjettbilder og alle tre beskyttede kvalitetsbilder uendret mot main e71a684e332e05c6c5e272a003d013fb3bb1a7b2. De ordinære kontrollene på bot-commit var action_required; denne dokumentasjonscommitten utløser vanlig CI. Ingen ny nedlasting. Parallelt språkarbeid ligger på main uten filoverlapp med denne grenen.
