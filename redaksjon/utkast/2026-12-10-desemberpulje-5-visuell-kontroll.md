@@ -11,3 +11,11 @@ Alle ni faktiske WebP-filer åpnet fra GitHub på commit a1761034ed03c6c77abc2f6
 - 13: Pillay og Morgantini i pressekonferansesituasjon; behold. Git-blob: 7cf99691b1e19d75c7f9948a7e38e4836af2e8f6.
 - 14: Generell figur, O2-plassering kan gi misforståelser om glykolyse. Erstatt med dokumentert mikroskopibilde. Git-blob: f4cae561adaad0f2a82f4e74f1ef1337a5d83f94.
 - 15: Dykker i naturlig tareskog; behold. Git-blob: f7952c4c1b9d374942f98891499ad68b73c21bed.
+
+## Endelig bildevalg 11. desember
+
+Tre alternative filer åpnet fra GitHub på 404dfda58541728d07d9b8e48453349ce0731cd9. Valgt alle tre. Alle 12 kandidatblobber er bevart; ni valgte bilder er visuelt kontrollert. Hovedbildet for prisvekst og to notisbilder oppdatert. De to andre artikkelbildene og øvrige notiser har samme bildefil. Artikkelbrødtekst uendret. Ingen redaktørgodkjenning eller offentlig aktivering.
+
+- 3: Person med handlevogn sett bakfra; ingen lesbare gamle priser. Stående bilde må vises uten beskjæring. Git-blob: d3bb9030f6028b61ed4c962936c3fe7bbb08f1eb.
+- 8: Mast over norsk skoglandskap, bedre miljømotiv; masten er liten i utsnittet, men synlig. Git-blob: 77e08483f512dcc337172c6cb3cfd33268c21a61.
+- 14: Tydelig fluorescensmikroskopi med fargede cellekjerner og cellekonturer; ingen påstand om at det er fra den omtalte studien. Git-blob: 8e6fe7cb6f293b70732662f33f86d90374167813.
