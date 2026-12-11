@@ -152,6 +152,10 @@ V28 (merge `98db06db0cec44cfe8e8c67e70fe644fc785668d`) ble utrullet 10. desember
 
 Kvalitetsprofil fra uendret V28: 1000 punkter, 666 uttrykk (422 med ett punkt, 244 med flere), 187 vandringer, 20 temafamilier, 1036 kildehenvisninger. 122 punkter merket tidslinjens egen kildekontroll, 242 nyere AHA-kilder, 636 fra opprinnelig AHA-register. 32 antikke, 21 middelalderske, 24 tidligmoderne før 1800, 103 fra 1800-tallet, 90 fra 1900–1945, 178 fra 1946–1999, 317 fra 2000–2019 og 235 fra 2020 og senere (sorteringsår, ikke nødvendigvis første bruk). 339 av måleregisterets 1005 uttrykk har ingen tidslinjepunkt. Dette er dekningsstatistikk, ikke kildeetterkontroll eller frekvensmål. Videre kvalitetsarbeid bør prioritere kontrasterende kontekster for de 422 enkeltbeleggene, originalutgaver og presise dateringer, uten automatisk å øke antallet. Ingen endringer i de 1000 punktene eller målegrunnlaget.
 
+## Klisjétidslinjen – V30: dokumentdatoer og kontekst
+
+Syv eksisterende punkter etterkontrollert mot offisielle HTML-dokumenter og saksoversikter fra Stortinget/regjeringen samt Venstres publiserte artikkel fra 2012. Seks sesjonsintervaller og ett årstall erstattet med eksakte dokumentdatoer. Egen date_review med tidligere datering, dokumenttype, dato, dato- og tekstkilde, kontrolltidspunkt og kontekst; AHA-kilderevisjon, opprinnelig kildetekst og alle 1000 punkt-ID-er bevart. Vandringen «Min frihet slutter der din begynner» skiller gjentatt motto i 2001 og 2004 fra senere drøfting i 2012. Ingen påstand om førsteforekomst eller faktisk politisk effekt. De øvrige 993 punktene er uendret; måleregisteret er ikke endret. Kontroll utført 12. desember 2026; CI gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
