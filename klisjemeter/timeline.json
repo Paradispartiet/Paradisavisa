@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "revision": "a7028ea78508f0caaa159592fc01ab90c65ded91",
-  "method": "Kuraterte historiske bruksbelegg og tradisjoner fra AHA. Dateringen gjelder kilden eller den omtalte tradisjonen, ikke nødvendigvis opphav, første norske bruk eller tidspunktet da uttrykket ble en klisjé. Utvalget er ikke et frekvensmål. Moderne visningsformer er ikke alltid ordrette historiske sitater; beleggets type og kilde vises for hvert punkt. Temafamiliene er redaksjonelle forbindelser mellom billedområder og bruk, ikke påstander om sikkert felles opphav. Ett uttrykk kan høre til flere familier. Betydningsvandring viser daterte eksempler på beslektet og overført bruk, ikke bevis på lineær språkutvikling. Nye historiske kilder kontrollert direkte i tidslinjearbeidet er merket med kildeproveniens timeline_research; AHA-registerets revisjon er uendret. Utenlandske originaler og historiske paralleller belegger ikke første norske bruk. Norrøne tematiske paralleller sammenstiller en eldre tanke med et moderne uttrykk, uten å påstå språklig avstamning. Håndskriftets datering er ikke strofens tilblivelsesår. Nye norske bruksbelegg med tidslinjens egen kildeproveniens kan være ordbokens daterte sitat; kildemerknaden skiller dette fra selvstendig kontroll av originalutgaven. Bibelske tradisjonspunkter kan ha sorteringsår 1 uten at dette daterer tekstens opphav. Daterte norske bibeloversettelser og dokumenterte diskusjoner om betydningsendring registreres separat. Kilder fra nyere AHA-register er merket aha_verified, med kontrolltidspunkt fra AHA og egen kilderevisjon; de er ikke tidslinjens nye originalkontroller. Klisjemeterets måleregister og tidligere målinger beholdes på sin egen revisjon. V28 omfatter 192 tidligere AHA-verifiserte daterte belegg og åtte nye kontroller av daterte NAOB-sitater. Intervall og sorteringsår er skilt fra eksakte år. Ordbokssitater er ikke kollasjonert med originalutgavene. V30: Særskilt dokumentdatoetterkontroll er synlig på de aktuelle punktene; tidligere AHA-kildeproveniens beholdes. Dokumentdato er ikke uttrykkets opprinnelsesdato.",
+  "method": "Kuraterte historiske bruksbelegg og tradisjoner fra AHA. Dateringen gjelder kilden eller den omtalte tradisjonen, ikke nødvendigvis opphav, første norske bruk eller tidspunktet da uttrykket ble en klisjé. Utvalget er ikke et frekvensmål. Moderne visningsformer er ikke alltid ordrette historiske sitater; beleggets type og kilde vises for hvert punkt. Temafamiliene er redaksjonelle forbindelser mellom billedområder og bruk, ikke påstander om sikkert felles opphav. Ett uttrykk kan høre til flere familier. Betydningsvandring viser daterte eksempler på beslektet og overført bruk, ikke bevis på lineær språkutvikling. Nye historiske kilder kontrollert direkte i tidslinjearbeidet er merket med kildeproveniens timeline_research; AHA-registerets revisjon er uendret. Utenlandske originaler og historiske paralleller belegger ikke første norske bruk. Norrøne tematiske paralleller sammenstiller en eldre tanke med et moderne uttrykk, uten å påstå språklig avstamning. Håndskriftets datering er ikke strofens tilblivelsesår. Nye norske bruksbelegg med tidslinjens egen kildeproveniens kan være ordbokens daterte sitat; kildemerknaden skiller dette fra selvstendig kontroll av originalutgaven. Bibelske tradisjonspunkter kan ha sorteringsår 1 uten at dette daterer tekstens opphav. Daterte norske bibeloversettelser og dokumenterte diskusjoner om betydningsendring registreres separat. Kilder fra nyere AHA-register er merket aha_verified, med kontrolltidspunkt fra AHA og egen kilderevisjon; de er ikke tidslinjens nye originalkontroller. Klisjemeterets måleregister og tidligere målinger beholdes på sin egen revisjon. V28 omfatter 192 tidligere AHA-verifiserte daterte belegg og åtte nye kontroller av daterte NAOB-sitater. Intervall og sorteringsår er skilt fra eksakte år. Ordbokssitater er ikke kollasjonert med originalutgavene. V30: Særskilt dokumentdatoetterkontroll er synlig på de aktuelle punktene; tidligere AHA-kildeproveniens beholdes. Dokumentdato er ikke uttrykkets opprinnelsesdato. V31: tekstetterkontroll oppgis separat med tekststed, kildetype og begrensning; moderniserte gjengivelser, oversettelser og originalspråklige utgaver behandles forskjellig.",
   "periods": [
     {
       "id": "ancient",
@@ -150,7 +150,14 @@
           "title": "Store norske leksikon – historien gjentar seg",
           "url": "https://snl.no/historien_gjentar_seg"
         }
-      ]
+      ],
+      "text_review": {
+        "type": "oversettelse",
+        "location": "Thukydid, Historia 1.22.4",
+        "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0003.tlg001.perseus-eng6:1.22.4/",
+        "checked_at": "2026-12-12",
+        "evidence": "Crawleys engelske oversettelse av tekststedet beskriver fortidens nytte ved forståelse av lignende fremtidige hendelser. Det er en begrunnelse for historieskriving, ikke en påstand om at hendelser gjentar seg identisk. Gresk ordlyd og nøyaktig tilblivelsesår er ikke etterkontrollert."
+      }
     },
     {
       "id": "time-341",
@@ -237,7 +244,14 @@
           "title": "Det Norske Akademis ordbok – nød",
           "url": "https://naob.no/ordbok/N%C3%B8d"
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Cicero, Laelius de amicitia § 64",
+        "url": "https://www.gottwein.de/Lat/cic_philos/Lael01.php",
+        "checked_at": "2026-12-12",
+        "evidence": "Cicero viser uttrykkelig til Ennius med den latinske formuleringen «Amicus certus in re incerta cernitur». Sammenhengen er vennskapets bestandighet ved skiftende medgang og motgang, særlig når egen anseelse eller vennens ulykke setter vennskapet på prøve. Ennius-tekst og tilblivelsesår er ikke selvstendig bevart eller kontrollert her; det kontrollerte belegget er Ciceros gjengivelse."
+      }
     },
     {
       "id": "time-202",
@@ -253,7 +267,14 @@
           "title": "Det Norske Akademis ordbok – begynne",
           "url": "https://naob.no/ordbok/begynne"
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Horats, Epistulae 1.2, vers 40–43",
+        "url": "https://dco.dickinson.edu/horatius-carmina/epistularum-1-2",
+        "checked_at": "2026-12-12",
+        "evidence": "Den latinske formuleringen «Dimidium facti qui coepit habet» følges av oppfordring til visdom og handling. Sammenhengen er å slutte å utsette arbeidet med egen livsførsel; den er smalere enn et moderne allment produktivitetsråd. Sorteringsåret beholdes som omtrentlig."
+      }
     },
     {
       "id": "time-083",
@@ -269,7 +290,14 @@
           "title": "Det Norske Akademis ordbok – amor",
           "url": "https://naob.no/ordbok/amor"
         }
-      ]
+      ],
+      "text_review": {
+        "type": "sitat i sekundærkilde",
+        "location": "Vergil, Eclogae 10.69",
+        "url": "https://wist.info/virgil/19742/",
+        "checked_at": "2026-12-12",
+        "evidence": "Sitatoversikten gjengir den latinske verslinjen og flere oversettelser. Hos Vergil følger en oppfordring om selv å gi etter for kjærligheten; den moderne kortformen kan brukes som optimistisk påstand, mens det antikke utsagnet også uttrykker underkastelse under kjærlighetens makt. Latinutgaven lot seg ikke åpne separat; dette er et kontrollert sitatbelegg."
+      }
     },
     {
       "id": "time-203",
@@ -285,7 +313,14 @@
           "title": "Det Norske Akademis ordbok – carpe diem",
           "url": "https://naob.no/ordbok/carpe_diem"
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Horats, Odes 1.11, vers 6–8",
+        "url": "https://romanreader.lyceum.institute/read/horace/odes/book-1",
+        "checked_at": "2026-12-12",
+        "evidence": "Den latinske teksten setter carpe diem sammen med kort livshorisont og liten tillit til morgendagen. Formuleringen er et råd om å ta vare på det nærværende, ikke nødvendigvis en oppfordring til maksimal aktivitet. Eksakt komposisjonsår og norsk førstebruk er ikke fastslått."
+      }
     },
     {
       "id": "time-001",
@@ -1176,7 +1211,15 @@
           "checked_at": "2026-12-09",
           "evidence": "Dansk variant om å slå jernet mens det er hett. Formidlingskilden gjengir eksemplet fra Peder Laales samling, først trykt i 1506. Originaltrykket er ikke kontrollert."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "modernisert gjengivelse",
+        "location": "Peder Låle, Ordsprog, trykk 1506",
+        "url": "https://sproget.dk/sprogviden/sprogtemaer/ordsprog/historien-bag-ordsprogene/ordsprogssamlinger-i-danmark/",
+        "checked_at": "2026-12-12",
+        "evidence": "Dansk Sprognævns formidling oppgir en eldre slå-form med hett jern og en nyere smede-form. Skillet mellom verbene viser hvordan det samme håndverksbildet kan bestå gjennom språklig modernisering. Originalstedet i 1506-utgaven er ikke lokalisert i denne kontrollen.",
+        "edition_url": "https://tekstnet.dk/books/laale-p_ordsprog-1506/"
+      }
     },
     {
       "id": "time-252",
@@ -1195,7 +1238,15 @@
           "checked_at": "2026-12-09",
           "evidence": "Dansk parallell om at en annen dør åpnes når én lukkes. Formidlingskilden gjengir eksemplet fra Peder Laales samling, først trykt i 1506. Originaltrykket er ikke kontrollert."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "modernisert gjengivelse",
+        "location": "Peder Låle, Ordsprog, trykk 1506",
+        "url": "https://sproget.dk/sprogviden/sprogtemaer/ordsprog/historien-bag-ordsprogene/ordsprogssamlinger-i-danmark/",
+        "checked_at": "2026-12-12",
+        "evidence": "Samlingen oppgis å inneholde dørbildet med en ny åpning etter en lukking. Moderne norsk uttrykker samme kontrast; dette etablerer ikke direkte dansk-norsk lånevei. Originalstedet i 1506-utgaven er ikke lokalisert i denne kontrollen.",
+        "edition_url": "https://tekstnet.dk/books/laale-p_ordsprog-1506/"
+      }
     },
     {
       "id": "time-253",
@@ -1214,7 +1265,15 @@
           "checked_at": "2026-12-09",
           "evidence": "Dansk variant om at den som ikke våger, heller ikke vinner. Formidlingskilden gjengir eksemplet fra Peder Laales samling, først trykt i 1506. Originaltrykket er ikke kontrollert."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Peder Låle, Ordsprog, avsnitt N",
+        "url": "https://tekstnet.dk/books/laale-p_ordsprog-1506/015/",
+        "checked_at": "2026-12-12",
+        "evidence": "Den digitale utgaven ved Det Danske Sprog- og Litteraturselskab har den gammeldanske formuleringen «Jnghen winner vdhen han wowær» under den latinske teksten i N-avsnittet. Den negative ordstillingen uttrykker samme vilkår mellom risiko og gevinst. Dette er tekstkontroll av utgaven, ikke en undersøkelse av det fysiske trykket eller norsk førstebruk.",
+        "edition_url": "https://tekstnet.dk/books/laale-p_ordsprog-1506/"
+      }
     },
     {
       "id": "time-254",
@@ -1233,7 +1292,15 @@
           "checked_at": "2026-12-09",
           "evidence": "Dansk ordtak om små bekker som danner en stor å. Formidlingskilden gjengir eksemplet fra Peder Laales samling, først trykt i 1506. Originaltrykket er ikke kontrollert."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "modernisert gjengivelse",
+        "location": "Peder Låle, Ordsprog, trykk 1506",
+        "url": "https://sproget.dk/sprogviden/sprogtemaer/ordsprog/historien-bag-ordsprogene/ordsprogssamlinger-i-danmark/",
+        "checked_at": "2026-12-12",
+        "evidence": "Den danske formidlingen gjengir bildet av små bekker som sammen danner en stor å. Moderne norsk har et tilsvarende bilde av oppsamling og samlet virkning. Originalstedet i 1506-utgaven er ikke lokalisert i denne kontrollen.",
+        "edition_url": "https://tekstnet.dk/books/laale-p_ordsprog-1506/"
+      }
     },
     {
       "id": "time-255",
@@ -1252,7 +1319,15 @@
           "checked_at": "2026-12-09",
           "evidence": "Dansk variant med én fugl i hånden og fire i skogen, ikke ti på taket. Formidlingskilden gjengir eksemplet fra Peder Laales samling, først trykt i 1506. Originaltrykket er ikke kontrollert."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "modernisert gjengivelse",
+        "location": "Peder Låle, Ordsprog, trykk 1506",
+        "url": "https://sproget.dk/sprogviden/sprogtemaer/ordsprog/historien-bag-ordsprogene/ordsprogssamlinger-i-danmark/",
+        "checked_at": "2026-12-12",
+        "evidence": "Den gjengitte eldre danske formen kontrasterer én fugl i hendene med fire i skogen; nyere form har ti på taket. Motivet om en sikker liten fordel overfor usikker større gevinst består, mens tall og sted skifter. Originalstedet i 1506-utgaven er ikke lokalisert i denne kontrollen.",
+        "edition_url": "https://tekstnet.dk/books/laale-p_ordsprog-1506/"
+      }
     },
     {
       "id": "time-256",
@@ -1271,7 +1346,15 @@
           "checked_at": "2026-12-09",
           "evidence": "Dansk variant om at barnet må krype før det lærer å gå. Formidlingskilden gjengir eksemplet fra Peder Laales samling, først trykt i 1506. Originaltrykket er ikke kontrollert."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "modernisert gjengivelse",
+        "location": "Peder Låle, Ordsprog, trykk 1506",
+        "url": "https://sproget.dk/sprogviden/sprogtemaer/ordsprog/historien-bag-ordsprogene/ordsprogssamlinger-i-danmark/",
+        "checked_at": "2026-12-12",
+        "evidence": "Dansk Sprognævns gjengivelse handler konkret om barnets vei fra kryping til gange. Den moderne generelle man-formen kan brukes overført om gradvis læring. Originalstedet i 1506-utgaven er ikke lokalisert i denne kontrollen.",
+        "edition_url": "https://tekstnet.dk/books/laale-p_ordsprog-1506/"
+      }
     },
     {
       "id": "time-290",
@@ -18493,7 +18576,7 @@
     {
       "id": "iron",
       "title": "Fra middelengelsk til norsk håndverksmetafor",
-      "description": "To daterte brukstradisjoner. Dette er ikke dokumentasjon av direkte lånevei.",
+      "description": "Chaucers middelengelske bruk gjelder rask gjengjeldelse. Den danske 1506-tradisjonen oppgis med slå-verbet, mens nyere varianter bruker smi. Senere norske belegg viser videre bruk av håndverksbildet. Det er ikke dokumentert at norsk har lånt formuleringen direkte fra én av disse kildene.",
       "steps": [
         {
           "point_id": "time-228",
@@ -18531,7 +18614,7 @@
     {
       "id": "bird-in-hand",
       "title": "Én fugl i hånden – skiftende tall",
-      "description": "To europeiske ordtaksvarianter med ulike tall. Sammenstillingen dokumenterer ikke en direkte lånevei til norsk.",
+      "description": "Middelalderlatinsk parallell setter én fugl i hånden mot to i skogen. Den danske 1506-tradisjonen oppgis med fire i skogen; nyere ordtaksform med ti på taket endrer både antall og sted. Sammenstillingen viser hvordan et risikobilde kan bestå selv om detaljene skifter, ikke en sikker lånevei.",
       "steps": [
         {
           "point_id": "time-258",
@@ -18897,7 +18980,7 @@
     {
       "id": "streams-aasen",
       "title": "Mange bekker små – nordisk ordtak",
-      "description": "Dansk historisk parallell og Aasens norske form. Ingen sikker direkte lånevei dokumentert.",
+      "description": "En modernisert gjengivelse av den danske 1506-samlingen og Aasens norske ordtakssamling fra 1881 viser det samme oppsamlingsbildet. Dateringen gjelder utgavene; den dokumenterer ikke når ordtaket ble muntlig etablert eller hvilken vei det vandret.",
       "steps": [
         {
           "point_id": "time-254",
@@ -19127,7 +19210,7 @@
     {
       "id": "friendship-tested",
       "title": "Vennskap prøves i nød",
-      "description": "Antikk tankeparallell og norsk litterær formulering.",
+      "description": "Cicero siterer Ennius i en drøfting av vennskap under både medgang og motgang, med særlig vekt på offentlig anseelse og lojalitet. Det norske litterære belegget gir en senere språkform av det beslektede motivet. Den antikke passasjen er en overlevert tekst, ikke et bevart originalmanuskript fra Ennius.",
       "steps": [
         {
           "point_id": "time-201",
@@ -19142,7 +19225,7 @@
     {
       "id": "well-begun",
       "title": "Godt begynt",
-      "description": "Antikk ordtakstradisjon og nyere norsk variant.",
+      "description": "Hos Horats er den latinske formuleringen del av et råd om å begynne med klok livsførsel fremfor å utsette den. Den daterte norske varianten illustrerer den videre, allmenne betydningen av å komme i gang. Ingen sikker direkte lånevei er påvist.",
       "steps": [
         {
           "point_id": "time-202",
@@ -19157,7 +19240,7 @@
     {
       "id": "love-conquers",
       "title": "Kjærligheten overvinner alt",
-      "description": "Vergils latinske tradisjon og datert norsk oversettelse.",
+      "description": "Vergils vers 10.69 føyer en oppfordring om å gi etter for kjærligheten til påstanden om dens makt. Den norske oversettelsen dokumenterer en senere språkform. Kortformen alene kan gi en annen pragmatisk virkning enn hele antikke verslinjen.",
       "steps": [
         {
           "point_id": "time-083",
@@ -19691,7 +19774,7 @@
     {
       "id": "risk-and-reward",
       "title": "Våge og vinne",
-      "description": "Dansk ordtakssamling og norsk litterær bruk. Ingen dokumentert direkte lånevei.",
+      "description": "Den gammeldanske teksten i 1506-utgaven uttrykker at ingen vinner uten å våge. Det norske litterære belegget fra 2002 illustrerer fortsatt bruk av sammenhengen mellom risiko og gevinst. Det er ikke dokumentert direkte lån fra akkurat denne utgaven.",
       "steps": [
         {
           "point_id": "time-253",

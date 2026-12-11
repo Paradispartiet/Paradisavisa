@@ -96,6 +96,12 @@ function initTimeline(data){
  let page=0;
  for(const p of data.periods){const opt=node("option",p.label);opt.value=p.id;filter.append(opt);}
  function appendSources(item,point){
+  if(point.text_review){
+   const review=point.text_review,details=node("details","");details.className="km-source-evidence";
+   details.append(node("summary","Tekststed etterkontrollert · "+review.checked_at),node("p",review.location+" · "+review.type),node("p",review.evidence));
+   for(const [url,label] of [[review.url,"Kontrollert tekststed"],[review.edition_url,"Digital utgave"]]){const safe=window.Klisjemeter.safeHttps(url);if(safe){const link=node("a",label);link.href=safe;link.target="_blank";link.rel="noopener noreferrer";const line=node("p","");line.append(link);details.append(line);}}
+   item.append(details);
+  }
   if(point.date_review){
    const review=point.date_review,details=node("details","");details.className="km-source-evidence";
    details.append(node("summary","Dokumentdato etterkontrollert · "+review.checked_at),node("p",review.type+": "+point.date),node("p","Tidligere datering: "+review.previous_date),node("p",review.evidence));

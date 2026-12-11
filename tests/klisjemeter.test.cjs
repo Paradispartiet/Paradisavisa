@@ -287,3 +287,15 @@ const dateReviews=[
 assert.equal(timeline.entries.filter(e=>e.date_review).length,dateReviews.length);
 for(const {id,iso,date,type,url} of dateReviews){const p=points.get(id);assert.ok(p);assert.equal(p.date,date);assert.equal(p.year,Number(iso.slice(0,4)));assert.equal(p.date_review.document_date,iso);assert.equal(p.date_review.type,type);assert.equal(p.date_review.url,url);assert.equal(p.date_review.checked_at,"2026-12-12");assert.equal(p.date_review.content_url,p.sources[0].url);assert.ok(p.date_review.previous_date&&p.date_review.evidence);assert.equal(p.sources[0].provenance,"aha_verified");assert.ok(p.note.includes("Senere etterkontroll"));}
 const freedom=timeline.journeys.find(j=>j.id==="freedom-responsibility");assert.deepEqual(freedom.steps.map(s=>s.point_id),["time-924","time-926","time-925"]);assert.ok(freedom.steps.every(s=>!s.role.includes("sorteringsår")));
+
+// V31: tekstetterkontroll uten å omklassifisere AHA-kilder eller sorteringsår.
+const reviewedTextIds=["time-101","time-201","time-202","time-083","time-203","time-251","time-252","time-253","time-254","time-255","time-256"];
+assert.equal(timeline.entries.filter(e=>e.text_review).length,11);
+for(const id of reviewedTextIds){const p=points.get(id);assert.ok(p);const r=p.text_review;assert.ok(r.type&&r.location&&r.evidence&&r.url.startsWith("https://"));assert.equal(r.checked_at,"2026-12-12");}
+assert.equal(points.get("time-253").text_review.type,"originalspråk i digital utgave");
+assert.ok(points.get("time-253").text_review.evidence.includes("Jnghen winner vdhen han wowær"));
+assert.equal(timeline.entries.filter(e=>e.text_review?.type==="modernisert gjengivelse").length,5);
+assert.equal(timeline.entries.filter(e=>e.text_review?.type==="originalspråk i digital utgave").length,4);
+assert.equal(points.get("time-083").text_review.type,"sitat i sekundærkilde");
+assert.equal(points.get("time-101").text_review.type,"oversettelse");
+assert.equal(timeline.journeys.filter(j=>["iron","bird-in-hand","streams-aasen","friendship-tested","well-begun","love-conquers","risk-and-reward"].includes(j.id)).length,7);

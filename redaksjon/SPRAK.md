@@ -156,6 +156,10 @@ Kvalitetsprofil fra uendret V28: 1000 punkter, 666 uttrykk (422 med ett punkt, 2
 
 Syv eksisterende punkter etterkontrollert mot offisielle HTML-dokumenter og saksoversikter fra Stortinget/regjeringen samt Venstres publiserte artikkel fra 2012. Seks sesjonsintervaller og ett årstall erstattet med eksakte dokumentdatoer. Egen date_review med tidligere datering, dokumenttype, dato, dato- og tekstkilde, kontrolltidspunkt og kontekst; AHA-kilderevisjon, opprinnelig kildetekst og alle 1000 punkt-ID-er bevart. Vandringen «Min frihet slutter der din begynner» skiller gjentatt motto i 2001 og 2004 fra senere drøfting i 2012. Ingen påstand om førsteforekomst eller faktisk politisk effekt. De øvrige 993 punktene er uendret; måleregisteret er ikke endret. Kontroll utført 12. desember 2026; CI gjenstår.
 
+## Klisjétidslinjen – V31: eldre tekststeder og betydningskontekst
+
+Elleve eksisterende punkter (fem antikke, seks danske fra 1506) har separat tekstetterkontroll: fire originalspråklige digitale tekststeder, én oversettelse, ett sitat i sekundærkilde og fem moderniserte danske gjengivelser. Peder Låles risikouttrykk er lokalisert i DSLs digitale N-avsnitt; de øvrige fem danske originalstedene er ikke lokalisert. Vergils latinske tekst ble ikke åpnet separat. Syv vandringsbeskrivelser er fordypet uten endring i punkter, sorteringsår, opprinnelige kilder, måleregister, familier eller vandringssteg. Originalmanuskripter og fysisk trykk er ikke kollasjonert. Kontrolltidspunkt 12. desember 2026. CI og produksjonskontroll gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
