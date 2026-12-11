@@ -1,0 +1,33 @@
+name: Desemberpulje 5 – alternative motiver
+on:
+  push:
+    branches: ["redaksjon/desemberpulje-5-2026-12-10"]
+    paths: ["scripts/import_desemberpulje5_alternativer.py"]
+permissions:
+  contents: read
+jobs:
+  importer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0
+      - run: python scripts/import_desemberpulje5_alternativer.py
+      - name: Bevar førsteutvalget og lagre kun alternative kandidater
+        run: |
+          git diff --check
+          git add "redaksjon/utkast/2026-12-10-desemberpulje-5-bildealternativer.json" "redaksjon/utkast/2026-12-10-desemberpulje-5-alternativimport.json"
+          for i in 03 08 14; do
+            f="utkast/2026-12-10/bilder/desemberpulje-5-${i}-alternativ.webp"
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Importer tre alternative redaksjonelle motiver"
+          git push origin HEAD:refs/heads/redaksjon/desemberpulje-5-2026-12-10
+          python -c 'import json; r=json.load(open("redaksjon/utkast/2026-12-10-desemberpulje-5-alternativimport.json")); assert sorted(r["verified"])==[3,8,14] and not r["errors"],r'
