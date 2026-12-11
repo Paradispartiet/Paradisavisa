@@ -231,3 +231,59 @@ assert.equal(v28.filter(e=>e.sources.some(s=>s.provenance==="timeline_research")
 assert.ok(v28.filter(e=>e.sources.some(s=>s.provenance==="timeline_research")).every(e=>e.note.includes("Originalutgaven er ikke kontrollert separat")));
 assert.equal(timeline.journeys.filter(j=>["misunderstood-point","send-return","born-or-made","age-wisdom","weather-through","equal-worth","fair-chance","repeated-practice","learning-hard","seeing-light","doing-homework","bright-head","career-ladder","in-step","who-is-boss","king-of-hill","freedom-security","freedom-responsibility","voice-of-people","silent-majority","trenches-debate","green-conscience","at-last-minute","hanging-thread","just-in-time","attracting-attention","turn-upside-down"].includes(j.id)).length,27);
 for(const id of ["emotion-self-help","education-work","public-debate","environment-future","media-language"]){const f=timeline.families.find(x=>x.id===id);assert.ok(f);const p=paginateTimeline(timeline,"",id,0);assert.ok(p.total>0&&p.items.every(e=>f.entry_ids.includes(e.entry_id)));}
+
+// V30: eksakte dokumentdatoer og kildeetterkontroll, uten endring i AHA-proveniens.
+const dateReviews=[
+  {
+    "id": "time-924",
+    "iso": "2001-11-30",
+    "date": "30. november 2001",
+    "type": "Innstilling avgitt",
+    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=22986"
+  },
+  {
+    "id": "time-926",
+    "iso": "2004-12-07",
+    "date": "7. desember 2004",
+    "type": "Innstilling avgitt",
+    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=30557"
+  },
+  {
+    "id": "time-944",
+    "iso": "2001-08-31",
+    "date": "31. august 2001",
+    "type": "Tilråding og godkjenning i statsråd",
+    "url": "https://www.regjeringen.no/no/dokumenter/otprp-nr-108-2000-2001-/id166165/"
+  },
+  {
+    "id": "time-831",
+    "iso": "2009-01-23",
+    "date": "23. januar 2009",
+    "type": "Tilråding og godkjenning i statsråd",
+    "url": "https://www.regjeringen.no/no/dokumenter/stmeld-nr-10-2008-2009-/id542966/"
+  },
+  {
+    "id": "time-814",
+    "iso": "2013-03-14",
+    "date": "14. mars 2013",
+    "type": "Innstilling avgitt",
+    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=55363"
+  },
+  {
+    "id": "time-829",
+    "iso": "2013-04-26",
+    "date": "26. april 2013",
+    "type": "Tilråding og godkjenning i statsråd",
+    "url": "https://www.regjeringen.no/no/dokumenter/meld-st-34-20122013/id723818/"
+  },
+  {
+    "id": "time-925",
+    "iso": "2012-02-13",
+    "date": "13. februar 2012",
+    "type": "Publiseringsdato",
+    "url": "https://www.venstre.no/artikkel/2012/02/13/sosialliberalisme-frihet-og-ansvar/"
+  }
+];
+assert.equal(timeline.entries.filter(e=>e.date_review).length,dateReviews.length);
+for(const {id,iso,date,type,url} of dateReviews){const p=points.get(id);assert.ok(p);assert.equal(p.date,date);assert.equal(p.year,Number(iso.slice(0,4)));assert.equal(p.date_review.document_date,iso);assert.equal(p.date_review.type,type);assert.equal(p.date_review.url,url);assert.equal(p.date_review.checked_at,"2026-12-12");assert.equal(p.date_review.content_url,p.sources[0].url);assert.ok(p.date_review.previous_date&&p.date_review.evidence);assert.equal(p.sources[0].provenance,"aha_verified");assert.ok(p.note.includes("Senere etterkontroll"));}
+const freedom=timeline.journeys.find(j=>j.id==="freedom-responsibility");assert.deepEqual(freedom.steps.map(s=>s.point_id),["time-924","time-926","time-925"]);assert.ok(freedom.steps.every(s=>!s.role.includes("sorteringsår")));

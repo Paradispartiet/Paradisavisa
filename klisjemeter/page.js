@@ -96,6 +96,11 @@ function initTimeline(data){
  let page=0;
  for(const p of data.periods){const opt=node("option",p.label);opt.value=p.id;filter.append(opt);}
  function appendSources(item,point){
+  if(point.date_review){
+   const review=point.date_review,details=node("details","");details.className="km-source-evidence";
+   details.append(node("summary","Dokumentdato etterkontrollert · "+review.checked_at),node("p",review.type+": "+point.date),node("p","Tidligere datering: "+review.previous_date),node("p",review.evidence));
+   const url=window.Klisjemeter.safeHttps(review.url);if(url){const link=node("a","Kilde til dokumentdato");link.href=url;link.target="_blank";link.rel="noopener noreferrer";details.append(link);}item.append(details);
+  }
   for(const s of point.sources){
    const url=window.Klisjemeter.safeHttps(s.url);if(!url)continue;
    const a=node("a",s.title+(s.provenance==="timeline_research"?" · tidslinjens kildekontroll":s.provenance==="aha_verified"?" · nyere AHA-kilde":" · AHA-kilde"));a.href=url;a.target="_blank";a.rel="noopener noreferrer";
