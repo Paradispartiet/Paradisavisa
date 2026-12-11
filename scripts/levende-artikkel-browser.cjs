@@ -107,6 +107,7 @@ async function run(){
       assert.ok(await page.locator(".av-kilde-note a").count()>=9);
       assert.equal(await page.locator(".hero-illustrasjon img").count(),1);
       assert.equal(await page.locator(".analyse-illustrasjon img").count(),1);
+      assert.equal(await page.locator('article figure.av-mellombilde img[src$="bankene-kubisme.webp"]').count(),1);
       // Under-bilder har loading="lazy": rull til hvert bilde før lastestatus testes.
       const imgs=page.locator("article img");
       for(let i=0;i<await imgs.count();i++){
@@ -153,6 +154,7 @@ async function run(){
       assert.ok(await page.locator(".av-kilde-note a").count()>=4);
       assert.ok(await page.locator(".av-kilder-samlet li").count()>=8);
       assert.equal(await page.locator("article figure.av-tegneseriestripe img").count(),3);
+      assert.equal(await page.locator('article figure.av-mellombilde img[src$="ki-skriving-penn-akvarell.webp"]').count(),1);
       const debattImages=page.locator("article img");
       for(let i=0;i<await debattImages.count();i++){
         await debattImages.nth(i).scrollIntoViewIfNeeded();
@@ -191,7 +193,9 @@ async function run(){
       assert.equal(await page.locator("main.story-shell h1").count(),1);
       assert.ok(await page.locator(".av-kilde-note a").count()>=9);
       assert.equal(await page.locator("main figure.av-tegneseriestripe img").count(),3);
-      assert.equal(await page.locator("main figure:not(.av-tegneseriestripe) img").count(),3);
+      assert.equal(await page.locator("main figure:not(.av-tegneseriestripe) img").count(),4);
+      assert.equal(await page.locator('main figure.av-mellombilde img[src$="datasentre-ekspresjonisme.webp"]').count(),1);
+      for(const n of ["01","02","03"]) assert.equal(await page.locator(`main figure.av-tegneseriestripe img[src$="datasentre-illustrasjon-${n}.webp"]`).count(),1);
       for(const img of await page.locator("main figure img").all()){
         await img.scrollIntoViewIfNeeded();
         await img.evaluate(async el=>{if(!el.complete||!el.naturalWidth)await new Promise((resolve,reject)=>{el.addEventListener("load",resolve,{once:true});el.addEventListener("error",()=>reject(new Error("image broken")),{once:true});});});
