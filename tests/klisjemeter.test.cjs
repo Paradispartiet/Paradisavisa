@@ -294,8 +294,12 @@ assert.equal(timeline.entries.filter(e=>e.text_review).length,11);
 for(const id of reviewedTextIds){const p=points.get(id);assert.ok(p);const r=p.text_review;assert.ok(r.type&&r.location&&r.evidence&&r.url.startsWith("https://"));assert.equal(r.checked_at,"2026-12-12");}
 assert.equal(points.get("time-253").text_review.type,"originalspråk i digital utgave");
 assert.ok(points.get("time-253").text_review.evidence.includes("Jnghen winner vdhen han wowær"));
-assert.equal(timeline.entries.filter(e=>e.text_review?.type==="modernisert gjengivelse").length,5);
-assert.equal(timeline.entries.filter(e=>e.text_review?.type==="originalspråk i digital utgave").length,4);
+assert.equal(timeline.entries.filter(e=>e.text_review?.type==="modernisert gjengivelse").length,3);
+assert.equal(timeline.entries.filter(e=>e.text_review?.type==="originalspråk i digital utgave").length,6);
 assert.equal(points.get("time-083").text_review.type,"sitat i sekundærkilde");
 assert.equal(points.get("time-101").text_review.type,"oversettelse");
 assert.equal(timeline.journeys.filter(j=>["iron","bird-in-hand","streams-aasen","friendship-tested","well-begun","love-conquers","risk-and-reward"].includes(j.id)).length,7);
+
+// V32: to nye originalsteder, med bevart tidligere kontroll.
+for(const [id,section,page,quote,latin] of [["time-251","D","006","Man scal slaa iærneth naar thet ær heedh","Dum candet ferrum velocius est feriendum"],["time-254","A","003","Monghe becke oc smaa gøre een stoor aa","Ampnem paruorum facit vnda frequens fluuiorum"]]){const p=points.get(id),r=p.text_review;assert.equal(p.year,1506);assert.equal(r.type,"originalspråk i digital utgave");assert.equal(r.url,"https://tekstnet.dk/books/laale-p_ordsprog-1506/"+page+"/");assert.ok(r.location.endsWith("avsnitt "+section)&&r.evidence.includes(quote)&&r.evidence.includes(latin));assert.equal(r.previous_review.type,"modernisert gjengivelse");assert.ok(r.previous_review.evidence.includes("ikke lokalisert"));}
+for(const id of ["time-252","time-255","time-256"])assert.equal(points.get(id).text_review.type,"modernisert gjengivelse");
