@@ -153,6 +153,7 @@ async function run(){
       assert.ok(await page.locator(".av-kilde-note a").count()>=4);
       assert.ok(await page.locator(".av-kilder-samlet li").count()>=8);
       assert.equal(await page.locator("article figure.av-tegneseriestripe img").count(),3);
+      assert.equal(await page.locator('article figure.av-mellombilde img[src$="ki-skriving-penn-akvarell.webp"]').count(),1);
       const debattImages=page.locator("article img");
       for(let i=0;i<await debattImages.count();i++){
         await debattImages.nth(i).scrollIntoViewIfNeeded();
