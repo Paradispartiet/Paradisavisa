@@ -146,6 +146,12 @@ Milepælen på 100 kuraterte historiske punkter er nådd: 91 unike AHA-ID-er, å
 
 1000 punkter, 666 unike uttrykk, 187 vandringer (426 punktreferanser), 1036 kildehenvisninger, 20 temafamilier og 363 tematisk klassifiserte uttrykk. Alle 800 tidligere punkter, 160 vandringer og 15 familier bevart uendret. 192 nye daterte punkter fra verifisert AHA-uttrekk i revisjon `a87c94a704667f8611784c207a22f7929bf1c767` (blob `76d12e5a9d0ce1cdc310e490b0da9e503810d43a`) og åtte nye kontroller av daterte sitater i NAOB (oppsikt, snu, skog); originalutgavene er ikke kollasjonert. Intervaller har eksplisitte sorteringsår, og oppdateringsdatoer og hendelsesår er ikke behandlet som separate førstebelegg. 27 nye sammenstillinger og fem temafamilier. Målegrunnlaget og tidligere Klisjemeter-målinger er ikke endret. Full CI og produksjonsverifikasjon gjenstår.
 
+## Klisjétidslinjen – V29: fast publiseringskontroll og kvalitetsprofil
+
+V28 (merge `98db06db0cec44cfe8e8c67e70fe644fc785668d`) ble utrullet 10. desember 2026; produksjonskjøring 48583781369 bestod, men loggen inkluderte ikke tidslinjens JSON-fil. V29 gjør 13 språk- og Klisjemeter-filer obligatoriske ved hver publiseringskontroll, uavhengig av endringslisten og den generelle størrelsesgrensen. Manglende obligatorisk fil gir feil, ikke grønn status. Byte-for-byte-sammenligning mot offentlig nettsted videreføres. Syv nye automatiserte kontroller.
+
+Kvalitetsprofil fra uendret V28: 1000 punkter, 666 uttrykk (422 med ett punkt, 244 med flere), 187 vandringer, 20 temafamilier, 1036 kildehenvisninger. 122 punkter merket tidslinjens egen kildekontroll, 242 nyere AHA-kilder, 636 fra opprinnelig AHA-register. 32 antikke, 21 middelalderske, 24 tidligmoderne før 1800, 103 fra 1800-tallet, 90 fra 1900–1945, 178 fra 1946–1999, 317 fra 2000–2019 og 235 fra 2020 og senere (sorteringsår, ikke nødvendigvis første bruk). 339 av måleregisterets 1005 uttrykk har ingen tidslinjepunkt. Dette er dekningsstatistikk, ikke kildeetterkontroll eller frekvensmål. Videre kvalitetsarbeid bør prioritere kontrasterende kontekster for de 422 enkeltbeleggene, originalutgaver og presise dateringer, uten automatisk å øke antallet. Ingen endringer i de 1000 punktene eller målegrunnlaget.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.

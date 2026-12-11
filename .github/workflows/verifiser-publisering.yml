@@ -26,7 +26,7 @@ jobs:
         with:
           node-version: '22'
       - name: Test publiseringsporten
-        run: node --test tests/vent-pa-pages.test.cjs
+        run: node --test tests/vent-pa-pages.test.cjs tests/publisering-klisjemeter.test.cjs
       - name: Vent på vellykket Pages-utrulling for nøyaktig commit
         env:
           GH_TOKEN: ${{ github.token }}
