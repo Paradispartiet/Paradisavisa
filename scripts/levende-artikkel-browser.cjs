@@ -107,6 +107,7 @@ async function run(){
       assert.ok(await page.locator(".av-kilde-note a").count()>=9);
       assert.equal(await page.locator(".hero-illustrasjon img").count(),1);
       assert.equal(await page.locator(".analyse-illustrasjon img").count(),1);
+      assert.equal(await page.locator('article figure.av-mellombilde img[src$="bankene-kubisme.webp"]').count(),1);
       // Under-bilder har loading="lazy": rull til hvert bilde før lastestatus testes.
       const imgs=page.locator("article img");
       for(let i=0;i<await imgs.count();i++){
