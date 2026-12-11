@@ -1,6 +1,6 @@
 # Desemberpulje 5 – redaksjonelle utkast
 
-Kun redaktørens valgte saker 3, 6, 8, 9, 11, 12, 13, 14, 15. Ingen offentlig publisering. Datering korrigert for sak 14 og 15. Tilsynets originalside og Nature-artikkelens fulltekst kunne ikke åpnes, og Berylls-rapporten er ikke innhentet. Kommisjonens PDF er kun registrert som dokumentreferanse. Ingen av disse kildene framstilles som gjennomlest. Sak 8 er et varsel, ikke vedtak. 
+Kun redaktørens valgte saker 3, 6, 8, 9, 11, 12, 13, 14, 15. Ingen offentlig publisering. Datering korrigert for sak 14 og 15. Konkurransetilsynets originalside er kontrollert 11. desember. Berylls' egen offentlige oppsummering er funnet og søkeutdraget samsvarer med Reuters; full rapport er ikke innhentet. Nature-artikkelens fulltekst kunne ikke åpnes. Kommisjonens PDF er kun registrert som dokumentreferanse. Kommisjonens offisielle nettoversikt er gjennomlest; ingen utilgjengelige fulltekster framstilles som gjennomlest. Sak 8 er et varsel, ikke vedtak. 
 
 ## 3. Prisene steg 3,3 prosent på ett år
 
@@ -51,6 +51,7 @@ Forslaget må gjennom EUs lovgivningsprosess. Det er ikke grunnlag for å framst
 
 ### Kilder
 
+- [Europakommisjonen, offisiell nettoversikt](https://single-market-economy.ec.europa.eu/single-market/goods/european-product-act_en)
 - [Reuters, 10. desember](https://www.reuters.com/business/retail-consumer/eu-proposes-product-act-block-unsafe-goods-online-2026-12-10/)
 - [Europakommisjonen, forslag COM(2026) 1184, dokumentreferanse (fulltekst ikke kontrollert)](https://single-market-economy.ec.europa.eu/document/download/d2a8f392-f39b-422a-8ff0-fe4a551a0eea_en?filename=COM_2026_1184_1_EN_ACT_part1_v11.pdf)
 
@@ -58,10 +59,11 @@ Forslaget må gjennom EUs lovgivningsprosess. Det er ikke grunnlag for å framst
 
 ## 8. Konkurransetilsynet varsler mulig stans i mobilnettsamarbeid
 
-Telia og Lyse, som står bak Ice, fikk 10. desember varsel om at Konkurransetilsynet vurderer et midlertidig forbud mot det planlagte samarbeidet om mobilnettet. Varselet er ikke et endelig vedtak. Selskapene opplyser at gjennomføringen allerede er utsatt mens saken behandles, og argumenterer for at deling av radionettet vil gi bedre dekning. De vil fortsatt ha separate kjernenett.
+Telia og Lyse, som står bak Ice, fikk 10. desember varsel om at Konkurransetilsynet vurderer et midlertidig forbud mot det planlagte samarbeidet om mobilnettet. Varselet er ikke et endelig vedtak. Selskapene opplyser at gjennomføringen allerede er utsatt mens saken behandles, og argumenterer for at deling av radionettet vil gi bedre dekning. De vil fortsatt ha separate kjernenett. Tilsynet viser til risiko for varig konkurranseskade og har gitt selskapene frist til 4. januar 2027 for merknader.
 
 ### Kilder
 
+- [Konkurransetilsynet, 10. desember](https://konkurransetilsynet.no/varsler-midlertidig-stans/)
 - [Telia, pressemelding](https://kommunikasjon.ntb.no/pressemelding/19171838/varsel-om-vedtak-om-midlertidig-forbud-fra-konkurransetilsynet?lang=no&publisherId=17849332)
 - [Lyse, pressemelding](https://api.kommunikasjon.ntb.no/pressemelding/19171876/varsel-om-vedtak-om-midlertidig-forbud-fra-konkurransetilsynet?lang=no&publisherId=6131895)
 
@@ -73,6 +75,7 @@ EU-ledernes planlagte forhandlinger om budsjettet for 2028–2034 er skjøvet ti
 
 ### Kilder
 
+- [Det europeiske råd, uttalelse 10. desember](https://www.consilium.europa.eu/es/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/)
 - [AP, 10. desember](https://apnews.com/article/10cc183073b4dff182dce3fb116ba872)
 - [EU-rådet, budsjettprosessen](https://www.consilium.europa.eu/en/policies/the-eu-s-long-term-budget-2028-2034/)
 
@@ -100,6 +103,7 @@ Debatten om utslippskrav må ses sammen med tilgang til kapital, kompetanse, ene
 
 ### Kilder
 
+- [Berylls, offentlig oppsummering; søkeutdrag kontrollert, full rapport ikke innhentet](https://www.berylls.com/insights/e-mobility-supplier-survey-2026/)
 - [Reuters, 10. desember; original undersøkelse ikke innhentet](https://www.reuters.com/business/autos-transportation/european-auto-suppliers-feel-increasingly-left-behind-ev-era-study-finds-2026-12-10/)
 
 **Bildemotiv:** Arbeidere ved europeisk bilkomponentproduksjon; presis arkivbildetekst, ikke tilfeldig bilmodell.

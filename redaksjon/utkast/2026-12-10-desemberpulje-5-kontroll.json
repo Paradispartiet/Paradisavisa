@@ -18,7 +18,6 @@
   "sourceLimitations": [
     "Berylls originalrapport ikke innhentet",
     "Nature fulltekst utilgjengelig",
-    "Konkurransetilsynets originalside utilgjengelig",
     "Kommisjonens PDF ikke gjennomlest"
   ],
   "eventDateCorrections": {
@@ -85,5 +84,20 @@
       "sha": "f7952c4c1b9d374942f98891499ad68b73c21bed"
     }
   ],
-  "originalCandidatesPreserved": 12
+  "originalCandidatesPreserved": 12,
+  "sourceRecheck": {
+    "date": "2026-12-11",
+    "verifiedPrimaryPages": [
+      "https://konkurransetilsynet.no/varsler-midlertidig-stans/",
+      "https://single-market-economy.ec.europa.eu/single-market/goods/european-product-act_en",
+      "https://www.consilium.europa.eu/es/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/"
+    ],
+    "beryllsSearchExcerpt": "https://www.berylls.com/insights/e-mobility-supplier-survey-2026/",
+    "remainingFullTextLimitations": [
+      "Berylls originalrapport",
+      "Nature fulltekst",
+      "Kommisjonens PDF"
+    ],
+    "publicationStatus": "utkast"
+  }
 }
