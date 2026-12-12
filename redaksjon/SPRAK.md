@@ -192,6 +192,10 @@ Fire antikke greske tekststeder (Hesiod, Homer, Evripides, Aristoteles) og trett
 
 18 eksisterende Ibsen-punkter i syv verk etterkontrollert mot åpne digitale utgaver i Henrik Ibsens skrifter (UiO). For ni punkter er den konkrete tredjeutgaven fra 1874 brukt (Peer Gynt og De unges Forbund); øvrige ni i vitenskapelig hovedtekst etter førsteutgaven. Ni vandringsbeskrivelser presisert. 100 originalspråklige og 102 totale tekstetterkontroller. Egen fysisk kollasjon er ikke utført. Alle 1000 punkter, 187 vandringer, 20 familier, opprinnelige kilder, dateringer og måleregister bevart. CI gjenstår.
 
+## Klisjétidslinjen – V40: Ibsen og Kielland
+
+15 eksisterende punkter med direkte digital tekstkontroll: 12 Ibsen-punkter i Henrik Ibsens skrifter og tre Kielland-punkter i Bokselskaps Fortuna (førsteutgaven 1884). For sistnevnte oppgis OCR-grunnlaget. 2 vandringsbeskrivelser presisert. 115 originalspråklige og 117 totale tekstetterkontroller. Ingen egen fysisk kollasjon; alle 1000 punkter, 187 vandringer, 20 familier, dateringer, tidligere kilder og måleregister bevart. Bygger på V39; CI gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
