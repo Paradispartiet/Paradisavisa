@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "revision": "a7028ea78508f0caaa159592fc01ab90c65ded91",
-  "method": "Kuraterte historiske bruksbelegg og tradisjoner fra AHA. Dateringen gjelder kilden eller den omtalte tradisjonen, ikke nødvendigvis opphav, første norske bruk eller tidspunktet da uttrykket ble en klisjé. Utvalget er ikke et frekvensmål. Moderne visningsformer er ikke alltid ordrette historiske sitater; beleggets type og kilde vises for hvert punkt. Temafamiliene er redaksjonelle forbindelser mellom billedområder og bruk, ikke påstander om sikkert felles opphav. Ett uttrykk kan høre til flere familier. Betydningsvandring viser daterte eksempler på beslektet og overført bruk, ikke bevis på lineær språkutvikling. Nye historiske kilder kontrollert direkte i tidslinjearbeidet er merket med kildeproveniens timeline_research; AHA-registerets revisjon er uendret. Utenlandske originaler og historiske paralleller belegger ikke første norske bruk. Norrøne tematiske paralleller sammenstiller en eldre tanke med et moderne uttrykk, uten å påstå språklig avstamning. Håndskriftets datering er ikke strofens tilblivelsesår. Nye norske bruksbelegg med tidslinjens egen kildeproveniens kan være ordbokens daterte sitat; kildemerknaden skiller dette fra selvstendig kontroll av originalutgaven. Bibelske tradisjonspunkter kan ha sorteringsår 1 uten at dette daterer tekstens opphav. Daterte norske bibeloversettelser og dokumenterte diskusjoner om betydningsendring registreres separat. Kilder fra nyere AHA-register er merket aha_verified, med kontrolltidspunkt fra AHA og egen kilderevisjon; de er ikke tidslinjens nye originalkontroller. Klisjemeterets måleregister og tidligere målinger beholdes på sin egen revisjon. V28 omfatter 192 tidligere AHA-verifiserte daterte belegg og åtte nye kontroller av daterte NAOB-sitater. Intervall og sorteringsår er skilt fra eksakte år. Ordbokssitater er ikke kollasjonert med originalutgavene. V30: Særskilt dokumentdatoetterkontroll er synlig på de aktuelle punktene; tidligere AHA-kildeproveniens beholdes. Dokumentdato er ikke uttrykkets opprinnelsesdato. V31: tekstetterkontroll oppgis separat med tekststed, kildetype og begrensning; moderniserte gjengivelser, oversettelser og originalspråklige utgaver behandles forskjellig. V32: to danske tekststeder er oppgradert fra modernisert gjengivelse til originalspråklig digital utgave; tidligere etterkontroll er bevart. V33: dørordtaket er lokalisert i originalspråklig digital utgave; risikouttrykket har to tekststeder i samme utgave, ikke to dateringer. V34: alle seks danske 1506-punkter har nå originalspråklig tekstetterkontroll i digital utgave; moderniserte kontroller er bevart der de forelå. Fysisk trykk er ikke kollasjonert.",
+  "method": "Kuraterte historiske bruksbelegg og tradisjoner fra AHA. Dateringen gjelder kilden eller den omtalte tradisjonen, ikke nødvendigvis opphav, første norske bruk eller tidspunktet da uttrykket ble en klisjé. Utvalget er ikke et frekvensmål. Moderne visningsformer er ikke alltid ordrette historiske sitater; beleggets type og kilde vises for hvert punkt. Temafamiliene er redaksjonelle forbindelser mellom billedområder og bruk, ikke påstander om sikkert felles opphav. Ett uttrykk kan høre til flere familier. Betydningsvandring viser daterte eksempler på beslektet og overført bruk, ikke bevis på lineær språkutvikling. Nye historiske kilder kontrollert direkte i tidslinjearbeidet er merket med kildeproveniens timeline_research; AHA-registerets revisjon er uendret. Utenlandske originaler og historiske paralleller belegger ikke første norske bruk. Norrøne tematiske paralleller sammenstiller en eldre tanke med et moderne uttrykk, uten å påstå språklig avstamning. Håndskriftets datering er ikke strofens tilblivelsesår. Nye norske bruksbelegg med tidslinjens egen kildeproveniens kan være ordbokens daterte sitat; kildemerknaden skiller dette fra selvstendig kontroll av originalutgaven. Bibelske tradisjonspunkter kan ha sorteringsår 1 uten at dette daterer tekstens opphav. Daterte norske bibeloversettelser og dokumenterte diskusjoner om betydningsendring registreres separat. Kilder fra nyere AHA-register er merket aha_verified, med kontrolltidspunkt fra AHA og egen kilderevisjon; de er ikke tidslinjens nye originalkontroller. Klisjemeterets måleregister og tidligere målinger beholdes på sin egen revisjon. V28 omfatter 192 tidligere AHA-verifiserte daterte belegg og åtte nye kontroller av daterte NAOB-sitater. Intervall og sorteringsår er skilt fra eksakte år. Ordbokssitater er ikke kollasjonert med originalutgavene. V30: Særskilt dokumentdatoetterkontroll er synlig på de aktuelle punktene; tidligere AHA-kildeproveniens beholdes. Dokumentdato er ikke uttrykkets opprinnelsesdato. V31: tekstetterkontroll oppgis separat med tekststed, kildetype og begrensning; moderniserte gjengivelser, oversettelser og originalspråklige utgaver behandles forskjellig. V32: to danske tekststeder er oppgradert fra modernisert gjengivelse til originalspråklig digital utgave; tidligere etterkontroll er bevart. V33: dørordtaket er lokalisert i originalspråklig digital utgave; risikouttrykket har to tekststeder i samme utgave, ikke to dateringer. V34: alle seks danske 1506-punkter har nå originalspråklig tekstetterkontroll i digital utgave; moderniserte kontroller er bevart der de forelå. Fysisk trykk er ikke kollasjonert. V35: tolv norrøne tekststeder i Finnur Jónssons 1932-utgave og tolv norske ordtak i Aasens digitale transkripsjoner fra 1868/1881 er etterkontrollert. Ulik strofetelling (133/134) er angitt. Normalisert originalspråk er ikke håndskrift- eller faksimilekollasjon.",
   "periods": [
     {
       "id": "ancient",
@@ -764,7 +764,14 @@
           "checked_at": "2026-12-09",
           "evidence": "Håndskriftet GkS 2365 4to ble skrevet på Island i andre halvdel av 1200-tallet; dette daterer overleveringen, ikke den enkelte strofen."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Hávamǫ́l, Finnur Jónsson (utg.), De gamle Eddadigte (1932), strofe 7",
+        "url": "https://fornmed.se/kallor/verk/edda-havamal/",
+        "checked_at": "2026-12-12",
+        "evidence": "Norrønt tekstutdrag: «ęyrum hlýðir, / ęn augum skoðar». Den varsomme gjesten lytter og ser. Ingen formulering om føre var eller etter snar. Normalisert vitenskapelig utgave, gjengitt av Fornmed fra Heimskringla. Håndskriftet ikke kollasjonert; 1275 er sorteringsår for håndskriftets tidsrom, ikke diktets tilblivelse eller norsk førstebelegg. Tematisk parallell, ingen dokumentert direkte lånevei."
+      }
     },
     {
       "id": "time-277",
@@ -790,7 +797,14 @@
           "checked_at": "2026-12-09",
           "evidence": "Håndskriftet GkS 2365 4to ble skrevet på Island i andre halvdel av 1200-tallet; dette daterer overleveringen, ikke den enkelte strofen."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Hávamǫ́l, Finnur Jónsson (utg.), De gamle Eddadigte (1932), strofe 19",
+        "url": "https://fornmed.se/kallor/verk/edda-havamal/",
+        "checked_at": "2026-12-12",
+        "evidence": "Norrønt tekstutdrag: «drekki þó at hófi mjǫð, / mæli þarft eða þęgi». Måtehold i drikking og nyttig tale eller taushet, ikke et universelt utsagn om alt. Normalisert vitenskapelig utgave, gjengitt av Fornmed fra Heimskringla. Håndskriftet ikke kollasjonert; 1275 er sorteringsår for håndskriftets tidsrom, ikke diktets tilblivelse eller norsk førstebelegg. Tematisk parallell, ingen dokumentert direkte lånevei."
+      }
     },
     {
       "id": "time-278",
@@ -816,7 +830,14 @@
           "checked_at": "2026-12-09",
           "evidence": "Håndskriftet GkS 2365 4to ble skrevet på Island i andre halvdel av 1200-tallet; dette daterer overleveringen, ikke den enkelte strofen."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Hávamǫ́l, Finnur Jónsson (utg.), De gamle Eddadigte (1932), strofe 29",
+        "url": "https://fornmed.se/kallor/verk/edda-havamal/",
+        "checked_at": "2026-12-12",
+        "evidence": "Norrønt tekstutdrag: «hraðmælt tunga». Strofen advarer mot skade av en rask og ubehersket tunge. Sølv og gull nevnes ikke. Normalisert vitenskapelig utgave, gjengitt av Fornmed fra Heimskringla. Håndskriftet ikke kollasjonert; 1275 er sorteringsår for håndskriftets tidsrom, ikke diktets tilblivelse eller norsk førstebelegg. Tematisk parallell, ingen dokumentert direkte lånevei."
+      }
     },
     {
       "id": "time-279",
@@ -842,7 +863,14 @@
           "checked_at": "2026-12-09",
           "evidence": "Håndskriftet GkS 2365 4to ble skrevet på Island i andre halvdel av 1200-tallet; dette daterer overleveringen, ikke den enkelte strofen."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Hávamǫ́l, Finnur Jónsson (utg.), De gamle Eddadigte (1932), strofe 36",
+        "url": "https://fornmed.se/kallor/verk/edda-havamal/",
+        "checked_at": "2026-12-12",
+        "evidence": "Norrønt tekstutdrag: «Bú es bętra, / an biðja sé». Eget hushold foretrekkes fremfor å måtte be om hjelp; ikke et ordrett uttrykk om reise og hjemkomst. Normalisert vitenskapelig utgave, gjengitt av Fornmed fra Heimskringla. Håndskriftet ikke kollasjonert; 1275 er sorteringsår for håndskriftets tidsrom, ikke diktets tilblivelse eller norsk førstebelegg. Tematisk parallell, ingen dokumentert direkte lånevei."
+      }
     },
     {
       "id": "time-280",
@@ -868,7 +896,14 @@
           "checked_at": "2026-12-09",
           "evidence": "Håndskriftet GkS 2365 4to ble skrevet på Island i andre halvdel av 1200-tallet; dette daterer overleveringen, ikke den enkelte strofen."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Hávamǫ́l, Finnur Jónsson (utg.), De gamle Eddadigte (1932), strofe 59",
+        "url": "https://fornmed.se/kallor/verk/edda-havamal/",
+        "checked_at": "2026-12-12",
+        "evidence": "Norrønt tekstutdrag: «Ár skal rísa». Den som har få arbeidsfolk bør stå tidlig opp og se til arbeidet. Intet gull-i-munn-bilde. Normalisert vitenskapelig utgave, gjengitt av Fornmed fra Heimskringla. Håndskriftet ikke kollasjonert; 1275 er sorteringsår for håndskriftets tidsrom, ikke diktets tilblivelse eller norsk førstebelegg. Tematisk parallell, ingen dokumentert direkte lånevei."
+      }
     },
     {
       "id": "time-281",
@@ -894,7 +929,14 @@
           "checked_at": "2026-12-09",
           "evidence": "Håndskriftet GkS 2365 4to ble skrevet på Island i andre halvdel av 1200-tallet; dette daterer overleveringen, ikke den enkelte strofen."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Hávamǫ́l, Finnur Jónsson (utg.), De gamle Eddadigte (1932), strofe 133",
+        "url": "https://fornmed.se/kallor/verk/edda-havamal/",
+        "checked_at": "2026-12-12",
+        "evidence": "Norrønt tekstutdrag: «opt es gótt þats gamlir kveða». Rådet er å ikke le av den gråhårede taleren; gamle kan si gode ting. Strofe 133 i Finnur Jónsson 1932 svarer her til strofe 134 i den tidligere norske gjengivelsen; utgavene nummererer ulikt. Normalisert vitenskapelig utgave, gjengitt av Fornmed fra Heimskringla. Håndskriftet ikke kollasjonert; 1275 er sorteringsår for håndskriftets tidsrom, ikke diktets tilblivelse eller norsk førstebelegg. Tematisk parallell, ingen dokumentert direkte lånevei."
+      }
     },
     {
       "id": "time-282",
@@ -920,7 +962,14 @@
           "checked_at": "2026-12-09",
           "evidence": "Håndskriftet GkS 2365 4to ble skrevet på Island i andre halvdel av 1200-tallet; dette daterer overleveringen, ikke den enkelte strofen."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Hávamǫ́l, Finnur Jónsson (utg.), De gamle Eddadigte (1932), strofe 18",
+        "url": "https://fornmed.se/kallor/verk/edda-havamal/",
+        "checked_at": "2026-12-12",
+        "evidence": "Norrønt tekstutdrag: «es víða ratar / ok hęfr fjǫlð of farit». Den vidt bereiste kan få innsikt i menneskers sinn og dømmekraft. Ingen læremestermetafor. Normalisert vitenskapelig utgave, gjengitt av Fornmed fra Heimskringla. Håndskriftet ikke kollasjonert; 1275 er sorteringsår for håndskriftets tidsrom, ikke diktets tilblivelse eller norsk førstebelegg. Tematisk parallell, ingen dokumentert direkte lånevei."
+      }
     },
     {
       "id": "time-283",
@@ -946,7 +995,14 @@
           "checked_at": "2026-12-09",
           "evidence": "Codex Regius GkS 2365 4to er skrevet på Island i siste halvdel av 1200-tallet. Dette daterer overleveringen, ikke strofens tilblivelse."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Hávamǫ́l, Finnur Jónsson (utg.), De gamle Eddadigte (1932), strofe 49",
+        "url": "https://fornmed.se/kallor/verk/edda-havamal/",
+        "checked_at": "2026-12-12",
+        "evidence": "Norrønt tekstutdrag: «tvęim trémǫnnum». Fortelleren gir to trefigurer klær, og de fremstår som menn. Klær og anseelse knyttes sammen, ikke samme ordlyd. Normalisert vitenskapelig utgave, gjengitt av Fornmed fra Heimskringla. Håndskriftet ikke kollasjonert; 1275 er sorteringsår for håndskriftets tidsrom, ikke diktets tilblivelse eller norsk førstebelegg. Tematisk parallell, ingen dokumentert direkte lånevei."
+      }
     },
     {
       "id": "time-284",
@@ -972,7 +1028,14 @@
           "checked_at": "2026-12-09",
           "evidence": "Codex Regius GkS 2365 4to er skrevet på Island i siste halvdel av 1200-tallet. Dette daterer overleveringen, ikke strofens tilblivelse."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Hávamǫ́l, Finnur Jónsson (utg.), De gamle Eddadigte (1932), strofe 22",
+        "url": "https://fornmed.se/kallor/verk/edda-havamal/",
+        "checked_at": "2026-12-12",
+        "evidence": "Norrønt tekstutdrag: «at hann esa vamma vanr». Den som ler av alt, innser ikke sine egne lyter. Ingen kost eller dør. Normalisert vitenskapelig utgave, gjengitt av Fornmed fra Heimskringla. Håndskriftet ikke kollasjonert; 1275 er sorteringsår for håndskriftets tidsrom, ikke diktets tilblivelse eller norsk førstebelegg. Tematisk parallell, ingen dokumentert direkte lånevei."
+      }
     },
     {
       "id": "time-285",
@@ -1005,7 +1068,14 @@
           "checked_at": "2026-12-09",
           "evidence": "Strofe 41 gjengis i bokmålsoversettelse med gjensidig gaveutveksling som grunnlag for varig vennskap. Kildeintroduksjonen angir ukjent datering av diktet."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Hávamǫ́l, Finnur Jónsson (utg.), De gamle Eddadigte (1932), strofe 41",
+        "url": "https://fornmed.se/kallor/verk/edda-havamal/",
+        "checked_at": "2026-12-12",
+        "evidence": "Norrønt tekstutdrag: «erusk vinir lęngst». Gaver og gjensidighet knyttes til varig vennskap. Ingen håndvaskmetafor. Normalisert vitenskapelig utgave, gjengitt av Fornmed fra Heimskringla. Håndskriftet ikke kollasjonert; 1275 er sorteringsår for håndskriftets tidsrom, ikke diktets tilblivelse eller norsk førstebelegg. Tematisk parallell, ingen dokumentert direkte lånevei."
+      }
     },
     {
       "id": "time-286",
@@ -1031,7 +1101,14 @@
           "checked_at": "2026-12-09",
           "evidence": "Codex Regius GkS 2365 4to er skrevet på Island i siste halvdel av 1200-tallet. Dette daterer overleveringen, ikke strofens tilblivelse."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Hávamǫ́l, Finnur Jónsson (utg.), De gamle Eddadigte (1932), strofe 10",
+        "url": "https://fornmed.se/kallor/verk/edda-havamal/",
+        "checked_at": "2026-12-12",
+        "evidence": "Norrønt tekstutdrag: «an sé manvit mikit». Stor menneskelig klokskap er en bedre byrde enn rikdom i ukjente omgivelser. Utgaven sier rikdom, ikke spesifikt gull; ingen påstand om kunnskap som makt. Normalisert vitenskapelig utgave, gjengitt av Fornmed fra Heimskringla. Håndskriftet ikke kollasjonert; 1275 er sorteringsår for håndskriftets tidsrom, ikke diktets tilblivelse eller norsk førstebelegg. Tematisk parallell, ingen dokumentert direkte lånevei."
+      }
     },
     {
       "id": "time-287",
@@ -1050,7 +1127,14 @@
           "checked_at": "2026-12-09",
           "evidence": "Bokmåls- og nynorskgjengivelsene dokumenterer prinsippet om gjengjeldelse; kildeintroduksjonen daterer skriftlig overlevering til 1200-tallet, mens diktets datering er ukjent."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Hávamǫ́l, Finnur Jónsson (utg.), De gamle Eddadigte (1932), strofe 42",
+        "url": "https://fornmed.se/kallor/verk/edda-havamal/",
+        "checked_at": "2026-12-12",
+        "evidence": "Norrønt tekstutdrag: «ok gjalda gjǫf við gjǫf». Vennskap og gavegjengjeldelse, også latter og løgn møtes med tilsvarende. Ingen myntmetafor. Normalisert vitenskapelig utgave, gjengitt av Fornmed fra Heimskringla. Håndskriftet ikke kollasjonert; 1275 er sorteringsår for håndskriftets tidsrom, ikke diktets tilblivelse eller norsk førstebelegg. Tematisk parallell, ingen dokumentert direkte lånevei."
+      }
     },
     {
       "id": "time-343",
@@ -1945,7 +2029,14 @@
           "checked_at": "2026-12-10",
           "evidence": "Mot slutten av samlingen står «Er burte freistat, er heima best». Samlingen har også en lengre variant om at hjemme er best selv om maten ute er god."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Ivar Aasen, Ordtøke, Lauvduskar (1868), s. 109–112, mot slutten",
+        "url": "https://no.wikisource.org/wiki/Ordt%C3%B8ke",
+        "checked_at": "2026-12-12",
+        "evidence": "Landsmål i digital transkripsjon: «Er burte freistat, er heima best.» Hjemmets verdi etter å ha prøvd livet borte, ikke ordrett den korte moderne formen. Faksimile ikke kollasjonert; utgaveåret daterer belegget, ikke uttrykkets opphav."
+      }
     },
     {
       "id": "time-358",
@@ -1964,7 +2055,14 @@
           "checked_at": "2026-12-10",
           "evidence": "Ordtaket om at det øyet ikke ser, ikke sårer hjertet, har en beslektet tanke om fravær og følelser. Ikke identisk med å glemme noen."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Ivar Aasen, Ordtøke, Lauvduskar (1868), s. 109–112, etter ordtaket om øret",
+        "url": "https://no.wikisource.org/wiki/Ordt%C3%B8ke",
+        "checked_at": "2026-12-12",
+        "evidence": "Landsmål i digital transkripsjon: «Det som Augat inkje ser, det gjer’ inkje Hjartat saart.» Fravær av synsinntrykk knyttes til fravær av hjertesorg, ikke nødvendigvis glemsel. Faksimile ikke kollasjonert; utgaveåret daterer belegget, ikke uttrykkets opphav."
+      }
     },
     {
       "id": "time-359",
@@ -1983,7 +2081,14 @@
           "checked_at": "2026-12-10",
           "evidence": "Aasen samler et ordtak om at kjærligheten skjuler feil. Parallellen gjelder kjærlighetens påvirkning på vurderinger; blindhetsbildet mangler."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Ivar Aasen, Ordtøke, Lauvduskar (1868), s. 109–112, etter ordtaket om å lete etter lyter",
+        "url": "https://no.wikisource.org/wiki/Ordt%C3%B8ke",
+        "checked_at": "2026-12-12",
+        "evidence": "Landsmål i digital transkripsjon: «Kjærleiken løyner Lyte.» Kjærligheten skjuler feil; intet blindhetsbilde. Faksimile ikke kollasjonert; utgaveåret daterer belegget, ikke uttrykkets opphav."
+      }
     },
     {
       "id": "time-360",
@@ -2002,7 +2107,14 @@
           "checked_at": "2026-12-10",
           "evidence": "Et ordtak beskriver at når ett ledd brytes, er hele lenken brutt. Samme lenkebilde som det moderne uttrykket, uten sammenligning av leddenes styrke."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Ivar Aasen, Ordtøke, Lauvduskar (1868), s. 109–112, etter ordtaket om skygge",
+        "url": "https://no.wikisource.org/wiki/Ordt%C3%B8ke",
+        "checked_at": "2026-12-12",
+        "evidence": "Landsmål i digital transkripsjon: «Naar ein Lekk er broten, er Lekkja broti.» Brudd i ett ledd bryter lenken, uten påstand om relativ styrke. Faksimile ikke kollasjonert; utgaveåret daterer belegget, ikke uttrykkets opphav."
+      }
     },
     {
       "id": "time-361",
@@ -2021,7 +2133,14 @@
           "checked_at": "2026-12-10",
           "evidence": "Aasen gjengir et ordtak som foretrekker taushet framfor verdiløs tale. Sølv- og gullmetaforen mangler."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Ivar Aasen, Ordtøke, Lauvduskar (1868), s. 109–112, etter ordtaket om sår",
+        "url": "https://no.wikisource.org/wiki/Ordt%C3%B8ke",
+        "checked_at": "2026-12-12",
+        "evidence": "Landsmål i digital transkripsjon: «D’er betr aa tegja en tarvelaust tala.» Taushet foretrekkes fremfor unyttig tale. Ingen metallmetafor. Faksimile ikke kollasjonert; utgaveåret daterer belegget, ikke uttrykkets opphav."
+      }
     },
     {
       "id": "time-362",
@@ -2040,7 +2159,14 @@
           "checked_at": "2026-12-10",
           "evidence": "Flere ordtak om at den som har vadet i vannet eller støtt på skjæret, kjenner det, formidler læring gjennom erfaring. Læremesterbildet mangler."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Ivar Aasen, Ordtøke, Lauvduskar (1868), s. 109–112, etter ordtaket om ild",
+        "url": "https://no.wikisource.org/wiki/Ordt%C3%B8ke",
+        "checked_at": "2026-12-12",
+        "evidence": "Landsmål i digital transkripsjon: «Han kjenner Vatnet, som vadet heve.» Erfaring gjennom å vade; et nærliggende ordtak om skjær og skipsstøt gir samme idé. Ingen læremestermetafor. Faksimile ikke kollasjonert; utgaveåret daterer belegget, ikke uttrykkets opphav."
+      }
     },
     {
       "id": "time-210",
@@ -2639,7 +2765,14 @@
           "checked_at": "2026-12-10",
           "evidence": "Under Barn står «Kjært Barn fær mange Namn». Verbet er får, ikke har."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Ivar Aasen, Norske Ordsprog, andre utgave (1881), B, Barn",
+        "url": "https://no.wikisource.org/wiki/Norske_Ordsprog/B",
+        "checked_at": "2026-12-12",
+        "evidence": "Landsmål i digital transkripsjon: «Kjært Barn fær mange Namn.» Verbet fær tilsvarer får, ikke har. Faksimile ikke kollasjonert; utgaveåret daterer belegget, ikke uttrykkets opphav."
+      }
     },
     {
       "id": "time-352",
@@ -2658,7 +2791,14 @@
           "checked_at": "2026-12-10",
           "evidence": "Under Bekk står et ordtak som advarer mot å gå over bekken etter vann; Aasen bruker en nektende form."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Ivar Aasen, Norske Ordsprog, andre utgave (1881), B, Bekk",
+        "url": "https://no.wikisource.org/wiki/Norske_Ordsprog/B",
+        "checked_at": "2026-12-12",
+        "evidence": "Landsmål i digital transkripsjon: «D’er ikkje verdt aa ganga yver Bekken etter Vatn.» Nektende form; rådet advarer mot å søke det man allerede har nær. Faksimile ikke kollasjonert; utgaveåret daterer belegget, ikke uttrykkets opphav."
+      }
     },
     {
       "id": "time-353",
@@ -2677,7 +2817,14 @@
           "checked_at": "2026-12-10",
           "evidence": "Under Bekk står «Mange Bekkjer smaa gjera ei stor Aa». Samme vannmetafor med eldre landsmålsformer."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Ivar Aasen, Norske Ordsprog, andre utgave (1881), B, Bekk",
+        "url": "https://no.wikisource.org/wiki/Norske_Ordsprog/B",
+        "checked_at": "2026-12-12",
+        "evidence": "Landsmål i digital transkripsjon: «Mange Bekkjer smaa gjera ei stor Aa.» Samme vannbilde som moderne norsk; historiske landsmålsformer. Faksimile ikke kollasjonert; utgaveåret daterer belegget, ikke uttrykkets opphav."
+      }
     },
     {
       "id": "time-354",
@@ -2696,7 +2843,14 @@
           "checked_at": "2026-12-10",
           "evidence": "Under bjørn står en variant som advarer mot å selge bjørnehuden før dyret er fanget. Aasen registrerer også andre formuleringer av samme ordtak."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Ivar Aasen, Norske Ordsprog, andre utgave (1881), B, Bjørrn (slik oppslagsordet er transkribert)",
+        "url": "https://no.wikisource.org/wiki/Norske_Ordsprog/B",
+        "checked_at": "2026-12-12",
+        "evidence": "Landsmål i digital transkripsjon: «Ein skal ikkje selja Hudi av Bjørnen, fyrr han er fangad.» Fanget, ikke skutt; samlingen registrerer også varianter om død bjørn og å flå huden. Faksimile ikke kollasjonert; utgaveåret daterer belegget, ikke uttrykkets opphav."
+      }
     },
     {
       "id": "time-355",
@@ -2715,7 +2869,14 @@
           "checked_at": "2026-12-10",
           "evidence": "Under Blod står en lengre variant: blodet er aldri så tynt at det ikke er tykkere enn vann."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Ivar Aasen, Norske Ordsprog, andre utgave (1881), B, Blod",
+        "url": "https://no.wikisource.org/wiki/Norske_Ordsprog/B",
+        "checked_at": "2026-12-12",
+        "evidence": "Landsmål i digital transkripsjon: «Blodet er aldri so tunnt, det ei er tjukkare en Vatn.» Lengre nektende formulering av samme blod-vann-kontrast. Faksimile ikke kollasjonert; utgaveåret daterer belegget, ikke uttrykkets opphav."
+      }
     },
     {
       "id": "time-356",
@@ -2734,7 +2895,14 @@
           "checked_at": "2026-12-10",
           "evidence": "Under Barn står et ordtak om at små barn og gale folk sier sannheten. Gale folk er ikke det samme som berusede; belegget gjelder en beslektet formulering."
         }
-      ]
+      ],
+      "text_review": {
+        "type": "originalspråk i digital utgave",
+        "location": "Ivar Aasen, Norske Ordsprog, andre utgave (1881), B, Barn",
+        "url": "https://no.wikisource.org/wiki/Norske_Ordsprog/B",
+        "checked_at": "2026-12-12",
+        "evidence": "Landsmål i digital transkripsjon: «Smaae Born og galne Folk segja Sanning.» Gale folk er ikke det samme som berusede; en beslektet variant. Faksimile ikke kollasjonert; utgaveåret daterer belegget, ikke uttrykkets opphav."
+      }
     },
     {
       "id": "time-368",
@@ -18669,7 +18837,7 @@
     {
       "id": "havamal-varsemd",
       "title": "Fra varsomhet til føre var",
-      "description": "Tematisk sammenstilling av to dokumenterte tidspunkter; ingen direkte lånevei er fastslått.",
+      "description": "Strofe 7 i Finnur Jónsson 1932 handler om gjesten som observerer og lytter; det senere norske føre-var-ordtaket generaliserer forsiktighet. Tematisk parallell, ingen dokumentert lånevei.",
       "steps": [
         {
           "point_id": "time-276",
@@ -18684,7 +18852,7 @@
     {
       "id": "havamal-matehald",
       "title": "Måtehold – fra drikking til allmenn regel",
-      "description": "Tematisk sammenstilling av to dokumenterte tidspunkter; ingen direkte lånevei er fastslått.",
+      "description": "Strofe 19 anbefaler måtehold med mjød og nyttig tale eller taushet. Det senere norske ordtaket utvider rådet til alt. Ikke samme ordlyd eller dokumentert avstamning.",
       "steps": [
         {
           "point_id": "time-277",
@@ -18699,7 +18867,7 @@
     {
       "id": "havamal-tale",
       "title": "Tale og taushet – fra råd til ordtak",
-      "description": "Tematisk sammenstilling av to dokumenterte tidspunkter; ingen direkte lånevei er fastslått.",
+      "description": "Strofe 29 advarer mot den ubeherskede tungen. Det senere ordtaket rangerer tale og taushet ved hjelp av sølv og gull; dette bildet finnes ikke i strofen. Ingen dokumentert lånevei.",
       "steps": [
         {
           "point_id": "time-278",
@@ -18714,7 +18882,7 @@
     {
       "id": "havamal-heim",
       "title": "Eget hjem – selvstendighet og tilhørighet",
-      "description": "Tematisk sammenstilling av to dokumenterte tidspunkter; ingen direkte lånevei er fastslått.",
+      "description": "Strofe 36 i Finnur Jónsson 1932 setter eget hushold over å måtte be om mat og hjelp. Det senere norske ordtaket sammenligner hjem og borteliv. Tematisk parallell, ikke identisk ordlyd.",
       "steps": [
         {
           "point_id": "time-279",
@@ -18729,7 +18897,7 @@
     {
       "id": "havamal-morgon",
       "title": "Tidlig opp – fra gårdsarbeid til morgenordtak",
-      "description": "Tematisk sammenstilling av to dokumenterte tidspunkter; ingen direkte lånevei er fastslått.",
+      "description": "Strofe 59 oppfordrer den med få arbeidsfolk til å stå tidlig opp og se til arbeidet. Det moderne gull-i-munn-bildet finnes ikke i strofen. Ingen dokumentert lånevei.",
       "steps": [
         {
           "point_id": "time-280",
@@ -19020,7 +19188,7 @@
     {
       "id": "streams-aasen",
       "title": "Mange bekker små – nordisk ordtak",
-      "description": "Den digitaliserte danske 1506-utgaven og Aasens norske ordtakssamling fra 1881 viser samme oppsamlingsbilde. Den eldre danske formuleringen har en annen ordstilling enn dagens norske ordtak. Dateringen gjelder utgavene; den dokumenterer ikke når ordtaket ble muntlig etablert eller hvilken vei det vandret.",
+      "description": "Ghemen 1506 har en annen ordstilling enn den norske landsmålsformen hos Aasen 1881. Begge bruker små bekker og en stor å som oppsamlingsbilde. Utgaveårene dokumenterer ikke muntlig opphav eller direkte lånevei.",
       "steps": [
         {
           "point_id": "time-254",
@@ -19065,7 +19233,7 @@
     {
       "id": "blood-aasen",
       "title": "Blod og vann – fra lang til kort formulering",
-      "description": "Aasens lengre ordtak og et senere norsk bruksbelegg.",
+      "description": "Aasens 1881-form sier at blodet aldri er så tynt at det ikke er tykkere enn vann. Det senere norske belegget har en kortere formulering. Utgaveåret er ikke første norske bruk.",
       "steps": [
         {
           "point_id": "time-355",
@@ -19393,7 +19561,7 @@
     {
       "id": "experience-learning",
       "title": "Erfaring som læring",
-      "description": "Håvamål og Aasens ordtak som tematiske paralleller, uten direkte avstamningspåstand.",
+      "description": "Strofe 18 knytter reiseerfaring til innsikt i menneskers sinn. Aasens 1868-ordtak om den som har vadet i vannet, uttrykker praktisk erfaringskunnskap. Læremesterbildet finnes ikke i disse to tekststedene. Tematisk parallell.",
       "steps": [
         {
           "point_id": "time-282",
@@ -19453,7 +19621,7 @@
     {
       "id": "weakest-link",
       "title": "Fra lenkens brudd til betalingssystemet",
-      "description": "Aasens lenkebilde og Norges Banks systemmetafor. Tematisk parallell.",
+      "description": "Aasens 1868-form beskriver hvordan ett brutt ledd bryter lenken; Norges Banks senere systemmetafor gjelder styrken i det svakeste leddet. Samme lenkebilde, men ulike påstander.",
       "steps": [
         {
           "point_id": "time-360",

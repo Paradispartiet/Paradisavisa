@@ -172,6 +172,10 @@ Dørordtaket lokalisert i Tekstnet, Ghemen 1506, avsnitt E. Gammeldansk og latin
 
 Fugleordtaket lokalisert i Tekstnet, Ghemen 1506, avsnitt E (https://tekstnet.dk/books/laale-p_ordsprog-1506/007/), og krypeordtaket i G (https://tekstnet.dk/books/laale-p_ordsprog-1506/009/). Gammeldansk og latin registrert med direkte kilde, tidligere etterkontroll bevart. Fuglevandringen skiller to i skogen, fire i skogen, fire utenfor i den latinske parallellen, og ti på taket. Alle seks danske punkter har nå originalspråklig digital tekstetterkontroll, ikke kollasjon mot fysisk trykk. 1000 punkter, 187 vandringer og 20 familier beholdt; ingen endring i opprinnelige kilder, ID-er, sorteringsår eller måleregister. CI gjenstår.
 
+## Klisjétidslinjen – V35: Håvamål og Aasen
+
+24 eksisterende punkter med originalspråklig digital tekstetterkontroll: 12 Hávamǫ́l-strofer i Finnur Jónssons De gamle Eddadigte (1932), gjengitt av Fornmed, og 12 norske ordtak i Aasens Ordtøke (1868) og Norske Ordsprog (1881), Wikikilden. Forskjellen mellom strofe 133 i Finnur Jónsson og 134 i tidligere norsk kilde dokumentert. Ni vandringsbeskrivelser presisert. Håndskrift og faksimiler ikke kollasjonert; eldre kilder, dateringer, 1000 punkter, 187 vandringer, 20 familier og måleregister uendret. CI gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.

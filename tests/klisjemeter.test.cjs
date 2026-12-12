@@ -290,12 +290,12 @@ const freedom=timeline.journeys.find(j=>j.id==="freedom-responsibility");assert.
 
 // V31: tekstetterkontroll uten å omklassifisere AHA-kilder eller sorteringsår.
 const reviewedTextIds=["time-101","time-201","time-202","time-083","time-203","time-251","time-252","time-253","time-254","time-255","time-256"];
-assert.equal(timeline.entries.filter(e=>e.text_review).length,11);
+assert.equal(timeline.entries.filter(e=>e.text_review).length,35);
 for(const id of reviewedTextIds){const p=points.get(id);assert.ok(p);const r=p.text_review;assert.ok(r.type&&r.location&&r.evidence&&r.url.startsWith("https://"));assert.equal(r.checked_at,"2026-12-12");}
 assert.equal(points.get("time-253").text_review.type,"originalspråk i digital utgave");
 assert.ok(points.get("time-253").text_review.evidence.includes("Jnghen winner vdhen han wowær"));
 assert.equal(timeline.entries.filter(e=>e.text_review?.type==="modernisert gjengivelse").length,0);
-assert.equal(timeline.entries.filter(e=>e.text_review?.type==="originalspråk i digital utgave").length,9);
+assert.equal(timeline.entries.filter(e=>e.text_review?.type==="originalspråk i digital utgave").length,33);
 assert.equal(points.get("time-083").text_review.type,"sitat i sekundærkilde");
 assert.equal(points.get("time-101").text_review.type,"oversettelse");
 assert.equal(timeline.journeys.filter(j=>["iron","bird-in-hand","streams-aasen","friendship-tested","well-begun","love-conquers","risk-and-reward"].includes(j.id)).length,7);
@@ -315,4 +315,10 @@ for(const [id,section,page,quote,latin] of [["time-251","D","006","Man scal slaa
 // V34: begge resterende danske originalsteder og komplett kildepakke.
 for(const [id,sec,page,quote,latin] of [["time-255","E","007","Bædher ær at haffwe een fwgll i hendher æn fijræ i skowen","Est auis in dextra melior quam quatuor extra"],["time-256","G","009","Barn scal krybæ tijl thet nymer at gaa","girat rependo prius infans quam gradiendo"]]){const p=points.get(id),r=p.text_review;assert.equal(p.year,1506);assert.equal(r.type,"originalspråk i digital utgave");assert.equal(r.url,"https://tekstnet.dk/books/laale-p_ordsprog-1506/"+page+"/");assert.ok(r.location.endsWith("avsnitt "+sec)&&r.evidence.includes(quote)&&r.evidence.includes(latin));assert.equal(r.previous_review.type,"modernisert gjengivelse");assert.ok(r.previous_review.evidence.includes("ikke lokalisert"));assert.ok(r.evidence.includes("Fysisk originaltrykk ikke kontrollert"));}
 assert.ok(timeline.journeys.find(j=>j.id==="bird-in-hand").description.includes("fire utenfor"));
+assert.equal(timeline.entries.length,1000);assert.equal(timeline.journeys.length,187);assert.equal(timeline.families.length,20);
+
+// V35: originalspråklige digitale tekststeder, uten endret datering eller type historisk parallell.
+for(const [n,stanza,quote] of [[276,7,"ęyrum hlýðir, / ęn augum skoðar"],[277,19,"drekki þó at hófi mjǫð, / mæli þarft eða þęgi"],[278,29,"hraðmælt tunga"],[279,36,"Bú es bętra, / an biðja sé"],[280,59,"Ár skal rísa"],[281,133,"opt es gótt þats gamlir kveða"],[282,18,"es víða ratar / ok hęfr fjǫlð of farit"],[283,49,"tvęim trémǫnnum"],[284,22,"at hann esa vamma vanr"],[285,41,"erusk vinir lęngst"],[286,10,"an sé manvit mikit"],[287,42,"ok gjalda gjǫf við gjǫf"]]){const p=points.get("time-"+n),r=p.text_review;assert.equal(p.year,1275);assert.equal(r.type,"originalspråk i digital utgave");assert.ok(r.location.endsWith("strofe "+stanza)&&r.evidence.includes(quote)&&r.evidence.includes("Håndskriftet ikke kollasjonert"));assert.equal(r.url,"https://fornmed.se/kallor/verk/edda-havamal/");}
+assert.ok(points.get("time-281").text_review.evidence.includes("strofe 134"));
+for(const [n,year,location,quote] of [[351,1881,"Barn","Kjært Barn fær mange Namn."],[352,1881,"Bekk","D’er ikkje verdt aa ganga yver Bekken etter Vatn."],[353,1881,"Bekk","Mange Bekkjer smaa gjera ei stor Aa."],[354,1881,"Bjørrn (slik oppslagsordet er transkribert)","Ein skal ikkje selja Hudi av Bjørnen, fyrr han er fangad."],[355,1881,"Blod","Blodet er aldri so tunnt, det ei er tjukkare en Vatn."],[356,1881,"Barn","Smaae Born og galne Folk segja Sanning."],[357,1868,"mot slutten","Er burte freistat, er heima best."],[358,1868,"etter ordtaket om øret","Det som Augat inkje ser, det gjer’ inkje Hjartat saart."],[359,1868,"etter ordtaket om å lete etter lyter","Kjærleiken løyner Lyte."],[360,1868,"etter ordtaket om skygge","Naar ein Lekk er broten, er Lekkja broti."],[361,1868,"etter ordtaket om sår","D’er betr aa tegja en tarvelaust tala."],[362,1868,"etter ordtaket om ild","Han kjenner Vatnet, som vadet heve."]]){const p=points.get("time-"+n),r=p.text_review;assert.equal(p.year,year);assert.equal(r.type,"originalspråk i digital utgave");assert.ok(r.location.includes(location)&&r.evidence.includes(quote)&&r.evidence.includes("Faksimile ikke kollasjonert"));}
 assert.equal(timeline.entries.length,1000);assert.equal(timeline.journeys.length,187);assert.equal(timeline.families.length,20);
