@@ -12,7 +12,7 @@
     "status": "utkast",
     "approved": false,
     "publisert": false,
-    "sourceLimitation": "Nature-innledning lest; fulltekst og originalartikkelen Kiang & Tsai, JAMA Health Forum 7 e264578, ikke innhentet.",
+    "sourceLimitation": "Nature-innledning og bibliografisk referanse til Kiang & Tsai, JAMA Health Forum 7 e264578, kontrollert. Originalstudien og Nature-fullteksten ikke åpnet.",
     "imageCandidate": {
       "id": 8,
       "source": "https://commons.wikimedia.org/wiki/File:NIH_Clinical_Research_Center_aerial.jpg",
@@ -27,7 +27,7 @@
       "sourceVisualChecked": true,
       "importAllowed": true,
       "localFileVerified": true,
-      "imageReady": false,
+      "imageReady": true,
       "approved": false,
       "localPath": "utkast/2026-12-12/bilder/desemberpulje-6-08.webp",
       "sha256": "a44341e8f82dc64800351fd13897607529fdd149ad5c93ba2d5bbf1e9e5767ef",
@@ -35,7 +35,21 @@
       "bytes": 139446,
       "width": 720,
       "height": 540,
-      "status": "avventer-lokal-visuell-kontroll"
-    }
+      "status": "visuelt-kontrollert-avventer-redaktor",
+      "gitBlobSha": "e7d8c908eb0d565e232a9d1a7641e186d55e6ad2",
+      "localVisualChecked": true,
+      "localVisualCheckDate": "2026-12-12",
+      "visualNote": "Intakt luftfoto av forskningssenteret; 720 × 540, egnet til notis, ikke bevis for en bestemt bevilgning."
+    },
+    "sources": [
+      {
+        "name": "Nature, 11. desember – tilgjengelig innledning",
+        "url": "https://www.nature.com/articles/d41586-026-04062-3"
+      },
+      {
+        "name": "Kiang og Tsai, Flagged Vocabulary and Delays in NIH Grant Continuations, JAMA Health Forum 2026;7(12):e264578 – bibliografisk referanse, fulltekst ikke kontrollert",
+        "url": "https://doi.org/10.1001/jamahealthforum.2026.4578"
+      }
+    ]
   }
 ]

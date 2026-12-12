@@ -29,3 +29,12 @@ Bildekandidat: https://commons.wikimedia.org/wiki/File:NIH_Clinical_Research_Cen
 ## Kildebegrensninger
 
 Politiets melding av 11. desember er lest. VG og Aftenposten er brukt med tilgjengelige utdrag. Nature-artiklene er delvis bak betalingsmur; originalstudien om NIH er ikke innhentet. Matematikkartikkelens tre eksempler er selvstendig valgt og kontrollert mot åpne fagkilder; det er ikke bekreftet at de er nøyaktig de samme tre som Nature omtaler i fullteksten. Preprintene er kontrollert på sammendragsnivå, ikke fagfellevurdert her. Bildekandidater er kun lokalisert, ikke lisensverifisert eller importert.
+
+## Sluttkontroll av bilder 12. desember
+
+Alle tre importerte WebP-filer åpnet fra GitHub ved commit f8c26fb5b4ce4046719b6279806181c5c87b32c1. 
+- 7: Bygningen i bredt utsnitt, intakt fasade og lesbar komposisjon. Arkivdato må beholdes; viser ikke brannskader. Git-blob f404fb00690c1dabc539f7654e626612b56af47b.
+- 8: Intakt luftfoto av forskningssenteret; 720 × 540, egnet til notis, ikke bevis for en bestemt bevilgning. Git-blob e7d8c908eb0d565e232a9d1a7641e186d55e6ad2.
+- 10: Sort-hvitt-diagram med tydelige tall 1–49; alle 15 primtall markert, 1 ikke markert. Behold hele figuren uten beskjæring. Git-blob 7f8822894c9487b43c660f46b7e996483a5b2aa0.
+
+Originalstudien om NIH er bibliografisk identifisert: https://doi.org/10.1001/jamahealthforum.2026.4578. Fulltekst ikke tilgjengelig. Ingen publiseringsgodkjenning registrert.
