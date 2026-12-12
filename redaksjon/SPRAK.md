@@ -2,6 +2,10 @@
 
 Språk er en fast underseksjon av Kultur. Den har fem stoffområder: språkartikler, språkkommentarer, klisjébiblioteket, Klisjémeteret og språklige avdekkinger.
 
+## Arbeidsruting under overgangen
+
+Nye generelle tidslinjekorreksjoner og endringer i felles språkregistre forberedes i `EchoNetAHA/AHA-EchoNet`. Ikke opprett en ny parallell tidslinjeversjon her. Gjeldende publiserte kopi, kildehistorikk, artikler, målinger og redaksjonelle vurderinger forblir uendret; ingen automatisk synkronisering. Se [overleveringsreglene](AHA_FAGKILDE_OVERGANG.md). Endelig kildeeierskap aktiveres først etter dokumentert AHA-godkjenning og produksjonskontroll.
+
 ## Forbindelse til AHA
 
 Kanonisk register: EchoNet, `knowledge/klisjebibliotek/nb.json`. Ved kontroll 4. desember 2026 lå registeret på utviklingsgrenen `feat/klisjebibliotek`, ikke på main. [Kontrollert revisjon](https://github.com/Paradispartiet/EchoNet/blob/89059781a420b92065f5153276e2d73640f2fcce/knowledge/klisjebibliotek/nb.json) inneholder 100 oppføringer; samtlige har status utkast, fem har registrerte kilder. Dette er en intern kilde til artikkelideer, ikke en autoritativ språkhistorisk kilde.
