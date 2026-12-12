@@ -38,3 +38,7 @@ Alle tre importerte WebP-filer åpnet fra GitHub ved commit f8c26fb5b4ce4046719b
 - 10: Sort-hvitt-diagram med tydelige tall 1–49; alle 15 primtall markert, 1 ikke markert. Behold hele figuren uten beskjæring. Git-blob 7f8822894c9487b43c660f46b7e996483a5b2aa0.
 
 Originalstudien om NIH er bibliografisk identifisert: https://doi.org/10.1001/jamahealthforum.2026.4578. Fulltekst ikke tilgjengelig. Ingen publiseringsgodkjenning registrert.
+
+## Redaktørvedtak 12. desember
+
+Alle tre saker godkjent for publisering etter teknisk sluttkontroll. Politiets melding, Nature-innledning og arXiv-sammendragene etterkontrollert. NIH-notisen presisert til bevilgninger, ikke nye søknader. Matematikkens eksempler selvstendig valgt. Ingen fulltekstverifikasjon av Nature eller NIH-originalstudien. Publiseringskandidat i PR #355; endelig offentlig utrulling må verifiseres.

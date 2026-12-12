@@ -4,15 +4,15 @@
     "id": "notis-nih-forskningsbevilgninger-20261212",
     "category": "Vitenskap og politikk",
     "title": "Politisk screening knyttes til forsinkede forskningsmidler i USA",
-    "text": "Nature omtalte 11. desember en analyse der fornyelser av pågående NIH-forskningsbevilgninger var nær fire ganger så utsatt for forsinkelse i 2025 og første halvår 2026 som i foregående tiår. Søknader med politisk omstridte uttrykk hadde omtrent dobbelt så ofte forsinkelser som andre. Sammenhengen beviser ikke årsaken til hver enkelt forsinkelse.",
+    "text": "Nature omtalte 11. desember en analyse av NIH-bevilgninger. Fornyelser av løpende forskningsmidler var nær fire ganger så utsatt for forsinkelse i 2025 og første halvår 2026 som i foregående tiår. Bevilgninger med politisk omstridte uttrykk i teksten hadde omtrent dobbelt så ofte forsinkelser som andre. Sammenhengen viser ikke alene hva som forårsaket forsinkelsene.",
     "date": "2026-12-12",
     "eventDate": "2026-12-11",
     "url": "https://www.nature.com/articles/d41586-026-04062-3",
     "geografi": "utenriks",
-    "status": "utkast",
-    "approved": false,
+    "status": "godkjent",
+    "approved": true,
     "publisert": false,
-    "sourceLimitation": "Nature-innledning og bibliografisk referanse til Kiang & Tsai, JAMA Health Forum 7 e264578, kontrollert. Originalstudien og Nature-fullteksten ikke åpnet.",
+    "sourceLimitation": "Nature-innledning og referanseliste kontrollert på nytt 12. desember; originalstudien ikke tilgjengelig. DOI-lenken kunne ikke åpnes.",
     "imageCandidate": {
       "id": 8,
       "source": "https://commons.wikimedia.org/wiki/File:NIH_Clinical_Research_Center_aerial.jpg",
@@ -28,18 +28,19 @@
       "importAllowed": true,
       "localFileVerified": true,
       "imageReady": true,
-      "approved": false,
+      "approved": true,
       "localPath": "utkast/2026-12-12/bilder/desemberpulje-6-08.webp",
       "sha256": "a44341e8f82dc64800351fd13897607529fdd149ad5c93ba2d5bbf1e9e5767ef",
       "sourceSha256": "2757b5a7a73ad02bd7a90f8b6d0ef6b41818b6c0cf375e4377fffe03ca7c3985",
       "bytes": 139446,
       "width": 720,
       "height": 540,
-      "status": "visuelt-kontrollert-avventer-redaktor",
+      "status": "redaktor-godkjent",
       "gitBlobSha": "e7d8c908eb0d565e232a9d1a7641e186d55e6ad2",
       "localVisualChecked": true,
       "localVisualCheckDate": "2026-12-12",
-      "visualNote": "Intakt luftfoto av forskningssenteret; 720 × 540, egnet til notis, ikke bevis for en bestemt bevilgning."
+      "visualNote": "Intakt luftfoto av forskningssenteret; 720 × 540, egnet til notis, ikke bevis for en bestemt bevilgning.",
+      "editorApprovalDate": "2026-12-12"
     },
     "sources": [
       {
@@ -47,9 +48,10 @@
         "url": "https://www.nature.com/articles/d41586-026-04062-3"
       },
       {
-        "name": "Kiang og Tsai, Flagged Vocabulary and Delays in NIH Grant Continuations, JAMA Health Forum 2026;7(12):e264578 – bibliografisk referanse, fulltekst ikke kontrollert",
+        "name": "Kiang & Tsai, JAMA Health Forum 7, e264578 (2026) – referert i Nature; originalstudien ikke gjennomlest",
         "url": "https://doi.org/10.1001/jamahealthforum.2026.4578"
       }
-    ]
+    ],
+    "editorApprovalDate": "2026-12-12"
   }
 ]
