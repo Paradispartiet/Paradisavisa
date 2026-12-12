@@ -29,7 +29,8 @@ required.push(...["artikler/2026-12-09-storbritannia-sosiale-medier-20261209.htm
 required.push(...["artikler/2026-12-09-norske-kritiske-raavarer-20261209.html","Bilder/Artikler/2026-12-09-norske-kritiske-raavarer-20261209-heroeya.webp","Bilder/Artikler/2026-12-09-norske-kritiske-raavarer-20261209-fensfeltet.webp","artikler/2026-12-08-juleroser-20261203.html","Bilder/Artikler/2026-12-08-juleroser-20261203-juleroser.jpg"]);
 required.push(...["artikler/2026-12-08-statsbudsjettet-2027-20261207.html", "Bilder/Artikler/2026-12-08-statsbudsjettet-2027-20261207-pressekonferanse.webp"]);
 // Obligatorisk bytekontroll av alle offentlige artikkel- og bildefiler i desemberpulje 5 og 6.
-required.push(...["artikler/2026-12-11-prisveksten-november-20261210.html","Bilder/Artikler/2026-12-11-prisveksten-november-20261210.webp","artikler/2026-12-11-eu-produktsikkerhet-netthandel-20261210.html","Bilder/Artikler/2026-12-11-eu-produktsikkerhet-netthandel-20261210.webp","artikler/2026-12-11-europeiske-bildeleprodusenter-20261210.html","Bilder/Artikler/2026-12-11-europeiske-bildeleprodusenter-20261210.webp","bilder/notiser/notis-telia-ice-nettverk-20261210.webp","bilder/notiser/notis-eu-langtidsbudsjett-20261210.webp","bilder/notiser/notis-eu-militaer-mobilitet-20261210.webp","bilder/notiser/notis-pillay-straffedomstolen-20261210.webp","bilder/notiser/notis-kreftceller-sukkerstoffskifte-20261210.webp","bilder/notiser/notis-verdens-tareskoger-20261210.webp","bilder/notiser/notis-nih-forskningsbevilgninger-20261212.webp","artikler/2026-12-12-trondheim-spektrum-brann-20261212.html","Bilder/Artikler/2026-12-12-trondheim-spektrum-brann-20261212.webp","artikler/2026-12-12-tre-uloste-matematiske-problemer-20261212.html","Bilder/Artikler/2026-12-12-tre-uloste-matematiske-problemer-20261212.webp"]);
+const mandatoryEditorial = ["artikler/2026-12-11-prisveksten-november-20261210.html","Bilder/Artikler/2026-12-11-prisveksten-november-20261210.webp","artikler/2026-12-11-eu-produktsikkerhet-netthandel-20261210.html","Bilder/Artikler/2026-12-11-eu-produktsikkerhet-netthandel-20261210.webp","artikler/2026-12-11-europeiske-bildeleprodusenter-20261210.html","Bilder/Artikler/2026-12-11-europeiske-bildeleprodusenter-20261210.webp","bilder/notiser/notis-telia-ice-nettverk-20261210.webp","bilder/notiser/notis-eu-langtidsbudsjett-20261210.webp","bilder/notiser/notis-eu-militaer-mobilitet-20261210.webp","bilder/notiser/notis-pillay-straffedomstolen-20261210.webp","bilder/notiser/notis-kreftceller-sukkerstoffskifte-20261210.webp","bilder/notiser/notis-verdens-tareskoger-20261210.webp","bilder/notiser/notis-nih-forskningsbevilgninger-20261212.webp","artikler/2026-12-12-trondheim-spektrum-brann-20261212.html","Bilder/Artikler/2026-12-12-trondheim-spektrum-brann-20261212.webp","artikler/2026-12-12-tre-uloste-matematiske-problemer-20261212.html","Bilder/Artikler/2026-12-12-tre-uloste-matematiske-problemer-20261212.webp"];
+required.push(...mandatoryEditorial);
 const changed = [];
 
 if (eventPath && fs.existsSync(eventPath)) {
@@ -44,7 +45,14 @@ if (eventPath && fs.existsSync(eventPath)) {
 }
 
 let candidates;
-try { candidates=selectCandidates(required,changed); }
+try {
+  candidates=selectCandidates(required,changed);
+  for (const file of mandatoryEditorial) {
+    if (!fs.existsSync(file) || !fs.statSync(file).isFile() || !candidates.includes(file)) {
+      throw Error("Obligatorisk redaksjonell fil mangler eller er utelatt fra publiseringskontrollen: " + file);
+    }
+  }
+}
 catch(error){console.error(error.message);process.exit(1);}
 
 if (candidates.length === 0) {
