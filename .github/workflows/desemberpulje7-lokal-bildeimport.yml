@@ -1,0 +1,28 @@
+name: Desemberpulje 7 – verifiser opplastede illustrasjoner
+on:
+  push:
+    branches: ["redaksjon/desemberpulje-7-2026-12-12"]
+    paths:
+      - 'utkast/2026-12-12/bilder/desemberpulje-7-02.webp'
+      - 'utkast/2026-12-12/bilder/desemberpulje-7-07.webp'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Kontroller begge filer før import
+        run: python3 scripts/import_desemberpulje7_lokale_bilder.py
+      - name: Oppdater kun utkast
+        run: |
+          git diff --check
+          git add utkast/2026-12-12/ungdomsoppror-dyrtid.html redaksjon/utkast/2026-12-12-desemberpulje-7-bildeplan.json redaksjon/utkast/2026-12-12-desemberpulje-7-valgte-notiser.json redaksjon/utkast/2026-12-12-desemberpulje-7-bildeimport.json
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Verifiser to byteidentiske illustrasjoner i desemberpulje 7"
+            git push origin HEAD:refs/heads/redaksjon/desemberpulje-7-2026-12-12
+          fi

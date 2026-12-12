@@ -1,0 +1,30 @@
+name: Desemberpulje 7 – importer lisensavklarte reservebilder
+on:
+  push:
+    branches: ["redaksjon/desemberpulje-7-2026-12-12"]
+    paths: ["scripts/import_desemberpulje7_reservebilder.py"]
+permissions:
+  contents: read
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0
+      - run: python scripts/import_desemberpulje7_reservebilder.py
+      - name: Lagre verifiserte utkast
+        run: |
+          git diff --check
+          git add utkast/2026-12-12/bilder/desemberpulje-7-02-arkiv.webp utkast/2026-12-12/bilder/desemberpulje-7-07-arkiv.webp utkast/2026-12-12/ungdomsoppror-dyrtid.html redaksjon/utkast/2026-12-12-desemberpulje-7-reservebilder.json redaksjon/utkast/2026-12-12-desemberpulje-7-reserveimport.json redaksjon/utkast/2026-12-12-desemberpulje-7-valgte-notiser.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --cached --quiet; then
+            git commit -m "Importer to lisensavklarte arkivbilder som reserve"
+            git push origin HEAD:refs/heads/redaksjon/desemberpulje-7-2026-12-12
+          fi

@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-12",
+  "scope": "Isolert lokal test av importlogikken med faktiske WebP-filer og syntetiske tekst- og metadata-fixtures, ikke full GitHub CI",
+  "checks": [
+    {
+      "name": "Korrekte bildefiler, kobling til riktig sak og bevarte tekst-fixtures",
+      "pass": true
+    },
+    {
+      "name": "Gjentatt import gir byteidentiske metadata",
+      "pass": true
+    },
+    {
+      "name": "Endret byte avvises uten endring i utkast",
+      "pass": true
+    },
+    {
+      "name": "Manglende fil avvises uten endring i utkast",
+      "pass": true
+    }
+  ],
+  "webpDecodeVerified": [
+    2,
+    7
+  ],
+  "repositoryImagesImported": false,
+  "sourceLimitations": [
+    "Ipsos' aldersfordelte originaltabell ikke tilgjengelig",
+    "Astronomistudiens DOI/arXiv-fulltekst ikke tilgjengelig; institusjonsmelding og bibliografisk sammendrag kontrollert"
+  ]
+}
