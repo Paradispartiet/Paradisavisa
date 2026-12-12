@@ -15,3 +15,7 @@ To separate KI-genererte bildekandidater er visuelt inspisert og konvertert til 
 ## Kontrollert import
 
 WebP-filene ble gjenskapt 12. desember og begge kontrollsummer samsvarer med bildeplanen. Legg begge filer i `utkast/2026-12-12/bilder/` på denne arbeidsgrenen i samme commit. Importjobben validerer eksakte bytes før den oppdaterer artikkelbildet og notisens bildeobjekt. Utkast forblir upublisert. Direkte binær overføring er fortsatt utestående.
+
+## Etterkontroll
+
+Reuters' originaladresse er identifisert og lagt til. SHAO-meldingen og SciXplorer-oppføringen bekrefter artikkelens DOI og forskningsspørsmål. Begge WebP-filer dekodet lokalt og kontrollert mot de registrerte SHA-256-verdiene. Fire isolerte scenarier for importlogikken bestått med faktiske bilder og syntetiske tekst-fixtures. Dette erstatter ikke GitHub CI. Binæroverføring er fortsatt utestående.
