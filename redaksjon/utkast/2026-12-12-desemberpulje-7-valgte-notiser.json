@@ -28,8 +28,8 @@
       }
     ],
     "geografi": "utenriks",
-    "status": "utkast",
-    "approved": false,
+    "status": "godkjent",
+    "approved": true,
     "publisert": false,
     "imageCandidate": {
       "id": 7,
@@ -44,14 +44,17 @@
       "sourceVisualChecked": true,
       "licenseCheckedDate": "2026-12-12",
       "repositoryFileVerified": true,
-      "imageReady": false,
-      "approved": false,
-      "status": "importert-avventer-lokal-visuell-kontroll",
+      "imageReady": true,
+      "approved": true,
+      "status": "valgt-arkivfoto-til-publiseringskandidat",
       "localPath": "utkast/2026-12-12/bilder/desemberpulje-7-07-arkiv.webp",
       "width": 988,
       "height": 700,
       "bytes": 160866,
-      "sha256": "dffe5ee8e7b72a01a0c89306bd4a5dae7f16cb6e88061f83dfedaee21d0e492b"
+      "sha256": "dffe5ee8e7b72a01a0c89306bd4a5dae7f16cb6e88061f83dfedaee21d0e492b",
+      "gitBlobSha": "9be8d8f3881cdcb3b72c5fb7b8f804d0b706ea53",
+      "localVisualChecked": true,
+      "localVisualCheckDate": "2026-12-12"
     },
     "originalGeneratedImageCandidate": {
       "id": 7,
@@ -72,6 +75,7 @@
       "approved": false,
       "plannedPath": "utkast/2026-12-12/bilder/desemberpulje-7-07.webp",
       "status": "generert-lokalt-avventer-overforing"
-    }
+    },
+    "editorApprovalDate": "2026-12-12"
   }
 ]

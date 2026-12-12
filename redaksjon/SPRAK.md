@@ -2,6 +2,10 @@
 
 Språk er en fast underseksjon av Kultur. Den har fem stoffområder: språkartikler, språkkommentarer, klisjébiblioteket, Klisjémeteret og språklige avdekkinger.
 
+## Arbeidsruting under overgangen
+
+Nye generelle tidslinjekorreksjoner og endringer i felles språkregistre forberedes i `EchoNetAHA/AHA-EchoNet`. Ikke opprett en ny parallell tidslinjeversjon her. Gjeldende publiserte kopi, kildehistorikk, artikler, målinger og redaksjonelle vurderinger forblir uendret; ingen automatisk synkronisering. Se [overleveringsreglene](AHA_FAGKILDE_OVERGANG.md). Endelig kildeeierskap aktiveres først etter dokumentert AHA-godkjenning og produksjonskontroll.
+
 ## Forbindelse til AHA
 
 Kanonisk register: EchoNet, `knowledge/klisjebibliotek/nb.json`. Ved kontroll 4. desember 2026 lå registeret på utviklingsgrenen `feat/klisjebibliotek`, ikke på main. [Kontrollert revisjon](https://github.com/Paradispartiet/EchoNet/blob/89059781a420b92065f5153276e2d73640f2fcce/knowledge/klisjebibliotek/nb.json) inneholder 100 oppføringer; samtlige har status utkast, fem har registrerte kilder. Dette er en intern kilde til artikkelideer, ikke en autoritativ språkhistorisk kilde.
@@ -203,6 +207,14 @@ Syv eksisterende punkter etterkontrollert i digitale originalspråklige tekster 
 ## Klisjétidslinjen – V42: eldre kildehull og utgavepresisjon
 
 Ni nye originalspråklige digitale tekststeder (Pseudo-Sallust, Avianus, Langland, Chaucer, Goethe, Bacon og tre Ibsen-steder) samt Newtons brev gjengitt i en sekundærkilde. Seks vandringer presisert. 131 originalspråklige og 134 totale tekstetterkontroller. Appius er indirekte overlevert; Langland er en undervisningstranskripsjon; Bacon er kontrollert i tekstuttrekk fra senere samleutgave uten tilgang til sidebildet. Newtons direkte arkivside kunne ikke åpnes, derfor ikke oppgradert til originaltekst. Alle 1000 punkter, 187 vandringer, 20 familier, opprinnelige kilder, dateringer og måleregister bevart. Ingen egen fysisk kollasjon. Bygger på V41; CI gjenstår.
+
+## Klisjétidslinjen – V43: faksimilekontroll og antikke tekststeder
+
+Ti originalspråklige etterkontroller, fem Aasen-steder visuelt kontrollert mot skannede boksider 40 og 56 (trykt s. 24 og 40). OCR-feil dokumentert. Grundtvig nr. 1064 kontrollert i tekstutgave og PDF-side; Moth i DSLs digitale ordbok. Plutarks karbilde lokalisert i Regum et imperatorum apophthegmata, tidligere verksangivelse presisert; Plutarks eggspørsmål og Babrius 47 kontrollert i greske digitale tekster. Nyere alternativ datering for Babrius er dokumentert uten å endre sorteringsåret. Syv vandringer presisert. 141 originalspråklige, 144 totale tekstetterkontroller. Alle 1000 punkter, 187 vandringer, 20 familier, tidligere kilder, sorteringsår og måleregister bevart. CI gjenstår.
+
+## Klisjétidslinjen – V44: 150-milepælen passert
+
+Elleve tekstetterkontroller: Udalls engelske oversettelsesordlyd, fire Ibsen-steder, Garborgs Trætte Mænd, Santayana, Sivle og tre talepunkter i to taler fra 1992/1994. To vandringer presisert. 152 originalspråklige og 155 totale tekstetterkontroller. PDF-sidebilder utilgjengelige for Udall og Garborg; Garborgs ordlyd krysskontrollert mot NAOB. Taletekster ikke kontrollert mot opptak. Alle 1000 punkter, 187 vandringer, 20 familier, tidligere kilder, dateringer og måleregister bevart. Bygger på V43; CI gjenstår.
 
 ## Produksjonsrekkefølge
 
