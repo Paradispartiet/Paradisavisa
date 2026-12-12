@@ -200,6 +200,14 @@ Fire antikke greske tekststeder (Hesiod, Homer, Evripides, Aristoteles) og trett
 
 15 eksisterende punkter med direkte digital tekstkontroll: 12 Ibsen-punkter i Henrik Ibsens skrifter og tre Kielland-punkter i Bokselskaps Fortuna (førsteutgaven 1884). For sistnevnte oppgis OCR-grunnlaget. 2 vandringsbeskrivelser presisert. 115 originalspråklige og 117 totale tekstetterkontroller. Ingen egen fysisk kollasjon; alle 1000 punkter, 187 vandringer, 20 familier, dateringer, tidligere kilder og måleregister bevart. Bygger på V39; CI gjenstår.
 
+## Klisjétidslinjen – V41: ordtak som argumenter
+
+Syv eksisterende punkter etterkontrollert i digitale originalspråklige tekster hos Wessel, Bjørnson, Kielland, Ibsen og Moltke Moe. Fire vandringsbeskrivelser presisert. 122 originalspråklige og 124 totale tekstetterkontroller. Wessels grunnutgave er ikke oppgitt; Bjørnsons digitale tekst følger 1919–20-utgaven, ikke 1883-trykket. Kiellands Sne s. 19 er ukorrekturlest OCR, aktuell ordsekvens krysskontrollert mot NAOB; s. 120 krysskontrollert med korrekturlest senere utgave. Newtons brevlenke lot seg ikke åpne, Garborgs og de usikre Aasen-tekstene oppgraderes ikke. Alle 1000 punkter, 187 vandringer, 20 familier, opprinnelige kilder og måleregister bevart. Ingen egen fysisk kollasjon; CI gjenstår.
+
+## Klisjétidslinjen – V42: eldre kildehull og utgavepresisjon
+
+Ni nye originalspråklige digitale tekststeder (Pseudo-Sallust, Avianus, Langland, Chaucer, Goethe, Bacon og tre Ibsen-steder) samt Newtons brev gjengitt i en sekundærkilde. Seks vandringer presisert. 131 originalspråklige og 134 totale tekstetterkontroller. Appius er indirekte overlevert; Langland er en undervisningstranskripsjon; Bacon er kontrollert i tekstuttrekk fra senere samleutgave uten tilgang til sidebildet. Newtons direkte arkivside kunne ikke åpnes, derfor ikke oppgradert til originaltekst. Alle 1000 punkter, 187 vandringer, 20 familier, opprinnelige kilder, dateringer og måleregister bevart. Ingen egen fysisk kollasjon. Bygger på V41; CI gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.

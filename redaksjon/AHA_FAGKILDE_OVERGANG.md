@@ -20,3 +20,5 @@ V35 er på main; V36 #347, head 2c273d7eb3ce024d96ca8c195fc475917b2226ec, er und
 ## Skille mellom arbeidsruting og endelig overføring
 
 Når denne dokumentasjons-PR-en er integrert, gjelder arbeidsrutingen for nye generelle fagoppgaver. Aktiveringsporten gjelder fortsatt endelig kildeeierskap, distribusjon og eventuell utfasing. AHA #1362 samler godkjente V38–V40-snapshots; V40 har 117 tekstetterkontroller, 115 originalspråklige, og 7 datokontroller. AHA-testgodkjenning for siste head gjenstår. Ikke stopp prosjektspesifikt arbeid eller endre eksisterende publiserte kopier.
+
+V41 #353 er merget; siste godkjente tidslinjekorreksjoner må bevares i AHA før endelig kildeeierskap aktiveres.
