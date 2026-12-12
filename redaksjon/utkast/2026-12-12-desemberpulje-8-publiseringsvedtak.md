@@ -1,0 +1,3 @@
+# Publiseringsvedtak
+
+Redaktøren ba «Fullfør og publiser» for sak 1, 4, 5 og 7. Alle fire godkjent for ferdigstilling. Original bildeplan bevart. Kildekontroll av Helse Sør-Øst, LongeviQuest, Guggenheims åpningskunngjøring og Johns Hopkins bekreftet. PNAS-fulltekst og full åpningsmelding fortsatt ikke lest. Fødestedsfoto erstatter Caterham-portrett fordi gjenbruksrett ikke kunne dokumenteres. Gehry-portrett er arkivfoto, ikke foto av det nye museet. T-cellefoto illustrerer ikke studiens MAIT-celler. Fire originalbilder åpnet visuelt og lisens kontrollert på Wikimedia Commons. Importerte WebP-filer må sluttkontrolleres før offentlig aktivering. Ingen publisering påstått.
