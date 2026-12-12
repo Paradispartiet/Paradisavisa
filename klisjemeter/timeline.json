@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "revision": "a7028ea78508f0caaa159592fc01ab90c65ded91",
-  "method": "Kuraterte historiske bruksbelegg og tradisjoner fra AHA. Dateringen gjelder kilden eller den omtalte tradisjonen, ikke nødvendigvis opphav, første norske bruk eller tidspunktet da uttrykket ble en klisjé. Utvalget er ikke et frekvensmål. Moderne visningsformer er ikke alltid ordrette historiske sitater; beleggets type og kilde vises for hvert punkt. Temafamiliene er redaksjonelle forbindelser mellom billedområder og bruk, ikke påstander om sikkert felles opphav. Ett uttrykk kan høre til flere familier. Betydningsvandring viser daterte eksempler på beslektet og overført bruk, ikke bevis på lineær språkutvikling. Nye historiske kilder kontrollert direkte i tidslinjearbeidet er merket med kildeproveniens timeline_research; AHA-registerets revisjon er uendret. Utenlandske originaler og historiske paralleller belegger ikke første norske bruk. Norrøne tematiske paralleller sammenstiller en eldre tanke med et moderne uttrykk, uten å påstå språklig avstamning. Håndskriftets datering er ikke strofens tilblivelsesår. Nye norske bruksbelegg med tidslinjens egen kildeproveniens kan være ordbokens daterte sitat; kildemerknaden skiller dette fra selvstendig kontroll av originalutgaven. Bibelske tradisjonspunkter kan ha sorteringsår 1 uten at dette daterer tekstens opphav. Daterte norske bibeloversettelser og dokumenterte diskusjoner om betydningsendring registreres separat. Kilder fra nyere AHA-register er merket aha_verified, med kontrolltidspunkt fra AHA og egen kilderevisjon; de er ikke tidslinjens nye originalkontroller. Klisjemeterets måleregister og tidligere målinger beholdes på sin egen revisjon. V28 omfatter 192 tidligere AHA-verifiserte daterte belegg og åtte nye kontroller av daterte NAOB-sitater. Intervall og sorteringsår er skilt fra eksakte år. Ordbokssitater er ikke kollasjonert med originalutgavene. V30: Særskilt dokumentdatoetterkontroll er synlig på de aktuelle punktene; tidligere AHA-kildeproveniens beholdes. Dokumentdato er ikke uttrykkets opprinnelsesdato. V31: tekstetterkontroll oppgis separat med tekststed, kildetype og begrensning; moderniserte gjengivelser, oversettelser og originalspråklige utgaver behandles forskjellig.",
+  "method": "Kuraterte historiske bruksbelegg og tradisjoner fra AHA. Dateringen gjelder kilden eller den omtalte tradisjonen, ikke nødvendigvis opphav, første norske bruk eller tidspunktet da uttrykket ble en klisjé. Utvalget er ikke et frekvensmål. Moderne visningsformer er ikke alltid ordrette historiske sitater; beleggets type og kilde vises for hvert punkt. Temafamiliene er redaksjonelle forbindelser mellom billedområder og bruk, ikke påstander om sikkert felles opphav. Ett uttrykk kan høre til flere familier. Betydningsvandring viser daterte eksempler på beslektet og overført bruk, ikke bevis på lineær språkutvikling. Nye historiske kilder kontrollert direkte i tidslinjearbeidet er merket med kildeproveniens timeline_research; AHA-registerets revisjon er uendret. Utenlandske originaler og historiske paralleller belegger ikke første norske bruk. Norrøne tematiske paralleller sammenstiller en eldre tanke med et moderne uttrykk, uten å påstå språklig avstamning. Håndskriftets datering er ikke strofens tilblivelsesår. Nye norske bruksbelegg med tidslinjens egen kildeproveniens kan være ordbokens daterte sitat; kildemerknaden skiller dette fra selvstendig kontroll av originalutgaven. Bibelske tradisjonspunkter kan ha sorteringsår 1 uten at dette daterer tekstens opphav. Daterte norske bibeloversettelser og dokumenterte diskusjoner om betydningsendring registreres separat. Kilder fra nyere AHA-register er merket aha_verified, med kontrolltidspunkt fra AHA og egen kilderevisjon; de er ikke tidslinjens nye originalkontroller. Klisjemeterets måleregister og tidligere målinger beholdes på sin egen revisjon. V28 omfatter 192 tidligere AHA-verifiserte daterte belegg og åtte nye kontroller av daterte NAOB-sitater. Intervall og sorteringsår er skilt fra eksakte år. Ordbokssitater er ikke kollasjonert med originalutgavene. V30: Særskilt dokumentdatoetterkontroll er synlig på de aktuelle punktene; tidligere AHA-kildeproveniens beholdes. Dokumentdato er ikke uttrykkets opprinnelsesdato. V31: tekstetterkontroll oppgis separat med tekststed, kildetype og begrensning; moderniserte gjengivelser, oversettelser og originalspråklige utgaver behandles forskjellig. V32: to danske tekststeder er oppgradert fra modernisert gjengivelse til originalspråklig digital utgave; tidligere etterkontroll er bevart.",
   "periods": [
     {
       "id": "ancient",
@@ -1213,12 +1213,20 @@
         }
       ],
       "text_review": {
-        "type": "modernisert gjengivelse",
-        "location": "Peder Låle, Ordsprog, trykk 1506",
-        "url": "https://sproget.dk/sprogviden/sprogtemaer/ordsprog/historien-bag-ordsprogene/ordsprogssamlinger-i-danmark/",
+        "type": "originalspråk i digital utgave",
+        "location": "Peder Låle, Ordsprog (Ghemen 1506), avsnitt D",
+        "url": "https://tekstnet.dk/books/laale-p_ordsprog-1506/006/",
         "checked_at": "2026-12-12",
-        "evidence": "Dansk Sprognævns formidling oppgir en eldre slå-form med hett jern og en nyere smede-form. Skillet mellom verbene viser hvordan det samme håndverksbildet kan bestå gjennom språklig modernisering. Originalstedet i 1506-utgaven er ikke lokalisert i denne kontrollen.",
-        "edition_url": "https://tekstnet.dk/books/laale-p_ordsprog-1506/"
+        "evidence": "Gammeldansk: «Man scal slaa iærneth naar thet ær heedh». Latinsk parallell: «Dum candet ferrum velocius est feriendum». Den gammeldanske linjen har slå-verbet og beskriver jernet som hett. Den latinske parallellen framhever å slå mens jernet gløder. Den moderne norske smi-formen bevarer håndverksbildet, men er ikke samme ordlyd. Tekstnet, redaksjon Marita Akhøj Nielsen (2015). Fysisk originaltrykk ikke kontrollert; 1506 er utgaveåret, ikke første norske forekomst.",
+        "edition_url": "https://tekstnet.dk/books/laale-p_ordsprog-1506/",
+        "previous_review": {
+          "type": "modernisert gjengivelse",
+          "location": "Peder Låle, Ordsprog, trykk 1506",
+          "url": "https://sproget.dk/sprogviden/sprogtemaer/ordsprog/historien-bag-ordsprogene/ordsprogssamlinger-i-danmark/",
+          "checked_at": "2026-12-12",
+          "evidence": "Dansk Sprognævns formidling oppgir en eldre slå-form med hett jern og en nyere smede-form. Skillet mellom verbene viser hvordan det samme håndverksbildet kan bestå gjennom språklig modernisering. Originalstedet i 1506-utgaven er ikke lokalisert i denne kontrollen.",
+          "edition_url": "https://tekstnet.dk/books/laale-p_ordsprog-1506/"
+        }
       }
     },
     {
@@ -1294,12 +1302,20 @@
         }
       ],
       "text_review": {
-        "type": "modernisert gjengivelse",
-        "location": "Peder Låle, Ordsprog, trykk 1506",
-        "url": "https://sproget.dk/sprogviden/sprogtemaer/ordsprog/historien-bag-ordsprogene/ordsprogssamlinger-i-danmark/",
+        "type": "originalspråk i digital utgave",
+        "location": "Peder Låle, Ordsprog (Ghemen 1506), avsnitt A",
+        "url": "https://tekstnet.dk/books/laale-p_ordsprog-1506/003/",
         "checked_at": "2026-12-12",
-        "evidence": "Den danske formidlingen gjengir bildet av små bekker som sammen danner en stor å. Moderne norsk har et tilsvarende bilde av oppsamling og samlet virkning. Originalstedet i 1506-utgaven er ikke lokalisert i denne kontrollen.",
-        "edition_url": "https://tekstnet.dk/books/laale-p_ordsprog-1506/"
+        "evidence": "Gammeldansk: «Monghe becke oc smaa gøre een stoor aa». Latinsk parallell: «Ampnem paruorum facit vnda frequens fluuiorum». Den gammeldanske linjen har en eldre ordstilling, mange bekker og små. Den latinske parallellen uttrykker det samme oppsamlingsbildet. Den moderne norske formen viser motivets kontinuitet, ikke en dokumentert lånevei. Tekstnet, redaksjon Marita Akhøj Nielsen (2015). Fysisk originaltrykk ikke kontrollert; 1506 er utgaveåret, ikke første norske forekomst.",
+        "edition_url": "https://tekstnet.dk/books/laale-p_ordsprog-1506/",
+        "previous_review": {
+          "type": "modernisert gjengivelse",
+          "location": "Peder Låle, Ordsprog, trykk 1506",
+          "url": "https://sproget.dk/sprogviden/sprogtemaer/ordsprog/historien-bag-ordsprogene/ordsprogssamlinger-i-danmark/",
+          "checked_at": "2026-12-12",
+          "evidence": "Den danske formidlingen gjengir bildet av små bekker som sammen danner en stor å. Moderne norsk har et tilsvarende bilde av oppsamling og samlet virkning. Originalstedet i 1506-utgaven er ikke lokalisert i denne kontrollen.",
+          "edition_url": "https://tekstnet.dk/books/laale-p_ordsprog-1506/"
+        }
       }
     },
     {
@@ -18576,7 +18592,7 @@
     {
       "id": "iron",
       "title": "Fra middelengelsk til norsk håndverksmetafor",
-      "description": "Chaucers middelengelske bruk gjelder rask gjengjeldelse. Den danske 1506-tradisjonen oppgis med slå-verbet, mens nyere varianter bruker smi. Senere norske belegg viser videre bruk av håndverksbildet. Det er ikke dokumentert at norsk har lånt formuleringen direkte fra én av disse kildene.",
+      "description": "Chaucers middelengelske bruk gjelder rask gjengjeldelse. I den digitale gammeldanske 1506-utgaven står slå-verbet og hett jern, mens nyere varianter bruker smi og varmt jern. Senere norske belegg viser videre bruk av håndverksbildet. Ingen direkte lånevei er dokumentert.",
       "steps": [
         {
           "point_id": "time-228",
@@ -18980,7 +18996,7 @@
     {
       "id": "streams-aasen",
       "title": "Mange bekker små – nordisk ordtak",
-      "description": "En modernisert gjengivelse av den danske 1506-samlingen og Aasens norske ordtakssamling fra 1881 viser det samme oppsamlingsbildet. Dateringen gjelder utgavene; den dokumenterer ikke når ordtaket ble muntlig etablert eller hvilken vei det vandret.",
+      "description": "Den digitaliserte danske 1506-utgaven og Aasens norske ordtakssamling fra 1881 viser samme oppsamlingsbilde. Den eldre danske formuleringen har en annen ordstilling enn dagens norske ordtak. Dateringen gjelder utgavene; den dokumenterer ikke når ordtaket ble muntlig etablert eller hvilken vei det vandret.",
       "steps": [
         {
           "point_id": "time-254",

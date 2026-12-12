@@ -160,6 +160,10 @@ Syv eksisterende punkter etterkontrollert mot offisielle HTML-dokumenter og saks
 
 Elleve eksisterende punkter (fem antikke, seks danske fra 1506) har separat tekstetterkontroll: fire originalspråklige digitale tekststeder, én oversettelse, ett sitat i sekundærkilde og fem moderniserte danske gjengivelser. Peder Låles risikouttrykk er lokalisert i DSLs digitale N-avsnitt; de øvrige fem danske originalstedene er ikke lokalisert. Vergils latinske tekst ble ikke åpnet separat. Syv vandringsbeskrivelser er fordypet uten endring i punkter, sorteringsår, opprinnelige kilder, måleregister, familier eller vandringssteg. Originalmanuskripter og fysisk trykk er ikke kollasjonert. Kontrolltidspunkt 12. desember 2026. CI og produksjonskontroll gjenstår.
 
+## Klisjétidslinjen – V32: to originale danske tekststeder
+
+Etterkontroll i Tekstnet, Peder Låle: Ordsprog (Ghemen 1506), redaksjon Marita Akhøj Nielsen 2015. Jernordtaket lokalisert i avsnitt D, bekkeordtaket i avsnitt A. Gammeldansk og latinsk tekstpar, direkte lenke og kontekst registrert; den tidligere moderniserte gjennomgangen bevart under previous_review. Tre av de seks danske punktene har nå lokalisert originalspråklig tekst; dør-, fugle- og krypeordtaket har fortsatt bare modernisert gjengivelse. To vandringsbeskrivelser presisert. Alle 1000 punkter, kilder, dateringer, 187 vandringsstegsamlinger og 20 temafamilier bevart; fysisk trykk ikke kontrollert. CI gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
