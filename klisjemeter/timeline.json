@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "revision": "a7028ea78508f0caaa159592fc01ab90c65ded91",
-  "method": "Kuraterte historiske bruksbelegg og tradisjoner fra AHA. Dateringen gjelder kilden eller den omtalte tradisjonen, ikke nødvendigvis opphav, første norske bruk eller tidspunktet da uttrykket ble en klisjé. Utvalget er ikke et frekvensmål. Moderne visningsformer er ikke alltid ordrette historiske sitater; beleggets type og kilde vises for hvert punkt. Temafamiliene er redaksjonelle forbindelser mellom billedområder og bruk, ikke påstander om sikkert felles opphav. Ett uttrykk kan høre til flere familier. Betydningsvandring viser daterte eksempler på beslektet og overført bruk, ikke bevis på lineær språkutvikling. Nye historiske kilder kontrollert direkte i tidslinjearbeidet er merket med kildeproveniens timeline_research; AHA-registerets revisjon er uendret. Utenlandske originaler og historiske paralleller belegger ikke første norske bruk. Norrøne tematiske paralleller sammenstiller en eldre tanke med et moderne uttrykk, uten å påstå språklig avstamning. Håndskriftets datering er ikke strofens tilblivelsesår. Nye norske bruksbelegg med tidslinjens egen kildeproveniens kan være ordbokens daterte sitat; kildemerknaden skiller dette fra selvstendig kontroll av originalutgaven. Bibelske tradisjonspunkter kan ha sorteringsår 1 uten at dette daterer tekstens opphav. Daterte norske bibeloversettelser og dokumenterte diskusjoner om betydningsendring registreres separat. Kilder fra nyere AHA-register er merket aha_verified, med kontrolltidspunkt fra AHA og egen kilderevisjon; de er ikke tidslinjens nye originalkontroller. Klisjemeterets måleregister og tidligere målinger beholdes på sin egen revisjon. V28 omfatter 192 tidligere AHA-verifiserte daterte belegg og åtte nye kontroller av daterte NAOB-sitater. Intervall og sorteringsår er skilt fra eksakte år. Ordbokssitater er ikke kollasjonert med originalutgavene. V30: Særskilt dokumentdatoetterkontroll er synlig på de aktuelle punktene; tidligere AHA-kildeproveniens beholdes. Dokumentdato er ikke uttrykkets opprinnelsesdato. V31: tekstetterkontroll oppgis separat med tekststed, kildetype og begrensning; moderniserte gjengivelser, oversettelser og originalspråklige utgaver behandles forskjellig. V32: to danske tekststeder er oppgradert fra modernisert gjengivelse til originalspråklig digital utgave; tidligere etterkontroll er bevart.",
+  "method": "Kuraterte historiske bruksbelegg og tradisjoner fra AHA. Dateringen gjelder kilden eller den omtalte tradisjonen, ikke nødvendigvis opphav, første norske bruk eller tidspunktet da uttrykket ble en klisjé. Utvalget er ikke et frekvensmål. Moderne visningsformer er ikke alltid ordrette historiske sitater; beleggets type og kilde vises for hvert punkt. Temafamiliene er redaksjonelle forbindelser mellom billedområder og bruk, ikke påstander om sikkert felles opphav. Ett uttrykk kan høre til flere familier. Betydningsvandring viser daterte eksempler på beslektet og overført bruk, ikke bevis på lineær språkutvikling. Nye historiske kilder kontrollert direkte i tidslinjearbeidet er merket med kildeproveniens timeline_research; AHA-registerets revisjon er uendret. Utenlandske originaler og historiske paralleller belegger ikke første norske bruk. Norrøne tematiske paralleller sammenstiller en eldre tanke med et moderne uttrykk, uten å påstå språklig avstamning. Håndskriftets datering er ikke strofens tilblivelsesår. Nye norske bruksbelegg med tidslinjens egen kildeproveniens kan være ordbokens daterte sitat; kildemerknaden skiller dette fra selvstendig kontroll av originalutgaven. Bibelske tradisjonspunkter kan ha sorteringsår 1 uten at dette daterer tekstens opphav. Daterte norske bibeloversettelser og dokumenterte diskusjoner om betydningsendring registreres separat. Kilder fra nyere AHA-register er merket aha_verified, med kontrolltidspunkt fra AHA og egen kilderevisjon; de er ikke tidslinjens nye originalkontroller. Klisjemeterets måleregister og tidligere målinger beholdes på sin egen revisjon. V28 omfatter 192 tidligere AHA-verifiserte daterte belegg og åtte nye kontroller av daterte NAOB-sitater. Intervall og sorteringsår er skilt fra eksakte år. Ordbokssitater er ikke kollasjonert med originalutgavene. V30: Særskilt dokumentdatoetterkontroll er synlig på de aktuelle punktene; tidligere AHA-kildeproveniens beholdes. Dokumentdato er ikke uttrykkets opprinnelsesdato. V31: tekstetterkontroll oppgis separat med tekststed, kildetype og begrensning; moderniserte gjengivelser, oversettelser og originalspråklige utgaver behandles forskjellig. V32: to danske tekststeder er oppgradert fra modernisert gjengivelse til originalspråklig digital utgave; tidligere etterkontroll er bevart. V33: dørordtaket er lokalisert i originalspråklig digital utgave; risikouttrykket har to tekststeder i samme utgave, ikke to dateringer.",
   "periods": [
     {
       "id": "ancient",
@@ -1248,12 +1248,20 @@
         }
       ],
       "text_review": {
-        "type": "modernisert gjengivelse",
-        "location": "Peder Låle, Ordsprog, trykk 1506",
-        "url": "https://sproget.dk/sprogviden/sprogtemaer/ordsprog/historien-bag-ordsprogene/ordsprogssamlinger-i-danmark/",
+        "type": "originalspråk i digital utgave",
+        "location": "Peder Låle, Ordsprog (Ghemen 1506), avsnitt E",
+        "url": "https://tekstnet.dk/books/laale-p_ordsprog-1506/007/",
         "checked_at": "2026-12-12",
-        "evidence": "Samlingen oppgis å inneholde dørbildet med en ny åpning etter en lukking. Moderne norsk uttrykker samme kontrast; dette etablerer ikke direkte dansk-norsk lånevei. Originalstedet i 1506-utgaven er ikke lokalisert i denne kontrollen.",
-        "edition_url": "https://tekstnet.dk/books/laale-p_ordsprog-1506/"
+        "evidence": "Gammeldansk: «Naar een dør lyckes thaa øpnæss een andhen». Latinsk parallell: «exsiliet reliqua fore clausa questibus vna». Dørbildet og kontrasten mellom lukking og åpning finnes i den digitale utgaven. Tekstnet, redaksjon Marita Akhøj Nielsen (2015), avsnitt E. Fysisk originaltrykk ikke kontrollert; 1506 er utgaveåret, ikke første norske forekomst eller dokumentasjon av direkte lånevei.",
+        "edition_url": "https://tekstnet.dk/books/laale-p_ordsprog-1506/",
+        "previous_review": {
+          "type": "modernisert gjengivelse",
+          "location": "Peder Låle, Ordsprog, trykk 1506",
+          "url": "https://sproget.dk/sprogviden/sprogtemaer/ordsprog/historien-bag-ordsprogene/ordsprogssamlinger-i-danmark/",
+          "checked_at": "2026-12-12",
+          "evidence": "Samlingen oppgis å inneholde dørbildet med en ny åpning etter en lukking. Moderne norsk uttrykker samme kontrast; dette etablerer ikke direkte dansk-norsk lånevei. Originalstedet i 1506-utgaven er ikke lokalisert i denne kontrollen.",
+          "edition_url": "https://tekstnet.dk/books/laale-p_ordsprog-1506/"
+        }
       }
     },
     {
@@ -1279,7 +1287,7 @@
         "location": "Peder Låle, Ordsprog, avsnitt N",
         "url": "https://tekstnet.dk/books/laale-p_ordsprog-1506/015/",
         "checked_at": "2026-12-12",
-        "evidence": "Den digitale utgaven ved Det Danske Sprog- og Litteraturselskab har den gammeldanske formuleringen «Jnghen winner vdhen han wowær» under den latinske teksten i N-avsnittet. Den negative ordstillingen uttrykker samme vilkår mellom risiko og gevinst. Dette er tekstkontroll av utgaven, ikke en undersøkelse av det fysiske trykket eller norsk førstebruk.",
+        "evidence": "Den digitale utgaven ved Det Danske Sprog- og Litteraturselskab har den gammeldanske formuleringen «Jnghen winner vdhen han wowær» under den latinske teksten i N-avsnittet. Den negative ordstillingen uttrykker samme vilkår mellom risiko og gevinst. Dette er tekstkontroll av utgaven, ikke en undersøkelse av det fysiske trykket eller norsk førstebruk. Et ytterligere tekststed i samme utgave, avsnitt I-J (https://tekstnet.dk/books/laale-p_ordsprog-1506/011/), har «Hoo inthet wawær han inthet windher» med den latinske parallellen «Jn vim prorumpat nisi nisu nemo triumphat». Dette viser to formuleringer i samme utgave, ikke to uavhengige dateringer.",
         "edition_url": "https://tekstnet.dk/books/laale-p_ordsprog-1506/"
       }
     },
@@ -19790,7 +19798,7 @@
     {
       "id": "risk-and-reward",
       "title": "Våge og vinne",
-      "description": "Den gammeldanske teksten i 1506-utgaven uttrykker at ingen vinner uten å våge. Det norske litterære belegget fra 2002 illustrerer fortsatt bruk av sammenhengen mellom risiko og gevinst. Det er ikke dokumentert direkte lån fra akkurat denne utgaven.",
+      "description": "Den digitale 1506-utgaven har både en negativ formulering om at ingen vinner uten å våge (N) og en betinget formulering om den som intet våger, intet vinner (I-J). Det norske litterære belegget fra 2002 illustrerer fortsatt bruk av sammenhengen mellom risiko og gevinst. De to danske formuleringene er fra samme utgave og dokumenterer ikke en direkte lånevei.",
       "steps": [
         {
           "point_id": "time-253",

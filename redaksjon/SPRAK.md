@@ -164,6 +164,10 @@ Elleve eksisterende punkter (fem antikke, seks danske fra 1506) har separat teks
 
 Etterkontroll i Tekstnet, Peder Låle: Ordsprog (Ghemen 1506), redaksjon Marita Akhøj Nielsen 2015. Jernordtaket lokalisert i avsnitt D, bekkeordtaket i avsnitt A. Gammeldansk og latinsk tekstpar, direkte lenke og kontekst registrert; den tidligere moderniserte gjennomgangen bevart under previous_review. Tre av de seks danske punktene har nå lokalisert originalspråklig tekst; dør-, fugle- og krypeordtaket har fortsatt bare modernisert gjengivelse. To vandringsbeskrivelser presisert. Alle 1000 punkter, kilder, dateringer, 187 vandringsstegsamlinger og 20 temafamilier bevart; fysisk trykk ikke kontrollert. CI gjenstår.
 
+## Klisjétidslinjen – V33: dørordtaket og to risikovarianter
+
+Dørordtaket lokalisert i Tekstnet, Ghemen 1506, avsnitt E. Gammeldansk og latinsk tekstpar, direkte lenke og tidligere etterkontroll registrert. Risikouttrykket har dessuten en annen formulering i I-J, i samme utgave; ikke en ny datering. Fire av seks danske punkter har nå originalspråklig digital tekstkontroll. Fugle- og krypeordtaket har fortsatt bare modernisert gjengivelse. Det Kongelige Bibliotek har en digitalisert utgave (https://permalink.kb.dk/permalink/2006/manus/268/dan/); denne er ikke kollasjonert mot transkripsjonen. Alle 1000 punkter, 187 vandringer, 20 familier, måleregister, dateringer og opprinnelige kilder beholdt. CI gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
