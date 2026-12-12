@@ -5,6 +5,7 @@ on:
       - 'klisjemeter/**'
       - 'tests/klisjemeter.test.cjs'
       - 'tests/publisering-klisjemeter.test.cjs'
+      - 'scripts/publisering-redaksjon.test.cjs'
       - 'scripts/publisering-klisjemeter.cjs'
       - 'scripts/verifiser-publisering.cjs'
       - '.github/workflows/verifiser-publisering.yml'
@@ -17,6 +18,7 @@ on:
       - 'klisjemeter/**'
       - 'tests/klisjemeter.test.cjs'
       - 'tests/publisering-klisjemeter.test.cjs'
+      - 'scripts/publisering-redaksjon.test.cjs'
       - 'scripts/publisering-klisjemeter.cjs'
       - 'scripts/verifiser-publisering.cjs'
       - '.github/workflows/verifiser-publisering.yml'
@@ -41,4 +43,5 @@ jobs:
       - run: node tests/klisjemeter.test.cjs
       - run: node --check klisjemeter/page.js
       - run: node --test tests/publisering-klisjemeter.test.cjs
+      - run: node --test scripts/publisering-redaksjon.test.cjs
       - run: node --check scripts/verifiser-publisering.cjs
