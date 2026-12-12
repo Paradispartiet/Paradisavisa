@@ -204,6 +204,10 @@ Syv eksisterende punkter etterkontrollert i digitale originalspråklige tekster 
 
 Ni nye originalspråklige digitale tekststeder (Pseudo-Sallust, Avianus, Langland, Chaucer, Goethe, Bacon og tre Ibsen-steder) samt Newtons brev gjengitt i en sekundærkilde. Seks vandringer presisert. 131 originalspråklige og 134 totale tekstetterkontroller. Appius er indirekte overlevert; Langland er en undervisningstranskripsjon; Bacon er kontrollert i tekstuttrekk fra senere samleutgave uten tilgang til sidebildet. Newtons direkte arkivside kunne ikke åpnes, derfor ikke oppgradert til originaltekst. Alle 1000 punkter, 187 vandringer, 20 familier, opprinnelige kilder, dateringer og måleregister bevart. Ingen egen fysisk kollasjon. Bygger på V41; CI gjenstår.
 
+## Klisjétidslinjen – V43: faksimilekontroll og antikke tekststeder
+
+Ti originalspråklige etterkontroller, fem Aasen-steder visuelt kontrollert mot skannede boksider 40 og 56 (trykt s. 24 og 40). OCR-feil dokumentert. Grundtvig nr. 1064 kontrollert i tekstutgave og PDF-side; Moth i DSLs digitale ordbok. Plutarks karbilde lokalisert i Regum et imperatorum apophthegmata, tidligere verksangivelse presisert; Plutarks eggspørsmål og Babrius 47 kontrollert i greske digitale tekster. Nyere alternativ datering for Babrius er dokumentert uten å endre sorteringsåret. Syv vandringer presisert. 141 originalspråklige, 144 totale tekstetterkontroller. Alle 1000 punkter, 187 vandringer, 20 familier, tidligere kilder, sorteringsår og måleregister bevart. CI gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
