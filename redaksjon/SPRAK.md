@@ -2,6 +2,10 @@
 
 Språk er en fast underseksjon av Kultur. Den har fem stoffområder: språkartikler, språkkommentarer, klisjébiblioteket, Klisjémeteret og språklige avdekkinger.
 
+## Arbeidsruting under overgangen
+
+Nye generelle tidslinjekorreksjoner og endringer i felles språkregistre forberedes i `EchoNetAHA/AHA-EchoNet`. Ikke opprett en ny parallell tidslinjeversjon her. Gjeldende publiserte kopi, kildehistorikk, artikler, målinger og redaksjonelle vurderinger forblir uendret; ingen automatisk synkronisering. Se [overleveringsreglene](AHA_FAGKILDE_OVERGANG.md). Endelig kildeeierskap aktiveres først etter dokumentert AHA-godkjenning og produksjonskontroll.
+
 ## Forbindelse til AHA
 
 Kanonisk register: EchoNet, `knowledge/klisjebibliotek/nb.json`. Ved kontroll 4. desember 2026 lå registeret på utviklingsgrenen `feat/klisjebibliotek`, ikke på main. [Kontrollert revisjon](https://github.com/Paradispartiet/EchoNet/blob/89059781a420b92065f5153276e2d73640f2fcce/knowledge/klisjebibliotek/nb.json) inneholder 100 oppføringer; samtlige har status utkast, fem har registrerte kilder. Dette er en intern kilde til artikkelideer, ikke en autoritativ språkhistorisk kilde.
@@ -175,6 +179,26 @@ Fugleordtaket lokalisert i Tekstnet, Ghemen 1506, avsnitt E (https://tekstnet.dk
 ## Klisjétidslinjen – V35: Håvamål og Aasen
 
 24 eksisterende punkter med originalspråklig digital tekstetterkontroll: 12 Hávamǫ́l-strofer i Finnur Jónssons De gamle Eddadigte (1932), gjengitt av Fornmed, og 12 norske ordtak i Aasens Ordtøke (1868) og Norske Ordsprog (1881), Wikikilden. Forskjellen mellom strofe 133 i Finnur Jónsson og 134 i tidligere norsk kilde dokumentert. Ni vandringsbeskrivelser presisert. Håndskrift og faksimiler ikke kollasjonert; eldre kilder, dateringer, 1000 punkter, 187 vandringer, 20 familier og måleregister uendret. CI gjenstår.
+
+## Klisjétidslinjen – V36: antikke og nytestamentlige tekststeder
+
+Fire antikke greske tekststeder (Hesiod, Homer, Evripides, Aristoteles) og tretten nytestamentlige punkter i parallelle greske tekstutgaver på Bible Hub. Ti vandringsbeskrivelser presisert. Skille mellom originalspråk, moderne idiom, oversettelse og teknisk sorteringsår beholdt. Ingen håndskriftkollasjon; alle 1000 punkter, 187 vandringer, 20 familier, dateringer, opprinnelige kilder og måleregister bevart. CI gjenstår. V36 bygger på V35.
+
+## Klisjétidslinjen – V37: europeiske originaltekster og hebraisk visdomslitteratur
+
+16 eksisterende punkter etterkontrollert: fem Shakespeare-steder i Folger, seks Aasen-ordtak i Wikikilden, tre hebraiske tekststeder i Ordspråkene, Ovids Ars amatoria og Aristoteles' Metafysikken. 1 vandringsbeskrivelse(r) presisert. Aasen side 56 er ikke korrekturlest og oppgraderes ikke; usikker transkripsjon på side 40 for kjærlighetsordtaket beholdes. Ingen fysisk kollasjon. Alle 1000 punkter, 187 vandringer, 20 familier, opprinnelige kilder, dateringer og måleregister bevart. CI gjenstår.
+
+## Klisjétidslinjen – V38: middelalder, fabler, filosofi og norsk dramatikk
+
+16 digitale originaltekststeder kontrollert hos Chaucer, La Fontaine, Descartes, Franklin, Acton, Darwin, Nietzsche og Ibsen. 3 vandringsbeskrivelser presisert. 82 originalspråklige og 84 totale tekstetterkontroller. Langlands middelengelske originaltekstside kunne ikke åpnes; Newton-lenken er en sekundær fagtekst. Disse oppgraderes ikke. Alle 1000 punkter, 187 vandringer, 20 familier, kilder, dateringer og måleregister bevart. Ingen fysisk kollasjon. CI gjenstår.
+
+## Klisjétidslinjen – V39: 100 originalspråklige tekstkontroller
+
+18 eksisterende Ibsen-punkter i syv verk etterkontrollert mot åpne digitale utgaver i Henrik Ibsens skrifter (UiO). For ni punkter er den konkrete tredjeutgaven fra 1874 brukt (Peer Gynt og De unges Forbund); øvrige ni i vitenskapelig hovedtekst etter førsteutgaven. Ni vandringsbeskrivelser presisert. 100 originalspråklige og 102 totale tekstetterkontroller. Egen fysisk kollasjon er ikke utført. Alle 1000 punkter, 187 vandringer, 20 familier, opprinnelige kilder, dateringer og måleregister bevart. CI gjenstår.
+
+## Klisjétidslinjen – V40: Ibsen og Kielland
+
+15 eksisterende punkter med direkte digital tekstkontroll: 12 Ibsen-punkter i Henrik Ibsens skrifter og tre Kielland-punkter i Bokselskaps Fortuna (førsteutgaven 1884). For sistnevnte oppgis OCR-grunnlaget. 2 vandringsbeskrivelser presisert. 115 originalspråklige og 117 totale tekstetterkontroller. Ingen egen fysisk kollasjon; alle 1000 punkter, 187 vandringer, 20 familier, dateringer, tidligere kilder og måleregister bevart. Bygger på V39; CI gjenstår.
 
 ## Produksjonsrekkefølge
 

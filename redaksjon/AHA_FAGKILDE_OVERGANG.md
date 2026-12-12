@@ -1,6 +1,6 @@
 # Overgang til AHA som faglig hovedkilde
 
-**Status: foreslått overgang, ikke aktivert.** Denne teksten er en kontrollert overleveringsplan. Den gir ikke tillatelse til sletting, arkivering, produksjonsendring eller omgåelse av eksisterende CI.
+**Status: arbeidsruting klar for innføring; endelig kildeeierskap ikke aktivert.** Ingen sletting, arkivering, produksjonsendring eller omgåelse av eksisterende CI.
 
 ## Omfang
 
@@ -16,3 +16,7 @@ V35 er på main; V36 #347, head 2c273d7eb3ce024d96ca8c195fc475917b2226ec, er und
 - Kontroller siste kildehead og alle relevante åpne kilde-PR-er. Registrer eksakte commits, filhashes, ID-integritet og avklar eventuelle uimporterte endringer.
 - Samordne aktive utviklingsoppgaver til AHA og dokumenter hvilken AHA-commit distribusjonskopiene bygger på. Skill fagdata fra prosjektspesifikk anvendelse.
 - Endre status til aktiv først når porten er dokumentert. Behold eksisterende drift og alle originale kilder. Ingen teknisk håndheving eller automatisk synkronisering innføres av denne planen.
+
+## Skille mellom arbeidsruting og endelig overføring
+
+Når denne dokumentasjons-PR-en er integrert, gjelder arbeidsrutingen for nye generelle fagoppgaver. Aktiveringsporten gjelder fortsatt endelig kildeeierskap, distribusjon og eventuell utfasing. AHA #1362 samler godkjente V38–V40-snapshots; V40 har 117 tekstetterkontroller, 115 originalspråklige, og 7 datokontroller. AHA-testgodkjenning for siste head gjenstår. Ikke stopp prosjektspesifikt arbeid eller endre eksisterende publiserte kopier.
