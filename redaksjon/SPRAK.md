@@ -180,6 +180,10 @@ Fugleordtaket lokalisert i Tekstnet, Ghemen 1506, avsnitt E (https://tekstnet.dk
 
 Fire antikke greske tekststeder (Hesiod, Homer, Evripides, Aristoteles) og tretten nytestamentlige punkter i parallelle greske tekstutgaver på Bible Hub. Ti vandringsbeskrivelser presisert. Skille mellom originalspråk, moderne idiom, oversettelse og teknisk sorteringsår beholdt. Ingen håndskriftkollasjon; alle 1000 punkter, 187 vandringer, 20 familier, dateringer, opprinnelige kilder og måleregister bevart. CI gjenstår. V36 bygger på V35.
 
+## Klisjétidslinjen – V37: europeiske originaltekster og hebraisk visdomslitteratur
+
+16 eksisterende punkter etterkontrollert: fem Shakespeare-steder i Folger, seks Aasen-ordtak i Wikikilden, tre hebraiske tekststeder i Ordspråkene, Ovids Ars amatoria og Aristoteles' Metafysikken. 1 vandringsbeskrivelse(r) presisert. Aasen side 56 er ikke korrekturlest og oppgraderes ikke; usikker transkripsjon på side 40 for kjærlighetsordtaket beholdes. Ingen fysisk kollasjon. Alle 1000 punkter, 187 vandringer, 20 familier, opprinnelige kilder, dateringer og måleregister bevart. CI gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
