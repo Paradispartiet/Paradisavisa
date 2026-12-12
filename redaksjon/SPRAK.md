@@ -208,6 +208,10 @@ Ni nye originalspråklige digitale tekststeder (Pseudo-Sallust, Avianus, Langlan
 
 Ti originalspråklige etterkontroller, fem Aasen-steder visuelt kontrollert mot skannede boksider 40 og 56 (trykt s. 24 og 40). OCR-feil dokumentert. Grundtvig nr. 1064 kontrollert i tekstutgave og PDF-side; Moth i DSLs digitale ordbok. Plutarks karbilde lokalisert i Regum et imperatorum apophthegmata, tidligere verksangivelse presisert; Plutarks eggspørsmål og Babrius 47 kontrollert i greske digitale tekster. Nyere alternativ datering for Babrius er dokumentert uten å endre sorteringsåret. Syv vandringer presisert. 141 originalspråklige, 144 totale tekstetterkontroller. Alle 1000 punkter, 187 vandringer, 20 familier, tidligere kilder, sorteringsår og måleregister bevart. CI gjenstår.
 
+## Klisjétidslinjen – V44: 150-milepælen passert
+
+Elleve tekstetterkontroller: Udalls engelske oversettelsesordlyd, fire Ibsen-steder, Garborgs Trætte Mænd, Santayana, Sivle og tre talepunkter i to taler fra 1992/1994. To vandringer presisert. 152 originalspråklige og 155 totale tekstetterkontroller. PDF-sidebilder utilgjengelige for Udall og Garborg; Garborgs ordlyd krysskontrollert mot NAOB. Taletekster ikke kontrollert mot opptak. Alle 1000 punkter, 187 vandringer, 20 familier, tidligere kilder, dateringer og måleregister bevart. Bygger på V43; CI gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
