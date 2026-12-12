@@ -176,6 +176,10 @@ Fugleordtaket lokalisert i Tekstnet, Ghemen 1506, avsnitt E (https://tekstnet.dk
 
 24 eksisterende punkter med originalspråklig digital tekstetterkontroll: 12 Hávamǫ́l-strofer i Finnur Jónssons De gamle Eddadigte (1932), gjengitt av Fornmed, og 12 norske ordtak i Aasens Ordtøke (1868) og Norske Ordsprog (1881), Wikikilden. Forskjellen mellom strofe 133 i Finnur Jónsson og 134 i tidligere norsk kilde dokumentert. Ni vandringsbeskrivelser presisert. Håndskrift og faksimiler ikke kollasjonert; eldre kilder, dateringer, 1000 punkter, 187 vandringer, 20 familier og måleregister uendret. CI gjenstår.
 
+## Klisjétidslinjen – V36: antikke og nytestamentlige tekststeder
+
+Fire antikke greske tekststeder (Hesiod, Homer, Evripides, Aristoteles) og tretten nytestamentlige punkter i parallelle greske tekstutgaver på Bible Hub. Ti vandringsbeskrivelser presisert. Skille mellom originalspråk, moderne idiom, oversettelse og teknisk sorteringsår beholdt. Ingen håndskriftkollasjon; alle 1000 punkter, 187 vandringer, 20 familier, dateringer, opprinnelige kilder og måleregister bevart. CI gjenstår. V36 bygger på V35.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
