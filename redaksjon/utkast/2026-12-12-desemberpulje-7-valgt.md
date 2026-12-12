@@ -11,3 +11,7 @@ Sak 7: SHAO-meldingen 10. desember lest. Studiens DOI og arXiv-sammendrag identi
 ## Bilder
 
 To separate KI-genererte bildekandidater er visuelt inspisert og konvertert til WebP lokalt uten beskjæring. GitHub-verktøyet kan ikke lese de lokale bildefilene direkte. SHA-256 og dimensjoner er registrert i bildeplanen; ingen påstand om import til GitHub. Ingen publisering før bildene er overført og kontrollert. Begge illustrasjoner må merkes tydelig i avisen; de er ikke dokumentarfotografier eller observasjonsdata.
+
+## Kontrollert import
+
+WebP-filene ble gjenskapt 12. desember og begge kontrollsummer samsvarer med bildeplanen. Legg begge filer i `utkast/2026-12-12/bilder/` på denne arbeidsgrenen i samme commit. Importjobben validerer eksakte bytes før den oppdaterer artikkelbildet og notisens bildeobjekt. Utkast forblir upublisert. Direkte binær overføring er fortsatt utestående.
