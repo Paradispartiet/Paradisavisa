@@ -188,6 +188,10 @@ Fire antikke greske tekststeder (Hesiod, Homer, Evripides, Aristoteles) og trett
 
 16 digitale originaltekststeder kontrollert hos Chaucer, La Fontaine, Descartes, Franklin, Acton, Darwin, Nietzsche og Ibsen. 3 vandringsbeskrivelser presisert. 82 originalspråklige og 84 totale tekstetterkontroller. Langlands middelengelske originaltekstside kunne ikke åpnes; Newton-lenken er en sekundær fagtekst. Disse oppgraderes ikke. Alle 1000 punkter, 187 vandringer, 20 familier, kilder, dateringer og måleregister bevart. Ingen fysisk kollasjon. CI gjenstår.
 
+## Klisjétidslinjen – V39: 100 originalspråklige tekstkontroller
+
+18 eksisterende Ibsen-punkter i syv verk etterkontrollert mot åpne digitale utgaver i Henrik Ibsens skrifter (UiO). For ni punkter er den konkrete tredjeutgaven fra 1874 brukt (Peer Gynt og De unges Forbund); øvrige ni i vitenskapelig hovedtekst etter førsteutgaven. Ni vandringsbeskrivelser presisert. 100 originalspråklige og 102 totale tekstetterkontroller. Egen fysisk kollasjon er ikke utført. Alle 1000 punkter, 187 vandringer, 20 familier, opprinnelige kilder, dateringer og måleregister bevart. CI gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.
