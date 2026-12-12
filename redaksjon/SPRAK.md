@@ -168,6 +168,10 @@ Etterkontroll i Tekstnet, Peder Låle: Ordsprog (Ghemen 1506), redaksjon Marita 
 
 Dørordtaket lokalisert i Tekstnet, Ghemen 1506, avsnitt E. Gammeldansk og latinsk tekstpar, direkte lenke og tidligere etterkontroll registrert. Risikouttrykket har dessuten en annen formulering i I-J, i samme utgave; ikke en ny datering. Fire av seks danske punkter har nå originalspråklig digital tekstkontroll. Fugle- og krypeordtaket har fortsatt bare modernisert gjengivelse. Det Kongelige Bibliotek har en digitalisert utgave (https://permalink.kb.dk/permalink/2006/manus/268/dan/); denne er ikke kollasjonert mot transkripsjonen. Alle 1000 punkter, 187 vandringer, 20 familier, måleregister, dateringer og opprinnelige kilder beholdt. CI gjenstår.
 
+## Klisjétidslinjen – V34: seks av seks danske originaltekststeder
+
+Fugleordtaket lokalisert i Tekstnet, Ghemen 1506, avsnitt E (https://tekstnet.dk/books/laale-p_ordsprog-1506/007/), og krypeordtaket i G (https://tekstnet.dk/books/laale-p_ordsprog-1506/009/). Gammeldansk og latin registrert med direkte kilde, tidligere etterkontroll bevart. Fuglevandringen skiller to i skogen, fire i skogen, fire utenfor i den latinske parallellen, og ti på taket. Alle seks danske punkter har nå originalspråklig digital tekstetterkontroll, ikke kollasjon mot fysisk trykk. 1000 punkter, 187 vandringer og 20 familier beholdt; ingen endring i opprinnelige kilder, ID-er, sorteringsår eller måleregister. CI gjenstår.
+
 ## Produksjonsrekkefølge
 
 1. Velg uttrykk eller en dokumentert språklig hendelse.

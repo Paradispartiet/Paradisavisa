@@ -294,20 +294,25 @@ assert.equal(timeline.entries.filter(e=>e.text_review).length,11);
 for(const id of reviewedTextIds){const p=points.get(id);assert.ok(p);const r=p.text_review;assert.ok(r.type&&r.location&&r.evidence&&r.url.startsWith("https://"));assert.equal(r.checked_at,"2026-12-12");}
 assert.equal(points.get("time-253").text_review.type,"originalspråk i digital utgave");
 assert.ok(points.get("time-253").text_review.evidence.includes("Jnghen winner vdhen han wowær"));
-assert.equal(timeline.entries.filter(e=>e.text_review?.type==="modernisert gjengivelse").length,2);
-assert.equal(timeline.entries.filter(e=>e.text_review?.type==="originalspråk i digital utgave").length,7);
+assert.equal(timeline.entries.filter(e=>e.text_review?.type==="modernisert gjengivelse").length,0);
+assert.equal(timeline.entries.filter(e=>e.text_review?.type==="originalspråk i digital utgave").length,9);
 assert.equal(points.get("time-083").text_review.type,"sitat i sekundærkilde");
 assert.equal(points.get("time-101").text_review.type,"oversettelse");
 assert.equal(timeline.journeys.filter(j=>["iron","bird-in-hand","streams-aasen","friendship-tested","well-begun","love-conquers","risk-and-reward"].includes(j.id)).length,7);
 
 // V32: to nye originalsteder, med bevart tidligere kontroll.
 for(const [id,section,page,quote,latin] of [["time-251","D","006","Man scal slaa iærneth naar thet ær heedh","Dum candet ferrum velocius est feriendum"],["time-254","A","003","Monghe becke oc smaa gøre een stoor aa","Ampnem paruorum facit vnda frequens fluuiorum"]]){const p=points.get(id),r=p.text_review;assert.equal(p.year,1506);assert.equal(r.type,"originalspråk i digital utgave");assert.equal(r.url,"https://tekstnet.dk/books/laale-p_ordsprog-1506/"+page+"/");assert.ok(r.location.endsWith("avsnitt "+section)&&r.evidence.includes(quote)&&r.evidence.includes(latin));assert.equal(r.previous_review.type,"modernisert gjengivelse");assert.ok(r.previous_review.evidence.includes("ikke lokalisert"));}
-for(const id of ["time-255","time-256"])assert.equal(points.get(id).text_review.type,"modernisert gjengivelse");
+
 
 // V33: dørordtaket og en annen formulering av risikouttrykket i samme utgave.
 {
  const p=points.get("time-252"),r=p.text_review;
  assert.equal(p.year,1506);assert.equal(r.type,"originalspråk i digital utgave");assert.equal(r.url,"https://tekstnet.dk/books/laale-p_ordsprog-1506/007/");assert.ok(r.evidence.includes("Naar een dør lyckes thaa øpnæss een andhen")&&r.evidence.includes("exsiliet reliqua fore clausa questibus vna"));assert.equal(r.previous_review.type,"modernisert gjengivelse");
  const risk=points.get("time-253").text_review;assert.ok(risk.evidence.includes("Hoo inthet wawær han inthet windher")&&risk.evidence.includes("Jn vim prorumpat nisi nisu nemo triumphat")&&risk.evidence.includes("/011/"));assert.equal(points.get("time-253").year,1506);
- const danish=["time-251","time-252","time-253","time-254","time-255","time-256"].map(id=>points.get(id));assert.equal(danish.filter(p=>p.text_review.type==="originalspråk i digital utgave").length,4);
+ const danish=["time-251","time-252","time-253","time-254","time-255","time-256"].map(id=>points.get(id));assert.equal(danish.filter(p=>p.text_review.type==="originalspråk i digital utgave").length,6);
 }
+
+// V34: begge resterende danske originalsteder og komplett kildepakke.
+for(const [id,sec,page,quote,latin] of [["time-255","E","007","Bædher ær at haffwe een fwgll i hendher æn fijræ i skowen","Est auis in dextra melior quam quatuor extra"],["time-256","G","009","Barn scal krybæ tijl thet nymer at gaa","girat rependo prius infans quam gradiendo"]]){const p=points.get(id),r=p.text_review;assert.equal(p.year,1506);assert.equal(r.type,"originalspråk i digital utgave");assert.equal(r.url,"https://tekstnet.dk/books/laale-p_ordsprog-1506/"+page+"/");assert.ok(r.location.endsWith("avsnitt "+sec)&&r.evidence.includes(quote)&&r.evidence.includes(latin));assert.equal(r.previous_review.type,"modernisert gjengivelse");assert.ok(r.previous_review.evidence.includes("ikke lokalisert"));assert.ok(r.evidence.includes("Fysisk originaltrykk ikke kontrollert"));}
+assert.ok(timeline.journeys.find(j=>j.id==="bird-in-hand").description.includes("fire utenfor"));
+assert.equal(timeline.entries.length,1000);assert.equal(timeline.journeys.length,187);assert.equal(timeline.families.length,20);
