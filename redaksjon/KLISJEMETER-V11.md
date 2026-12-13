@@ -1,0 +1,7 @@
+# Klisjémeter V11 – portabelt målearkiv
+
+Avhengig av V10 #380. Bevarer kun artikkeltittel, medium, kilde-URL, dato, sjanger, tidspunkt for registrert gjennomgang, metode, AHA-revisjon og summerte mål per stemme. JSON-filen lagres av brukeren, aldri automatisk; ingen artikkeltekst, sitatutdrag eller nettverksopplasting. Importerte tall er påstander fra filen, ikke verifiserte mot kilden. Streng skjemavalidering, avledede tall beregnes på nytt, identiske duplikater fjernes, motstridende rader avvises uten å endre utvalget, ulike revisjoner beholdes separat. Maks 1000 målinger og 2 MB import. Eksport/import og nettadresseuttrekk testes i den eksisterende iPad-størrelse Chromium-suiten med syntetisk HTML (ingen reell ekstern medietilgang testet). Elleve nye Node-tester. Ingen historiske målinger eller tidslinjefiler endret.
+
+## Første systematiske medieutvalg (arbeidsplan, ikke utførte målinger)
+
+Forhåndsdefiner tidsrom, sjanger og medier; bruk samme utvalgsregel (f.eks. alle åpne nyhetsartikler publisert i en avgrenset dag, identifisert via offisielle arkiver), loggfør kandidat-URL-er, utilgjengelige saker og grunner til eksklusjon separat. Skill intervju, kommentar og nyheter; kontroller alle tekstutdrag og treff manuelt. Ikke sammenlign mellom AHA-revisjoner eller metoder. Oppgi både antall artikler, ord og bekreftede treff, samt utvalgs- og tilgangsskjevhet. Et tilgjengelig utvalg er ikke et representativt mål på hele mediet. Ingen automatisk publisering eller innhenting; egen godkjent datakilde og måleprotokoll kreves for et offentlig medieregister.

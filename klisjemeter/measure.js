@@ -121,7 +121,51 @@ function extractArticleHtml(html,doc=globalThis.document){
  if(result.editorial.length>50000||result.quotes.length>50000)throw Error("Uttrekket er for stort til måleverktøyet.");
  return result;
 }
-const api={measure,summarize,rankArticles,safeHttps,paginateTimeline,filterJourneys,comparisonStats,measureSegments,measureArticle,summarizeArticle,fetchArticleHtml,extractArticleHtml};
+// A portable archive contains only metadata and review counts, never article bodies.
+const archiveMethod="stemmeskille-v9";
+function normalizeMeasurement(r){
+ const fail=()=>{throw Error("Ugyldig måleoppføring.");};
+ if(!r||typeof r!=="object"||Array.isArray(r))fail();
+ const clean=(v,max)=>typeof v==="string"&&v.trim()&&v.trim().length<=max?v.trim():fail();
+ const title=clean(r.title,240),medium=clean(r.medium,120),url=safeHttps(clean(r.url,2000));
+ if(!url)fail();const u=new URL(url);u.hash="";
+ if(!["Nyhet","Kommentar","Leder","Kronikk","Intervju","Annet"].includes(r.genre))fail();
+ if(typeof r.date!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(r.date))fail();
+ const date=new Date(r.date+"T00:00:00Z");
+ if(!Number.isFinite(date.getTime())||date.toISOString().slice(0,10)!==r.date)fail();
+ if(typeof r.revision!=="string"||! /^[a-f0-9]{40}$/.test(r.revision)||r.method!==archiveMethod)fail();
+ if(typeof r.reviewedAt!=="string"||!Number.isFinite(Date.parse(r.reviewedAt))||new Date(r.reviewedAt).toISOString()!==r.reviewedAt)fail();
+ const sections={};
+ for(const key of ["editorial","quotes","headline"]){
+  const z=r.sections?.[key];
+  if(!z||![z.words,z.candidates,z.count,z.unique].every(n=>Number.isSafeInteger(n)&&n>=0)||z.words>50000||z.candidates>z.words||z.count>z.candidates||z.unique>z.count||(z.count>0&&z.unique===0))fail();
+  sections[key]={words:z.words,candidates:z.candidates,count:z.count,unique:z.unique,density:z.words?100*z.count/z.words:null};
+ }
+ const e=sections.editorial;if(!e.words)fail();
+ return {title,medium,url:u.href,genre:r.genre,date:r.date,revision:r.revision,method:archiveMethod,reviewedAt:r.reviewedAt,words:e.words,candidates:e.candidates,confirmedCount:e.count,confirmedDensity:e.density,sections};
+}
+function measurementKey(r){return JSON.stringify([r.url,r.revision,r.method]);}
+function mergeMeasurementArchives(existing,incoming){
+ if(!Array.isArray(existing)||!Array.isArray(incoming)||existing.length>1000||incoming.length>1000)throw Error("Maksimalt 1000 målinger per arkiv.");
+ const map=new Map();
+ for(const row of [...existing,...incoming]){
+  const r=normalizeMeasurement(row),key=measurementKey(r),previous=map.get(key);
+  if(previous&&JSON.stringify(previous)!==JSON.stringify(r))throw Error("Motstridende målinger for samme kilde og revisjon. Ingen import utført.");
+  map.set(key,r);
+ }
+ if(map.size>1000)throw Error("Maksimalt 1000 målinger per arkiv.");
+ return [...map.values()];
+}
+function exportMeasurementArchive(rows){
+ return JSON.stringify({schema_version:1,kind:"klisjemeter-measurements",rows:mergeMeasurementArchives([],rows)},null,2)+"\n";
+}
+function importMeasurementArchive(text,existing=[]){
+ if(typeof text!=="string"||text.length>2000000)throw Error("Målefilen er for stor.");
+ const data=JSON.parse(text);
+ if(!data||data.schema_version!==1||data.kind!=="klisjemeter-measurements"||!Array.isArray(data.rows))throw Error("Ukjent målefilformat.");
+ return mergeMeasurementArchives(existing,data.rows);
+}
+const api={measure,summarize,rankArticles,safeHttps,paginateTimeline,filterJourneys,comparisonStats,measureSegments,measureArticle,summarizeArticle,fetchArticleHtml,extractArticleHtml,normalizeMeasurement,measurementKey,mergeMeasurementArchives,exportMeasurementArchive,importMeasurementArchive,archiveMethod};
 root.Klisjemeter=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })(typeof window!=="undefined"?window:globalThis);

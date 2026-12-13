@@ -67,13 +67,21 @@
         </div>
         <section aria-labelledby="km-compare-title">
           <h3 id="km-compare-title">Klisjéjakten – sammenlign artikler</h3>
-          <p>Kun manuelt gjennomgåtte artikler i denne økten. Sortert etter bekreftede treff per 100 ord i journalistens egen tekst. Sitater og overskrift vises separat. Utvalget er ikke en representativ medierangering.</p>
+          <p>Kun målinger registrert som manuelt gjennomgått. Importerte målinger er ikke uavhengig etterkontrollert. Sortert etter bekreftede treff per 100 ord i journalistens egen tekst. Sitater og overskrift vises separat. Utvalget er ikke en representativ medierangering.</p>
           <label for="km-filter">Vis sjanger</label><select id="km-filter"><option value="">Alle</option><option>Nyhet</option><option>Kommentar</option><option>Leder</option><option>Kronikk</option><option>Intervju</option><option>Annet</option></select>
+          <label for="km-archive-revision">Registerrevisjon (målinger sammenlignes bare innen samme revisjon)</label><select id="km-archive-revision"></select>
           <div id="km-comparison" aria-live="polite"></div>
           <h4>Utvalgsstatistikk etter medium og periode</h4>
-          <p>Velg én sjanger. Tettheten beregnes fra samlet ordmengde, ikke gjennomsnittet av artikkelprosenter. Tekst og målinger lagres ikke.</p>
+          <p>Velg én sjanger. Tettheten beregnes fra samlet ordmengde, ikke gjennomsnittet av artikkelprosenter. Ingen automatisk lagring. Måleresultater kan eksporteres lokalt; artikkelteksten følger ikke med.</p>
           <label for="km-period">Tidsinndeling</label><select id="km-period"><option value="day">Dag</option><option value="week">Uke (mandag)</option><option value="month" selected>Måned</option></select>
           <div id="km-stats" aria-live="polite"></div>
+          <details><summary>Målearkiv – fortsett senere</summary>
+            <p>Eksporter kildeadresse, metadata, registerversjon og gjennomgåtte måletall som JSON. Ingen brødtekst, sitater eller treffutdrag følger med. Filen sendes ikke til Paradisavisa.</p>
+            <p id="km-archive-count" role="status"></p>
+            <button type="button" id="km-export-archive" disabled>Eksporter målefil</button>
+            <label for="km-import-archive">Importer tidligere målefil</label><input id="km-import-archive" type="file" accept=".json,application/json">
+            <p id="km-archive-status" role="status"></p>
+          </details>
           <button type="button" id="km-reset-comparison">Tøm sammenligning</button>
         </section>
         <noscript><p>JavaScript må være aktivert for lokal tekstanalyse.</p></noscript>
