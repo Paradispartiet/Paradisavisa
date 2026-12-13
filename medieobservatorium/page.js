@@ -6,7 +6,7 @@
  let archive=[],lastMeasurement=null;
  const archiveApi=window.MedieArkiv;
  const drafts=new Map(), candidateResult=$("mo-candidates"), candidateStatus=$("mo-scan-status");
- function clearCandidates(){candidateResult.replaceChildren();candidateStatus.textContent="";$("mo-premises").replaceChildren();}
+ function clearCandidates(){candidateResult.replaceChildren();candidateStatus.textContent="";$("mo-premises").replaceChildren();$("mo-dichotomies").replaceChildren();}
  function group(){return groups.find(g=>g.id===meter.value);}
  function clearProfile(){lastMeasurement=null;$("mo-save").disabled=true;status.textContent="";result.replaceChildren();}
  function invalidate(){clearProfile();review.checked=false;}
@@ -35,6 +35,15 @@
  for(const id of ["mo-title","mo-medium","mo-author","mo-genre","mo-url","mo-date"])$(id).addEventListener("input",invalidate);
  review.addEventListener("change",clearProfile);
  $("mo-clear").addEventListener("click",()=>{for(const id of ["mo-title","mo-medium","mo-author","mo-url","mo-date","mo-text"])$(id).value="";$("mo-voice").selectedIndex=0;$("mo-genre").selectedIndex=0;drafts.clear();clearCandidates();render();});
+ function renderDichotomies(){
+  const out=$("mo-dichotomies"),rows=window.MedieDikotomier.detectDichotomies(source.value);
+  out.replaceChildren(node("p",rows.length+" språklige mønsterkandidater – ingen automatisk vurdering av falske dikotomier."));
+  for(const r of rows){
+   const d=node("details");
+   d.append(node("summary",r.title),node("p","Tekstbelegg: "+r.evidence),node("p","Kontekst: "+r.context),node("p","Mulige ledd: "+(r.poles.join(" / ")||"Må avgrenses manuelt")),node("p","Relasjonstype i atlaset: "+r.type),node("p","Kontrollspørsmål: "+r.question),node("p",r.flags.join(" · ")||"Kontroller tekststemme, sammenheng og alternativer."));
+   out.append(d);
+  }
+ }
  function renderPremises(hits){
   const out=$("mo-premises"),rows=window.MediePremisser.analyzePremises(source.value,hits);
   out.replaceChildren(node("p",rows.length+" mulige premisslesninger – ikke bekreftet."));
@@ -49,6 +58,7 @@
    const hits=window.MedieKandidater.detect(source.value,groups);
    candidateStatus.textContent=hits.length+" kandidatsignaler. Ikke bekreftede funn; fravær av signal er ikke fravær av fenomen.";
    renderPremises(hits);
+   renderDichotomies();
    for(const g of groups){
     const details=node("details"),found=hits.filter(h=>h.meter===g.id);
     details.append(node("summary",g.name+" – "+found.length+" kandidater"));
