@@ -180,7 +180,30 @@ function validateArticleQueue(data){
  });
  return {...data,articles:rows};
 }
-const api={measure,summarize,rankArticles,safeHttps,paginateTimeline,filterJourneys,comparisonStats,measureSegments,measureArticle,summarizeArticle,fetchArticleHtml,extractArticleHtml,normalizeMeasurement,measurementKey,mergeMeasurementArchives,exportMeasurementArchive,importMeasurementArchive,archiveMethod,validateArticleQueue};
+function validateQueueContinuation(data,prior){
+ const fail=()=>{throw Error("Ugyldig fortsettelse av artikkelutvalg.");};
+ if(!data||data.schema_version!==1||typeof data.batch_id!=="string"||!data.batch_id||data.source!==prior.source||data.medium!==prior.medium||data.checked_date!==prior.checked_date||typeof data.selection!=="string"||!data.selection.trim()||!Array.isArray(data.articles)||data.articles.length!==10)fail();
+ const offset=prior.articles.length,seen=new Set(prior.articles.map(r=>r.url));
+ for(const [i,r] of data.articles.entries()){
+  if(r.rank!==offset+i+1||!["editorial","partner","syndicated"].includes(r.origin)||typeof r.reason!=="string"||!r.reason.trim()||r.status!==(r.origin==="editorial"?"pending":"excluded")||seen.has(r.url))fail();
+  seen.add(r.url);
+ }
+ // Reuse the original date, URL, origin and title checks with local ranks;
+ // syndicated is "other" only for the validation adapter, not the stored origin.
+ validateArticleQueue({...prior,articles:data.articles.map((r,i)=>({...r,rank:i+1,origin:r.origin==="syndicated"?"other":r.origin}))});
+ return data;
+}
+function sampleProgress(queue,continuation,sample,target=100){
+ validateArticleQueue(queue);validateQueueContinuation(continuation,queue);
+ if(!Number.isSafeInteger(target)||target<1||!sample||!Array.isArray(sample.articles))throw Error("Ugyldig målefremdrift.");
+ const rows=[...queue.articles,...continuation.articles],eligible=rows.filter(x=>x.status==="pending"),urls=new Set();
+ for(const a of sample.articles){
+  if(!eligible.some(r=>r.url===a.url)||urls.has(a.url)||a.status!=="candidate_measurement")throw Error("Ugyldig eller duplisert måling.");
+  urls.add(a.url);
+ }
+ return {target,discovered:rows.length,eligible:eligible.length,excluded:rows.length-eligible.length,measured:urls.size,pending:eligible.length-urls.size,remaining:Math.max(0,target-urls.size)};
+}
+const api={measure,summarize,rankArticles,safeHttps,paginateTimeline,filterJourneys,comparisonStats,measureSegments,measureArticle,summarizeArticle,fetchArticleHtml,extractArticleHtml,normalizeMeasurement,measurementKey,mergeMeasurementArchives,exportMeasurementArchive,importMeasurementArchive,archiveMethod,validateArticleQueue,validateQueueContinuation,sampleProgress};
 root.Klisjemeter=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })(typeof window!=="undefined"?window:globalThis);

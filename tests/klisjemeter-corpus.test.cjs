@@ -1,0 +1,11 @@
+"use strict";
+const test=require("node:test"),assert=require("node:assert/strict");
+const {validateQueueContinuation,sampleProgress}=require("../klisjemeter/measure.js");
+const first=require("../klisjemeter/article-queue.json"),next=require("../klisjemeter/article-queue-2026-12-13-b.json"),sample=require("../klisjemeter/external-sample-2026-12-13.json");
+const copy=()=>JSON.parse(JSON.stringify(next));
+test("ten consecutive original articles preserve source order",()=>{assert.equal(validateQueueContinuation(next,first).articles.length,10);assert.deepEqual(next.articles.map(r=>r.rank),[6,7,8,9,10,11,12,13,14,15])});
+test("three editorial, six partner and one syndicated",()=>{assert.equal(next.articles.filter(r=>r.origin==="editorial").length,3);assert.equal(next.articles.filter(r=>r.origin==="partner").length,6);assert.equal(next.articles.filter(r=>r.origin==="syndicated").length,1)});
+test("combined progress counts measured only once",()=>assert.deepEqual(sampleProgress(first,next,sample),{target:100,discovered:15,eligible:5,excluded:10,measured:2,pending:3,remaining:98}));
+test("reject repeated source URLs and moved rank",()=>{let x=copy();x.articles[0].url=first.articles[0].url;assert.throws(()=>validateQueueContinuation(x,first));x=copy();x.articles[0].rank=7;assert.throws(()=>validateQueueContinuation(x,first))});
+test("reject improper syndicated attribution",()=>{const x=copy();x.articles[3].status="pending";assert.throws(()=>validateQueueContinuation(x,first))});
+test("reject duplicate measurements and excluded measurements",()=>{assert.throws(()=>sampleProgress(first,next,{articles:[sample.articles[0],sample.articles[0]]}));assert.throws(()=>sampleProgress(first,next,{articles:[{...sample.articles[0],url:first.articles[0].url}]}))});
