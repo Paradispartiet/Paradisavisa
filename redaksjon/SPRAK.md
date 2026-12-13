@@ -324,3 +324,11 @@ Ti nye etterkontroller: Braatens sceneanvisning i Den store barnedåpen (1925), 
 ### V59.1 – 400 tekstetterkontroller
 
 Fire nye daterte NAOB-sitater fra 1981–1986. Samlet 400 etterkontroller (165 originalspråklige, 87 offentlige primærtekster, 135 sekundærkildesitater, 8 oversettelser, 3 historiske gjenfortellinger og 2 moderniserte gjengivelser). Alle 1000 punkter, 187 vandringer og 20 familier bevart. Originalutgavene ikke kontrollert.
+
+## Klisjétidslinjen – V60: 1983–1991
+
+25 daterte NAOB-sitater kontrollert i åpnet ordartikkel, uten selvstendig kontroll av originalutgavene. LBK-kilder uten sidetall beholdt som LBK. Politisk avvisning av underkastelse skilt fra faktisk beklagelse; avkortede, nektende og utvidede former presisert. Alle tidligere data bevart ved strukturell likhetskontroll. 425 etterkontroller, 165 originalspråklige, 87 offentlige primærtekster, 160 sekundærkildesitater, 8 oversettelser, 3 historiske gjenfortellinger, 2 moderniserte gjengivelser.
+
+## Klisjétidslinjen – V61: 1990–1996
+
+30 nye etterkontroller: 28 daterte NAOB-sitater, ett retrospektivt produksjonsregister og én originalspråklig transkripsjon. Jan Wiese 1990 gjelder malermester, ikke ordtaket; utsatt. Substantivet jorde kontrollert via jorder. Sceneweb-tittelen er ikke et kontrollert originalmanus. NEG-transkripsjonen er ikke kollasjonert mot arkivoriginal. Alle tidligere data bevart ved strukturell likhetskontroll. 455 etterkontroller, 166 originalspråklige, 87 offentlige primærtekster, 189 sekundærkildesitater, 8 oversettelser, 3 historiske gjenfortellinger, 2 moderniserte gjengivelser.
