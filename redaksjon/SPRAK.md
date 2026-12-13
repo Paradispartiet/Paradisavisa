@@ -312,3 +312,7 @@ Ti nye etterkontroller: Braatens sceneanvisning i Den store barnedåpen (1925), 
 ## Klisjétidslinjen – V57: presse og litteratur 1929–1939
 
 28 nye etterkontroller av daterte NAOB-sitater. Skiller konkret kjøring fra overført innsatsmetafor, latin fra norsk oversettelsesbelegg, eldre stavemåter og politisk språkbruk fra faktiske politiske påstander. Tro og spille er utsatt på grunn av ustabil homonymoppløsning. Alle 1000 punkter, 187 vandringer, 20 familier og tidligere kilder er strukturelt bevart. 328 etterkontroller, 165 originalspråklige, 87 offentlige primærtekster, 63 sekundærkildesitater, 8 oversettelser, 3 historiske gjenfortellinger og 2 moderniserte gjengivelser. Ingen fysisk kollasjon.
+
+## Klisjétidslinjen – V58: presse og litteratur 1941–1960
+
+36 nye daterte NAOB-sitater, med skille mellom konkret boksing, overført språkbruk, ironi og grammatisk variant. Sandels rygg-belegg presisert som militærstrategisk sikring, ikke beskyttelse mot kritikk. Alternative homonymadresser i nye kontroller bevarer eldre kilder. Alle 1000 punkter, 187 vandringer og 20 familier bevart ved strukturell likhetskontroll. 364 etterkontroller, 165 originalspråklige, 87 offentlige primærtekster, 99 sekundærkildesitater, 8 oversettelser, 3 historiske gjenfortellinger, 2 moderniserte gjengivelser. Ingen fysisk kollasjon.
