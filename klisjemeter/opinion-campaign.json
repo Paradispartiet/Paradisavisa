@@ -2,7 +2,7 @@
   "schema_version": 1,
   "checked_date": "2026-12-13",
   "target": 100,
-  "selection": "Pilot: de to første lederartiklene og de to første kommentarene med eksplisitt egen redaksjonell rolle på hver av de tilgjengelige meningsoversiktene, i kildeorden. Eksterne skribenter utelatt. Ikke et representativt utvalg. Ingen erstatning av utilgjengelige tekster. V18: første to i hver separat sjangeroversikt for BT; Dagsavisen første to ledere og første to dokumenterte interne kommentatorer. BT-uttrekket er eldre enn øvrige aviser. Ikke sammenlign perioder. V19: Dagsavisens lederoversikt plass 3–7, alle beholdt; fire ytterligere kommentarer med dokumentert redaksjonell rolle fra kommentaroversikten. Kommentarutvalget er ikke dokumentert som uttømmende fortløpende utvalg.",
+  "selection": "Pilot: de to første lederartiklene og de to første kommentarene med eksplisitt egen redaksjonell rolle på hver av de tilgjengelige meningsoversiktene, i kildeorden. Eksterne skribenter utelatt. Ikke et representativt utvalg. Ingen erstatning av utilgjengelige tekster. V18: første to i hver separat sjangeroversikt for BT; Dagsavisen første to ledere og første to dokumenterte interne kommentatorer. BT-uttrekket er eldre enn øvrige aviser. Ikke sammenlign perioder. V19: Dagsavisens lederoversikt plass 3–7, alle beholdt; fire ytterligere kommentarer med dokumentert redaksjonell rolle fra kommentaroversikten. Kommentarutvalget er ikke dokumentert som uttømmende fortløpende utvalg. V20: en supplerende ABC Nyheter-kommentar identifisert i nettsøk; ikke en fortløpende eller representativ sekvens.",
   "method": "Mål leder og kommentar separat. Dokumenter rolle, dato, kilde og fullteksttilgang; avklar rett til systematisk analyse. Lønnsforhold er ikke dokumentert av byline. Ingen måling av betalingsmur-utdrag. Direkte sitater skilles ut; kandidater kontekstkontrolleres. Nyhetskampanjen fra V16 er separat. Åpen enkeltartikkel kan undersøkes manuelt i avgrenset pilot; ingen systematisk innhenting eller rettighetsavtale påstått.",
   "outlets": [
     {
@@ -37,6 +37,13 @@
       "role_source": "https://www.dagsavisen.no/lederartikler",
       "leader_source": "https://www.dagsavisen.no/lederartikler",
       "note": "To spaltister øverst i kommentaroversikten utelatt fordi byline ikke dokumenterer egen redaksjonell rolle."
+    },
+    {
+      "name": "ABC Nyheter",
+      "source": "https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975",
+      "role_source": "https://www.abcnyheter.no/author/thomas-vermes",
+      "status": "pilot",
+      "note": "Supplerende enkeltkommentar fra søk, ikke del av de fem opprinnelige avisers balanserte kvoter."
     }
   ],
   "articles": [
@@ -362,6 +369,19 @@
       "author": "Jo Moen Bredeveien",
       "role": "Debattredaktør",
       "role_source": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
+      "access": "open_manual",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "ABC Nyheter",
+      "genre": "Kommentar",
+      "rank": 1,
+      "title": "Var brexit virkelig så elendig?",
+      "url": "https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975",
+      "published": "2026-12-06",
+      "author": "Thomas Vermes",
+      "role": "Politisk kommentator i ABC Nyheter (søndager)",
+      "role_source": "https://www.abcnyheter.no/author/thomas-vermes",
       "access": "open_manual",
       "status": "unmeasured"
     }
