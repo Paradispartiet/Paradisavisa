@@ -348,3 +348,35 @@ Fire nye daterte NAOB-sitater fra 1981–1986. Samlet 400 etterkontroller (165 o
 ## Klisjétidslinjen – V65: 2005–2008
 
 25 nye etterkontroller, 18 daterte NAOB-sitater og 7 tekststeder i seks direkte nettartikler. To homonym/treffavvik utsatt. Nettartikler med senere oppdatering ikke kollasjonert mot første publisering. Alle tidligere data bevart ved strukturell likhetskontroll. 558 etterkontroller, 179 originalspråklige, 87 offentlige primærtekster, 279 sekundærkildesitater, 8 oversettelser, 3 historiske gjenfortellinger og 2 moderniserte gjengivelser.
+
+## Klisjétidslinjen – V66: 600 etterkontroller
+
+42 nye etterkontroller: 29 daterte NAOB-sitater, to oppføringer i retrospektiv partihistorikk og 11 direkte netttekster. Originaltrykk og samtidige valgplakater ikke kollasjonert. Alle tidligere data bevart ved strukturell likhetskontroll. 600 etterkontroller, 190 originalspråklige, 87 offentlige primærtekster, 310 sekundærkildesitater, 8 oversettelser, 3 historiske gjenfortellinger og 2 moderniserte gjengivelser.
+
+## Klisjétidslinjen – V67: 626 etterkontroller
+
+26 nye etterkontroller 2011–2013: 17 daterte NAOB-sitater, ett retrospektivt slagord og 8 direkte netttekster. Kanon-treffet utsatt. Alle tidligere data bevart ved strukturell likhetskontroll. 626 etterkontroller, 198 originalspråklige, 87 offentlige primærtekster, 328 sekundærkildesitater, 8 oversettelser, 3 historiske gjenfortellinger og 2 moderniserte gjengivelser. Originaltrykk ikke kollasjonert.
+
+## Klisjétidslinjen – V68: 645 etterkontroller
+
+V68: 19 nye tekstetterkontroller 2013–2016: 9 daterte NAOB-sitater, ett retrospektivt leksikonsitat, én modernisert salmegjengivelse, syv direkte digitale tekster og én offentlig primærtekst. Skiller tidsskriftåret 2014 fra nettpublisering i 2015, og språkbruk i 2014 fra gjengitt 1927-kasus. Grav_3 er feil homonym og ikke godkjent. Originaltrykk og taleopptak ikke kollasjonert. 645 etterkontroller, 205 originalspråklige, 88 offentlige primærtekster, 338 sekundærkildesitater, 3 moderniserte gjengivelser. Alle 1000 punkter, 187 vandringer, 20 familier og tidligere kilder beholdt ved strukturell likhetskontroll.
+
+## Klisjétidslinjen – V69: 669 etterkontroller
+
+V69: 24 nye tekstetterkontroller 2016–2020: 12 daterte NAOB-sitater, ett retrospektivt slagord og 11 direkte digitale tekststeder. Skiller negasjon, grammatisk variant, retrospektivt belegg og sitat fra faktapåstand. Rulle_4 og rute_1 viste feil homonymer; Bondelaget-siden utilgjengelig; disse punktene er ikke oppgradert. Originaltrykk ikke kollasjonert. 669 etterkontroller, 216 originalspråklige digitale utgaver og 351 sekundærkildesitater. Alle 1000 punkter, 187 vandringer, 20 familier og tidligere kilder beholdt ved strukturell likhetskontroll.
+
+## Klisjétidslinjen – V70: 700 etterkontroller
+
+V70: 31 nye tekstetterkontroller 2018–2022: 8 daterte NAOB-sitater, 22 direkte digitale tekststeder og én offentlig primærtekst. Skiller overskrift, bildetekst, sitat, engelsk originalform og norsk variant; gjeldende nettversjoner er ikke kollasjonert med første publisering. Hjemme_2 og ord_1 ga homonymavvik; BTs gutter-artikkel hadde endret overskrift og lå bak betalingsmur; Finansavisen og Dagbladet utilgjengelige. Disse punktene er ikke oppgradert. 700 etterkontroller, 238 originalspråklige digitale utgaver, 89 offentlige primærtekster og 359 sekundærkildesitater. Alle 1000 punkter, 187 vandringer, 20 familier og tidligere kilder beholdt ved strukturell likhetskontroll.
+
+## Klisjétidslinjen – V71: 725 etterkontroller
+
+V71: 25 nye tekstetterkontroller 2022–2024: 6 daterte NAOB-sitater, 16 direkte digitale tekststeder og tre offentlige primærtekster. Riktig substantivoppslag hjerte_2 dokumentert uten å endre tidligere kilde. Skiller republisering, oppdateringsdato, hendelsesdato, overskrift og variant fra opprinnelig tekst og opphav. Originaltrykk og opptak ikke kollasjonert. 725 etterkontroller, 254 originalspråklige digitale utgaver, 92 offentlige primærtekster og 365 sekundærkildesitater. Alle 1000 punkter, 187 vandringer, 20 familier og tidligere kilder beholdt ved strukturell likhetskontroll.
+
+## Klisjétidslinjen – V72: 753 etterkontroller
+
+V72: 28 nye tekstetterkontroller 2024–2026: 27 direkte digitale tekster og én offentlig primærtekst. Skiller negasjon, normative varianter, pressemelding, merket annonsebilag, gjengitte sitater, endret overskrift og publiseringsdato fra hendelsesdato. Bokomtalen hos Bonnier og vennskapsteksten hos Utforsk Sinnet er utsatt grunnet usikker datering av omtaleteksten og uklar oversettelsesstatus. Originaltrykk og opptak ikke kollasjonert. 753 etterkontroller, 281 originalspråklige digitale utgaver og 93 offentlige primærtekster. Alle 1000 punkter, 187 vandringer, 20 familier og tidligere kilder beholdt ved strukturell likhetskontroll.
+
+## Klisjétidslinjen – V73: 774 etterkontroller
+
+V73: 21 nye tekstetterkontroller 2025–2026: 18 direkte digitale tekststeder og 3 offentlige primærtekster. Korrigerer quiznummer fra 5 til 10 i Hedalen, beholder tidligere kildebeskrivelse og oppgir korrekt plassering i etterkontrollen; skiller arrangementsdato fra publiseringsdato, overskrift fra kildeutsagn og normativ eller kritisk omtale fra verifisert faktapåstand. Permakulturforeningen og KNS blokkerte innsyn, E24 og Netthandel.no var utilgjengelige; disse punktene er ikke oppgradert. Originaltrykk og opptak ikke kollasjonert. 774 etterkontroller, 299 originalspråklige digitale utgaver og 96 offentlige primærtekster. Alle 1000 punkter, 187 vandringer, 20 familier og tidligere kilder beholdt ved strukturell likhetskontroll.
