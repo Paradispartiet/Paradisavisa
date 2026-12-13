@@ -1,3 +1,7 @@
+# ERSTATTET – alle seks opprinnelige kandidater avvist av redaktøren
+
+Se revidert kandidatregister. Ingen av de følgende sakene skal aktiveres uten nytt eksplisitt valg.
+
 # Desemberpulje 10 – søndag 13. desember 2026
 
 Redaksjonelt kandidatregister. Kontrollert mot main: 36 nyhetsartikler, 102 notiser, 19 kultur- og 8 sportsoppføringer. Fem kandidater uten direkte tematisk treff i de publiserte registrene; G20-saken har en tidligere notis om IMF/Verdensbanken, men ny selvstendig vinkling. Ingen av de tidligere trukne helsesakene gjeninnføres. Ingen publiseringsgodkjenning.
