@@ -42,7 +42,7 @@
       "imageReady": false,
       "approved": false,
       "structuredDataSha1": "4a0c13f6c7649a97684a2da9bbca314ee5d7937a",
-      "checksumPolicy": "current Commons imageinfo SHA-1, URL, bytes and dimensions must match; retain original structured-data checksum separately"
+      "checksumPolicy": "exact Commons title; canonical imageinfo original URL constrained to HTTPS upload.wikimedia.org and exact original filename; SHA-1, size and dimensions must match current revision"
     }
   }
 ]

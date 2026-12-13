@@ -20,7 +20,13 @@ def main():
     pages=metadata["query"]["pages"]
     require(len(pages)==1 and pages[0]["title"]=="File:"+p["filename"],"Wrong file metadata")
     info=pages[0]["imageinfo"][0]
-    require(unquote(info["url"])==unquote(p["src"]),"Original URL mismatch")
+    original=urlparse(info["url"])
+    require(original.scheme=="https" and original.netloc=="upload.wikimedia.org" and not original.query and not original.fragment,"Unexpected original host or URL")
+    expected_filename=p["filename"].replace(" ","_")
+    require(re.fullmatch(r"/wikipedia/commons/[0-9a-f]/[0-9a-f]{2}/[^/]+",unquote(original.path)) is not None,"Unexpected original path")
+    require(unquote(original.path.rsplit("/",1)[-1])==expected_filename,"Unexpected original filename")
+    p["requestedOriginalUrl"]=p["src"]
+    p["src"]=info["url"]
     require(re.fullmatch(r"[0-9a-fA-F]{40}",info["sha1"]) is not None,"Invalid API SHA-1")
     require([info["width"],info["height"]]==p["originalSize"],"API dimensions mismatch")
     with urlopen(Request(p["src"],headers={"User-Agent":"Paradisavisa/1.0 (editorial media import; https://github.com/Paradispartiet/Paradisavisa)"}),timeout=90) as f:

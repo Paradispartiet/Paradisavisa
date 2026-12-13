@@ -5,3 +5,7 @@ Redaktøren valgte kun sak 5 til produksjon. Ingen publiseringsgodkjenning. IMO 
 ## Importrettelse
 
 Første import avvist av SHA-1-kontrollen. Strukturert Commons-metadata viser den opprinnelig registrerte kontrollsummen, men nedlastet fil samsvarte ikke. Importen krever nå uavhengig samsvar med gjeldende imageinfo for nøyaktig filnavn, original-URL, dimensjoner, byteantall og SHA-1. Tidligere kontrollsum beholdes separat; ingen ukontrollert fil aksepteres. Filrevisjon og faktisk kontrollsum registreres etter bestått import. Visuell sluttkontroll gjenstår.
+
+## Andre importrettelse
+
+Andre import avvist på URL-sammenligningen. Commons-kildesiden og originalmotivet åpnet på nytt, med bekreftet fotograf og CC BY 4.0. Importen bruker nå kanonisk originaladresse fra API-et etter kontroll av eksakt filnavn, HTTPS, Wikimedia-vert og originalfilens stistruktur. Tidligere adresse lagres separat. Uendret krav om korrekt SHA-1, byteantall, dimensjoner og dekoding. Redaktøren har godkjent publisering av kun sak 5. Visuell sluttkontroll av importert fil gjenstår.
