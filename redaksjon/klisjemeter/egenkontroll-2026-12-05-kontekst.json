@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "source_revision": "8449e5375f3079622cf515f73cf6409049a95914",
+  "register_revision": "a7028ea78508f0caaa159592fc01ab90c65ded91",
+  "candidate_snapshot_blob": "cdc7597b382ab3b195ce24839af682b2c7c0b235",
+  "reviewed_at": "2026-12-13",
+  "method": "Manuell kontekstgjennomgang av alle kandidatforekomster; vurdering av egen redaksjonell klisjebruk, ikke intervjuobjekters kvalitet. Avsnittsnummer regnet uten kildenoter. Ingen endring av tidligere kandidatmåling.",
+  "totals": {
+    "reviewed": 13,
+    "fagterm": 4,
+    "omtale": 8,
+    "direkte_sitat": 1,
+    "confirmed_editorial": 0
+  },
+  "judgments": [
+    {
+      "path": "artikler/2026-12-05-baerekraftig-hva-skal-vare-20261204.html",
+      "source_blob": "0e59e3aff12e6cca678d605df9b1169653dd57db",
+      "field": "body",
+      "paragraph": 4,
+      "entry_id": "kl-00922",
+      "classification": "fagterm",
+      "reason": "Betegnelse i gjengivelse av EU-direktivets formål; ikke en løs retorisk erstatning for konkret forklaring.",
+      "confirmed_editorial": false
+    },
+    {
+      "path": "artikler/2026-12-05-baerekraftig-hva-skal-vare-20261204.html",
+      "source_blob": "0e59e3aff12e6cca678d605df9b1169653dd57db",
+      "field": "body",
+      "paragraph": 7,
+      "entry_id": "kl-00929",
+      "classification": "fagterm",
+      "reason": "Begrepet forklares med konkret vilkår om villedende markedsføring.",
+      "confirmed_editorial": false
+    },
+    {
+      "path": "artikler/2026-12-05-baerekraftig-hva-skal-vare-20261204.html",
+      "source_blob": "0e59e3aff12e6cca678d605df9b1169653dd57db",
+      "field": "body",
+      "paragraph": 8,
+      "entry_id": "kl-00930",
+      "classification": "fagterm",
+      "reason": "Avgrenset regnskapsbegrep for utslipp knyttet til forbruk.",
+      "confirmed_editorial": false
+    },
+    {
+      "path": "artikler/2026-12-05-baerekraftig-hva-skal-vare-20261204.html",
+      "source_blob": "0e59e3aff12e6cca678d605df9b1169653dd57db",
+      "field": "body",
+      "paragraph": 12,
+      "entry_id": "kl-00930",
+      "classification": "fagterm",
+      "reason": "Avgrenset mål for samlet utslippsbelastning ved anskaffelser.",
+      "confirmed_editorial": false
+    },
+    {
+      "path": "artikler/2026-12-05-fremtidsrettet-hvem-eier-fremtiden-20261204.html",
+      "source_blob": "d72907a563c312cccdd5b2420cbc440b756aec52",
+      "field": "body",
+      "paragraph": 19,
+      "entry_id": "kl-00045",
+      "classification": "omtale",
+      "reason": "Navngitt oppføring i klisjébiblioteket, gjenstand for analyse.",
+      "confirmed_editorial": false
+    },
+    {
+      "path": "artikler/2026-12-05-fremtidsrettet-hvem-eier-fremtiden-20261204.html",
+      "source_blob": "d72907a563c312cccdd5b2420cbc440b756aec52",
+      "field": "body",
+      "paragraph": 19,
+      "entry_id": "kl-00100",
+      "classification": "omtale",
+      "reason": "Navngitt oppføring i klisjébiblioteket, gjenstand for analyse.",
+      "confirmed_editorial": false
+    },
+    {
+      "path": "artikler/2026-12-05-robust-nar-mennesket-skal-tilpasses-systemet-20261204.html",
+      "source_blob": "59a002fa77c3eebf425a0f295359bd101cc52574",
+      "field": "body",
+      "paragraph": 30,
+      "entry_id": "kl-00003",
+      "classification": "omtale",
+      "reason": "Ordtaket introduseres for å drøfte begrensninger, ikke som artikkelens egen generalisering.",
+      "confirmed_editorial": false
+    },
+    {
+      "path": "artikler/2026-12-05-robust-nar-mennesket-skal-tilpasses-systemet-20261204.html",
+      "source_blob": "59a002fa77c3eebf425a0f295359bd101cc52574",
+      "field": "body",
+      "paragraph": 31,
+      "entry_id": "kl-00080",
+      "classification": "omtale",
+      "reason": "Ordtaket introduseres og problematiseres med eksempel på alternative forbindelser.",
+      "confirmed_editorial": false
+    },
+    {
+      "path": "artikler/2026-12-05-vi-ma-ta-ansvar-20261204.html",
+      "source_blob": "62a6a41cdce398871c70db3f4b51dbce87968aed",
+      "field": "body",
+      "paragraph": 1,
+      "entry_id": "kl-00103",
+      "classification": "omtale",
+      "reason": "Konstruert eksempel på hva forskjellige avsendere kan si.",
+      "confirmed_editorial": false
+    },
+    {
+      "path": "artikler/2026-12-05-vi-ma-ta-ansvar-20261204.html",
+      "source_blob": "62a6a41cdce398871c70db3f4b51dbce87968aed",
+      "field": "body",
+      "paragraph": 18,
+      "entry_id": "kl-00078",
+      "classification": "omtale",
+      "reason": "Uttrykket omtales eksplisitt som oppføring og analyseres.",
+      "confirmed_editorial": false
+    },
+    {
+      "path": "artikler/2026-12-05-vi-ma-ta-ansvar-20261204.html",
+      "source_blob": "62a6a41cdce398871c70db3f4b51dbce87968aed",
+      "field": "body",
+      "paragraph": 21,
+      "entry_id": "kl-00103",
+      "classification": "omtale",
+      "reason": "Uttrykket nevnes som formulering artikkelen vil erstatte med presise spørsmål.",
+      "confirmed_editorial": false
+    },
+    {
+      "path": "artikler/2026-12-05-vi-ma-ta-ansvar-20261204.html",
+      "source_blob": "62a6a41cdce398871c70db3f4b51dbce87968aed",
+      "field": "headline",
+      "paragraph": null,
+      "entry_id": "kl-00103",
+      "classification": "omtale",
+      "reason": "Overskriften markerer uttrykket som sitert analysegjenstand og stiller et kritisk spørsmål.",
+      "confirmed_editorial": false
+    },
+    {
+      "path": "artikler/2026-12-05-samme-bat-ulik-risiko-20261204.html",
+      "source_blob": "18c49ee8d77649ae1e4ae1acd570209fa4c08b2d",
+      "field": "body",
+      "paragraph": 8,
+      "entry_id": "kl-00079",
+      "classification": "direkte_sitat",
+      "reason": "Gjengitt parlamentarisk ytring fra 21. november 2024; ikke journalistens egen formulering.",
+      "confirmed_editorial": false
+    }
+  ]
+}
