@@ -348,3 +348,7 @@ Fire nye daterte NAOB-sitater fra 1981–1986. Samlet 400 etterkontroller (165 o
 ## Klisjétidslinjen – V65: 2005–2008
 
 25 nye etterkontroller, 18 daterte NAOB-sitater og 7 tekststeder i seks direkte nettartikler. To homonym/treffavvik utsatt. Nettartikler med senere oppdatering ikke kollasjonert mot første publisering. Alle tidligere data bevart ved strukturell likhetskontroll. 558 etterkontroller, 179 originalspråklige, 87 offentlige primærtekster, 279 sekundærkildesitater, 8 oversettelser, 3 historiske gjenfortellinger og 2 moderniserte gjengivelser.
+
+## Klisjétidslinjen – V66: 600 etterkontroller
+
+42 nye etterkontroller: 29 daterte NAOB-sitater, to oppføringer i retrospektiv partihistorikk og 11 direkte netttekster. Originaltrykk og samtidige valgplakater ikke kollasjonert. Alle tidligere data bevart ved strukturell likhetskontroll. 600 etterkontroller, 190 originalspråklige, 87 offentlige primærtekster, 310 sekundærkildesitater, 8 oversettelser, 3 historiske gjenfortellinger og 2 moderniserte gjengivelser.
