@@ -3,7 +3,8 @@
  const {groups,evaluate}=window.Medieobservatorium,$=id=>document.getElementById(id);
  const node=(tag,txt)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;return n;};
  const meter=$("mo-meter"),criteria=$("mo-criteria"),status=$("mo-status"),result=$("mo-result"),review=$("mo-reviewed"),source=$("mo-text");
- const drafts=new Map();
+ const drafts=new Map(), candidateResult=$("mo-candidates"), candidateStatus=$("mo-scan-status");
+ function clearCandidates(){candidateResult.replaceChildren();candidateStatus.textContent="";}
  function group(){return groups.find(g=>g.id===meter.value);}
  function invalidate(){status.textContent="";result.replaceChildren();review.checked=false;}
  function render(){
@@ -26,11 +27,41 @@
  }
  for(const g of groups){const o=node("option",g.name);o.value=g.id;meter.append(o);}
  meter.addEventListener("change",render);
- source.addEventListener("input",()=>{drafts.clear();render();});
- $("mo-voice").addEventListener("change",()=>{drafts.clear();render();});
+ source.addEventListener("input",()=>{drafts.clear();clearCandidates();render();});
+ $("mo-voice").addEventListener("change",()=>{drafts.clear();clearCandidates();render();});
  for(const id of ["mo-title","mo-medium","mo-author","mo-genre","mo-url","mo-date"])$(id).addEventListener("input",invalidate);
  review.addEventListener("change",()=>{status.textContent="";result.replaceChildren();});
- $("mo-clear").addEventListener("click",()=>{for(const id of ["mo-title","mo-medium","mo-author","mo-url","mo-date","mo-text"])$(id).value="";$("mo-voice").selectedIndex=0;$("mo-genre").selectedIndex=0;drafts.clear();render();});
+ $("mo-clear").addEventListener("click",()=>{for(const id of ["mo-title","mo-medium","mo-author","mo-url","mo-date","mo-text"])$(id).value="";$("mo-voice").selectedIndex=0;$("mo-genre").selectedIndex=0;drafts.clear();clearCandidates();render();});
+ $("mo-scan").addEventListener("click",()=>{
+  clearCandidates();
+  try{
+   if(!source.value.trim())throw Error("Legg inn analysetekst først.");
+   const hits=window.MedieKandidater.detect(source.value,groups);
+   candidateStatus.textContent=hits.length+" kandidatsignaler. Ikke bekreftede funn; fravær av signal er ikke fravær av fenomen.";
+   for(const g of groups){
+    const details=node("details"),found=hits.filter(h=>h.meter===g.id);
+    details.append(node("summary",g.name+" – "+found.length+" kandidater"));
+    const list=node("ol");
+    for(const h of found){
+     const li=node("li"),button=node("button","Bruk signal som foreløpig tekstbelegg");
+     button.type="button";
+     li.append(node("strong",g.criteria.find(c=>c[0]===h.id)[1]+": "+h.match),node("p",h.context),node("p",h.flags.length?h.flags.join(" · "):"Kontekst og kildebelegg må vurderes."),button);
+     button.addEventListener("click",()=>{
+      meter.value=g.id;render();
+      const field=$("mo-evidence-"+h.id);
+      if(field.value&&field.value!==h.context){
+       candidateStatus.textContent="Eksisterende tekstbelegg beholdt. Tøm feltet manuelt før du velger et annet.";field.closest("details").open=true;field.focus();return;
+      }
+      // Context is a contiguous substring, but the human chooses the final evidence.
+      field.value=h.context;field.dispatchEvent(new Event("input",{bubbles:true}));
+      field.closest("details").open=true;field.focus();
+     });
+     list.append(li);
+    }
+    details.append(list);candidateResult.append(details);
+   }
+  }catch(e){candidateStatus.textContent=e.message;}
+ });
  $("mo-run").addEventListener("click",()=>{
   result.replaceChildren();status.textContent="";
   try{
