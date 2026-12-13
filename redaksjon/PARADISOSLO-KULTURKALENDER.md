@@ -14,3 +14,6 @@ To statiske sider, delt kalenderregister, fem fremtidige dokumenterte forestilli
 
 ## Fase 2
 Første pilotkontroll og to eksisterende CI-jobber bestått. Fire konserter fra Oslo Spektrum og John Dee lagt til manuelt (9 oppføringer totalt). Rockefeller oppgir motstridende dørtider, derfor ikke oppgitt starttid. Lokale kommunale kildelenker på ParadisOslo er redaksjonelle tips, ikke egne artikler. Locl-adapter bygger på offentlig OpenAPI https://locl.no/openapi.json, med særskilt prøvejobb som kun lagrer CI-artifakter, ikke offentlige data. Eksakt dublettkontroll; semantiske dubletter og avlysningssamordning må vurderes før aktivering. Ingen Facebook-innhenting.
+
+## Fase 3
+Fase 2: 6/6 kalendertester og 7/7 adaptertester bestått; første faktiske Locl-kall avvist HTTP 429 (run 49122007607). Ingen data hentet, ingen ny automatisk forespørsel på PR. Ekstern prøve er nå manuell og dokumenterer 429 uten omgåelse eller gjentatte kall. Ikke tolke grønn adaptertest som godkjent API-tilgang. 11 nye arrangementer kontrollert mot Operaen og Oslo kommune: 9 utsolgte Nøtteknekker-forestillinger, ett gratis danseverksted, én gratis julekonsert. Totalt 20. Fem daterte lokale kildetips i eget register med tema, sted og kilde; ikke egenproduserte artikler. Nye tester skrevet, ikke kjørt ennå. Offentlig aktivering gjenstår.
