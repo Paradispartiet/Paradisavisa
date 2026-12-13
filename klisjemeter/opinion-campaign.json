@@ -2,8 +2,8 @@
   "schema_version": 1,
   "checked_date": "2026-12-13",
   "target": 100,
-  "selection": "Pilot: de to første lederartiklene og de to første kommentarene med eksplisitt egen redaksjonell rolle på hver av de tilgjengelige meningsoversiktene, i kildeorden. Eksterne skribenter utelatt. Ikke et representativt utvalg. Ingen erstatning av utilgjengelige tekster.",
-  "method": "Mål leder og kommentar separat. Dokumenter rolle, dato, kilde og fullteksttilgang; avklar rett til systematisk analyse. Lønnsforhold er ikke dokumentert av byline. Ingen måling av betalingsmur-utdrag. Direkte sitater skilles ut; kandidater kontekstkontrolleres. Nyhetskampanjen fra V16 er separat.",
+  "selection": "Pilot: de to første lederartiklene og de to første kommentarene med eksplisitt egen redaksjonell rolle på hver av de tilgjengelige meningsoversiktene, i kildeorden. Eksterne skribenter utelatt. Ikke et representativt utvalg. Ingen erstatning av utilgjengelige tekster. V18: første to i hver separat sjangeroversikt for BT; Dagsavisen første to ledere og første to dokumenterte interne kommentatorer. BT-uttrekket er eldre enn øvrige aviser. Ikke sammenlign perioder.",
+  "method": "Mål leder og kommentar separat. Dokumenter rolle, dato, kilde og fullteksttilgang; avklar rett til systematisk analyse. Lønnsforhold er ikke dokumentert av byline. Ingen måling av betalingsmur-utdrag. Direkte sitater skilles ut; kandidater kontekstkontrolleres. Nyhetskampanjen fra V16 er separat. Åpen enkeltartikkel kan undersøkes manuelt i avgrenset pilot; ingen systematisk innhenting eller rettighetsavtale påstått.",
   "outlets": [
     {
       "name": "Aftenposten",
@@ -24,11 +24,19 @@
     },
     {
       "name": "Bergens Tidende",
-      "status": "planned"
+      "status": "pilot",
+      "source": "https://www.bt.no/btmeninger",
+      "role_source": "https://www.bt.no/btmeninger/kommentar",
+      "leader_source": "https://www.bt.no/btmeninger/leder",
+      "note": "Arkivvisningene gir eldre tekster; ikke samme tidsperiode som Dagsavisen."
     },
     {
       "name": "Dagsavisen",
-      "status": "planned"
+      "status": "pilot",
+      "source": "https://www.dagsavisen.no/kommentar/",
+      "role_source": "https://www.dagsavisen.no/lederartikler",
+      "leader_source": "https://www.dagsavisen.no/lederartikler",
+      "note": "To spaltister øverst i kommentaroversikten utelatt fordi byline ikke dokumenterer egen redaksjonell rolle."
     }
   ],
   "articles": [
@@ -133,6 +141,110 @@
       "author": null,
       "role": "VG mener / Leder",
       "role_source": "https://www.vg.no/nyheter/i/R19BQO/bedre-lykke-neste-gang",
+      "access": "paywall",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "Bergens Tidende",
+      "genre": "Leder",
+      "rank": 1,
+      "title": "Det burde ikkje vere vanskeleg å avvise holocaust-fornekting",
+      "url": "https://www.bt.no/btmeninger/leder/i/7P0moW/det-burde-ikkje-vere-vanskeleg-aa-avvise-holocaust-fornekting",
+      "published": "2026-11-17",
+      "author": null,
+      "role": "Leder / Bergens Tidende",
+      "role_source": "https://www.bt.no/btmeninger/leder/i/7P0moW/det-burde-ikkje-vere-vanskeleg-aa-avvise-holocaust-fornekting",
+      "access": "paywall",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "Bergens Tidende",
+      "genre": "Leder",
+      "rank": 2,
+      "title": "«Luftfartstilsynet er ute av kontroll»",
+      "url": "https://www.bt.no/btmeninger/leder/i/VgVxKJ/luftfartstilsynet-er-ute-av-kontroll",
+      "published": "2026-10-30",
+      "author": null,
+      "role": "Leder / Bergens Tidende",
+      "role_source": "https://www.bt.no/btmeninger/leder/i/VgVxKJ/luftfartstilsynet-er-ute-av-kontroll",
+      "access": "paywall",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "Bergens Tidende",
+      "genre": "Kommentar",
+      "rank": 1,
+      "title": "Det er kanskje humor. Men er det interessant?",
+      "url": "https://www.bt.no/btmeninger/kommentar/i/ARdv1z/kalenderen-sexy-sosialister-avdekker-identitetskrise-i-sv-og-en-gammel-kvinnekrangel-pengene-skal-gaa-til-roedt-og-sv-men-de-takker-nei-og-kvinnefronten-raser",
+      "published": "2026-11-15",
+      "author": "Eirin Eikefjord",
+      "role": "Politisk redaktør i BT",
+      "role_source": "https://www.bt.no/btmeninger/kommentar/i/ARdv1z/kalenderen-sexy-sosialister-avdekker-identitetskrise-i-sv-og-en-gammel-kvinnekrangel-pengene-skal-gaa-til-roedt-og-sv-men-de-takker-nei-og-kvinnefronten-raser",
+      "access": "paywall",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "Bergens Tidende",
+      "genre": "Kommentar",
+      "rank": 2,
+      "title": "– Jeg er usikker på om jeg har kastet vekk livet ved å lese disse 3500 sidene",
+      "url": "https://www.bt.no/btmeninger/kommentar/i/7PlbV8/forfatter-karl-ove-knausgaard-er-ute-med-boken-underjordisk-den-siste-i-morgenstjernen-serien",
+      "published": "2026-11-14",
+      "author": "Kjetil Kopren Ullebø",
+      "role": "Kommentator i BT",
+      "role_source": "https://www.bt.no/btmeninger/kommentar/i/7PlbV8/forfatter-karl-ove-knausgaard-er-ute-med-boken-underjordisk-den-siste-i-morgenstjernen-serien",
+      "access": "paywall",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "Dagsavisen",
+      "genre": "Leder",
+      "rank": 1,
+      "title": "Vi kjøpslår ikke om norsk statsborgerskap, Frp",
+      "url": "https://www.dagsavisen.no/kommentar/vi-kjopslar-ikke-om-norsk-statsborgerskap-frp/10680263",
+      "published": "2026-12-11",
+      "author": null,
+      "role": "Leder / Dagsavisen mener",
+      "role_source": "https://www.dagsavisen.no/kommentar/vi-kjopslar-ikke-om-norsk-statsborgerskap-frp/10680263",
+      "access": "open_manual",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "Dagsavisen",
+      "genre": "Leder",
+      "rank": 2,
+      "title": "God beslutning, Fürst Haugen!",
+      "url": "https://www.dagsavisen.no/lederartikler/god-beslutning-fuerst-haugen/10675405",
+      "published": "2026-12-09",
+      "author": null,
+      "role": "Leder / Dagsavisen mener",
+      "role_source": "https://www.dagsavisen.no/lederartikler/god-beslutning-fuerst-haugen/10675405",
+      "access": "open_manual",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "Dagsavisen",
+      "genre": "Kommentar",
+      "rank": 1,
+      "title": "Et valg for tiden vi lever i",
+      "url": "https://www.dagsavisen.no/kommentar/et-valg-for-tiden-vi-lever-i/10671055",
+      "published": "2026-12-10",
+      "author": "Helle Lyng Svendsen",
+      "role": "Kommentator i Dagsavisen",
+      "role_source": "https://www.dagsavisen.no/kommentar/et-valg-for-tiden-vi-lever-i/10671055",
+      "access": "paywall",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "Dagsavisen",
+      "genre": "Kommentar",
+      "rank": 2,
+      "title": "Hard kamp i den rødgrønne leiren",
+      "url": "https://www.dagsavisen.no/kommentar/hard-kamp-i-den-rodgronne-leiren/10672674",
+      "published": "2026-12-09",
+      "author": "Kristian Skard",
+      "role": "Politisk redaktør",
+      "role_source": "https://www.dagsavisen.no/kommentar/hard-kamp-i-den-rodgronne-leiren/10672674",
       "access": "paywall",
       "status": "unmeasured"
     }
