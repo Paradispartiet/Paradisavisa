@@ -3,10 +3,13 @@
  const {groups,evaluate}=window.Medieobservatorium,$=id=>document.getElementById(id);
  const node=(tag,txt)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;return n;};
  const meter=$("mo-meter"),criteria=$("mo-criteria"),status=$("mo-status"),result=$("mo-result"),review=$("mo-reviewed"),source=$("mo-text");
+ let archive=[],lastMeasurement=null;
+ const archiveApi=window.MedieArkiv;
  const drafts=new Map(), candidateResult=$("mo-candidates"), candidateStatus=$("mo-scan-status");
  function clearCandidates(){candidateResult.replaceChildren();candidateStatus.textContent="";}
  function group(){return groups.find(g=>g.id===meter.value);}
- function invalidate(){status.textContent="";result.replaceChildren();review.checked=false;}
+ function clearProfile(){lastMeasurement=null;$("mo-save").disabled=true;status.textContent="";result.replaceChildren();}
+ function invalidate(){clearProfile();review.checked=false;}
  function render(){
   criteria.replaceChildren();
   for(const [id,name,description] of group().criteria){
@@ -30,7 +33,7 @@
  source.addEventListener("input",()=>{drafts.clear();clearCandidates();render();});
  $("mo-voice").addEventListener("change",()=>{drafts.clear();clearCandidates();render();});
  for(const id of ["mo-title","mo-medium","mo-author","mo-genre","mo-url","mo-date"])$(id).addEventListener("input",invalidate);
- review.addEventListener("change",()=>{status.textContent="";result.replaceChildren();});
+ review.addEventListener("change",clearProfile);
  $("mo-clear").addEventListener("click",()=>{for(const id of ["mo-title","mo-medium","mo-author","mo-url","mo-date","mo-text"])$(id).value="";$("mo-voice").selectedIndex=0;$("mo-genre").selectedIndex=0;drafts.clear();clearCandidates();render();});
  $("mo-scan").addEventListener("click",()=>{
   clearCandidates();
@@ -63,7 +66,7 @@
   }catch(e){candidateStatus.textContent=e.message;}
  });
  $("mo-run").addEventListener("click",()=>{
-  result.replaceChildren();status.textContent="";
+  clearProfile();
   try{
    if(!review.checked)throw Error("Bekreft gjennomgang og tekststemme først.");
    const ratings=group().criteria.map(([id])=>{const v=$("mo-level-"+id).value;return {id,level:v===""?null:Number(v),evidence:$("mo-evidence-"+id).value,note:$("mo-note-"+id).value};});
@@ -73,7 +76,53 @@
    const list=node("ul");
    for(const a of r.rows.filter(a=>a.level>0)){const li=node("li");li.append(node("strong",group().criteria.find(c=>c[0]===a.id)[1]+" – "+a.level+"/3"),node("p",a.evidence),node("p",a.note));list.append(li);}
    result.append(list);
+   lastMeasurement=r;$("mo-save").disabled=r.score===null;
   }catch(e){status.textContent=e.message;}
  });
+ function meta(){return Object.fromEntries(["title","medium","author","url","date","genre","voice"].map(id=>[id,$("mo-"+id).value]));}
+ function refreshArchive(){
+  $("mo-archive-count").textContent=archive.length+" målinger";
+  $("mo-export").disabled=!archive.length;
+  $("mo-stats").replaceChildren();
+  const list=$("mo-archive-list");list.replaceChildren();
+  for(const r of archive){
+   const p=node("p"),link=node("a",r.title);link.href=r.url;link.target="_blank";link.rel="noopener noreferrer";
+   p.append(link,document.createTextNode(" · "+r.medium+" · "+r.author+" · "+r.date+" · "+r.voice+" · "+groups.find(g=>g.id===r.meter).name+" "+r.score+"/100"));list.append(p);
+  }
+ }
+ $("mo-save").addEventListener("click",()=>{
+  try{
+   if(!lastMeasurement)throw Error("Beregn profil først.");
+   const row=archiveApi.fromMeasurement(meta(),lastMeasurement);
+   archive=archiveApi.merge(archive,[row]);refreshArchive();
+   $("mo-archive-status").textContent="Profil registrert i økten.";
+  }catch(e){$("mo-archive-status").textContent=e.message;}
+ });
+ $("mo-export").addEventListener("click",()=>{
+  try{
+   const href=URL.createObjectURL(new Blob([archiveApi.exportArchive(archive)],{type:"application/json"})),link=node("a");
+   link.href=href;link.download="medieobservatorium.json";document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(href),1000);
+   $("mo-archive-status").textContent="Målefil klargjort.";
+  }catch(e){$("mo-archive-status").textContent=e.message;}
+ });
+ $("mo-import").addEventListener("change",async()=>{
+  const input=$("mo-import"),file=input.files[0];if(!file)return;
+  try{
+   if(file.size>10000000)throw Error("For stor målefil.");
+   archive=archiveApi.importArchive(await file.text(),archive);refreshArchive();
+   $("mo-archive-status").textContent="Målefil importert. Målingene er ikke uavhengig etterkontrollert.";
+  }catch(e){$("mo-archive-status").textContent=e.message;}finally{input.value="";}
+ });
+ $("mo-compare").addEventListener("click",()=>{
+  const out=$("mo-stats");out.replaceChildren();
+  const month=$("mo-month").value;if(!month){out.textContent="Velg måned først.";return;}
+  const filter={meter:meter.value,genre:$("mo-genre").value,voice:$("mo-voice").value,month};
+  const rows=archiveApi.summarize(archive,filter);
+  out.append(node("p",group().name+" · "+filter.genre+" · "+filter.voice+" · "+month));
+  if(!rows.length){out.append(node("p","Ingen målinger i utvalget."));return;}
+  const list=node("ul");for(const r of rows)list.append(node("li",r.medium+": "+r.mean+"/100 · "+r.n+" artikler"));out.append(list);
+ });
+ for(const id of ["mo-month","mo-meter","mo-genre","mo-voice"])$(id).addEventListener("change",()=>$("mo-stats").replaceChildren());
+ refreshArchive();
  render();
 })();
