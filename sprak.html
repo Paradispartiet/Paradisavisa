@@ -39,6 +39,11 @@
           <button id="km-import" type="button">Hent foreløpig artikkeluttrekk</button>
           <p id="km-import-status" role="status"></p>
         </details>
+        <details><summary>Artikkelkø – dokumentert utvalg</summary>
+          <p>Et fast kildeutvalg, ikke en løpende strøm. Byrå- og partnerstoff holdes utenfor egenredaksjonell måling. Ingen artikkel er målt bare fordi den står i køen.</p>
+          <div id="km-source-queue" aria-live="polite">Laster artikkelutvalg …</div>
+          <p id="km-queue-status" role="status"></p>
+        </details>
         <label for="km-text">Journalistens egen tekst (uten direkte sitater)</label>
         <textarea id="km-text" rows="7" maxlength="50000" placeholder="Lim inn brødtekst uten overskrift, sitater eller sideelementer"></textarea>
         <label for="km-quotes">Direkte sitater (valgfritt)</label>
