@@ -320,3 +320,7 @@ Ti nye etterkontroller: Braatens sceneanvisning i Den store barnedåpen (1925), 
 ## Klisjétidslinjen – V59: presse og litteratur 1962–1979
 
 32 nye daterte NAOB-sitater, kontrollert i åpnet ordartikkel. Fotballmetafor 1972 skilt fra boksebelegg 1947. Kake, nu og lys utsatt på grunn av ustabil homonymoppløsning. Alle tidligere data bevart ved strukturell likhetskontroll. 396 etterkontroller, 165 originalspråklige, 87 offentlige primærtekster, 131 sekundærkildesitater, 8 oversettelser, 3 historiske gjenfortellinger og 2 moderniserte gjengivelser. Ingen fysisk kollasjon.
+
+### V59.1 – 400 tekstetterkontroller
+
+Fire nye daterte NAOB-sitater fra 1981–1986. Samlet 400 etterkontroller (165 originalspråklige, 87 offentlige primærtekster, 135 sekundærkildesitater, 8 oversettelser, 3 historiske gjenfortellinger og 2 moderniserte gjengivelser). Alle 1000 punkter, 187 vandringer og 20 familier bevart. Originalutgavene ikke kontrollert.
