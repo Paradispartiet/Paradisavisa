@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-12-13",
+  "target": 100,
+  "selection": "Pilot: de to første lederartiklene og de to første kommentarene med eksplisitt egen redaksjonell rolle på hver av de tilgjengelige meningsoversiktene, i kildeorden. Eksterne skribenter utelatt. Ikke et representativt utvalg. Ingen erstatning av utilgjengelige tekster.",
+  "method": "Mål leder og kommentar separat. Dokumenter rolle, dato, kilde og fullteksttilgang; avklar rett til systematisk analyse. Lønnsforhold er ikke dokumentert av byline. Ingen måling av betalingsmur-utdrag. Direkte sitater skilles ut; kandidater kontekstkontrolleres. Nyhetskampanjen fra V16 er separat.",
+  "outlets": [
+    {
+      "name": "Aftenposten",
+      "source": "https://www.aftenposten.no/meninger",
+      "role_source": "https://www.aftenposten.no/slik-jobber-vi-i-aftenposten/i/bgAArq/de-fleste-artikler-i-aftenposten-er-signert-unntaket-er-lederartikkelen",
+      "status": "pilot"
+    },
+    {
+      "name": "VG",
+      "source": "https://www.vg.no/meninger",
+      "role_source": "https://www.vg.no/informasjon/ofte-stilte-sporsmal",
+      "status": "pilot"
+    },
+    {
+      "name": "Dagbladet",
+      "source": "https://www.dagbladet.no/meninger",
+      "status": "discovery_blocked"
+    },
+    {
+      "name": "Bergens Tidende",
+      "status": "planned"
+    },
+    {
+      "name": "Dagsavisen",
+      "status": "planned"
+    }
+  ],
+  "articles": [
+    {
+      "medium": "Aftenposten",
+      "genre": "Kommentar",
+      "rank": 1,
+      "title": "Dette er mediene på sitt styggeste",
+      "url": "https://www.aftenposten.no/meninger/kommentar/i/xJ3q5R/han-ble-offer-for-en-bisarr-bloeff-i-serien-alle-elsker-rasmus",
+      "published": "2026-12-13",
+      "author": "Joacim Lund",
+      "role": "Kommentator i Aftenposten",
+      "role_source": "https://www.aftenposten.no/meninger/kommentar/i/xJ3q5R/han-ble-offer-for-en-bisarr-bloeff-i-serien-alle-elsker-rasmus",
+      "access": "paywall",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "Aftenposten",
+      "genre": "Kommentar",
+      "rank": 2,
+      "title": "Talentet tok et modig oppgjør. Norge kan ikke fortsette som nå.",
+      "url": "https://www.aftenposten.no/meninger/kommentar/i/1vBxVX/hva-skjer-med-kvinnelaget-i-langrenn-talentet-tok-et-modig-oppgjoer",
+      "published": "2026-12-13",
+      "author": "Daniel Røed-Johansen",
+      "role": "Kommentator i Aftenposten",
+      "role_source": "https://www.aftenposten.no/meninger/kommentar/i/1vBxVX/hva-skjer-med-kvinnelaget-i-langrenn-talentet-tok-et-modig-oppgjoer",
+      "access": "paywall",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "Aftenposten",
+      "genre": "Leder",
+      "rank": 1,
+      "title": "Disse 18-åringene gjør en utrolig viktig innsats",
+      "url": "https://www.aftenposten.no/meninger/leder/i/Xo8XLE/for-mange-unge-har-det-faelt-paa-skolen-her-er-noe-av-svaret",
+      "published": "2026-12-12",
+      "author": null,
+      "role": "Dagens lederartikkel; avisens syn",
+      "role_source": "https://www.aftenposten.no/meninger/leder/i/Xo8XLE/for-mange-unge-har-det-faelt-paa-skolen-her-er-noe-av-svaret",
+      "access": "paywall",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "Aftenposten",
+      "genre": "Leder",
+      "rank": 2,
+      "title": "Nobelkomiteens medlemmer er ikke dommere",
+      "url": "https://www.aftenposten.no/meninger/leder/i/z0gpnO/nobelkomiteens-medlemmer-er-ikke-dommere",
+      "published": "2026-12-11",
+      "author": null,
+      "role": "Dagens lederartikkel; avisens syn",
+      "role_source": "https://www.aftenposten.no/meninger/leder/i/z0gpnO/nobelkomiteens-medlemmer-er-ikke-dommere",
+      "access": "paywall",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "VG",
+      "genre": "Kommentar",
+      "rank": 1,
+      "title": "Listhaugs drømmeuke",
+      "url": "https://www.vg.no/nyheter/i/ezKAPl/listhaugs-droemmeuke",
+      "published": "2026-12-12",
+      "author": "Hanne Skartveit",
+      "role": "Redaktør i VG",
+      "role_source": "https://www.vg.no/nyheter/i/ezKAPl/listhaugs-droemmeuke",
+      "access": "paywall",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "VG",
+      "genre": "Kommentar",
+      "rank": 2,
+      "title": "For en dame!",
+      "url": "https://www.vg.no/nyheter/i/6PzOvz/navi-pillay-er-en-ekte-helt",
+      "published": "2026-12-10",
+      "author": "Ayesha Wolasmal",
+      "role": "Utenrikskommentator i VG",
+      "role_source": "https://www.vg.no/nyheter/i/6PzOvz/navi-pillay-er-en-ekte-helt",
+      "access": "permission_pending",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "VG",
+      "genre": "Leder",
+      "rank": 1,
+      "title": "Selvsagt skal vi være stolte",
+      "url": "https://www.vg.no/nyheter/i/BrlLBg/selvsagt-skal-vi-vaere-stolte",
+      "published": "2026-12-10",
+      "author": null,
+      "role": "VG mener / Leder",
+      "role_source": "https://www.vg.no/nyheter/i/BrlLBg/selvsagt-skal-vi-vaere-stolte",
+      "access": "paywall",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "VG",
+      "genre": "Leder",
+      "rank": 2,
+      "title": "Bedre lykke neste gang",
+      "url": "https://www.vg.no/nyheter/i/R19BQO/bedre-lykke-neste-gang",
+      "published": "2026-12-07",
+      "author": null,
+      "role": "VG mener / Leder",
+      "role_source": "https://www.vg.no/nyheter/i/R19BQO/bedre-lykke-neste-gang",
+      "access": "paywall",
+      "status": "unmeasured"
+    }
+  ]
+}

@@ -268,12 +268,24 @@ function renderExternalSample(data){
  }
  root.append(node("p","AHA "+data.register_revision.slice(0,12)+" · "+data.checked_date+" · null treff betyr ikke klisjéfri tekst. Ingen representativ rangering."));
 }
+function renderOpinionCampaign(data){
+ const progress=window.Klisjemeter.opinionCampaignProgress(data),root=$("km-opinion-campaign");root.replaceChildren();
+ root.append(node("p",progress.measured+" av "+progress.target+" nye meningsartikler målt · "+progress.discovered+" kildeoppføringer · "+progress.paywall+" bak betalingsmur · "+progress.permission_pending+" avventer avklaring"),node("p",data.selection),node("p",data.method));
+ for(const g of progress.groups){
+  root.append(node("h4",g.medium+" – "+g.genre),node("p",g.discovered+" kandidater · "+g.paywall+" betalingsmur · "+g.permission_pending+" avventer tillatelse"));
+  const list=node("ul","");
+  for(const a of data.articles.filter(a=>a.medium===g.medium&&a.genre===g.genre)){
+   const item=node("li",""),link=node("a",a.title);link.href=window.Klisjemeter.safeHttps(a.url);link.target="_blank";link.rel="noopener noreferrer";item.append(link,node("p",a.published+" · "+(a.author||"Avisens stemme")+" · "+a.role+" · Ikke målt"));list.append(item);
+  }root.append(list);
+ }
+ root.append(node("p","Planlagte aviser: "+data.outlets.map(o=>o.name).join(", ")+". Ingen rangering før tilstrekkelige, sammenlignbare målinger."));
+}
 function renderArticleQueue(raw,continuation,sample){
  const first=window.Klisjemeter.validateArticleQueue(raw),next=window.Klisjemeter.validateQueueContinuation(continuation,first),progress=window.Klisjemeter.sampleProgress(first,next,sample);
  const measured=new Set(sample.articles.map(a=>a.url));
  const data={...first,articles:[...first.articles,...next.articles],selection:first.selection+" "+next.selection},root=$("km-source-queue");
- const progressRoot=$("km-corpus-progress");progressRoot.replaceChildren(node("p",progress.measured+" av "+progress.target+" eksterne kandidatmålinger · "+progress.remaining+" gjenstår"),node("p",progress.discovered+" oppdaget · "+progress.eligible+" egenredaksjonelle · "+progress.pending+" i kø · "+progress.excluded+" ekskludert"));
- const bar=node("progress","");bar.max=progress.target;bar.value=Math.min(progress.target,progress.measured);bar.setAttribute("aria-label","Fremdrift mot 100 eksterne kandidatmålinger");progressRoot.append(bar);
+ const progressRoot=$("km-corpus-progress");progressRoot.replaceChildren(node("p",progress.measured+" tidligere nyhetsmålinger (separat pilot)"),node("p",progress.discovered+" oppdaget · "+progress.eligible+" egenredaksjonelle · "+progress.pending+" i kø · "+progress.excluded+" ekskludert"));
+ const bar=node("progress","");bar.max=progress.target;bar.value=Math.min(progress.target,progress.measured);bar.setAttribute("aria-label","Tidligere nyhetspilot");
  root.replaceChildren();
  const source=node("a","Original artikkeloversikt");source.href=data.source;source.target="_blank";source.rel="noopener noreferrer";
  const pending=data.articles.filter(r=>r.status==="pending"&&!measured.has(r.url));
@@ -327,6 +339,7 @@ fetch("klisjemeter/register.json",{credentials:"same-origin"}).then(r=>{if(!r.ok
  byId=new Map(data.entries.map(e=>[e.id,e]));matcher=window.AHAKlisjebibliotek.createMatcher(data.entries);revision=data.revision;
  $("km-status").textContent=data.entries.length+" uttrykk · "+data.entries.reduce((n,e)=>n+e.variants.length,0)+" varianter · AHA "+revision.slice(0,12)+" · faglige utkast";
  $("km-run").disabled=false;renderComparison();
+ fetch("klisjemeter/opinion-campaign.json",{credentials:"same-origin"}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(renderOpinionCampaign).catch(()=>{$("km-opinion-campaign").textContent="Meningsutvalget kunne ikke lastes.";});
  Promise.all(["klisjemeter/article-queue.json","klisjemeter/article-queue-2026-12-13-b.json","klisjemeter/external-sample-2026-12-13.json"].map(path=>fetch(path,{credentials:"same-origin"}).then(r=>{if(!r.ok)throw Error();return r.json();}))).then(([first,next,sample])=>renderArticleQueue(first,next,sample)).catch(()=>{$("km-source-queue").textContent="Artikkelutvalget kunne ikke lastes.";$("km-corpus-progress").textContent="Fremdrift kunne ikke beregnes.";});
  fetch("klisjemeter/external-sample-2026-12-13.json",{credentials:"same-origin"}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(renderExternalSample).catch(()=>{$("km-external-sample").textContent="Målesnapshotet kunne ikke lastes.";});
  fetch("klisjemeter/timeline.json",{credentials:"same-origin"}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(initTimeline).catch(()=>{$("km-timeline").textContent="Tidslinjen kunne ikke lastes.";});
