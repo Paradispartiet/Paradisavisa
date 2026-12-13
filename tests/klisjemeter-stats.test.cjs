@@ -1,0 +1,15 @@
+"use strict";
+const test=require("node:test"),assert=require("node:assert/strict");
+const {comparisonStats}=require("../klisjemeter/measure.js");
+const row=(overrides={})=>({url:"https://example.org/a",medium:"A",genre:"Nyhet",date:"2026-12-13",revision:"v1",words:100,candidates:5,confirmedCount:4,...overrides});
+const stats=(rows,opts={})=>comparisonStats(rows,{genre:"Nyhet",period:"month",revision:"v1",...opts});
+test("weighted density, not mean of percentages",()=>{const [g]=stats([row(),row({url:"https://example.org/b",words:900,candidates:2,confirmedCount:1})]);assert.equal(g.articles,2);assert.equal(g.words,1000);assert.equal(g.confirmed,5);assert.equal(g.density,.5)});
+test("requires a genre and register revision",()=>{assert.deepEqual(stats([row()],{genre:""}),[]);assert.deepEqual(stats([row()],{revision:""}),[])});
+test("does not mix genre or revision",()=>{assert.equal(stats([row(),row({url:"https://example.org/b",genre:"Kommentar"}),row({url:"https://example.org/c",revision:"v2"})])[0].articles,1)});
+test("month and medium are separate groups",()=>{assert.equal(stats([row(),row({url:"https://example.org/b",medium:"B"}),row({url:"https://example.org/c",date:"2026-11-30"})]).length,3)});
+test("weeks start on Monday across month and year boundaries",()=>{const [g]=stats([row({date:"2027-01-01"}),row({date:"2026-12-28",url:"https://example.org/b"})],{period:"week"});assert.equal(g.period,"2026-12-28");assert.equal(g.articles,2)});
+test("day grouping separates days",()=>{assert.equal(stats([row(),row({date:"2026-12-14",url:"https://example.org/b"})],{period:"day"}).length,2)});
+test("deduplicates identical source URL with fragment",()=>{assert.equal(stats([row(),row({url:"https://example.org/a#section"})])[0].articles,1)});
+test("zero confirmed hits remains zero",()=>{assert.equal(stats([row({confirmedCount:0,candidates:0})])[0].density,0)});
+test("invalid rows do not enter denominator",()=>{for(const bad of [{date:"2026-02-30"},{words:0},{words:1.5},{confirmedCount:6},{confirmedCount:-1},{candidates:101},{medium:" "},{url:"javascript:alert(1)"}])assert.deepEqual(stats([row(bad)]),[])});
+test("does not silently use invalid period",()=>assert.throws(()=>stats([row()],{period:"year"})));

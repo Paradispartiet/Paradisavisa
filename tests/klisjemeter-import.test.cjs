@@ -1,0 +1,12 @@
+"use strict";
+const test=require("node:test"),assert=require("node:assert/strict");
+const {fetchArticleHtml}=require("../klisjemeter/measure.js");
+const response=(body,opts={})=>new Response(body,{status:opts.status||200,headers:{"content-type":"text/html; charset=utf-8",...opts.headers}});
+test("public HTML uses no credentials, redirects or referrer",async()=>{let called=0;const html=await fetchArticleHtml("https://example.org/a#x",{fetcher:async(url,opts)=>{called++;assert.equal(url,"https://example.org/a");assert.equal(opts.credentials,"omit");assert.equal(opts.redirect,"error");assert.equal(opts.mode,"cors");assert.equal(opts.referrerPolicy,"no-referrer");return response("<article>åpent</article>");}});assert.equal(called,1);assert.equal(html,"<article>åpent</article>")});
+test("reject invalid schemes and credentials before network",async()=>{for(const url of ["http://example.org","javascript:alert(1)","https://a:b@example.org"]){let called=false;await assert.rejects(fetchArticleHtml(url,{fetcher:()=>{called=true}}));assert.equal(called,false)}});
+test("reject access-denied and paywall HTTP responses",async()=>{for(const status of [401,403,402,404,429])await assert.rejects(fetchArticleHtml("https://example.org/a",{fetcher:()=>response("error",{status})}))});
+test("reject non-HTML",async()=>assert.rejects(fetchArticleHtml("https://example.org/a",{fetcher:()=>response("pdf",{headers:{"content-type":"application/pdf"}})})));
+test("reject header size and stream size separately",async()=>{for(const res of [response("x",{headers:{"content-length":"100"}}),response("abcdefghij")])await assert.rejects(fetchArticleHtml("https://example.org/a",{maxBytes:5,fetcher:()=>res}))});
+test("UTF-8 stream does not split Norwegian characters",async()=>{const bytes=new TextEncoder().encode("blå");const stream=new ReadableStream({start(c){for(const b of bytes)c.enqueue(Uint8Array.of(b));c.close()}});assert.equal(await fetchArticleHtml("https://example.org/a",{fetcher:()=>response(stream)}),"blå")});
+test("network denial is not retried through a proxy",async()=>{let count=0;await assert.rejects(fetchArticleHtml("https://example.org/a",{fetcher:()=>{count++;throw Error("CORS")}}));assert.equal(count,1)});
+test("abort signal is forwarded",async()=>{const controller=new AbortController();await fetchArticleHtml("https://example.org/a",{signal:controller.signal,fetcher:(_,opts)=>{assert.equal(opts.signal,controller.signal);return response("ok")}})});
