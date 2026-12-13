@@ -300,3 +300,11 @@ Tre norske originalspråklige tekststeder fra Jenny (annet opplag 1911) og Marke
 ## Klisjétidslinjen – V54: kildepresisjon i eldre litteratur
 
 Tre originalspråklige etterkontroller (Schulze 1865, Normann 1926) og fem sekundærkildesitater. To kildeavvik presisert: Hørbye 1894 gjelder hinkelek og ikke gryteordtaket; Kjerulfs intervallpunkter viser samme tekststed, kontrollert én gang. Tidligere data beholdt med rettelsesmerknader, alle 1000 punkter og 187 vandringer bevart. 277 etterkontroller, 162 originalspråklige, 87 offentlige primærtekster, 15 sekundærkildesitater, 8 oversettelser, 2 moderniserte gjengivelser og 3 historiske gjenfortellinger. Ingen fysisk kollasjon.
+
+## Klisjétidslinjen – V55: litterære tekststeder 1902–1920
+
+13 etterkontroller: to direkte originalspråklige tekststeder (Undset, Vaaren 1914, digital PDF-side visuelt kontrollert; Hamsun, Markens grøde II 1917), elleve daterte NAOB-sitater. To homonymlenker (lest og mel) viste forskjellig oppslag i direkte åpning og søketreff og er merket ustabile. Ingen fysisk kollasjon. Alle 1000 punkter, tidligere kilder, familier og 187 vandringer bevart. 290 etterkontroller, 164 originalspråklige, 87 offentlige primærtekster, 26 sekundærkildesitater, 8 oversettelser, 3 historiske gjenfortellinger og 2 moderniserte gjengivelser.
+
+## Klisjétidslinjen – V56: 300 tekstetterkontroller
+
+Ti nye etterkontroller: Braatens sceneanvisning i Den store barnedåpen (1925), kontrollert i Bokselskaps digitale tekst og sidebilde, og ni daterte NAOB-sitater fra 1916–1929. To tidligere homonymoppføringer presisert, tidligere kontroll bevart; lest-lenken fortsatt ustabil. Alle 1000 punkter, 187 vandringer og familier bevart. 300 kontrollerte punkter, hvorav 165 originalspråklige, 87 offentlige primærtekster, 35 sekundærkildesitater, 8 oversettelser, 3 historiske gjenfortellinger og 2 moderniserte gjengivelser. Ingen fysisk kollasjon.
