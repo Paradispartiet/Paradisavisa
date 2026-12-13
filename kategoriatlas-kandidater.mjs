@@ -10,7 +10,7 @@ export function validateCandidates(reg,refs){
  return reg;
 }
 export function selectCandidates(reg,atlas,query=""){const q=query.trim().toLocaleLowerCase("nb");return reg.candidates.filter(c=>c.atlas_id===atlas&&[c.title,c.topic,c.summary].some(s=>s.toLocaleLowerCase("nb").includes(q))).sort((a,b)=>a.title.localeCompare(b.title,"nb"));}
-if(typeof document!=="undefined"){
+if(typeof document!=="undefined"&&document.getElementById("candidate-status")){
  const $=id=>document.getElementById(id),el=(tag,v)=>{const n=document.createElement(tag);n.textContent=v;return n;};
  async function init(){try{
   const load=async p=>{const r=await fetch(p);if(!r.ok)throw Error();return r.json();};

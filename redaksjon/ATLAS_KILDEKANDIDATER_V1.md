@@ -5,3 +5,7 @@
 ## Pulje 2 – 13. desember 2026
 
 11 nye kandidater, totalt 21. Tidligere kildehenvisninger er presisert der direkte fagkilder er funnet. Relasjoner er navigerbare begge veier, også mellom Konfliktatlaset og Kunstatlaset for kulturvern. Koblingen til en avisartikkel er fortsatt tematisk; ikke en påstand om at akkurat den hendelsen omfattes av en bestemt traktat. Ingen AHA-kall eller godkjenningsattester er konstruert. Historiske sportstall og økonomiske mål er datert; ingen påstand om løpende dekning.
+
+## Pulje 3 – 13. desember 2026
+
+8 nye kandidater fra UNESCO, Norges Bank, SSB, Sceneweb, Nationaltheatret og FIFA. FIFA-oppføringen bygger på søkeutdrag fra den offisielle siden; fullteksten lot seg ikke hente. De øvrige oppføringene bygger på tilgjengelig fagkildetekst. Nyhetsstats beregner registerstatistikk direkte fra kilderegistrene, med eget skille mellom kandidater, godkjente oppføringer og revisjoner. Antall kildelenker er ikke antall uavhengige kilder. Ingen live AHA-analyse eller godkjenningsattest er utført.

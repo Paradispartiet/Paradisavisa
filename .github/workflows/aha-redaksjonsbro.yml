@@ -11,10 +11,12 @@ on:
       - 'scripts/godkjenn-atlaskandidat.mjs'
       - 'tests/atlas-kunnskapsregister.test.mjs'
       - 'kategoriatlas*'
+      - 'nyhetsstats*'
+      - 'tests/nyhetsstats-atlas.test.mjs'
       - '.github/workflows/aha-redaksjonsbro.yml'
   push:
     branches: [main]
-    paths: ['scripts/aha-redaksjonsbro.mjs', 'scripts/analyser-atlaskilde.mjs', 'tests/aha-redaksjonsbro.test.mjs', 'tests/kategoriatlas.test.mjs', 'tests/kategoriatlas-kandidater.test.mjs', 'scripts/atlas-kunnskapsregister.mjs', 'scripts/godkjenn-atlaskandidat.mjs', 'tests/atlas-kunnskapsregister.test.mjs', 'kategoriatlas*']
+    paths: ['scripts/aha-redaksjonsbro.mjs', 'scripts/analyser-atlaskilde.mjs', 'tests/aha-redaksjonsbro.test.mjs', 'tests/kategoriatlas.test.mjs', 'tests/kategoriatlas-kandidater.test.mjs', 'scripts/atlas-kunnskapsregister.mjs', 'scripts/godkjenn-atlaskandidat.mjs', 'tests/atlas-kunnskapsregister.test.mjs', 'kategoriatlas*', 'nyhetsstats*', 'tests/nyhetsstats-atlas.test.mjs']
 permissions:
   contents: read
 jobs:
@@ -25,4 +27,4 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test tests/kategoriatlas.test.mjs tests/aha-redaksjonsbro.test.mjs tests/atlas-kunnskapsregister.test.mjs tests/kategoriatlas-kandidater.test.mjs
+      - run: node --test tests/kategoriatlas.test.mjs tests/aha-redaksjonsbro.test.mjs tests/atlas-kunnskapsregister.test.mjs tests/kategoriatlas-kandidater.test.mjs tests/nyhetsstats-atlas.test.mjs
