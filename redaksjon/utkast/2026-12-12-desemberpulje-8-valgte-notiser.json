@@ -24,8 +24,8 @@
       }
     ],
     "geografi": "utenriks",
-    "status": "utkast",
-    "approved": false,
+    "status": "godkjent",
+    "approved": true,
     "publisert": false,
     "imageCandidate": {
       "id": 7,
@@ -44,14 +44,18 @@
       "source": "https://commons.wikimedia.org/wiki/File:Healthy_Human_T_Cell.jpg",
       "localPath": "utkast/2026-12-12/bilder/desemberpulje-8-07.webp",
       "sourceVisualChecked": true,
-      "imageReady": false,
-      "approved": false,
+      "imageReady": true,
+      "approved": true,
       "repositoryFileVerified": true,
       "sha256": "865eb87ce8c4a73ddb67c0dfb54c9d76921478bf28d149ed1a6cbdfd1a91d672",
       "bytes": 671818,
       "width": 1600,
       "height": 1600,
-      "status": "importert-avventer-visuell-sluttkontroll"
-    }
+      "status": "valgt-arkivfoto-til-publiseringskandidat",
+      "gitBlobSha": "152eb555369dee8dcdc12c626fc5616397c0a736",
+      "localVisualChecked": true,
+      "localVisualCheckDate": "2026-12-13"
+    },
+    "editorApprovalDate": "2026-12-12"
   }
 ]
