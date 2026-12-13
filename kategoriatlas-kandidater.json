@@ -810,6 +810,401 @@
         "sportsstatistikk:fotball-vm-2022-format",
         "sportsstatistikk:fotball-vm-2026-format"
       ]
+    },
+    {
+      "id": "konfliktatlas:wienkonvensjonen-1961",
+      "atlas_id": "konfliktatlas",
+      "key": "wienkonvensjonen-1961",
+      "title": "Wienkonvensjonen om diplomatisk samkvem",
+      "topic": "Diplomati",
+      "summary": "Konvensjonen ble vedtatt 18. april 1961 og regulerer diplomatisk samkvem mellom stater.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FN",
+          "url": "https://legal.un.org/diplconf_records/1961_dipl_intercourse/",
+          "supports": "Dato og konvensjonens emne"
+        }
+      ],
+      "related_article": {
+        "title": "Norge har fortsatt en vei til Moskva – mens EU står på sidelinjen",
+        "url": "artikler/2026-11-11-norge-russland-eu-abu-dhabi.html",
+        "date": "2026-11-11"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "konfliktatlas:diplomatiske-oppgaver",
+      "atlas_id": "konfliktatlas",
+      "key": "diplomatiske-oppgaver",
+      "title": "Diplomatiske representasjoners oppgaver",
+      "topic": "Diplomati",
+      "summary": "En diplomatisk representasjon skal blant annet representere hjemstaten, forhandle med vertslandets regjering og rapportere om forhold i vertslandet ved lovlige metoder.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FN",
+          "url": "https://legal.un.org/diplconf_records/1961_dipl_intercourse/",
+          "supports": "Diplomatiske funksjoner i artikkel 3"
+        }
+      ],
+      "related_article": {
+        "title": "Støre–Stubb: Den diplomatiske muligheten – og risikoen",
+        "url": "artikler/2026-11-02-store-stubb-diplomatisk-mulighet.html",
+        "date": "2026-11-02"
+      },
+      "related_candidates": [
+        "konfliktatlas:wienkonvensjonen-1961"
+      ]
+    },
+    {
+      "id": "konfliktatlas:luftromsuverenitet",
+      "atlas_id": "konfliktatlas",
+      "key": "luftromsuverenitet",
+      "title": "Statlig suverenitet over luftrom",
+      "topic": "Luftfart",
+      "summary": "Chicago-konvensjonen fra 1944 fastslår i artikkel 1 at en stat har eksklusiv suverenitet over luftrommet over eget territorium.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "ICAO",
+          "url": "https://www.icao.int/news/icao-statement-state-sovereignty-over-airspace-and-safety-assessments",
+          "supports": "Artikkel 1"
+        }
+      ],
+      "related_article": {
+        "title": "Stengte luftrom ga flyselskapene 73 millioner ekstra kilometer",
+        "url": "artikler/2026-12-09-flyruter-midtosten-20261209.html",
+        "date": "2026-12-09"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "samfunnsatlas:stroemprisomraader",
+      "atlas_id": "samfunnsatlas",
+      "key": "stroemprisomraader",
+      "title": "Norges fem strømprisområder",
+      "topic": "Energi",
+      "summary": "Norge er delt inn i NO1 (Østlandet), NO2 (Sørlandet), NO3 (Midt-Norge), NO4 (Nord-Norge) og NO5 (Vestlandet). Markedsprisen kan variere mellom områdene.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "NVE",
+          "url": "https://www.nve.no/reguleringsmyndigheten/kunde/stroem/dette-er-norgespris/forklaring-av-begreper/",
+          "supports": "Prisområder og geografiske navn"
+        }
+      ],
+      "related_article": {
+        "title": "Hvem skal få Norges strøm?",
+        "url": "artikler/2026-11-10-hvem-skal-fa-norges-strom.html",
+        "date": "2026-11-10"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "samfunnsatlas:spotpris-stroem",
+      "atlas_id": "samfunnsatlas",
+      "key": "spotpris-stroem",
+      "title": "Spotpris på strøm",
+      "topic": "Energi",
+      "summary": "Spotprisen er markedsprisen på elektrisk kraft. Den bestemmes av tilbud og etterspørsel, og det er én slik pris innen hvert budområde for samme markedsperiode.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "NVE",
+          "url": "https://www.nve.no/energi/analyser-og-statistikk/kraftpriser-og-kraftsystemdata/",
+          "supports": "Prisområdedefinisjon"
+        },
+        {
+          "publisher": "NVE",
+          "url": "https://www.nve.no/reguleringsmyndigheten/kunde/stroem/dette-er-norgespris/forklaring-av-begreper/",
+          "supports": "Tilbud og etterspørsel"
+        }
+      ],
+      "related_article": {
+        "title": "Hvem skal få Norges strøm?",
+        "url": "artikler/2026-11-10-hvem-skal-fa-norges-strom.html",
+        "date": "2026-11-10"
+      },
+      "related_candidates": [
+        "samfunnsatlas:stroemprisomraader"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:handlingsregelen",
+      "atlas_id": "samfunnsatlas",
+      "key": "handlingsregelen",
+      "title": "Handlingsregelen",
+      "topic": "Statsbudsjett",
+      "summary": "Nasjonalbudsjettet 2026 beskriver en langsiktig rettesnor for bruk av fondsmidler tilsvarende forventet realavkastning av Statens pensjonsfond utland, anslått til tre prosent. Bruken i enkeltår kan avvike fra rettesnoren.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Finansdepartementet",
+          "url": "https://www.regjeringen.no/no/dokumenter/meld.-st.-1-20252026/id3123808/?ch=3",
+          "supports": "Boks 3.2 om forventet realavkastning og tilpasning i enkeltår"
+        }
+      ],
+      "related_article": {
+        "title": "Fem partier enige om statsbudsjettet i siste liten",
+        "url": "artikler/2026-12-08-statsbudsjettet-2027-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "samfunnsatlas:strukturelt-oljekorrigert-underskudd",
+      "atlas_id": "samfunnsatlas",
+      "key": "strukturelt-oljekorrigert-underskudd",
+      "title": "Strukturelt oljekorrigert budsjettunderskudd",
+      "topic": "Statsbudsjett",
+      "summary": "Det strukturelle oljekorrigerte underskuddet er målet som vanligvis benyttes for bruk av oljepenger i statsbudsjettet. Det må skilles fra det faktiske oljekorrigerte underskuddet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Finansdepartementet",
+          "url": "https://www.regjeringen.no/no/tema/okonomi-og-budsjett/statsbudsjett/ord-og-begreper-i-statsbudsjettet/strukturelt-oljekorrigert-budsjettunderskudd/id2860071/",
+          "supports": "Skillet mellom faktisk og strukturelt underskudd"
+        }
+      ],
+      "related_article": {
+        "title": "Fem partier enige om statsbudsjettet i siste liten",
+        "url": "artikler/2026-12-08-statsbudsjettet-2027-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "samfunnsatlas:handlingsregelen"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:fjernvarmesystem",
+      "atlas_id": "samfunnsatlas",
+      "key": "fjernvarmesystem",
+      "title": "Fjernvarmesystem",
+      "topic": "Infrastruktur",
+      "summary": "Et fjernvarmeanlegg leverer varme til eksterne forbrukere gjennom distribusjon av varmt vann eller en annen varmebærer.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "NVE",
+          "url": "https://www.nve.no/konsesjon/konsesjonsbehandling-av-fjernvarme/",
+          "supports": "Definisjon av fjernvarmeanlegg"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "samfunnsatlas:iskantsonen-historisk-avgrensning",
+      "atlas_id": "samfunnsatlas",
+      "key": "iskantsonen-historisk-avgrensning",
+      "title": "Iskantsonen i havforvaltningsplanene",
+      "topic": "Havmiljø",
+      "summary": "Forvaltningsplanene fra 2006 og 2011 avgrenset det sårbare iskantområdet med grunnlag i isobservasjoner fra 1967–1989. I 2015 ble beregningsgrunnlaget oppdatert til 1985–2014. Dette beskriver historiske avgrensninger, ikke dagens gjeldende grense.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Klima- og miljødepartementet",
+          "url": "https://www.regjeringen.no/no/dokumenter/meld.-st.-20-2014-2015/id2408321/?ch=2",
+          "supports": "Historiske observasjonsperioder"
+        }
+      ],
+      "related_article": {
+        "title": "Iskantsonen utvides – større havområder skjermes mot oljeleting",
+        "url": "artikler/2026-12-08-iskantsonen-barentshavet-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "kunstatlas:pliktavlevering-boeker",
+      "atlas_id": "kunstatlas",
+      "key": "pliktavlevering-boeker",
+      "title": "Pliktavlevering av trykte bøker",
+      "topic": "Litteratur",
+      "summary": "Nasjonalbiblioteket opplyser at trykte bøker beregnet på allmennheten skal avleveres i tre eksemplarer. Digital avlevering av trykkgrunnlaget erstatter ikke plikten til å avlevere den trykte utgaven.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/boker/",
+          "supports": "Antall eksemplarer og forholdet til digitalt grunnlag"
+        }
+      ],
+      "related_article": {
+        "title": "En ny epoke for Aschehoug",
+        "url": "artikler/2026-12-08-aschehoug-ny-eier-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "kunstatlas:nasjonalbiblioteket-filmsamling",
+      "atlas_id": "kunstatlas",
+      "key": "nasjonalbiblioteket-filmsamling",
+      "title": "Nasjonalbibliotekets filmsamling",
+      "topic": "Film",
+      "summary": "Samlingen dekker norskprodusert og norskrelatert film fra 1903 og fremover, på tvers av sjangre og formater. Den omfatter også utenlandsk film. Tilveksten skjer hovedsakelig gjennom pliktavlevering.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/samlingen/film/",
+          "supports": "Historisk dekning og tilvekst"
+        }
+      ],
+      "related_article": {
+        "title": "Filmåret 2026 – kritikernes favoritter",
+        "url": "artikler/2026-12-08-filmaaret-2026-20261204.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "kunstatlas:pliktavlevering-boeker"
+      ]
+    },
+    {
+      "id": "kunstatlas:filmbevaring-masterkopi",
+      "atlas_id": "kunstatlas",
+      "key": "filmbevaring-masterkopi",
+      "title": "Masterkopier og filmbevaring",
+      "topic": "Film",
+      "summary": "Ved pliktavlevering benyttes masterkopier av høy kvalitet til langtidsbevaring. Bevaringsarbeidet må også ta hensyn til fremtidige endringer i teknologi og filformater.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/film/",
+          "supports": "Formålet med masterkopi og digitalt sikringsmagasin"
+        }
+      ],
+      "related_article": {
+        "title": "Filmåret 2026 – kritikernes favoritter",
+        "url": "artikler/2026-12-08-filmaaret-2026-20261204.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "kunstatlas:nasjonalbiblioteket-filmsamling"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:uci-worldtour-lisenser-2026-2028",
+      "atlas_id": "sportsstatistikk",
+      "key": "uci-worldtour-lisenser-2026-2028",
+      "title": "UCI WorldTour – lisensperioden 2026–2028",
+      "topic": "Sykling",
+      "summary": "UCI tildelte 18 WorldTeam-lisenser for herreklassen og 14 WorldTour-lisenser for kvinneklassen ved inngangen til perioden 2026–2028. Lisenser er underlagt årlig registrering, og enkelte fikk begrenset varighet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "UCI",
+          "url": "https://www.uci.org/pressrelease/allocation-of-the-14-uci-womens-worldtour-licences-and-18-uci-worldtour/6QRootu0WfaZVcXXJVQerE",
+          "supports": "Antall lisenser, kriterier og årlig registrering"
+        }
+      ],
+      "related_article": {
+        "title": "Uno-X klare for WorldTour",
+        "url": "artikler/2025-10-20-UnoX-opprykk.html",
+        "date": "2025-10-20"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "sportsstatistikk:uno-x-worldteam-2026",
+      "atlas_id": "sportsstatistikk",
+      "key": "uno-x-worldteam-2026",
+      "title": "Uno-X Mobility – WorldTeam-status 2026",
+      "topic": "Sykling",
+      "summary": "Uno-X Mobility ble oppført blant lagene som fikk WorldTour-lisens i begge klasser ved starten av lisensperioden 2026–2028.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "UCI",
+          "url": "https://www.uci.org/pressrelease/allocation-of-the-14-uci-womens-worldtour-licences-and-18-uci-worldtour/6QRootu0WfaZVcXXJVQerE",
+          "supports": "Laglistene for kvinner og menn"
+        }
+      ],
+      "related_article": {
+        "title": "Uno-X klare for WorldTour",
+        "url": "artikler/2025-10-20-UnoX-opprykk.html",
+        "date": "2025-10-20"
+      },
+      "related_candidates": [
+        "sportsstatistikk:uci-worldtour-lisenser-2026-2028"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:uci-ranking-lisenskriterium",
+      "atlas_id": "sportsstatistikk",
+      "key": "uci-ranking-lisenskriterium",
+      "title": "UCI-rankingen som lisenskriterium",
+      "topic": "Sykling",
+      "summary": "Ved tildelingen av herrelisenser for 2026–2028 ble lagenes poeng i UCI-verdensrankingen fra sesongene 2023, 2024 og 2025 brukt i vurderingen da antallet søkere oversteg antallet tilgjengelige lisenser. Sportslige resultater er ett av flere kriterier.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "UCI",
+          "url": "https://www.uci.org/pressrelease/allocation-of-the-14-uci-womens-worldtour-licences-and-18-uci-worldtour/6QRootu0WfaZVcXXJVQerE",
+          "supports": "Rankingperioden og øvrige lisenskriterier"
+        }
+      ],
+      "related_article": {
+        "title": "Uno-X klare for WorldTour",
+        "url": "artikler/2025-10-20-UnoX-opprykk.html",
+        "date": "2025-10-20"
+      },
+      "related_candidates": [
+        "sportsstatistikk:uci-worldtour-lisenser-2026-2028",
+        "sportsstatistikk:uno-x-worldteam-2026"
+      ]
     }
   ]
 }

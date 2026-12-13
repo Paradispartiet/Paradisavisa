@@ -9,3 +9,7 @@
 ## Pulje 3 – 13. desember 2026
 
 8 nye kandidater fra UNESCO, Norges Bank, SSB, Sceneweb, Nationaltheatret og FIFA. FIFA-oppføringen bygger på søkeutdrag fra den offisielle siden; fullteksten lot seg ikke hente. De øvrige oppføringene bygger på tilgjengelig fagkildetekst. Nyhetsstats beregner registerstatistikk direkte fra kilderegistrene, med eget skille mellom kandidater, godkjente oppføringer og revisjoner. Antall kildelenker er ikke antall uavhengige kilder. Ingen live AHA-analyse eller godkjenningsattest er utført.
+
+## Pulje 4 – 13. desember 2026
+
+15 nye fagkandidater, totalt 44. Nye fagområder: diplomati, luftfart, energimarked, statsbudsjett, infrastruktur, havmiljø, litteratur, filmbevaring og sykkelsport. Alle 15 er kontrollert mot tilgjengelige kildesider fra FN, ICAO, NVE, Finansdepartementet, Klima- og miljødepartementet, Nasjonalbiblioteket og UCI. Historiske data er tidsfestet og ikke presentert som løpende status. Ingen reell AHA-analyse eller redaksjonell godkjenning er utført. Nyhetsstats oppdateres fra registeret uten hardkodede tall.
