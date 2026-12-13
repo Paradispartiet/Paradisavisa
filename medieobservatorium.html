@@ -9,13 +9,14 @@
 <link rel="stylesheet" href="sprak.css">
 <script defer src="medieobservatorium/measure.js"></script>
 <script defer src="medieobservatorium/candidates.js"></script>
+<script defer src="medieobservatorium/archive.js"></script>
 <script defer src="medieobservatorium/page.js"></script>
 </head>
 <body class="arkiv-side sprak-side">
 <main id="hovedinnhold" class="arkiv-hoved">
 <p class="arkiv-kategori"><a href="sprak.html">Språk og Klisjémeteret</a> / Medieobservatoriet</p>
 <h1>Medieobservatoriet</h1>
-<p class="arkiv-ingress">Tre uavhengige, tekstnære analyseverktøy. Metodepilot V2 – automatiske kandidatsignaler og manuell vurdering, ikke automatisk ideologiklassifisering.</p>
+<p class="arkiv-ingress">Tre uavhengige, tekstnære analyseverktøy. Metodepilot V3 – automatiske kandidatsignaler og manuell vurdering, ikke automatisk ideologiklassifisering.</p>
 <section class="km-panel" aria-labelledby="mo-heading">
 <h2 id="mo-heading">Analyser en artikkel</h2>
 <p>Samme kriterier gjelder alle medier, inkludert Paradisavisa. Velg én sammenhengende tekststemme. Ikke bland journalistens påstander med sitater eller gjengitte motargumenter. Teksten behandles lokalt og lagres ikke.</p>
@@ -38,7 +39,21 @@
 <div class="km-actions"><button id="mo-run" type="button">Beregn manuell profil</button><button id="mo-clear" type="button">Tøm</button></div>
 <p id="mo-status" role="status" aria-live="polite"></p>
 <div id="mo-result" aria-live="polite"></div>
-<p>Indeksen er et foreløpig likt vektet gjennomsnitt av kriteriene, ikke sannsynlighet for propaganda eller konspirasjon. Ingen indeks før alle kriterier i et meter er vurdert. Ingen medie- eller personrangering.</p>
+<p>Indeksen er et foreløpig likt vektet gjennomsnitt av kriteriene, ikke sannsynlighet for propaganda eller konspirasjon. Ingen indeks før alle kriterier i et meter er vurdert. Ingen generell medie- eller personrangering.</p>
+</section>
+<section class="km-panel" aria-labelledby="mo-archive-title">
+<h2 id="mo-archive-title">Felles målearkiv</h2>
+<p>Legg til fullstendig manuelt vurderte profiler. Arkivet ligger i denne økten; eksporter JSON før du lukker siden. Kun metadata og kriterietall, ikke artikkeltekst eller begrunnelser. Importerte målinger er ikke uavhengig verifisert.</p>
+<p id="mo-archive-count" role="status">0 målinger</p>
+<div class="km-actions"><button type="button" id="mo-save" disabled>Legg til siste profil</button><button type="button" id="mo-export" disabled>Eksporter målearkiv</button></div>
+<label for="mo-import">Importer målearkiv</label><input id="mo-import" type="file" accept=".json,application/json">
+<p id="mo-archive-status" role="status"></p>
+<h3>Sammenlign artikkelutvalget</h3>
+<p>Utvalgsstatistikk, ikke en representativ rangering av aviser. Velg samme meter, sjanger, tekststemme og måned. Gjennomsnitt per artikkel.</p>
+<label for="mo-month">Måned</label><input id="mo-month" type="month">
+<button type="button" id="mo-compare">Vis statistikk for valgte filtre</button>
+<div id="mo-stats" aria-live="polite"></div>
+<details><summary>Registrerte artikler</summary><div id="mo-archive-list"></div></details>
 </section>
 <noscript><p>JavaScript må aktiveres for den lokale målingen.</p></noscript>
 </main>
