@@ -1,0 +1,25 @@
+name: ParadisOslo og Kulturkalender – pilotkontroll
+on:
+  pull_request:
+    paths:
+      - 'paradisoslo.html'
+      - 'kulturkalender.html'
+      - 'kulturkalender.js'
+      - 'lokalavis.css'
+      - 'data/kulturkalender.json'
+      - 'tests/kulturkalender.test.cjs'
+      - 'index.html'
+      - '.github/workflows/kulturkalender.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check kulturkalender.js
+      - run: node --test tests/kulturkalender.test.cjs
