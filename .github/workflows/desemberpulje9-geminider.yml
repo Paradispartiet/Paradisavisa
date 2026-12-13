@@ -1,0 +1,28 @@
+name: Desemberpulje 9 – importer Geminidene
+on:
+  push:
+    branches: ["redaksjon/desemberpulje-9-2026-12-13"]
+    paths: ["scripts/import_desemberpulje9_geminider.py"]
+permissions:
+  contents: read
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0
+      - run: python scripts/import_desemberpulje9_geminider.py
+      - name: Lagre bildeimport
+        run: |
+          git diff --check
+          git add utkast/2026-12-13/bilder/desemberpulje-9-05.webp redaksjon/utkast/2026-12-13-desemberpulje-9-bildeplan.json redaksjon/utkast/2026-12-13-desemberpulje-9-valgte-notiser.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Importer rettighetsavklart Geminide-foto"
+          git push origin HEAD:refs/heads/redaksjon/desemberpulje-9-2026-12-13
