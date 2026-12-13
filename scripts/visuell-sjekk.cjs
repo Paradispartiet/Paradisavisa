@@ -61,7 +61,7 @@ async function checkSprak(page,base,label){
   }
   check(await grid.locator(".hjul-card").count()===published.length,label+": feil antall publiserte språkartikler");
   check(await grid.locator('a[href*="utkast/"]').count()===0,label+": utkast lekket til offentlig språkseksjon");
-  check(await page.locator("main h1").textContent()==="Språk",label+": feil seksjonstittel");
+  check(await page.locator("main h1").textContent()==="Språk og kommentar",label+": feil seksjonstittel");
   const sectionWidth=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth}));
   check(sectionWidth.width<=sectionWidth.viewport+4,label+": horisontalt overløp i Språk");
   await page.screenshot({path:path.join(output,"sprak-"+label+".png"),fullPage:true});
