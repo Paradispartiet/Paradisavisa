@@ -290,12 +290,12 @@ const freedom=timeline.journeys.find(j=>j.id==="freedom-responsibility");assert.
 
 // V31: tekstetterkontroll uten å omklassifisere AHA-kilder eller sorteringsår.
 const reviewedTextIds=["time-101","time-201","time-202","time-083","time-203","time-251","time-252","time-253","time-254","time-255","time-256"];
-assert.equal(timeline.entries.filter(e=>e.text_review).length,263);
+assert.equal(timeline.entries.filter(e=>e.text_review).length,269);
 for(const id of reviewedTextIds){const p=points.get(id);assert.ok(p);const r=p.text_review;assert.ok(r.type&&r.location&&r.evidence&&r.url.startsWith("https://"));assert.equal(r.checked_at,id==="time-101"?"2026-12-13":"2026-12-12");}
 assert.equal(points.get("time-253").text_review.type,"originalspråk i digital utgave");
 assert.ok(points.get("time-253").text_review.evidence.includes("Jnghen winner vdhen han wowær"));
 assert.equal(timeline.entries.filter(e=>e.text_review?.type==="modernisert gjengivelse").length,2);
-assert.equal(timeline.entries.filter(e=>e.text_review?.type==="originalspråk i digital utgave").length,156);
+assert.equal(timeline.entries.filter(e=>e.text_review?.type==="originalspråk i digital utgave").length,159);
 assert.equal(points.get("time-083").text_review.type,"sitat i sekundærkilde");
 assert.equal(points.get("time-101").text_review.type,"originalspråk i digital utgave");
 assert.equal(points.get("time-101").text_review.previous_review.type,"oversettelse");
@@ -341,7 +341,7 @@ assert.equal(timeline.entries.length,1000);assert.equal(timeline.journeys.length
 
 // V39: 18 Ibsen-steder og 100-milepælen. Dateringer beholdt; 1874-utgavene er eksplisitt identifisert.
 for(const [n,y,page,loc,quote] of [[5,1874,"PG%7CPG74","Peer Gynt, 3. utg. 1874, fjerde handling","profet i sit eget land"],[380,1874,"PG%7CPG74","Peer Gynt, 3. utg. 1874, s. 231","Kært barn har mange navne"],[105,1874,"PG%7CPG74","Peer Gynt, 3. utg. 1874, s. 75","skik og brug"],[215,1874,"PG%7CPG74","Peer Gynt, 3. utg. 1874, s. 253","nærmest sig selv"],[234,1874,"PG%7CPG74","Peer Gynt, 3. utg. 1874, s. 254","hvor skoen trykker"],[128,1874,"PG%7CPG74","Peer Gynt, 3. utg. 1874, fjerde handling, Anitra-scenen før s. 159","på spidsen sat"],[104,1874,"UF%7CUF74","De unges Forbund, 3. utg. 1874, s. 134","fra æblet til stammen"],[130,1874,"UF%7CUF74","De unges Forbund, 3. utg. 1874, s. 115","Den ene hånd vasker den anden"],[214,1874,"UF%7CUF74","De unges Forbund, 3. utg. 1874, s. 59","lærepengene"],[20,1877,"SS%7CSSht","Samfundets støtter, hovedtekst etter 1. utg. 1877, s. 175","stå på egne ben"],[555,1877,"SS%7CSSht","Samfundets støtter, hovedtekst etter 1. utg. 1877, s. 207","Gammelt venskab ruster ikke"],[47,1882,"Fo%7CFoht","En folkefiende, hovedtekst etter 1. utg. 1882, s. 124","Alting med måde"],[655,1882,"Fo%7CFoht","En folkefiende, hovedtekst etter 1. utg. 1882, s. 37","sandhed kommer for dagen"],[48,1890,"HG%7CHGht","Hedda Gabler, hovedtekst etter 1. utg. 1890, s. 75","det siger sig da af sig selv"],[993,1890,"HG%7CHGht","Hedda Gabler, hovedtekst etter 1. utg. 1890, s. 33","gjorde opsigt med"],[23,1886,"Ro%7CRoht","Rosmersholm, hovedtekst etter 1. utg. 1886, første akt, før s. 37","vendepunkt i sit liv"],[569,1886,"Ro%7CRoht","Rosmersholm, hovedtekst etter 1. utg. 1886, s. 63","skik og brug"],[235,1884,"Vi%7CViht","Vildanden, hovedtekst etter 1. utg. 1884, s. 233","stå på en god fod med"]]){const p=points.get("time-"+String(n).padStart(3,"0")),r=p.text_review;assert.equal(p.year,y);assert.equal(r.type,"originalspråk i digital utgave");assert.equal(r.location,"Henrik Ibsen, "+loc);assert.equal(r.url,"https://ibsen.uio.no/DRVIT_"+page+".html");assert.ok(r.evidence.includes(quote)&&r.evidence.includes("ikke egen kollasjon"));if(y===1874)assert.ok(r.evidence.includes("diplomatarisk tekstarkiv"));}
-assert.equal(timeline.entries.filter(e=>e.text_review?.type==="originalspråk i digital utgave").length,156);
+assert.equal(timeline.entries.filter(e=>e.text_review?.type==="originalspråk i digital utgave").length,159);
 assert.equal(timeline.entries.length,1000);assert.equal(timeline.journeys.length,187);assert.equal(timeline.families.length,20);
 
 // V40: Ibsen og Kielland, dokumenterte digitale tekststeder.
@@ -413,3 +413,9 @@ for(const [n,loc,quote] of [[399,"Stortinget 10. februar 2026, sak 1, boligpolit
 assert.ok(points.get("time-466").text_review.evidence.includes("ta i stedet for betale"));
 assert.ok(points.get("time-632").text_review.evidence.includes("siste oppdatering"));
 assert.ok(points.get("time-835").text_review.evidence.includes("ikke Gerhardsens originaltale"));
+
+// V53: historical retellings are distinct from original-language checks.
+for(const [n,y,type,loc,url,quote] of [[53,1917,"originalspråk i digital utgave","Knut Hamsun, Markens grøde, første del, 14. tusende (1917), s. 10","https://www.gutenberg.org/cache/epub/43724/pg43724-images.html","«Nød gjør opfindsom»"],[133,1917,"originalspråk i digital utgave","Knut Hamsun, Markens grøde, første del, 14. tusende (1917), s. 171","https://www.gutenberg.org/cache/epub/43724/pg43724-images.html","«ikke bære Nag til denne Smaaskryter og Lathans»"],[418,1911,"originalspråk i digital utgave","Sigrid Undset, Jenny, annet opplag (1911), samtalen mellom Helge Gram og Jenny om hennes avreise","https://www.gutenberg.org/cache/epub/32245/pg32245-images.html","«Saan kastet alle broer av»"],[344,1919,"historisk gjenfortelling","The Aesop for Children, Rand McNally 1919, The Goose and the Golden Egg, s. 66–67","https://www.gutenberg.org/cache/epub/19994/pg19994-images.html","The Goose and the Golden Egg"],[345,1919,"historisk gjenfortelling","The Aesop for Children, Rand McNally 1919, Belling the Cat, s. 15","https://www.gutenberg.org/cache/epub/19994/pg19994-images.html","Who will bell the Cat?"],[346,1919,"historisk gjenfortelling","The Aesop for Children, Rand McNally 1919, The Bundle of Sticks, s. 20–21","https://www.gutenberg.org/cache/epub/19994/pg19994-images.html","In unity is strength."]]){const p=points.get("time-"+String(n).padStart(3,"0")),r=p.text_review;assert.equal(p.year,y);assert.equal(r.type,type);assert.equal(r.location,loc);assert.equal(r.url,url);assert.equal(r.checked_at,"2026-12-13");assert.ok(r.evidence.includes(quote));}
+assert.equal(timeline.entries.filter(e=>e.text_review?.type==="historisk gjenfortelling").length,3);
+assert.ok(points.get("time-133").text_review.evidence.includes("storskryter"));
+assert.ok(points.get("time-418").text_review.evidence.includes("kaste, ikke brenne"));
