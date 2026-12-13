@@ -15,7 +15,8 @@ const mandatory=Object.freeze([
   "klisjemeter/pilot.json",
   "klisjemeter/observations.json",
   "klisjemeter/article-queue.json",
-  "klisjemeter/external-sample-2026-12-13.json"
+  "klisjemeter/external-sample-2026-12-13.json",
+  "klisjemeter/article-queue-2026-12-13-b.json"
 ]);
 function selectCandidates(required, changed, fileSystem=fs){
   // Disse filene må finnes og kontrolleres ved enhver publisering.
