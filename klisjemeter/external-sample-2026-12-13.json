@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-12-13",
+  "queue_blob": "926b8cd58e730a549d8d59cd0ac19fe49ba57ee5",
+  "register_revision": "a7028ea78508f0caaa159592fc01ab90c65ded91",
+  "register_blob": "b28c0db8cce834cb52b4e1fb01b8e2672aa6afaa",
+  "method": "Manuelt avgrenset brødtekst fra nettuttrekk av originalkilden 13. desember 2026, uten ingress, mellomtitler, figurer, bildetekster, anbefalinger, kildelister eller lenkeliste til andre mediers saker. Direkte intervjusitater skilt fra journalisttekst, også ved sitatfortsettelse; sitattilskrivninger og indirekte tale i journalistfeltet. Ord og kandidater beregnet per sammenhengende utdrag med reimplementerte token-, variant- og overlappsregler fra målemotoren. Ikke uavhengig verifisert ved ny fullteksthenting eller direkte kjøring av den publiserte motoren.",
+  "selection": "Begge egenredaksjonelle saker i det frosne V14-utvalget; tre byrå-/partnersaker utelatt som planlagt. Ikke et heldagsutvalg.",
+  "articles": [
+    {
+      "rank": 3,
+      "title": "En av fire depresjoner var knyttet til feil døgnrytme",
+      "url": "https://www.forskning.no/psykiske-lidelser-psykologi-sovn/en-av-fire-depresjoner-var-knyttet-til-feil-dognrytme/2752631",
+      "published": "2026-12-13",
+      "medium": "forskning.no",
+      "genre": "Nyhet",
+      "editorial": {
+        "words": 405,
+        "segments": 29,
+        "candidate_ids": []
+      },
+      "quotes": {
+        "words": 118,
+        "segments": 7,
+        "candidate_ids": []
+      },
+      "headline": {
+        "words": 9,
+        "segments": 1,
+        "candidate_ids": []
+      },
+      "status": "candidate_measurement",
+      "confirmed_editorial": null
+    },
+    {
+      "rank": 5,
+      "title": "Nordmenns grove fartsoverskridelser er halvert på seks år",
+      "url": "https://www.forskning.no/bil-og-trafikk-samferdsel/nordmenns-grove-fartsoverskridelser-er-halvert-pa-seks-ar/2751352",
+      "published": "2026-12-13",
+      "medium": "forskning.no",
+      "genre": "Nyhet",
+      "editorial": {
+        "words": 456,
+        "segments": 28,
+        "candidate_ids": []
+      },
+      "quotes": {
+        "words": 260,
+        "segments": 14,
+        "candidate_ids": []
+      },
+      "headline": {
+        "words": 8,
+        "segments": 1,
+        "candidate_ids": []
+      },
+      "status": "candidate_measurement",
+      "confirmed_editorial": null
+    }
+  ],
+  "summary": {
+    "articles": 2,
+    "editorial_words": 861,
+    "quote_words": 378,
+    "headline_words": 17,
+    "editorial_candidates": 0,
+    "quote_candidates": 0,
+    "headline_candidates": 0
+  }
+}
