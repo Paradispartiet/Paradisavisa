@@ -36,7 +36,22 @@ function run(){
  update();$("km-result").hidden=false;
 }
 function toggleAdd(){$("km-add").disabled=!(result&&result.words&&$("km-reviewed").checked);}
+function renderStats(){
+ const root=$("km-stats");root.replaceChildren();
+ const genre=$("km-filter").value;
+ if(!genre){root.append(node("p","Velg én sjanger for å se utvalgsstatistikk."));return;}
+ const rows=window.Klisjemeter.comparisonStats(comparison,{genre,period:$("km-period").value,revision});
+ if(!rows.length){root.append(node("p","Ingen sammenlignbare gjennomgåtte artikler i denne økten."));return;}
+ const list=node("ul","");
+ for(const r of rows){
+  const item=node("li","");
+  item.append(node("strong",r.period+" · "+r.medium),node("p",r.articles+" artikler · "+r.words+" ord · "+r.confirmed+" bekreftede av "+r.candidates+" kandidater · "+format(r.density)+" per 100 ord"));
+  list.append(item);
+ }
+ root.append(list,node("p","AHA "+revision.slice(0,12)+" · ordvektet tetthet. Kun dette selvvalgte utvalget; ikke representativt for mediet."));
+}
 function renderComparison(){
+ renderStats();
  const root=$("km-comparison");root.replaceChildren();
  const rows=window.Klisjemeter.rankArticles(comparison,$("km-filter").value);
  if(!rows.length){root.append(node("p","Ingen artikler i dette utvalget."));return;}
@@ -50,6 +65,7 @@ function renderComparison(){
 }
 $("km-reviewed").addEventListener("change",toggleAdd);
 $("km-filter").addEventListener("change",renderComparison);
+$("km-period").addEventListener("change",renderStats);
 $("km-reset-comparison").addEventListener("click",()=>{comparison=[];renderComparison();});
 $("km-add").addEventListener("click",()=>{
  if(!result||!result.words||!$("km-reviewed").checked)return;

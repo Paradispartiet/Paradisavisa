@@ -55,6 +55,10 @@
           <p>Kun manuelt gjennomgåtte artikler i denne økten. Sortert etter bekreftede treff per 100 ord. Utvalget er ikke en representativ medierangering.</p>
           <label for="km-filter">Vis sjanger</label><select id="km-filter"><option value="">Alle</option><option>Nyhet</option><option>Kommentar</option><option>Leder</option><option>Kronikk</option><option>Intervju</option><option>Annet</option></select>
           <div id="km-comparison" aria-live="polite"></div>
+          <h4>Utvalgsstatistikk etter medium og periode</h4>
+          <p>Velg én sjanger. Tettheten beregnes fra samlet ordmengde, ikke gjennomsnittet av artikkelprosenter. Tekst og målinger lagres ikke.</p>
+          <label for="km-period">Tidsinndeling</label><select id="km-period"><option value="day">Dag</option><option value="week">Uke (mandag)</option><option value="month" selected>Måned</option></select>
+          <div id="km-stats" aria-live="polite"></div>
           <button type="button" id="km-reset-comparison">Tøm sammenligning</button>
         </section>
         <noscript><p>JavaScript må være aktivert for lokal tekstanalyse.</p></noscript>
