@@ -18,7 +18,8 @@ const mandatory=Object.freeze([
   "klisjemeter/external-sample-2026-12-13.json",
   "klisjemeter/article-queue-2026-12-13-b.json",
   "klisjemeter/opinion-campaign.json",
-  "klisjemeter/opinion-sample-2026-12-13.json"
+  "klisjemeter/opinion-sample-2026-12-13.json",
+  "klisjemeter/opinion-context-2026-12-13.json"
 ]);
 function selectCandidates(required, changed, fileSystem=fs){
   // Disse filene må finnes og kontrolleres ved enhver publisering.
