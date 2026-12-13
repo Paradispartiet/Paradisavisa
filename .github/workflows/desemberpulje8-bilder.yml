@@ -1,0 +1,29 @@
+name: Desemberpulje 8 – importer fire arkivbilder
+on:
+  push:
+    branches: ["redaksjon/desemberpulje-8-2026-12-12"]
+    paths: ["scripts/import_desemberpulje8_bilder.py"]
+permissions:
+  contents: read
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0
+      - run: python scripts/test_import_desemberpulje8_bilder.py
+      - run: python scripts/import_desemberpulje8_bilder.py
+      - name: Lagre bildeimport
+        run: |
+          git diff --check
+          git add utkast/2026-12-12/bilder/desemberpulje-8-*.webp utkast/2026-12-12/tidlig-ultralyd-kapasitet-oslo.html utkast/2026-12-12/ethel-caterham-117-aar.html utkast/2026-12-12/guggenheim-abu-dhabi-aapner.html redaksjon/utkast/2026-12-12-desemberpulje-8-bildekilder.json redaksjon/utkast/2026-12-12-desemberpulje-8-bildeimport.json redaksjon/utkast/2026-12-12-desemberpulje-8-valgte-notiser.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Importer fire rettighetsavklarte arkivbilder"
+          git push origin HEAD:refs/heads/redaksjon/desemberpulje-8-2026-12-12

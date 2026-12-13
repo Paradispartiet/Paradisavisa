@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-13",
+  "reason": "Redaktørens vedtak om å ta sak 1 og 7 ut av pulje 8",
+  "editorialOnly": true,
+  "publicationApproved": false,
+  "entries": [
+    {
+      "selectionId": 1,
+      "id": "tidlig-ultralyd-kapasitet-oslo-20261212",
+      "tittel": "Ultralydkrisen i Oslo – sykehusene mobiliserer",
+      "kategori": "Innenriks · Helse",
+      "geografi": "innenriks",
+      "artikkel": "utkast/2026-12-12/tidlig-ultralyd-kapasitet-oslo.html",
+      "bilde": "utkast/2026-12-12/bilder/desemberpulje-8-01.webp",
+      "registrert": "2026-12-12",
+      "status": "arkivert",
+      "faktasjekk": "ikke_godkjent",
+      "godkjent": false,
+      "publisert": false,
+      "redaksjonell_merknad": "Trukket fra publiseringspakken etter redaktørens beskjed 13. desember 2026. Tidligere kildekontroll er dokumentert separat; ingen gjeldende publiseringsgodkjenning."
+    },
+    {
+      "selectionId": 7,
+      "id": "notis-mait-celler-lungekreft-20261212",
+      "category": "Vitenskapsstoff · Forskningsarkiv",
+      "title": "Bakterier i lungesvulster kan påvirke immunforsvaret",
+      "text": "En preklinisk studie fra 18. august, omtalt på nytt 12. desember, undersøker hvordan bakterier i lungesvulster sammen med et vitamin B2-relatert stoff kan aktivere MAIT-immunceller via proteinet MR1. Funnene viser en mulig forskningsretning, ikke en dokumentert behandling hos mennesker.",
+      "date": "2026-12-12",
+      "eventDate": "2026-08-18",
+      "coverageDate": "2026-12-12",
+      "url": "https://www.hopkinsmedicine.org/news/newsroom/news-releases/2026/08/bacteria-found-in-lung-tumors-may-boost-immune-response-to-cancer",
+      "sources": [
+        {
+          "name": "Johns Hopkins Medicine, 19. august",
+          "url": "https://www.hopkinsmedicine.org/news/newsroom/news-releases/2026/08/bacteria-found-in-lung-tumors-may-boost-immune-response-to-cancer"
+        },
+        {
+          "name": "PNAS, 18. august – DOI identifisert, fulltekst ikke tilgjengelig",
+          "url": "https://doi.org/10.1073/pnas.2617943123"
+        },
+        {
+          "name": "ScienceDaily, 12. desember – ny omtale",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209235649.htm"
+        }
+      ],
+      "geografi": "utenriks",
+      "status": "trukket",
+      "approved": false,
+      "publisert": false,
+      "imageCandidate": {
+        "id": 7,
+        "slug": "mait-celler-lungekreft",
+        "filename": "Healthy Human T Cell.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/62/Healthy_Human_T_Cell.jpg",
+        "credit": "NIAID/NIH",
+        "license": "Public domain (amerikansk føderalt arbeid)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "Fargelagt elektronmikroskopbilde av en T-celle fra en frisk donor, 24. mai 2010. Illustrerer immunceller generelt; viser ikke MAIT-celler eller data fra den aktuelle studien.",
+        "originalSize": [
+          1884,
+          1884
+        ],
+        "sourceSha1": "09125434574cc1007eb6052ef5aa3727d30abda2",
+        "source": "https://commons.wikimedia.org/wiki/File:Healthy_Human_T_Cell.jpg",
+        "localPath": "utkast/2026-12-12/bilder/desemberpulje-8-07.webp",
+        "sourceVisualChecked": true,
+        "imageReady": true,
+        "approved": false,
+        "repositoryFileVerified": true,
+        "sha256": "865eb87ce8c4a73ddb67c0dfb54c9d76921478bf28d149ed1a6cbdfd1a91d672",
+        "bytes": 671818,
+        "width": 1600,
+        "height": 1600,
+        "status": "trukket-fra-publisering",
+        "gitBlobSha": "152eb555369dee8dcdc12c626fc5616397c0a736",
+        "localVisualChecked": true,
+        "localVisualCheckDate": "2026-12-13"
+      },
+      "redaksjonell_merknad": "Trukket fra publiseringspakken 13. desember 2026."
+    }
+  ]
+}
