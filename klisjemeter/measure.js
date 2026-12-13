@@ -44,7 +44,27 @@ function paginateTimeline(data,era="",family="",page=0,query="",provenance="",re
  const pageSize=20,pageCount=Math.max(1,Math.ceil(visible.length/pageSize)),index=Math.min(pageCount-1,Math.max(0,Number.isInteger(page)?page:0));
  return {total:visible.length,unique:new Set(visible.map(e=>e.entry_id)).size,index,pageCount,items:visible.slice(index*pageSize,(index+1)*pageSize)};
 }
-const api={measure,summarize,rankArticles,safeHttps,paginateTimeline,filterJourneys};
+// Descriptive sample statistics: never a population estimate or automatic media ranking.
+function comparisonStats(rows,{genre="",period="month",revision=""}={}){
+ if(!["day","week","month"].includes(period))throw new Error("Ugyldig tidsinndeling");
+ if(!genre||!revision)return [];
+ const groups=new Map(),seen=new Set();
+ for(const r of rows){
+  if(r.genre!==genre||r.revision!==revision)continue;
+  const url=safeHttps(r.url),date=typeof r.date==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(r.date)?new Date(r.date+"T00:00:00Z"):null;
+  if(!url||!date||!Number.isFinite(date.getTime())||date.toISOString().slice(0,10)!==r.date||typeof r.medium!=="string"||!r.medium.trim()||!Number.isSafeInteger(r.words)||r.words<=0||!Number.isSafeInteger(r.candidates)||!Number.isSafeInteger(r.confirmedCount)||r.confirmedCount<0||r.candidates<r.confirmedCount||r.candidates>r.words)continue;
+  const canonical=new URL(url);canonical.hash="";
+  if(seen.has(canonical.href))continue;seen.add(canonical.href);
+  let start=r.date;
+  if(period==="week"){date.setUTCDate(date.getUTCDate()-(date.getUTCDay()+6)%7);start=date.toISOString().slice(0,10);}
+  if(period==="month")start=r.date.slice(0,7);
+  const medium=r.medium.trim(),key=JSON.stringify([start,medium]);
+  const g=groups.get(key)||{period:start,medium,genre,revision,articles:0,words:0,candidates:0,confirmed:0};
+  g.articles++;g.words+=r.words;g.candidates+=r.candidates;g.confirmed+=r.confirmedCount;groups.set(key,g);
+ }
+ return [...groups.values()].map(g=>({...g,density:100*g.confirmed/g.words})).sort((a,b)=>b.period.localeCompare(a.period)||a.medium.localeCompare(b.medium,"nb"));
+}
+const api={measure,summarize,rankArticles,safeHttps,paginateTimeline,filterJourneys,comparisonStats};
 root.Klisjemeter=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })(typeof window!=="undefined"?window:globalThis);
