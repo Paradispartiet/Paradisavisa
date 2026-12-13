@@ -1,0 +1,5 @@
+# V21 – kontekstkontroll av meningsstoff
+
+V20 merget i f964f061ce49eecd06783d0c5fa6db5b52d1d997. Begge registrerte kandidater ettergått på originalsider: ett bekreftet konvensjonelt metaforisk uttrykk i kommentatorens egen tekst; ett ekskludert fordi treffet er del av omtalt boktittel. Historisk V20-snapshot uendret (blob b7a01383b3f547dee7d383429c16ed9cd9e8ffa4). Separat kontekstfil og UI; tre nye regresjonstester. Ikke en ny fulltekstmåling, og ikke alle mulige klisjeer er identifisert.
+
+De ti tidligere dekningskandidatene er faglig klassifisert og kildebelegg sendt til AHA i https://github.com/EchoNetAHA/AHA-EchoNet/issues/1454. Fire prioriterte kandidater, fire ordinære eller kontekstavhengige idiomatiske/relasjonelle vendinger holdes utenfor automatisk poenggiving inntil faglig vurdering, to trenger mer dokumentasjon. Registerkopi og historiske målinger uendret. Ingen ny artikkel målt i V21. 26 oppføringer, åtte kandidatmålinger (4074 ord egen tekst), to registrerte kandidater, én manuelt bekreftet. CI gjenstår.
