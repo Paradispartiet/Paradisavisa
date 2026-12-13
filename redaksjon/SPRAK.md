@@ -308,3 +308,7 @@ Tre originalspråklige etterkontroller (Schulze 1865, Normann 1926) og fem sekun
 ## Klisjétidslinjen – V56: 300 tekstetterkontroller
 
 Ti nye etterkontroller: Braatens sceneanvisning i Den store barnedåpen (1925), kontrollert i Bokselskaps digitale tekst og sidebilde, og ni daterte NAOB-sitater fra 1916–1929. To tidligere homonymoppføringer presisert, tidligere kontroll bevart; lest-lenken fortsatt ustabil. Alle 1000 punkter, 187 vandringer og familier bevart. 300 kontrollerte punkter, hvorav 165 originalspråklige, 87 offentlige primærtekster, 35 sekundærkildesitater, 8 oversettelser, 3 historiske gjenfortellinger og 2 moderniserte gjengivelser. Ingen fysisk kollasjon.
+
+## Klisjétidslinjen – V57: presse og litteratur 1929–1939
+
+28 nye etterkontroller av daterte NAOB-sitater. Skiller konkret kjøring fra overført innsatsmetafor, latin fra norsk oversettelsesbelegg, eldre stavemåter og politisk språkbruk fra faktiske politiske påstander. Tro og spille er utsatt på grunn av ustabil homonymoppløsning. Alle 1000 punkter, 187 vandringer, 20 familier og tidligere kilder er strukturelt bevart. 328 etterkontroller, 165 originalspråklige, 87 offentlige primærtekster, 63 sekundærkildesitater, 8 oversettelser, 3 historiske gjenfortellinger og 2 moderniserte gjengivelser. Ingen fysisk kollasjon.
