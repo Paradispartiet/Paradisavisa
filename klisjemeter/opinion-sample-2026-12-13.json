@@ -3,7 +3,7 @@
   "checked_date": "2026-12-13",
   "register_revision": "a7028ea78508f0caaa159592fc01ab90c65ded91",
   "register_blob": "b28c0db8cce834cb52b4e1fb01b8e2672aa6afaa",
-  "method": "Manuell pilot fra to åpne originalartikler; ingress, gjentatte uthevede sitater, bildebeskrivelser og relaterte lenker utelatt; direkte sitater adskilt. Kandidatberegning med reimplementerte token- og overlappsregler, ikke uavhengig motorkontroll. Ingen fulltekst lagret. Ingen kontekstbekreftelse ennå. V19: fem åpne artikler tilføyd med samme manuelle metode. Direkte sitater og uthevede gjentakelser skilt ut; overskrifter separat. Ingen uavhengig gjennomkjøring av originalteksten. V20: en ABC Nyheter-kommentar. Direkte eller typografisk adskilte sitater i sitatfelt; indirekte referat i egen tekst. Punktliste med bokreferat i egen tekst. Ikke uavhengig motorkontroll. V22: to supplerende åpne kommentarer, manuelt avgrenset fra tilgjengelige originalsideuttrekk. Nyhetsbrevsidebokser, bildetekster, ingress, lenkelister og mellomtitler utelatt. Direkte utsagn og plakattekst skilt ut. Sitert tittel og ordomtale kan fortsatt stå i egen tekst som kandidater til kontekstkontroll. Ikke direkte uavhengig motorkontroll.",
+  "method": "Manuell pilot fra to åpne originalartikler; ingress, gjentatte uthevede sitater, bildebeskrivelser og relaterte lenker utelatt; direkte sitater adskilt. Kandidatberegning med reimplementerte token- og overlappsregler, ikke uavhengig motorkontroll. Ingen fulltekst lagret. Ingen kontekstbekreftelse ennå. V19: fem åpne artikler tilføyd med samme manuelle metode. Direkte sitater og uthevede gjentakelser skilt ut; overskrifter separat. Ingen uavhengig gjennomkjøring av originalteksten. V20: en ABC Nyheter-kommentar. Direkte eller typografisk adskilte sitater i sitatfelt; indirekte referat i egen tekst. Punktliste med bokreferat i egen tekst. Ikke uavhengig motorkontroll. V22: to supplerende åpne kommentarer, manuelt avgrenset fra tilgjengelige originalsideuttrekk. Nyhetsbrevsidebokser, bildetekster, ingress, lenkelister og mellomtitler utelatt. Direkte utsagn og plakattekst skilt ut. Sitert tittel og ordomtale kan fortsatt stå i egen tekst som kandidater til kontekstkontroll. Ikke direkte uavhengig motorkontroll. V23: én Vårt Land-kommentar, brødtekstavsnitt fra originalsideuttrekk. Ingress, bildebeskrivelse, mellomtitler (inkludert gjentatt utheving) og forfatterbiografi utelatt. Ingen direkte sitater i avgrenset tekst. Foreløpig beregnet med reimplementerte regler; separat lokalt verktøy for faktisk motor etablert, ikke kjørt på ekstern originaltekst.",
   "articles": [
     {
       "url": "https://www.dagsavisen.no/kommentar/vi-kjopslar-ikke-om-norsk-statsborgerskap-frp/10680263",
@@ -231,6 +231,28 @@
       },
       "headline": {
         "words": 10,
+        "segments": 1,
+        "candidates": []
+      }
+    },
+    {
+      "url": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
+      "genre": "Kommentar",
+      "medium": "Vårt Land",
+      "status": "candidate_measurement",
+      "confirmed_editorial": null,
+      "editorial": {
+        "words": 772,
+        "segments": 21,
+        "candidates": []
+      },
+      "quotes": {
+        "words": 0,
+        "segments": 0,
+        "candidates": []
+      },
+      "headline": {
+        "words": 3,
         "segments": 1,
         "candidates": []
       }
