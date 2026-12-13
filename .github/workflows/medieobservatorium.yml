@@ -20,3 +20,4 @@ jobs:
       - run: node --check medieobservatorium/page.js
       - run: node tests/medieobservatorium.test.cjs
       - run: node tests/medieobservatorium-candidates.test.cjs
+      - run: node tests/medieobservatorium-archive.test.cjs
