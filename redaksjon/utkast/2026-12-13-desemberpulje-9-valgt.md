@@ -13,3 +13,7 @@ Andre import avvist på URL-sammenligningen. Commons-kildesiden og originalmotiv
 ## Tredje importrettelse
 
 API-ets originaladresse oppfylte ikke forventet adresseformat. Commons-filsiden og dens direkte originalbilde kontrollert på nytt. Den uavhengig bekreftede filsideadressen brukes nå først, med uendret krav til gjeldende imageinfo SHA-1, byteantall og dimensjoner. En gyldig kanonisk Commons-adresse og den eksplisitt dokumenterte IAU-originalen er reservekilder; sistnevnte krever den opprinnelig registrerte SHA-1 fra Commons' strukturerte data. Alle kandidater må passere dekoding og visuell sluttkontroll. Ingen blind godkjenning ved avvik.
+
+## Godkjent publiseringskandidat
+
+Redaktørens publiseringsvedtak gjelder bare sak 5. Import bestått med gjeldende Commons imageinfo SHA-1 og byteantall. API-adressen hadde sporingsparametre; den uavhengig kontrollerte originaladressen uten parametre gav korrekte bytes. WebP 1600 × 1067 åpnet visuelt direkte fra GitHub. Offentlig bildefil kopiert med identisk blob-ID. Notisen klassifisert Astronomi og utenriks i samsvar med tidligere astronominotiser. Utløper 15. desember. Avventer CI og offentlig utrulling; ingen publisering påstått.

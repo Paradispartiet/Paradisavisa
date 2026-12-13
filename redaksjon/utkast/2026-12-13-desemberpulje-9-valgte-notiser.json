@@ -20,9 +20,9 @@
         "url": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/"
       }
     ],
-    "status": "utkast",
+    "status": "godkjent",
     "factChecked": true,
-    "approved": false,
+    "approved": true,
     "publisert": false,
     "imageCandidate": {
       "id": 5,
@@ -39,8 +39,8 @@
       "caption": "Geminidene over Kina i 2017. Sammensatt astronomisk fotografi, premiert i 2021. Arkivfoto, ikke årets meteorsverm.",
       "localPath": "utkast/2026-12-13/bilder/desemberpulje-9-05.webp",
       "sourceVisualChecked": true,
-      "imageReady": false,
-      "approved": false,
+      "imageReady": true,
+      "approved": true,
       "structuredDataSha1": "4a0c13f6c7649a97684a2da9bbca314ee5d7937a",
       "checksumPolicy": "Independent Commons original link; current imageinfo SHA-1 and byte count for Commons copies. Official IAU original linked on Commons permitted only with pinned structured-data SHA-1. Exact filename and HTTPS allowlist for all retrievals, image dimensions and decoding required.",
       "apiOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Meteor_showers%2C_First_Place_%28ann21047j%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -55,7 +55,11 @@
       "width": 1600,
       "height": 1067,
       "repositoryFileVerified": true,
-      "status": "importert-avventer-visuell-sluttkontroll"
-    }
+      "status": "valgt-til-publisering",
+      "gitBlobSha": "6db565e1233508aad9e09e15331b4b8bb0e62bef",
+      "localVisualChecked": true,
+      "localVisualCheckDate": "2026-12-13"
+    },
+    "editorApprovalDate": "2026-12-13"
   }
 ]
