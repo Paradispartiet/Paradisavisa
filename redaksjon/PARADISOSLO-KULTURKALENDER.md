@@ -41,3 +41,6 @@ Fase 9: 5/5 CI-kontroller bestått. 14 nye oppføringer fra primærprogrammer: 6
 
 ## Fase 12
 Fase 11: 4 CI-kontroller bestått, Klisjemeter avbrutt. 9 nye oppføringer fra kommunale primærkilder: to åpne politiske møteoppføringer i Østensjø, ett budsjettmøte i Nordre Aker, to ungdomsverksteder på Hovseter og fire aktiviteter på Sogn Frivilligsentral. Totalt 179 oppføringer, 17 dokumentert gratis. Seks nye poster har tidsforbehold på grunn av en times avvik mellom kalenderutdrag og detaljside; klokkeslett er ikke gjettet. Alna og Ullern fortsatt avventer nærmere møteinformasjon. Ingen nye idrettsarrangementer importert. Ny CI og lansering gjenstår.
+
+## Fase 13
+Fase 12: fire CI-kontroller bestått, visuell kontroll pågikk ved avlesning. Seks nye kalenderoppføringer bekreftet mot Nordstrand og Ljan menigheters konsertprogram (5) og Oslo kommunes arrangementsbeskrivelse for Hellerud videregående skole (1). Totalt 185 arrangementer; 179 tidligere poster bevart. To nye bydeler med eksplisitt registrering: Nordstrand og Alna. To lokale nyhetstips fra Søndre Nordstrand lagt til, totalt 7. Kommunens juleferieprogram 18. desember–3. januar omtales som nyhetstips fordi det detaljerte programvedlegget ikke kunne leses; ingen enkeltøkter gjettet. Ingen nye idrettskamper importert. Ny CI og offentlig lansering gjenstår.
