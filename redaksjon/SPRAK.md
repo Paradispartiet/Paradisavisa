@@ -276,3 +276,7 @@ To nye tekstetterkontroller og én oppgradering av tidligere oversettelseskontro
 ## Klisjétidslinjen – V48: 200 tekstetterkontroller
 
 24 offentlige primærtekster fra 1999–2020 kontrollert direkte hos Regjeringen og Stortinget. Ny, særskilt etterkontrolltype offentlig primærtekst. Skille mellom ordrett og beslektet form, målformulering og resultat, fagterminologi og retorikk. Stortingsreferater er ikke kontrollert mot opptak. De to kandidatene «konkurranse er sunt» (2001/2007) ga ikke eksakt treff i tilgjengelig tekst og er ikke oppgradert; digitaliseringsveilederen er heller ikke oppgradert. Alle 1000 punkter, 187 vandringer, tidligere kilder og temafamilier bevart. 200 kontrollerte punkter, 156 originalspråklige digitale utgaver, 24 offentlige primærtekster, 10 sekundærkildesitater, 8 oversettelser, 2 moderniserte gjengivelser. Ingen fysisk kollasjon.
+
+## Klisjétidslinjen – V49: styringsspråk og primærtekster
+
+17 nye kontroller i åpne digitale dokumenter fra Regjeringen.no (2021–2025). Ordlyd og tekstkontekst kontrollert; 16 forskjellige dokumenter, 17 punkter. Skille mellom faglig begrep, metafor, prosjektnavn og målformulering. Taler ikke kontrollert mot opptak. Alle 1000 punkter, kilder, 187 vandringer og familier bevart. 217 etterkontroller, 41 offentlige primærtekster, 156 originalspråklige digitale utgaver, 10 sekundærkildesitater, 8 oversettelser, 2 moderniserte gjengivelser. Ingen fysisk kollasjon.
