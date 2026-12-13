@@ -296,3 +296,7 @@ To nye tekstetterkontroller og én oppgradering av tidligere oversettelseskontro
 ## Klisjétidslinjen – V53: litteratur og fabler
 
 Tre norske originalspråklige tekststeder fra Jenny (annet opplag 1911) og Markens grøde (14. tusende 1917), tre engelske gjenfortellinger i The Aesop for Children (1919), transkripsjoner i Project Gutenberg og kontroll av fabeltekster hos Library of Congress. Avvik i ordlyd mellom NAOB og Hamsun-utgaven angitt. Fablene er ikke antikke originaler. Alle 1000 tidligere punkter og 187 vandringer bevart. 269 etterkontroller, 159 originalspråklige, 87 offentlige primærtekster, 10 sekundærkildesitater, 8 oversettelser, 2 moderniserte gjengivelser, 3 historiske gjenfortellinger. Ingen fysisk kollasjon.
+
+## Klisjétidslinjen – V54: kildepresisjon i eldre litteratur
+
+Tre originalspråklige etterkontroller (Schulze 1865, Normann 1926) og fem sekundærkildesitater. To kildeavvik presisert: Hørbye 1894 gjelder hinkelek og ikke gryteordtaket; Kjerulfs intervallpunkter viser samme tekststed, kontrollert én gang. Tidligere data beholdt med rettelsesmerknader, alle 1000 punkter og 187 vandringer bevart. 277 etterkontroller, 162 originalspråklige, 87 offentlige primærtekster, 15 sekundærkildesitater, 8 oversettelser, 2 moderniserte gjengivelser og 3 historiske gjenfortellinger. Ingen fysisk kollasjon.
