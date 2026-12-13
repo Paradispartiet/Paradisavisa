@@ -13,3 +13,7 @@
 ## Pulje 4 – 13. desember 2026
 
 15 nye fagkandidater, totalt 44. Nye fagområder: diplomati, luftfart, energimarked, statsbudsjett, infrastruktur, havmiljø, litteratur, filmbevaring og sykkelsport. Alle 15 er kontrollert mot tilgjengelige kildesider fra FN, ICAO, NVE, Finansdepartementet, Klima- og miljødepartementet, Nasjonalbiblioteket og UCI. Historiske data er tidsfestet og ikke presentert som løpende status. Ingen reell AHA-analyse eller redaksjonell godkjenning er utført. Nyhetsstats oppdateres fra registeret uten hardkodede tall.
+
+## Pulje 5 – historiske serier
+
+7 nye fagkandidater. SSBs tabell 3 er kontrollert som tabelltekst; FIFA og FN er kontrollert mot offisielle søkeutdrag, der fulltekst ikke var tilgjengelig. Nasjonalbibliotekets musikkavlevering er kontrollert i fulltekst. De to første statistikkseriene har 16 datapunkter og vises i Nyhetsstats, Samfunnsatlaset og Sportsstatistikk. Kildesnapshot, enhet, dekning og kandidatlenker er eksplisitte. Ingen live oppdatering eller AHA-analyse. Redaksjonell godkjenning gjenstår.

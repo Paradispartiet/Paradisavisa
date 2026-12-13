@@ -1205,6 +1205,199 @@
         "sportsstatistikk:uci-worldtour-lisenser-2026-2028",
         "sportsstatistikk:uno-x-worldteam-2026"
       ]
+    },
+    {
+      "id": "konfliktatlas:fns-sikkerhetsraad",
+      "atlas_id": "konfliktatlas",
+      "key": "fns-sikkerhetsraad",
+      "title": "FNs sikkerhetsråd",
+      "topic": "Internasjonale institusjoner",
+      "summary": "Sikkerhetsrådet består av fem faste medlemmer og ti medlemmer valgt av Generalforsamlingen for to år.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FN",
+          "url": "https://main.un.org/securitycouncil/en/content/current-members",
+          "supports": "Medlemsfordeling og valgperiode"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "konfliktatlas:vetoretten",
+      "atlas_id": "konfliktatlas",
+      "key": "vetoretten",
+      "title": "Vetoretten i FNs sikkerhetsråd",
+      "topic": "Internasjonale institusjoner",
+      "summary": "De fem faste medlemmene har en særskilt stemmerett ved ikke-prosedurale vedtak. Et negativt votum fra et fast medlem kan hindre et slikt vedtak.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FN",
+          "url": "https://main.un.org/securitycouncil/content/voting-system",
+          "supports": "Stemmesystem og vetorett"
+        },
+        {
+          "publisher": "FN",
+          "url": "https://ask.un.org/faq/269232",
+          "supports": "Artikkel 27 og ikke-prosedurale saker"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:fns-sikkerhetsraad"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:kpi-referanseaar-2025",
+      "atlas_id": "samfunnsatlas",
+      "key": "kpi-referanseaar-2025",
+      "title": "KPI – referanseår 2025",
+      "topic": "Økonomi",
+      "summary": "SSBs historiske KPI-serie har årsgjennomsnittet for 2025 som referanseverdi 100. Et indeksnivå uttrykker et relativt prisnivå, ikke prosentvis prisvekst i et enkelt år.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/en/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+          "supports": "Tabell 3, årsgjennomsnitt og referanseår"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen",
+        "samfunnsatlas:aarsvekst-og-tolvmaanedersvekst"
+      ]
+    },
+    {
+      "id": "kunstatlas:pliktavlevering-musikk",
+      "atlas_id": "kunstatlas",
+      "key": "pliktavlevering-musikk",
+      "title": "Pliktavlevering av musikk",
+      "topic": "Musikk",
+      "summary": "Nasjonalbiblioteket oppgir at fysiske musikkutgivelser avleveres i to eksemplarer og digitale lydutgivelser i ett eksemplar. Også privat utgitt musikk omfattes dersom den gjøres tilgjengelig for allmennheten.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/musikk/",
+          "supports": "Avleveringskrav for musikkutgivelser"
+        }
+      ],
+      "related_article": {
+        "title": "Juleroser – en levende norsk juletradisjon",
+        "url": "artikler/2026-12-08-juleroser-20261203.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "kunstatlas:pliktavlevering-boeker"
+      ]
+    },
+    {
+      "id": "kunstatlas:norsk-nasjonaldiskografi",
+      "atlas_id": "kunstatlas",
+      "key": "norsk-nasjonaldiskografi",
+      "title": "Norsk nasjonaldiskografi",
+      "topic": "Musikk",
+      "summary": "Nordisko katalogiserer musikk utgitt i Norge og utenlandske utgivelser av norske utøvere eller komponister. Nasjonalbiblioteket opplyser at katalogen foreløpig i hovedsak dekker utgivelser etter 1990.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/musikk/",
+          "supports": "Katalogens omfang og dekning"
+        }
+      ],
+      "related_article": {
+        "title": "Juleroser – en levende norsk juletradisjon",
+        "url": "artikler/2026-12-08-juleroser-20261203.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "kunstatlas:pliktavlevering-musikk"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:fotball-vm-1930-format",
+      "atlas_id": "sportsstatistikk",
+      "key": "fotball-vm-1930-format",
+      "title": "Fotball-VM 1930 – første sluttspill",
+      "topic": "Fotball",
+      "summary": "Det første fotball-VM for menn fant sted i 1930 med 13 deltakende landslag.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FIFA",
+          "url": "https://www.fifa.com/es/tournaments/mens/worldcup/articles/numero-selecciones-por-edicion",
+          "supports": "Antall deltakere i 1930"
+        }
+      ],
+      "related_article": {
+        "title": "Norge knuste Wales og sikret VM-plassen",
+        "url": "artikler/2026-12-08-norge-wales-vm-20261205.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "sportsstatistikk:fotball-vm-1998-format"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:fotball-vm-1982-format",
+      "atlas_id": "sportsstatistikk",
+      "key": "fotball-vm-1982-format",
+      "title": "Fotball-VM 1982 – utvidelse til 24 lag",
+      "topic": "Fotball",
+      "summary": "I 1982 ble sluttspillet utvidet til 24 lag. Formatet ble beholdt frem til og med 1994, før utvidelsen til 32 i 1998.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FIFA",
+          "url": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-format-evolution-change-history-1930-2026",
+          "supports": "Utvikling i turneringsformat"
+        }
+      ],
+      "related_article": {
+        "title": "Norge knuste Wales og sikret VM-plassen",
+        "url": "artikler/2026-12-08-norge-wales-vm-20261205.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "sportsstatistikk:fotball-vm-1998-format"
+      ]
     }
   ]
 }
