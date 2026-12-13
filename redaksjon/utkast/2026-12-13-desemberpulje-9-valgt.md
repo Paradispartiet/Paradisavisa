@@ -9,3 +9,7 @@ Første import avvist av SHA-1-kontrollen. Strukturert Commons-metadata viser de
 ## Andre importrettelse
 
 Andre import avvist på URL-sammenligningen. Commons-kildesiden og originalmotivet åpnet på nytt, med bekreftet fotograf og CC BY 4.0. Importen bruker nå kanonisk originaladresse fra API-et etter kontroll av eksakt filnavn, HTTPS, Wikimedia-vert og originalfilens stistruktur. Tidligere adresse lagres separat. Uendret krav om korrekt SHA-1, byteantall, dimensjoner og dekoding. Redaktøren har godkjent publisering av kun sak 5. Visuell sluttkontroll av importert fil gjenstår.
+
+## Tredje importrettelse
+
+API-ets originaladresse oppfylte ikke forventet adresseformat. Commons-filsiden og dens direkte originalbilde kontrollert på nytt. Den uavhengig bekreftede filsideadressen brukes nå først, med uendret krav til gjeldende imageinfo SHA-1, byteantall og dimensjoner. En gyldig kanonisk Commons-adresse og den eksplisitt dokumenterte IAU-originalen er reservekilder; sistnevnte krever den opprinnelig registrerte SHA-1 fra Commons' strukturerte data. Alle kandidater må passere dekoding og visuell sluttkontroll. Ingen blind godkjenning ved avvik.

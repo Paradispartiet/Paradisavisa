@@ -20,22 +20,59 @@ def main():
     pages=metadata["query"]["pages"]
     require(len(pages)==1 and pages[0]["title"]=="File:"+p["filename"],"Wrong file metadata")
     info=pages[0]["imageinfo"][0]
-    original=urlparse(info["url"])
-    require(original.scheme=="https" and original.netloc=="upload.wikimedia.org" and not original.query and not original.fragment,"Unexpected original host or URL")
-    expected_filename=p["filename"].replace(" ","_")
-    require(re.fullmatch(r"/wikipedia/commons/[0-9a-f]/[0-9a-f]{2}/[^/]+",unquote(original.path)) is not None,"Unexpected original path")
-    require(unquote(original.path.rsplit("/",1)[-1])==expected_filename,"Unexpected original filename")
-    p["requestedOriginalUrl"]=p["src"]
-    p["src"]=info["url"]
+    # Use the independently verified Commons file-page link first.
+    # API metadata is evidence of content identity, not permission to fetch arbitrary URLs.
     require(re.fullmatch(r"[0-9a-fA-F]{40}",info["sha1"]) is not None,"Invalid API SHA-1")
     require([info["width"],info["height"]]==p["originalSize"],"API dimensions mismatch")
-    with urlopen(Request(p["src"],headers={"User-Agent":"Paradisavisa/1.0 (editorial media import; https://github.com/Paradispartiet/Paradisavisa)"}),timeout=90) as f:
-        require(urlparse(f.geturl()).scheme=="https" and urlparse(f.geturl()).hostname=="upload.wikimedia.org","Unexpected redirect")
-        raw=f.read(15_000_001)
-    require(len(raw)<=15_000_000,"Source too large")
-    require(len(raw)==info["size"],"API byte count mismatch")
-    require(hashlib.sha1(raw).hexdigest()==info["sha1"].lower(),"Source SHA-1 mismatch against live imageinfo")
-    p.update(sourceSha1=info["sha1"].lower(),sourceRevision=info["timestamp"],sourceBytes=info["size"])
+    expected_filename=p["filename"].replace(" ","_")
+    def permitted_commons(url):
+        original=urlparse(url)
+        return (original.scheme=="https" and original.netloc=="upload.wikimedia.org"
+            and not original.query and not original.fragment
+            and re.fullmatch(r"/wikipedia/commons/[0-9a-f]/[0-9a-f]{2}/[^/]+",unquote(original.path)) is not None
+            and unquote(original.path.rsplit("/",1)[-1])==expected_filename)
+    requested=p["src"]
+    require(permitted_commons(requested),"Unexpected independently verified URL")
+    canonical=info["url"]
+    p["apiOriginalUrl"]=canonical
+    if canonical.startswith("//"):
+        canonical="https:"+canonical
+    elif canonical.startswith("http://"):
+        canonical="https://"+canonical[len("http://"):]
+    candidates=[requested]
+    if permitted_commons(canonical) and canonical not in candidates:
+        candidates.append(canonical)
+    # Official IAU source explicitly linked by Commons, independently pinned by structured-data SHA-1.
+    iau="https://www.iau.org/static/archives/images/large/ann21047j.jpg"
+    candidates.append(iau)
+    failures=[]
+    for candidate in candidates:
+        try:
+            with urlopen(Request(candidate,headers={"User-Agent":"Paradisavisa/1.0 (editorial media import; https://github.com/Paradispartiet/Paradisavisa)"}),timeout=90) as f:
+                final=f.geturl()
+                require(permitted_commons(final) or final==iau,"Unexpected redirect")
+                data_candidate=f.read(15_000_001)
+            require(len(data_candidate)<=15_000_000,"Source too large")
+            digest=hashlib.sha1(data_candidate).hexdigest()
+            if candidate==iau:
+                require(digest==p["structuredDataSha1"],"IAU source SHA-1 mismatch")
+                method="IAU source / Commons structured-data SHA-1"
+            else:
+                require(len(data_candidate)==info["size"],"API byte count mismatch")
+                require(digest==info["sha1"].lower(),"Source SHA-1 mismatch against live imageinfo")
+                method="Commons current imageinfo SHA-1 and byte count"
+            with Image.open(io.BytesIO(data_candidate)) as test:
+                require(list(test.size)==p["originalSize"],"Source dimensions mismatch")
+                test.verify()
+            raw=data_candidate
+            p.update(requestedOriginalUrl=requested,src=candidate,resolvedSourceUrl=final,sourceSha1=digest,sourceBytes=len(raw),sourceRevision=info.get("timestamp"),checksumMethod=method)
+            print("Verified source:",candidate,method)
+            break
+        except Exception as exc:
+            failures.append(candidate+": "+str(exc))
+            print("Rejected source:",failures[-1])
+    else:
+        raise ValueError("No authenticated original: "+"; ".join(failures))
     with Image.open(io.BytesIO(raw)) as im:
         require(list(im.size)==p["originalSize"],"Source dimensions mismatch")
         out=ImageOps.exif_transpose(im).convert("RGB")
