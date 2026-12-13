@@ -336,3 +336,7 @@ Fire nye daterte NAOB-sitater fra 1981–1986. Samlet 400 etterkontroller (165 o
 ## Klisjétidslinjen – V62: 1997–2000
 
 33 nye etterkontroller: 32 daterte NAOB-sitater og én direkte publisert fagtekst av Oddmund Søvik (2000). Originaltrykk ikke kollasjonert. Dagbladet-lenken for time-162 utilgjengelig; eksakt søk for time-379 i oppgitt stortingsreferat ga ingen treff. Begge beholdt uten etterkontroll. Alle tidligere data bevart ved strukturell likhetskontroll. 488 etterkontroller, 167 originalspråklige, 87 offentlige primærtekster, 221 sekundærkildesitater, 8 oversettelser, 3 historiske gjenfortellinger og 2 moderniserte gjengivelser.
+
+## Klisjétidslinjen – V63: halvveismerket
+
+14 nye etterkontroller 2000–2002: 12 daterte NAOB-sitater og to direkte nettartikler. Eksakt søk etter konkurranse er sunt i oppgitt stortingsreferat ga ingen treff; ikke godkjent. Alle tidligere data bevart ved strukturell likhetskontroll. 502 etterkontroller, 169 originalspråklige, 87 offentlige primærtekster, 233 sekundærkildesitater, 8 oversettelser, 3 historiske gjenfortellinger og 2 moderniserte gjengivelser. Originaltrykk ikke kollasjonert.
