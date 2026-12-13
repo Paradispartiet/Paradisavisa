@@ -32,3 +32,6 @@ Fase 7: pilotkontrollen feilet; testene hadde faste antall og datoavgrensninger 
 
 ## Fase 9
 Pilotkontrollen på fase 8 bestått (run 49143855979). 16 nye arrangementer 15.–31. desember 2026 fra arrangørens egne programsider for Rockefeller, John Dee og Sentrum Scene; 13 musikkarrangementer og tre livepodkaster/show. Tre er oppført som utsolgt. Pris og prisintervall er registrert med forbehold om billettavgift og rabattvilkår. Klokkeslett gjelder døråpning og er dels motstridende; starttid er derfor ikke oppgitt. Totalt 117 oppføringer, alle 101 tidligere bevart. Deichman fortsatt uten tilgjengelig primærprogram i kildekontrollen. Ny CI etter import og offentlig aktivering gjenstår.
+
+## Fase 10
+Fase 9: 5/5 CI-kontroller bestått. 14 nye oppføringer fra primærprogrammer: 6 Cosmopolite/Belleville, 6 Nasjonal jazzscene og 2 Sentralen. Samtlige har bekreftet starttid, 2 gratis og 2 utsolgt. Totalt 131 oppføringer, 16 gratis, 14 utsolgt. Alle 117 tidligere oppføringer bevart. Prisintervaller inkluderer eventuelle rabattkategorier; Cosmopolite oppgir billettavgift separat. Filmregresjonen er avgrenset til Cinemateket for å tillate andre filmscener. Nye CI-kontroller og offentlig lansering gjenstår.
