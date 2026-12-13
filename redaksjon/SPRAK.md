@@ -288,3 +288,7 @@ To nye tekstetterkontroller og én oppgradering av tidligere oversettelseskontro
 ## Klisjétidslinjen – V51: 250 tekstetterkontroller
 
 18 nye direkte tekstkontroller i offentlige dokumenter fra 2017–2026. Negative former, gjentatte formuleringer og politiske motsvar er presisert. Kandidaten time-536 ga ikke treff på søkt formulering og er ikke oppgradert. Alle 1000 punkter, tidligere kilder, familier og 187 vandringer bevart. 250 kontrollerte punkter: 156 originalspråklige digitale utgaver, 74 offentlige primærtekster, 10 sekundærkildesitater, 8 oversettelser, 2 moderniserte gjengivelser. Ingen fysisk kollasjon eller opptakskontroll.
+
+## Klisjétidslinjen – V52: offentlig språk 2026
+
+13 direkte kontroller i Stortingets referater og undervisningsside samt Regjeringen.no. Nære varianter, gjenbruk av historisk sitat og dato for siste oppdatering er angitt. Alle 1000 punkter, 187 vandringer, tidligere kilder og familier bevart. 263 kontrollerte punkter: 156 originalspråklige digitale utgaver, 87 offentlige primærtekster, 10 sekundærkildesitater, 8 oversettelser og 2 moderniserte gjengivelser. Ingen fysisk kollasjon eller opptakskontroll.
