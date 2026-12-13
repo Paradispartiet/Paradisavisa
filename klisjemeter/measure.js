@@ -64,7 +64,22 @@ function comparisonStats(rows,{genre="",period="month",revision=""}={}){
  }
  return [...groups.values()].map(g=>({...g,density:100*g.confirmed/g.words})).sort((a,b)=>b.period.localeCompare(a.period)||a.medium.localeCompare(b.medium,"nb"));
 }
-const api={measure,summarize,rankArticles,safeHttps,paginateTimeline,filterJourneys,comparisonStats};
+// Separate explicitly attributed fields; blank lines separate noncontiguous excerpts.
+function measureSegments(text,matcher){
+ text=String(text??"");
+ let words=0,hits=[],start=0;
+ function append(end){const part=measure(text.slice(start,end),matcher);words+=part.words;hits.push(...part.hits.map(h=>({...h,start:h.start+start,end:h.end+start})));}
+ for(const gap of text.matchAll(/\r?\n[ \t]*\r?\n(?:[ \t]*\r?\n)*/g)){append(gap.index);start=gap.index+gap[0].length;}
+ append(text.length);
+ return {words,hits,density:words?100*hits.length/words:null};
+}
+function measureArticle(fields,matcher){
+ return Object.fromEntries(["editorial","quotes","headline"].map(key=>[key,measureSegments(fields[key],matcher)]));
+}
+function summarizeArticle(article,confirmed={}){
+ return Object.fromEntries(["editorial","quotes","headline"].map(key=>[key,{words:article[key].words,candidates:article[key].hits.length,...summarize(article[key],confirmed[key]||new Set())}]));
+}
+const api={measure,summarize,rankArticles,safeHttps,paginateTimeline,filterJourneys,comparisonStats,measureSegments,measureArticle,summarizeArticle};
 root.Klisjemeter=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })(typeof window!=="undefined"?window:globalThis);

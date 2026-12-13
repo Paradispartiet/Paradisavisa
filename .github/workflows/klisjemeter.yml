@@ -5,6 +5,7 @@ on:
       - 'klisjemeter/**'
       - 'tests/klisjemeter.test.cjs'
       - 'tests/klisjemeter-stats.test.cjs'
+      - 'tests/klisjemeter-article.test.cjs'
       - 'tests/publisering-klisjemeter.test.cjs'
       - 'scripts/publisering-redaksjon.test.cjs'
       - 'scripts/publisering-klisjemeter.cjs'
@@ -19,6 +20,7 @@ on:
       - 'klisjemeter/**'
       - 'tests/klisjemeter.test.cjs'
       - 'tests/klisjemeter-stats.test.cjs'
+      - 'tests/klisjemeter-article.test.cjs'
       - 'tests/publisering-klisjemeter.test.cjs'
       - 'scripts/publisering-redaksjon.test.cjs'
       - 'scripts/publisering-klisjemeter.cjs'
@@ -44,6 +46,7 @@ jobs:
           node-version: '22'
       - run: node tests/klisjemeter.test.cjs
       - run: node --test tests/klisjemeter-stats.test.cjs
+      - run: node --test tests/klisjemeter-article.test.cjs
       - run: node --check klisjemeter/page.js
       - run: node --test tests/publisering-klisjemeter.test.cjs
       - run: node --test scripts/publisering-redaksjon.test.cjs
