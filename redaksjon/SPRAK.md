@@ -344,3 +344,7 @@ Fire nye daterte NAOB-sitater fra 1981–1986. Samlet 400 etterkontroller (165 o
 ## Klisjétidslinjen – V64: 2002–2004
 
 31 nye etterkontroller: 28 daterte NAOB-sitater og tre direkte nettartikler. VG time-590 publisert 13.10.2001, oppdatert 25.02.2003; avventer dateringsavklaring. Opprinnelig ordlyd før senere oppdatering ikke separat verifisert for Universitas og Journalisten. Alle tidligere data bevart. 533 etterkontroller, 172 originalspråklige, 87 offentlige primærtekster, 261 sekundærkildesitater, 8 oversettelser, 3 historiske gjenfortellinger, 2 moderniserte gjengivelser.
+
+## Klisjétidslinjen – V65: 2005–2008
+
+25 nye etterkontroller, 18 daterte NAOB-sitater og 7 tekststeder i seks direkte nettartikler. To homonym/treffavvik utsatt. Nettartikler med senere oppdatering ikke kollasjonert mot første publisering. Alle tidligere data bevart ved strukturell likhetskontroll. 558 etterkontroller, 179 originalspråklige, 87 offentlige primærtekster, 279 sekundærkildesitater, 8 oversettelser, 3 historiske gjenfortellinger og 2 moderniserte gjengivelser.
