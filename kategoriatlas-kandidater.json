@@ -1,0 +1,278 @@
+{
+  "schema": "paradisavisa.atlas-source-candidates.v1",
+  "candidates": [
+    {
+      "id": "konfliktatlas:genevekonvensjonene",
+      "atlas_id": "konfliktatlas",
+      "key": "genevekonvensjonene",
+      "title": "Genèvekonvensjonene",
+      "topic": "Internasjonal rett",
+      "summary": "De fire Genèvekonvensjonene ble vedtatt 12. august 1949. De regulerer beskyttelsen av blant annet sårede, syke, krigsfanger og sivile under væpnet konflikt.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "ICRC",
+          "url": "https://www.icrc.org/en/publication/0173-geneva-conventions-august-12-1949",
+          "supports": "Dato og antall konvensjoner"
+        },
+        {
+          "publisher": "ICRC",
+          "url": "https://www.icrc.org/en/article/international-humanitarian-law-protection-war-victims",
+          "supports": "Hvilke grupper konvensjonene beskytter"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "konfliktatlas:distinksjonsprinsippet",
+      "atlas_id": "konfliktatlas",
+      "key": "distinksjonsprinsippet",
+      "title": "Distinksjonsprinsippet",
+      "topic": "Internasjonal rett",
+      "summary": "Partene i en væpnet konflikt må skille mellom sivile og militære mål. Angrep rettet mot sivile og vilkårlige angrep er forbudt.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "ICRC",
+          "url": "https://www.icrc.org/en/document/FAQ-rules-of-war-ihl?language=en",
+          "supports": "Beskyttelse av sivile og forbud mot vilkårlige angrep"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:genevekonvensjonene"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:konsumprisindeksen",
+      "atlas_id": "samfunnsatlas",
+      "key": "konsumprisindeksen",
+      "title": "Konsumprisindeksen (KPI)",
+      "topic": "Økonomi",
+      "summary": "KPI måler prisutviklingen på varer og tjenester som norske husholdninger kjøper. SSB publiserer blant annet månedsendring og tolvmånedersendring.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen?fokus=true",
+          "supports": "Definisjon og publiseringsfrekvens"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "samfunnsatlas:kpi-jae",
+      "atlas_id": "samfunnsatlas",
+      "key": "kpi-jae",
+      "title": "KPI-JAE",
+      "topic": "Økonomi",
+      "summary": "KPI-JAE er konsumprisindeksen justert for avgiftsendringer og uten energivarer. Den brukes som en indikator på den underliggende utviklingen i konsumprisene.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/statistikker/kpi/maaned",
+          "supports": "Definisjon og formål"
+        },
+        {
+          "publisher": "Norges Bank",
+          "url": "https://www.norges-bank.no/tema/Statistikk/Indikatorer-for-prisvekst/",
+          "supports": "Indikator for prisvekst"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:aarsvekst-og-tolvmaanedersvekst",
+      "atlas_id": "samfunnsatlas",
+      "key": "aarsvekst-og-tolvmaanedersvekst",
+      "title": "Årsvekst og tolvmånedersvekst",
+      "topic": "Økonomi",
+      "summary": "Årsvekst i KPI sammenligner gjennomsnittlig indeksnivå i to kalenderår. Tolvmånedersvekst sammenligner én måned med samme måned året før. Målene må ikke blandes.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/artikler/dyrere-tjenester-preget-prisveksten-i-2025",
+          "supports": "Skillet mellom årsvekst og tolvmånedersvekst"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kunstatlas:nationaltheatret",
+      "atlas_id": "kunstatlas",
+      "key": "nationaltheatret",
+      "title": "Nationaltheatret",
+      "topic": "Scenekunst",
+      "summary": "Nationaltheatret åpnet 1. september 1899 og overtok den nasjonale teaterrollen etter Christiania Teater.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nationaltheatret",
+          "url": "https://www.nationaltheatret.no/om-oss/organisasjon/historie/",
+          "supports": "Åpningsdato og institusjonshistorie"
+        },
+        {
+          "publisher": "Oslo byleksikon",
+          "url": "https://oslobyleksikon.no/side/Nationaltheatret",
+          "supports": "Historisk hovedscene"
+        }
+      ],
+      "related_article": {
+        "title": "Nationaltheatret får biscener på Tøyen",
+        "url": "artikler/2026-11-10-nationaltheatret-gamle-munch-toyen.html",
+        "date": "2026-11-10"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "kunstatlas:nationaltheatret-forestillingsarkiv",
+      "atlas_id": "kunstatlas",
+      "key": "nationaltheatret-forestillingsarkiv",
+      "title": "Nationaltheatrets forestillingsarkiv",
+      "topic": "Scenekunst",
+      "summary": "Teatrets forestillingsarkiv dokumenterer oppsetninger fra 1899, med blant annet premieredatoer, medvirkende og rollefigurer.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nationaltheatret",
+          "url": "https://www.nationaltheatret.no/om-oss/forestillingsarkiv",
+          "supports": "Arkivets tidsdekning og opplysninger"
+        }
+      ],
+      "related_article": {
+        "title": "Nationaltheatret får biscener på Tøyen",
+        "url": "artikler/2026-11-10-nationaltheatret-gamle-munch-toyen.html",
+        "date": "2026-11-10"
+      },
+      "related_candidates": [
+        "kunstatlas:nationaltheatret"
+      ]
+    },
+    {
+      "id": "kunstatlas:guggenheim-abu-dhabi",
+      "atlas_id": "kunstatlas",
+      "key": "guggenheim-abu-dhabi",
+      "title": "Guggenheim Abu Dhabi",
+      "topic": "Visuell kunst",
+      "summary": "Museumsbygningen på Saadiyat Island er tegnet av arkitekten Frank Gehry. Her registreres institusjon og arkitektur uten å bruke avisens åpningsdato som uavhengig verifisert fakta.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Guggenheim Abu Dhabi",
+          "url": "https://guggenheimabudhabi.ae/en/press",
+          "supports": "Arkitekt og beliggenhet"
+        }
+      ],
+      "related_article": {
+        "title": "Guggenheim Abu Dhabi åpner – et nytt kapittel i moderne kunst",
+        "url": "artikler/2026-12-13-guggenheim-abu-dhabi-aapner-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "sportsstatistikk:fotball-vm-2026-format",
+      "atlas_id": "sportsstatistikk",
+      "key": "fotball-vm-2026-format",
+      "title": "Fotball-VM 2026 – turneringsformat",
+      "topic": "Fotball",
+      "summary": "FIFA innførte 48 lag fordelt på 12 grupper med fire lag i VM 2026. Formatet har 104 kamper, mot 64 i VM 2022.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FIFA",
+          "url": "https://www.fifa.com/en/articles/article-fifa-world-cup-2026-mexico-canada-usa-new-format-tournament-football-soccer?pubDate=20250524",
+          "supports": "Antall lag, grupper og kamper"
+        }
+      ],
+      "related_article": {
+        "title": "Norge knuste Wales og sikret VM-plassen",
+        "url": "artikler/2026-12-08-norge-wales-vm-20261205.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "sportsstatistikk:langrenn-nasjonscup",
+      "atlas_id": "sportsstatistikk",
+      "key": "langrenn-nasjonscup",
+      "title": "Langrenn – nasjonscupen",
+      "topic": "Langrenn",
+      "summary": "FIS har egne sesongtabeller for nasjonscupen i langrenn. Lag- og nasjonsstatistikk må holdes atskilt fra individuelle seire og individuelle verdenscupstillinger.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FIS",
+          "url": "https://www.fis-ski.com/DB/cross-country/cup-standings.html?cupcode=NC-WC&disciplinecode=ALL&gendercode=A&seasoncode=2026",
+          "supports": "Offisiell nasjonscupoversikt for sesongkode 2026"
+        }
+      ],
+      "related_article": {
+        "title": "Klæbo historisk med 115 verdenscupseire",
+        "url": "artikler/2026-12-08-klaebo-115-seire-20261206.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": []
+    }
+  ]
+}
