@@ -8,13 +8,14 @@
 <link rel="stylesheet" href="avisdesign.css?v=10">
 <link rel="stylesheet" href="sprak.css">
 <script defer src="medieobservatorium/measure.js"></script>
+<script defer src="medieobservatorium/candidates.js"></script>
 <script defer src="medieobservatorium/page.js"></script>
 </head>
 <body class="arkiv-side sprak-side">
 <main id="hovedinnhold" class="arkiv-hoved">
 <p class="arkiv-kategori"><a href="sprak.html">Språk og Klisjémeteret</a> / Medieobservatoriet</p>
 <h1>Medieobservatoriet</h1>
-<p class="arkiv-ingress">Tre uavhengige, tekstnære analyseverktøy. Metodepilot V1 – manuell vurdering, ikke automatisk ideologiklassifisering.</p>
+<p class="arkiv-ingress">Tre uavhengige, tekstnære analyseverktøy. Metodepilot V2 – automatiske kandidatsignaler og manuell vurdering, ikke automatisk ideologiklassifisering.</p>
 <section class="km-panel" aria-labelledby="mo-heading">
 <h2 id="mo-heading">Analyser en artikkel</h2>
 <p>Samme kriterier gjelder alle medier, inkludert Paradisavisa. Velg én sammenhengende tekststemme. Ikke bland journalistens påstander med sitater eller gjengitte motargumenter. Teksten behandles lokalt og lagres ikke.</p>
@@ -29,6 +30,8 @@
 </div>
 <label for="mo-text">Analysetekst (ordrett)</label><textarea id="mo-text" rows="9" maxlength="50000"></textarea>
 <p>0 = gjennomgått, ingen påvist forekomst. 1 = avgrenset. 2 = gjennomgående eller vesentlig. 3 = dominerende. Ikke vurdert betyr ukjent. Ved positive utslag kreves ordrett belegg og begrunnelse. Vurder også kontekst, negasjon, satire og alternative forklaringer. For overskriftsavvik må brødteksten være kontrollert; ellers velg ikke vurdert.</p>
+<div class="km-actions"><button type="button" id="mo-scan">Finn kandidater i alle tre meterne</button></div>
+<p id="mo-scan-status" role="status"></p><div id="mo-candidates" aria-live="polite"></div>
 <label for="mo-meter">Velg meter</label><select id="mo-meter"></select>
 <div id="mo-criteria"></div>
 <label><input type="checkbox" id="mo-reviewed"> Jeg har gjennomgått hele det valgte tekstutdraget og skilt påstander fra gjengivelse.</label>
