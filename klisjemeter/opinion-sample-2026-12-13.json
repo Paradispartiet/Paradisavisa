@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-12-13",
+  "register_revision": "a7028ea78508f0caaa159592fc01ab90c65ded91",
+  "register_blob": "b28c0db8cce834cb52b4e1fb01b8e2672aa6afaa",
+  "method": "Manuell pilot fra to åpne originalartikler; ingress, gjentatte uthevede sitater, bildebeskrivelser og relaterte lenker utelatt; direkte sitater adskilt. Kandidatberegning med reimplementerte token- og overlappsregler, ikke uavhengig motorkontroll. Ingen fulltekst lagret. Ingen kontekstbekreftelse ennå.",
+  "articles": [
+    {
+      "url": "https://www.dagsavisen.no/kommentar/vi-kjopslar-ikke-om-norsk-statsborgerskap-frp/10680263",
+      "genre": "Leder",
+      "medium": "Dagsavisen",
+      "status": "candidate_measurement",
+      "confirmed_editorial": null,
+      "editorial": {
+        "words": 386,
+        "segments": 9,
+        "candidates": []
+      },
+      "quotes": {
+        "words": 43,
+        "segments": 2,
+        "candidates": []
+      },
+      "headline": {
+        "words": 7,
+        "segments": 1,
+        "candidates": []
+      }
+    },
+    {
+      "url": "https://www.dagsavisen.no/lederartikler/god-beslutning-fuerst-haugen/10675405",
+      "genre": "Leder",
+      "medium": "Dagsavisen",
+      "status": "candidate_measurement",
+      "confirmed_editorial": null,
+      "editorial": {
+        "words": 441,
+        "segments": 12,
+        "candidates": []
+      },
+      "quotes": {
+        "words": 0,
+        "segments": 0,
+        "candidates": []
+      },
+      "headline": {
+        "words": 4,
+        "segments": 1,
+        "candidates": []
+      }
+    }
+  ]
+}
