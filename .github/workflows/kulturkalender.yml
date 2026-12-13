@@ -8,6 +8,7 @@ on:
       - 'lokalavis.css'
       - 'data/kulturkalender.json'
       - 'tests/kulturkalender.test.cjs'
+      - 'scripts/visuell-kulturkalender.cjs'
       - 'paradisoslo.js'
       - 'data/paradisoslo-nyheter.json'
       - 'tests/paradisoslo.test.cjs'
@@ -27,3 +28,6 @@ jobs:
       - run: node --check kulturkalender.js
       - run: node --check paradisoslo.js
       - run: node --test tests/kulturkalender.test.cjs tests/paradisoslo.test.cjs
+      - run: npm install --no-save --package-lock=false playwright
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/visuell-kulturkalender.cjs
