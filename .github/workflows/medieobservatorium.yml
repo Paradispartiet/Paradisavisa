@@ -1,0 +1,22 @@
+name: Medieobservatoriet – metodekontroll
+on:
+  pull_request:
+    paths:
+      - 'medieobservatorium/**'
+      - 'medieobservatorium.html'
+      - 'tests/medieobservatorium*.test.cjs'
+      - '.github/workflows/medieobservatorium.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  method:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check medieobservatorium/page.js
+      - run: node tests/medieobservatorium.test.cjs
+      - run: node tests/medieobservatorium-candidates.test.cjs
