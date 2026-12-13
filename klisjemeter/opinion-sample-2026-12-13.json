@@ -3,7 +3,7 @@
   "checked_date": "2026-12-13",
   "register_revision": "a7028ea78508f0caaa159592fc01ab90c65ded91",
   "register_blob": "b28c0db8cce834cb52b4e1fb01b8e2672aa6afaa",
-  "method": "Manuell pilot fra to åpne originalartikler; ingress, gjentatte uthevede sitater, bildebeskrivelser og relaterte lenker utelatt; direkte sitater adskilt. Kandidatberegning med reimplementerte token- og overlappsregler, ikke uavhengig motorkontroll. Ingen fulltekst lagret. Ingen kontekstbekreftelse ennå. V19: fem åpne artikler tilføyd med samme manuelle metode. Direkte sitater og uthevede gjentakelser skilt ut; overskrifter separat. Ingen uavhengig gjennomkjøring av originalteksten. V20: en ABC Nyheter-kommentar. Direkte eller typografisk adskilte sitater i sitatfelt; indirekte referat i egen tekst. Punktliste med bokreferat i egen tekst. Ikke uavhengig motorkontroll.",
+  "method": "Manuell pilot fra to åpne originalartikler; ingress, gjentatte uthevede sitater, bildebeskrivelser og relaterte lenker utelatt; direkte sitater adskilt. Kandidatberegning med reimplementerte token- og overlappsregler, ikke uavhengig motorkontroll. Ingen fulltekst lagret. Ingen kontekstbekreftelse ennå. V19: fem åpne artikler tilføyd med samme manuelle metode. Direkte sitater og uthevede gjentakelser skilt ut; overskrifter separat. Ingen uavhengig gjennomkjøring av originalteksten. V20: en ABC Nyheter-kommentar. Direkte eller typografisk adskilte sitater i sitatfelt; indirekte referat i egen tekst. Punktliste med bokreferat i egen tekst. Ikke uavhengig motorkontroll. V22: to supplerende åpne kommentarer, manuelt avgrenset fra tilgjengelige originalsideuttrekk. Nyhetsbrevsidebokser, bildetekster, ingress, lenkelister og mellomtitler utelatt. Direkte utsagn og plakattekst skilt ut. Sitert tittel og ordomtale kan fortsatt stå i egen tekst som kandidater til kontekstkontroll. Ikke direkte uavhengig motorkontroll.",
   "articles": [
     {
       "url": "https://www.dagsavisen.no/kommentar/vi-kjopslar-ikke-om-norsk-statsborgerskap-frp/10680263",
@@ -187,6 +187,50 @@
       },
       "headline": {
         "words": 5,
+        "segments": 1,
+        "candidates": []
+      }
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/de-spadde-eus-dod-vil-de-noen-gang-fa-rett/1715662",
+      "genre": "Kommentar",
+      "medium": "ABC Nyheter",
+      "status": "candidate_measurement",
+      "confirmed_editorial": null,
+      "editorial": {
+        "words": 836,
+        "segments": 36,
+        "candidates": []
+      },
+      "quotes": {
+        "words": 165,
+        "segments": 7,
+        "candidates": []
+      },
+      "headline": {
+        "words": 10,
+        "segments": 1,
+        "candidates": []
+      }
+    },
+    {
+      "url": "https://www.journalisten.no/alt-blir-litt-vanskeligere-nar-man-far-tenkt-seg-om/690830",
+      "genre": "Kommentar",
+      "medium": "Journalisten",
+      "status": "candidate_measurement",
+      "confirmed_editorial": null,
+      "editorial": {
+        "words": 784,
+        "segments": 27,
+        "candidates": []
+      },
+      "quotes": {
+        "words": 112,
+        "segments": 4,
+        "candidates": []
+      },
+      "headline": {
+        "words": 10,
         "segments": 1,
         "candidates": []
       }
