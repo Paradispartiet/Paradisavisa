@@ -1,0 +1,26 @@
+name: Locl – offentlig kalenderprøve
+on:
+  pull_request:
+    paths:
+      - 'scripts/locl-kalender.cjs'
+      - 'scripts/locl-probe.cjs'
+      - 'tests/locl-kalender.test.cjs'
+      - '.github/workflows/locl-kalender-probe.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  adapter:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/locl-kalender.test.cjs
+      - run: node scripts/locl-probe.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: locl-pilot-kandidater
+          path: tmp-locl/
+          retention-days: 7

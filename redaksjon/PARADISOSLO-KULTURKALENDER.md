@@ -11,3 +11,6 @@ Felles register med én ID per forestilling/arrangement og separate tidspunkt fo
 
 ## V1
 To statiske sider, delt kalenderregister, fem fremtidige dokumenterte forestillinger/arrangementer, dato/søk/kategori/by, lenker i forsiden og kildekatalog. Ingen automatisert import, ingen nye lokale nyhetsartikler. Pilot ikke publisert før kontroll. Videre: adaptertest mot Locl, deduplisering, oppdateringsrutine, datastatus, lokalnyheter og flere byer.
+
+## Fase 2
+Første pilotkontroll og to eksisterende CI-jobber bestått. Fire konserter fra Oslo Spektrum og John Dee lagt til manuelt (9 oppføringer totalt). Rockefeller oppgir motstridende dørtider, derfor ikke oppgitt starttid. Lokale kommunale kildelenker på ParadisOslo er redaksjonelle tips, ikke egne artikler. Locl-adapter bygger på offentlig OpenAPI https://locl.no/openapi.json, med særskilt prøvejobb som kun lagrer CI-artifakter, ikke offentlige data. Eksakt dublettkontroll; semantiske dubletter og avlysningssamordning må vurderes før aktivering. Ingen Facebook-innhenting.
