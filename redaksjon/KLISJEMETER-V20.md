@@ -1,0 +1,5 @@
+# V20 – dekningskontroll og ny kommentator
+
+V19 merget i c97965c25285fac7d733a29b1a62483bcc46db63. ABC Nyheter tilføyd som separat supplerende kilde, ikke erstatning for opprinnelige avisers kvoter. Thomas Vermes' rolle er dokumentert på https://www.abcnyheter.no/author/thomas-vermes. Kommentar https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975 fra 6. desember 2026: 730 ord i egen tekst, 1 automatiske kandidater. Ikke uavhengig motorkontroll eller kontekstbekreftelse. Totalt 26 kildeoppføringer, åtte kandidatmålinger. 17 betalingsmur og én tillatelsesavklaring uendret.
+
+Ti kildebelagte vendinger kontrollert isolert: 10 uten lokalt treff, 10 uten treff i AHA-main. Kildeadresser og blob-ID-er i dekningskontroll-v20.json. Ikke representativ recall-test; ikke alle vendinger er nødvendigvis klisjeer. Ingen registerendring i Paradisavisa. Faglig vurdering og eventuell innføring hører til AHA, etter koordinert kildeport. Ingen omberegning av gamle tall. Nettavisen blokkerte innhenting; ikke målt. CI gjenstår.
