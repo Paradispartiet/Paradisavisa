@@ -16,6 +16,7 @@ on:
       - 'tests/klisjemeter-corpus.test.cjs'
       - 'tests/klisjemeter-opinion.test.cjs'
       - 'tests/klisjemeter-coverage.test.cjs'
+      - 'tests/klisjemeter-opinion-context.test.cjs'
       - 'tests/publisering-klisjemeter.test.cjs'
       - 'scripts/publisering-redaksjon.test.cjs'
       - 'scripts/publisering-klisjemeter.cjs'
@@ -41,6 +42,7 @@ on:
       - 'tests/klisjemeter-corpus.test.cjs'
       - 'tests/klisjemeter-opinion.test.cjs'
       - 'tests/klisjemeter-coverage.test.cjs'
+      - 'tests/klisjemeter-opinion-context.test.cjs'
       - 'tests/publisering-klisjemeter.test.cjs'
       - 'scripts/publisering-redaksjon.test.cjs'
       - 'scripts/publisering-klisjemeter.cjs'
@@ -75,6 +77,7 @@ jobs:
       - run: node --test tests/klisjemeter-corpus.test.cjs
       - run: node --test tests/klisjemeter-opinion.test.cjs
       - run: node --test tests/klisjemeter-coverage.test.cjs
+      - run: node --test tests/klisjemeter-opinion-context.test.cjs
       - name: Kontroller historisk målesnapshot mot fast kildecommit
         run: |
           git fetch --no-tags --depth=1 origin 8449e5375f3079622cf515f73cf6409049a95914
