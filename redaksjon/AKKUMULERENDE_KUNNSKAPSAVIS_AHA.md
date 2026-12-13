@@ -1,0 +1,7 @@
+# Paradisavisa + AHA – akkumulerende kunnskapsavis
+
+Paradisavisa er publisering og redaksjonell kontekst; atlas og biblioteker er varige kunnskapsregistre; Nyhetsstats er statistikk og metervisning; AHA er felles analysemotor. Ingen parallell innsiktsmotor. Bruk AHA sin canonical SourceEvent → Signal → Insight-kontrakt (https://github.com/EchoNetAHA/AHA-EchoNet/blob/main/docs/AHA_INSIGHT_CONTRACT.md). Offentlig redaksjonell analyse skal isoleres fra private AHA-brukerdata.
+
+Ved hver artikkel: identifiser nye relevante fakta, begreper, personer, steder, hendelser og tall; finn eksisterende atlas-ID; kontroller originalkilder; send rettighetsavklart kildegrunnlag til AHA; skill kildeobservasjoner, påstander og syntetisert innsikt; redaksjonell kontroll før oppdatering; koble artikkel og fagoppføring begge veier; bevar rettelseshistorikk. Manglende data er ikke null. Statistikker trenger enhet, definisjon, periode, kilde og revisjon. Samme metode på alle medier.
+
+V1: kuraterte artikkelreferanser, søk, emnefilter og eksport av referanser til manuell analyse. Eksporten er en foreslått utvekslingskontrakt, ikke en etablert AHA-import. Ingen personlig informasjon eller fulltekst overføres automatisk. Neste steg: verifiser adapter i eksisterende AHA-ingest, separat redaksjonelt domene, rettighetskontroll, kildeankre, versjonert analyse og kontrollert retur av godkjente kunnskapskandidater. Sportsregistre gjenbrukes når lokalisert.

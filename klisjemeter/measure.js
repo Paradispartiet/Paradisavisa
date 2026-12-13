@@ -121,7 +121,113 @@ function extractArticleHtml(html,doc=globalThis.document){
  if(result.editorial.length>50000||result.quotes.length>50000)throw Error("Uttrekket er for stort til måleverktøyet.");
  return result;
 }
-const api={measure,summarize,rankArticles,safeHttps,paginateTimeline,filterJourneys,comparisonStats,measureSegments,measureArticle,summarizeArticle,fetchArticleHtml,extractArticleHtml};
+// A portable archive contains only metadata and review counts, never article bodies.
+const archiveMethod="stemmeskille-v9";
+function normalizeMeasurement(r){
+ const fail=()=>{throw Error("Ugyldig måleoppføring.");};
+ if(!r||typeof r!=="object"||Array.isArray(r))fail();
+ const clean=(v,max)=>typeof v==="string"&&v.trim()&&v.trim().length<=max?v.trim():fail();
+ const title=clean(r.title,240),medium=clean(r.medium,120),url=safeHttps(clean(r.url,2000));
+ if(!url)fail();const u=new URL(url);u.hash="";
+ if(!["Nyhet","Kommentar","Leder","Kronikk","Intervju","Annet"].includes(r.genre))fail();
+ if(typeof r.date!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(r.date))fail();
+ const date=new Date(r.date+"T00:00:00Z");
+ if(!Number.isFinite(date.getTime())||date.toISOString().slice(0,10)!==r.date)fail();
+ if(typeof r.revision!=="string"||! /^[a-f0-9]{40}$/.test(r.revision)||r.method!==archiveMethod)fail();
+ if(typeof r.reviewedAt!=="string"||!Number.isFinite(Date.parse(r.reviewedAt))||new Date(r.reviewedAt).toISOString()!==r.reviewedAt)fail();
+ const sections={};
+ for(const key of ["editorial","quotes","headline"]){
+  const z=r.sections?.[key];
+  if(!z||![z.words,z.candidates,z.count,z.unique].every(n=>Number.isSafeInteger(n)&&n>=0)||z.words>50000||z.candidates>z.words||z.count>z.candidates||z.unique>z.count||(z.count>0&&z.unique===0))fail();
+  sections[key]={words:z.words,candidates:z.candidates,count:z.count,unique:z.unique,density:z.words?100*z.count/z.words:null};
+ }
+ const e=sections.editorial;if(!e.words)fail();
+ return {title,medium,url:u.href,genre:r.genre,date:r.date,revision:r.revision,method:archiveMethod,reviewedAt:r.reviewedAt,words:e.words,candidates:e.candidates,confirmedCount:e.count,confirmedDensity:e.density,sections};
+}
+function measurementKey(r){return JSON.stringify([r.url,r.revision,r.method]);}
+function mergeMeasurementArchives(existing,incoming){
+ if(!Array.isArray(existing)||!Array.isArray(incoming)||existing.length>1000||incoming.length>1000)throw Error("Maksimalt 1000 målinger per arkiv.");
+ const map=new Map();
+ for(const row of [...existing,...incoming]){
+  const r=normalizeMeasurement(row),key=measurementKey(r),previous=map.get(key);
+  if(previous&&JSON.stringify(previous)!==JSON.stringify(r))throw Error("Motstridende målinger for samme kilde og revisjon. Ingen import utført.");
+  map.set(key,r);
+ }
+ if(map.size>1000)throw Error("Maksimalt 1000 målinger per arkiv.");
+ return [...map.values()];
+}
+function exportMeasurementArchive(rows){
+ return JSON.stringify({schema_version:1,kind:"klisjemeter-measurements",rows:mergeMeasurementArchives([],rows)},null,2)+"\n";
+}
+function importMeasurementArchive(text,existing=[]){
+ if(typeof text!=="string"||text.length>2000000)throw Error("Målefilen er for stor.");
+ const data=JSON.parse(text);
+ if(!data||data.schema_version!==1||data.kind!=="klisjemeter-measurements"||!Array.isArray(data.rows))throw Error("Ukjent målefilformat.");
+ return mergeMeasurementArchives(existing,data.rows);
+}
+// Frozen source-list sample: discovery metadata is not a measured article.
+function validateArticleQueue(data){
+ const fail=()=>{throw Error("Ugyldig artikkelutvalg.");};
+ if(!data||data.schema_version!==1||!safeHttps(data.source)||!safeHttps(data.source_documentation)||!safeHttps(data.feed_url)||typeof data.selection!=="string"||!data.selection||typeof data.feed_status!=="string"||typeof data.medium!=="string"||!data.medium.trim()||!Array.isArray(data.articles)||!data.articles.length||data.articles.length>500)fail();
+ const date=v=>typeof v==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(v)&&Number.isFinite(Date.parse(v+"T00:00:00Z"))&&new Date(v+"T00:00:00Z").toISOString().slice(0,10)===v;
+ if(!date(data.checked_date))fail();
+ const urls=new Set(),host=new URL(data.source).hostname.replace(/^www\./,"");
+ const rows=data.articles.map((r,i)=>{
+  const url=safeHttps(r?.url);if(!url)fail();const u=new URL(url);u.hash="";
+  if(u.hostname.replace(/^www\./,"")!==host||urls.has(u.href)||r.rank!==i+1||typeof r.title!=="string"||!r.title.trim()||r.title.length>240||!date(r.published)||r.published>data.checked_date||!/^([01]\d|2[0-3]):[0-5]\d$/.test(r.published_time)||!["editorial","NTB","partner","other"].includes(r.origin)||!["pending","excluded"].includes(r.status)||typeof r.reason!=="string"||!r.reason.trim()||(r.origin==="editorial")!==(r.status==="pending"))fail();
+  urls.add(u.href);
+  return {rank:r.rank,title:r.title.trim(),url:u.href,published:r.published,published_time:r.published_time,origin:r.origin,status:r.status,reason:r.reason};
+ });
+ return {...data,articles:rows};
+}
+function validateQueueContinuation(data,prior){
+ const fail=()=>{throw Error("Ugyldig fortsettelse av artikkelutvalg.");};
+ if(!data||data.schema_version!==1||typeof data.batch_id!=="string"||!data.batch_id||data.source!==prior.source||data.medium!==prior.medium||data.checked_date!==prior.checked_date||typeof data.selection!=="string"||!data.selection.trim()||!Array.isArray(data.articles)||data.articles.length!==10)fail();
+ const offset=prior.articles.length,seen=new Set(prior.articles.map(r=>r.url));
+ for(const [i,r] of data.articles.entries()){
+  if(r.rank!==offset+i+1||!["editorial","partner","syndicated"].includes(r.origin)||typeof r.reason!=="string"||!r.reason.trim()||r.status!==(r.origin==="editorial"?"pending":"excluded")||seen.has(r.url))fail();
+  seen.add(r.url);
+ }
+ // Reuse the original date, URL, origin and title checks with local ranks;
+ // syndicated is "other" only for the validation adapter, not the stored origin.
+ validateArticleQueue({...prior,articles:data.articles.map((r,i)=>({...r,rank:i+1,origin:r.origin==="syndicated"?"other":r.origin}))});
+ return data;
+}
+function sampleProgress(queue,continuation,sample,target=100){
+ validateArticleQueue(queue);validateQueueContinuation(continuation,queue);
+ if(!Number.isSafeInteger(target)||target<1||!sample||!Array.isArray(sample.articles))throw Error("Ugyldig målefremdrift.");
+ const rows=[...queue.articles,...continuation.articles],eligible=rows.filter(x=>x.status==="pending"),urls=new Set();
+ for(const a of sample.articles){
+  if(!eligible.some(r=>r.url===a.url)||urls.has(a.url)||a.status!=="candidate_measurement")throw Error("Ugyldig eller duplisert måling.");
+  urls.add(a.url);
+ }
+ return {target,discovered:rows.length,eligible:eligible.length,excluded:rows.length-eligible.length,measured:urls.size,pending:eligible.length-urls.size,remaining:Math.max(0,target-urls.size)};
+}
+function opinionCampaignProgress(data,sample={articles:[]}){
+ const fail=()=>{throw Error("Ugyldig meningsutvalg.");};
+ if(!data||data.schema_version!==1||!Number.isSafeInteger(data.target)||data.target<1||!Array.isArray(data.outlets)||!Array.isArray(data.articles)||typeof data.selection!=="string"||typeof data.method!=="string")fail();
+ const outlets=new Set(),urls=new Set(),ranks=new Map(),groups=new Map();
+ for(const o of data.outlets){if(!o.name||outlets.has(o.name)||!["pilot","planned","discovery_blocked"].includes(o.status)||(o.status==="pilot"&&(!safeHttps(o.source)||!safeHttps(o.role_source))))fail();outlets.add(o.name);}
+ for(const a of data.articles){
+  const u=safeHttps(a.url);if(!u)fail();const canon=new URL(u);canon.hash="";
+  if(urls.has(canon.href)||!outlets.has(a.medium)||!["Leder","Kommentar"].includes(a.genre)||!a.title||!a.role||!safeHttps(a.role_source)||!/^\d{4}-\d{2}-\d{2}$/.test(a.published)||!Number.isFinite(Date.parse(a.published+"T00:00:00Z"))||new Date(a.published+"T00:00:00Z").toISOString().slice(0,10)!==a.published||a.published>data.checked_date||!["paywall","permission_pending","available_authorized","open_manual"].includes(a.access)||a.status!=="unmeasured")fail();
+  if(a.genre==="Leder"?a.author!==null:typeof a.author!=="string"||!a.author.trim())fail();
+  urls.add(canon.href);
+  const key=JSON.stringify([a.medium,a.genre]),n=(ranks.get(key)||0)+1;if(a.rank!==n)fail();ranks.set(key,n);
+  const g=groups.get(key)||{medium:a.medium,genre:a.genre,discovered:0,paywall:0,permission_pending:0,available_authorized:0,open_manual:0,measured:0};
+  g.discovered++;g[a.access]++;groups.set(key,g);
+ }
+ const measured=new Set();
+ if(!sample||!Array.isArray(sample.articles))fail();
+ for(const m of sample.articles){
+  const a=data.articles.find(x=>x.url===m.url);
+  if(!a||measured.has(m.url)||!["open_manual","available_authorized"].includes(a.access)||m.genre!==a.genre||m.medium!==a.medium||m.status!=="candidate_measurement"||m.confirmed_editorial!==null)fail();
+  for(const field of ["editorial","quotes","headline"]){const v=m[field];if(!v||!Number.isSafeInteger(v.words)||v.words<0||!Array.isArray(v.candidates)||v.candidates.length>v.words||v.candidates.some(c=>!c.entry_id||!Number.isSafeInteger(c.segment)||c.segment<1||c.segment>v.segments))fail();}
+  if(!m.editorial.words)fail();measured.add(m.url);groups.get(JSON.stringify([a.medium,a.genre])).measured++;
+ }
+ return {target:data.target,discovered:urls.size,measured:measured.size,paywall:data.articles.filter(a=>a.access==="paywall").length,permission_pending:data.articles.filter(a=>a.access==="permission_pending").length,groups:[...groups.values()]};
+}
+const api={measure,summarize,rankArticles,safeHttps,paginateTimeline,filterJourneys,comparisonStats,measureSegments,measureArticle,summarizeArticle,fetchArticleHtml,extractArticleHtml,normalizeMeasurement,measurementKey,mergeMeasurementArchives,exportMeasurementArchive,importMeasurementArchive,archiveMethod,validateArticleQueue,validateQueueContinuation,sampleProgress,opinionCampaignProgress};
 root.Klisjemeter=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })(typeof window!=="undefined"?window:globalThis);

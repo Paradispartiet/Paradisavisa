@@ -61,10 +61,37 @@ async function checkSprak(page,base,label){
   }
   check(await grid.locator(".hjul-card").count()===published.length,label+": feil antall publiserte språkartikler");
   check(await grid.locator('a[href*="utkast/"]').count()===0,label+": utkast lekket til offentlig språkseksjon");
-  check(await page.locator("main h1").textContent()==="Språk",label+": feil seksjonstittel");
+  check(await page.locator("main h1").textContent()==="Språk og kommentar",label+": feil seksjonstittel");
   const sectionWidth=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth}));
   check(sectionWidth.width<=sectionWidth.viewport+4,label+": horisontalt overløp i Språk");
   await page.screenshot({path:path.join(output,"sprak-"+label+".png"),fullPage:true});
+  if(label==="ipad"){
+    await page.waitForFunction(()=>!document.getElementById("km-run").disabled);
+    const articleUrl="https://example.org/km-test";
+    const body="Tiden leger alle sår. Dette er en syntetisk tekst for nettlesertesten. Den inneholder nok ord til å kontrollere avsnitt og tydelig avgrensede direkte sitater.";
+    await page.route(articleUrl,route=>route.fulfill({status:200,contentType:"text/html; charset=utf-8",headers:{"access-control-allow-origin":"*"},body:"<article><h1>Testartikkel</h1><p>"+body+"</p><blockquote><p>i samme båt</p></blockquote><aside><p>IKKE_IMPORTER</p></aside></article>"}));
+    await page.locator("#km-url").fill(articleUrl);
+    await page.locator(".km-import summary").click();
+    await page.locator("#km-import-permission").check();
+    await page.locator("#km-import").click();
+    await page.waitForFunction(()=>document.getElementById("km-title").value==="Testartikkel");
+    check(await page.locator("#km-text").inputValue()===body,label+": importert brødtekst feil");
+    check(await page.locator("#km-quotes").inputValue()==="i samme båt",label+": importert sitat feil");
+    await page.locator("#km-medium").fill("Testmedium");await page.locator("#km-date").fill("2026-12-13");await page.locator("#km-genre").selectOption("Nyhet");
+    await page.locator("#km-run").click();
+    check(await page.locator("#km-marked mark").count()>0,label+": importert tekst ikke målt");
+    await page.locator("#km-review input").first().check();
+    await page.locator("#km-reviewed").check();
+    await page.locator("#km-add").click();
+    check((await page.locator("#km-archive-count").textContent()).startsWith("1 målinger"),label+": måling ikke registrert");
+    const saved=await page.evaluate(()=>{const r=document.querySelector("#km-archive-revision").value;return window.Klisjemeter.exportMeasurementArchive([{title:"Annen test",medium:"Testmedium",url:"https://example.org/km-archive",genre:"Nyhet",date:"2026-12-12",revision:r,method:window.Klisjemeter.archiveMethod,reviewedAt:"2026-12-13T12:00:00.000Z",sections:{editorial:{words:100,candidates:1,count:1,unique:1},quotes:{words:0,candidates:0,count:0,unique:0},headline:{words:2,candidates:0,count:0,unique:0}}}]);});
+    await page.locator("details").filter({has:page.getByText("Målearkiv – fortsett senere",{exact:true})}).locator("summary").click();
+    await page.locator("#km-import-archive").setInputFiles({name:"test.json",mimeType:"application/json",buffer:Buffer.from(saved)});
+    await page.waitForFunction(()=>document.getElementById("km-archive-count").textContent.startsWith("2 målinger"));
+    check(await page.locator("#km-comparison li").count()===2,label+": arkivimport eller rangering feil");
+    await page.unroute(articleUrl);
+  }
+
   const drafts=artikkelkatalog.artikler.filter(a=>/^Kultur\s*·\s*Språk(?:\s*·|$)/i.test(a.kategori||"")&&a.status==="utkast");
   for(const a of drafts){
     const response=await page.goto(base+"/"+a.artikkel,{waitUntil:"domcontentloaded"});

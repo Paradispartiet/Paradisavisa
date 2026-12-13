@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "source": "https://www.forskning.no/rss",
+  "source_documentation": "https://www.forskning.no/om-forskningno/rss-feeds-gir-deg-nyheter-fra-forskningno-pa-ditt-nettsted/493436",
+  "feed_url": "https://forskning.no/?lab_viewport=rss",
+  "feed_status": "XML ikke tilgjengelig via oppslagsverktøyet; HTML-listen tilgjengelig.",
+  "checked_date": "2026-12-13",
+  "selection": "De fem første artiklene i HTML-oversikten ved oppslag 13. desember 2026, i kildeorden. Ikke et heldagsutvalg. Kun egne redaksjonelle nyheter inngår i første målepulje; NTB og partnerinnhold beholdes i eksklusjonsloggen.",
+  "medium": "forskning.no",
+  "articles": [
+    {
+      "rank": 1,
+      "title": "I kveld bør du se opp: – Årets flotteste meteorsverm",
+      "url": "https://www.forskning.no/ntb-universet/i-kveld-bor-du-se-opp-arets-flotteste-meteorsverm/2753839",
+      "published": "2026-12-13",
+      "published_time": "10:02",
+      "origin": "NTB",
+      "status": "excluded",
+      "reason": "Byråstoff; ikke tilskrives egen redaksjon."
+    },
+    {
+      "rank": 2,
+      "title": "Her er klassikarane ekspertane les i jula",
+      "url": "https://www.forskning.no/boker-jul-partner/her-er-klassikarane-ekspertane-les-i-jula/2742413",
+      "published": "2026-12-13",
+      "published_time": "00:03",
+      "origin": "partner",
+      "status": "excluded",
+      "reason": "Oppgitt produsert og finansiert av Universitetet i Agder."
+    },
+    {
+      "rank": 3,
+      "title": "En av fire depresjoner var knyttet til feil døgnrytme",
+      "url": "https://www.forskning.no/psykiske-lidelser-psykologi-sovn/en-av-fire-depresjoner-var-knyttet-til-feil-dognrytme/2752631",
+      "published": "2026-12-13",
+      "published_time": "00:02",
+      "origin": "editorial",
+      "status": "pending",
+      "reason": "Originalside identifiserer redaksjonell journalist og publiseringsdato."
+    },
+    {
+      "rank": 4,
+      "title": "Når er det for sent å bli gravid?",
+      "url": "https://www.forskning.no/graviditet-kvinnehelse-nasjonal-kompetansetjeneste-for-kvinnehelse/nar-er-det-for-sent-a-bli-gravid/2746309",
+      "published": "2026-12-13",
+      "published_time": "00:02",
+      "origin": "partner",
+      "status": "excluded",
+      "reason": "Oppgitt produsert og finansiert av Nasjonalt senter for kvinnehelseforskning."
+    },
+    {
+      "rank": 5,
+      "title": "Nordmenns grove fartsoverskridelser er halvert på seks år",
+      "url": "https://www.forskning.no/bil-og-trafikk-samferdsel/nordmenns-grove-fartsoverskridelser-er-halvert-pa-seks-ar/2751352",
+      "published": "2026-12-13",
+      "published_time": "00:01",
+      "origin": "editorial",
+      "status": "pending",
+      "reason": "Originalside identifiserer redaksjonell journalist og publiseringsdato."
+    }
+  ]
+}

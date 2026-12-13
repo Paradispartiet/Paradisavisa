@@ -1,0 +1,16 @@
+"use strict";
+const test=require("node:test"),assert=require("node:assert/strict");
+const {normalizeMeasurement,mergeMeasurementArchives,exportMeasurementArchive,importMeasurementArchive,archiveMethod}=require("../klisjemeter/measure.js");
+const rev="a".repeat(40),empty={words:0,candidates:0,count:0,unique:0};
+const row=(overrides={})=>({title:"Test",medium:"Avis",url:"https://example.org/a",genre:"Nyhet",date:"2026-12-13",revision:rev,method:archiveMethod,reviewedAt:"2026-12-13T12:00:00.000Z",sections:{editorial:{words:100,candidates:3,count:2,unique:1},quotes:empty,headline:empty},...overrides});
+test("round trip preserves normalized measurement",()=>assert.deepEqual(importMeasurementArchive(exportMeasurementArchive([row()])),[normalizeMeasurement(row())]));
+test("does not serialize text, excerpts or unknown fields",()=>{const json=exportMeasurementArchive([row({text:"HEMMELIG",quote:"HEMMELIG",confirmedDensity:999})]);assert.ok(!json.includes("HEMMELIG"));assert.equal(importMeasurementArchive(json)[0].confirmedDensity,2)});
+test("recomputes counts and density from section data",()=>{const r=normalizeMeasurement(row({words:1,confirmedCount:100,confirmedDensity:999}));assert.equal(r.words,100);assert.equal(r.confirmedCount,2);assert.equal(r.confirmedDensity,2);assert.equal(r.sections.quotes.density,null)});
+test("same URL fragment deduplicated",()=>assert.equal(mergeMeasurementArchives([row()],[row({url:"https://example.org/a#foo"})]).length,1));
+test("conflicting import fails without mutating original",()=>{const original=[row()];assert.throws(()=>mergeMeasurementArchives(original,[row({title:"Different"})]));assert.equal(original[0].title,"Test")});
+test("different register revisions are preserved",()=>assert.equal(mergeMeasurementArchives([row()],[row({revision:"b".repeat(40)})]).length,2));
+test("reject unknown schema and malformed JSON",()=>{for(const v of ["{","{}","{\"kind\":\"klisjemeter-measurements\",\"schema_version\":2,\"rows\":[]}"])assert.throws(()=>importMeasurementArchive(v))});
+test("reject invalid metadata",()=>{for(const bad of [{url:"javascript:alert(1)"},{date:"2026-02-30"},{reviewedAt:"today"},{revision:"x"},{method:"unknown"},{title:" "},{genre:"?"}])assert.throws(()=>normalizeMeasurement(row(bad)))});
+test("reject impossible counts or missing fields",()=>{for(const z of [{words:1,candidates:2,count:1,unique:1},{words:100,candidates:1,count:2,unique:1},{words:100,candidates:2,count:1,unique:0},{words:0,candidates:0,count:0,unique:0}])assert.throws(()=>normalizeMeasurement(row({sections:{editorial:z,quotes:empty,headline:empty}})))});
+test("limit number of rows and input length",()=>{assert.throws(()=>exportMeasurementArchive(Array(1001).fill(row())));assert.throws(()=>importMeasurementArchive(" ".repeat(2000001)))});
+test("import cannot silently replace an existing review",()=>assert.throws(()=>importMeasurementArchive(exportMeasurementArchive([row({reviewedAt:"2026-12-13T13:00:00.000Z"})]),[row()])));

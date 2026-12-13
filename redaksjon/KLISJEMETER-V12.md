@@ -1,0 +1,5 @@
+# Klisjémeter V12 – første avgrensede måleproduksjon
+
+Utvalgsregel: alle ti publiserte språkartikler i Kulturhjul for 5. desember 2026 ved commit 8449e5375f3079622cf515f73cf6409049a95914. Ingen utelatte artikler i dette avgrensede registerutvalget. 8778 brødtekstord i 217 avsnitt, 12 automatiske kandidattreff; 63 overskriftsord og 1 overskriftskandidater. 2 separate kildenoter utelatt. Målesnapshot i redaksjon/klisjemeter/egenkontroll-2026-12-05.json med kildeblob per artikkel, registerrevisjon og kandidat-ID-er. Ingen brødtekst lagret på nytt. Tall beregnet ved samme token-/overlappsregler; Node-verifikasjon mot faktisk motorkode og fast kildecommit er lagt i CI, ikke bekreftet ennå.
+
+Dette er en kandidatmåling, ikke redaksjonelt bekreftet klisjebruk. Artiklene handler nettopp om språk og inneholder omtalte uttrykk, konstruerte eksempler og sitater. Ikke klassifisert som journalistens egne klisjeer. Ikke sammenlign med nyheter eller eksterne medier. Neste steg: kontekstkontroll av treff og separat forhåndsdefinert eksternt nyhetsutvalg. Ingen offentlig rangering, ingen endring av eksisterende tidslinje, måleregister eller historiske målinger.
