@@ -3,7 +3,7 @@
   "checked_date": "2026-12-13",
   "register_revision": "a7028ea78508f0caaa159592fc01ab90c65ded91",
   "register_blob": "b28c0db8cce834cb52b4e1fb01b8e2672aa6afaa",
-  "method": "Manuell pilot fra to åpne originalartikler; ingress, gjentatte uthevede sitater, bildebeskrivelser og relaterte lenker utelatt; direkte sitater adskilt. Kandidatberegning med reimplementerte token- og overlappsregler, ikke uavhengig motorkontroll. Ingen fulltekst lagret. Ingen kontekstbekreftelse ennå.",
+  "method": "Manuell pilot fra to åpne originalartikler; ingress, gjentatte uthevede sitater, bildebeskrivelser og relaterte lenker utelatt; direkte sitater adskilt. Kandidatberegning med reimplementerte token- og overlappsregler, ikke uavhengig motorkontroll. Ingen fulltekst lagret. Ingen kontekstbekreftelse ennå. V19: fem åpne artikler tilføyd med samme manuelle metode. Direkte sitater og uthevede gjentakelser skilt ut; overskrifter separat. Ingen uavhengig gjennomkjøring av originalteksten.",
   "articles": [
     {
       "url": "https://www.dagsavisen.no/kommentar/vi-kjopslar-ikke-om-norsk-statsborgerskap-frp/10680263",
@@ -45,6 +45,121 @@
       },
       "headline": {
         "words": 4,
+        "segments": 1,
+        "candidates": []
+      }
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/riktig-av-regjeringen-a-kjempe-for-innleieforbudet/10659453",
+      "genre": "Leder",
+      "medium": "Dagsavisen",
+      "status": "candidate_measurement",
+      "confirmed_editorial": null,
+      "editorial": {
+        "words": 349,
+        "segments": 10,
+        "candidates": []
+      },
+      "quotes": {
+        "words": 16,
+        "segments": 2,
+        "candidates": []
+      },
+      "headline": {
+        "words": 7,
+        "segments": 1,
+        "candidates": []
+      }
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/godt-politisk-handverk/10656309",
+      "genre": "Leder",
+      "medium": "Dagsavisen",
+      "status": "candidate_measurement",
+      "confirmed_editorial": null,
+      "editorial": {
+        "words": 404,
+        "segments": 8,
+        "candidates": []
+      },
+      "quotes": {
+        "words": 0,
+        "segments": 0,
+        "candidates": []
+      },
+      "headline": {
+        "words": 3,
+        "segments": 1,
+        "candidates": []
+      }
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/26-november/10650519",
+      "genre": "Leder",
+      "medium": "Dagsavisen",
+      "status": "candidate_measurement",
+      "confirmed_editorial": null,
+      "editorial": {
+        "words": 374,
+        "segments": 8,
+        "candidates": []
+      },
+      "quotes": {
+        "words": 0,
+        "segments": 0,
+        "candidates": []
+      },
+      "headline": {
+        "words": 2,
+        "segments": 1,
+        "candidates": []
+      }
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/et-odelagt-boligmarked/10639910",
+      "genre": "Leder",
+      "medium": "Dagsavisen",
+      "status": "candidate_measurement",
+      "confirmed_editorial": null,
+      "editorial": {
+        "words": 347,
+        "segments": 6,
+        "candidates": []
+      },
+      "quotes": {
+        "words": 0,
+        "segments": 0,
+        "candidates": []
+      },
+      "headline": {
+        "words": 3,
+        "segments": 1,
+        "candidates": []
+      }
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
+      "genre": "Kommentar",
+      "medium": "Dagsavisen",
+      "status": "candidate_measurement",
+      "confirmed_editorial": null,
+      "editorial": {
+        "words": 1043,
+        "segments": 23,
+        "candidates": [
+          {
+            "entry_id": "kl-00537",
+            "segment": 22
+          }
+        ]
+      },
+      "quotes": {
+        "words": 12,
+        "segments": 2,
+        "candidates": []
+      },
+      "headline": {
+        "words": 3,
         "segments": 1,
         "candidates": []
       }
