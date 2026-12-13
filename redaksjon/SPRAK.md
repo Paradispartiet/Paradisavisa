@@ -264,3 +264,7 @@ Alle ti språkartiklene er klargjort på arbeidsgrenen etter brukerens instruks 
 ## Klisjétidslinjen – V45: norske bibeloversettelser
 
 Åtte nye tekstetterkontroller i Nettbibelen: Gal 6,7 (1930), Apg 20,35 (1930/2024), Joh 8,7 (1930, 1978/85, 2024), Matt 25,29 (1978/85) og Ordsp 16,18 (2011). Utgaven som i tidslinjen sorteres under 1978 er merket 1978/85 hos Bibelselskapet; ordlyden er ikke sikkert kollasjonert mot førsteutgaven. Alle 1000 punkter, tidligere kilder og vandringssteg beholdt. 163 tekstetterkontroller, 152 originalspråklige, 9 oversettelser og 2 sekundærkildesitater. Ingen fysisk kollasjon.
+
+## Klisjétidslinjen – V46: litterære etterkontroller
+
+Elleve etterkontroller; ett direkte HIS-tekststed (Kongs-Emnerne, 1872), åtte presiserte sekundærkildesitater og to moderniserte eventyrgjengivelser. NAOBs korrekte hjemme-oppslag er registrert i etterkontrollen. 174 kontroller totalt, hvorav 153 originalspråklige. Eventyrtrykket 1871, Aasens originale tekststed og øvrige originalutgaver er ikke kontrollert. Alle 1000 punkter, tidligere kilder og vandringer bevart.
