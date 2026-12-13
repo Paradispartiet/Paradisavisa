@@ -33,12 +33,15 @@
           <label for="km-genre">Sjanger</label><select id="km-genre"><option value="">Velg</option><option>Nyhet</option><option>Kommentar</option><option>Leder</option><option>Kronikk</option><option>Intervju</option><option>Annet</option></select>
           <label for="km-date">Publiseringsdato</label><input id="km-date" type="date">
         </div>
-        <label for="km-text">Lim inn teksten du vil undersøke</label>
-        <textarea id="km-text" rows="7" maxlength="50000" placeholder="Artikkel, tale eller annen tekst"></textarea>
+        <label for="km-text">Journalistens egen tekst (uten direkte sitater)</label>
+        <textarea id="km-text" rows="7" maxlength="50000" placeholder="Lim inn brødtekst uten overskrift, sitater eller sideelementer"></textarea>
+        <label for="km-quotes">Direkte sitater (valgfritt)</label>
+        <textarea id="km-quotes" rows="4" maxlength="50000" placeholder="Lim inn sitater, adskilt med tom linje"></textarea>
+        <p>Overskriften måles fra tittelfeltet. Skill ikke-sammenhengende tekststykker med tom linje. Kontroller selv hvem som sier hva; verktøyet klassifiserer ikke sitater automatisk.</p>
         <div class="km-actions"><button id="km-run" type="button" disabled>Analyser tekst</button><button id="km-clear" type="button">Tøm</button></div>
         <p>Teksten analyseres lokalt i nettleseren og lagres ikke av verktøyet. Nettadresseimport kommer senere.</p>
         <div id="km-result" hidden>
-          <h3>Resultat</h3>
+          <h3>Resultat – journalistens egen tekst</h3>
           <p id="km-count" role="status"></p>
           <p id="km-confirmed" aria-live="polite"></p>
           <p>Gult: kandidattreff. Grønt: manuelt bekreftet klisjé. Treffene er ikke en kvalitetsdom.</p>
@@ -46,13 +49,19 @@
           <h3>Vurder uttrykkene</h3>
           <p id="km-review-note"></p>
           <ol id="km-review"></ol>
-          <label><input type="checkbox" id="km-reviewed"> Jeg har gjennomgått alle kandidattreff og analysert hele brødteksten.</label>
+          <details><summary>Direkte sitater – egen måling</summary>
+            <p id="km-quotes-count" aria-live="polite"></p><div id="km-quotes-marked" class="km-marked"></div><ol id="km-quotes-review"></ol>
+          </details>
+          <details><summary>Overskrift – egen måling</summary>
+            <p id="km-headline-count" aria-live="polite"></p><div id="km-headline-marked" class="km-marked"></div><ol id="km-headline-review"></ol>
+          </details>
+          <label><input type="checkbox" id="km-reviewed"> Jeg har gjennomgått alle kandidattreff, avgrenset hele journalistteksten og skilt ut direkte sitater.</label>
           <button type="button" id="km-add" disabled>Legg til i sammenligning</button>
           <p id="km-add-status" role="status"></p>
         </div>
         <section aria-labelledby="km-compare-title">
           <h3 id="km-compare-title">Klisjéjakten – sammenlign artikler</h3>
-          <p>Kun manuelt gjennomgåtte artikler i denne økten. Sortert etter bekreftede treff per 100 ord. Utvalget er ikke en representativ medierangering.</p>
+          <p>Kun manuelt gjennomgåtte artikler i denne økten. Sortert etter bekreftede treff per 100 ord i journalistens egen tekst. Sitater og overskrift vises separat. Utvalget er ikke en representativ medierangering.</p>
           <label for="km-filter">Vis sjanger</label><select id="km-filter"><option value="">Alle</option><option>Nyhet</option><option>Kommentar</option><option>Leder</option><option>Kronikk</option><option>Intervju</option><option>Annet</option></select>
           <div id="km-comparison" aria-live="polite"></div>
           <h4>Utvalgsstatistikk etter medium og periode</h4>

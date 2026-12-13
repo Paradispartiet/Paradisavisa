@@ -1,0 +1,15 @@
+"use strict";
+const test=require("node:test"),assert=require("node:assert/strict");
+const {createMatcher}=require("../klisjemeter/ahaKlisjebibliotek.js");
+const {measureArticle,summarizeArticle,measureSegments,comparisonStats}=require("../klisjemeter/measure.js");
+const matcher=createMatcher([{id:"a",expression:"i samme båt",variants:[]},{id:"b",expression:"i siste liten",variants:[]}]);
+const run=fields=>measureArticle(fields,matcher);
+test("separates editorial, quote and headline denominators",()=>{const a=run({editorial:"Vi er her",quotes:"Vi er i samme båt",headline:"I siste liten"});assert.deepEqual(Object.values(a).map(x=>[x.words,x.hits.length]),[[3,0],[5,1],[3,1]])});
+test("does not match across speaker fields",()=>{const a=run({editorial:"i samme",quotes:"båt"});assert.equal(a.editorial.hits.length+a.quotes.hits.length,0)});
+test("does not match across noncontiguous excerpts",()=>{for(const sep of ["\n\n","\r\n \r\n","\n\n\n"])assert.equal(measureSegments("i samme"+sep+"båt",matcher).hits.length,0)});
+test("offsets reference original text after gap",()=>{const text="Først.\n\nVi er i samme båt";const r=measureSegments(text,matcher);assert.equal(text.slice(r.hits[0].start,r.hits[0].end),"i samme båt");assert.equal(r.words,6)});
+test("same expression in different voices remains separate",()=>{const a=run({editorial:"i samme båt",quotes:"i samme båt"});const s=summarizeArticle(a,{quotes:new Set([0])});assert.equal(s.editorial.count,0);assert.equal(s.quotes.count,1)});
+test("confirmation indexes are local to each section",()=>{const a=run({editorial:"i samme båt",quotes:"i siste liten",headline:"i samme båt"});const s=summarizeArticle(a,{editorial:new Set([0]),headline:new Set([0])});assert.deepEqual(Object.values(s).map(x=>x.count),[1,0,1])});
+test("empty fields have no density",()=>{const s=summarizeArticle(run({}));assert.ok(Object.values(s).every(x=>x.words===0&&x.density===null))});
+test("statistics denominator excludes quote and headline",()=>{const s=summarizeArticle(run({editorial:"Ord ord ord ord",quotes:"i samme båt",headline:"i siste liten"}),{quotes:new Set([0]),headline:new Set([0])});const rows=[{url:"https://example.org/x",medium:"X",date:"2026-12-13",genre:"Nyhet",revision:"v1",words:s.editorial.words,candidates:s.editorial.candidates,confirmedCount:s.editorial.count,sections:s}];const [r]=comparisonStats(rows,{genre:"Nyhet",revision:"v1"});assert.equal(r.words,4);assert.equal(r.confirmed,0);assert.equal(r.density,0)});
+test("multiple excerpts count words and unique expressions separately",()=>{const a=run({editorial:"i samme båt\n\n i samme båt"});const s=summarizeArticle(a,{editorial:new Set([0,1])});assert.equal(s.editorial.words,6);assert.equal(s.editorial.count,2);assert.equal(s.editorial.unique,1)});
