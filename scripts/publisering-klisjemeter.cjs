@@ -13,7 +13,8 @@ const mandatory=Object.freeze([
   "klisjemeter/external-audit.json",
   "klisjemeter/self-audit.json",
   "klisjemeter/pilot.json",
-  "klisjemeter/observations.json"
+  "klisjemeter/observations.json",
+  "klisjemeter/article-queue.json"
 ]);
 function selectCandidates(required, changed, fileSystem=fs){
   // Disse filene må finnes og kontrolleres ved enhver publisering.

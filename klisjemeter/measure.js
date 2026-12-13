@@ -165,7 +165,22 @@ function importMeasurementArchive(text,existing=[]){
  if(!data||data.schema_version!==1||data.kind!=="klisjemeter-measurements"||!Array.isArray(data.rows))throw Error("Ukjent målefilformat.");
  return mergeMeasurementArchives(existing,data.rows);
 }
-const api={measure,summarize,rankArticles,safeHttps,paginateTimeline,filterJourneys,comparisonStats,measureSegments,measureArticle,summarizeArticle,fetchArticleHtml,extractArticleHtml,normalizeMeasurement,measurementKey,mergeMeasurementArchives,exportMeasurementArchive,importMeasurementArchive,archiveMethod};
+// Frozen source-list sample: discovery metadata is not a measured article.
+function validateArticleQueue(data){
+ const fail=()=>{throw Error("Ugyldig artikkelutvalg.");};
+ if(!data||data.schema_version!==1||!safeHttps(data.source)||!safeHttps(data.source_documentation)||!safeHttps(data.feed_url)||typeof data.selection!=="string"||!data.selection||typeof data.feed_status!=="string"||typeof data.medium!=="string"||!data.medium.trim()||!Array.isArray(data.articles)||!data.articles.length||data.articles.length>500)fail();
+ const date=v=>typeof v==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(v)&&Number.isFinite(Date.parse(v+"T00:00:00Z"))&&new Date(v+"T00:00:00Z").toISOString().slice(0,10)===v;
+ if(!date(data.checked_date))fail();
+ const urls=new Set(),host=new URL(data.source).hostname.replace(/^www\./,"");
+ const rows=data.articles.map((r,i)=>{
+  const url=safeHttps(r?.url);if(!url)fail();const u=new URL(url);u.hash="";
+  if(u.hostname.replace(/^www\./,"")!==host||urls.has(u.href)||r.rank!==i+1||typeof r.title!=="string"||!r.title.trim()||r.title.length>240||!date(r.published)||r.published>data.checked_date||!/^([01]\d|2[0-3]):[0-5]\d$/.test(r.published_time)||!["editorial","NTB","partner","other"].includes(r.origin)||!["pending","excluded"].includes(r.status)||typeof r.reason!=="string"||!r.reason.trim()||(r.origin==="editorial")!==(r.status==="pending"))fail();
+  urls.add(u.href);
+  return {rank:r.rank,title:r.title.trim(),url:u.href,published:r.published,published_time:r.published_time,origin:r.origin,status:r.status,reason:r.reason};
+ });
+ return {...data,articles:rows};
+}
+const api={measure,summarize,rankArticles,safeHttps,paginateTimeline,filterJourneys,comparisonStats,measureSegments,measureArticle,summarizeArticle,fetchArticleHtml,extractArticleHtml,normalizeMeasurement,measurementKey,mergeMeasurementArchives,exportMeasurementArchive,importMeasurementArchive,archiveMethod,validateArticleQueue};
 root.Klisjemeter=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })(typeof window!=="undefined"?window:globalThis);

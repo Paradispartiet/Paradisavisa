@@ -1,0 +1,12 @@
+"use strict";
+const test=require("node:test"),assert=require("node:assert/strict");
+const {validateArticleQueue}=require("../klisjemeter/measure.js");
+const data=require("../klisjemeter/article-queue.json");
+const copy=()=>JSON.parse(JSON.stringify(data));
+test("five ranked source articles; two editorial, one NTB, two partners",()=>{const x=validateArticleQueue(data);assert.equal(x.articles.length,5);assert.equal(x.articles.filter(r=>r.status==="pending").length,2);assert.equal(x.articles.filter(r=>r.origin==="partner").length,2);assert.equal(x.articles.filter(r=>r.origin==="NTB").length,1)});
+test("reject duplicate URLs even when fragment differs",()=>{const x=copy();x.articles[1].url=x.articles[0].url+"#section";assert.throws(()=>validateArticleQueue(x))});
+test("reject off-domain and unsafe URLs",()=>{for(const url of ["https://example.org/x","javascript:alert(1)","https://user:pass@www.forskning.no/x"]){const x=copy();x.articles[0].url=url;assert.throws(()=>validateArticleQueue(x))}});
+test("reject invalid dates, future dates and times",()=>{for(const bad of [{published:"2026-02-30"},{published:"2026-12-14"},{published_time:"25:00"}]){const x=copy();Object.assign(x.articles[0],bad);assert.throws(()=>validateArticleQueue(x))}});
+test("never classify partner or agency material as editorial pending",()=>{const x=copy();x.articles[0].status="pending";assert.throws(()=>validateArticleQueue(x))});
+test("reject missing exclusion reason or reordered ranks",()=>{for(const bad of [{reason:""},{rank:5}]){const x=copy();Object.assign(x.articles[0],bad);assert.throws(()=>validateArticleQueue(x))}});
+test("discovery contains no measurement result",()=>{const x=validateArticleQueue(data);assert.ok(x.articles.every(r=>!Object.hasOwn(r,"confirmedCount")&&!Object.hasOwn(r,"words")))});
