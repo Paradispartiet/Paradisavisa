@@ -1,0 +1,5 @@
+import test from "node:test";import assert from "node:assert/strict";import fs from "node:fs";import {atlasOverview} from "../nyhetsstats-atlas.mjs";
+const read=p=>JSON.parse(fs.readFileSync(new URL("../"+p,import.meta.url),"utf8"));
+const refs=read("kategoriatlas-data.json"),c=read("kategoriatlas-kandidater.json"),k=read("kategoriatlas-kunnskap.json");
+test("live register totals keep candidates distinct from approved records",()=>{const {rows,totals}=atlasOverview(refs,c,k);assert.equal(rows.length,refs.length);assert.equal(totals.candidates,c.candidates.length);assert.equal(totals.approved,k.records.length);assert.equal(totals.uniqueSources,new Set(c.candidates.flatMap(x=>x.sources.map(s=>s.url))).size);assert.ok(totals.crossAtlasLinks>=2);});
+test("invalid or missing register is not silently shown as zero",()=>{assert.throws(()=>atlasOverview(refs,null,k));assert.throws(()=>atlasOverview(refs,c,null));assert.throws(()=>atlasOverview(refs,c,{...k,records:[{id:"bad",atlas_id:"other",revisions:[]}]}));});
