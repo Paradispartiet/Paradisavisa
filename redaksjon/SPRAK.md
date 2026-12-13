@@ -268,3 +268,7 @@ Alle ti språkartiklene er klargjort på arbeidsgrenen etter brukerens instruks 
 ## Klisjétidslinjen – V46: litterære etterkontroller
 
 Elleve etterkontroller; ett direkte HIS-tekststed (Kongs-Emnerne, 1872), åtte presiserte sekundærkildesitater og to moderniserte eventyrgjengivelser. NAOBs korrekte hjemme-oppslag er registrert i etterkontrollen. 174 kontroller totalt, hvorav 153 originalspråklige. Eventyrtrykket 1871, Aasens originale tekststed og øvrige originalutgaver er ikke kontrollert. Alle 1000 punkter, tidligere kilder og vandringer bevart.
+
+## Klisjétidslinjen – V47: gresk, latin og norsk originalspråk
+
+To nye tekstetterkontroller og én oppgradering av tidligere oversettelseskontroll. Thukydid 1.22.4 (Perseus, Jones), Alain de Lille, Liber Parabolarum vers 488–489 (Migne 1855 via Corpus Corporum/Ancient Library), Jonas Lie, Lindelin (Bokselskap/Dokpro, standardutgave 1920–21). Tidligere oversettelseskontroll er bevart. Alle 1000 punkter og vandringer uendret. 176 primære etterkontroller, 156 originalspråklige. Ingen fysisk kollasjon. Aasen-tekststedet er fremdeles ikke lokalisert i tilgjengelig transkripsjon.
