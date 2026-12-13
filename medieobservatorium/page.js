@@ -6,7 +6,7 @@
  let archive=[],lastMeasurement=null;
  const archiveApi=window.MedieArkiv;
  const drafts=new Map(), candidateResult=$("mo-candidates"), candidateStatus=$("mo-scan-status");
- function clearCandidates(){candidateResult.replaceChildren();candidateStatus.textContent="";}
+ function clearCandidates(){candidateResult.replaceChildren();candidateStatus.textContent="";$("mo-premises").replaceChildren();}
  function group(){return groups.find(g=>g.id===meter.value);}
  function clearProfile(){lastMeasurement=null;$("mo-save").disabled=true;status.textContent="";result.replaceChildren();}
  function invalidate(){clearProfile();review.checked=false;}
@@ -35,12 +35,20 @@
  for(const id of ["mo-title","mo-medium","mo-author","mo-genre","mo-url","mo-date"])$(id).addEventListener("input",invalidate);
  review.addEventListener("change",clearProfile);
  $("mo-clear").addEventListener("click",()=>{for(const id of ["mo-title","mo-medium","mo-author","mo-url","mo-date","mo-text"])$(id).value="";$("mo-voice").selectedIndex=0;$("mo-genre").selectedIndex=0;drafts.clear();clearCandidates();render();});
+ function renderPremises(hits){
+  const out=$("mo-premises"),rows=window.MediePremisser.analyzePremises(source.value,hits);
+  out.replaceChildren(node("p",rows.length+" mulige premisslesninger – ikke bekreftet."));
+  for(const r of rows){
+   const d=node("details");d.append(node("summary",r.evidence),node("p","Tekstgrunnlag: "+r.context),node("p","Mulig premiss: "+r.hypothesis),node("p","Alternativ lesning: "+r.alternative),node("p","Kontrollspørsmål: "+r.question),node("p","Kontekstforbehold: "+(r.flags.join(" · ")||"Kontekst må kontrolleres.")),node("p","Skribentens faktiske motiv: ukjent."));out.append(d);
+  }
+ }
  $("mo-scan").addEventListener("click",()=>{
   clearCandidates();
   try{
    if(!source.value.trim())throw Error("Legg inn analysetekst først.");
    const hits=window.MedieKandidater.detect(source.value,groups);
    candidateStatus.textContent=hits.length+" kandidatsignaler. Ikke bekreftede funn; fravær av signal er ikke fravær av fenomen.";
+   renderPremises(hits);
    for(const g of groups){
     const details=node("details"),found=hits.filter(h=>h.meter===g.id);
     details.append(node("summary",g.name+" – "+found.length+" kandidater"));
