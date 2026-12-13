@@ -16,7 +16,7 @@ function execute(missing,omitted){
  try{vm.runInNewContext(block,sandbox)}catch(e){assert.equal(e.message,"exit 1")}
  return failure;
 }
-test("alle 27 redaksjonelle filer inngår i kontrollen",()=>{assert.equal(editorial.length,27);assert.equal(new Set(editorial).size,27);assert.equal(execute(),null)});
+test("alle 24 redaksjonelle filer inngår i kontrollen",()=>{assert.equal(editorial.length,24);assert.equal(new Set(editorial).size,24);assert.equal(execute(),null)});
 for(const file of editorial){
  test("avvis manglende fil: "+file,()=>assert.match(execute(file),/Obligatorisk redaksjonell fil/));
  test("avvis utelatt fil: "+file,()=>assert.match(execute(undefined,file),/Obligatorisk redaksjonell fil/));

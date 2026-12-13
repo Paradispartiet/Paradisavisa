@@ -5,3 +5,7 @@ Redaktøren ba «Fullfør og publiser» for sak 1, 4, 5 og 7. Alle fire godkjent
 ## Publiseringskandidat, 13. desember
 
 Fire WebP-filer importert, åpnet og visuelt kontrollert direkte fra GitHub. Offentlige kopier bruker identiske blob-ID-er. Tre artikler og én notis klargjort med publiseringsdato 13. desember, ikke tilbakeført til 12. desember. Forskningsdato og omtaledato bevart. 37 nyhetsoppføringer, 102 notiser, 27 obligatoriske redaksjonelle filer. Kildebegrensninger og reservebildemotiver bevart. Avventer teknisk CI og offentlig utrulling.
+
+## Revidert redaktørvedtak, 13. desember
+
+Redaktøren ba om å ta bort ultralydsaken (1) og bakterienotisen (7). Begge er trukket før offentlig publisering. Utkast, kildegrunnlag og importerte originalbilder bevares internt; offentlige kandidatfiler og registeroppføringer er fjernet. Kun sak 4 og 5 er godkjent for publisering. Kandidaten omfatter 36 artikler, 101 notiser og 24 obligatoriske offentlige filkontroller. Avventer ny CI og offentlig utrulling.
