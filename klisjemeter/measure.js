@@ -203,7 +203,23 @@ function sampleProgress(queue,continuation,sample,target=100){
  }
  return {target,discovered:rows.length,eligible:eligible.length,excluded:rows.length-eligible.length,measured:urls.size,pending:eligible.length-urls.size,remaining:Math.max(0,target-urls.size)};
 }
-const api={measure,summarize,rankArticles,safeHttps,paginateTimeline,filterJourneys,comparisonStats,measureSegments,measureArticle,summarizeArticle,fetchArticleHtml,extractArticleHtml,normalizeMeasurement,measurementKey,mergeMeasurementArchives,exportMeasurementArchive,importMeasurementArchive,archiveMethod,validateArticleQueue,validateQueueContinuation,sampleProgress};
+function opinionCampaignProgress(data){
+ const fail=()=>{throw Error("Ugyldig meningsutvalg.");};
+ if(!data||data.schema_version!==1||!Number.isSafeInteger(data.target)||data.target<1||!Array.isArray(data.outlets)||!Array.isArray(data.articles)||typeof data.selection!=="string"||typeof data.method!=="string")fail();
+ const outlets=new Set(),urls=new Set(),ranks=new Map(),groups=new Map();
+ for(const o of data.outlets){if(!o.name||outlets.has(o.name)||!["pilot","planned","discovery_blocked"].includes(o.status)||(o.status==="pilot"&&(!safeHttps(o.source)||!safeHttps(o.role_source))))fail();outlets.add(o.name);}
+ for(const a of data.articles){
+  const u=safeHttps(a.url);if(!u)fail();const canon=new URL(u);canon.hash="";
+  if(urls.has(canon.href)||!outlets.has(a.medium)||!["Leder","Kommentar"].includes(a.genre)||!a.title||!a.role||!safeHttps(a.role_source)||!/^\d{4}-\d{2}-\d{2}$/.test(a.published)||!Number.isFinite(Date.parse(a.published+"T00:00:00Z"))||new Date(a.published+"T00:00:00Z").toISOString().slice(0,10)!==a.published||a.published>data.checked_date||!["paywall","permission_pending","available_authorized"].includes(a.access)||a.status!=="unmeasured")fail();
+  if(a.genre==="Leder"?a.author!==null:typeof a.author!=="string"||!a.author.trim())fail();
+  urls.add(canon.href);
+  const key=JSON.stringify([a.medium,a.genre]),n=(ranks.get(key)||0)+1;if(a.rank!==n)fail();ranks.set(key,n);
+  const g=groups.get(key)||{medium:a.medium,genre:a.genre,discovered:0,paywall:0,permission_pending:0,available_authorized:0};
+  g.discovered++;g[a.access]++;groups.set(key,g);
+ }
+ return {target:data.target,discovered:urls.size,measured:0,paywall:data.articles.filter(a=>a.access==="paywall").length,permission_pending:data.articles.filter(a=>a.access==="permission_pending").length,groups:[...groups.values()]};
+}
+const api={measure,summarize,rankArticles,safeHttps,paginateTimeline,filterJourneys,comparisonStats,measureSegments,measureArticle,summarizeArticle,fetchArticleHtml,extractArticleHtml,normalizeMeasurement,measurementKey,mergeMeasurementArchives,exportMeasurementArchive,importMeasurementArchive,archiveMethod,validateArticleQueue,validateQueueContinuation,sampleProgress,opinionCampaignProgress};
 root.Klisjemeter=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })(typeof window!=="undefined"?window:globalThis);
