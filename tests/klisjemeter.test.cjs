@@ -290,7 +290,7 @@ const freedom=timeline.journeys.find(j=>j.id==="freedom-responsibility");assert.
 
 // V31: tekstetterkontroll uten å omklassifisere AHA-kilder eller sorteringsår.
 const reviewedTextIds=["time-101","time-201","time-202","time-083","time-203","time-251","time-252","time-253","time-254","time-255","time-256"];
-assert.equal(timeline.entries.filter(e=>e.text_review).length,155);
+assert.equal(timeline.entries.filter(e=>e.text_review).length,163);
 for(const id of reviewedTextIds){const p=points.get(id);assert.ok(p);const r=p.text_review;assert.ok(r.type&&r.location&&r.evidence&&r.url.startsWith("https://"));assert.equal(r.checked_at,"2026-12-12");}
 assert.equal(points.get("time-253").text_review.type,"originalspråk i digital utgave");
 assert.ok(points.get("time-253").text_review.evidence.includes("Jnghen winner vdhen han wowær"));
@@ -374,3 +374,7 @@ for(const [n,y,url,loc,quote] of [[290,1542,"https://upload.wikimedia.org/wikipe
 for(const n of [219,290])assert.ok(points.get("time-"+n).text_review.evidence.toLowerCase().includes("sidebildet kunne ikke åpnes"));
 for(const n of [160,294,161])assert.ok(points.get("time-"+n).text_review.evidence.includes("ikke kontrollert mot opptak"));
 assert.equal(timeline.entries.length,1000);assert.equal(timeline.journeys.length,187);assert.equal(timeline.families.length,20);
+
+// V45: Norwegian translations must not inflate the original-language count.
+for(const [n,y,loc,quote] of [[222,1930,"Galaterne 6,7","det som et menneske sår, det skal han og høste"],[320,1930,"Apostlenes gjerninger 20,35","Det er saligere å gi enn å ta"],[502,1930,"Johannes 8,7","han kaste den første sten på henne"],[291,1978,"Matteus 25,29","For den som har, han skal få"],[851,1978,"Johannes 8,7","kan kaste den første steinen på henne"],[322,2011,"Ordspråkene 16,18","hovmod før fall"],[321,2024,"Apostlenes gjerninger 20,35","Det er saligere å gi enn å få"],[503,2024,"Johannes 8,7","kan kaste den første steinen på henne"]]){const p=points.get("time-"+n),r=p.text_review;assert.equal(p.year,y);assert.equal(r.type,"oversettelse");assert.ok(r.location.includes(loc)&&r.evidence.includes(quote));assert.equal(r.url,p.sources[0].url);assert.equal(r.checked_at,"2026-12-13");assert.ok(r.evidence.includes("fysisk utgave ikke kollasjonert"));if(y===1978)assert.ok(r.evidence.includes("1978/85")&&r.evidence.includes("ikke sikkert tilskrives"));}
+assert.equal(timeline.entries.filter(e=>e.text_review?.type==="oversettelse").length,9);

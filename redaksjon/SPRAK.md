@@ -260,3 +260,7 @@ Alle ti språkartiklene er klargjort på arbeidsgrenen etter brukerens instruks 
 ## Klisjétidslinjen – V11: Håvamål og norrøne paralleller
 
 282 punkter, 241 uttrykk, 23 betydningsvandringer (51 referanser), 15 sider. Syv nye kildekontrollerte tematiske paralleller fra Håvamål, strofe 7, 19, 29, 36, 59, 134 og 18, knyttet til eksisterende AHA-ID-er. Sorteringsår 1275 representerer andre halvdel av 1200-tallet (Codex Regius); det daterer ikke diktets tilblivelse eller norske førstebelegg. Kildene er VGSkoles publiserte oversettelse og SNLs håndskriftsdatering; originalmanuskriptet er ikke kontrollert. Fem nye sammenstillinger med senere norske belegg, uten påstand om direkte lånevei. Alle 275 tidligere punkter bevart.
+
+## Klisjétidslinjen – V45: norske bibeloversettelser
+
+Åtte nye tekstetterkontroller i Nettbibelen: Gal 6,7 (1930), Apg 20,35 (1930/2024), Joh 8,7 (1930, 1978/85, 2024), Matt 25,29 (1978/85) og Ordsp 16,18 (2011). Utgaven som i tidslinjen sorteres under 1978 er merket 1978/85 hos Bibelselskapet; ordlyden er ikke sikkert kollasjonert mot førsteutgaven. Alle 1000 punkter, tidligere kilder og vandringssteg beholdt. 163 tekstetterkontroller, 152 originalspråklige, 9 oversettelser og 2 sekundærkildesitater. Ingen fysisk kollasjon.
