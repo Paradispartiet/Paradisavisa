@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medieobservatoriet | Paradisavisa</title>
+<link rel="stylesheet" href="styles.css?v=44">
+<link rel="stylesheet" href="avisdesign.css?v=10">
+<link rel="stylesheet" href="sprak.css">
+<script defer src="medieobservatorium/measure.js"></script>
+<script defer src="medieobservatorium/page.js"></script>
+</head>
+<body class="arkiv-side sprak-side">
+<main id="hovedinnhold" class="arkiv-hoved">
+<p class="arkiv-kategori"><a href="sprak.html">Språk og Klisjémeteret</a> / Medieobservatoriet</p>
+<h1>Medieobservatoriet</h1>
+<p class="arkiv-ingress">Tre uavhengige, tekstnære analyseverktøy. Metodepilot V1 – manuell vurdering, ikke automatisk ideologiklassifisering.</p>
+<section class="km-panel" aria-labelledby="mo-heading">
+<h2 id="mo-heading">Analyser en artikkel</h2>
+<p>Samme kriterier gjelder alle medier, inkludert Paradisavisa. Velg én sammenhengende tekststemme. Ikke bland journalistens påstander med sitater eller gjengitte motargumenter. Teksten behandles lokalt og lagres ikke.</p>
+<div class="km-meta">
+<label for="mo-title">Artikkeltittel</label><input id="mo-title" maxlength="240">
+<label for="mo-medium">Medium</label><input id="mo-medium" maxlength="120">
+<label for="mo-author">Skribent</label><input id="mo-author" maxlength="120">
+<label for="mo-genre">Sjanger</label><select id="mo-genre"><option>Kommentar</option><option>Leder</option><option>Nyhet</option><option>Kronikk</option><option>Annet</option></select>
+<label for="mo-url">Originaladresse</label><input id="mo-url" type="url" maxlength="2000">
+<label for="mo-date">Publiseringsdato</label><input id="mo-date" type="date">
+<label for="mo-voice">Analysert tekststemme</label><select id="mo-voice"><option>Redaksjonell tekst</option><option>Direkte sitat</option><option>Overskrift</option></select>
+</div>
+<label for="mo-text">Analysetekst (ordrett)</label><textarea id="mo-text" rows="9" maxlength="50000"></textarea>
+<p>0 = gjennomgått, ingen påvist forekomst. 1 = avgrenset. 2 = gjennomgående eller vesentlig. 3 = dominerende. Ikke vurdert betyr ukjent. Ved positive utslag kreves ordrett belegg og begrunnelse. Vurder også kontekst, negasjon, satire og alternative forklaringer. For overskriftsavvik må brødteksten være kontrollert; ellers velg ikke vurdert.</p>
+<label for="mo-meter">Velg meter</label><select id="mo-meter"></select>
+<div id="mo-criteria"></div>
+<label><input type="checkbox" id="mo-reviewed"> Jeg har gjennomgått hele det valgte tekstutdraget og skilt påstander fra gjengivelse.</label>
+<div class="km-actions"><button id="mo-run" type="button">Beregn manuell profil</button><button id="mo-clear" type="button">Tøm</button></div>
+<p id="mo-status" role="status" aria-live="polite"></p>
+<div id="mo-result" aria-live="polite"></div>
+<p>Indeksen er et foreløpig likt vektet gjennomsnitt av kriteriene, ikke sannsynlighet for propaganda eller konspirasjon. Ingen indeks før alle kriterier i et meter er vurdert. Ingen medie- eller personrangering.</p>
+</section>
+<noscript><p>JavaScript må aktiveres for den lokale målingen.</p></noscript>
+</main>
+<footer class="site-footer"><p>© 2025–2026 Paradisavisa · <a href="sprak.html">Tilbake til språk</a></p></footer>
+</body>
+</html>
