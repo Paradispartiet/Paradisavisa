@@ -340,3 +340,7 @@ Fire nye daterte NAOB-sitater fra 1981–1986. Samlet 400 etterkontroller (165 o
 ## Klisjétidslinjen – V63: halvveismerket
 
 14 nye etterkontroller 2000–2002: 12 daterte NAOB-sitater og to direkte nettartikler. Eksakt søk etter konkurranse er sunt i oppgitt stortingsreferat ga ingen treff; ikke godkjent. Alle tidligere data bevart ved strukturell likhetskontroll. 502 etterkontroller, 169 originalspråklige, 87 offentlige primærtekster, 233 sekundærkildesitater, 8 oversettelser, 3 historiske gjenfortellinger og 2 moderniserte gjengivelser. Originaltrykk ikke kollasjonert.
+
+## Klisjétidslinjen – V64: 2002–2004
+
+31 nye etterkontroller: 28 daterte NAOB-sitater og tre direkte nettartikler. VG time-590 publisert 13.10.2001, oppdatert 25.02.2003; avventer dateringsavklaring. Opprinnelig ordlyd før senere oppdatering ikke separat verifisert for Universitas og Journalisten. Alle tidligere data bevart. 533 etterkontroller, 172 originalspråklige, 87 offentlige primærtekster, 261 sekundærkildesitater, 8 oversettelser, 3 historiske gjenfortellinger, 2 moderniserte gjengivelser.
