@@ -223,6 +223,27 @@ function renderObservations(data){
  }
  root.append(node("p","Kilder kontrollert: "+data.checked_at));
 }
+let importPending=false;
+async function importArticle(){
+ if(importPending)return;
+ const status=$("km-import-status"),button=$("km-import");
+ if(!$("km-import-permission").checked){status.textContent="Bekreft at du har tilgang og rett til å analysere teksten.";return;}
+ const ids=["km-url","km-title","km-text","km-quotes","km-medium","km-date","km-genre"];
+ const before=ids.map(id=>$(id).value);
+ if(before.slice(1,4).some(Boolean)&&!window.confirm("Erstatte eksisterende tittel og tekst med nytt uttrekk?"))return;
+ importPending=true;button.disabled=true;status.textContent="Henter åpen HTML-side …";
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);
+ try{
+  const html=await window.Klisjemeter.fetchArticleHtml(before[0].trim(),{signal:controller.signal});
+  const data=window.Klisjemeter.extractArticleHtml(html,document);
+  if(ids.some((id,i)=>$(id).value!==before[i])||!$("km-import-permission").checked){status.textContent="Feltene eller tillatelsen ble endret. Ingen tekst erstattet.";return;}
+  clear();$("km-title").value=data.title;$("km-text").value=data.editorial;$("km-quotes").value=data.quotes;
+  $("km-medium").value="";$("km-date").value="";$("km-genre").value="";
+  status.textContent="Foreløpig uttrekk: kontroller mot originalen. Fjern ingress, reklame og andre uvedkommende avsnitt; flytt alle direkte sitater til sitatfeltet. Fyll inn medium, dato og sjanger. Ingen måling er startet.";
+ }catch(err){status.textContent="Import mislyktes. "+(err.name==="AbortError"?"Tidsgrensen ble nådd.":err.message||"Nettleseren fikk ikke tilgang.")+" Lim inn tilgjengelig tekst manuelt; ingen omgåelse av tilgangskontroll.";}
+ finally{clearTimeout(timer);importPending=false;button.disabled=false;}
+}
+$("km-import").addEventListener("click",importArticle);
 $("km-run").addEventListener("click",run);
 for(const id of ["km-text","km-quotes","km-title"])$(id).addEventListener("input",clear);
 $("km-clear").addEventListener("click",()=>{$("km-text").value="";$("km-quotes").value="";clear();$("km-text").focus();});

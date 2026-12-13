@@ -33,13 +33,19 @@
           <label for="km-genre">Sjanger</label><select id="km-genre"><option value="">Velg</option><option>Nyhet</option><option>Kommentar</option><option>Leder</option><option>Kronikk</option><option>Intervju</option><option>Annet</option></select>
           <label for="km-date">Publiseringsdato</label><input id="km-date" type="date">
         </div>
+        <details class="km-import"><summary>Hent tekst fra originaladressen</summary>
+          <p>Direkte import fra åpne HTML-sider som tillater nettlesertilgang. Ingen proxy, innlogging eller betalingsmuromgåelse. Mange eksterne medier blokkerer direkte import.</p>
+          <label><input id="km-import-permission" type="checkbox"> Jeg har tilgang og rett til å analysere teksten.</label>
+          <button id="km-import" type="button">Hent foreløpig artikkeluttrekk</button>
+          <p id="km-import-status" role="status"></p>
+        </details>
         <label for="km-text">Journalistens egen tekst (uten direkte sitater)</label>
         <textarea id="km-text" rows="7" maxlength="50000" placeholder="Lim inn brødtekst uten overskrift, sitater eller sideelementer"></textarea>
         <label for="km-quotes">Direkte sitater (valgfritt)</label>
         <textarea id="km-quotes" rows="4" maxlength="50000" placeholder="Lim inn sitater, adskilt med tom linje"></textarea>
         <p>Overskriften måles fra tittelfeltet. Skill ikke-sammenhengende tekststykker med tom linje. Kontroller selv hvem som sier hva; verktøyet klassifiserer ikke sitater automatisk.</p>
         <div class="km-actions"><button id="km-run" type="button" disabled>Analyser tekst</button><button id="km-clear" type="button">Tøm</button></div>
-        <p>Teksten analyseres lokalt i nettleseren og lagres ikke av verktøyet. Nettadresseimport kommer senere.</p>
+        <p>Teksten analyseres lokalt i nettleseren og lagres ikke av verktøyet. Kontroller alltid et importert uttrekk mot originalen før måling.</p>
         <div id="km-result" hidden>
           <h3>Resultat – journalistens egen tekst</h3>
           <p id="km-count" role="status"></p>

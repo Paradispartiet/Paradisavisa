@@ -79,7 +79,49 @@ function measureArticle(fields,matcher){
 function summarizeArticle(article,confirmed={}){
  return Object.fromEntries(["editorial","quotes","headline"].map(key=>[key,{words:article[key].words,candidates:article[key].hits.length,...summarize(article[key],confirmed[key]||new Set())}]));
 }
-const api={measure,summarize,rankArticles,safeHttps,paginateTimeline,filterJourneys,comparisonStats,measureSegments,measureArticle,summarizeArticle};
+// Direct public HTML import only. No credentials, proxy, redirects or hidden JSON.
+async function fetchArticleHtml(input,{fetcher=globalThis.fetch,signal,maxBytes=2000000}={}){
+ const url=safeHttps(input);if(!url)throw Error("Bruk en gyldig HTTPS-adresse.");
+ const parsed=new URL(url);parsed.hash="";
+ const response=await fetcher(parsed.href,{method:"GET",mode:"cors",credentials:"omit",redirect:"error",referrerPolicy:"no-referrer",signal});
+ if(!response.ok||response.redirected)throw Error("Artikkelen er ikke direkte tilgjengelig.");
+ if(!/^text\/html(?:\s*;|$)/i.test(response.headers.get("content-type")||""))throw Error("Adressen returnerer ikke HTML.");
+ if(Number(response.headers.get("content-length"))>maxBytes||!response.body)throw Error("HTML-siden kan ikke hentes innenfor størrelsesgrensen.");
+ const reader=response.body.getReader(),decoder=new TextDecoder("utf-8",{fatal:true});
+ let bytes=0,html="";
+ try{
+  while(true){const {done,value}=await reader.read();if(done)break;bytes+=value.byteLength;if(bytes>maxBytes)throw Error("HTML-siden er for stor.");html+=decoder.decode(value,{stream:true});}
+  html+=decoder.decode();
+ }finally{try{await reader.cancel();}catch{}reader.releaseLock();}
+ return html;
+}
+function extractArticleHtml(html,doc=globalThis.document){
+ // A detached template is inert: never attach imported elements or attributes to the page.
+ const template=doc.createElement("template");template.innerHTML=html;
+ const root=template.content;
+ const blocked='[data-paywall="true"],[data-paywall="locked"],[data-access="restricted"],.paywall-locked,.article-paywall,.paywall-overlay,[itemprop="isAccessibleForFree"][content="false"],meta[name="robots"][content*="nosnippet" i]';
+ if(root.querySelector(blocked))throw Error("Siden signaliserer tilgangs- eller utdragsbegrensning.");
+ const articles=[...root.querySelectorAll("article")].filter(e=>!e.parentElement?.closest("article"));
+ if(articles.length!==1)throw Error("Kunne ikke identifisere én entydig artikkel.");
+ const article=articles[0];
+ if(article.closest('[hidden],[aria-hidden="true"],[inert]'))throw Error("Artikkelen er skjult.");
+ const title=(article.querySelector("h1")?.textContent||"").trim();
+ if(!title||title.length>240)throw Error("Fant ingen entydig artikkeltittel.");
+ const excluded='script,style,template,noscript,nav,aside,footer,figure,figcaption,form,button,svg,iframe,[hidden],[aria-hidden="true"],[inert],[style*="display:none" i],[style*="display: none" i],[style*="visibility:hidden" i],[style*="visibility: hidden" i],.advertisement,.related,.av-kilder-samlet';
+ for(const el of article.querySelectorAll(excluded))el.remove();
+ const editorial=[],quotes=[];
+ for(const el of article.querySelectorAll("p,blockquote")){
+  if(el.closest("header")||el.parentElement?.closest("blockquote"))continue;
+  const text=el.textContent.replace(/\s+/gu," ").trim();
+  if(!text)continue;
+  (el.tagName==="BLOCKQUOTE"?quotes:editorial).push(text);
+ }
+ const result={title,editorial:editorial.join("\n\n"),quotes:quotes.join("\n\n")};
+ if(result.editorial.length<100)throw Error("For lite identifiserbar brødtekst; bruk manuell innliming.");
+ if(result.editorial.length>50000||result.quotes.length>50000)throw Error("Uttrekket er for stort til måleverktøyet.");
+ return result;
+}
+const api={measure,summarize,rankArticles,safeHttps,paginateTimeline,filterJourneys,comparisonStats,measureSegments,measureArticle,summarizeArticle,fetchArticleHtml,extractArticleHtml};
 root.Klisjemeter=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })(typeof window!=="undefined"?window:globalThis);
