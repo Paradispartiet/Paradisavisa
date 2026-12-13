@@ -280,3 +280,7 @@ To nye tekstetterkontroller og én oppgradering av tidligere oversettelseskontro
 ## Klisjétidslinjen – V49: styringsspråk og primærtekster
 
 17 nye kontroller i åpne digitale dokumenter fra Regjeringen.no (2021–2025). Ordlyd og tekstkontekst kontrollert; 16 forskjellige dokumenter, 17 punkter. Skille mellom faglig begrep, metafor, prosjektnavn og målformulering. Taler ikke kontrollert mot opptak. Alle 1000 punkter, kilder, 187 vandringer og familier bevart. 217 etterkontroller, 41 offentlige primærtekster, 156 originalspråklige digitale utgaver, 10 sekundærkildesitater, 8 oversettelser, 2 moderniserte gjengivelser. Ingen fysisk kollasjon.
+
+## Klisjétidslinjen – V50: parlamentariske tekster og styringsspråk
+
+15 nye tekstetterkontroller direkte i Regjeringen.no og Stortingets digitale dokumenter fra 2000–2025. Kandidaten time-379 (Hastverk er lastverk, 1999) ga ikke treff på eksakt ordlyd og er ikke oppgradert. Skille mellom sitat i primærdokument, ordrett/nær variant, retorikk, statistisk beskrivelse og årsakspåstand. Alle 1000 punkter, tidligere kilder, familier og 187 vandringer bevart. 232 kontrollerte punkter: 156 originalspråklige, 56 offentlige primærtekster, 10 sekundærkildesitater, 8 oversettelser, 2 moderniserte gjengivelser. Ingen fysisk kollasjon eller opptakskontroll.
