@@ -16,12 +16,7 @@
         {
           "publisher": "ICRC",
           "url": "https://www.icrc.org/en/publication/0173-geneva-conventions-august-12-1949",
-          "supports": "Dato og antall konvensjoner"
-        },
-        {
-          "publisher": "ICRC",
-          "url": "https://www.icrc.org/en/article/international-humanitarian-law-protection-war-victims",
-          "supports": "Hvilke grupper konvensjonene beskytter"
+          "supports": "Fire konvensjoner, dato og beskyttede grupper"
         }
       ],
       "related_article": {
@@ -72,8 +67,8 @@
       "sources": [
         {
           "publisher": "SSB",
-          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen?fokus=true",
-          "supports": "Definisjon og publiseringsfrekvens"
+          "url": "https://www.ssb.no/priser-og-prisindekser/statistikker/kpi/maaned",
+          "supports": "Definisjon"
         }
       ],
       "related_article": {
@@ -97,13 +92,8 @@
       "sources": [
         {
           "publisher": "SSB",
-          "url": "https://www.ssb.no/priser-og-prisindekser/statistikker/kpi/maaned",
-          "supports": "Definisjon og formål"
-        },
-        {
-          "publisher": "Norges Bank",
-          "url": "https://www.norges-bank.no/tema/Statistikk/Indikatorer-for-prisvekst/",
-          "supports": "Indikator for prisvekst"
+          "url": "https://www.ssb.no/a/metadata/conceptvariable/vardok/3240/nb",
+          "supports": "Definisjon og underliggende inflasjon"
         }
       ],
       "related_article": {
@@ -212,9 +202,9 @@
       "aha_analysis": "not_run",
       "sources": [
         {
-          "publisher": "Guggenheim Abu Dhabi",
-          "url": "https://guggenheimabudhabi.ae/en/press",
-          "supports": "Arkitekt og beliggenhet"
+          "publisher": "Guggenheim Foundation",
+          "url": "https://www.guggenheim.org/about-us/architecture",
+          "supports": "Arkitekt og plassering på Saadiyat"
         }
       ],
       "related_article": {
@@ -238,8 +228,18 @@
       "sources": [
         {
           "publisher": "FIFA",
-          "url": "https://www.fifa.com/en/articles/article-fifa-world-cup-2026-mexico-canada-usa-new-format-tournament-football-soccer?pubDate=20250524",
-          "supports": "Antall lag, grupper og kamper"
+          "url": "https://gpcustomersupportfwc2026.tickets.fifa.com/hc/en-gb/articles/28784798873117-10-What-is-the-format-for-the-FIFA-World-Cup-2026-tournament",
+          "supports": "48 lag og 12 grupper"
+        },
+        {
+          "publisher": "FIFA",
+          "url": "https://www.fifa.com/en/articles/match-schedule-fixtures-results-teams-stadiums",
+          "supports": "104 kamper"
+        },
+        {
+          "publisher": "FIFA",
+          "url": "https://inside.fifa.com/tournament-organisation/world-cup-2022-in-numbers/fifa-world-cup-qatar-2022-at-a-glance",
+          "supports": "64 kamper i 2022"
         }
       ],
       "related_article": {
@@ -273,6 +273,312 @@
         "date": "2026-12-08"
       },
       "related_candidates": []
+    },
+    {
+      "id": "konfliktatlas:felles-artikkel-3",
+      "atlas_id": "konfliktatlas",
+      "key": "felles-artikkel-3",
+      "title": "Felles artikkel 3",
+      "topic": "Internasjonal rett",
+      "summary": "Artikkel 3 er felles for de fire Genèvekonvensjonene og fastsetter et minimumsvern for mennesker som rammes av ikke-internasjonale væpnede konflikter.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "ICRC",
+          "url": "https://www.icrc.org/en/publication/0173-geneva-conventions-august-12-1949",
+          "supports": "Felles minimumsvern"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:genevekonvensjonene"
+      ]
+    },
+    {
+      "id": "konfliktatlas:proporsjonalitetsprinsippet",
+      "atlas_id": "konfliktatlas",
+      "key": "proporsjonalitetsprinsippet",
+      "title": "Proporsjonalitetsprinsippet",
+      "topic": "Internasjonal rett",
+      "summary": "Internasjonal humanitærrett forbyr angrep der den forventede utilsiktede sivile skaden vil være uforholdsmessig stor sammenlignet med den konkrete og direkte militære fordelen som forventes.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "ICRC",
+          "url": "https://www.icrc.org/en/document/FAQ-rules-of-war-ihl?language=en",
+          "supports": "Prinsippet og vern av sivile"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:distinksjonsprinsippet"
+      ]
+    },
+    {
+      "id": "konfliktatlas:forholdsregler-for-sivilbeskyttelse",
+      "atlas_id": "konfliktatlas",
+      "key": "forholdsregler-for-sivilbeskyttelse",
+      "title": "Forholdsregler for å beskytte sivile",
+      "topic": "Internasjonal rett",
+      "summary": "Partene skal ta alle gjennomførbare forholdsregler for å unngå eller begrense utilsiktede sivile tap og skade på sivile objekter.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "ICRC",
+          "url": "https://www.icrc.org/en/document/FAQ-rules-of-war-ihl?language=en",
+          "supports": "Plikt til forholdsregler"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:distinksjonsprinsippet",
+        "konfliktatlas:proporsjonalitetsprinsippet"
+      ]
+    },
+    {
+      "id": "konfliktatlas:haagkonvensjonen-1954",
+      "atlas_id": "konfliktatlas",
+      "key": "haagkonvensjonen-1954",
+      "title": "Haagkonvensjonen av 1954",
+      "topic": "Internasjonal rett",
+      "summary": "Konvensjonen gir et særskilt folkerettslig vern av kulturverdier under væpnet konflikt. Den ble supplert av tilleggsprotokollene til Genèvekonvensjonene i 1977.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "ICRC",
+          "url": "https://www.icrc.org/en/law-and-policy/cultural-property",
+          "supports": "Særskilt vern og tilleggsprotokoller"
+        },
+        {
+          "publisher": "UNESCO",
+          "url": "https://www.unesco.org/en/heritage-armed-conflicts/1954-convention",
+          "supports": "Konvensjonens formål"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:genevekonvensjonene",
+        "kunstatlas:kulturverdier-i-krig"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:prisvekst-2025",
+      "atlas_id": "samfunnsatlas",
+      "key": "prisvekst-2025",
+      "title": "Prisveksten i Norge i 2025",
+      "topic": "Økonomi",
+      "summary": "Årsveksten i konsumprisindeksen var 3,1 prosent i 2025. Det samme gjaldt 2024. Dette er historiske årsverdier, ikke den siste månedsmålingen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/artikler/dyrere-tjenester-preget-prisveksten-i-2025",
+          "supports": "Årsvekst 2024 og 2025"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen",
+        "samfunnsatlas:aarsvekst-og-tolvmaanedersvekst"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:vare-og-tjenestepriser-2025",
+      "atlas_id": "samfunnsatlas",
+      "key": "vare-og-tjenestepriser-2025",
+      "title": "Vare- og tjenestepriser i 2025",
+      "topic": "Økonomi",
+      "summary": "SSB rapporterer at tjenesteprisene steg 3,6 prosent fra 2024 til 2025, mens vareprisene steg 2,5 prosent. Forskjellen er 1,1 prosentpoeng.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/artikler/dyrere-tjenester-preget-prisveksten-i-2025",
+          "supports": "Årsvekst for varer og tjenester; differanse beregnet fra tallene"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:prisvekst-2025"
+      ]
+    },
+    {
+      "id": "kunstatlas:christiania-theater",
+      "atlas_id": "kunstatlas",
+      "key": "christiania-theater",
+      "title": "Christiania Theater",
+      "topic": "Scenekunst",
+      "summary": "Christiania Theater på Bankplassen stengte i juni 1899. Nationaltheatret åpnet i september samme år og videreførte store deler av det tidligere teatrets virksomhet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nationaltheatret",
+          "url": "https://www.nationaltheatret.no/om-oss/organisasjon/historie/historien-bak-nationaltheatret",
+          "supports": "Institusjonenes historiske forbindelse"
+        }
+      ],
+      "related_article": {
+        "title": "Nationaltheatret får biscener på Tøyen",
+        "url": "artikler/2026-11-10-nationaltheatret-gamle-munch-toyen.html",
+        "date": "2026-11-10"
+      },
+      "related_candidates": [
+        "kunstatlas:nationaltheatret"
+      ]
+    },
+    {
+      "id": "kunstatlas:guggenheim-bilbao",
+      "atlas_id": "kunstatlas",
+      "key": "guggenheim-bilbao",
+      "title": "Guggenheim Museum Bilbao",
+      "topic": "Visuell kunst",
+      "summary": "Frank Gehry tegnet også Guggenheim-museet i Bilbao, som åpnet i 1997. Museet er kjent for sin skulpturelle arkitektur med titanflater.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Guggenheim Foundation",
+          "url": "https://www.guggenheim.org/about-us/architecture",
+          "supports": "Arkitekt, åpningsår og materialbruk"
+        }
+      ],
+      "related_article": {
+        "title": "Guggenheim Abu Dhabi åpner – et nytt kapittel i moderne kunst",
+        "url": "artikler/2026-12-13-guggenheim-abu-dhabi-aapner-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "kunstatlas:guggenheim-abu-dhabi"
+      ]
+    },
+    {
+      "id": "kunstatlas:kulturverdier-i-krig",
+      "atlas_id": "kunstatlas",
+      "key": "kulturverdier-i-krig",
+      "title": "Kulturverdier under væpnet konflikt",
+      "topic": "Kulturarv",
+      "summary": "Haagkonvensjonen av 1954 omfatter blant annet betydningsfulle kunstverk, historiske bygninger, arkeologiske steder og samlinger. Også institusjoner som oppbevarer slike kulturverdier kan omfattes av vernet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "UNESCO",
+          "url": "https://www.unesco.org/en/heritage-armed-conflicts/faq",
+          "supports": "Definisjonen av kulturverdier og verneverdige institusjoner"
+        }
+      ],
+      "related_article": {
+        "title": "Guggenheim Abu Dhabi åpner – et nytt kapittel i moderne kunst",
+        "url": "artikler/2026-12-13-guggenheim-abu-dhabi-aapner-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "konfliktatlas:haagkonvensjonen-1954"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:fotball-vm-2022-format",
+      "atlas_id": "sportsstatistikk",
+      "key": "fotball-vm-2022-format",
+      "title": "Fotball-VM 2022 – turneringsformat",
+      "topic": "Fotball",
+      "summary": "VM i Qatar i 2022 hadde 32 deltakende lag og 64 kamper. Det gir et dokumentert historisk sammenligningsgrunnlag for turneringsutvidelsen i 2026.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FIFA",
+          "url": "https://inside.fifa.com/tournament-organisation/world-cup-2022-in-numbers/fifa-world-cup-qatar-2022-at-a-glance",
+          "supports": "Antall lag og kamper"
+        }
+      ],
+      "related_article": {
+        "title": "Norge knuste Wales og sikret VM-plassen",
+        "url": "artikler/2026-12-08-norge-wales-vm-20261205.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "sportsstatistikk:fotball-vm-2026-format"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:fotball-vm-2026-avancering",
+      "atlas_id": "sportsstatistikk",
+      "key": "fotball-vm-2026-avancering",
+      "title": "Fotball-VM 2026 – avansement fra gruppespill",
+      "topic": "Fotball",
+      "summary": "I 2026 gikk de to best plasserte lagene i hver av de tolv gruppene videre, sammen med de åtte beste treerne. Til sammen gikk 32 lag til utslagsrundene.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FIFA",
+          "url": "https://gpcustomersupportfwc2026.tickets.fifa.com/hc/en-gb/articles/28784798873117-10-What-is-the-format-for-the-FIFA-World-Cup-2026-tournament",
+          "supports": "Regler for avansement"
+        }
+      ],
+      "related_article": {
+        "title": "Norge knuste Wales og sikret VM-plassen",
+        "url": "artikler/2026-12-08-norge-wales-vm-20261205.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "sportsstatistikk:fotball-vm-2026-format",
+        "sportsstatistikk:fotball-vm-2022-format"
+      ]
     }
   ]
 }

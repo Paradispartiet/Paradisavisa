@@ -17,12 +17,12 @@ if(typeof document!=="undefined"){
   const [reg,refs]=await Promise.all([load("kategoriatlas-kandidater.json"),load("kategoriatlas-data.json")]);validateCandidates(reg,refs);
   const atlas=document.body.dataset.atlas,query=$("candidate-query"),results=$("candidate-results");
   function render(){const list=selectCandidates(reg,atlas,query.value);results.replaceChildren();$("candidate-status").textContent=list.length+" kildekontrollerte kandidater – avventer redaksjonell godkjenning";
-   for(const c of list){const s=el("section","");s.append(el("h3",c.title),el("p",c.topic+" · "+c.checked_at),el("p",c.summary),el("p","Manuell kildeundersøkelse · AHA-analyse ikke kjørt"));
+   for(const c of list){const s=el("section","");s.id="kandidat-"+c.key;s.append(el("h3",c.title),el("p",c.topic+" · "+c.checked_at),el("p",c.summary),el("p","Manuell kildeundersøkelse · AHA-analyse ikke kjørt"));
     const ul=el("ul","");for(const src of c.sources){const li=el("li",""),a=el("a",src.publisher+" – "+src.supports);a.href=src.url;li.append(a);ul.append(li);}
     const link=el("a",c.related_article.title);link.href=c.related_article.url;s.append(ul,el("p","Relatert artikkel i Paradisavisa:"),link);
-    if(c.related_candidates.length){const related=el("p","Beslektet kunnskap: "+c.related_candidates.map(id=>reg.candidates.find(x=>x.id===id).title).join(" · "));s.append(related);}results.append(s);
+    const relatedIds=[...new Set([...c.related_candidates,...reg.candidates.filter(x=>x.related_candidates.includes(c.id)).map(x=>x.id)])];if(relatedIds.length){const related=el("ul","");for(const id of relatedIds){const target=reg.candidates.find(x=>x.id===id),li=el("li",""),a=el("a",target.title+" · "+refs.find(x=>x.id===target.atlas_id).name);a.href=target.atlas_id+".html#kandidat-"+target.key;li.append(a);related.append(li);}s.append(el("p","Beslektet kunnskap:"),related);}results.append(s);
    }
-  }query.addEventListener("input",render);render();
+  }query.addEventListener("input",render);render();if(location.hash.startsWith("#kandidat-"))document.getElementById(location.hash.slice(1))?.scrollIntoView();
  }catch{$("candidate-status").textContent="Kandidatregisteret kunne ikke lastes.";}}
  init();
 }
