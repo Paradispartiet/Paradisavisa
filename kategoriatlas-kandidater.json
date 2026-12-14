@@ -1974,6 +1974,433 @@
         "sportsstatistikk:barneidrett-definisjon",
         "sportsstatistikk:barneidrett-konkurransealder"
       ]
+    },
+    {
+      "id": "konfliktatlas:sikkerhetsraad-artikkel-39",
+      "atlas_id": "konfliktatlas",
+      "key": "sikkerhetsraad-artikkel-39",
+      "title": "Sikkerhetsrådets vurdering etter artikkel 39",
+      "topic": "Internasjonale institusjoner",
+      "summary": "Sikkerhetsrådet avgjør etter artikkel 39 om det foreligger en trussel mot freden, fredsbrudd eller aggresjon, og kan anbefale eller beslutte tiltak etter kapittel VII.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FN",
+          "url": "https://main.un.org/securitycouncil/content/repertoire/actions",
+          "supports": "Artikkel 39 og kapittel VII"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:fns-sikkerhetsraad",
+        "konfliktatlas:sikkerhetsraadets-kapittel-vi"
+      ]
+    },
+    {
+      "id": "konfliktatlas:ikke-militaere-tiltak-artikkel-41",
+      "atlas_id": "konfliktatlas",
+      "key": "ikke-militaere-tiltak-artikkel-41",
+      "title": "Ikke-militære tiltak etter artikkel 41",
+      "topic": "Internasjonal rett",
+      "summary": "Sikkerhetsrådet kan beslutte tiltak som ikke innebærer væpnet maktbruk, blant annet økonomiske og diplomatiske restriksjoner.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FN",
+          "url": "https://legal.un.org/repertory/art41.shtml",
+          "supports": "Artikkel 41"
+        }
+      ],
+      "related_article": {
+        "title": "Norge har fortsatt en vei til Moskva – mens EU står på sidelinjen",
+        "url": "artikler/2026-11-11-norge-russland-eu-abu-dhabi.html",
+        "date": "2026-11-11"
+      },
+      "related_candidates": [
+        "konfliktatlas:sikkerhetsraad-artikkel-39",
+        "konfliktatlas:forbud-mot-maktbruk"
+      ]
+    },
+    {
+      "id": "konfliktatlas:selvforsvar-artikkel-51",
+      "atlas_id": "konfliktatlas",
+      "key": "selvforsvar-artikkel-51",
+      "title": "Selvforsvar etter FN-paktens artikkel 51",
+      "topic": "Internasjonal rett",
+      "summary": "FN-pakten anerkjenner individuell og kollektiv selvforsvarsrett ved væpnet angrep på en medlemsstat. Tiltak i selvforsvar skal straks meldes til Sikkerhetsrådet. Retten må forstås innenfor folkerettens øvrige vilkår.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FN",
+          "url": "https://www.un.org/en/about-us/un-charter/full-text",
+          "supports": "Artikkel 51"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:forbud-mot-maktbruk",
+        "konfliktatlas:sikkerhetsraad-artikkel-39"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:fjernvarme-gjennomsnittspris",
+      "atlas_id": "samfunnsatlas",
+      "key": "fjernvarme-gjennomsnittspris",
+      "title": "Gjennomsnittspris for fjernvarme",
+      "topic": "Energi",
+      "summary": "SSB oppgir en gjennomsnittspris på 95,8 øre per kWh uten merverdiavgift i 2025. Det nasjonale gjennomsnittet er ikke en bestemt kundes tariff.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 1 og 3, gjennomsnittspris"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-levert-2025"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:fjernvarme-pris-forbruksgrupper",
+      "atlas_id": "samfunnsatlas",
+      "key": "fjernvarme-pris-forbruksgrupper",
+      "title": "Fjernvarmepris etter forbruksgruppe",
+      "topic": "Energi",
+      "summary": "I 2025 var den rapporterte gjennomsnittsprisen 94,9 øre/kWh for husholdninger, 66,2 for industri m.m. og 106,0 for tjenesteyting, alle uten merverdiavgift. Gruppene har ulike forbruksmønstre.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 3, forbruksgruppenes priser"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-gjennomsnittspris"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:fjernvarme-nettlengde",
+      "atlas_id": "samfunnsatlas",
+      "key": "fjernvarme-nettlengde",
+      "title": "Fjernvarmens distribusjonsnett",
+      "topic": "Infrastruktur",
+      "summary": "SSBs rapporterte lengde på distribusjonsnettet økte fra 1 897,8 km i 2016 til 2 327,3 km i 2025. Dette er nasjonale statistikkverdier, ikke en kartlegging av enkelte lokale rørnett.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 3, lengde på distribusjonsnett"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:fjernvarmesystem",
+        "samfunnsatlas:fjernvarme-nettap"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:fjernvarme-statistikkpopulasjon",
+      "atlas_id": "samfunnsatlas",
+      "key": "fjernvarme-statistikkpopulasjon",
+      "title": "Statistikkens avgrensning av fjernvarmeanlegg",
+      "topic": "Infrastruktur",
+      "summary": "SSB avgrenser i utgangspunktet statistikken til rørbasert varme- og kjøleleveranse fra sentraler med dimensjonerende effekt minst 1 MW. Mindre anlegg kan inngå i foretakets samlede rapportering. Dette må skilles fra konsesjonsplikten.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Om statistikken, populasjon"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-konsesjonsplikt",
+        "samfunnsatlas:fjernvarmesystem"
+      ]
+    },
+    {
+      "id": "kunstatlas:pliktavlevering-kart",
+      "atlas_id": "kunstatlas",
+      "key": "pliktavlevering-kart",
+      "title": "Pliktavlevering av kart og atlas",
+      "topic": "Kulturarv",
+      "summary": "Nasjonalbibliotekets kartspesifikke veiledning oppgir tre trykte eksemplarer av kart og atlas og ett eksemplar av digitale kart. Trykte kart omfattes også når grunnlagsfilen avleveres.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/kart/",
+          "supports": "Kartspesifikk avleveringsveiledning"
+        }
+      ],
+      "related_article": {
+        "title": "En ny epoke for Aschehoug",
+        "url": "artikler/2026-12-08-aschehoug-ny-eier-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "kunstatlas:pliktavlevering-prinsipp",
+        "kunstatlas:pliktavlevering-boeker"
+      ]
+    },
+    {
+      "id": "kunstatlas:pliktavlevering-plakater",
+      "atlas_id": "kunstatlas",
+      "key": "pliktavlevering-plakater",
+      "title": "Pliktavlevering av plakater og postkort",
+      "topic": "Visuell kunst",
+      "summary": "Nasjonalbibliotekets veiledning oppgir to eksemplarer av plakater og postkort. Slike trykksaker dokumenterer blant annet reklame, arrangementer og visuell kultur.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/plakater-og-postkort/",
+          "supports": "Avlevering av plakater og postkort"
+        },
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/samlingen/plakater/",
+          "supports": "Samlingens tematiske bredde"
+        }
+      ],
+      "related_article": {
+        "title": "En ny epoke for Aschehoug",
+        "url": "artikler/2026-12-08-aschehoug-ny-eier-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "kunstatlas:pliktavlevering-prinsipp"
+      ]
+    },
+    {
+      "id": "kunstatlas:pliktavlevering-teatermateriale",
+      "atlas_id": "kunstatlas",
+      "key": "pliktavlevering-teatermateriale",
+      "title": "Bevaring av teatermateriale",
+      "topic": "Scenekunst",
+      "summary": "Nasjonalbiblioteket oppgir tre eksemplarer av manus og programmer samt to av blant annet plakater. Teatret har hovedansvaret for avleveringen, også for opera-, revy- og dansegrupper.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/teatermateriale/",
+          "supports": "Eksemplartall og ansvar"
+        }
+      ],
+      "related_article": {
+        "title": "Nationaltheatret får biscener på Tøyen",
+        "url": "artikler/2026-11-10-nationaltheatret-gamle-munch-toyen.html",
+        "date": "2026-11-10"
+      },
+      "related_candidates": [
+        "kunstatlas:nationaltheatret-forestillingsarkiv",
+        "kunstatlas:pliktavlevering-prinsipp"
+      ]
+    },
+    {
+      "id": "kunstatlas:kringkastingsarkivet",
+      "atlas_id": "kunstatlas",
+      "key": "kringkastingsarkivet",
+      "title": "Nasjonalbibliotekets kringkastingsarkiv",
+      "topic": "Kulturarv",
+      "summary": "Arkivet bevarer norsk radio og fjernsyn. Nasjonalbiblioteket beskriver komplette NRK-sendinger etter 1990 og samlinger fra flere kommersielle kringkastere. Digital avlevering skal etter veiledningen skje innen sju virkedager etter første publisering.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/samlingen/kringkasting/",
+          "supports": "Historisk samlingsdekning"
+        },
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/kringkasting/",
+          "supports": "Frist og avleveringsomfang"
+        }
+      ],
+      "related_article": {
+        "title": "Filmåret 2026 – kritikernes favoritter",
+        "url": "artikler/2026-12-08-filmaaret-2026-20261204.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "kunstatlas:nasjonalbiblioteket-filmsamling",
+        "kunstatlas:nettarkivet"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:fotball-spillerantall-2025-26",
+      "atlas_id": "sportsstatistikk",
+      "key": "fotball-spillerantall-2025-26",
+      "title": "Spillerantall i fotball – regelutgaven 2025/26",
+      "topic": "Fotball",
+      "summary": "IFABs regel 3.1 for 2025/26 angir maksimalt elleve spillere per lag, inkludert keeper, og som hovedregel minst sju for å starte eller fortsette en kamp. Dette er en historisk avgrenset regelutgave, ikke en kontroll av 2026/27-utgaven.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "IFAB",
+          "url": "https://www.theifab.com/laws/2025-26/the-players/",
+          "supports": "Regel 3.1, utgave 2025/26"
+        }
+      ],
+      "related_article": {
+        "title": "Ronaldo var en gigant. Men hvem tok løpene for ham?",
+        "url": "artikler/2026-11-05-ronaldo-landslagsavskjed.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "sportsstatistikk:fotball-bytteanledninger-2025-26",
+      "atlas_id": "sportsstatistikk",
+      "key": "fotball-bytteanledninger-2025-26",
+      "title": "Spillerbytter og bytteanledninger – 2025/26",
+      "topic": "Fotball",
+      "summary": "I IFABs 2025/26-utgave kan aktuelle toppkonkurranser tillate fem innbyttere fordelt på maksimalt tre bytteanledninger, med pausebytter i tillegg. Antall spillere byttet og antall bytteanledninger er ulike statistiske størrelser.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "IFAB",
+          "url": "https://www.theifab.com/laws/2025-26/the-players/",
+          "supports": "Regel 3.2, utgave 2025/26"
+        }
+      ],
+      "related_article": {
+        "title": "Ronaldo var en gigant. Men hvem tok løpene for ham?",
+        "url": "artikler/2026-11-05-ronaldo-landslagsavskjed.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "sportsstatistikk:fotball-spillerantall-2025-26"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:fotball-vm-kvinner-1991",
+      "atlas_id": "sportsstatistikk",
+      "key": "fotball-vm-kvinner-1991",
+      "title": "Kvinne-VM 1991 – første sluttspill",
+      "topic": "Fotball",
+      "summary": "Det første kvinne-VM i fotball fant sted i 1991 med tolv landslag. FIFAs historiske fremstilling oppgir 26 kamper. Kilden er kontrollert via offisielt søkeutdrag.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FIFA",
+          "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/facts-history-launch-start",
+          "supports": "Første kvinne-VM, deltakere og kamper; søkeutdrag"
+        }
+      ],
+      "related_article": {
+        "title": "Norge knuste Wales og sikret VM-plassen",
+        "url": "artikler/2026-12-08-norge-wales-vm-20261205.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "sportsstatistikk:fotball-vm-1930-format"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:fotball-vm-kvinner-2023",
+      "atlas_id": "sportsstatistikk",
+      "key": "fotball-vm-kvinner-2023",
+      "title": "Kvinne-VM 2023 – utvidelse til 32 lag",
+      "topic": "Fotball",
+      "summary": "Kvinne-VM i Australia og New Zealand i 2023 hadde 32 deltakende landslag. FIFAs historiske oversikt beskriver det utvidede formatet med 64 kamper. Offisielt søkeutdrag, ikke fulltekst.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FIFA",
+          "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/number-nations-teams-every-edition",
+          "supports": "Antall lag 2023; søkeutdrag"
+        },
+        {
+          "publisher": "FIFA",
+          "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/facts-history-launch-start",
+          "supports": "Formatets utvikling; søkeutdrag"
+        }
+      ],
+      "related_article": {
+        "title": "Norge knuste Wales og sikret VM-plassen",
+        "url": "artikler/2026-12-08-norge-wales-vm-20261205.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "sportsstatistikk:fotball-vm-kvinner-1991",
+        "sportsstatistikk:fotball-vm-2022-format"
+      ]
     }
   ]
 }

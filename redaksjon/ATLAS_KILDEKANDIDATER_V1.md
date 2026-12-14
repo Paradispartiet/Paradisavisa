@@ -25,3 +25,7 @@
 ## Pulje 7 – 14. desember 2026
 
 12 nye manuelt kildeundersøkte kandidater fra FN, NVE, SSB, Nasjonalbiblioteket og NIF. Nasjonalbibliotekets avisspesifikke veiledning er brukt, ikke den generelle siden om trykt materiale, som gir avvikende eksemplartall. Tre nye historiske fjernvarmeserier med 30 datapunkter er avlest fra SSBs tabell 2; fotnoter om revisjoner, Svalbard og forbruksgrupper følger med. Egen balansetest tillater maksimalt 1 GWh avrundingsavvik. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning er utført.
+
+## Pulje 8 – fjernvarmepris og kulturbevaring
+
+15 fagkandidater fra FN, SSB, Nasjonalbiblioteket, IFAB og FIFA. FIFA-kvinneturneringen er kontrollert mot offisielle søkeutdrag, øvrige oppføringer mot tilgjengelig kildetekst/utdrag. Kartspesifikk NB-veiledning er brukt fremfor generell oversikt som gir avvikende eksemplartall. Fotballreglene er eksplisitt avgrenset til 2025/26. Fem nye serier, 50 datapunkter, fra SSBs tabell 3. Nominelle priser uten mva, nettets lengde i km; ikke beregn samlede priser som uvektet gjennomsnitt av grupper. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning.
