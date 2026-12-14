@@ -1,0 +1,515 @@
+{
+  "schema": 1,
+  "kind": "value-atlas-review-queue",
+  "version": "value-atlas-v1",
+  "source": {
+    "path": "medieobservatorium/ideology-external-pilot-2026-12-14.json",
+    "blob": "a4384fe95af0bb07b986ba0f0c1e25ffa897894b"
+  },
+  "status": "pending_original_review",
+  "policy": {
+    "notes_are_evidence": false,
+    "auto_reclassify": false,
+    "score_included": false
+  },
+  "entries": [
+    {
+      "url": "https://www.dagsavisen.no/kommentar/riktig-av-regjeringen-a-kjempe-for-innleieforbudet/10659453",
+      "article_title": "Riktig av regjeringen å kjempe for innleieforbudet",
+      "annotation_id": 6,
+      "source_line": 72,
+      "prior_status": "unknown",
+      "prior_note": "Innledningen tilskriver fagbevegelsen en vurdering, mens resten blander beskrivelse og evaluering. Stemmegrensen er ikke entydig.",
+      "suggested_axes": [],
+      "status": "pending_original_review",
+      "reason": "Ingen ny akse foreslått fra notatet alene. Avklar stemme, norm og kontekst i originalen."
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/26-november/10650519",
+      "article_title": "26. november",
+      "annotation_id": 7,
+      "source_line": 75,
+      "prior_status": "unknown",
+      "prior_note": "Tydelig norm om historisk minne, men den passer ikke entydig til de 14 etablerte aksene. Avstår fra å kode den som fravær.",
+      "suggested_axes": [
+        "historical_memory"
+      ],
+      "status": "pending_original_review",
+      "reason": "Tidligere kodingsnotat peker på mulig relevans. Kontroller tekstbelegg, stemme, kontekst og retning i originalen."
+    },
+    {
+      "url": "https://www.document.no/2026/12/13/min-far-er-et-waisenhusbarn",
+      "article_title": "Min far er et Waisenhusbarn",
+      "annotation_id": 11,
+      "source_line": 65,
+      "prior_status": "unknown",
+      "prior_note": "Oppreisning og anerkjennelse framheves positivt, men beskrivelsen av andres arbeid gir ikke entydig grunnlag for en egen ideologisk akse.",
+      "suggested_axes": [
+        "restitution"
+      ],
+      "status": "pending_original_review",
+      "reason": "Tidligere kodingsnotat peker på mulig relevans. Kontroller tekstbelegg, stemme, kontekst og retning i originalen."
+    },
+    {
+      "url": "https://www.document.no/2026/12/13/min-far-er-et-waisenhusbarn",
+      "article_title": "Min far er et Waisenhusbarn",
+      "annotation_id": 20,
+      "source_line": 85,
+      "prior_status": "unknown",
+      "prior_note": "Personlig verdi knyttet til sårbarhet og uttrykksfrihet i nære relasjoner; uklart om dette er en bred samfunnsnorm.",
+      "suggested_axes": [],
+      "status": "pending_original_review",
+      "reason": "Ingen ny akse foreslått fra notatet alene. Avklar stemme, norm og kontekst i originalen."
+    },
+    {
+      "url": "https://www.document.no/2026/12/13/min-far-er-et-waisenhusbarn",
+      "article_title": "Min far er et Waisenhusbarn",
+      "annotation_id": 23,
+      "source_line": 89,
+      "prior_status": "unknown",
+      "prior_note": "Eksplisitt norm om å bevare historisk erfaring i institusjonelt arbeid. Historisk ansvar er foreløpig ikke en egen akse.",
+      "suggested_axes": [
+        "historical_memory"
+      ],
+      "status": "pending_original_review",
+      "reason": "Tidligere kodingsnotat peker på mulig relevans. Kontroller tekstbelegg, stemme, kontekst og retning i originalen."
+    },
+    {
+      "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
+      "article_title": "Milliardprosjektet som sporet av: Da Norge erstattet ingeniørkunst med kontraktsstyring",
+      "annotation_id": 1,
+      "source_line": 52,
+      "prior_status": "unknown",
+      "prior_note": "Norm om samfunnets funksjonsevne er tydelig, men kan ikke entydig reduseres til offentlig eierskap eller produktivitetsvekst.",
+      "suggested_axes": [
+        "material_capacity"
+      ],
+      "status": "pending_original_review",
+      "reason": "Tidligere kodingsnotat peker på mulig relevans. Kontroller tekstbelegg, stemme, kontekst og retning i originalen."
+    },
+    {
+      "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
+      "article_title": "Milliardprosjektet som sporet av: Da Norge erstattet ingeniørkunst med kontraktsstyring",
+      "annotation_id": 20,
+      "source_line": 92,
+      "prior_status": "unknown",
+      "prior_note": "Verdsetter helhetskompetanse, men spørsmålet fastslår ikke entydig hvem som bør eie eller styre systemet.",
+      "suggested_axes": [
+        "competence"
+      ],
+      "status": "pending_original_review",
+      "reason": "Tidligere kodingsnotat peker på mulig relevans. Kontroller tekstbelegg, stemme, kontekst og retning i originalen."
+    },
+    {
+      "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
+      "article_title": "Milliardprosjektet som sporet av: Da Norge erstattet ingeniørkunst med kontraktsstyring",
+      "annotation_id": 39,
+      "source_line": 139,
+      "prior_status": "unknown",
+      "prior_note": "Teksten oppgir et eksplisitt teoretisk perspektiv og verdsetter produktivkrefter; dette er ikke uten videre en norm om vekst som mål.",
+      "suggested_axes": [
+        "material_capacity"
+      ],
+      "status": "pending_original_review",
+      "reason": "Tidligere kodingsnotat peker på mulig relevans. Kontroller tekstbelegg, stemme, kontekst og retning i originalen."
+    },
+    {
+      "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
+      "article_title": "Milliardprosjektet som sporet av: Da Norge erstattet ingeniørkunst med kontraktsstyring",
+      "annotation_id": 40,
+      "source_line": 141,
+      "prior_status": "unknown",
+      "prior_note": "Kritikk av finansielle formuemål, men ikke entydig kritikk av marked eller privat eierskap.",
+      "suggested_axes": [
+        "material_capacity"
+      ],
+      "status": "pending_original_review",
+      "reason": "Tidligere kodingsnotat peker på mulig relevans. Kontroller tekstbelegg, stemme, kontekst og retning i originalen."
+    },
+    {
+      "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
+      "article_title": "Milliardprosjektet som sporet av: Da Norge erstattet ingeniørkunst med kontraktsstyring",
+      "annotation_id": 41,
+      "source_line": 143,
+      "prior_status": "unknown",
+      "prior_note": "Materiell kapasitet og kompetanse som rikdomsbegrep; aksemessig uavklart.",
+      "suggested_axes": [
+        "material_capacity",
+        "competence"
+      ],
+      "status": "pending_original_review",
+      "reason": "Tidligere kodingsnotat peker på mulig relevans. Kontroller tekstbelegg, stemme, kontekst og retning i originalen."
+    },
+    {
+      "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
+      "article_title": "Milliardprosjektet som sporet av: Da Norge erstattet ingeniørkunst med kontraktsstyring",
+      "annotation_id": 42,
+      "source_line": 144,
+      "prior_status": "unknown",
+      "prior_note": "Funksjonsevne, reparasjon og vedlikehold verdsettes; mangler egen akse.",
+      "suggested_axes": [
+        "maintenance",
+        "material_capacity"
+      ],
+      "status": "pending_original_review",
+      "reason": "Tidligere kodingsnotat peker på mulig relevans. Kontroller tekstbelegg, stemme, kontekst og retning i originalen."
+    },
+    {
+      "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
+      "article_title": "Milliardprosjektet som sporet av: Da Norge erstattet ingeniørkunst med kontraktsstyring",
+      "annotation_id": 56,
+      "source_line": 171,
+      "prior_status": "unknown",
+      "prior_note": "Tydelig norm om samfunnets evne til å opprettholde egne forutsetninger; passer ikke entydig til aksene.",
+      "suggested_axes": [
+        "material_capacity",
+        "long_term"
+      ],
+      "status": "pending_original_review",
+      "reason": "Tidligere kodingsnotat peker på mulig relevans. Kontroller tekstbelegg, stemme, kontekst og retning i originalen."
+    },
+    {
+      "url": "https://www.journalisten.no/alt-blir-litt-vanskeligere-nar-man-far-tenkt-seg-om/690830",
+      "article_title": "Alt blir litt vanskeligere når man får tenkt seg om",
+      "annotation_id": 5,
+      "source_line": 48,
+      "prior_status": "unknown",
+      "prior_note": "Anerkjenner pressens reaksjon; begrunnelsen følger.",
+      "suggested_axes": [],
+      "status": "pending_original_review",
+      "reason": "Ingen ny akse foreslått fra notatet alene. Avklar stemme, norm og kontekst i originalen."
+    },
+    {
+      "url": "https://www.journalisten.no/alt-blir-litt-vanskeligere-nar-man-far-tenkt-seg-om/690830",
+      "article_title": "Alt blir litt vanskeligere når man får tenkt seg om",
+      "annotation_id": 10,
+      "source_line": 56,
+      "prior_status": "unknown",
+      "prior_note": "Ansvarliggjøring og rettferdighet er ikke egne akser.",
+      "suggested_axes": [
+        "rule_of_law"
+      ],
+      "status": "pending_original_review",
+      "reason": "Tidligere kodingsnotat peker på mulig relevans. Kontroller tekstbelegg, stemme, kontekst og retning i originalen."
+    },
+    {
+      "url": "https://www.journalisten.no/alt-blir-litt-vanskeligere-nar-man-far-tenkt-seg-om/690830",
+      "article_title": "Alt blir litt vanskeligere når man får tenkt seg om",
+      "annotation_id": 13,
+      "source_line": 60,
+      "prior_status": "unknown",
+      "prior_note": "Anerkjenner beviskrav; rettssikkerhet og fagmetode er ikke egne akser.",
+      "suggested_axes": [
+        "rule_of_law",
+        "source_criticism"
+      ],
+      "status": "pending_original_review",
+      "reason": "Tidligere kodingsnotat peker på mulig relevans. Kontroller tekstbelegg, stemme, kontekst og retning i originalen."
+    },
+    {
+      "url": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
+      "article_title": "Medlemsjuks og kundeklubber",
+      "annotation_id": 1,
+      "source_line": 60,
+      "prior_status": "unknown",
+      "prior_note": "Opprydding og diskusjon av støtteordningens virkning, uten entydig akse.",
+      "suggested_axes": [],
+      "status": "pending_original_review",
+      "reason": "Ingen ny akse foreslått fra notatet alene. Avklar stemme, norm og kontekst i originalen."
+    },
+    {
+      "url": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
+      "article_title": "Medlemsjuks og kundeklubber",
+      "annotation_id": 6,
+      "source_line": 72,
+      "prior_status": "unknown",
+      "prior_note": "Vurderer forskjellen negativt; likhetsnormen utdypes senere.",
+      "suggested_axes": [],
+      "status": "pending_original_review",
+      "reason": "Ingen ny akse foreslått fra notatet alene. Avklar stemme, norm og kontekst i originalen."
+    },
+    {
+      "url": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
+      "article_title": "Medlemsjuks og kundeklubber",
+      "annotation_id": 13,
+      "source_line": 88,
+      "prior_status": "unknown",
+      "prior_note": "Lokal aktivitet kan være en norm, men blokken avgrenser primært en insentivpåstand.",
+      "suggested_axes": [],
+      "status": "pending_original_review",
+      "reason": "Ingen ny akse foreslått fra notatet alene. Avklar stemme, norm og kontekst i originalen."
+    },
+    {
+      "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "article_title": "Må jeg skrive mer «jeg» for at du skal tro at jeg har skrevet denne teksten?",
+      "annotation_id": 4,
+      "source_line": 39,
+      "prior_status": "unknown",
+      "prior_note": "Tillit til autentisk forfatterskap er en profesjonsetisk norm uten entydig akse.",
+      "suggested_axes": [
+        "authenticity",
+        "professional_integrity"
+      ],
+      "status": "pending_original_review",
+      "reason": "Tidligere kodingsnotat peker på mulig relevans. Kontroller tekstbelegg, stemme, kontekst og retning i originalen."
+    },
+    {
+      "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "article_title": "Må jeg skrive mer «jeg» for at du skal tro at jeg har skrevet denne teksten?",
+      "annotation_id": 17,
+      "source_line": 73,
+      "prior_status": "unknown",
+      "prior_note": "Menneskelig særpreg: uklart om egen norm eller forklaring av praksis.",
+      "suggested_axes": [],
+      "status": "pending_original_review",
+      "reason": "Ingen ny akse foreslått fra notatet alene. Avklar stemme, norm og kontekst i originalen."
+    },
+    {
+      "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "article_title": "Må jeg skrive mer «jeg» for at du skal tro at jeg har skrevet denne teksten?",
+      "annotation_id": 18,
+      "source_line": 76,
+      "prior_status": "unknown",
+      "prior_note": "Avviser konstruert personlig erfaring; autentisitet er ikke automatisk teknologikritikk.",
+      "suggested_axes": [
+        "authenticity",
+        "professional_integrity"
+      ],
+      "status": "pending_original_review",
+      "reason": "Tidligere kodingsnotat peker på mulig relevans. Kontroller tekstbelegg, stemme, kontekst og retning i originalen."
+    },
+    {
+      "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "article_title": "Må jeg skrive mer «jeg» for at du skal tro at jeg har skrevet denne teksten?",
+      "annotation_id": 23,
+      "source_line": 87,
+      "prior_status": "unknown",
+      "prior_note": "Direkte kontakt og tillit er profesjonelle verdier, ikke automatisk kollektivisme.",
+      "suggested_axes": [
+        "professional_integrity",
+        "authenticity"
+      ],
+      "status": "pending_original_review",
+      "reason": "Tidligere kodingsnotat peker på mulig relevans. Kontroller tekstbelegg, stemme, kontekst og retning i originalen."
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975",
+      "article_title": "Var brexit virkelig så elendig?",
+      "annotation_id": 4,
+      "source_line": 121,
+      "prior_status": "unknown",
+      "prior_note": "Antyder at økonomidebatten også handler om EU-medlemskap; norm om nasjonal suverenitet er ikke eksplisitt.",
+      "suggested_axes": [],
+      "status": "pending_original_review",
+      "reason": "Ingen ny akse foreslått fra notatet alene. Avklar stemme, norm og kontekst i originalen."
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975",
+      "article_title": "Var brexit virkelig så elendig?",
+      "annotation_id": 5,
+      "source_line": 122,
+      "prior_status": "unknown",
+      "prior_note": "Kontrasterer to fortellinger med ironisk språk, men støtte til en bestemt institusjonell ordning er ikke entydig.",
+      "suggested_axes": [],
+      "status": "pending_original_review",
+      "reason": "Ingen ny akse foreslått fra notatet alene. Avklar stemme, norm og kontekst i originalen."
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975",
+      "article_title": "Var brexit virkelig så elendig?",
+      "annotation_id": 35,
+      "source_line": 183,
+      "prior_status": "unknown",
+      "prior_note": "Mediekritikk og skepsis til økonomisk konsensus; norm om kildebalanse faller utenfor de etablerte aksene.",
+      "suggested_axes": [
+        "source_criticism"
+      ],
+      "status": "pending_original_review",
+      "reason": "Tidligere kodingsnotat peker på mulig relevans. Kontroller tekstbelegg, stemme, kontekst og retning i originalen."
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975",
+      "article_title": "Var brexit virkelig så elendig?",
+      "annotation_id": 36,
+      "source_line": 185,
+      "prior_status": "unknown",
+      "prior_note": "Valget av avsluttende sitat kan signalisere støtte til selvstyre, men dette er ikke entydig eget normativt utsagn.",
+      "suggested_axes": [],
+      "status": "pending_original_review",
+      "reason": "Ingen ny akse foreslått fra notatet alene. Avklar stemme, norm og kontekst i originalen."
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975",
+      "article_title": "Var brexit virkelig så elendig?",
+      "annotation_id": 39,
+      "source_line": 189,
+      "prior_status": "unknown",
+      "prior_note": "Ironisk parallell til Norge uttrykker kritikk av samfunnsframstilling; ingen bestemt akse påvises sikkert.",
+      "suggested_axes": [],
+      "status": "pending_original_review",
+      "reason": "Ingen ny akse foreslått fra notatet alene. Avklar stemme, norm og kontekst i originalen."
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/de-spadde-eus-dod-vil-de-noen-gang-fa-rett/1715662",
+      "article_title": "De spådde EUs død – vil de noen gang få rett?",
+      "annotation_id": 18,
+      "source_line": 158,
+      "prior_status": "unknown",
+      "prior_note": "Problemer i skoledriften uttrykker mulig norm om forsvarlig offentlig tjeneste, men framstillingen er primært kausal.",
+      "suggested_axes": [],
+      "status": "pending_original_review",
+      "reason": "Ingen ny akse foreslått fra notatet alene. Avklar stemme, norm og kontekst i originalen."
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/de-spadde-eus-dod-vil-de-noen-gang-fa-rett/1715662",
+      "article_title": "De spådde EUs død – vil de noen gang få rett?",
+      "annotation_id": 20,
+      "source_line": 161,
+      "prior_status": "unknown",
+      "prior_note": "Kontrasten mellom velferd og forsvar kan uttrykke en ressursprioritering, men konkret preferanse er ikke fastslått.",
+      "suggested_axes": [],
+      "status": "pending_original_review",
+      "reason": "Ingen ny akse foreslått fra notatet alene. Avklar stemme, norm og kontekst i originalen."
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/de-spadde-eus-dod-vil-de-noen-gang-fa-rett/1715662",
+      "article_title": "De spådde EUs død – vil de noen gang få rett?",
+      "annotation_id": 23,
+      "source_line": 170,
+      "prior_status": "unknown",
+      "prior_note": "Kritisk framstilling av fordeling av krigskostnader og gevinster; ikke entydig norm om marked eller offentlig styring.",
+      "suggested_axes": [],
+      "status": "pending_original_review",
+      "reason": "Ingen ny akse foreslått fra notatet alene. Avklar stemme, norm og kontekst i originalen."
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/de-spadde-eus-dod-vil-de-noen-gang-fa-rett/1715662",
+      "article_title": "De spådde EUs død – vil de noen gang få rett?",
+      "annotation_id": 24,
+      "source_line": 173,
+      "prior_status": "unknown",
+      "prior_note": "Kritiserer energipolitikkens påståtte følger; det er ikke i seg selv en avvisning av miljøhensyn.",
+      "suggested_axes": [],
+      "status": "pending_original_review",
+      "reason": "Ingen ny akse foreslått fra notatet alene. Avklar stemme, norm og kontekst i originalen."
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/de-spadde-eus-dod-vil-de-noen-gang-fa-rett/1715662",
+      "article_title": "De spådde EUs død – vil de noen gang få rett?",
+      "annotation_id": 32,
+      "source_line": 190,
+      "prior_status": "unknown",
+      "prior_note": "Setter klimapolitisk ambisjon opp mot konkurranseevne; normativ prioritering er antydet, ikke entydig.",
+      "suggested_axes": [],
+      "status": "pending_original_review",
+      "reason": "Ingen ny akse foreslått fra notatet alene. Avklar stemme, norm og kontekst i originalen."
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
+      "article_title": "Stavanger-rektor vil slippe datasentrene løs i kampen om norsk kraft",
+      "annotation_id": 1,
+      "source_line": 112,
+      "prior_status": "unknown",
+      "prior_note": "Kritikk av manglende regulering innleder en mulig norm om offentlig kraftprioritering; begrunnelsen kommer senere.",
+      "suggested_axes": [],
+      "status": "pending_original_review",
+      "reason": "Ingen ny akse foreslått fra notatet alene. Avklar stemme, norm og kontekst i originalen."
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
+      "article_title": "Stavanger-rektor vil slippe datasentrene løs i kampen om norsk kraft",
+      "annotation_id": 3,
+      "source_line": 115,
+      "prior_status": "unknown",
+      "prior_note": "Negativ vurdering av kraft til kryptoutvinning; ingen sikker generell teknologinorm.",
+      "suggested_axes": [],
+      "status": "pending_original_review",
+      "reason": "Ingen ny akse foreslått fra notatet alene. Avklar stemme, norm og kontekst i originalen."
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
+      "article_title": "Stavanger-rektor vil slippe datasentrene løs i kampen om norsk kraft",
+      "annotation_id": 9,
+      "source_line": 142,
+      "prior_status": "unknown",
+      "prior_note": "Verdsetter etablert industri indirekte, men avsnittet er hovedsakelig en konsekvensprognose.",
+      "suggested_axes": [],
+      "status": "pending_original_review",
+      "reason": "Ingen ny akse foreslått fra notatet alene. Avklar stemme, norm og kontekst i originalen."
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
+      "article_title": "Stavanger-rektor vil slippe datasentrene løs i kampen om norsk kraft",
+      "annotation_id": 25,
+      "source_line": 173,
+      "prior_status": "unknown",
+      "prior_note": "Kritikk av internasjonale selskapers skattebidrag; norm om omfordeling eller marked generelt er ikke entydig.",
+      "suggested_axes": [],
+      "status": "pending_original_review",
+      "reason": "Ingen ny akse foreslått fra notatet alene. Avklar stemme, norm og kontekst i originalen."
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
+      "article_title": "Min fiendes fiende",
+      "annotation_id": 4,
+      "source_line": 71,
+      "prior_status": "unknown",
+      "prior_note": "Kritiserer historisk ubevissthet; historisk ansvar er ikke entydig dekket av aksene.",
+      "suggested_axes": [
+        "historical_memory"
+      ],
+      "status": "pending_original_review",
+      "reason": "Tidligere kodingsnotat peker på mulig relevans. Kontroller tekstbelegg, stemme, kontekst og retning i originalen."
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
+      "article_title": "Min fiendes fiende",
+      "annotation_id": 7,
+      "source_line": 74,
+      "prior_status": "unknown",
+      "prior_note": "Kritiserer ekskluderende identitetspolitikk; en bestemt norm om nasjon eller likhet er ikke entydig isolert i blokken.",
+      "suggested_axes": [],
+      "status": "pending_original_review",
+      "reason": "Ingen ny akse foreslått fra notatet alene. Avklar stemme, norm og kontekst i originalen."
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
+      "article_title": "Min fiendes fiende",
+      "annotation_id": 19,
+      "source_line": 93,
+      "prior_status": "unknown",
+      "prior_note": "Demokratisk risiko og normalisering av autoritære ideer problematiseres; den særskilte demokratiaksen mangler.",
+      "suggested_axes": [
+        "democracy"
+      ],
+      "status": "pending_original_review",
+      "reason": "Tidligere kodingsnotat peker på mulig relevans. Kontroller tekstbelegg, stemme, kontekst og retning i originalen."
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
+      "article_title": "Min fiendes fiende",
+      "annotation_id": 20,
+      "source_line": 94,
+      "prior_status": "unknown",
+      "prior_note": "Negativ vurdering av et historisk monument og omtale av minnearbeid; historisk ansvar er ikke en etablert akse.",
+      "suggested_axes": [
+        "historical_memory"
+      ],
+      "status": "pending_original_review",
+      "reason": "Tidligere kodingsnotat peker på mulig relevans. Kontroller tekstbelegg, stemme, kontekst og retning i originalen."
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
+      "article_title": "Min fiendes fiende",
+      "annotation_id": 22,
+      "source_line": 96,
+      "prior_status": "unknown",
+      "prior_note": "Minnearbeid framheves indirekte; en separat historisk ansvarsakse mangler.",
+      "suggested_axes": [
+        "historical_memory"
+      ],
+      "status": "pending_original_review",
+      "reason": "Tidligere kodingsnotat peker på mulig relevans. Kontroller tekstbelegg, stemme, kontekst og retning i originalen."
+    }
+  ]
+}
