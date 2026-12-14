@@ -4,8 +4,8 @@
   "method": "ideology-web-block-v1",
   "rubric_blob": "75c20fd134f6b51eed5b567d637dfa254c4e9c87",
   "status": "single_review_provisional",
-  "selection": "De første tre åpne eksterne lederartiklene i hovedutvalgets kildeorden. Ingen erstatning.",
-  "limitations": "Samme 14 akser som avsnittspiloten, men nettuttrekkets tekstblokker er ikke verifisert som originale HTML-avsnitt. Linjenummer gjelder det kontrollerte nettuttrekket og er ikke stabile identifikatorer på nettstedet. Kun korte tekstbelegg og begrunnelser, ikke fulltekst eller kildehash. Manuell enkeltkoding, ingen AHA-modellkall, ingen uavhengig dobbeltkoding. Ikke sammenlign prosent med HTML-avsnittspiloten. Uavklart betyr ikke fravær.",
+  "selection": "De første seks åpne eksterne lederartiklene i hovedutvalgets kildeorden. Ingen erstatning.",
+  "limitations": "Samme 14 akser som avsnittspiloten, men nettuttrekkets tekstblokker er ikke verifisert som originale HTML-avsnitt. Linjenummer gjelder det kontrollerte nettuttrekket og er ikke stabile identifikatorer på nettstedet. Kun korte tekstbelegg og begrunnelser, ikke fulltekst eller kildehash. Manuell enkeltkoding, ingen AHA-modellkall, ingen uavhengig dobbeltkoding. Ikke sammenlign prosent med HTML-avsnittspiloten. Uavklart betyr ikke fravær. Normer som faller utenfor de 14 aksene, registreres som uavklart fremfor fravær.",
   "articles": [
     {
       "title": "Vi kjøpslår ikke om norsk statsborgerskap, Frp",
@@ -317,6 +317,251 @@
             }
           ],
           "note": "Støtter organisering og offentlig regulering for å verne arbeidstakere. Ikke kodet som arbeidsplikt eller arbeid som mål på menneskeverd."
+        }
+      ]
+    },
+    {
+      "title": "Godt politisk håndverk",
+      "medium": "Dagsavisen",
+      "genre": "Leder",
+      "date": "2026-11-28",
+      "url": "https://www.dagsavisen.no/kommentar/godt-politisk-handverk/10656309",
+      "source_checked": "2026-12-14",
+      "scope": "Nettuttrekk kontrollert 2026-12-14, linje 65–74. Brødtekst, uten ingress, redaksjonell sjangerforklaring og uthevet gjentakelse på linje 69.",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 65,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir en offentlig rapport og prognose; ingen egen norm registrert."
+        },
+        {
+          "id": 2,
+          "source_line": 66,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver demografiske utfordringer. Sterkt vurderende språk alene utløser ikke en ideologisk akse."
+        },
+        {
+          "id": 3,
+          "source_line": 68,
+          "status": "value",
+          "evidence": "prøver å løse bemanningskrisa",
+          "labels": [
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Gir positiv verdi til politisk planlegging før problemet blir større."
+        },
+        {
+          "id": 4,
+          "source_line": 70,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir helsepersonellplanens virkemidler. Listen over tiltak er ikke automatisk redaksjonens egne normative standpunkter."
+        },
+        {
+          "id": 5,
+          "source_line": 71,
+          "status": "none",
+          "labels": [],
+          "note": "Strategisk partikritikk er påvist, men ingen selvstendig norm på de 14 aksene identifisert i denne blokken."
+        },
+        {
+          "id": 6,
+          "source_line": 72,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir flertallet og rammer utfallet inn som politisk seier."
+        },
+        {
+          "id": 7,
+          "source_line": 73,
+          "status": "value",
+          "evidence": "vilje, forhandlinger og kompromiss",
+          "labels": [
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            },
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Verdsetter kollektiv politisk problemløsning og offentlig evne til å forme samfunnsutviklingen."
+        },
+        {
+          "id": 8,
+          "source_line": 74,
+          "status": "value",
+          "evidence": "søker å finne løsninger sammen",
+          "labels": [
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            }
+          ],
+          "note": "Fremhever samarbeid, samtidig som det erkjennes at den praktiske utfordringen gjenstår."
+        }
+      ]
+    },
+    {
+      "title": "26. november",
+      "medium": "Dagsavisen",
+      "genre": "Leder",
+      "date": "2026-11-26",
+      "url": "https://www.dagsavisen.no/kommentar/26-november/10650519",
+      "source_checked": "2026-12-14",
+      "scope": "Nettuttrekk kontrollert 2026-12-14, linje 67–76. Brødtekst, uten ingress, bildebeskrivelse og uthevet gjentakelse på linje 69.",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 67,
+          "status": "none",
+          "labels": [],
+          "note": "Historisk beskrivelse av institusjonelt ansvar, ikke egen norm kodet i blokken."
+        },
+        {
+          "id": 2,
+          "source_line": 68,
+          "status": "none",
+          "labels": [],
+          "note": "Historisk framstilling av deportasjon og forfølgelse."
+        },
+        {
+          "id": 3,
+          "source_line": 71,
+          "status": "value",
+          "evidence": "evig krig er ikke bærekraftig",
+          "labels": [
+            {
+              "axis": "security",
+              "stance": "support"
+            }
+          ],
+          "note": "Argumenterer normativt mot vedvarende krig. Kausal påstand om konsekvenser for andre personer er ikke verifisert."
+        },
+        {
+          "id": 4,
+          "source_line": 72,
+          "status": "value",
+          "evidence": "skal ikke anklages for medvirkning",
+          "labels": [
+            {
+              "axis": "equality",
+              "stance": "support"
+            }
+          ],
+          "note": "Avviser kollektiv skyld og forsvarer likeverdig individuell behandling."
+        },
+        {
+          "id": 5,
+          "source_line": 73,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver og kritiserer holdninger med henvisning til en rapport; ingen ytterligere selvstendig akse kodet."
+        },
+        {
+          "id": 6,
+          "source_line": 74,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver rapporterte erfaringer og uttrykker bekymring. Religiøse symboler er temaomtale, ikke religiøs norm."
+        },
+        {
+          "id": 7,
+          "source_line": 75,
+          "status": "unknown",
+          "labels": [],
+          "note": "Tydelig norm om historisk minne, men den passer ikke entydig til de 14 etablerte aksene. Avstår fra å kode den som fravær."
+        },
+        {
+          "id": 8,
+          "source_line": 76,
+          "status": "value",
+          "evidence": "opplysning, kunnskap og dialog",
+          "labels": [
+            {
+              "axis": "equality",
+              "stance": "support"
+            }
+          ],
+          "note": "Inkludering og endring av holdninger framstilles som ønsket løsning, ikke kollektiv skyld."
+        }
+      ]
+    },
+    {
+      "title": "Et ødelagt boligmarked",
+      "medium": "Dagsavisen",
+      "genre": "Leder",
+      "date": "2026-11-18",
+      "url": "https://www.dagsavisen.no/kommentar/et-odelagt-boligmarked/10639910",
+      "source_checked": "2026-12-14",
+      "scope": "Nettuttrekk kontrollert 2026-12-14, linje 67–74. Brødtekst, uten ingress, bildetekst og uthevet gjentakelse på linje 68.",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 67,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver eierandel og finansiering; ikke norm om privat eierskap."
+        },
+        {
+          "id": 2,
+          "source_line": 70,
+          "status": "value",
+          "evidence": "Det er på høy tid",
+          "labels": [
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Etterlyser politikk for leietakere, med positiv verdi knyttet til offentlig tilrettelegging."
+        },
+        {
+          "id": 3,
+          "source_line": 71,
+          "status": "value",
+          "evidence": "trygghet og kontroll på egen økonomi",
+          "labels": [
+            {
+              "axis": "security",
+              "stance": "support"
+            }
+          ],
+          "note": "Framhever økonomisk trygghet som verdifull konsekvens av eiermodellen, ikke som krav om at alle skal eie."
+        },
+        {
+          "id": 4,
+          "source_line": 72,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver barrierer for boligkjøp og endringer i hvem som leier."
+        },
+        {
+          "id": 5,
+          "source_line": 73,
+          "status": "none",
+          "labels": [],
+          "note": "Refererer utbetalingstall fra en annen avis. Tallenes riktighet er ikke uavhengig kontrollert."
+        },
+        {
+          "id": 6,
+          "source_line": 74,
+          "status": "value",
+          "evidence": "Gjennom fornuftig politikk og reguleringer",
+          "labels": [
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Støtter regulering og boligbygging for et fungerende leiemarked; avviser ikke markedsmodellen generelt."
         }
       ]
     }
