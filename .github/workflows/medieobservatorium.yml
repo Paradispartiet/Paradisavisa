@@ -31,3 +31,5 @@ jobs:
       - run: node tests/medieobservatorium-ideology.test.cjs
       - run: node --check medieobservatorium/ideology-aha.js
       - run: node --test tests/medieobservatorium-ideology-aha.test.cjs
+      - run: node --check medieobservatorium/ideology-pilot-page.js
+      - run: node tests/medieobservatorium-ideology-pilot.test.cjs
