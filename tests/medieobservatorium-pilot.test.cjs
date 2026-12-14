@@ -9,7 +9,7 @@ assert.equal(new Set(d.articles.map(a=>a.url)).size,37);
 assert.equal(d.articles.filter(a=>a.access==="open_manual").length,13);
 assert.equal(d.articles.filter(a=>a.access==="paywall").length,22);
 assert.equal(d.articles.filter(a=>a.access==="permission_pending").length,2);
-assert.deepEqual(d.reviews.map(r=>r.url),d.articles.filter(a=>a.access==="open_manual").slice(0,2).map(a=>a.url));
+assert.deepEqual(d.reviews.map(r=>r.url),d.articles.filter(a=>a.access==="open_manual").map(a=>a.url));
 for(const a of d.articles){
  assert.ok(["Leder","Kommentar"].includes(a.genre));
  assert.equal(new URL(a.url).protocol,"https:");
@@ -24,4 +24,4 @@ for(const r of d.reviews){
   assert.ok(!Object.hasOwn(f,"score"));
  }
 }
-console.log("Pilotutvalg: 37 metadataoppføringer, to kvalitative lesninger, ingen komplette profiler.");
+console.log("Pilotutvalg: 37 metadataoppføringer, 13 kvalitative lesninger, ingen komplette profiler.");
