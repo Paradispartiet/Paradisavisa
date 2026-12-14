@@ -1,0 +1,952 @@
+{
+  "schema": 1,
+  "kind": "ideologimeter-pilot",
+  "method": "ideology-paragraph-v1",
+  "rubric_blob": "75c20fd134f6b51eed5b567d637dfa254c4e9c87",
+  "status": "single_review_provisional",
+  "selection": "De to egne NAV-kommentarene i det eksisterende kalibreringsutvalget.",
+  "limitations": "Manuell enkeltkoding, ikke AHA-modellresultater. Utvalgte normative retninger per avsnitt; ikke uttømmende aksekoding. Ingen uavhengig dobbeltkoding. Andel avsnitt, ikke andel ideologiske ord. Avsnittsinndeling og kontekst påvirker resultatet.",
+  "articles": [
+    {
+      "title": "NAV-kontoret skal være ditt valg – ikke postnummerets",
+      "medium": "Paradisavisa",
+      "genre": "Kommentar",
+      "source_path": "artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "source_blob": "01fd5698fa00744813b890fbdd31e4c6a0f5d13f",
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "scope": "Alle <p> uten attributter i <main>; ingress, byline, kilde- og redaksjonsnoter, overskrifter og kildeliste utelatt.",
+      "annotations": [
+        {
+          "id": 1,
+          "source_paragraph": 4,
+          "status": "value",
+          "evidence": "Hvorfor skal postnummeret ha mer å si enn mennesket som trenger hjelp?",
+          "labels": [
+            {
+              "axis": "freedom",
+              "stance": "support"
+            }
+          ],
+          "note": "Valg av hjelpetjeneste prioriteres foran geografisk binding."
+        },
+        {
+          "id": 2,
+          "source_paragraph": 5,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver eksisterende ordning og et generelt forbehold; ingen bestemt akse alene."
+        },
+        {
+          "id": 3,
+          "source_paragraph": 7,
+          "status": "value",
+          "evidence": "Alle skal ha rett til å velge hvilket NAV-kontor de vil bruke",
+          "labels": [
+            {
+              "axis": "freedom",
+              "stance": "support"
+            }
+          ],
+          "note": "Uttrykkelig selvbestemmelse om offentlig tjeneste."
+        },
+        {
+          "id": 4,
+          "source_paragraph": 8,
+          "status": "value",
+          "evidence": "bør ikke alternativet være å flytte til en annen bydel",
+          "labels": [
+            {
+              "axis": "freedom",
+              "stance": "support"
+            }
+          ],
+          "note": "Tillit og valgmulighet prioriteres foran bostedsbinding."
+        },
+        {
+          "id": 5,
+          "source_paragraph": 9,
+          "status": "value",
+          "evidence": "Et system som er til for innbyggerne, bør kunne tilpasse seg slike behov.",
+          "labels": [
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Offentlig tjeneste skal organiseres rundt innbyggernes behov."
+        },
+        {
+          "id": 6,
+          "source_paragraph": 10,
+          "status": "value",
+          "evidence": "får de mulighet til å velge en annen løsning",
+          "labels": [
+            {
+              "axis": "freedom",
+              "stance": "support"
+            }
+          ],
+          "note": "Brukervalg er ønsket mekanisme for forbedring; ikke nødvendigvis profittmotiv."
+        },
+        {
+          "id": 7,
+          "source_paragraph": 11,
+          "status": "value",
+          "evidence": "Kontorene må ikke kunne avvise krevende brukere",
+          "labels": [
+            {
+              "axis": "equality",
+              "stance": "support"
+            }
+          ],
+          "note": "Lik tilgang uavhengig av sakskompleksitet prioriteres."
+        },
+        {
+          "id": 8,
+          "source_paragraph": 12,
+          "status": "value",
+          "evidence": "Teknologien skal støtte oppfølgingen, aldri erstatte muligheten til å møte et menneske",
+          "labels": [
+            {
+              "axis": "technology",
+              "stance": "mixed"
+            }
+          ],
+          "note": "Teknologi støttes som hjelpemiddel, men avgrenses av menneskelig tilgang."
+        },
+        {
+          "id": 9,
+          "source_paragraph": 13,
+          "status": "value",
+          "evidence": "Innbyggeren bør kunne være knyttet til flere NAV-kontorer samtidig",
+          "labels": [
+            {
+              "axis": "freedom",
+              "stance": "support"
+            }
+          ],
+          "note": "Selvbestemt fysisk tjenestetilgang."
+        },
+        {
+          "id": 10,
+          "source_paragraph": 14,
+          "status": "value",
+          "evidence": "tilgang skal begrenses til det oppgaven krever",
+          "labels": [
+            {
+              "axis": "freedom",
+              "stance": "support"
+            }
+          ],
+          "note": "Personvern begrenser myndigheters tilgang."
+        },
+        {
+          "id": 11,
+          "source_paragraph": 15,
+          "status": "value",
+          "evidence": "Du skal kunne velge en veileder du har tillit til",
+          "labels": [
+            {
+              "axis": "freedom",
+              "stance": "support"
+            }
+          ],
+          "note": "Individuell valgfrihet i offentlig oppfølging."
+        },
+        {
+          "id": 12,
+          "source_paragraph": 16,
+          "status": "value",
+          "evidence": "administrative ledelsesoppgaver kan samles",
+          "labels": [
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Regional offentlig koordinering fremmes som organisasjonsprinsipp."
+        },
+        {
+          "id": 13,
+          "source_paragraph": 17,
+          "status": "value",
+          "evidence": "Lokal tilstedeværelse og grunnbemanning må sikres",
+          "labels": [
+            {
+              "axis": "equality",
+              "stance": "support"
+            }
+          ],
+          "note": "Tilgang sikres også der etterspørselen er lav."
+        },
+        {
+          "id": 14,
+          "source_paragraph": 18,
+          "status": "value",
+          "evidence": "Fritt kontorvalg må ikke føre til uklare ansvarsforhold eller forsinkede ytelser.",
+          "labels": [
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Offentlig ansvarliggjøring og sammenheng i tjenesten."
+        },
+        {
+          "id": 15,
+          "source_paragraph": 19,
+          "status": "value",
+          "evidence": "KI kan avlaste rutinearbeid og hjelpe til med å finne rettigheter, men personlig oppfølging skal fortsatt være fysisk tilgjengelig.",
+          "labels": [
+            {
+              "axis": "technology",
+              "stance": "mixed"
+            }
+          ],
+          "note": "Teknologisk avlastning avgrenses av personlig tilgang."
+        },
+        {
+          "id": 16,
+          "source_paragraph": 20,
+          "status": "value",
+          "evidence": "skal du få økonomisk nødhjelp straks",
+          "labels": [
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            }
+          ],
+          "note": "Hjelp ved grunnleggende behov gjøres til prioritet."
+        },
+        {
+          "id": 17,
+          "source_paragraph": 21,
+          "status": "value",
+          "evidence": "Nødhjelpen skal som hovedregel gis i penger som den enkelte kan bruke selv",
+          "labels": [
+            {
+              "axis": "freedom",
+              "stance": "support"
+            }
+          ],
+          "note": "Selvbestemmelse i bruken av nødhjelp."
+        },
+        {
+          "id": 18,
+          "source_paragraph": 22,
+          "status": "value",
+          "evidence": "Det politiske forslaget er å gjøre denne hjelpen mer automatisk, raskere og tilgjengelig samme dag",
+          "labels": [
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            }
+          ],
+          "note": "Raskere tilgang til hjelp prioriteres."
+        },
+        {
+          "id": 19,
+          "source_paragraph": 24,
+          "status": "value",
+          "evidence": "Kunstig intelligens kan hjelpe med å oppdage rettigheter og forberede utbetalinger, men skal ikke bli en automatisk avslagsmaskin.",
+          "labels": [
+            {
+              "axis": "technology",
+              "stance": "mixed"
+            }
+          ],
+          "note": "Automatisering støttes og begrenses eksplisitt."
+        },
+        {
+          "id": 20,
+          "source_paragraph": 25,
+          "status": "value",
+          "evidence": "Hvorfor skal dette rutinemessig legges på en saksbehandlers bord?",
+          "labels": [
+            {
+              "axis": "freedom",
+              "stance": "support"
+            }
+          ],
+          "note": "Rutinemessig innsyn i privatliv utfordres."
+        },
+        {
+          "id": 21,
+          "source_paragraph": 26,
+          "status": "none",
+          "labels": [],
+          "note": "Primært gjengivelse og avgrensning av gjeldende regler; ikke registrert som egen norm."
+        },
+        {
+          "id": 22,
+          "source_paragraph": 28,
+          "status": "value",
+          "evidence": "Det at man trenger hjelp, er ikke i seg selv en grunn til å kartlegge hele privatlivet.",
+          "labels": [
+            {
+              "axis": "freedom",
+              "stance": "support"
+            }
+          ],
+          "note": "Personvern som selvstendig hensyn."
+        },
+        {
+          "id": 23,
+          "source_paragraph": 29,
+          "status": "value",
+          "evidence": "Personvern er ikke et hinder for god velferd; det er en del av verdigheten velferden skal beskytte.",
+          "labels": [
+            {
+              "axis": "freedom",
+              "stance": "support"
+            },
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            }
+          ],
+          "note": "Verdighet og beskyttelse av privatliv som velferdsmål."
+        },
+        {
+          "id": 24,
+          "source_paragraph": 30,
+          "status": "value",
+          "evidence": "Paradispartiet vil forplikte NAV til å sørge for tilgjengelige penger samme dag",
+          "labels": [
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            },
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Offentlig forpliktelse til rask økonomisk hjelp."
+        },
+        {
+          "id": 25,
+          "source_paragraph": 31,
+          "status": "value",
+          "evidence": "Full historikk over private kjøp skal ikke være en rutine.",
+          "labels": [
+            {
+              "axis": "freedom",
+              "stance": "support"
+            }
+          ],
+          "note": "Begrensning av inngrep i privatlivet."
+        },
+        {
+          "id": 26,
+          "source_paragraph": 33,
+          "status": "value",
+          "evidence": "fra rutinemessig mistenkeliggjøring av enkeltmennesker til ansvarliggjøring av systemet",
+          "labels": [
+            {
+              "axis": "individual",
+              "stance": "critique"
+            },
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Ansvar flyttes fra enkeltperson til offentlig system."
+        },
+        {
+          "id": 27,
+          "source_paragraph": 34,
+          "status": "value",
+          "evidence": "Folk skal ikke måtte forstå kommunale ansvarsgrenser for å få hjelp.",
+          "labels": [
+            {
+              "axis": "individual",
+              "stance": "critique"
+            },
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Systemet skal bære administrativt ansvar."
+        },
+        {
+          "id": 28,
+          "source_paragraph": 35,
+          "status": "value",
+          "evidence": "Kommunale sosialtjenester og statlige ytelser må beholde en tydelig ansvars- og finansieringslinje",
+          "labels": [
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Tydelig offentlig ansvar fremmes."
+        },
+        {
+          "id": 29,
+          "source_paragraph": 36,
+          "status": "value",
+          "evidence": "ikke på bekostning av nødvendig tilstedeværelse andre steder",
+          "labels": [
+            {
+              "axis": "equality",
+              "stance": "support"
+            }
+          ],
+          "note": "Geografisk grunnleggende tilgang beskyttes."
+        },
+        {
+          "id": 30,
+          "source_paragraph": 37,
+          "status": "value",
+          "evidence": "En intern hurtigordning skal aldri erstatte denne uavhengige kontrollen.",
+          "labels": [
+            {
+              "axis": "freedom",
+              "stance": "support"
+            }
+          ],
+          "note": "Uavhengig overprøving beskytter individuell rettssikkerhet."
+        },
+        {
+          "id": 31,
+          "source_paragraph": 38,
+          "status": "value",
+          "evidence": "Den som ikke har penger til mat, skal få hjelp",
+          "labels": [
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            }
+          ],
+          "note": "Grunnleggende behov prioriteres over administrasjon."
+        },
+        {
+          "id": 32,
+          "source_paragraph": 39,
+          "status": "value",
+          "evidence": "Hvem skal bestemme hvor du får hjelp – du selv eller adresseregisteret?",
+          "labels": [
+            {
+              "axis": "freedom",
+              "stance": "support"
+            }
+          ],
+          "note": "Valg hos individet framfor administrativ binding."
+        },
+        {
+          "id": 33,
+          "source_paragraph": 40,
+          "status": "value",
+          "evidence": "valget skal ligge hos innbyggeren",
+          "labels": [
+            {
+              "axis": "freedom",
+              "stance": "support"
+            }
+          ],
+          "note": "Direkte uttalt selvbestemmelse."
+        }
+      ]
+    },
+    {
+      "title": "La AI overta NAV – alle skal få nok, og litt til",
+      "medium": "Paradisavisa",
+      "genre": "Kommentar",
+      "source_path": "artikler/2026-11-16-la-ai-overta-nav.html",
+      "source_blob": "082af01eb187c56a5c7ab8185f8b5a0409d5534e",
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "scope": "Hovedbrødtekstens <p> nummer 2–37 i <main>; ingress, relatert artikkel, sluttnote og overskrifter utelatt.",
+      "annotations": [
+        {
+          "id": 1,
+          "source_paragraph": 2,
+          "status": "value",
+          "evidence": "mennesker må be om hjelp de allerede har rett til",
+          "labels": [
+            {
+              "axis": "individual",
+              "stance": "critique"
+            }
+          ],
+          "note": "Problematiserer at rettigheter avhenger av egen søknadsinnsats."
+        },
+        {
+          "id": 2,
+          "source_paragraph": 3,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver søknadsbyrde og kunnskapsmangel; norm registreres der den uttales."
+        },
+        {
+          "id": 3,
+          "source_paragraph": 4,
+          "status": "none",
+          "labels": [],
+          "note": "Beskrivende påstand om variasjon."
+        },
+        {
+          "id": 4,
+          "source_paragraph": 5,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver forskjeller uten eksplisitt norm i dette avsnittet."
+        },
+        {
+          "id": 5,
+          "source_paragraph": 6,
+          "status": "value",
+          "evidence": "Slik burde det ikke være.",
+          "labels": [
+            {
+              "axis": "equality",
+              "stance": "support"
+            }
+          ],
+          "note": "Viser tilbake til ulik behandling av sammenlignbare saker."
+        },
+        {
+          "id": 6,
+          "source_paragraph": 7,
+          "status": "value",
+          "evidence": "En rettighet skal ikke være noe man må være flink til å søke om.",
+          "labels": [
+            {
+              "axis": "individual",
+              "stance": "critique"
+            },
+            {
+              "axis": "equality",
+              "stance": "support"
+            }
+          ],
+          "note": "Rettighetstilgang skal ikke avhenge av individuell søknadskompetanse."
+        },
+        {
+          "id": 7,
+          "source_paragraph": 8,
+          "status": "none",
+          "labels": [],
+          "note": "Reformoppfordringen alene angir ikke retning; kodet i etterfølgende avsnitt."
+        },
+        {
+          "id": 8,
+          "source_paragraph": 9,
+          "status": "value",
+          "evidence": "skal NAV selv undersøke dette kontinuerlig, ved hjelp av kunstig intelligens",
+          "labels": [
+            {
+              "axis": "public",
+              "stance": "support"
+            },
+            {
+              "axis": "technology",
+              "stance": "support"
+            }
+          ],
+          "note": "Proaktiv offentlig tjeneste gjennom KI."
+        },
+        {
+          "id": 9,
+          "source_paragraph": 10,
+          "status": "value",
+          "evidence": "innenfor klare regler for personvern og tilgang",
+          "labels": [
+            {
+              "axis": "freedom",
+              "stance": "support"
+            }
+          ],
+          "note": "Databruk avgrenses av personvern."
+        },
+        {
+          "id": 10,
+          "source_paragraph": 11,
+          "status": "value",
+          "evidence": "Hvorfor skal en person måtte oppgi den samme informasjonen gang på gang?",
+          "labels": [
+            {
+              "axis": "individual",
+              "stance": "critique"
+            }
+          ],
+          "note": "Utfordrer gjentatt administrativ byrde på individet."
+        },
+        {
+          "id": 11,
+          "source_paragraph": 12,
+          "status": "value",
+          "evidence": "Et moderne NAV bør automatisk kunne oppdage",
+          "labels": [
+            {
+              "axis": "technology",
+              "stance": "support"
+            },
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Automatisk oppdagelse av rettigheter fremmes som offentlig praksis."
+        },
+        {
+          "id": 12,
+          "source_paragraph": 13,
+          "status": "value",
+          "evidence": "Men initiativet skal komme fra NAV, ikke fra en innbygger",
+          "labels": [
+            {
+              "axis": "individual",
+              "stance": "critique"
+            },
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Initiativansvaret legges til institusjonen."
+        },
+        {
+          "id": 13,
+          "source_paragraph": 14,
+          "status": "value",
+          "evidence": "Det skal være NAVs ansvar å finne det du har krav på, ikke ditt ansvar",
+          "labels": [
+            {
+              "axis": "individual",
+              "stance": "critique"
+            },
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Eksplisitt flytting av ansvar til tjenesten."
+        },
+        {
+          "id": 14,
+          "source_paragraph": 15,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver dagens ordninger og mulige ukjente rettigheter."
+        },
+        {
+          "id": 15,
+          "source_paragraph": 16,
+          "status": "value",
+          "evidence": "fange opp muligheter som ellers ville blitt oversett",
+          "labels": [
+            {
+              "axis": "technology",
+              "stance": "support"
+            }
+          ],
+          "note": "KI framheves som middel til bedre tilgang."
+        },
+        {
+          "id": 16,
+          "source_paragraph": 17,
+          "status": "value",
+          "evidence": "Det skal aktivt lete etter det vedkommende mangler",
+          "labels": [
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Proaktiv offentlig rettighetsoppfølging."
+        },
+        {
+          "id": 17,
+          "source_paragraph": 18,
+          "status": "value",
+          "evidence": "Ingen skal måtte lese offentlige rundskriv",
+          "labels": [
+            {
+              "axis": "individual",
+              "stance": "critique"
+            }
+          ],
+          "note": "Avviser krav om egen juridisk ekspertise."
+        },
+        {
+          "id": 18,
+          "source_paragraph": 19,
+          "status": "value",
+          "evidence": "Ingen database inneholder hele et menneskeliv.",
+          "labels": [
+            {
+              "axis": "technology",
+              "stance": "critique"
+            }
+          ],
+          "note": "Uttrykkelig grense for databasens representasjon av individuelle behov."
+        },
+        {
+          "id": 19,
+          "source_paragraph": 20,
+          "status": "value",
+          "evidence": "Derfor skal det fortsatt være enkelt å be om ekstra hjelp.",
+          "labels": [
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            }
+          ],
+          "note": "Tilgjengelig tilleggshjelp ved uforutsette behov."
+        },
+        {
+          "id": 20,
+          "source_paragraph": 21,
+          "status": "value",
+          "evidence": "Du skal ikke måtte begynne med å bevise at du fortjener det grunnleggende.",
+          "labels": [
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            },
+            {
+              "axis": "individual",
+              "stance": "critique"
+            }
+          ],
+          "note": "Grunnleggende trygghet knyttes til rettighet fremfor fortjeneste."
+        },
+        {
+          "id": 21,
+          "source_paragraph": 22,
+          "status": "value",
+          "evidence": "AI skal hjelpe med å finne løsningen og innhente nødvendige opplysninger.",
+          "labels": [
+            {
+              "axis": "technology",
+              "stance": "support"
+            }
+          ],
+          "note": "KI gis støttende rolle i hjelpetilgang."
+        },
+        {
+          "id": 22,
+          "source_paragraph": 23,
+          "status": "value",
+          "evidence": "Gi først, spør siden.",
+          "labels": [
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            }
+          ],
+          "note": "Prioritering av rask hjelp; neste avsnitt avgrenser til lovlige kontroller."
+        },
+        {
+          "id": 23,
+          "source_paragraph": 24,
+          "status": "value",
+          "evidence": "Når situasjonen er akutt, må hjelpen kunne komme raskt",
+          "labels": [
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            }
+          ],
+          "note": "Hjelp prioriteres med nødvendige lovlige kontroller."
+        },
+        {
+          "id": 24,
+          "source_paragraph": 25,
+          "status": "value",
+          "evidence": "borgernes rettigheter skal ikke være prisgitt velvilje eller lokale rutiner",
+          "labels": [
+            {
+              "axis": "equality",
+              "stance": "support"
+            }
+          ],
+          "note": "Lik rettighetstilgang uavhengig av lokal skjønnspraksis."
+        },
+        {
+          "id": 25,
+          "source_paragraph": 26,
+          "status": "value",
+          "evidence": "Kunstig intelligens kan bidra til at sammenlignbare situasjoner behandles likt",
+          "labels": [
+            {
+              "axis": "equality",
+              "stance": "support"
+            },
+            {
+              "axis": "technology",
+              "stance": "support"
+            }
+          ],
+          "note": "KI fremmes som virkemiddel for lik behandling; menneskelig skjønn beholdes."
+        },
+        {
+          "id": 26,
+          "source_paragraph": 27,
+          "status": "value",
+          "evidence": "Teknologien må være underlagt demokratisk kontroll",
+          "labels": [
+            {
+              "axis": "technology",
+              "stance": "mixed"
+            },
+            {
+              "axis": "public",
+              "stance": "support"
+            },
+            {
+              "axis": "freedom",
+              "stance": "support"
+            }
+          ],
+          "note": "Teknologi avgrenses av demokratisk kontroll, overprøving og personvern."
+        },
+        {
+          "id": 27,
+          "source_paragraph": 28,
+          "status": "value",
+          "evidence": "Automatiseringen skal gjøre det lettere å få hjelp, ikke vanskeligere.",
+          "labels": [
+            {
+              "axis": "technology",
+              "stance": "mixed"
+            }
+          ],
+          "note": "Automatisering gjøres betinget av bedre hjelpetilgang."
+        },
+        {
+          "id": 28,
+          "source_paragraph": 29,
+          "status": "value",
+          "evidence": "NAV-ansatte bør kunne bruke mer tid på mennesker",
+          "labels": [
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Offentlig arbeidstid prioriteres til menneskelig oppfølging."
+        },
+        {
+          "id": 29,
+          "source_paragraph": 30,
+          "status": "value",
+          "evidence": "En familie i krise trenger mer enn et vedtaksbrev.",
+          "labels": [
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            }
+          ],
+          "note": "Menneskelig bistand framheves som nødvendig utover formell avgjørelse."
+        },
+        {
+          "id": 30,
+          "source_paragraph": 31,
+          "status": "value",
+          "evidence": "mennesker slipper å kjempe for rettigheter de allerede har",
+          "labels": [
+            {
+              "axis": "individual",
+              "stance": "critique"
+            },
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            }
+          ],
+          "note": "Tilgang til rettigheter verdsettes over individuell kamp og økonomisk gevinst."
+        },
+        {
+          "id": 31,
+          "source_paragraph": 32,
+          "status": "value",
+          "evidence": "Hvor lav kan en stønad være?",
+          "labels": [
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            }
+          ],
+          "note": "Retorisk kritikk av minst mulig stønad, konkretisert i neste avsnitt."
+        },
+        {
+          "id": 32,
+          "source_paragraph": 33,
+          "status": "value",
+          "evidence": "hva mennesker trenger for å leve trygge og verdige liv",
+          "labels": [
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            },
+            {
+              "axis": "security",
+              "stance": "support"
+            }
+          ],
+          "note": "Trygghet og verdighet som velferdsmål."
+        },
+        {
+          "id": 33,
+          "source_paragraph": 34,
+          "status": "value",
+          "evidence": "rom for det som gjør livet til mer enn overlevelse",
+          "labels": [
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            }
+          ],
+          "note": "Tilstrekkelige levekår utover minimum."
+        },
+        {
+          "id": 34,
+          "source_paragraph": 35,
+          "status": "value",
+          "evidence": "Teknologien gir oss anledning til å bygge en velferdsstat som arbeider for innbyggerne",
+          "labels": [
+            {
+              "axis": "technology",
+              "stance": "support"
+            },
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Teknologisk støttet proaktiv velferdsstat."
+        },
+        {
+          "id": 35,
+          "source_paragraph": 36,
+          "status": "value",
+          "evidence": "ingen må være sin egen saksbehandler",
+          "labels": [
+            {
+              "axis": "individual",
+              "stance": "critique"
+            }
+          ],
+          "note": "Avviser ansvarsoverføring til den hjelpetrengende."
+        },
+        {
+          "id": 36,
+          "source_paragraph": 37,
+          "status": "value",
+          "evidence": "Alle skal få nok, og litt til.",
+          "labels": [
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            }
+          ],
+          "note": "Universell tilstrekkelighet som uttrykt norm."
+        }
+      ]
+    }
+  ]
+}
