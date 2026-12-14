@@ -1,0 +1,3 @@
+# Retur fra AHA til Paradisavisa V1
+
+AHA-arbeidsrommet eksporterer aha.paradisavisa.editorial-result.v1. Bevar den eksakte rettighetsavklarte originalteksten lokalt som paradisavisa.editorial-source.v1, identisk med teksten sendt til AHA. Kjør node scripts/importer-aha-redaksjonsresultat.mjs kilde.json aha-resultat.json > aha-retur.json. Importen sjekker kildeidentitet, SHA-256, status, belegg og skrivepolicy, og konverterer til eksisterende paradisavisa.aha-review.v1. Deretter brukes eksisterende godkjenn-atlaskandidat.mjs og eksplisitt redaksjonell beslutning. Ingen automatisk publisering. AHA-resultatet er et internt arbeidsdokument og må ikke lagres i offentlig repo ukritisk. Testdata er fiktive; live integrasjon og menneskelig redaksjonell kontroll gjenstår.

@@ -388,3 +388,7 @@ V74: 25 nye tekstetterkontroller 1995–2019: 11 sekundærbelegg, 11 direkte dig
 ## Klisjétidslinjen – V75: 809 etterkontroller
 
 V75: 10 nye tekstetterkontroller fra åpne kildesider 2015–2020 (8 digitale originaltekster, 1 bibliografisk sekundærbelegg, 1 offentlig primærtekst). Retter seks eldre testuttrykk som fortsatt krevde fravær av etterkontroll etter V74, erstattet med konkrete kilde- og begrensningsasserts. Tre stortingsreferater fra V74 fortsatt kun indekserte tekststeder, direkte oppslag utilgjengelig. Ingen nye opphavsbelegg eller originaltrykk kontrollert. 809 registrerte etterkontroller. Alle 1000 punkter, 187 vandringer, 20 familier og tidligere kilder beholdt ved strukturell likhetskontroll.
+
+## Klisjétidslinjen – V76: 820 etterkontroller
+
+V76: 11 nye tekstetterkontroller 2020–2023 (10 direkte digitale tekststeder og ett sekundærbelegg fra bokomtale). Skiller kritisk omtale, polemikk, sitat, grammatisk variant, markedsføring og brukeromtale fra dokumentert faktapåstand; bokutgivelsesår er ikke sikkert publiseringsår for forhandlerteksten. Ingen fysisk originalkollasjon eller opptakskontroll. 820 registrerte etterkontroller, 328 originalspråklige digitale utgaver og 378 sekundærbelegg. Alle 1000 punkter, 187 vandringer, 20 familier og tidligere kilder beholdt ved strukturell likhetskontroll.

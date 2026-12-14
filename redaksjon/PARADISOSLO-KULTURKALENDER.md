@@ -68,3 +68,6 @@ PR #374 flettet til main i 423523d med 208 arrangementer og sju nyhetstips. Offe
 
 ## Fase 27 – redaksjonell godkjenning
 V2-kandidaten 3701bd4 hadde tre beståtte CI-kontroller. Ny funksjon for eksplisitt godkjenning av kandidater krever kontrollert bydel, HTTPS-arrangørlenke, redaktør og kontrollert dato. Oppdaterte dublett- og ID-kontroller kjøres mot gjeldende register før forslag bygges. CLI skriver kun ny forhåndsvisningsfil (ikke overskriving). Seks nye regresjonstester, koblet til Locl-jobben. Kalenderen viser nå også enkeltstående fra-pris. Ingen eksterne kall eller nye arrangementer, ingen aktivering av automatisk publisering. Offentlig Pages-oppslag kunne ikke bekreftes. Ny CI og samordning mot nyere main gjenstår.
+
+## Fase 28 – versjonsbundet godkjenning
+Godkjenning knyttes til SHA-256 av hele kandidatobjektet, med stabil nøkkelrekkefølge. Endret tid, pris, status eller annen kandidatverdi krever ny godkjenning. CLI kan generere en ikke-godkjent mal: `node scripts/godkjenn-kalenderimport.cjs --template candidates.json approvals.json`. Tre nye tester. Samordningsforslag bygger på main 8409176 med tre parallelle commits og ni filendringer uten filoverlapp. Ingen endring i arrangementsregister eller ekstern API-aktivitet. Fase 27 CI var ikke ferdig ved kontroll. Offentlig nettside kunne ikke åpnes via nettverktøyet.
