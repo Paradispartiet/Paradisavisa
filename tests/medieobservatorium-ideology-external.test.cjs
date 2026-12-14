@@ -7,7 +7,7 @@ const bytes=fs.readFileSync("medieobservatorium/ideology.js");
 assert.equal(d.rubric_blob,crypto.createHash("sha1").update("blob "+bytes.length+"\0").update(bytes).digest("hex"));
 assert.equal(d.kind,"ideologimeter-external-pilot");assert.equal(d.method,"ideology-web-block-v1");
 assert.equal(d.status,"single_review_provisional");
-assert.deepEqual(d.articles.map(a=>a.url),main.articles.filter(a=>a.access==="open_manual").slice(0,3).map(a=>a.url));
+assert.deepEqual(d.articles.map(a=>a.url),main.articles.filter(a=>a.access==="open_manual").slice(0,6).map(a=>a.url));
 const axisIds=new Set(axes.map(a=>a[0]));
 for(const a of d.articles){
  assert.equal(a.genre,"Leder");assert.equal(new URL(a.url).protocol,"https:");
@@ -22,5 +22,5 @@ for(const a of d.articles){
  assert.ok(a.annotations.filter(r=>r.evidence).map(r=>r.evidence).join(" ").trim().split(/\s+/).length<=25);
 }
 const rows=d.articles.flatMap(a=>a.annotations);
-assert.equal(rows.length,28);assert.equal(rows.filter(r=>r.status==="value").length,12);assert.equal(rows.filter(r=>r.status==="unknown").length,1);assert.equal(rows.flatMap(r=>r.labels).length,15);
-console.log("V20: strukturell kontroll av 28 eksterne tekstblokker. Ingen uavhengig kontroll av netttekst eller fortolkning.");
+assert.equal(rows.length,50);assert.equal(rows.filter(r=>r.status==="value").length,21);assert.equal(rows.filter(r=>r.status==="unknown").length,2);assert.equal(rows.flatMap(r=>r.labels).length,25);
+console.log("V21: strukturell kontroll av 50 eksterne tekstblokker. Ingen uavhengig kontroll av netttekst eller fortolkning.");
