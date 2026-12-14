@@ -1,0 +1,324 @@
+{
+  "schema": 1,
+  "kind": "ideologimeter-external-pilot",
+  "method": "ideology-web-block-v1",
+  "rubric_blob": "75c20fd134f6b51eed5b567d637dfa254c4e9c87",
+  "status": "single_review_provisional",
+  "selection": "De første tre åpne eksterne lederartiklene i hovedutvalgets kildeorden. Ingen erstatning.",
+  "limitations": "Samme 14 akser som avsnittspiloten, men nettuttrekkets tekstblokker er ikke verifisert som originale HTML-avsnitt. Linjenummer gjelder det kontrollerte nettuttrekket og er ikke stabile identifikatorer på nettstedet. Kun korte tekstbelegg og begrunnelser, ikke fulltekst eller kildehash. Manuell enkeltkoding, ingen AHA-modellkall, ingen uavhengig dobbeltkoding. Ikke sammenlign prosent med HTML-avsnittspiloten. Uavklart betyr ikke fravær.",
+  "articles": [
+    {
+      "title": "Vi kjøpslår ikke om norsk statsborgerskap, Frp",
+      "medium": "Dagsavisen",
+      "genre": "Leder",
+      "date": "2026-12-11",
+      "url": "https://www.dagsavisen.no/kommentar/vi-kjopslar-ikke-om-norsk-statsborgerskap-frp/10680263",
+      "source_checked": "2026-12-14",
+      "scope": "Nettuttrekk kontrollert 2026-12-14, lederens brødtekst. Innledende direkte sitat fra SNL utelatt; uthevet gjentakelse, ingress og anbefalt artikkel utelatt.",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 67,
+          "status": "none",
+          "labels": [],
+          "note": "Gjenforteller rettslige vilkår og statsborgerskapets funksjon; ingen selvstendig norm kodet her."
+        },
+        {
+          "id": 2,
+          "source_line": 70,
+          "status": "value",
+          "evidence": "ulike nivå av statsborgerskap",
+          "labels": [
+            {
+              "axis": "equality",
+              "stance": "support"
+            }
+          ],
+          "note": "Lik status for statsborgere formuleres som norm."
+        },
+        {
+          "id": 3,
+          "source_line": 71,
+          "status": "none",
+          "labels": [],
+          "note": "Negativ vurdering av utspill og innledning til gjengivelse; ingen særskilt ideologisk akse i dette tekstleddet."
+        },
+        {
+          "id": 4,
+          "source_line": 72,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir partiets forslag; skal ikke tilskrives lederen som eget standpunkt."
+        },
+        {
+          "id": 5,
+          "source_line": 74,
+          "status": "none",
+          "labels": [],
+          "note": "Frivilligheten anerkjennes, resten av forslaget vurderes negativt. Ikke tilstrekkelig spesifikk norm for de 14 aksene i denne blokken."
+        },
+        {
+          "id": 6,
+          "source_line": 75,
+          "status": "value",
+          "evidence": "vanne ut verdien av et norsk statsborgerskap",
+          "labels": [
+            {
+              "axis": "market",
+              "stance": "critique"
+            },
+            {
+              "axis": "equality",
+              "stance": "support"
+            }
+          ],
+          "note": "Kritikk av å bruke penger som byttemiddel for statsborgerstatus, avgrenset til denne ordningen; ikke generell markedskritikk."
+        },
+        {
+          "id": 7,
+          "source_line": 78,
+          "status": "value",
+          "evidence": "trygghet og beskyttelse",
+          "labels": [
+            {
+              "axis": "security",
+              "stance": "support"
+            }
+          ],
+          "note": "Rettighetsbasert trygghet begrunner motstanden mot ordningen."
+        },
+        {
+          "id": 8,
+          "source_line": 79,
+          "status": "value",
+          "evidence": "ikke noe man kan kjøpslå om",
+          "labels": [
+            {
+              "axis": "market",
+              "stance": "critique"
+            }
+          ],
+          "note": "Avviser økonomisk bytte av denne rettigheten. Ingen slutning om avisens generelle markedssyn."
+        }
+      ]
+    },
+    {
+      "title": "God beslutning, Fürst Haugen!",
+      "medium": "Dagsavisen",
+      "genre": "Leder",
+      "date": "2026-12-09",
+      "url": "https://www.dagsavisen.no/lederartikler/god-beslutning-fuerst-haugen/10675405",
+      "source_checked": "2026-12-14",
+      "scope": "Nettuttrekk kontrollert 2026-12-14. Brødtekstblokker, uten ingress, bildetekst og uthevet gjentakelse.",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 66,
+          "status": "none",
+          "labels": [],
+          "note": "Beskrivende tall om omstilling."
+        },
+        {
+          "id": 2,
+          "source_line": 69,
+          "status": "value",
+          "evidence": "naturlig og klokt",
+          "labels": [
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Desentralisering av en offentlig tjeneste støttes."
+        },
+        {
+          "id": 3,
+          "source_line": 70,
+          "status": "value",
+          "evidence": "klok beslutning",
+          "labels": [
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Desentralisering verdsettes, med andre begrunnelser enn distriktspolitikk."
+        },
+        {
+          "id": 4,
+          "source_line": 72,
+          "status": "value",
+          "evidence": "en styrke for beredskapen",
+          "labels": [
+            {
+              "axis": "security",
+              "stance": "support"
+            }
+          ],
+          "note": "Beredskap brukes som uttrykt prioritering."
+        },
+        {
+          "id": 5,
+          "source_line": 73,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver tidligere kritikk og økonomiske problemer; avsenderposisjon skilles fra gjengitt kritikk."
+        },
+        {
+          "id": 6,
+          "source_line": 74,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir erfaringer med regional journalistikks tilgang til nasjonale flater."
+        },
+        {
+          "id": 7,
+          "source_line": 76,
+          "status": "value",
+          "evidence": "NRKs store styrke",
+          "labels": [
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Verdsetter den offentlig finansierte regionale infrastrukturen i kontekst."
+        },
+        {
+          "id": 8,
+          "source_line": 77,
+          "status": "value",
+          "evidence": "styrking av radio- og TV-tilbudet",
+          "labels": [
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Argumenterer for at ressurser burde prioriteres til distriktstilbud."
+        },
+        {
+          "id": 9,
+          "source_line": 79,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver bevart regional kompetanse; positivt ladet, men ikke selvstendig norm kodet i blokken."
+        },
+        {
+          "id": 10,
+          "source_line": 80,
+          "status": "value",
+          "evidence": "nasjonal beredskapspolitikk",
+          "labels": [
+            {
+              "axis": "security",
+              "stance": "support"
+            }
+          ],
+          "note": "Mediedekning forstås som offentlig beredskapsoppgave."
+        },
+        {
+          "id": 11,
+          "source_line": 82,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver planlagte produksjonssteder."
+        },
+        {
+          "id": 12,
+          "source_line": 83,
+          "status": "value",
+          "evidence": "en absolutt nødvendig investering",
+          "labels": [
+            {
+              "axis": "security",
+              "stance": "support"
+            },
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Prioriterer investering i offentlig sikkerhetsjournalistikk. Nødvendighetsvurderingen er et normativt utsagn, ikke verifisert årsakssammenheng."
+        }
+      ]
+    },
+    {
+      "title": "Riktig av regjeringen å kjempe for innleieforbudet",
+      "medium": "Dagsavisen",
+      "genre": "Leder",
+      "date": "2026-11-30",
+      "url": "https://www.dagsavisen.no/kommentar/riktig-av-regjeringen-a-kjempe-for-innleieforbudet/10659453",
+      "source_checked": "2026-12-14",
+      "scope": "Nettuttrekk kontrollert 2026-12-14. Brødtekstblokker uten ingress, bildetekst, relatert innhold og emneknagger.",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 66,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver regelendringer."
+        },
+        {
+          "id": 2,
+          "source_line": 67,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver reaksjoner og rettsprosesser; dramatisering er separat målekriterium."
+        },
+        {
+          "id": 3,
+          "source_line": 69,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir rettsavgjørelse og EØS-begrunnelse."
+        },
+        {
+          "id": 4,
+          "source_line": 70,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir rettens begrunnelse og en vurdering av regjeringens dokumentasjon."
+        },
+        {
+          "id": 5,
+          "source_line": 71,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir fagforbundets erfaring og begrunnelse; holdes adskilt fra lederens egen stemme."
+        },
+        {
+          "id": 6,
+          "source_line": 72,
+          "status": "unknown",
+          "labels": [],
+          "note": "Innledningen tilskriver fagbevegelsen en vurdering, mens resten blander beskrivelse og evaluering. Stemmegrensen er ikke entydig."
+        },
+        {
+          "id": 7,
+          "source_line": 74,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir statsrådens anke og direkte sitat."
+        },
+        {
+          "id": 8,
+          "source_line": 75,
+          "status": "value",
+          "evidence": "sterk organisering i bygg- og anleggsbransjen",
+          "labels": [
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            },
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Støtter organisering og offentlig regulering for å verne arbeidstakere. Ikke kodet som arbeidsplikt eller arbeid som mål på menneskeverd."
+        }
+      ]
+    }
+  ]
+}
