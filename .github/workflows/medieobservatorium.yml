@@ -8,6 +8,7 @@ on:
       - 'verdiatlas.html'
       - 'verdikonflikter.html'
       - 'tests/medieobservatorium-verdikonflikter.test.mjs'
+      - 'tests/medieobservatorium-verdiprioriteringer.test.mjs'
       - 'tests/medieobservatorium-verdiatlas.test.mjs'
       - 'tests/medieobservatorium*.test.cjs'
       - '.github/workflows/medieobservatorium.yml'
@@ -42,3 +43,5 @@ jobs:
       - run: node tests/medieobservatorium-verdiatlas.test.mjs
       - run: node --check medieobservatorium/verdikonflikter-page.mjs
       - run: node tests/medieobservatorium-verdikonflikter.test.mjs
+      - run: node --check medieobservatorium/verdiprioriteringer-page.mjs
+      - run: node tests/medieobservatorium-verdiprioriteringer.test.mjs
