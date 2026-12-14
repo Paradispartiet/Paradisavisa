@@ -8,11 +8,14 @@ assert.equal(d.method,"manual-rubric-v1");
 assert.equal(d.status,"single_review_provisional");
 const rubric=fs.readFileSync(require.resolve("../medieobservatorium/measure.js"));
 assert.equal(crypto.createHash("sha1").update("blob "+rubric.length+"\0").update(rubric).digest("hex"),d.rubric_blob);
-assert.equal(d.articles.length,2);
+assert.equal(d.articles.length,6);
+assert.equal(new Set(d.articles.map(a=>a.url)).size,6);
 const ids=groups.flatMap(g=>g.criteria.map(c=>c[0]));
 for(const a of d.articles){
  assert.deepEqual(a.ratings.map(r=>r.id),ids);
- assert.ok(a.values.length&&a.source_path&&/^[a-f0-9]{40}$/.test(a.source_blob));
+ assert.ok(a.values.length);
+ if(a.source_blob){assert.ok(a.source_path&&/^[a-f0-9]{40}$/.test(a.source_blob));}
+ else{assert.equal(a.source_url,a.url);assert.equal(new URL(a.source_url).protocol,"https:");assert.equal(a.source_checked,"2026-12-14");}
  assert.ok(!Object.hasOwn(a,"score"));
  for(const r of a.ratings){
   assert.ok(r.level===null||Number.isInteger(r.level)&&r.level>=0&&r.level<=3);
@@ -21,8 +24,8 @@ for(const a of d.articles){
  }
 }
 const rows=d.articles.flatMap(a=>a.ratings);
-assert.equal(rows.length,68);
-assert.equal(rows.filter(r=>r.level!==null).length,62);
-assert.equal(rows.filter(r=>r.level===null).length,6);
-assert.equal(rows.filter(r=>r.level>0).length,3);
-console.log("V10: 68 kriterieposisjoner, 62 gradert, 6 uavklart, 3 positive utslag.");
+assert.equal(rows.length,204);
+assert.equal(rows.filter(r=>r.level!==null).length,180);
+assert.equal(rows.filter(r=>r.level===null).length,24);
+assert.equal(rows.filter(r=>r.level>0).length,12);
+console.log("V11: 204 kriterieposisjoner, 180 gradert, 24 uavklart, 12 positive utslag.");
