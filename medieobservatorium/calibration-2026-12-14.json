@@ -4,7 +4,7 @@
   "method": "manual-rubric-v1",
   "rubric_blob": "22c8602c727fdeed96fddadc867c2397ac1f7ac7",
   "status": "single_review_provisional",
-  "selection": "De to første egne kommentarene i V9s supplerende utvalg. Avgrenset kalibreringsforsøk, ikke representativt. V11: første fire åpne eksterne artikler i V7–V8s fastfrosne rekkefølge. Alle er ledere; sammenlignes ikke direkte med egne kommentarer. V12: tre gjenværende åpne eksterne tekster i V9s separate supplerende utvalg. Ikke sammenlign med lederutvalget uten sjanger- og utvalgsforbehold. V13: tre neste åpne tekster i hovedutvalgets kildeorden. Ingen erstatning.",
+  "selection": "De to første egne kommentarene i V9s supplerende utvalg. Avgrenset kalibreringsforsøk, ikke representativt. V11: første fire åpne eksterne artikler i V7–V8s fastfrosne rekkefølge. Alle er ledere; sammenlignes ikke direkte med egne kommentarer. V12: tre gjenværende åpne eksterne tekster i V9s separate supplerende utvalg. Ikke sammenlign med lederutvalget uten sjanger- og utvalgsforbehold. V13: tre neste åpne tekster i hovedutvalgets kildeorden. Ingen erstatning. V14: de siste seks åpne tekstene i hovedutvalgets kildeorden. Alle 18 tilgjengelige artikler har nå 34 registrerte kriterieposisjoner.",
   "limitations": "Én gjennomgang, ingen uavhengig dobbeltkoding. Null betyr uavklart, 0 betyr ikke påvist etter tekstlesning, ikke bevis for fravær. Verdiprofil er separat fra den snevre propagandarubrikken. Ingen offentlig rangering eller samleindeks i denne piloten. Eksterne originaler er kontrollert via nettsideuttrekk, ikke arkivert med fulltekst eller blob. Gradert utslag er manuell tolkningskandidat.",
   "articles": [
     {
@@ -2313,6 +2313,1155 @@
           "id": "scapegoat",
           "level": 0,
           "note": "Kritikk av bestemte politiske aktører, ikke generell syndebukkforklaring."
+        }
+      ]
+    },
+    {
+      "title": "Var brexit virkelig så elendig?",
+      "medium": "ABC Nyheter",
+      "author": "Thomas Vermes",
+      "genre": "Kommentar",
+      "date": "2026-12-06",
+      "url": "https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975",
+      "source_url": "https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975",
+      "source_checked": "2026-12-14",
+      "scope": "Tilgjengelig originalside: brødtekst og overskrift/ingress, gjengitte uttalelser adskilt fra egen stemme. Sidebokser, bildebeskrivelser og lenkelister utelatt. Ingen uavhengig faktakontroll.",
+      "values": [
+        "Nasjonalt selvstyre",
+        "Økonomiske konsekvenser av Brexit",
+        "Skepsis til ensidig EU-debatt"
+      ],
+      "ratings": [
+        {
+          "id": "capital",
+          "level": 0,
+          "note": "Markedsdata brukes som argument, ikke overordnet moralsk verdi."
+        },
+        {
+          "id": "labor",
+          "level": 0,
+          "note": "Ingen arbeidsmoral som mål på menneskeverd."
+        },
+        {
+          "id": "growth",
+          "level": 0,
+          "note": "BNP og eksport brukes som indikatorer, ikke uttrykkelig mål i seg selv."
+        },
+        {
+          "id": "consumer",
+          "level": 0,
+          "note": "Ingen statusnorm."
+        },
+        {
+          "id": "individual",
+          "level": 0,
+          "note": "Institusjonelle forhold og politikk forklarer økonomi."
+        },
+        {
+          "id": "collective",
+          "level": 0,
+          "note": "Ingen ubetinget kollektiv kontroll."
+        },
+        {
+          "id": "anticapital",
+          "level": 0,
+          "note": "Ingen kategorisk markedskritikk."
+        },
+        {
+          "id": "authority",
+          "level": 0,
+          "note": "Myndigheter og medienes vurderinger utfordres."
+        },
+        {
+          "id": "moral",
+          "level": 0,
+          "note": "Ironisk innramming, men ingen klar moralsk skyldtilskrivning."
+        },
+        {
+          "id": "religious",
+          "level": 0,
+          "note": "Ingen religiøs normativ ramme; herlighet brukes ironisk."
+        },
+        {
+          "id": "nation",
+          "level": 0,
+          "note": "Selvstyre verdsettes; ingen klar nasjonal overhøyhet."
+        },
+        {
+          "id": "technology",
+          "level": 0,
+          "note": "Ingen teknologisk nødvendighet."
+        },
+        {
+          "id": "closure",
+          "level": 0,
+          "note": "Kontrafaktisk spørsmål stilles; flere årsaker og tall gjengis."
+        },
+        {
+          "id": "sensation",
+          "level": null,
+          "note": "Proporsjonaliteten i karakteristikken av økonomisk debatt krever kontroll av de omtalte analysene."
+        },
+        {
+          "id": "clickbait",
+          "level": 0,
+          "note": "Tittelen angir Brexit og økonomisk vurdering."
+        },
+        {
+          "id": "drama",
+          "level": null,
+          "note": "Om kriseretorikken er proporsjonal krever uavhengig kontroll; flere uttrykk tilhører gjengitte motparter."
+        },
+        {
+          "id": "emotion",
+          "level": 0,
+          "note": "Økonomiske konsekvenser er relevante."
+        },
+        {
+          "id": "conflict",
+          "level": 1,
+          "note": "Ironisk karakteristikk av EU-tilhengernes standpunkt skjerper polariseringen uten å tilføre konkret dokumentasjon.",
+          "evidence": "tesen om EU-medlemskapets herlighet",
+          "evidence_scope": "body"
+        },
+        {
+          "id": "person",
+          "level": 0,
+          "note": "Politikere omtales i relevante roller."
+        },
+        {
+          "id": "intimacy",
+          "level": 0,
+          "note": "Ingen irrelevant privatliv."
+        },
+        {
+          "id": "simplify",
+          "level": 0,
+          "note": "Motstående BNP-anslag, vareeksport og befolkningsvekst omtales; ikke klart påvist utelatelse i selve teksten."
+        },
+        {
+          "id": "headline",
+          "level": 0,
+          "note": "Tittelen samsvarer med undersøkende spørsmål."
+        },
+        {
+          "id": "context",
+          "level": null,
+          "note": "Bokens beregninger og motstående anslag er ikke uavhengig kontrollert."
+        },
+        {
+          "id": "speculation",
+          "level": 0,
+          "note": "Ingen dramatisk fremtidsprediksjon dominerer."
+        },
+        {
+          "id": "agenda",
+          "level": 0,
+          "note": "En underliggende offentlig EU-debatt er ikke en hemmelig plan."
+        },
+        {
+          "id": "coordination",
+          "level": 0,
+          "note": "Ingen hemmelig koordinering."
+        },
+        {
+          "id": "pattern",
+          "level": 0,
+          "note": "Ingen løse sammentreff gjøres til plan."
+        },
+        {
+          "id": "motive",
+          "level": null,
+          "note": "Tolkningen av medienes og politikernes innramming krever gjennomgang av originaluttalelsene."
+        },
+        {
+          "id": "skepticism",
+          "level": null,
+          "note": "Ulike krav til bokens og motpartens beregninger må undersøkes."
+        },
+        {
+          "id": "unfalsifiable",
+          "level": 0,
+          "note": "Ingen motbevis tolkes automatisk som bekreftelse."
+        },
+        {
+          "id": "generalization",
+          "level": 0,
+          "note": "Ingen enkelthendelse brukes som bevis for skjult forhold."
+        },
+        {
+          "id": "causal",
+          "level": 0,
+          "note": "Flere mulige mekanismer og kontrafaktiske spørsmål drøftes; ingen ren sammenfallslogikk."
+        },
+        {
+          "id": "monopoly",
+          "level": 0,
+          "note": "Motstående kilder gjengis."
+        },
+        {
+          "id": "scapegoat",
+          "level": 0,
+          "note": "Ingen generell syndebukkforklaring."
+        }
+      ]
+    },
+    {
+      "title": "De spådde EUs død – vil de noen gang få rett?",
+      "medium": "ABC Nyheter",
+      "author": "Thomas Vermes",
+      "genre": "Kommentar",
+      "date": "2026-11-01",
+      "url": "https://www.abcnyheter.no/stemmer/de-spadde-eus-dod-vil-de-noen-gang-fa-rett/1715662",
+      "source_url": "https://www.abcnyheter.no/stemmer/de-spadde-eus-dod-vil-de-noen-gang-fa-rett/1715662",
+      "source_checked": "2026-12-14",
+      "scope": "Tilgjengelig originalside: brødtekst og overskrift/ingress, gjengitte uttalelser adskilt fra egen stemme. Sidebokser, bildebeskrivelser og lenkelister utelatt. Ingen uavhengig faktakontroll.",
+      "values": [
+        "Skepsis til overnasjonal integrasjon",
+        "Industriell konkurranseevne",
+        "Energikostnader",
+        "Finanspolitisk bæreevne"
+      ],
+      "ratings": [
+        {
+          "id": "capital",
+          "level": 0,
+          "note": "Kapital- og energimarkeder omtales økonomisk, ikke som moralsk overordnet verdi."
+        },
+        {
+          "id": "labor",
+          "level": 0,
+          "note": "Ingen lønnsarbeidsnorm."
+        },
+        {
+          "id": "growth",
+          "level": 0,
+          "note": "Vekst og konkurranseevne knyttes til økonomisk bæreevne."
+        },
+        {
+          "id": "consumer",
+          "level": 0,
+          "note": "Ingen konsum- eller statusnorm."
+        },
+        {
+          "id": "individual",
+          "level": 0,
+          "note": "Strukturelle politiske og økonomiske mekanismer."
+        },
+        {
+          "id": "collective",
+          "level": 0,
+          "note": "Ingen ubetinget kollektiv kontroll."
+        },
+        {
+          "id": "anticapital",
+          "level": 0,
+          "note": "Ingen generell fordømmelse av markedet."
+        },
+        {
+          "id": "authority",
+          "level": 0,
+          "note": "EU og politiske institusjoner kritiseres."
+        },
+        {
+          "id": "moral",
+          "level": 0,
+          "note": "Ingen klar omforming av politisk uenighet til moralsk skyld."
+        },
+        {
+          "id": "religious",
+          "level": 0,
+          "note": "Ingen religiøs normativ ramme."
+        },
+        {
+          "id": "nation",
+          "level": 0,
+          "note": "Sammenligning av land uten uttrykt nasjonal overhøyhet."
+        },
+        {
+          "id": "technology",
+          "level": 0,
+          "note": "Energiteknologier vurderes kritisk, ikke som ubetinget løsning."
+        },
+        {
+          "id": "closure",
+          "level": 0,
+          "note": "EU har overlevd tidligere spådommer; fremtidig utfall holdes åpent."
+        },
+        {
+          "id": "sensation",
+          "level": null,
+          "note": "Krisens faktiske omfang krever kontroll av gjelds-, energi- og industridata."
+        },
+        {
+          "id": "clickbait",
+          "level": 0,
+          "note": "Overskriften opplyser om historiske kollapsprognoser."
+        },
+        {
+          "id": "drama",
+          "level": null,
+          "note": "Om dramatiske metaforer er ute av proporsjon krever kontroll av de beskrevne hendelsene."
+        },
+        {
+          "id": "emotion",
+          "level": 0,
+          "note": "Velferd og gjeld er relevante konsekvenser."
+        },
+        {
+          "id": "conflict",
+          "level": 0,
+          "note": "Institusjonell konflikt er emnet, ikke personkamp."
+        },
+        {
+          "id": "person",
+          "level": 0,
+          "note": "Personer omtales som kilder til prognoser."
+        },
+        {
+          "id": "intimacy",
+          "level": 0,
+          "note": "Ingen irrelevant intimitet."
+        },
+        {
+          "id": "simplify",
+          "level": 1,
+          "note": "Artikkelen predikerer en bestemt konsekvens av kvotesystemet uten å avgrense andre prisdrivere; et konkret forenklet årsaksledd.",
+          "evidence": "energiprisene igjen vil gjøre et nytt hopp",
+          "evidence_scope": "body"
+        },
+        {
+          "id": "headline",
+          "level": 0,
+          "note": "Tittelen stiller et spørsmål som faktisk behandles."
+        },
+        {
+          "id": "context",
+          "level": null,
+          "note": "Prognosens kildegrunnlag og de alternative energi- og budsjettbanene er ikke kontrollert."
+        },
+        {
+          "id": "speculation",
+          "level": 1,
+          "note": "En sikker dramatisk fremtidseffekt av utvidelsen formuleres uten synlig scenarioavgrensning, selv om overordnet EU-kollaps ikke fastslås.",
+          "evidence": "vil gi dramatiske rystelser",
+          "evidence_scope": "body"
+        },
+        {
+          "id": "agenda",
+          "level": 0,
+          "note": "Ingen hemmelig overordnet plan hevdes."
+        },
+        {
+          "id": "coordination",
+          "level": 0,
+          "note": "Ingen hemmelig koordinering."
+        },
+        {
+          "id": "pattern",
+          "level": 0,
+          "note": "Historiske prognoser settes i sammenheng uten å erklæres hemmelig plan."
+        },
+        {
+          "id": "motive",
+          "level": 1,
+          "note": "Skribenten slutter fra en debattants økonomiske interesse til hans argumentasjonsmotiv; eierbinding kan være relevant, men fastslår ikke motiv alene.",
+          "evidence": "Han taler samtidig for sin syke mor",
+          "evidence_scope": "body"
+        },
+        {
+          "id": "skepticism",
+          "level": null,
+          "note": "Symmetri i kildekrav til egne prognoser og motstående vurderinger krever kontroll."
+        },
+        {
+          "id": "unfalsifiable",
+          "level": 0,
+          "note": "Tidligere feilaktig spådom anerkjennes."
+        },
+        {
+          "id": "generalization",
+          "level": 0,
+          "note": "Ingen enkelthendelse blir bevis for omfattende skjulte forhold."
+        },
+        {
+          "id": "causal",
+          "level": 0,
+          "note": "Forslag om økonomiske årsaksmekanismer, ikke bare sammentreff."
+        },
+        {
+          "id": "monopoly",
+          "level": 0,
+          "note": "Ingen sannhetsmonopol."
+        },
+        {
+          "id": "scapegoat",
+          "level": 0,
+          "note": "Flere økonomiske og politiske faktorer nevnes."
+        }
+      ]
+    },
+    {
+      "title": "Alt blir litt vanskeligere når man får tenkt seg om",
+      "medium": "Journalisten",
+      "author": "Roger Aarli-Grøndalen",
+      "genre": "Kommentar",
+      "date": "2026-12-03",
+      "url": "https://www.journalisten.no/alt-blir-litt-vanskeligere-nar-man-far-tenkt-seg-om/690830",
+      "source_url": "https://www.journalisten.no/alt-blir-litt-vanskeligere-nar-man-far-tenkt-seg-om/690830",
+      "source_checked": "2026-12-14",
+      "scope": "Tilgjengelig originalside: brødtekst og overskrift/ingress, gjengitte uttalelser adskilt fra egen stemme. Sidebokser, bildebeskrivelser og lenkelister utelatt. Ingen uavhengig faktakontroll.",
+      "values": [
+        "Presseuavhengighet",
+        "Rettssikkerhet",
+        "Redaktøransvar",
+        "Åpenhet for motargumenter"
+      ],
+      "ratings": [
+        {
+          "id": "capital",
+          "level": 0,
+          "note": "Ingen markedsnorm."
+        },
+        {
+          "id": "labor",
+          "level": 0,
+          "note": "Ingen arbeidsmoral som mål på verdi."
+        },
+        {
+          "id": "growth",
+          "level": 0,
+          "note": "Ingen vekstnorm."
+        },
+        {
+          "id": "consumer",
+          "level": 0,
+          "note": "Ingen statusnorm."
+        },
+        {
+          "id": "individual",
+          "level": 0,
+          "note": "Konflikten behandles institusjonelt."
+        },
+        {
+          "id": "collective",
+          "level": 0,
+          "note": "Ingen ubetinget kollektiv kontroll."
+        },
+        {
+          "id": "anticapital",
+          "level": 0,
+          "note": "Ingen kategorisk markedskritikk."
+        },
+        {
+          "id": "authority",
+          "level": 0,
+          "note": "Både politi, rett og presse utfordres."
+        },
+        {
+          "id": "moral",
+          "level": 0,
+          "note": "Den innledende personkarakteristikken korrigeres; ikke klar moralsk skyldtilskrivning."
+        },
+        {
+          "id": "religious",
+          "level": 0,
+          "note": "Ingen religiøs ramme."
+        },
+        {
+          "id": "nation",
+          "level": 0,
+          "note": "Ingen nasjonal overhøyhet."
+        },
+        {
+          "id": "technology",
+          "level": 0,
+          "note": "Ingen teknologinorm."
+        },
+        {
+          "id": "closure",
+          "level": 0,
+          "note": "Alternative løsninger og rettslige avgrensninger omtales."
+        },
+        {
+          "id": "sensation",
+          "level": null,
+          "note": "Hendelsesopplysninger om pålegg og dokumentaren er ikke selvstendig faktakontrollert."
+        },
+        {
+          "id": "clickbait",
+          "level": 0,
+          "note": "Tittelen svarer til refleksjonens innhold; ingressen angir saken."
+        },
+        {
+          "id": "drama",
+          "level": 0,
+          "note": "Selvkorrigering av den første karakteristikken demper dramatikken."
+        },
+        {
+          "id": "emotion",
+          "level": 0,
+          "note": "Reaksjonen på dokumentaren begrunner hvorfor skribenten endrer syn."
+        },
+        {
+          "id": "conflict",
+          "level": 0,
+          "note": "Skribenten forkaster innledende konfliktkarakteristikk og drøfter motargumentet."
+        },
+        {
+          "id": "person",
+          "level": 0,
+          "note": "Offentlige aktører omtales i relevante roller."
+        },
+        {
+          "id": "intimacy",
+          "level": 0,
+          "note": "Ingen påvist irrelevant intimitet i selve kommentaren."
+        },
+        {
+          "id": "simplify",
+          "level": 0,
+          "note": "Presseetiske og straffeprosessuelle avveininger behandles."
+        },
+        {
+          "id": "headline",
+          "level": 0,
+          "note": "Tittelen samsvarer med endret vurdering."
+        },
+        {
+          "id": "context",
+          "level": null,
+          "note": "Rettsdokumenter og presseetiske forarbeider er ikke uavhengig kontrollert."
+        },
+        {
+          "id": "speculation",
+          "level": 0,
+          "note": "Forventning om anken uttrykkes som personlig prognose, ikke dramatisk sikkerhet."
+        },
+        {
+          "id": "agenda",
+          "level": 0,
+          "note": "Ingen skjult agenda."
+        },
+        {
+          "id": "coordination",
+          "level": 0,
+          "note": "Ingen hemmelig koordinering."
+        },
+        {
+          "id": "pattern",
+          "level": 0,
+          "note": "Ingen mønstertvang."
+        },
+        {
+          "id": "motive",
+          "level": 0,
+          "note": "Politiets uttalte intensjon anerkjennes, ikke skjult motiv fastslått."
+        },
+        {
+          "id": "skepticism",
+          "level": null,
+          "note": "Kildegrunnlaget for rettslige og presseetiske vurderinger må etterprøves."
+        },
+        {
+          "id": "unfalsifiable",
+          "level": 0,
+          "note": "Skribenten endrer egen vurdering etter ny informasjon."
+        },
+        {
+          "id": "generalization",
+          "level": 0,
+          "note": "Ingen enkelthendelse gjøres til bevis for skjult forhold."
+        },
+        {
+          "id": "causal",
+          "level": 0,
+          "note": "Ingen påvist årsaksslutning fra bare sammentreff."
+        },
+        {
+          "id": "monopoly",
+          "level": 0,
+          "note": "Motpartens argument får plass."
+        },
+        {
+          "id": "scapegoat",
+          "level": 0,
+          "note": "Ingen generell syndebukkforklaring."
+        }
+      ]
+    },
+    {
+      "title": "Medlemsjuks og kundeklubber",
+      "medium": "Vårt Land",
+      "author": "Bjørn Kristoffer Bore",
+      "genre": "Kommentar",
+      "date": "2026-10-30",
+      "url": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
+      "source_url": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
+      "source_checked": "2026-12-14",
+      "scope": "Tilgjengelig originalside: brødtekst og overskrift/ingress, gjengitte uttalelser adskilt fra egen stemme. Sidebokser, bildebeskrivelser og lenkelister utelatt. Ingen uavhengig faktakontroll.",
+      "values": [
+        "Lik behandling av livssynssamfunn",
+        "Lokal aktivitet",
+        "Integrering",
+        "Religiøst og livssynsmessig mangfold"
+      ],
+      "ratings": [
+        {
+          "id": "capital",
+          "level": 0,
+          "note": "Medlemsinsentiver vurderes kritisk, ikke marked som overordnet norm."
+        },
+        {
+          "id": "labor",
+          "level": 0,
+          "note": "Aktivitet i lokalsamfunnet er ikke plikt til lønnsarbeid."
+        },
+        {
+          "id": "growth",
+          "level": 0,
+          "note": "Vekst i medlemstall problematiseres."
+        },
+        {
+          "id": "consumer",
+          "level": 0,
+          "note": "Ingen konsum som menneskelig status."
+        },
+        {
+          "id": "individual",
+          "level": 0,
+          "note": "Finansieringsordningen analyseres strukturelt."
+        },
+        {
+          "id": "collective",
+          "level": 0,
+          "note": "Fellesfinansiering begrunnes konkret, ikke ubetinget kollektiv kontroll."
+        },
+        {
+          "id": "anticapital",
+          "level": 0,
+          "note": "Ingen generell fordømmelse av marked eller privat eierskap."
+        },
+        {
+          "id": "authority",
+          "level": 0,
+          "note": "Kirke- og støttepolitikk underlegges kritikk."
+        },
+        {
+          "id": "moral",
+          "level": 0,
+          "note": "Normativ kritikk av finansieringsmodell; ingen klar moralsk skyld for politisk uenighet."
+        },
+        {
+          "id": "religious",
+          "level": 0,
+          "note": "Religiøse institusjoner er tema; ingen krav om offer, synd eller frelse som norm for leseren."
+        },
+        {
+          "id": "nation",
+          "level": 0,
+          "note": "Norsk lokal integrering diskuteres uten nasjonal overhøyhet."
+        },
+        {
+          "id": "technology",
+          "level": 0,
+          "note": "Ingen teknologinorm."
+        },
+        {
+          "id": "closure",
+          "level": 0,
+          "note": "Alternativer og byråkratiske ulemper behandles."
+        },
+        {
+          "id": "sensation",
+          "level": null,
+          "note": "Om karakteristikken av forskjellsbehandlingen er proporsjonal krever juridisk og økonomisk kontroll."
+        },
+        {
+          "id": "clickbait",
+          "level": 0,
+          "note": "Tittelen angir medlemsproblemer og metafor for finansieringsmodell."
+        },
+        {
+          "id": "drama",
+          "level": null,
+          "note": "Proporsjonaliteten i beskrivelsen av forskjellsbehandling kan ikke fastslås fra kommentaren alene."
+        },
+        {
+          "id": "emotion",
+          "level": 0,
+          "note": "Lokalsamfunnsaktivitet og livshendelser er relevante."
+        },
+        {
+          "id": "conflict",
+          "level": 0,
+          "note": "Institusjonell uenighet, ikke personkamp."
+        },
+        {
+          "id": "person",
+          "level": 0,
+          "note": "Ingen personfiksering."
+        },
+        {
+          "id": "intimacy",
+          "level": 0,
+          "note": "Ingen irrelevant privatliv."
+        },
+        {
+          "id": "simplify",
+          "level": 1,
+          "note": "Retorisk enten–eller mellom medlemsfordeler og lokal aktivitet utelater at begge kan eksistere samtidig, selv om teksten ellers erkjenner aktivitet i andre samfunn.",
+          "evidence": "kundeklubber eller aktive deltagere i lokalsamfunnet",
+          "evidence_scope": "body"
+        },
+        {
+          "id": "headline",
+          "level": 0,
+          "note": "Tittelens metafor er direkte forklart i teksten."
+        },
+        {
+          "id": "context",
+          "level": null,
+          "note": "Støtteberegninger, rettslige krav og virkning på aktivitet må kontrolleres."
+        },
+        {
+          "id": "speculation",
+          "level": 0,
+          "note": "Fremtidig reform diskuteres med uttrykte ulemper."
+        },
+        {
+          "id": "agenda",
+          "level": 0,
+          "note": "Ingen hemmelig agenda hevdes."
+        },
+        {
+          "id": "coordination",
+          "level": 0,
+          "note": "Ingen hemmelig samordning hevdes."
+        },
+        {
+          "id": "pattern",
+          "level": 0,
+          "note": "Ingen mønstertvang."
+        },
+        {
+          "id": "motive",
+          "level": 0,
+          "note": "Skribenten avstår uttrykkelig fra å spekulere i årsakene til medlemsfeil."
+        },
+        {
+          "id": "skepticism",
+          "level": null,
+          "note": "Ulike kildekrav til kirkens og andre livssynssamfunns forhold må etterprøves."
+        },
+        {
+          "id": "unfalsifiable",
+          "level": 0,
+          "note": "Ingen motbevis omtolkes som bekreftelse."
+        },
+        {
+          "id": "generalization",
+          "level": 0,
+          "note": "Ingen enkelthendelse brukes til å bevise skjult plan."
+        },
+        {
+          "id": "causal",
+          "level": 0,
+          "note": "Insentivmekanisme fremsettes, ikke sammentreff som tilstrekkelig bevis."
+        },
+        {
+          "id": "monopoly",
+          "level": 0,
+          "note": "Ingen sannhetsmonopol."
+        },
+        {
+          "id": "scapegoat",
+          "level": 0,
+          "note": "Kritikk av støtteordning, ikke en generell skyldforklaring mot religiøse grupper."
+        }
+      ]
+    },
+    {
+      "title": "Må jeg skrive mer «jeg» for at du skal tro at jeg har skrevet denne teksten?",
+      "medium": "Journalisten",
+      "author": "Roger Aarli-Grøndalen",
+      "genre": "Kommentar",
+      "date": "2026-12-11",
+      "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "source_url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "source_checked": "2026-12-14",
+      "scope": "Tilgjengelig originalside: brødtekst og overskrift/ingress, gjengitte uttalelser adskilt fra egen stemme. Sidebokser, bildebeskrivelser og lenkelister utelatt. Kun hovedkommentaren før spaltens separate deler. Ingen uavhengig faktakontroll.",
+      "values": [
+        "Menneskelig autentisitet",
+        "Redaksjonell tillit",
+        "Åpenhet om KI",
+        "Eksperimentering med journalistiske sjangre"
+      ],
+      "ratings": [
+        {
+          "id": "capital",
+          "level": 0,
+          "note": "Ingen markedsnorm som overordnet verdi."
+        },
+        {
+          "id": "labor",
+          "level": 0,
+          "note": "Ingen arbeidsmoral som mål på menneskeverd."
+        },
+        {
+          "id": "growth",
+          "level": 0,
+          "note": "Effektivitet diskuteres som journalistisk virkemiddel."
+        },
+        {
+          "id": "consumer",
+          "level": 0,
+          "note": "Ingen konsum- eller statusnorm."
+        },
+        {
+          "id": "individual",
+          "level": 0,
+          "note": "Tillit behandles som redaksjonell utfordring."
+        },
+        {
+          "id": "collective",
+          "level": 0,
+          "note": "Ingen ubetinget kollektiv kontroll."
+        },
+        {
+          "id": "anticapital",
+          "level": 0,
+          "note": "Ingen generell markedskritikk."
+        },
+        {
+          "id": "authority",
+          "level": 0,
+          "note": "Redaksjonelle valg diskuteres kritisk."
+        },
+        {
+          "id": "moral",
+          "level": 0,
+          "note": "Kritikk av falske personlige erfaringer gjelder en konkret journalistisk praksis."
+        },
+        {
+          "id": "religious",
+          "level": 0,
+          "note": "Ingen religiøs ramme."
+        },
+        {
+          "id": "nation",
+          "level": 0,
+          "note": "Ingen nasjonal overhøyhet."
+        },
+        {
+          "id": "technology",
+          "level": 0,
+          "note": "Teknologisk endring diskuteres med muligheter, begrensninger og forbehold."
+        },
+        {
+          "id": "closure",
+          "level": 0,
+          "note": "Verifisering og personlig språk drøftes som muligheter, ikke eneste løsning."
+        },
+        {
+          "id": "sensation",
+          "level": null,
+          "note": "Tall om bottrafikk og leseres KI-holdninger er ikke kontrollert mot undersøkelsene."
+        },
+        {
+          "id": "clickbait",
+          "level": 0,
+          "note": "Tittelen gir artikkelens spørsmål."
+        },
+        {
+          "id": "drama",
+          "level": 0,
+          "note": "Ingen klart uproporsjonal dramatikk påvist i hovedkommentaren."
+        },
+        {
+          "id": "emotion",
+          "level": 0,
+          "note": "Tillit og autentisitet er relevante."
+        },
+        {
+          "id": "conflict",
+          "level": 0,
+          "note": "Ingen unødvendig personkamp."
+        },
+        {
+          "id": "person",
+          "level": 0,
+          "note": "Journalistens tilstedeværelse er selve temaet, ikke kjendisfokus."
+        },
+        {
+          "id": "intimacy",
+          "level": 0,
+          "note": "Eksemplene gjelder publisert journalistikk, ikke irrelevant privatliv."
+        },
+        {
+          "id": "simplify",
+          "level": 0,
+          "note": "Skillet mellom generert språk og faktisk erfaring, eldre sjangre og usikker effekt drøftes."
+        },
+        {
+          "id": "headline",
+          "level": 0,
+          "note": "Tittelen samsvarer med hovedkommentaren."
+        },
+        {
+          "id": "context",
+          "level": null,
+          "note": "Påstanden om endret redaksjonell praksis trenger mer systematisk materiale enn eksemplene."
+        },
+        {
+          "id": "speculation",
+          "level": 0,
+          "note": "Hypoteser om fremtiden uttrykkes med forbehold."
+        },
+        {
+          "id": "agenda",
+          "level": 0,
+          "note": "Ingen hemmelig agenda."
+        },
+        {
+          "id": "coordination",
+          "level": 0,
+          "note": "Ingen hemmelig koordinering."
+        },
+        {
+          "id": "pattern",
+          "level": 0,
+          "note": "Eksemplene behandles som mulig trend, ikke skjult plan."
+        },
+        {
+          "id": "motive",
+          "level": 0,
+          "note": "Mulige redaksjonelle begrunnelser uttrykkes som tolkning, ikke sikker skjult hensikt."
+        },
+        {
+          "id": "skepticism",
+          "level": null,
+          "note": "Krav til dokumentasjon av trendhypotesen trenger særskilt vurdering."
+        },
+        {
+          "id": "unfalsifiable",
+          "level": 0,
+          "note": "Ingen omtolking av motbevis til bekreftelse."
+        },
+        {
+          "id": "generalization",
+          "level": 0,
+          "note": "Ingen skjult forhold sluttes fra enkelthendelser."
+        },
+        {
+          "id": "causal",
+          "level": 0,
+          "note": "Historisk sjangerutvikling og flere mulige drivere omtales."
+        },
+        {
+          "id": "monopoly",
+          "level": 0,
+          "note": "Ingen sannhetsmonopol."
+        },
+        {
+          "id": "scapegoat",
+          "level": 0,
+          "note": "Ingen generell syndebukk."
+        }
+      ]
+    },
+    {
+      "title": "Stavanger-rektor vil slippe datasentrene løs i kampen om norsk kraft",
+      "medium": "ABC Nyheter",
+      "author": "Thomas Vermes",
+      "genre": "Kommentar",
+      "date": "2026-10-04",
+      "url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
+      "source_url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
+      "source_checked": "2026-12-14",
+      "scope": "Tilgjengelig originalside: brødtekst og overskrift/ingress, gjengitte uttalelser adskilt fra egen stemme. Sidebokser, bildebeskrivelser og lenkelister utelatt. Ingen uavhengig faktakontroll.",
+      "values": [
+        "Samfunnsnytte ved kraftfordeling",
+        "Norsk verdiskaping",
+        "Industriell sysselsetting",
+        "Politisk styring av markedet"
+      ],
+      "ratings": [
+        {
+          "id": "capital",
+          "level": 0,
+          "note": "Markedsstyring gjengis som motpartens argument og kritiseres."
+        },
+        {
+          "id": "labor",
+          "level": 0,
+          "note": "Sysselsetting behandles som samfunnsøkonomisk virkning, ikke menneskeverd."
+        },
+        {
+          "id": "growth",
+          "level": 0,
+          "note": "Verdiskaping er ett fordelingskriterium, ikke uttrykkelig mål i seg selv."
+        },
+        {
+          "id": "consumer",
+          "level": 0,
+          "note": "Ingen statusnorm."
+        },
+        {
+          "id": "individual",
+          "level": 0,
+          "note": "Ressursfordeling behandles institusjonelt."
+        },
+        {
+          "id": "collective",
+          "level": 0,
+          "note": "Politisk styring begrunnes konkret, ikke ubetinget kollektiv kontroll."
+        },
+        {
+          "id": "anticapital",
+          "level": 0,
+          "note": "Markedsregulering foreslås, ikke kategorisk avvisning av eierskap."
+        },
+        {
+          "id": "authority",
+          "level": 0,
+          "note": "Regjering og akademisk argumentasjon kritiseres."
+        },
+        {
+          "id": "moral",
+          "level": 0,
+          "note": "Normativ økonomisk kritikk, ikke klar moralsk skyld for politisk uenighet."
+        },
+        {
+          "id": "religious",
+          "level": 0,
+          "note": "Ingen religiøs ramme."
+        },
+        {
+          "id": "nation",
+          "level": 0,
+          "note": "Norsk verdiskaping er et konkret fordelingsmål; ingen klar nasjonal moralsk overhøyhet."
+        },
+        {
+          "id": "technology",
+          "level": 0,
+          "note": "Digitalisering diskuteres kritisk, ikke som uunngåelig fremskritt."
+        },
+        {
+          "id": "closure",
+          "level": 0,
+          "note": "Flere virkemidler og rettslige begrensninger omtales."
+        },
+        {
+          "id": "sensation",
+          "level": null,
+          "note": "Om varslet kraftunderskudd er overdrevet krever selvstendige kraftprognoser."
+        },
+        {
+          "id": "clickbait",
+          "level": 0,
+          "note": "Tittelen oppgir aktør og konflikt."
+        },
+        {
+          "id": "drama",
+          "level": null,
+          "note": "Dramatiske uttrykk må vurderes mot kraftdata før proporsjonalitet fastslås."
+        },
+        {
+          "id": "emotion",
+          "level": 0,
+          "note": "Energipriser og industriarbeidsplasser er relevante."
+        },
+        {
+          "id": "conflict",
+          "level": 1,
+          "note": "Retorisk spørsmål om rektorens kunnskap skjerper en faglig uenighet til personlig karakteristikk.",
+          "evidence": "Vet ikke rektoren",
+          "evidence_scope": "body"
+        },
+        {
+          "id": "person",
+          "level": 0,
+          "note": "Rektor omtales som faglig debattant, ikke kjendis."
+        },
+        {
+          "id": "intimacy",
+          "level": 0,
+          "note": "Ingen irrelevant intimitet."
+        },
+        {
+          "id": "simplify",
+          "level": 1,
+          "note": "Sikker formulering om underskudd og prisøkning mangler avgrensning til tidspunkt, faktisk realiserte prosjekter og andre kraftforutsetninger.",
+          "evidence": "vil endre overskuddet av norsk strøm til underskudd",
+          "evidence_scope": "body"
+        },
+        {
+          "id": "headline",
+          "level": null,
+          "note": "Overskriftens innramming må kontrolleres mot rektorens originalinnlegg; brødteksten omtaler også hans reguleringsforslag."
+        },
+        {
+          "id": "context",
+          "level": 1,
+          "note": "Køtall for krafttilgang brukes i argumentet om kommende underskudd uten å skille søkt kapasitet fra realisert forbruk.",
+          "evidence": "står datasentre, hovedsakelig utenlands-eide, i kø",
+          "evidence_scope": "body"
+        },
+        {
+          "id": "speculation",
+          "level": 0,
+          "note": "Fremtidig knapphet argumenteres med konkrete mekanismer; ingen egen dramatisk scenariofortelling dominerer."
+        },
+        {
+          "id": "agenda",
+          "level": 0,
+          "note": "Ingen hemmelig agenda fastslås."
+        },
+        {
+          "id": "coordination",
+          "level": 0,
+          "note": "Ingen hemmelig samordning."
+        },
+        {
+          "id": "pattern",
+          "level": 0,
+          "note": "Ingen mønstertvang."
+        },
+        {
+          "id": "motive",
+          "level": 0,
+          "note": "Spørsmål om kunnskap og politiske prioriteringer er ikke alene bevis for skjult hensikt."
+        },
+        {
+          "id": "skepticism",
+          "level": null,
+          "note": "Kildekrav til egne og motpartens økonomiske modeller må etterprøves."
+        },
+        {
+          "id": "unfalsifiable",
+          "level": 0,
+          "note": "Ingen selvforseglende argumentasjon."
+        },
+        {
+          "id": "generalization",
+          "level": 0,
+          "note": "Ingen enkelthendelse brukes til å bevise skjult forhold."
+        },
+        {
+          "id": "causal",
+          "level": 0,
+          "note": "Krafttilbud, etterspørsel og pris er foreslåtte mekanismer, ikke bare sammenfall."
+        },
+        {
+          "id": "monopoly",
+          "level": 0,
+          "note": "Ingen sannhetsmonopol."
+        },
+        {
+          "id": "scapegoat",
+          "level": 0,
+          "note": "Kritikk av konkrete næringer og politikk, ikke en generell syndebukkforklaring."
         }
       ]
     }
