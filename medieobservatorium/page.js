@@ -184,7 +184,7 @@
     const card=node("details"),link=node("a","Originalartikkel"),url=new URL(a.url);
     if(url.protocol!=="https:")continue;
     link.href=url.href;link.target="_blank";link.rel="noopener noreferrer";
-    card.append(node("summary",a.title),node("p",a.scope),link,node("p","Uttrykte verdier: "+a.values.join(" · ")));
+    card.append(node("summary",a.medium+" – "+a.title),node("p",a.genre+" · "+a.date+" · "+a.author),node("p",a.scope),link,node("p","Uttrykte verdier: "+a.values.join(" · ")));
     for(const g of groups){
      const details=node("details"),list=node("ul"),ids=new Set(g.criteria.map(c=>c[0])),ratings=a.ratings.filter(r=>ids.has(r.id));
      details.append(node("summary",g.name+" · "+ratings.filter(r=>r.level!==null).length+"/"+g.criteria.length+" gradert"));
