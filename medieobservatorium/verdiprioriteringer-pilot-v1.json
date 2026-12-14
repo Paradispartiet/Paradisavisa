@@ -1,0 +1,2089 @@
+{
+  "schema": 1,
+  "kind": "paradisavisa.value-relation-pilot",
+  "version": "value-relations-pilot-v1",
+  "status": "single_review_provisional",
+  "source_registers": [
+    {
+      "path": "medieobservatorium/verdikonflikter-v1.json",
+      "blob": "7fb25cf602632489b8e568a9239d17b29c32b045"
+    },
+    {
+      "path": "medieobservatorium/ideology-pilot-2026-12-14.json",
+      "blob": "218abc85988dae44f8cd4e8bddd8456c5bdc824e"
+    },
+    {
+      "path": "medieobservatorium/ideology-external-pilot-2026-12-14.json",
+      "blob": "a4384fe95af0bb07b986ba0f0c1e25ffa897894b"
+    }
+  ],
+  "policy": {
+    "auto_score": false,
+    "prior_axes_are_evidence": false,
+    "unreviewed_is_absence": false,
+    "person_classification": false
+  },
+  "scope": "Manuell førstegangsvurdering av to egne kommentarer. Alle 18 artikler og 14 relasjoner inngår i arbeidsmatrisen; ikke gjennomgåtte posisjoner forblir i kø. Tidligere akser er kun prioriteringshjelp, ikke belegg for konflikt. Ingen ny ekstern kildelesning.",
+  "reviews": [
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "relation_id": "technology_freedom",
+      "status": "reconciles",
+      "voice": "editorial",
+      "evidence": {
+        "left": {
+          "source_paragraph": 12,
+          "text": "KI hjelper med å finne rettigheter"
+        },
+        "right": {
+          "source_paragraph": 12,
+          "text": "innbyggerne reell innflytelse"
+        },
+        "relation": {
+          "source_paragraph": 12,
+          "text": "Teknologien skal støtte oppfølgingen, aldri erstatte muligheten til å møte et menneske eller få en avgjørelse overprøvd."
+        }
+      },
+      "reason": "Teknologi som avlastning forenes med valgfrihet og menneskelig overprøving, på uttrykkelige vilkår.",
+      "alternative": "Det er en foreslått ordning, ikke dokumentasjon på at teknologien faktisk gir større frihet.",
+      "review": "manual_provisional",
+      "score": null
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "relation_id": "freedom_equality",
+      "status": "reconciles",
+      "voice": "editorial",
+      "evidence": {
+        "left": {
+          "source_paragraph": 15,
+          "text": "Du skal kunne velge en veileder du har tillit til"
+        },
+        "right": {
+          "source_paragraph": 15,
+          "text": "retten til penger til mat og andre nødvendigheter"
+        },
+        "relation": {
+          "source_paragraph": 15,
+          "text": "Men én ting skal ikke avhenge av hvilken veileder du får"
+        }
+      },
+      "reason": "Valg av veileder kombineres med en grunnleggende rettighet som ikke skal avhenge av valget.",
+      "alternative": "Avsnittet fastsetter ikke likheten i alle andre ytelser; avveiningen gjelder grunnleggende nødvendigheter.",
+      "review": "manual_provisional",
+      "score": null
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "relation_id": "individual_institution",
+      "status": "prioritizes_right",
+      "voice": "editorial",
+      "evidence": {
+        "left": {
+          "source_paragraph": 34,
+          "text": "Folk skal ikke måtte forstå kommunale ansvarsgrenser"
+        },
+        "right": {
+          "source_paragraph": 38,
+          "text": "Det er NAV-systemet som skal finne ut av ansvar, organisering og budsjetter."
+        },
+        "relation": {
+          "source_paragraph": 38,
+          "text": "Den som ikke har penger til mat, skal få hjelp – ikke bli sendt videre mellom kontorer."
+        }
+      },
+      "reason": "Administrativt ansvar legges til NAV framfor den hjelpesøkende; dette er et avgrenset ansvarsskifte.",
+      "alternative": "Forslaget avviser ikke alle plikter for innbyggeren, for eksempel å oppgi nødvendige saksopplysninger.",
+      "review": "manual_provisional",
+      "score": null
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "relation_id": "freedom_control",
+      "status": "reconciles",
+      "voice": "editorial",
+      "evidence": {
+        "left": {
+          "source_paragraph": 28,
+          "text": "Det at man trenger hjelp, er ikke i seg selv en grunn til å kartlegge hele privatlivet."
+        },
+        "right": {
+          "source_paragraph": 28,
+          "text": "konkrete opplysninger om inntekt, disponibel saldo og nødvendige utgifter"
+        },
+        "relation": {
+          "source_paragraph": 28,
+          "text": "Bare når noe vesentlig ikke kan avklares ellers, skal kontoret kunne etterspørre avgrenset dokumentasjon med en forståelig begrunnelse."
+        }
+      },
+      "reason": "Personvern forenes med nødvendig kontroll gjennom en norm om avgrenset og begrunnet dokumentasjon.",
+      "alternative": "Det konkrete forslaget gjelder opplysningsinnhenting, ikke et generelt syn på all samfunnskontroll.",
+      "review": "manual_provisional",
+      "score": null
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "relation_id": "individual_institution",
+      "status": "prioritizes_right",
+      "voice": "editorial",
+      "evidence": {
+        "left": {
+          "source_paragraph": 14,
+          "text": "ikke ditt ansvar å oppdage hva NAV kan gi deg"
+        },
+        "right": {
+          "source_paragraph": 14,
+          "text": "Det skal være NAVs ansvar å finne det du har krav på"
+        },
+        "relation": {
+          "source_paragraph": 13,
+          "text": "Men initiativet skal komme fra NAV, ikke fra en innbygger som kanskje ikke vet at hjelpen finnes."
+        }
+      },
+      "reason": "Teksten plasserer initiativet til rettighetsoppdagelse hos institusjonen i stedet for hos den enkelte.",
+      "alternative": "Andre plikter, samtykke og nødvendig dokumentasjon kan fortsatt være påkrevd; teksten avviser ikke personlig ansvar generelt.",
+      "review": "manual_provisional",
+      "score": null
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "relation_id": "technology_freedom",
+      "status": "reconciles",
+      "voice": "editorial",
+      "evidence": {
+        "left": {
+          "source_paragraph": 22,
+          "text": "AI skal hjelpe med å finne løsningen og innhente nødvendige opplysninger."
+        },
+        "right": {
+          "source_paragraph": 27,
+          "text": "Alle skal kunne forstå avgjørelsene, rette feil og kreve en menneskelig vurdering."
+        },
+        "relation": {
+          "source_paragraph": 27,
+          "text": "Teknologien må være underlagt demokratisk kontroll, og den må ikke brukes til å overvåke borgernes privatliv unødvendig."
+        }
+      },
+      "reason": "Automatisering forenes med individuell innsynsrett, feilretting og vern av privatliv gjennom uttrykte begrensninger.",
+      "alternative": "Dette uttrykker krav til et framtidig system, ikke bevis for at kravene er teknisk eller juridisk oppfylt.",
+      "review": "manual_provisional",
+      "score": null
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "relation_id": "individual_solidarity",
+      "status": "prioritizes_right",
+      "voice": "editorial",
+      "evidence": {
+        "left": {
+          "source_paragraph": 21,
+          "text": "Du skal ikke måtte begynne med å bevise at du fortjener det grunnleggende."
+        },
+        "right": {
+          "source_paragraph": 20,
+          "text": "Derfor skal det fortsatt være enkelt å be om ekstra hjelp."
+        },
+        "relation": {
+          "source_paragraph": 21,
+          "text": "Det skal komme automatisk når vilkårene er oppfylt."
+        }
+      },
+      "reason": "Grunnleggende trygghet prioriteres framfor et krav om å bevise personlig fortjeneste; hjelpen er fortsatt knyttet til vilkår.",
+      "alternative": "Det er ikke et argument mot all individuell innsats eller et løfte om ubetingede ytelser.",
+      "review": "manual_provisional",
+      "score": null
+    }
+  ],
+  "queue": [
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "relation_id": "freedom_control",
+      "status": "reviewed_provisional",
+      "prior_axes_present": [
+        "freedom"
+      ],
+      "priority": "reviewed"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "relation_id": "efficiency_robustness",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "relation_id": "growth_ecology",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "relation_id": "individual_institution",
+      "status": "reviewed_provisional",
+      "prior_axes_present": [
+        "individual",
+        "public"
+      ],
+      "priority": "reviewed"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "relation_id": "profit_capacity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "relation_id": "freedom_equality",
+      "status": "reviewed_provisional",
+      "prior_axes_present": [
+        "freedom",
+        "equality"
+      ],
+      "priority": "reviewed"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "relation_id": "market_public",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "public"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "relation_id": "individual_solidarity",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "individual",
+        "solidarity"
+      ],
+      "priority": "both_prior_axes"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "relation_id": "efficiency_democracy",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "relation_id": "short_long",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "relation_id": "tradition_correction",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "relation_id": "press_accountability",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "relation_id": "truth_power",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "public"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "relation_id": "technology_freedom",
+      "status": "reviewed_provisional",
+      "prior_axes_present": [
+        "technology",
+        "freedom"
+      ],
+      "priority": "reviewed"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "relation_id": "freedom_control",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "freedom",
+        "security"
+      ],
+      "priority": "both_prior_axes"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "relation_id": "efficiency_robustness",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "relation_id": "growth_ecology",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "relation_id": "individual_institution",
+      "status": "reviewed_provisional",
+      "prior_axes_present": [
+        "individual",
+        "public"
+      ],
+      "priority": "reviewed"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "relation_id": "profit_capacity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "relation_id": "freedom_equality",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "freedom",
+        "equality"
+      ],
+      "priority": "both_prior_axes"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "relation_id": "market_public",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "public"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "relation_id": "individual_solidarity",
+      "status": "reviewed_provisional",
+      "prior_axes_present": [
+        "individual",
+        "solidarity"
+      ],
+      "priority": "reviewed"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "relation_id": "efficiency_democracy",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "relation_id": "short_long",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "relation_id": "tradition_correction",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "relation_id": "press_accountability",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "relation_id": "truth_power",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "public"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "relation_id": "technology_freedom",
+      "status": "reviewed_provisional",
+      "prior_axes_present": [
+        "technology",
+        "freedom"
+      ],
+      "priority": "reviewed"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/vi-kjopslar-ikke-om-norsk-statsborgerskap-frp/10680263",
+      "relation_id": "freedom_control",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "security"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/vi-kjopslar-ikke-om-norsk-statsborgerskap-frp/10680263",
+      "relation_id": "efficiency_robustness",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/vi-kjopslar-ikke-om-norsk-statsborgerskap-frp/10680263",
+      "relation_id": "growth_ecology",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/vi-kjopslar-ikke-om-norsk-statsborgerskap-frp/10680263",
+      "relation_id": "individual_institution",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/vi-kjopslar-ikke-om-norsk-statsborgerskap-frp/10680263",
+      "relation_id": "profit_capacity",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "market"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/vi-kjopslar-ikke-om-norsk-statsborgerskap-frp/10680263",
+      "relation_id": "freedom_equality",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "equality"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/vi-kjopslar-ikke-om-norsk-statsborgerskap-frp/10680263",
+      "relation_id": "market_public",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "market"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/vi-kjopslar-ikke-om-norsk-statsborgerskap-frp/10680263",
+      "relation_id": "individual_solidarity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/vi-kjopslar-ikke-om-norsk-statsborgerskap-frp/10680263",
+      "relation_id": "efficiency_democracy",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/vi-kjopslar-ikke-om-norsk-statsborgerskap-frp/10680263",
+      "relation_id": "short_long",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "market"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/vi-kjopslar-ikke-om-norsk-statsborgerskap-frp/10680263",
+      "relation_id": "tradition_correction",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/vi-kjopslar-ikke-om-norsk-statsborgerskap-frp/10680263",
+      "relation_id": "press_accountability",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/vi-kjopslar-ikke-om-norsk-statsborgerskap-frp/10680263",
+      "relation_id": "truth_power",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/vi-kjopslar-ikke-om-norsk-statsborgerskap-frp/10680263",
+      "relation_id": "technology_freedom",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/lederartikler/god-beslutning-fuerst-haugen/10675405",
+      "relation_id": "freedom_control",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "security"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/lederartikler/god-beslutning-fuerst-haugen/10675405",
+      "relation_id": "efficiency_robustness",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/lederartikler/god-beslutning-fuerst-haugen/10675405",
+      "relation_id": "growth_ecology",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/lederartikler/god-beslutning-fuerst-haugen/10675405",
+      "relation_id": "individual_institution",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "public"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/lederartikler/god-beslutning-fuerst-haugen/10675405",
+      "relation_id": "profit_capacity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/lederartikler/god-beslutning-fuerst-haugen/10675405",
+      "relation_id": "freedom_equality",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/lederartikler/god-beslutning-fuerst-haugen/10675405",
+      "relation_id": "market_public",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "public"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/lederartikler/god-beslutning-fuerst-haugen/10675405",
+      "relation_id": "individual_solidarity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/lederartikler/god-beslutning-fuerst-haugen/10675405",
+      "relation_id": "efficiency_democracy",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/lederartikler/god-beslutning-fuerst-haugen/10675405",
+      "relation_id": "short_long",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/lederartikler/god-beslutning-fuerst-haugen/10675405",
+      "relation_id": "tradition_correction",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/lederartikler/god-beslutning-fuerst-haugen/10675405",
+      "relation_id": "press_accountability",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/lederartikler/god-beslutning-fuerst-haugen/10675405",
+      "relation_id": "truth_power",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "public"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/lederartikler/god-beslutning-fuerst-haugen/10675405",
+      "relation_id": "technology_freedom",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/riktig-av-regjeringen-a-kjempe-for-innleieforbudet/10659453",
+      "relation_id": "freedom_control",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/riktig-av-regjeringen-a-kjempe-for-innleieforbudet/10659453",
+      "relation_id": "efficiency_robustness",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/riktig-av-regjeringen-a-kjempe-for-innleieforbudet/10659453",
+      "relation_id": "growth_ecology",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/riktig-av-regjeringen-a-kjempe-for-innleieforbudet/10659453",
+      "relation_id": "individual_institution",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "public"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/riktig-av-regjeringen-a-kjempe-for-innleieforbudet/10659453",
+      "relation_id": "profit_capacity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/riktig-av-regjeringen-a-kjempe-for-innleieforbudet/10659453",
+      "relation_id": "freedom_equality",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/riktig-av-regjeringen-a-kjempe-for-innleieforbudet/10659453",
+      "relation_id": "market_public",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "public"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/riktig-av-regjeringen-a-kjempe-for-innleieforbudet/10659453",
+      "relation_id": "individual_solidarity",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "solidarity"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/riktig-av-regjeringen-a-kjempe-for-innleieforbudet/10659453",
+      "relation_id": "efficiency_democracy",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/riktig-av-regjeringen-a-kjempe-for-innleieforbudet/10659453",
+      "relation_id": "short_long",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/riktig-av-regjeringen-a-kjempe-for-innleieforbudet/10659453",
+      "relation_id": "tradition_correction",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/riktig-av-regjeringen-a-kjempe-for-innleieforbudet/10659453",
+      "relation_id": "press_accountability",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/riktig-av-regjeringen-a-kjempe-for-innleieforbudet/10659453",
+      "relation_id": "truth_power",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "public"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/riktig-av-regjeringen-a-kjempe-for-innleieforbudet/10659453",
+      "relation_id": "technology_freedom",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/godt-politisk-handverk/10656309",
+      "relation_id": "freedom_control",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/godt-politisk-handverk/10656309",
+      "relation_id": "efficiency_robustness",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/godt-politisk-handverk/10656309",
+      "relation_id": "growth_ecology",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/godt-politisk-handverk/10656309",
+      "relation_id": "individual_institution",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "public"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/godt-politisk-handverk/10656309",
+      "relation_id": "profit_capacity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/godt-politisk-handverk/10656309",
+      "relation_id": "freedom_equality",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/godt-politisk-handverk/10656309",
+      "relation_id": "market_public",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "public"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/godt-politisk-handverk/10656309",
+      "relation_id": "individual_solidarity",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "solidarity"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/godt-politisk-handverk/10656309",
+      "relation_id": "efficiency_democracy",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/godt-politisk-handverk/10656309",
+      "relation_id": "short_long",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/godt-politisk-handverk/10656309",
+      "relation_id": "tradition_correction",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/godt-politisk-handverk/10656309",
+      "relation_id": "press_accountability",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/godt-politisk-handverk/10656309",
+      "relation_id": "truth_power",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "public"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/godt-politisk-handverk/10656309",
+      "relation_id": "technology_freedom",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/26-november/10650519",
+      "relation_id": "freedom_control",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "security"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/26-november/10650519",
+      "relation_id": "efficiency_robustness",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/26-november/10650519",
+      "relation_id": "growth_ecology",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/26-november/10650519",
+      "relation_id": "individual_institution",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/26-november/10650519",
+      "relation_id": "profit_capacity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/26-november/10650519",
+      "relation_id": "freedom_equality",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "equality"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/26-november/10650519",
+      "relation_id": "market_public",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/26-november/10650519",
+      "relation_id": "individual_solidarity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/26-november/10650519",
+      "relation_id": "efficiency_democracy",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/26-november/10650519",
+      "relation_id": "short_long",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/26-november/10650519",
+      "relation_id": "tradition_correction",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/26-november/10650519",
+      "relation_id": "press_accountability",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/26-november/10650519",
+      "relation_id": "truth_power",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/26-november/10650519",
+      "relation_id": "technology_freedom",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/et-odelagt-boligmarked/10639910",
+      "relation_id": "freedom_control",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "security"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/et-odelagt-boligmarked/10639910",
+      "relation_id": "efficiency_robustness",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/et-odelagt-boligmarked/10639910",
+      "relation_id": "growth_ecology",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/et-odelagt-boligmarked/10639910",
+      "relation_id": "individual_institution",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "public"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/et-odelagt-boligmarked/10639910",
+      "relation_id": "profit_capacity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/et-odelagt-boligmarked/10639910",
+      "relation_id": "freedom_equality",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/et-odelagt-boligmarked/10639910",
+      "relation_id": "market_public",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "public"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/et-odelagt-boligmarked/10639910",
+      "relation_id": "individual_solidarity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/et-odelagt-boligmarked/10639910",
+      "relation_id": "efficiency_democracy",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/et-odelagt-boligmarked/10639910",
+      "relation_id": "short_long",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/et-odelagt-boligmarked/10639910",
+      "relation_id": "tradition_correction",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/et-odelagt-boligmarked/10639910",
+      "relation_id": "press_accountability",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/et-odelagt-boligmarked/10639910",
+      "relation_id": "truth_power",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "public"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/et-odelagt-boligmarked/10639910",
+      "relation_id": "technology_freedom",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.document.no/2026/12/13/min-far-er-et-waisenhusbarn",
+      "relation_id": "freedom_control",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.document.no/2026/12/13/min-far-er-et-waisenhusbarn",
+      "relation_id": "efficiency_robustness",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.document.no/2026/12/13/min-far-er-et-waisenhusbarn",
+      "relation_id": "growth_ecology",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.document.no/2026/12/13/min-far-er-et-waisenhusbarn",
+      "relation_id": "individual_institution",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.document.no/2026/12/13/min-far-er-et-waisenhusbarn",
+      "relation_id": "profit_capacity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.document.no/2026/12/13/min-far-er-et-waisenhusbarn",
+      "relation_id": "freedom_equality",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.document.no/2026/12/13/min-far-er-et-waisenhusbarn",
+      "relation_id": "market_public",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.document.no/2026/12/13/min-far-er-et-waisenhusbarn",
+      "relation_id": "individual_solidarity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.document.no/2026/12/13/min-far-er-et-waisenhusbarn",
+      "relation_id": "efficiency_democracy",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.document.no/2026/12/13/min-far-er-et-waisenhusbarn",
+      "relation_id": "short_long",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.document.no/2026/12/13/min-far-er-et-waisenhusbarn",
+      "relation_id": "tradition_correction",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.document.no/2026/12/13/min-far-er-et-waisenhusbarn",
+      "relation_id": "press_accountability",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.document.no/2026/12/13/min-far-er-et-waisenhusbarn",
+      "relation_id": "truth_power",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.document.no/2026/12/13/min-far-er-et-waisenhusbarn",
+      "relation_id": "technology_freedom",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
+      "relation_id": "freedom_control",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "security"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
+      "relation_id": "efficiency_robustness",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
+      "relation_id": "growth_ecology",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
+      "relation_id": "individual_institution",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "public"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
+      "relation_id": "profit_capacity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
+      "relation_id": "freedom_equality",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
+      "relation_id": "market_public",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "public"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
+      "relation_id": "individual_solidarity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
+      "relation_id": "efficiency_democracy",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
+      "relation_id": "short_long",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
+      "relation_id": "tradition_correction",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
+      "relation_id": "press_accountability",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
+      "relation_id": "truth_power",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "public"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
+      "relation_id": "technology_freedom",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "technology"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/kina-vil-ikke-og-kan-ikke-ta-over-som-hegemon-etter-usa/",
+      "relation_id": "freedom_control",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/kina-vil-ikke-og-kan-ikke-ta-over-som-hegemon-etter-usa/",
+      "relation_id": "efficiency_robustness",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/kina-vil-ikke-og-kan-ikke-ta-over-som-hegemon-etter-usa/",
+      "relation_id": "growth_ecology",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/kina-vil-ikke-og-kan-ikke-ta-over-som-hegemon-etter-usa/",
+      "relation_id": "individual_institution",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/kina-vil-ikke-og-kan-ikke-ta-over-som-hegemon-etter-usa/",
+      "relation_id": "profit_capacity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/kina-vil-ikke-og-kan-ikke-ta-over-som-hegemon-etter-usa/",
+      "relation_id": "freedom_equality",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "equality"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/kina-vil-ikke-og-kan-ikke-ta-over-som-hegemon-etter-usa/",
+      "relation_id": "market_public",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/kina-vil-ikke-og-kan-ikke-ta-over-som-hegemon-etter-usa/",
+      "relation_id": "individual_solidarity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/kina-vil-ikke-og-kan-ikke-ta-over-som-hegemon-etter-usa/",
+      "relation_id": "efficiency_democracy",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/kina-vil-ikke-og-kan-ikke-ta-over-som-hegemon-etter-usa/",
+      "relation_id": "short_long",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/kina-vil-ikke-og-kan-ikke-ta-over-som-hegemon-etter-usa/",
+      "relation_id": "tradition_correction",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/kina-vil-ikke-og-kan-ikke-ta-over-som-hegemon-etter-usa/",
+      "relation_id": "press_accountability",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/kina-vil-ikke-og-kan-ikke-ta-over-som-hegemon-etter-usa/",
+      "relation_id": "truth_power",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://steigan.no/2026/12/kina-vil-ikke-og-kan-ikke-ta-over-som-hegemon-etter-usa/",
+      "relation_id": "technology_freedom",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/alt-blir-litt-vanskeligere-nar-man-far-tenkt-seg-om/690830",
+      "relation_id": "freedom_control",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "freedom"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/alt-blir-litt-vanskeligere-nar-man-far-tenkt-seg-om/690830",
+      "relation_id": "efficiency_robustness",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/alt-blir-litt-vanskeligere-nar-man-far-tenkt-seg-om/690830",
+      "relation_id": "growth_ecology",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/alt-blir-litt-vanskeligere-nar-man-far-tenkt-seg-om/690830",
+      "relation_id": "individual_institution",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/alt-blir-litt-vanskeligere-nar-man-far-tenkt-seg-om/690830",
+      "relation_id": "profit_capacity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/alt-blir-litt-vanskeligere-nar-man-far-tenkt-seg-om/690830",
+      "relation_id": "freedom_equality",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "freedom"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/alt-blir-litt-vanskeligere-nar-man-far-tenkt-seg-om/690830",
+      "relation_id": "market_public",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/alt-blir-litt-vanskeligere-nar-man-far-tenkt-seg-om/690830",
+      "relation_id": "individual_solidarity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/alt-blir-litt-vanskeligere-nar-man-far-tenkt-seg-om/690830",
+      "relation_id": "efficiency_democracy",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/alt-blir-litt-vanskeligere-nar-man-far-tenkt-seg-om/690830",
+      "relation_id": "short_long",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/alt-blir-litt-vanskeligere-nar-man-far-tenkt-seg-om/690830",
+      "relation_id": "tradition_correction",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/alt-blir-litt-vanskeligere-nar-man-far-tenkt-seg-om/690830",
+      "relation_id": "press_accountability",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/alt-blir-litt-vanskeligere-nar-man-far-tenkt-seg-om/690830",
+      "relation_id": "truth_power",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/alt-blir-litt-vanskeligere-nar-man-far-tenkt-seg-om/690830",
+      "relation_id": "technology_freedom",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "freedom"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
+      "relation_id": "freedom_control",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "security"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
+      "relation_id": "efficiency_robustness",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
+      "relation_id": "growth_ecology",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
+      "relation_id": "individual_institution",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
+      "relation_id": "profit_capacity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
+      "relation_id": "freedom_equality",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "equality"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
+      "relation_id": "market_public",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
+      "relation_id": "individual_solidarity",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "solidarity"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
+      "relation_id": "efficiency_democracy",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
+      "relation_id": "short_long",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
+      "relation_id": "tradition_correction",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
+      "relation_id": "press_accountability",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
+      "relation_id": "truth_power",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
+      "relation_id": "technology_freedom",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "relation_id": "freedom_control",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "relation_id": "efficiency_robustness",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "relation_id": "growth_ecology",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "relation_id": "individual_institution",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "relation_id": "profit_capacity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "relation_id": "freedom_equality",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "relation_id": "market_public",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "relation_id": "individual_solidarity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "relation_id": "efficiency_democracy",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "relation_id": "short_long",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "relation_id": "tradition_correction",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "relation_id": "press_accountability",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "relation_id": "truth_power",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "relation_id": "technology_freedom",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "technology"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975",
+      "relation_id": "freedom_control",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975",
+      "relation_id": "efficiency_robustness",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975",
+      "relation_id": "growth_ecology",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975",
+      "relation_id": "individual_institution",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975",
+      "relation_id": "profit_capacity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975",
+      "relation_id": "freedom_equality",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975",
+      "relation_id": "market_public",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975",
+      "relation_id": "individual_solidarity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975",
+      "relation_id": "efficiency_democracy",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975",
+      "relation_id": "short_long",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975",
+      "relation_id": "tradition_correction",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975",
+      "relation_id": "press_accountability",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975",
+      "relation_id": "truth_power",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975",
+      "relation_id": "technology_freedom",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/de-spadde-eus-dod-vil-de-noen-gang-fa-rett/1715662",
+      "relation_id": "freedom_control",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/de-spadde-eus-dod-vil-de-noen-gang-fa-rett/1715662",
+      "relation_id": "efficiency_robustness",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/de-spadde-eus-dod-vil-de-noen-gang-fa-rett/1715662",
+      "relation_id": "growth_ecology",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/de-spadde-eus-dod-vil-de-noen-gang-fa-rett/1715662",
+      "relation_id": "individual_institution",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/de-spadde-eus-dod-vil-de-noen-gang-fa-rett/1715662",
+      "relation_id": "profit_capacity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/de-spadde-eus-dod-vil-de-noen-gang-fa-rett/1715662",
+      "relation_id": "freedom_equality",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/de-spadde-eus-dod-vil-de-noen-gang-fa-rett/1715662",
+      "relation_id": "market_public",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/de-spadde-eus-dod-vil-de-noen-gang-fa-rett/1715662",
+      "relation_id": "individual_solidarity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/de-spadde-eus-dod-vil-de-noen-gang-fa-rett/1715662",
+      "relation_id": "efficiency_democracy",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/de-spadde-eus-dod-vil-de-noen-gang-fa-rett/1715662",
+      "relation_id": "short_long",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/de-spadde-eus-dod-vil-de-noen-gang-fa-rett/1715662",
+      "relation_id": "tradition_correction",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/de-spadde-eus-dod-vil-de-noen-gang-fa-rett/1715662",
+      "relation_id": "press_accountability",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/de-spadde-eus-dod-vil-de-noen-gang-fa-rett/1715662",
+      "relation_id": "truth_power",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/de-spadde-eus-dod-vil-de-noen-gang-fa-rett/1715662",
+      "relation_id": "technology_freedom",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
+      "relation_id": "freedom_control",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
+      "relation_id": "efficiency_robustness",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
+      "relation_id": "growth_ecology",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
+      "relation_id": "individual_institution",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "public"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
+      "relation_id": "profit_capacity",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "market"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
+      "relation_id": "freedom_equality",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
+      "relation_id": "market_public",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "market",
+        "public"
+      ],
+      "priority": "both_prior_axes"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
+      "relation_id": "individual_solidarity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
+      "relation_id": "efficiency_democracy",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
+      "relation_id": "short_long",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "market"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
+      "relation_id": "tradition_correction",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
+      "relation_id": "press_accountability",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
+      "relation_id": "truth_power",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "public"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
+      "relation_id": "technology_freedom",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
+      "relation_id": "freedom_control",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "freedom"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
+      "relation_id": "efficiency_robustness",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
+      "relation_id": "growth_ecology",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
+      "relation_id": "individual_institution",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
+      "relation_id": "profit_capacity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
+      "relation_id": "freedom_equality",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "freedom"
+      ],
+      "priority": "one_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
+      "relation_id": "market_public",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
+      "relation_id": "individual_solidarity",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
+      "relation_id": "efficiency_democracy",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
+      "relation_id": "short_long",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
+      "relation_id": "tradition_correction",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
+      "relation_id": "press_accountability",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
+      "relation_id": "truth_power",
+      "status": "pending_original_review",
+      "prior_axes_present": [],
+      "priority": "no_prior_axis"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
+      "relation_id": "technology_freedom",
+      "status": "pending_original_review",
+      "prior_axes_present": [
+        "freedom"
+      ],
+      "priority": "one_prior_axis"
+    }
+  ]
+}
