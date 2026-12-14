@@ -4,7 +4,7 @@
   "method": "manual-rubric-v1",
   "rubric_blob": "22c8602c727fdeed96fddadc867c2397ac1f7ac7",
   "status": "single_review_provisional",
-  "selection": "De to første egne kommentarene i V9s supplerende utvalg. Avgrenset kalibreringsforsøk, ikke representativt. V11: første fire åpne eksterne artikler i V7–V8s fastfrosne rekkefølge. Alle er ledere; sammenlignes ikke direkte med egne kommentarer. V12: tre gjenværende åpne eksterne tekster i V9s separate supplerende utvalg. Ikke sammenlign med lederutvalget uten sjanger- og utvalgsforbehold.",
+  "selection": "De to første egne kommentarene i V9s supplerende utvalg. Avgrenset kalibreringsforsøk, ikke representativt. V11: første fire åpne eksterne artikler i V7–V8s fastfrosne rekkefølge. Alle er ledere; sammenlignes ikke direkte med egne kommentarer. V12: tre gjenværende åpne eksterne tekster i V9s separate supplerende utvalg. Ikke sammenlign med lederutvalget uten sjanger- og utvalgsforbehold. V13: tre neste åpne tekster i hovedutvalgets kildeorden. Ingen erstatning.",
   "limitations": "Én gjennomgang, ingen uavhengig dobbeltkoding. Null betyr uavklart, 0 betyr ikke påvist etter tekstlesning, ikke bevis for fravær. Verdiprofil er separat fra den snevre propagandarubrikken. Ingen offentlig rangering eller samleindeks i denne piloten. Eksterne originaler er kontrollert via nettsideuttrekk, ikke arkivert med fulltekst eller blob. Gradert utslag er manuell tolkningskandidat.",
   "articles": [
     {
@@ -1738,6 +1738,585 @@
           "id": "scapegoat",
           "level": 0,
           "note": "Ingen påstått gruppe gis skyld for alle komplekse problemer."
+        }
+      ]
+    },
+    {
+      "title": "26. november",
+      "medium": "Dagsavisen",
+      "author": "Dagsavisen mener",
+      "genre": "Leder",
+      "date": "2026-11-26",
+      "url": "https://www.dagsavisen.no/kommentar/26-november/10650519",
+      "source_url": "https://www.dagsavisen.no/kommentar/26-november/10650519",
+      "source_checked": "2026-12-14",
+      "scope": "Originalsidens tilgjengelige brødtekst og overskrift/ingress kontrollert. Sitater vurdert som gjengivelse, sideelementer utelatt. Ingen uavhengig faktakontroll.",
+      "values": [
+        "Historisk minne",
+        "Motstand mot antisemittisme",
+        "Individuelt ansvar fremfor kollektiv skyld",
+        "Kunnskap og dialog"
+      ],
+      "ratings": [
+        {
+          "id": "capital",
+          "level": 0,
+          "note": "Ingen markedsnorm."
+        },
+        {
+          "id": "labor",
+          "level": 0,
+          "note": "Ingen arbeidsmoral som mål på menneskeverd."
+        },
+        {
+          "id": "growth",
+          "level": 0,
+          "note": "Ingen vekstnorm."
+        },
+        {
+          "id": "consumer",
+          "level": 0,
+          "note": "Ingen statusnorm."
+        },
+        {
+          "id": "individual",
+          "level": 0,
+          "note": "Sosiale holdninger og historisk ansvar diskuteres, ikke individualisering av strukturelle problemer."
+        },
+        {
+          "id": "collective",
+          "level": 0,
+          "note": "Avviser kollektiv skyld for handlingene til en stat."
+        },
+        {
+          "id": "anticapital",
+          "level": 0,
+          "note": "Ingen fordømmelse av kapital eller eierskap."
+        },
+        {
+          "id": "authority",
+          "level": 0,
+          "note": "Historiske norske myndigheter og dagens statlige politikk kan kritiseres."
+        },
+        {
+          "id": "moral",
+          "level": 0,
+          "note": "Moralsk fordømmelse av dokumenterte overgrep er ikke i seg selv omforming av politisk uenighet til personlig skyld."
+        },
+        {
+          "id": "religious",
+          "level": 0,
+          "note": "Religiøse symboler beskrives, ikke som normativ ramme for leseren."
+        },
+        {
+          "id": "nation",
+          "level": 0,
+          "note": "Norsk historisk ansvar brukes ikke til å hevde nasjonal forrang."
+        },
+        {
+          "id": "technology",
+          "level": 0,
+          "note": "Ingen teknologisk nødvendighet."
+        },
+        {
+          "id": "closure",
+          "level": 0,
+          "note": "Opplysning og dialog foreslås, uten uttrykkelig påstand om at alle andre tiltak er umulige."
+        },
+        {
+          "id": "sensation",
+          "level": null,
+          "note": "Historiske og samtidige faktapåstander er ikke uavhengig kontrollert i denne gjennomgangen."
+        },
+        {
+          "id": "clickbait",
+          "level": 0,
+          "note": "Datoen forklares straks i ingressen."
+        },
+        {
+          "id": "drama",
+          "level": 0,
+          "note": "Sterkt minnespråk har saklig relevans for historiske overgrep."
+        },
+        {
+          "id": "emotion",
+          "level": 0,
+          "note": "Følelsene knyttes direkte til temaet og til en omtalt rapport."
+        },
+        {
+          "id": "conflict",
+          "level": 0,
+          "note": "Teksten motvirker kollektiv polarisering ved å skille befolkning fra stat."
+        },
+        {
+          "id": "person",
+          "level": 0,
+          "note": "Ingen personfiksering."
+        },
+        {
+          "id": "intimacy",
+          "level": 0,
+          "note": "Ingen identifiserende private detaljer prioriteres."
+        },
+        {
+          "id": "simplify",
+          "level": null,
+          "note": "Påståtte sammenhenger mellom krig, holdninger og trygghet krever kontroll av rapportens metode."
+        },
+        {
+          "id": "headline",
+          "level": 0,
+          "note": "Tittel og ingress samsvarer med minnearbeidets tema."
+        },
+        {
+          "id": "context",
+          "level": null,
+          "note": "Rapporten nevnes, men dens funn og andre mulige forklaringer er ikke kontrollert."
+        },
+        {
+          "id": "speculation",
+          "level": 0,
+          "note": "Ingen dramatisk ubekreftet fremtidsfortelling dominerer."
+        },
+        {
+          "id": "agenda",
+          "level": 0,
+          "note": "Ingen hemmelig hensikt hevdes."
+        },
+        {
+          "id": "coordination",
+          "level": 0,
+          "note": "Historiske overgrep omtales som dokumenterte hendelser, ikke en ny udokumentert samordningshypotese."
+        },
+        {
+          "id": "pattern",
+          "level": 0,
+          "note": "Ingen løse sammentreff blir til en skjult plan."
+        },
+        {
+          "id": "motive",
+          "level": 0,
+          "note": "Ingen skjult personlig hensikt fastslås."
+        },
+        {
+          "id": "skepticism",
+          "level": null,
+          "note": "Kildekrav og rapportens støtte for påstandene trenger etterkontroll."
+        },
+        {
+          "id": "unfalsifiable",
+          "level": 0,
+          "note": "Ingen motbevis omtolkes til bekreftelse."
+        },
+        {
+          "id": "generalization",
+          "level": 0,
+          "note": "Teksten advarer mot overføring av ansvar mellom grupper."
+        },
+        {
+          "id": "causal",
+          "level": null,
+          "note": "Årsakspåstanden om økt utrygghet krever kontroll av belegg; ikke tilstrekkelig grunnlag for å kalle den pseudokausal."
+        },
+        {
+          "id": "monopoly",
+          "level": 0,
+          "note": "Ingen påstand om sannhetsmonopol."
+        },
+        {
+          "id": "scapegoat",
+          "level": 0,
+          "note": "Teksten avviser uttrykkelig å gjøre norske jøder ansvarlige for Israels handlinger."
+        }
+      ]
+    },
+    {
+      "title": "Et ødelagt boligmarked",
+      "medium": "Dagsavisen",
+      "author": "Dagsavisen mener",
+      "genre": "Leder",
+      "date": "2026-11-18",
+      "url": "https://www.dagsavisen.no/kommentar/et-odelagt-boligmarked/10639910",
+      "source_url": "https://www.dagsavisen.no/kommentar/et-odelagt-boligmarked/10639910",
+      "source_checked": "2026-12-14",
+      "scope": "Originalsidens tilgjengelige brødtekst og overskrift/ingress kontrollert. Sitater vurdert som gjengivelse, sideelementer utelatt. Ingen uavhengig faktakontroll.",
+      "values": [
+        "Boligtrygghet",
+        "Tilgjengelig leiemarked",
+        "Boligbygging",
+        "Politisk regulering"
+      ],
+      "ratings": [
+        {
+          "id": "capital",
+          "level": 0,
+          "note": "Eiermodellen verdsettes for trygghet, ikke som overordnet moralsk verdi."
+        },
+        {
+          "id": "labor",
+          "level": 0,
+          "note": "Lønnsinntekter er økonomisk betingelse, ikke moralsk mål."
+        },
+        {
+          "id": "growth",
+          "level": 0,
+          "note": "Økt boligbygging er middel til tilgang på boliger."
+        },
+        {
+          "id": "consumer",
+          "level": 0,
+          "note": "Eierskap beskrives som sparing og trygghet, ikke menneskelig status."
+        },
+        {
+          "id": "individual",
+          "level": 0,
+          "note": "Boligproblemer forklares ved priser, renter og tilbud."
+        },
+        {
+          "id": "collective",
+          "level": 0,
+          "note": "Ingen ubetinget kollektiv forrang."
+        },
+        {
+          "id": "anticapital",
+          "level": 0,
+          "note": "Regulering foreslås for å få markedet til å fungere, ikke avskaffe det."
+        },
+        {
+          "id": "authority",
+          "level": 0,
+          "note": "Eksisterende boligpolitikk utfordres."
+        },
+        {
+          "id": "moral",
+          "level": 0,
+          "note": "Ingen politiske motstandere gis moralsk skyld."
+        },
+        {
+          "id": "religious",
+          "level": 0,
+          "note": "Ingen religiøs norm."
+        },
+        {
+          "id": "nation",
+          "level": 0,
+          "note": "Land sammenlignes deskriptivt, ingen nasjonal overhøyhet."
+        },
+        {
+          "id": "technology",
+          "level": 0,
+          "note": "Ingen teknologinorm."
+        },
+        {
+          "id": "closure",
+          "level": 0,
+          "note": "Flere typer tiltak omtales; ingen påvist lukking av alle alternativer."
+        },
+        {
+          "id": "sensation",
+          "level": null,
+          "note": "Om tittelen overdriver markedssituasjonen krever boligstatistikk."
+        },
+        {
+          "id": "clickbait",
+          "level": 0,
+          "note": "Tittel og ingress gjør temaet klart."
+        },
+        {
+          "id": "drama",
+          "level": null,
+          "note": "Dramatisk karakteristikk av prisveksten trenger statistisk kontroll."
+        },
+        {
+          "id": "emotion",
+          "level": 0,
+          "note": "Familiers boligbehov er relevant for argumentet."
+        },
+        {
+          "id": "conflict",
+          "level": 0,
+          "note": "Ingen personkamp."
+        },
+        {
+          "id": "person",
+          "level": 0,
+          "note": "Ingen personfiksering."
+        },
+        {
+          "id": "intimacy",
+          "level": 0,
+          "note": "Ingen privatlivseksponering."
+        },
+        {
+          "id": "simplify",
+          "level": 1,
+          "note": "Avslutningen presenterer regulering og bygging uten å drøfte hvordan ulike reguleringer kan påvirke tilbudet. Kort lederformat begrenser utslaget.",
+          "evidence": "Gjennom fornuftig politikk og reguleringer",
+          "evidence_scope": "body"
+        },
+        {
+          "id": "headline",
+          "level": 1,
+          "note": "Ingressen påstår et personantall, mens brødtekstens konkrete tall gjelder utbetalte kroner. Artikkelen alene dokumenterer ikke antallet; dette er ikke en påstand om at ingressen er usann.",
+          "evidence": "Leieprisene har sendt tusenvis av mennesker på sosialen",
+          "evidence_scope": "headline"
+        },
+        {
+          "id": "context",
+          "level": 1,
+          "note": "Påstanden om en omfattende reduksjon i private utleieboliger mangler periode, omfang og konkret kilde i teksten.",
+          "evidence": "En lang rekke private utleieleiligheter er solgt",
+          "evidence_scope": "body"
+        },
+        {
+          "id": "speculation",
+          "level": 0,
+          "note": "Ingen ubekreftet dramatisk fremtidsfortelling dominerer."
+        },
+        {
+          "id": "agenda",
+          "level": 0,
+          "note": "Ingen skjulte hensikter hevdes."
+        },
+        {
+          "id": "coordination",
+          "level": 0,
+          "note": "Ingen hemmelig koordinering."
+        },
+        {
+          "id": "pattern",
+          "level": 0,
+          "note": "Ingen mønstertvang."
+        },
+        {
+          "id": "motive",
+          "level": 0,
+          "note": "Ingen skjult personlig motivpåstand."
+        },
+        {
+          "id": "skepticism",
+          "level": null,
+          "note": "Kildekrav til egen reguleringshypotese og alternativer må kontrolleres."
+        },
+        {
+          "id": "unfalsifiable",
+          "level": 0,
+          "note": "Ingen selvbekreftende argumentasjon."
+        },
+        {
+          "id": "generalization",
+          "level": 0,
+          "note": "Ingen enkelthendelse gjøres til bevis for skjulte forhold."
+        },
+        {
+          "id": "causal",
+          "level": 0,
+          "note": "Renter og boligtilbud er foreslåtte mekanismer, ikke bare sammentreff som årsaksbevis."
+        },
+        {
+          "id": "monopoly",
+          "level": 0,
+          "note": "Ingen sannhetsmonopol."
+        },
+        {
+          "id": "scapegoat",
+          "level": 0,
+          "note": "Flere strukturelle faktorer omtales, ikke en generell syndebukk."
+        }
+      ]
+    },
+    {
+      "title": "Min fiendes fiende",
+      "medium": "Dagsavisen",
+      "author": "Jo Moen Bredeveien",
+      "genre": "Kommentar",
+      "date": "2026-12-05",
+      "url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
+      "source_url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
+      "source_checked": "2026-12-14",
+      "scope": "Originalsidens tilgjengelige brødtekst og overskrift/ingress kontrollert. Sitater vurdert som gjengivelse, sideelementer utelatt. Ingen uavhengig faktakontroll.",
+      "values": [
+        "Demokratisk pluralisme",
+        "Motstand mot autoritære strømninger",
+        "Sosialdemokratisk perspektiv",
+        "Historisk minne"
+      ],
+      "ratings": [
+        {
+          "id": "capital",
+          "level": 0,
+          "note": "Ingen overordnet kapitalnorm."
+        },
+        {
+          "id": "labor",
+          "level": 0,
+          "note": "Ingen arbeidsmoral som mål på menneskeverd."
+        },
+        {
+          "id": "growth",
+          "level": 0,
+          "note": "Ingen vekstnorm."
+        },
+        {
+          "id": "consumer",
+          "level": 0,
+          "note": "Ingen konsum- eller statusnorm."
+        },
+        {
+          "id": "individual",
+          "level": 0,
+          "note": "Institusjonell og politisk utvikling diskuteres."
+        },
+        {
+          "id": "collective",
+          "level": 0,
+          "note": "Demokratiske spilleregler fremheves, ikke ubetinget kollektiv kontroll."
+        },
+        {
+          "id": "anticapital",
+          "level": 0,
+          "note": "Ingen kategorisk fordømmelse av marked eller eierskap."
+        },
+        {
+          "id": "authority",
+          "level": 0,
+          "note": "Partier og politiske rådgivere kritiseres."
+        },
+        {
+          "id": "moral",
+          "level": 1,
+          "note": "En politisk motstanders vurdering karakteriseres negativt gjennom hans ideologiske dømmekraft, men demokratisk sinnelag anerkjennes.",
+          "evidence": "ideologisk forblindede univers",
+          "evidence_scope": "body"
+        },
+        {
+          "id": "religious",
+          "level": 0,
+          "note": "Religiøs retorikk tilskrives omtalte aktører, ikke skribentens norm."
+        },
+        {
+          "id": "nation",
+          "level": 0,
+          "note": "Ekskluderende nasjonal identitet omtales kritisk."
+        },
+        {
+          "id": "technology",
+          "level": 0,
+          "note": "Ingen teknologinorm."
+        },
+        {
+          "id": "closure",
+          "level": 0,
+          "note": "Flere mulige politiske utfall erkjennes."
+        },
+        {
+          "id": "sensation",
+          "level": null,
+          "note": "Valgresultat og historiske forbindelser er ikke selvstendig kontrollert."
+        },
+        {
+          "id": "clickbait",
+          "level": 0,
+          "note": "Metaforisk tittel får konkret tema i ingressen."
+        },
+        {
+          "id": "drama",
+          "level": null,
+          "note": "Proporsjonaliteten i den historiske analogien må etterprøves."
+        },
+        {
+          "id": "emotion",
+          "level": 0,
+          "note": "Historiske minner er relevante for argumentet; følelser alene er ikke tilstrekkelig for utslag."
+        },
+        {
+          "id": "conflict",
+          "level": 1,
+          "note": "Personrettet ideologisk karakteristikk intensiverer konflikten, selv om saklige uenigheter gjengis.",
+          "evidence": "ideologisk forblindede univers",
+          "evidence_scope": "body"
+        },
+        {
+          "id": "person",
+          "level": 0,
+          "note": "Rådgiveren brukes som konkret eksempel i offentlig rolle, ikke som kjendis."
+        },
+        {
+          "id": "intimacy",
+          "level": 0,
+          "note": "Ingen irrelevant privatliv."
+        },
+        {
+          "id": "simplify",
+          "level": 0,
+          "note": "Motpartens argumenter og alternative politiske utfall omtales; ingen klart påvist bortfall av vesentlig forbehold i selve teksten."
+        },
+        {
+          "id": "headline",
+          "level": 0,
+          "note": "Tittel og ingress samsvarer med diskusjonen av politiske allianser."
+        },
+        {
+          "id": "context",
+          "level": null,
+          "note": "Sitatkontekst og valgopplysninger trenger kildekontroll."
+        },
+        {
+          "id": "speculation",
+          "level": 0,
+          "note": "Kuppscenarioet vurderes uttrykkelig som lite sannsynlig."
+        },
+        {
+          "id": "agenda",
+          "level": 0,
+          "note": "Ingen eksplisitt hemmelig overordnet agenda."
+        },
+        {
+          "id": "coordination",
+          "level": 0,
+          "note": "Ingen hemmelig koordinering hevdes."
+        },
+        {
+          "id": "pattern",
+          "level": 0,
+          "note": "Historiske forbindelser presenteres ikke som en skjult plan."
+        },
+        {
+          "id": "motive",
+          "level": 1,
+          "note": "Avslutningen tillegger rådgivere en holdning til risikoen som ikke klart følger av de gjengitte uttalelsene; avgrenset tolkningsutslag, ikke konspirasjonsdom.",
+          "evidence": "Men det er tydeligvis ikke så farlig",
+          "evidence_scope": "body"
+        },
+        {
+          "id": "skepticism",
+          "level": null,
+          "note": "Krav til belegg for egen og andres risikovurdering må kontrolleres."
+        },
+        {
+          "id": "unfalsifiable",
+          "level": 0,
+          "note": "Ingen motbevis omtolkes til bekreftelse."
+        },
+        {
+          "id": "generalization",
+          "level": 0,
+          "note": "Ingen enkelthendelse gjøres til bevis for omfattende skjulte forhold."
+        },
+        {
+          "id": "causal",
+          "level": 0,
+          "note": "Historiske forbindelser og retoriske mønstre drøftes, ikke bare samtidighet."
+        },
+        {
+          "id": "monopoly",
+          "level": 0,
+          "note": "Ingen sannhetsmonopol."
+        },
+        {
+          "id": "scapegoat",
+          "level": 0,
+          "note": "Kritikk av bestemte politiske aktører, ikke generell syndebukkforklaring."
         }
       ]
     }
