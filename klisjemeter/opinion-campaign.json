@@ -2,7 +2,7 @@
   "schema_version": 1,
   "checked_date": "2026-12-13",
   "target": 100,
-  "selection": "Pilot: de to første lederartiklene og de to første kommentarene med eksplisitt egen redaksjonell rolle på hver av de tilgjengelige meningsoversiktene, i kildeorden. Eksterne skribenter utelatt. Ikke et representativt utvalg. Ingen erstatning av utilgjengelige tekster. V18: første to i hver separat sjangeroversikt for BT; Dagsavisen første to ledere og første to dokumenterte interne kommentatorer. BT-uttrekket er eldre enn øvrige aviser. Ikke sammenlign perioder. V19: Dagsavisens lederoversikt plass 3–7, alle beholdt; fire ytterligere kommentarer med dokumentert redaksjonell rolle fra kommentaroversikten. Kommentarutvalget er ikke dokumentert som uttømmende fortløpende utvalg. V20: en supplerende ABC Nyheter-kommentar identifisert i nettsøk; ikke en fortløpende eller representativ sekvens.",
+  "selection": "Pilot: de to første lederartiklene og de to første kommentarene med eksplisitt egen redaksjonell rolle på hver av de tilgjengelige meningsoversiktene, i kildeorden. Eksterne skribenter utelatt. Ikke et representativt utvalg. Ingen erstatning av utilgjengelige tekster. V18: første to i hver separat sjangeroversikt for BT; Dagsavisen første to ledere og første to dokumenterte interne kommentatorer. BT-uttrekket er eldre enn øvrige aviser. Ikke sammenlign perioder. V19: Dagsavisens lederoversikt plass 3–7, alle beholdt; fire ytterligere kommentarer med dokumentert redaksjonell rolle fra kommentaroversikten. Kommentarutvalget er ikke dokumentert som uttømmende fortløpende utvalg. V20: en supplerende ABC Nyheter-kommentar identifisert i nettsøk; ikke en fortløpende eller representativ sekvens. V22: fem supplerende signerte kommentarer identifisert ved nettsøk, ikke uttømmende kildeorden; ABC Nyheter, Journalisten og Dagens Perspektiv. Eldre ABC-tekst brukes bare i pilot, ikke samme-periode-sammenligning. V23: fire supplerende kommentarer fra nettsøk, ikke en fortløpende sekvens. Vårt Land er fra oktober; Journalistens flerdelte spalte avventer avgrensning; Subjekts Pluss-tekster ikke målt. V24: ny supplerende ABC Nyheter-kommentar fra oktober og Vårt Land-kommentar fra september (betalingsmur). Journalisten sin registrerte spalte måles nå avgrenset til hovedkommentaren, ikke de etterfølgende separate nyhetsbrevdelene. Ingen sammenligning på tvers av datoer.",
   "method": "Mål leder og kommentar separat. Dokumenter rolle, dato, kilde og fullteksttilgang; avklar rett til systematisk analyse. Lønnsforhold er ikke dokumentert av byline. Ingen måling av betalingsmur-utdrag. Direkte sitater skilles ut; kandidater kontekstkontrolleres. Nyhetskampanjen fra V16 er separat. Åpen enkeltartikkel kan undersøkes manuelt i avgrenset pilot; ingen systematisk innhenting eller rettighetsavtale påstått.",
   "outlets": [
     {
@@ -44,6 +44,34 @@
       "role_source": "https://www.abcnyheter.no/author/thomas-vermes",
       "status": "pilot",
       "note": "Supplerende enkeltkommentar fra søk, ikke del av de fem opprinnelige avisers balanserte kvoter."
+    },
+    {
+      "name": "Journalisten",
+      "source": "https://www.journalisten.no/alt-blir-litt-vanskeligere-nar-man-far-tenkt-seg-om/690830",
+      "role_source": "https://www.journalisten.no/alt-blir-litt-vanskeligere-nar-man-far-tenkt-seg-om/690830",
+      "status": "pilot",
+      "note": "Redaktørens signerte mediekommentar, først publisert i nyhetsbrev. Supplerende fagmediepilot."
+    },
+    {
+      "name": "Dagens Perspektiv",
+      "source": "https://www.dagensperspektiv.no/leder/regjeringskrise-til-a-leve-med/1475181",
+      "role_source": "https://www.dagensperspektiv.no/synspunkt/hvorfor-vil-regjeringen-stenge-dora-for-dem-som-har-plass-aller-nederst-ved-bordet/1471018",
+      "status": "pilot",
+      "note": "Signerte kommentarer, også der URL ligger under /leder. To krever abonnement; én fulltekst synlig, men utgiverens kopieringsvilkår må avklares for systematisk bruk."
+    },
+    {
+      "name": "Vårt Land",
+      "source": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
+      "role_source": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
+      "status": "pilot",
+      "note": "Supplerende signert kommentar identifisert ved søk. Eldre artikkel enn desemberutvalget."
+    },
+    {
+      "name": "Subjekt",
+      "source": "https://subjekt.no/profiler/danbychoi/",
+      "role_source": "https://subjekt.no/profiler/danbychoi/",
+      "status": "pilot",
+      "note": "Kulturmedium, separat fra riksavisene. Pluss-artikler ikke målt."
     }
   ],
   "articles": [
@@ -383,6 +411,149 @@
       "role": "Politisk kommentator i ABC Nyheter (søndager)",
       "role_source": "https://www.abcnyheter.no/author/thomas-vermes",
       "access": "open_manual",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "ABC Nyheter",
+      "genre": "Kommentar",
+      "rank": 2,
+      "title": "De spådde EUs død – vil de noen gang få rett?",
+      "url": "https://www.abcnyheter.no/stemmer/de-spadde-eus-dod-vil-de-noen-gang-fa-rett/1715662",
+      "published": "2026-11-01",
+      "author": "Thomas Vermes",
+      "role": "Politisk kommentator",
+      "role_source": "https://www.abcnyheter.no/stemmer/de-spadde-eus-dod-vil-de-noen-gang-fa-rett/1715662",
+      "access": "open_manual",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "Journalisten",
+      "genre": "Kommentar",
+      "rank": 1,
+      "title": "Alt blir litt vanskeligere når man får tenkt seg om",
+      "url": "https://www.journalisten.no/alt-blir-litt-vanskeligere-nar-man-far-tenkt-seg-om/690830",
+      "published": "2026-12-03",
+      "author": "Roger Aarli-Grøndalen",
+      "role": "Ansvarlig redaktør",
+      "role_source": "https://www.journalisten.no/alt-blir-litt-vanskeligere-nar-man-far-tenkt-seg-om/690830",
+      "access": "open_manual",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "Dagens Perspektiv",
+      "genre": "Kommentar",
+      "rank": 1,
+      "title": "Regjeringskrise til å leve med",
+      "url": "https://www.dagensperspektiv.no/leder/regjeringskrise-til-a-leve-med/1475181",
+      "published": "2026-12-03",
+      "author": "Magne Lerø",
+      "role": "Ansvarlig redaktør",
+      "role_source": "https://www.dagensperspektiv.no/leder/regjeringskrise-til-a-leve-med/1475181",
+      "access": "paywall",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "Dagens Perspektiv",
+      "genre": "Kommentar",
+      "rank": 2,
+      "title": "Hvorfor vil regjeringen stenge døra for dem som har plass aller nederst ved bordet?",
+      "url": "https://www.dagensperspektiv.no/synspunkt/hvorfor-vil-regjeringen-stenge-dora-for-dem-som-har-plass-aller-nederst-ved-bordet/1471018",
+      "published": "2026-11-20",
+      "author": "Knut Petter Rønne",
+      "role": "Redaktør",
+      "role_source": "https://www.dagensperspektiv.no/synspunkt/hvorfor-vil-regjeringen-stenge-dora-for-dem-som-har-plass-aller-nederst-ved-bordet/1471018",
+      "access": "permission_pending",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "Dagens Perspektiv",
+      "genre": "Kommentar",
+      "rank": 3,
+      "title": "Mediene som leverandør av politisk svada",
+      "url": "https://www.dagensperspektiv.no/leder/mediene-som-leverandor-av-politisk-svada/1470561",
+      "published": "2026-11-19",
+      "author": "Magne Lerø",
+      "role": "Ansvarlig redaktør",
+      "role_source": "https://www.dagensperspektiv.no/leder/mediene-som-leverandor-av-politisk-svada/1470561",
+      "access": "paywall",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "Vårt Land",
+      "genre": "Kommentar",
+      "rank": 1,
+      "title": "Medlemsjuks og kundeklubber",
+      "url": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
+      "published": "2026-10-30",
+      "author": "Bjørn Kristoffer Bore",
+      "role": "Sjefredaktør og administrerende direktør",
+      "role_source": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
+      "access": "open_manual",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "Journalisten",
+      "genre": "Kommentar",
+      "rank": 2,
+      "title": "Må jeg skrive mer «jeg» for at du skal tro at jeg har skrevet denne teksten?",
+      "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "published": "2026-12-11",
+      "author": "Roger Aarli-Grøndalen",
+      "role": "Ansvarlig redaktør",
+      "role_source": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "access": "open_manual",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "Subjekt",
+      "genre": "Kommentar",
+      "rank": 1,
+      "title": "Dette må være en av årets dummeste uttalelser",
+      "url": "https://subjekt.no/2026/12/09/dette-ma-vaere-en-av-arets-dummeste-uttalelser/",
+      "published": "2026-12-09",
+      "author": "Danby Choi",
+      "role": "Sjefredaktør",
+      "role_source": "https://subjekt.no/profiler/danbychoi/",
+      "access": "paywall",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "Subjekt",
+      "genre": "Kommentar",
+      "rank": 2,
+      "title": "Ironiserte over politiseringen av Nobelkomitéen",
+      "url": "https://subjekt.no/2026/12/05/ironiserte-over-politiseringen-av-nobelkomiteen/",
+      "published": "2026-12-05",
+      "author": "Danby Choi",
+      "role": "Sjefredaktør",
+      "role_source": "https://subjekt.no/profiler/danbychoi/",
+      "access": "paywall",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "ABC Nyheter",
+      "genre": "Kommentar",
+      "rank": 3,
+      "title": "Stavanger-rektor vil slippe datasentrene løs i kampen om norsk kraft",
+      "url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
+      "published": "2026-10-04",
+      "author": "Thomas Vermes",
+      "role": "Politisk kommentator",
+      "role_source": "https://www.abcnyheter.no/om-oss/thomas-vermes",
+      "access": "open_manual",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "Vårt Land",
+      "genre": "Kommentar",
+      "rank": 2,
+      "title": "Er denne gjengen virkelig helt enige om alt?",
+      "url": "https://www.vl.no/meninger/er-denne-gjengen-virkelig-helt-enige-om-alt/10535584",
+      "published": "2026-09-21",
+      "author": "Elise Kruse",
+      "role": "Religionsredaktør og stedfortredende sjefredaktør",
+      "role_source": "https://www.vl.no/meninger/er-denne-gjengen-virkelig-helt-enige-om-alt/10535584",
+      "access": "paywall",
       "status": "unmeasured"
     }
   ]
