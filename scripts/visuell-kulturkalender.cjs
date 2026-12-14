@@ -37,6 +37,16 @@ const server=http.createServer((req,res)=>{
         const expected=filterEvents(data.events,{today:"2026-12-13",period:"all",district:"Gamle Oslo",category:"Fotball og idrett"});
         assert.ok(expected.length>0);
         assert.deepEqual(await cards.locator("h3").allTextContents(),expected.map(e=>e.title),label+" "+file+" filter");
+        await mount.locator('select[name="district"]').selectOption("");
+        await mount.locator('select[name="category"]').selectOption("");
+        await mount.locator('input[name="query"]').fill("Museumsmandag");
+        assert.equal(await cards.count(),8,label+" "+file+" Museumsmandag");
+        assert.deepEqual(await cards.locator(".kalender-pris").allTextContents(),Array(8).fill("Voksen fra 220 kr"));
+        await mount.locator('select[name="priceFilter"]').selectOption("free");
+        assert.equal(await cards.count(),0,label+" "+file+" betalt museumsinngang ikke gratis");
+        await mount.locator('select[name="priceFilter"]').selectOption("");
+        await mount.locator('input[name="query"]').fill("Høstsonaten");
+        assert.ok((await cards.locator(".kalender-pris").allTextContents()).includes("Pris ikke oppgitt"));
         await mount.locator('input[name="query"]').fill("zzzz-ingen-treff");
         assert.equal(await cards.count(),0);
         assert.match(await mount.locator("[data-events]").innerText(),/Ingen registrerte arrangementer/);
