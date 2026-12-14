@@ -353,12 +353,15 @@
       "venue": "Jordal Amfi",
       "city": "Oslo",
       "category": "Fotball og idrett",
-      "url": "https://vif-hockey.ticketco.events/no/nb/m/e/vaalerengaishockey__lillehammer/60793f57-a2ce-4209-bc7f-e025f5aee531",
+      "url": "https://vif-hockey.ticketco.events/no/nb/e/vaalerengaishockey__lillehammer",
       "source": "Vålerenga Ishockey / TicketCo",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
       "price": null,
-      "district": "Gamle Oslo"
+      "district": "Gamle Oslo",
+      "endTime": "21:00",
+      "timeNote": "Starttid fra klubbens individuelle billettside.",
+      "priceNote": "Barn 5–12, ungdom 13–17, student/honnør og voksen; barn til og med 4 år gratis på fanget. Øvre tribune 18-årsgrense. Numeriske setesonepriser ikke synlige."
     },
     {
       "id": "nhm-baby-zoologi-20261215",
@@ -870,27 +873,32 @@
       "category": "Foredrag og debatt",
       "url": "https://aktuelt.oslo.kommune.no/bydel-vestre-aker-politiske-motedatoer-i-desember",
       "source": "Oslo kommune",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
-      "price": null,
+      "price": 0,
       "district": "Vestre Aker",
-      "timeNote": "Åpent for publikum. Åpen halvtime innleder møtet; ingen forhåndspåmelding til åpen halvtime."
+      "timeNote": "Åpent for publikum. Åpen halvtime innleder møtet; ingen forhåndspåmelding til åpen halvtime.",
+      "priceNote": "Åpent offentlig politisk møte; gratis publikumsadgang, ikke et billettarrangement. Eventuell påmelding til åpen halvtime følger kommunens vilkår."
     },
     {
       "id": "ladegarden-julestue-20261220",
       "title": "Julestue i Ladegården",
       "date": "2026-12-20",
-      "time": null,
+      "time": "16:00",
       "venue": "Oslo ladegård, Oslo gate 13",
       "city": "Oslo",
       "category": "Musikk",
-      "url": "https://www.oslo.kommune.no/aktiviteter/julestue-i-ladegarden-musikk-fortellinger-og-dans-i-adventstiden/",
+      "url": "https://barokkboreal.ticketco.events/no/nb/e/julestue",
       "source": "Oslo kommune",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
       "price": null,
       "district": "Gamle Oslo",
-      "timeNote": "Kommunens kalenderutdrag og detaljside viser ulike starttider (15.00 og 16.00). Kontroller billettprogrammet før oppmøte."
+      "timeNote": "Billettsystemet bekrefter kl. 16:00–17:30; eldre kalenderutdrag oppga 15:00.",
+      "endTime": "17:30",
+      "priceFrom": 50,
+      "priceTo": 180,
+      "priceNote": "Voksen 180 kr, barn 50 kr, student/honnør 150 kr; ledsagerbevis gratis. Familierabatt omtalt, beløp ikke oppgitt."
     },
     {
       "id": "nm-dypdykk-20261216-1700",
@@ -2327,12 +2335,13 @@
       "category": "Kunst og museum",
       "url": "https://www.nb.no/besok/omvising-i-nasjonalbiblioteket/",
       "source": "Nasjonalbiblioteket",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
       "price": null,
       "district": "Frogner",
       "endTime": "11:30",
-      "timeNote": "Omtrent 30 minutter. Reserver plass hos arrangøren."
+      "timeNote": "Beregnet sluttid fra oppgitt varighet ca. 30 minutter.",
+      "priceNote": "Arrangørens program bekrefter avgangen; reservasjon kreves. Individuell pris ikke lesbar på https://app.checkin.no/event/234877."
     },
     {
       "id": "nb-hus-20261223-1300",
@@ -2344,12 +2353,13 @@
       "category": "Kunst og museum",
       "url": "https://www.nb.no/besok/omvising-i-nasjonalbiblioteket/",
       "source": "Nasjonalbiblioteket",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
       "price": null,
       "district": "Frogner",
       "endTime": "13:30",
-      "timeNote": "Omtrent 30 minutter. Reserver plass hos arrangøren."
+      "timeNote": "Beregnet sluttid fra oppgitt varighet ca. 30 minutter.",
+      "priceNote": "Arrangørens program bekrefter avgangen; reservasjon kreves. Individuell pris ikke lesbar på https://app.checkin.no/event/234878."
     },
     {
       "id": "nb-hus-20261230-1100",
@@ -2361,12 +2371,13 @@
       "category": "Kunst og museum",
       "url": "https://www.nb.no/besok/omvising-i-nasjonalbiblioteket/",
       "source": "Nasjonalbiblioteket",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
       "price": null,
       "district": "Frogner",
       "endTime": "11:30",
-      "timeNote": "Omtrent 30 minutter. Reserver plass hos arrangøren."
+      "timeNote": "Beregnet sluttid fra oppgitt varighet ca. 30 minutter.",
+      "priceNote": "Arrangørens program bekrefter avgangen; reservasjon kreves. Individuell pris ikke lesbar på https://app.checkin.no/event/234881."
     },
     {
       "id": "nb-hus-20261230-1300",
@@ -2378,12 +2389,13 @@
       "category": "Kunst og museum",
       "url": "https://www.nb.no/besok/omvising-i-nasjonalbiblioteket/",
       "source": "Nasjonalbiblioteket",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
       "price": null,
       "district": "Frogner",
       "endTime": "13:30",
-      "timeNote": "Omtrent 30 minutter. Reserver plass hos arrangøren."
+      "timeNote": "Beregnet sluttid fra oppgitt varighet ca. 30 minutter.",
+      "priceNote": "Arrangørens program bekrefter avgangen; reservasjon kreves. Individuell pris ikke lesbar på https://app.checkin.no/event/234880."
     },
     {
       "id": "bm-vinkel-20261217",
@@ -3017,11 +3029,12 @@
       "category": "Foredrag og debatt",
       "url": "https://aktuelt.oslo.kommune.no/her-skjer-de-viktige-beslutningene-for-ditt-naermiljo-i-2026",
       "source": "Oslo kommune",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
-      "price": null,
+      "price": 0,
       "district": "Østensjø",
-      "timeNote": "Se sakspapirer for de enkelte komiteene. Åpen halvtime."
+      "timeNote": "Se sakspapirer for de enkelte komiteene. Åpen halvtime.",
+      "priceNote": "Åpent offentlig politisk møte; gratis publikumsadgang, ikke et billettarrangement. Eventuell påmelding til åpen halvtime følger kommunens vilkår."
     },
     {
       "id": "ostensjo-bu-20261217",
@@ -3033,11 +3046,12 @@
       "category": "Foredrag og debatt",
       "url": "https://aktuelt.oslo.kommune.no/her-skjer-de-viktige-beslutningene-for-ditt-naermiljo-i-2026",
       "source": "Oslo kommune",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
-      "price": null,
+      "price": 0,
       "district": "Østensjø",
-      "timeNote": "Åpen halvtime og mulighet for digital deltakelse."
+      "timeNote": "Åpen halvtime og mulighet for digital deltakelse.",
+      "priceNote": "Åpent offentlig politisk møte; gratis publikumsadgang, ikke et billettarrangement. Eventuell påmelding til åpen halvtime følger kommunens vilkår."
     },
     {
       "id": "nordre-aker-bu-20261217",
@@ -3049,43 +3063,48 @@
       "category": "Foredrag og debatt",
       "url": "https://aktuelt.oslo.kommune.no/bydel-nordre-aker-bydelsdirektorens-forslag-til-budsjett-for-2027",
       "source": "Oslo kommune",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
-      "price": null,
+      "price": 0,
       "district": "Nordre Aker",
-      "timeNote": "Budsjettforslag for 2027 behandles. Åpent for publikum."
+      "timeNote": "Budsjettforslag for 2027 behandles. Åpent for publikum.",
+      "priceNote": "Åpent offentlig politisk møte; gratis publikumsadgang, ikke et billettarrangement. Eventuell påmelding til åpen halvtime følger kommunens vilkår."
     },
     {
       "id": "b7-hiphop-20261217",
       "title": "Hiphop-dans med Naomi",
       "date": "2026-12-17",
-      "time": null,
+      "time": "17:00",
       "venue": "Ungdomshuset B7, Hovseterveien 74",
       "city": "Oslo",
       "category": "Dans og ballett",
-      "url": "https://www.oslo.kommune.no/aktiviteter/ung-kultur-motes-workshops-hiphop-dans-med-naomi-2/",
+      "url": "https://www.ukm.no/arrangement/2026-vestreaker-ukmdanceworkshop",
       "source": "Oslo kommune",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
       "price": null,
       "district": "Vestre Aker",
-      "timeNote": "Klokkeslett avviker mellom kommunens kalenderutdrag og detaljside. Kontroller tidspunkt hos arrangør. Se påmeldingsinformasjon."
+      "timeNote": "UKM bekrefter 17:00–19:00; alder 13–20 år, begrensede plasser, påmelding.",
+      "endTime": "19:00",
+      "priceNote": "Deltakeravgift ikke oppgitt på lesbar side."
     },
     {
       "id": "b7-laat-20261217",
       "title": "Fra tekst til låt med Daniel Obede",
       "date": "2026-12-17",
-      "time": null,
+      "time": "17:00",
       "venue": "Ungdomshuset B7, Hovseterveien 74",
       "city": "Oslo",
       "category": "Kurs og verksted",
-      "url": "https://www.oslo.kommune.no/aktiviteter/ung-kultur-motes-workshops-fra-tekst-til-lat/",
+      "url": "https://www.ukm.no/arrangement/2026-vestreaker-hiphopworkshopfrateksttillatmeddanielobe",
       "source": "Oslo kommune",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
       "price": null,
       "district": "Vestre Aker",
-      "timeNote": "Klokkeslett avviker mellom kommunens kalenderutdrag og detaljside. Kontroller tidspunkt hos arrangør. Se påmeldingsinformasjon."
+      "timeNote": "UKM bekrefter 17:00–19:30; alder 13–20 år, begrensede plasser, påmelding.",
+      "endTime": "19:30",
+      "priceNote": "Deltakeravgift ikke oppgitt på lesbar side."
     },
     {
       "id": "sogn-barn-20261216",
@@ -3164,10 +3183,11 @@
       "category": "Musikk",
       "url": "https://www.kirken.no/nb-NO/fellesrad/kirkeneioslo/menigheter/nordstrand/siste%20nytt/Konserter%20i%20nordstrand%20kirke/",
       "source": "Nordstrand og Ljan menigheter",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
       "price": null,
-      "district": "Nordstrand"
+      "district": "Nordstrand",
+      "priceNote": "Menighetens program bekrefter starttid; billettpris ikke oppgitt, kontakt arrangør."
     },
     {
       "id": "nordstrand-kirke-20261216",
@@ -3177,27 +3197,31 @@
       "venue": "Nordstrand kirke",
       "city": "Oslo",
       "category": "Musikk",
-      "url": "https://www.kirken.no/nb-NO/fellesrad/kirkeneioslo/menigheter/nordstrand/siste%20nytt/Konserter%20i%20nordstrand%20kirke/",
+      "url": "https://www.eventim.no/event/deilig-er-jorden-nordstrand-kirke-21549779/",
       "source": "Nordstrand og Ljan menigheter",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
       "price": null,
-      "district": "Nordstrand"
+      "district": "Nordstrand",
+      "priceNote": "Individuell billettlenke kontrollert; numerisk pris ikke synlig."
     },
     {
       "id": "nordstrand-kirke-20261218",
       "title": "O helga natt – Didrik Solli-Tangen",
       "date": "2026-12-18",
-      "time": "18:00",
+      "time": "19:00",
       "venue": "Nordstrand kirke",
       "city": "Oslo",
       "category": "Musikk",
-      "url": "https://www.kirken.no/nb-NO/fellesrad/kirkeneioslo/menigheter/nordstrand/siste%20nytt/Konserter%20i%20nordstrand%20kirke/",
+      "url": "https://didrik.ticketco.events/no/nb/e/didrik_sollitangen___o_helga_natt_nordstrand_kirke",
       "source": "Nordstrand og Ljan menigheter",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
-      "price": null,
-      "district": "Nordstrand"
+      "price": 695,
+      "district": "Nordstrand",
+      "endTime": "20:30",
+      "priceNote": "Ordinær 695 kr; én ledsager gratis med gyldig bevis.",
+      "timeNote": "Billettsystemet oppgir konsertstart 19:00 og døråpning 18:30; menighetsoversikten oppgir 18:00."
     },
     {
       "id": "nordstrand-kirke-20261221",
@@ -3207,12 +3231,13 @@
       "venue": "Nordstrand kirke",
       "city": "Oslo",
       "category": "Musikk",
-      "url": "https://www.kirken.no/nb-NO/fellesrad/kirkeneioslo/menigheter/nordstrand/siste%20nytt/Konserter%20i%20nordstrand%20kirke/",
+      "url": "https://fabnite.com/no/events/hjem-til-jul",
       "source": "Nordstrand og Ljan menigheter",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
       "price": null,
-      "district": "Nordstrand"
+      "district": "Nordstrand",
+      "priceNote": "Individuell billettlenke kontrollert; numerisk pris ikke synlig."
     },
     {
       "id": "nordstrand-kirke-20261223",
@@ -3240,11 +3265,12 @@
       "category": "Byliv og frivillighet",
       "url": "https://www.oslo.kommune.no/kampanje/apen-dag-pa-videregaende-skoler-i-oslo-2027/",
       "source": "Oslo kommune",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
       "price": null,
       "district": "Alna",
-      "timeNote": "Tidspunkt fra kommunens samlede program for 2027; eldre detaljside gjelder 2026."
+      "timeNote": "Start- og sluttid fra kommunens samlede program for 2027.",
+      "priceNote": "Offentlig skolebesøk; programmet oppgir ingen billettpris. Numerisk pris ikke eksplisitt bekreftet."
     },
     {
       "id": "bislett-jul-20261214-1800",
@@ -3254,13 +3280,17 @@
       "venue": "Fagerborg kirke",
       "city": "Oslo",
       "category": "Musikk",
-      "url": "https://www.bislettvokalensemble.no/konserter",
+      "url": "https://bislettvokalensemble.ticketco.events/no/nb/e/julekonsert_18",
       "source": "Bislett Vokalensemble",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
       "price": null,
       "district": "St. Hanshaugen",
-      "endTime": "19:15"
+      "endTime": "19:30",
+      "priceFrom": 50,
+      "priceTo": 350,
+      "priceNote": "Ordinær 350 kr; barn og ungdom til og med 15 år 50 kr.",
+      "timeNote": "Sluttid fra billettsystemet; ensemblets program oppgir 15 minutter tidligere slutt."
     },
     {
       "id": "bislett-jul-20261214-2000",
@@ -3270,13 +3300,17 @@
       "venue": "Fagerborg kirke",
       "city": "Oslo",
       "category": "Musikk",
-      "url": "https://www.bislettvokalensemble.no/konserter",
+      "url": "https://bislettvokalensemble.ticketco.events/no/nb/e/julekonsert_20",
       "source": "Bislett Vokalensemble",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
       "price": null,
       "district": "St. Hanshaugen",
-      "endTime": "21:15"
+      "endTime": "21:30",
+      "priceFrom": 50,
+      "priceTo": 350,
+      "priceNote": "Ordinær 350 kr; barn og ungdom til og med 15 år 50 kr.",
+      "timeNote": "Sluttid fra billettsystemet; ensemblets program oppgir 15 minutter tidligere slutt."
     },
     {
       "id": "ullern-kirke-20261215",
@@ -3286,27 +3320,34 @@
       "venue": "Ullern kirke",
       "city": "Oslo",
       "category": "Musikk",
-      "url": "https://www.kirken.no/nb-NO/fellesrad/kirkeneioslo/menigheter/Ullern/forsideoppslag/konserter%20i%20ullern%20kirke/",
+      "url": "https://www.ticketmaster.no/event/julekonsert-med-sostrene-hals-i-ullern-kirke-entradas/870111517",
       "source": "Ullern menighet",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
       "price": null,
-      "district": "Ullern"
+      "district": "Ullern",
+      "priceFrom": 275,
+      "priceTo": 450,
+      "priceNote": "Ordinær 450 kr; honnør/ledsager med bevis 375 kr; barn 6–12 år 275 kr. Inkludert 25 kr avgift."
     },
     {
       "id": "ullern-kirke-20261221",
-      "title": "Julekonsert med St. Hallvardguttene",
+      "title": "En gammeldags julaften med Nils Ole Oftebro og St. Hallvard-guttene",
       "date": "2026-12-21",
       "time": "19:00",
       "venue": "Ullern kirke",
       "city": "Oslo",
       "category": "Musikk",
-      "url": "https://www.kirken.no/nb-NO/fellesrad/kirkeneioslo/menigheter/Ullern/forsideoppslag/konserter%20i%20ullern%20kirke/",
+      "url": "https://sthg.ticketco.events/uk/en/e/i_ullern_kirke_en_gammeldags_julaften_med_nils_ole_oftebro_og_st_hallvardguttene",
       "source": "Ullern menighet",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
       "price": null,
-      "district": "Ullern"
+      "district": "Ullern",
+      "endTime": "20:30",
+      "priceFrom": 0,
+      "priceTo": 399,
+      "priceNote": "Ordinær 399 kr; student under 30 år 100 kr; barn under 18 og ledsager med gyldig bevis gratis, men billett kreves."
     },
     {
       "id": "ullern-kirke-20261222",
@@ -3316,12 +3357,13 @@
       "venue": "Ullern kirke",
       "city": "Oslo",
       "category": "Musikk",
-      "url": "https://www.kirken.no/nb-NO/fellesrad/kirkeneioslo/menigheter/Ullern/forsideoppslag/konserter%20i%20ullern%20kirke/",
+      "url": "https://www.eventim.no/event/deilig-er-jorden-ullern-kirke-21549813/",
       "source": "Ullern menighet",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
       "price": null,
-      "district": "Ullern"
+      "district": "Ullern",
+      "priceNote": "Individuell billettlenke kontrollert; numerisk pris ikke synlig."
     },
     {
       "id": "bjerke-bu-20261217",
@@ -3333,11 +3375,12 @@
       "category": "Foredrag og debatt",
       "url": "https://aktuelt.oslo.kommune.no/bydel-bjerke-legger-fram-budsjettforslaget-for-2027",
       "source": "Oslo kommune",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
-      "price": null,
+      "price": 0,
       "district": "Bjerke",
-      "timeNote": "Påmelding til åpen halvtime innen kl. 15.00."
+      "timeNote": "Påmelding til åpen halvtime innen kl. 15.00.",
+      "priceNote": "Åpent offentlig politisk møte; gratis publikumsadgang, ikke et billettarrangement. Eventuell påmelding til åpen halvtime følger kommunens vilkår."
     },
     {
       "id": "grorud-stemmer-20261215",
@@ -3369,11 +3412,13 @@
       "category": "Byliv og frivillighet",
       "url": "https://www.oslo.kommune.no/kampanje/apen-dag-pa-videregaende-skoler-i-oslo-2027/",
       "source": "Oslo kommune",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
       "price": null,
       "district": "Bjerke",
-      "endTime": "19:00"
+      "endTime": "19:00",
+      "priceNote": "Offentlig skolebesøk; programmet oppgir ingen billettpris. Numerisk pris ikke eksplisitt bekreftet.",
+      "timeNote": "Start- og sluttid fra kommunens samlede program for 2027."
     },
     {
       "id": "bjerke-vgs-apen-dag-20270126",
@@ -3385,11 +3430,13 @@
       "category": "Byliv og frivillighet",
       "url": "https://www.oslo.kommune.no/kampanje/apen-dag-pa-videregaende-skoler-i-oslo-2027/",
       "source": "Oslo kommune",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
       "price": null,
       "district": "Bjerke",
-      "endTime": "19:00"
+      "endTime": "19:00",
+      "priceNote": "Offentlig skolebesøk; programmet oppgir ingen billettpris. Numerisk pris ikke eksplisitt bekreftet.",
+      "timeNote": "Start- og sluttid fra kommunens samlede program for 2027."
     },
     {
       "id": "bjornholt-vgs-apen-dag-20270126",
@@ -3401,11 +3448,13 @@
       "category": "Byliv og frivillighet",
       "url": "https://www.oslo.kommune.no/kampanje/apen-dag-pa-videregaende-skoler-i-oslo-2027/",
       "source": "Oslo kommune",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
       "price": null,
       "district": "Søndre Nordstrand",
-      "endTime": "19:00"
+      "endTime": "19:00",
+      "priceNote": "Offentlig skolebesøk; programmet oppgir ingen billettpris. Numerisk pris ikke eksplisitt bekreftet.",
+      "timeNote": "Start- og sluttid fra kommunens samlede program for 2027."
     },
     {
       "id": "stovner-vgs-apen-dag-20270203",
@@ -3417,11 +3466,13 @@
       "category": "Byliv og frivillighet",
       "url": "https://www.oslo.kommune.no/kampanje/apen-dag-pa-videregaende-skoler-i-oslo-2027/",
       "source": "Oslo kommune",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
       "price": null,
       "district": "Stovner",
-      "endTime": "19:00"
+      "endTime": "19:00",
+      "priceNote": "Offentlig skolebesøk; programmet oppgir ingen billettpris. Numerisk pris ikke eksplisitt bekreftet.",
+      "timeNote": "Start- og sluttid fra kommunens samlede program for 2027."
     },
     {
       "id": "ullern-vgs-apen-dag-20270125",
@@ -3433,11 +3484,13 @@
       "category": "Byliv og frivillighet",
       "url": "https://www.oslo.kommune.no/kampanje/apen-dag-pa-videregaende-skoler-i-oslo-2027/",
       "source": "Oslo kommune",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
       "price": null,
       "district": "Ullern",
-      "endTime": "19:00"
+      "endTime": "19:00",
+      "priceNote": "Offentlig skolebesøk; programmet oppgir ingen billettpris. Numerisk pris ikke eksplisitt bekreftet.",
+      "timeNote": "Start- og sluttid fra kommunens samlede program for 2027."
     },
     {
       "id": "vif-sparta-20261228",
@@ -3481,13 +3534,15 @@
       "venue": "Jordal Amfi",
       "city": "Oslo",
       "category": "Fotball og idrett",
-      "url": "https://www.vif-hockey.no/article/mauatpi-49ejd/view",
+      "url": "https://vif-hockey.ticketco.events/no/nb/e/vaalerenga__oilers",
       "source": "Vålerenga Ishockey",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
       "price": null,
       "district": "Gamle Oslo",
-      "timeNote": "Tid fra klubbens nyere billettmelding 4. desember 2026, som avviker fra opprinnelig terminliste."
+      "timeNote": "Starttid fra klubbens individuelle billettside.",
+      "endTime": "21:00",
+      "priceNote": "Barn 5–12, ungdom 13–17, student/honnør og voksen; barn til og med 4 år gratis på fanget. Øvre tribune 18-årsgrense. Numeriske setesonepriser ikke synlige."
     },
     {
       "id": "vif-storhamar-20270116",
@@ -3497,13 +3552,14 @@
       "venue": "Jordal Amfi",
       "city": "Oslo",
       "category": "Fotball og idrett",
-      "url": "https://www.vif-hockey.no/article/mauatpi-49ejd/view",
+      "url": "https://vif-hockey.ticketco.events/no/nb/e/vaalerenga__storhamar20271601",
       "source": "Vålerenga Ishockey",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
       "price": null,
       "district": "Gamle Oslo",
-      "timeNote": "Tid fra klubbens nyere billettmelding 4. desember 2026, som avviker fra opprinnelig terminliste."
+      "timeNote": "Starttid fra klubbens individuelle billettside.",
+      "priceNote": "Barn 5–12, ungdom 13–17, student/honnør og voksen; barn til og med 4 år gratis på fanget. Øvre tribune 18-årsgrense. Numeriske setesonepriser ikke synlige."
     },
     {
       "id": "vif-ringerike-20270123",
@@ -3513,13 +3569,15 @@
       "venue": "Jordal Amfi",
       "city": "Oslo",
       "category": "Fotball og idrett",
-      "url": "https://www.vif-hockey.no/article/2ngatg0-49ejd/view",
+      "url": "https://vif-hockey.ticketco.events/no/nb/e/pridekampen",
       "source": "Vålerenga Ishockey",
-      "checked": "2026-12-13",
+      "checked": "2026-12-14",
       "status": "planlagt",
       "price": null,
       "district": "Gamle Oslo",
-      "timeNote": "Tid fra sesongoppsettet publisert 2. juni 2026; sjekk oppdatert kampoversikt. Pridekamp ifølge klubbens desembermelding."
+      "timeNote": "Starttid fra klubbens individuelle billettside.",
+      "endTime": "18:30",
+      "priceNote": "Barn 5–12, ungdom 13–17, student/honnør og voksen; barn til og med 4 år gratis på fanget. Øvre tribune 18-årsgrense. Numeriske setesonepriser ikke synlige."
     },
     {
       "id": "vif-sparta-20270128",
@@ -4161,7 +4219,8 @@
       "checked": "2026-12-14",
       "status": "planlagt",
       "price": null,
-      "district": "Stovner"
+      "district": "Stovner",
+      "priceNote": "Åpen invitasjon; pris ikke eksplisitt oppgitt."
     },
     {
       "id": "stovner-juletrefest-20270103",
@@ -4177,7 +4236,8 @@
       "status": "planlagt",
       "price": null,
       "district": "Stovner",
-      "endTime": "14:00"
+      "endTime": "14:00",
+      "priceNote": "Åpen invitasjon; pris ikke eksplisitt oppgitt."
     },
     {
       "id": "ung-leder-sondre-kursstart-20270127",
