@@ -9,6 +9,11 @@ on:
       - 'data/kulturkalender.json'
       - 'tests/kulturkalender.test.cjs'
       - 'scripts/visuell-kulturkalender.cjs'
+      - 'scripts/visuell-kalenderredaksjon.cjs'
+      - 'redaksjon/kalender-redaksjon*'
+      - 'scripts/godkjenn-kalenderimport.cjs'
+      - 'scripts/godkjenn-kalenderoppdateringer.cjs'
+      - 'scripts/kalender-kildeendringer.cjs'
       - 'paradisoslo.js'
       - 'data/paradisoslo-nyheter.json'
       - 'tests/paradisoslo.test.cjs'
@@ -31,3 +36,4 @@ jobs:
       - run: npm install --no-save --package-lock=false playwright
       - run: npx playwright install --with-deps chromium
       - run: node scripts/visuell-kulturkalender.cjs
+      - run: node scripts/visuell-kalenderredaksjon.cjs

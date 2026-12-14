@@ -14,11 +14,13 @@ function normalize(payload,{today=osloDate()}={}){
   const dt=new Date(start),date=osloDate(dt),time=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Oslo",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).format(dt);
   if(date<today||date>plusDays(today,14)){rejected.push({slug,reason:"Outside read window"});continue}
   const id="locl:"+slug;if(ids.has(id)){rejected.push({slug,reason:"Duplicate source ID"});continue}ids.add(id);
-  const price=x.is_free===true?0:typeof x.price_from==="number"&&Number.isFinite(x.price_from)&&x.price_from>=0?x.price_from:null;
-  events.push({id,title,date,time,venue,city:"Oslo",category:categories[x.category]||"Byliv og frivillighet",url,organizerUrl:safeUrl(x.link),source:"Locl",sourceOriginal:clean(x.source)||null,checked:today,status:x.cancelled===true?"avlyst":x.sold_out===true?"utsolgt":"planlagt",price,sourceUpdatedAt:clean(x.updated_at)||null});
+  const price=x.is_free===true?0:null;
+  const priceFrom=price!==0&&typeof x.price_from==="number"&&Number.isFinite(x.price_from)&&x.price_from>0?x.price_from:null;
+  events.push({id,title,date,time,venue,city:"Oslo",category:categories[x.category]||"Byliv og frivillighet",url,organizerUrl:safeUrl(x.link),source:"Locl",sourceOriginal:clean(x.source)||null,checked:today,status:x.cancelled===true?"avlyst":x.sold_out===true?"utsolgt":"planlagt",price,...(priceFrom===null?{}:{priceFrom}),sourceUpdatedAt:clean(x.updated_at)||null});
  }
  return {source:"Locl",generatedAt:payload.generated_at,checked:today,received:payload.count,events,rejected};
 }
 const key=e=>[e.city,e.date,e.time||"",e.title,e.venue].map(s=>clean(s).normalize("NFKC").toLocaleLowerCase("nb-NO").replace(/\s+/g," ")).join("|");
-function reconcile(manual,imported){const manualKeys=new Set(manual.map(key)),seen=new Set(),accepted=[],duplicates=[];for(const e of imported){const k=key(e);if(manualKeys.has(k)||seen.has(k)){duplicates.push(e);continue}seen.add(k);accepted.push(e)}return{accepted,duplicates}}
+const identity=e=>[e.city,e.date,e.title,e.venue].map(s=>clean(s).normalize("NFKC").toLocaleLowerCase("nb-NO").replace(/\s+/g," ")).join("|");
+function reconcile(manual,imported){const known=[...manual],seenIds=new Set(manual.map(e=>e.id)),seenKeys=new Set(manual.map(key)),accepted=[],duplicates=[],review=[];for(const e of imported){const k=key(e);if(seenKeys.has(k)){duplicates.push(e);continue}if(seenIds.has(e.id)){review.push({event:e,reason:"source_id_conflict"});continue}if(known.some(m=>identity(m)===identity(e)&&(!m.time||!e.time))){review.push({event:e,reason:"uncertain_start_time"});continue}seenIds.add(e.id);seenKeys.add(k);known.push(e);accepted.push(e)}return{accepted,duplicates,review}}
 module.exports={normalize,reconcile};
