@@ -41,3 +41,21 @@ test("fase 80: kildebelagte bydelstilknytninger er søkbare",()=>{
  assert.ok(mapped.every(e=>e.district==="Grünerløkka"&&e.timeNote.includes("lokalhistoriewiki.no")));
  const filtered=filterEvents(data.events,{today:"2026-12-14",period:"all",district:"Grünerløkka"});assert.ok(mapped.every(e=>filtered.includes(e)));
 });
+
+
+test("fase 83: redaksjonelle kandidater beholdes uten offentlig visning",()=>{
+ const {publicEvents}=require("../kulturkalender.js");
+ const held=data.events.filter(e=>e.publicationStatus==="review-required");
+ const visible=publicEvents(data.events);
+ assert.ok(held.length>0);assert.equal(visible.length+held.length,data.events.length);
+ assert.ok(held.every(e=>typeof e.publicationNote==="string"&&e.publicationNote.trim()));
+ const ids=new Set(visible.map(e=>e.id));assert.ok(held.every(e=>!ids.has(e.id)));
+ assert.ok(!ids.has("cinema-rose-20270120-2030"));assert.ok(!ids.has("cinema-rose-20270121-2000"));
+ assert.ok(ids.has("deichman-bjørvika-gammal-maiden-20261217"));
+ assert.deepEqual(publicEvents([{id:"a"},{id:"b",publicationStatus:"review-required"},{id:"c",publicationStatus:"approved"},{id:"d",publicationStatus:"unknown"}]).map(e=>e.id),["a","c"]);
+});
+test("fase 83: Frank Znort har separate arrangørsider og dokumentert første sett",()=>{
+ const events=data.events.filter(e=>e.id.startsWith("bla-frank-znort-"));
+ assert.equal(events.length,16);assert.equal(new Set(events.map(e=>e.url)).size,16);
+ assert.ok(events.every(e=>e.time==="16:30"&&e.price===0&&e.timeNote.includes("15:00")&&e.timeNote.includes("20:30")));
+});
