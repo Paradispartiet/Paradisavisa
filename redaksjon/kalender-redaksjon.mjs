@@ -2,11 +2,12 @@ const canonical=x=>Array.isArray(x)?x.map(canonical):x&&typeof x==="object"?Obje
 export const districts=["Sentrum","Gamle Oslo","Grünerløkka","Sagene","St. Hanshaugen","Frogner","Ullern","Vestre Aker","Nordre Aker","Bjerke","Grorud","Stovner","Alna","Østensjø","Nordstrand","Søndre Nordstrand"];
 export async function hash(x){const b=await globalThis.crypto.subtle.digest("SHA-256",new TextEncoder().encode(JSON.stringify(canonical(x))));return Array.from(new Uint8Array(b),n=>n.toString(16).padStart(2,"0")).join("")}
 export function safeLink(s){try{const u=new URL(s);return u.protocol==="https:"&&!u.username&&!u.password?u.href:null}catch{return null}}
+const changeFields=["title","date","time","venue","category","status","price","priceFrom","priceTo","url","sourceOriginal"];
 export async function buildCases(batch,report){
  if(!Array.isArray(batch?.events)||!Array.isArray(report?.changes))throw Error("Ugyldig kandidat- eller endringsfil");
  const cases=[],ids=new Set();
  for(const e of batch.events){if(!e?.id?.startsWith("locl:")||ids.has(e.id))throw Error("Ugyldig eller duplisert kandidat-ID");ids.add(e.id);cases.push({type:"new",id:e.id,candidate:e,candidateHash:await hash(e)})}
- for(const x of report.changes){if(!x?.id?.startsWith("locl:")||ids.has(x.id)||x.previous?.id!==x.id||x.candidate?.id!==x.id||!Array.isArray(x.changes)||!x.changes.length||await hash(x.previous)!==x.previousHash||await hash(x.candidate)!==x.candidateHash)throw Error("Ugyldig endringssak eller fingeravtrykk");ids.add(x.id);cases.push({type:"update",id:x.id,candidate:x.candidate,previous:x.previous,changes:x.changes,previousHash:x.previousHash,candidateHash:x.candidateHash})}
+ for(const x of report.changes){if(!x?.id?.startsWith("locl:")||ids.has(x.id)||x.previous?.id!==x.id||x.candidate?.id!==x.id||!Array.isArray(x.changes)||!x.changes.length||await hash(x.previous)!==x.previousHash||await hash(x.candidate)!==x.candidateHash)throw Error("Ugyldig endringssak eller fingeravtrykk");const actual=changeFields.filter(k=>(x.previous[k]??null)!==(x.candidate[k]??null)).map(field=>({field,before:x.previous[field]??null,after:x.candidate[field]??null}));if(await hash(actual)!==await hash(x.changes))throw Error("Endringsbeskrivelsen samsvarer ikke med kandidatversjonene");ids.add(x.id);cases.push({type:"update",id:x.id,candidate:x.candidate,previous:x.previous,changes:x.changes,previousHash:x.previousHash,candidateHash:x.candidateHash})}
  return cases;
 }
 export function approval(c,fields,today){
