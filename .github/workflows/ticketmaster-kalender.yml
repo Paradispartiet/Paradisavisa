@@ -1,0 +1,21 @@
+name: Ticketmaster – isolert adapterkontroll
+on:
+  pull_request:
+    paths:
+      - 'scripts/ticketmaster-kalender.cjs'
+      - 'scripts/ticketmaster-probe.cjs'
+      - 'tests/ticketmaster-kalender.test.cjs'
+      - '.github/workflows/ticketmaster-kalender.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  adapter:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check scripts/ticketmaster-probe.cjs
+      - run: node --test tests/ticketmaster-kalender.test.cjs
