@@ -18,3 +18,26 @@ test("prisvisning skiller gratis, fastpris, rabattintervall, voksen fra og ukjen
 test("geografisk kontroll: Furuset i Ullensaker er ikke Furuset i Oslo",()=>{assert.ok(!data.events.some(e=>e.id==="furuset-knottekor-20261215"));const replacement=data.events.find(e=>e.id==="grorud-nittedal-bygdekor-20261217-1900");assert.ok(replacement);assert.equal(replacement.city,"Oslo");assert.equal(replacement.district,"Grorud");assert.equal(replacement.time,"19:00");assert.equal(replacement.price,null)});
 
 test("publiseringskontroll: ukjente priser er forklart og prisintervaller er gyldige",()=>{for(const e of data.events){if(e.price==null&&e.priceFrom==null){assert.ok(typeof e.priceNote==="string"&&e.priceNote.trim(),e.id+" mangler prismerknad");assert.equal(formatPrice(e),"Pris ikke oppgitt")}for(const field of ["priceFrom","priceTo"])if(e[field]!=null)assert.ok(Number.isFinite(e[field])&&e[field]>=0,e.id+" ugyldig "+field);if(e.priceFrom!=null&&e.priceTo!=null)assert.ok(e.priceFrom<=e.priceTo,e.id+" omvendt prisintervall");if(e.time&&e.endTime)assert.ok(e.endTime>e.time,e.id+" ugyldig tidsintervall")}});
+
+
+test("fase 80: gyldige kalenderdatoer, klokkeslett, kilder og unike nøkler",()=>{
+ const seen=new Set();for(const e of data.events){
+  const d=new Date(e.date+"T12:00:00Z");assert.ok(Number.isFinite(d.getTime()),e.id);assert.equal(d.toISOString().slice(0,10),e.date,e.id);
+  for(const k of ["time","endTime"])if(e[k]!=null)assert.match(e[k],/^(?:[01]\d|2[0-3]):[0-5]\d$/,e.id);
+  assert.ok(safeUrl(e.url),e.id);assert.ok(e.city==="Oslo",e.id);
+  const key=[e.title,e.venue,e.date,e.time??""].map(v=>v.normalize("NFKC").toLowerCase().trim().replace(/\s+/g," ")).join("|");
+  assert.ok(!seen.has(key),e.id);seen.add(key);
+ }
+});
+test("fase 80: målgruppebegrenset gratis adgang er synlig uten å miste gratisfilteret",()=>{
+ const limited=data.events.filter(e=>e.priceBasis==="restricted-free");assert.equal(limited.length,12);
+ assert.ok(limited.every(e=>e.price===0&&e.priceNote&&formatPrice(e)==="Gratis for angitt målgruppe"));
+ const free=filterEvents(data.events,{today:"2026-12-14",period:"all",priceFilter:"free"});assert.ok(limited.every(e=>free.includes(e)));
+ assert.equal(formatPrice({price:0}),"Gratis");
+});
+test("fase 80: kildebelagte bydelstilknytninger er søkbare",()=>{
+ const venues=["Grusomhetens Teater","Kafé Hærverk","Kulturkirken Jakob"];
+ const mapped=data.events.filter(e=>venues.includes(e.venue));assert.equal(mapped.length,50);
+ assert.ok(mapped.every(e=>e.district==="Grünerløkka"&&e.timeNote.includes("lokalhistoriewiki.no")));
+ const filtered=filterEvents(data.events,{today:"2026-12-14",period:"all",district:"Grünerløkka"});assert.ok(mapped.every(e=>filtered.includes(e)));
+});
