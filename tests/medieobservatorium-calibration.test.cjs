@@ -8,8 +8,8 @@ assert.equal(d.method,"manual-rubric-v1");
 assert.equal(d.status,"single_review_provisional");
 const rubric=fs.readFileSync(require.resolve("../medieobservatorium/measure.js"));
 assert.equal(crypto.createHash("sha1").update("blob "+rubric.length+"\0").update(rubric).digest("hex"),d.rubric_blob);
-assert.equal(d.articles.length,12);
-assert.equal(new Set(d.articles.map(a=>a.url)).size,12);
+assert.equal(d.articles.length,18);
+assert.equal(new Set(d.articles.map(a=>a.url)).size,18);
 const ids=groups.flatMap(g=>g.criteria.map(c=>c[0]));
 for(const a of d.articles){
  assert.deepEqual(a.ratings.map(r=>r.id),ids);
@@ -24,8 +24,8 @@ for(const a of d.articles){
  }
 }
 const rows=d.articles.flatMap(a=>a.ratings);
-assert.equal(rows.length,408);
-assert.equal(rows.filter(r=>r.level!==null).length,357);
-assert.equal(rows.filter(r=>r.level===null).length,51);
-assert.equal(rows.filter(r=>r.level>0).length,20);
-console.log("V13: 408 kriterieposisjoner, 357 gradert, 51 uavklart, 20 positive utslag.");
+assert.equal(rows.length,612);
+assert.equal(rows.filter(r=>r.level!==null).length,538);
+assert.equal(rows.filter(r=>r.level===null).length,74);
+assert.equal(rows.filter(r=>r.level>0).length,28);
+console.log("V14: 612 kriterieposisjoner, 538 gradert, 74 uavklart, 28 positive utslag.");
