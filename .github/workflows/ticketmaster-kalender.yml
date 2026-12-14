@@ -5,6 +5,8 @@ on:
       - 'scripts/ticketmaster-kalender.cjs'
       - 'scripts/ticketmaster-probe.cjs'
       - 'tests/ticketmaster-kalender.test.cjs'
+      - 'scripts/godkjenn-kalenderimport.cjs'
+      - 'redaksjon/kalender-redaksjon*'
       - '.github/workflows/ticketmaster-kalender.yml'
   workflow_dispatch:
 permissions:

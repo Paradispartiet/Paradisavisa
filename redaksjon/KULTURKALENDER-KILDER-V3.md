@@ -7,3 +7,6 @@ Locl: https://locl.no/om-dataene ber tjenester som vil gjenbruke arrangementer o
 Ticketmaster: https://developer.ticketmaster.com/products-and-docs/apis/discovery-api/v2/ dokumenterer land, by, startdato, status og prisintervall. Avklar bruksvilkår før produksjon og bruk egen API-nøkkel server-side.
 
 GitHub Pages-adressene kunne ikke åpnes gjennom nettverktøyet. Det er ikke grunnlag for å konkludere at nettsidene er nede.
+
+## Fase 37 – felles godkjenningsflyt
+Fase 36: tre av tre CI-jobber bestått. Nye Ticketmaster-kandidater uten uavklarte kildefelt kan nå behandles i kalenderredaksjonen og valideres med eksisterende CLI. Uavklarte tider, statuser og kategorier må avklares i en senere arbeidsflyt; de kan ikke godkjennes direkte. Kilde-ID, status, URL, NOK-prisintervall og uavhengig arrangørlenke kontrolleres; aggregatorkilder og URL-er med innloggingsopplysninger godtas ikke som uavhengig bekreftelse. Fire nye tester. Ticketmaster-oppdateringer og historikk er fortsatt ikke integrert, og ingen live-kall, nøkkel eller publisering er utført. Ny CI og samordning med seks nyere main-commits gjenstår.
