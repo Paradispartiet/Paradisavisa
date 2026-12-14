@@ -151,10 +151,10 @@
   const list=node("ul");for(const r of rows)list.append(node("li",r.medium+": "+r.mean+"/100 · "+r.n+" artikler"));out.append(list);
  });
  for(const id of ["mo-month","mo-meter","mo-genre","mo-voice"])$(id).addEventListener("change",()=>$("mo-stats").replaceChildren());
- async function loadPilot(){
-  const out=$("mo-pilot");
+ async function loadPilot(id="mo-pilot",path="medieobservatorium/pilot-2026-12-14.json"){
+  const out=$(id);
   try{
-   const res=await fetch("medieobservatorium/pilot-2026-12-14.json",{credentials:"same-origin"});
+   const res=await fetch(path,{credentials:"same-origin"});
    if(!res.ok)throw Error("Kildeutvalget er utilgjengelig.");
    const d=await res.json();
    if(d.kind!=="medieobservatorium-pilot"||!Array.isArray(d.articles)||!Array.isArray(d.reviews))throw Error("Ugyldig kildeutvalg.");
@@ -165,13 +165,14 @@
     const a=d.articles.find(a=>a.url===r.url);if(!a)continue;
     const card=node("details"),summary=node("summary",a.medium+" – "+a.title),link=node("a","Originalartikkel");
     const url=new URL(a.url);if(url.protocol!=="https:")continue;link.href=url.href;link.target="_blank";link.rel="noopener noreferrer";
-    card.append(summary,node("p",a.published+" · "+a.genre+" · "+r.scope),link);
+    card.append(summary,node("p",a.published+" · "+a.genre+" · "+a.role+" · "+r.scope),link);
     for(const f of r.findings)card.append(node("h4",f.type),node("p","Tekstbelegg: "+f.evidence),node("p",f.interpretation),node("p","Alternativ lesning: "+f.alternative),node("p","Kontrollspørsmål: "+f.question));
     out.append(card);
    }
   }catch(e){out.textContent="Pilotutvalget kunne ikke lastes.";}
  }
  loadPilot();
+ loadPilot("mo-supplement","medieobservatorium/pilot-supplement-2026-12-14.json");
  refreshArchive();
  render();
 })();
