@@ -10,3 +10,6 @@ GitHub Pages-adressene kunne ikke åpnes gjennom nettverktøyet. Det er ikke gru
 
 ## Fase 37 – felles godkjenningsflyt
 Fase 36: tre av tre CI-jobber bestått. Nye Ticketmaster-kandidater uten uavklarte kildefelt kan nå behandles i kalenderredaksjonen og valideres med eksisterende CLI. Uavklarte tider, statuser og kategorier må avklares i en senere arbeidsflyt; de kan ikke godkjennes direkte. Kilde-ID, status, URL, NOK-prisintervall og uavhengig arrangørlenke kontrolleres; aggregatorkilder og URL-er med innloggingsopplysninger godtas ikke som uavhengig bekreftelse. Fire nye tester. Ticketmaster-oppdateringer og historikk er fortsatt ikke integrert, og ingen live-kall, nøkkel eller publisering er utført. Ny CI og samordning med seks nyere main-commits gjenstår.
+
+## Fase 38 – reparasjon av godkjenningsport
+Fase 37: Ticketmaster 9/11 tester bestått, to feil i positiv godkjenningsflyt (Invalid candidate). GitHub-loggene bekrefter feilen; dobbelt escapet domeneregex i servervalidatoren erstattes med eksplisitt vertsnavn eller punktavgrenset underdomene. Én ekstra regresjonstest for fire gyldige og fire ugyldige domenenavn. Ingen test er fjernet eller svekket. Ny CI gjenstår. Ingen ekstern import eller registerendring.
