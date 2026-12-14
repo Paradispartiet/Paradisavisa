@@ -1,6 +1,6 @@
-import {createHash} from "node:crypto";
+import {sourceHash as hash} from "./atlas-source-hash.mjs";
 import {prepareSource} from "./aha-redaksjonsbro.mjs";
-const hash=s=>createHash("sha256").update(s,"utf8").digest("hex");
+
 const ensure=(ok,msg)=>{if(!ok)throw new Error(msg);};
 const nonempty=(s,max)=>typeof s==="string"&&s.trim().length>0&&s.length<=max;
 const hex=s=>typeof s==="string"&&/^[a-f0-9]{64}$/.test(s);

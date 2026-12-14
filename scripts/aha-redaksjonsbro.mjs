@@ -1,6 +1,6 @@
-import {createHash} from "node:crypto";
+import {sourceHash as hash} from "./atlas-source-hash.mjs";
 const atlases=new Set(["konfliktatlas","samfunnsatlas","kunstatlas","sportsstatistikk"]);
-const hash=s=>createHash("sha256").update(s,"utf8").digest("hex");
+
 const nonempty=(s,max)=>typeof s==="string"&&s.trim().length>0&&s.length<=max;
 function requireThat(ok,message){if(!ok)throw new Error(message);}
 export function prepareSource(input){
