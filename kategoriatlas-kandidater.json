@@ -1398,6 +1398,248 @@
       "related_candidates": [
         "sportsstatistikk:fotball-vm-1998-format"
       ]
+    },
+    {
+      "id": "konfliktatlas:fredelig-tvisteloesning",
+      "atlas_id": "konfliktatlas",
+      "key": "fredelig-tvisteloesning",
+      "title": "Fredelig tvisteløsning",
+      "topic": "Diplomati",
+      "summary": "FN-paktens artikkel 33 pålegger partene i tvister som kan true internasjonal fred og sikkerhet, først å søke en fredelig løsning. Forhandling, mekling og rettslig avgjørelse er blant de mulige fremgangsmåtene.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FN",
+          "url": "https://www.un.org/en/about-us/un-charter/chapter-6",
+          "supports": "Artikkel 33"
+        },
+        {
+          "publisher": "FNs sikkerhetsråd",
+          "url": "https://main.un.org/securitycouncil/en/content/pacific-settlement-disputes-chapter-vi-un-charter",
+          "supports": "Fredelig tvisteløsning"
+        }
+      ],
+      "related_article": {
+        "title": "Støre–Stubb: Den diplomatiske muligheten – og risikoen",
+        "url": "artikler/2026-11-02-store-stubb-diplomatisk-mulighet.html",
+        "date": "2026-11-02"
+      },
+      "related_candidates": [
+        "konfliktatlas:diplomatiske-oppgaver",
+        "konfliktatlas:fns-sikkerhetsraad"
+      ]
+    },
+    {
+      "id": "konfliktatlas:sikkerhetsraadets-kapittel-vi",
+      "atlas_id": "konfliktatlas",
+      "key": "sikkerhetsraadets-kapittel-vi",
+      "title": "Sikkerhetsrådets rolle ved fredelig tvisteløsning",
+      "topic": "Internasjonale institusjoner",
+      "summary": "Kapittel VI i FN-pakten gir Sikkerhetsrådet en rolle i å anbefale fremgangsmåter og løsninger i internasjonale tvister. Dette må skilles fra tvangstiltak etter kapittel VII.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FN",
+          "url": "https://main.un.org/securitycouncil/en/content/pacific-settlement-disputes-chapter-vi-un-charter",
+          "supports": "Anbefalinger under kapittel VI"
+        },
+        {
+          "publisher": "FN",
+          "url": "https://www.un.org/en/about-us/un-charter/full-text",
+          "supports": "Skillet mellom kapittel VI og VII"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:fredelig-tvisteloesning",
+        "konfliktatlas:fns-sikkerhetsraad"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:spu-etablering",
+      "atlas_id": "samfunnsatlas",
+      "key": "spu-etablering",
+      "title": "Statens pensjonsfond utland – etablering",
+      "topic": "Statsbudsjett",
+      "summary": "Statens petroleumsfond ble etablert i 1990. Den første avsetningen til fondet kom i 1996. Fondet fikk senere navnet Statens pensjonsfond utland.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Finansdepartementet",
+          "url": "https://www.regjeringen.no/no/tema/okonomi-og-budsjett/norsk_okonomi/bruk-av-oljepenger-/id449281/",
+          "supports": "Etablering og historikk"
+        },
+        {
+          "publisher": "Finansdepartementet",
+          "url": "https://www.regjeringen.no/no/tema/okonomi-og-budsjett/norsk_okonomi/hvor-mye-av-olje--og-gassinntektene-bruker-vi/id450461/",
+          "supports": "Første avsetning"
+        }
+      ],
+      "related_article": {
+        "title": "Fem partier enige om statsbudsjettet i siste liten",
+        "url": "artikler/2026-12-08-statsbudsjettet-2027-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "samfunnsatlas:handlingsregelen"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:spu-budsjettmekanisme",
+      "atlas_id": "samfunnsatlas",
+      "key": "spu-budsjettmekanisme",
+      "title": "Overføring mellom oljefondet og statsbudsjettet",
+      "topic": "Statsbudsjett",
+      "summary": "Statens netto kontantstrøm fra petroleumsvirksomheten tilføres fondet. Overføringer tilbake til statsbudsjettet krever stortingsvedtak og inngår i den ordinære budsjettprosessen, ikke et separat øremerket utgiftsbudsjett.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Finansdepartementet",
+          "url": "https://www.regjeringen.no/no/tema/okonomi-og-budsjett/norsk_okonomi/bruk-av-oljepenger-/id449281/",
+          "supports": "Fondsmidlenes plass i budsjettprosessen"
+        }
+      ],
+      "related_article": {
+        "title": "Fem partier enige om statsbudsjettet i siste liten",
+        "url": "artikler/2026-12-08-statsbudsjettet-2027-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "samfunnsatlas:spu-etablering",
+        "samfunnsatlas:handlingsregelen"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:kpi-basisaarsskifte-2026",
+      "atlas_id": "samfunnsatlas",
+      "key": "kpi-basisaarsskifte-2026",
+      "title": "KPI – skifte av basisår i 2026",
+      "topic": "Økonomi",
+      "summary": "Fra januar 2026 benytter SSB en oppdatert konsumklassifisering og endrer KPI-basisåret fra 2015 til 2025. Indeksserier med ulike basisår må ikke skjøtes sammen uten omregning.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/artikler/endringer-i-konsumprisindeksen-kpi",
+          "supports": "Klassifiserings- og basisårsskifte"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:kpi-referanseaar-2025",
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kunstatlas:pliktavlevering-prinsipp",
+      "atlas_id": "kunstatlas",
+      "key": "pliktavlevering-prinsipp",
+      "title": "Pliktavlevering som kulturbevaring",
+      "topic": "Kulturarv",
+      "summary": "Nasjonalbiblioteket opplyser at allment tilgjengelig dokumentmateriale i Norge omfattes av pliktavlevering uavhengig av medium. Ordningen omfatter også digitalt publisert materiale og digitale grunnlagsdokumenter.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/",
+          "supports": "Avleveringspliktens omfang"
+        }
+      ],
+      "related_article": {
+        "title": "En ny epoke for Aschehoug",
+        "url": "artikler/2026-12-08-aschehoug-ny-eier-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "kunstatlas:pliktavlevering-boeker",
+        "kunstatlas:pliktavlevering-musikk"
+      ]
+    },
+    {
+      "id": "kunstatlas:nettarkivet",
+      "atlas_id": "kunstatlas",
+      "key": "nettarkivet",
+      "title": "Nasjonalbibliotekets nettarkiv",
+      "topic": "Kulturarv",
+      "summary": "Nasjonalbiblioteket bevarer norsk nettpublisering gjennom nettarkivering. Offentlig tilgjengelige norske nettsider omfattes av avleveringsplikten; arkivering og allmenn tilgang til arkivkopier er forskjellige spørsmål.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/nettsider/",
+          "supports": "Avlevering av nettpublisering"
+        },
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/samlingen/nettarkivet/tilgang-til-nettarkivet/",
+          "supports": "Tilgangsvilkår"
+        }
+      ],
+      "related_article": {
+        "title": "En ny epoke for Aschehoug",
+        "url": "artikler/2026-12-08-aschehoug-ny-eier-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "kunstatlas:pliktavlevering-prinsipp"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:uci-registrering-2027",
+      "atlas_id": "sportsstatistikk",
+      "key": "uci-registrering-2027",
+      "title": "UCI – årlig lagregistrering i 2027",
+      "topic": "Sykling",
+      "summary": "UCI beskriver 2027 som andre år i lisensperioden 2026–2028. Årlig registrering vurderer etiske, økonomiske, administrative og organisatoriske vilkår, også for lag som allerede har lisens.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "UCI",
+          "url": "https://www.uci.org/pressrelease/road-cycling-registration-of-uci-professional-teams-for-the-2027-season/6kHhKJ0M2vAEBCe5O0y1HA",
+          "supports": "Lisensperioden og årlige registreringskriterier"
+        }
+      ],
+      "related_article": {
+        "title": "Uno-X klare for WorldTour",
+        "url": "artikler/2025-10-20-UnoX-opprykk.html",
+        "date": "2025-10-20"
+      },
+      "related_candidates": [
+        "sportsstatistikk:uci-worldtour-lisenser-2026-2028",
+        "sportsstatistikk:uci-ranking-lisenskriterium"
+      ]
     }
   ]
 }
