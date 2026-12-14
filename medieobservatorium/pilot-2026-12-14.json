@@ -7,8 +7,8 @@
     "checked_date": "2026-12-13",
     "selection": "Pilot: de to første lederartiklene og de to første kommentarene med eksplisitt egen redaksjonell rolle på hver av de tilgjengelige meningsoversiktene, i kildeorden. Eksterne skribenter utelatt. Ikke et representativt utvalg. Ingen erstatning av utilgjengelige tekster. V18: første to i hver separat sjangeroversikt for BT; Dagsavisen første to ledere og første to dokumenterte interne kommentatorer. BT-uttrekket er eldre enn øvrige aviser. Ikke sammenlign perioder. V19: Dagsavisens lederoversikt plass 3–7, alle beholdt; fire ytterligere kommentarer med dokumentert redaksjonell rolle fra kommentaroversikten. Kommentarutvalget er ikke dokumentert som uttømmende fortløpende utvalg. V20: en supplerende ABC Nyheter-kommentar identifisert i nettsøk; ikke en fortløpende eller representativ sekvens. V22: fem supplerende signerte kommentarer identifisert ved nettsøk, ikke uttømmende kildeorden; ABC Nyheter, Journalisten og Dagens Perspektiv. Eldre ABC-tekst brukes bare i pilot, ikke samme-periode-sammenligning. V23: fire supplerende kommentarer fra nettsøk, ikke en fortløpende sekvens. Vårt Land er fra oktober; Journalistens flerdelte spalte avventer avgrensning; Subjekts Pluss-tekster ikke målt. V24: ny supplerende ABC Nyheter-kommentar fra oktober og Vårt Land-kommentar fra september (betalingsmur). Journalisten sin registrerte spalte måles nå avgrenset til hovedkommentaren, ikke de etterfølgende separate nyhetsbrevdelene. Ingen sammenligning på tvers av datoer."
   },
-  "selection": "Fastfrosset eksisterende meningsregister, i opprinnelig rekkefølge. Første to open_manual-artikler leses kvalitativt, ingen erstatning. Ikke et representativt eller samtidig utvalg. Betalingsmur og avventende tillatelse holdes utenfor analyse.",
-  "method": "Kvalitative kandidater, ikke motorberegnede treff eller fullstendige rubrikkskårer. Ingen fulltekst lagret; korte tekstbelegg med motlesning. Ingen faktapåstander eksternt verifisert. Ingen måling av skribentens motiv.",
+  "selection": "Fastfrosset eksisterende meningsregister, i opprinnelig rekkefølge. V7: første to open_manual-artikler. V8: øvrige elleve i kildeorden, ingen erstatning. To avgrensede observasjoner per artikkel. Ikke et representativt eller samtidig utvalg. Betalingsmur og avventende tillatelse holdes utenfor analyse.",
+  "method": "Kvalitative kandidater, ikke motorberegnede treff eller fullstendige rubrikkskårer. Ingen fulltekst lagret; korte tekstbelegg med motlesning. Ingen faktapåstander eksternt verifisert. Ingen måling av skribentens motiv. V8: alle 13 åpne artikler har nå to kvalitative observasjoner hver. Dette er ikke uttømmende artikkelkoding eller numerisk måling.",
   "articles": [
     {
       "url": "https://www.aftenposten.no/meninger/kommentar/i/xJ3q5R/han-ble-offer-for-en-bisarr-bloeff-i-serien-alle-elsker-rasmus",
@@ -224,7 +224,7 @@
       "author": null,
       "role": "Leder / Dagsavisen mener",
       "access": "open_manual",
-      "status": "unmeasured"
+      "status": "qualitative_review"
     },
     {
       "url": "https://www.dagsavisen.no/kommentar/godt-politisk-handverk/10656309",
@@ -236,7 +236,7 @@
       "author": null,
       "role": "Leder / Dagsavisen mener",
       "access": "open_manual",
-      "status": "unmeasured"
+      "status": "qualitative_review"
     },
     {
       "url": "https://www.dagsavisen.no/kommentar/26-november/10650519",
@@ -248,7 +248,7 @@
       "author": null,
       "role": "Leder / Dagsavisen mener",
       "access": "open_manual",
-      "status": "unmeasured"
+      "status": "qualitative_review"
     },
     {
       "url": "https://www.dagsavisen.no/kommentar/et-odelagt-boligmarked/10639910",
@@ -260,7 +260,7 @@
       "author": null,
       "role": "Leder / Dagsavisen mener",
       "access": "open_manual",
-      "status": "unmeasured"
+      "status": "qualitative_review"
     },
     {
       "url": "https://www.dagsavisen.no/kommentar/de-ville-avslore-nrks-korrespondent-men-avslorte-heller-seg-selv/10664738",
@@ -308,7 +308,7 @@
       "author": "Jo Moen Bredeveien",
       "role": "Debattredaktør",
       "access": "open_manual",
-      "status": "unmeasured"
+      "status": "qualitative_review"
     },
     {
       "url": "https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975",
@@ -320,7 +320,7 @@
       "author": "Thomas Vermes",
       "role": "Politisk kommentator i ABC Nyheter (søndager)",
       "access": "open_manual",
-      "status": "unmeasured"
+      "status": "qualitative_review"
     },
     {
       "url": "https://www.abcnyheter.no/stemmer/de-spadde-eus-dod-vil-de-noen-gang-fa-rett/1715662",
@@ -332,7 +332,7 @@
       "author": "Thomas Vermes",
       "role": "Politisk kommentator",
       "access": "open_manual",
-      "status": "unmeasured"
+      "status": "qualitative_review"
     },
     {
       "url": "https://www.journalisten.no/alt-blir-litt-vanskeligere-nar-man-far-tenkt-seg-om/690830",
@@ -344,7 +344,7 @@
       "author": "Roger Aarli-Grøndalen",
       "role": "Ansvarlig redaktør",
       "access": "open_manual",
-      "status": "unmeasured"
+      "status": "qualitative_review"
     },
     {
       "url": "https://www.dagensperspektiv.no/leder/regjeringskrise-til-a-leve-med/1475181",
@@ -392,7 +392,7 @@
       "author": "Bjørn Kristoffer Bore",
       "role": "Sjefredaktør og administrerende direktør",
       "access": "open_manual",
-      "status": "unmeasured"
+      "status": "qualitative_review"
     },
     {
       "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
@@ -404,7 +404,7 @@
       "author": "Roger Aarli-Grøndalen",
       "role": "Ansvarlig redaktør",
       "access": "open_manual",
-      "status": "unmeasured"
+      "status": "qualitative_review"
     },
     {
       "url": "https://subjekt.no/2026/12/09/dette-ma-vaere-en-av-arets-dummeste-uttalelser/",
@@ -440,7 +440,7 @@
       "author": "Thomas Vermes",
       "role": "Politisk kommentator",
       "access": "open_manual",
-      "status": "unmeasured"
+      "status": "qualitative_review"
     },
     {
       "url": "https://www.vl.no/meninger/er-denne-gjengen-virkelig-helt-enige-om-alt/10535584",
@@ -498,6 +498,259 @@
           "interpretation": "Investeringen fremstilles som nødvendig for å forstå sikkerhetsutfordringer.",
           "alternative": "Kan uttrykke en begrunnet faglig prioritering; alternativene er ikke undersøkt her.",
           "question": "Finnes andre løsninger for samme journalistiske mål?",
+          "status": "qualitative_candidate"
+        }
+      ]
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/riktig-av-regjeringen-a-kjempe-for-innleieforbudet/10659453",
+      "source_checked": "2026-12-14",
+      "scope": "To avgrensede kvalitative observasjoner fra tilgjengelig originalside, redaksjonell brødtekst; ingen fullstendig rubrikkvurdering eller uavhengig faktakontroll.",
+      "findings": [
+        {
+          "type": "arbeidslivsverdier",
+          "evidence": "sterk organisering i bygg- og anleggsbransjen",
+          "interpretation": "Organisering begrunnes med lønn, sikkerhet og vern mot utnyttelse.",
+          "alternative": "Forsvar for arbeidstakerrettigheter er ikke det samme som moralsk plikt til lønnsarbeid.",
+          "question": "Hvilke virkninger og alternative reguleringer er dokumentert?",
+          "status": "qualitative_candidate"
+        },
+        {
+          "type": "dramatisering",
+          "evidence": "et knusende tap",
+          "interpretation": "Rettsavgjørelsen beskrives med kampmetafor og sterk grad.",
+          "alternative": "Kan være en presis karakteristikk av dommens utfall.",
+          "question": "Er ordvalget proporsjonalt med avgjørelsens faktiske omfang?",
+          "status": "qualitative_candidate"
+        }
+      ]
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/godt-politisk-handverk/10656309",
+      "source_checked": "2026-12-14",
+      "scope": "To avgrensede kvalitative observasjoner fra tilgjengelig originalside, redaksjonell brødtekst; ingen fullstendig rubrikkvurdering eller uavhengig faktakontroll.",
+      "findings": [
+        {
+          "type": "politisk evaluering",
+          "evidence": "spektakulært dårlig strategi av Høyre",
+          "interpretation": "Partiets forhandlingsstrategi vurderes med en intensiverende formulering.",
+          "alternative": "En leder kan legitimt vurdere politisk strategi.",
+          "question": "Hvilke kriterier ligger bak vurderingen?",
+          "status": "qualitative_candidate"
+        },
+        {
+          "type": "normativ institusjonsverdi",
+          "evidence": "en av de store styrkene i norsk politikk",
+          "interpretation": "Bred politisk enighet gis positiv normativ verdi.",
+          "alternative": "Kan være en avgrenset vurdering av forlikets praktiske nytte.",
+          "question": "Når kan uenighet eller manglende kompromiss være nyttig?",
+          "status": "qualitative_candidate"
+        }
+      ]
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/26-november/10650519",
+      "source_checked": "2026-12-14",
+      "scope": "To avgrensede kvalitative observasjoner fra tilgjengelig originalside, redaksjonell brødtekst; ingen fullstendig rubrikkvurdering eller uavhengig faktakontroll.",
+      "findings": [
+        {
+          "type": "korrigerende kontrast",
+          "evidence": "viktig å skille skarpt mellom Israel og Norges lille kontingent",
+          "interpretation": "Teksten avviser at en religiøs minoritet skal holdes ansvarlig for en stats handlinger.",
+          "alternative": "Dette er et legitimt skille mellom ulike aktører, ikke et falskt dilemma.",
+          "question": "Bevares skillet konsekvent gjennom argumentet?",
+          "status": "qualitative_candidate"
+        },
+        {
+          "type": "moralsk evaluering",
+          "evidence": "en skammens dato",
+          "interpretation": "Historisk minne formuleres som en moralsk forpliktelse.",
+          "alternative": "Moralsk språk ved dokumenterte overgrep er ikke i seg selv manipulasjon.",
+          "question": "Hvilken funksjon har evalueringen i den konkrete argumentasjonen?",
+          "status": "qualitative_candidate"
+        }
+      ]
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/et-odelagt-boligmarked/10639910",
+      "source_checked": "2026-12-14",
+      "scope": "To avgrensede kvalitative observasjoner fra tilgjengelig originalside, redaksjonell brødtekst; ingen fullstendig rubrikkvurdering eller uavhengig faktakontroll.",
+      "findings": [
+        {
+          "type": "dramatiserende evaluering",
+          "evidence": "har tatt fullstendig av",
+          "interpretation": "Prisveksten beskrives med en intensiverende metafor.",
+          "alternative": "Kan være proporsjonal med dokumentert prisutvikling.",
+          "question": "Hvilken prisstatistikk og periode støtter beskrivelsen?",
+          "status": "qualitative_candidate"
+        },
+        {
+          "type": "politisk verdipremiss",
+          "evidence": "utvikle et fungerende leiemarked",
+          "interpretation": "Regulering fremstilles som middel for boligtilgang.",
+          "alternative": "Dette er kritikk av en konkret markedsordning, ikke kategorisk antikapitalisme.",
+          "question": "Hvilke kriterier avgjør om markedet fungerer?",
+          "status": "qualitative_candidate"
+        }
+      ]
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
+      "source_checked": "2026-12-14",
+      "scope": "To avgrensede kvalitative observasjoner fra tilgjengelig originalside, redaksjonell brødtekst; ingen fullstendig rubrikkvurdering eller uavhengig faktakontroll.",
+      "findings": [
+        {
+          "type": "personrettet evaluering",
+          "evidence": "ideologisk forblindede univers",
+          "interpretation": "En navngitt debattants vurderinger beskrives med sterkt negativ ideologisk karakteristikk.",
+          "alternative": "Kan være kritikk av en konkret argumentasjonsrekke, ikke av personen generelt.",
+          "question": "Underbygges karakteristikken av den gjengitte argumentasjonen?",
+          "status": "qualitative_candidate"
+        },
+        {
+          "type": "forbehold",
+          "evidence": "et veldig lite sannsynlig marerittscenario",
+          "interpretation": "Skribenten avgrenser sannsynligheten for et ekstremt politisk utfall.",
+          "alternative": "Forbeholdet kan motvirke dramatisering snarere enn forsterke den.",
+          "question": "Skilles dokumentert utvikling fra spekulative fremtidsscenarier?",
+          "status": "qualitative_candidate"
+        }
+      ]
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975",
+      "source_checked": "2026-12-14",
+      "scope": "To avgrensede kvalitative observasjoner fra tilgjengelig originalside, redaksjonell brødtekst; ingen fullstendig rubrikkvurdering eller uavhengig faktakontroll.",
+      "findings": [
+        {
+          "type": "retorisk innramming",
+          "evidence": "tesen om EU-medlemskapets herlighet",
+          "interpretation": "En motstående politisk fortolkning gjengis med ironiserende evaluering.",
+          "alternative": "Kan være kritikk av et konkret argument i EU-debatten.",
+          "question": "Er motpartens sterkeste argumenter gjengitt presist?",
+          "status": "qualitative_candidate"
+        },
+        {
+          "type": "kausalt forbehold",
+          "evidence": "ikke skyldes utmeldingen",
+          "interpretation": "Teksten problematiserer en entydig årsaksforklaring om britisk økonomi.",
+          "alternative": "Legitim hypotese om flere årsaker; verken bekreftelse eller avkreftelse av effekten.",
+          "question": "Hvilket kontrafaktisk sammenligningsgrunnlag brukes?",
+          "status": "qualitative_candidate"
+        }
+      ]
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/de-spadde-eus-dod-vil-de-noen-gang-fa-rett/1715662",
+      "source_checked": "2026-12-14",
+      "scope": "To avgrensede kvalitative observasjoner fra tilgjengelig originalside, redaksjonell brødtekst; ingen fullstendig rubrikkvurdering eller uavhengig faktakontroll.",
+      "findings": [
+        {
+          "type": "kilde- og avsenderbevissthet",
+          "evidence": "for øvrig eier av denne avis",
+          "interpretation": "Skribenten opplyser om en relevant eierrelasjon til en sitert aktør.",
+          "alternative": "Åpenhet om bindinger er ikke i seg selv bevis for påvirkning.",
+          "question": "Er tilsvarende relevante bindinger synliggjort for andre kilder?",
+          "status": "qualitative_candidate"
+        },
+        {
+          "type": "metaforisk dramatikk",
+          "evidence": "manøvrere i dette opprørte havet",
+          "interpretation": "Politiske forhandlinger fremstilles med dramatisk sjømetafor.",
+          "alternative": "Metaforen kan formidle reell kompleksitet uten overdrivelse.",
+          "question": "Samsvarer den dramatiske innrammingen med beskrevne hendelser?",
+          "status": "qualitative_candidate"
+        }
+      ]
+    },
+    {
+      "url": "https://www.journalisten.no/alt-blir-litt-vanskeligere-nar-man-far-tenkt-seg-om/690830",
+      "source_checked": "2026-12-14",
+      "scope": "To avgrensede kvalitative observasjoner fra tilgjengelig originalside, redaksjonell brødtekst; ingen fullstendig rubrikkvurdering eller uavhengig faktakontroll.",
+      "findings": [
+        {
+          "type": "motargument",
+          "evidence": "Her har jo politiet et poeng.",
+          "interpretation": "Skribenten anerkjenner et argument fra en part han tidligere kritiserte.",
+          "alternative": "Kan være reell perspektivutvidelse fremfor ensidig autoritetskritikk.",
+          "question": "Hvordan påvirker motargumentet konklusjonen?",
+          "status": "qualitative_candidate"
+        },
+        {
+          "type": "forbehold",
+          "evidence": "Om noe slikt kunne vært aktuelt i denne saken, vet jeg ikke.",
+          "interpretation": "En alternativ praktisk løsning presenteres uten å hevde at den faktisk er mulig.",
+          "alternative": "Eksplisitt usikkerhet, ikke et tegn på konspirasjon.",
+          "question": "Hva måtte vært undersøkt for å avgjøre gjennomførbarheten?",
+          "status": "qualitative_candidate"
+        }
+      ]
+    },
+    {
+      "url": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
+      "source_checked": "2026-12-14",
+      "scope": "To avgrensede kvalitative observasjoner fra tilgjengelig originalside, redaksjonell brødtekst; ingen fullstendig rubrikkvurdering eller uavhengig faktakontroll.",
+      "findings": [
+        {
+          "type": "kausalt forbehold",
+          "evidence": "skal jeg ikke spekulere i",
+          "interpretation": "Skribenten avstår fra å tilskrive årsaker til medlemsfeil uten belegg.",
+          "alternative": "Kan være eksplisitt kildekritisk tilbakeholdenhet.",
+          "question": "Skilles dette forbeholdet fra senere argumenter om insentiver?",
+          "status": "qualitative_candidate"
+        },
+        {
+          "type": "normativ avnaturalisering",
+          "evidence": "ingen juridisk, moralsk eller logisk nødvendighet",
+          "interpretation": "Finansieringsmodellen fremstilles som politisk valgt og åpen for alternativer.",
+          "alternative": "Religiøst saksfelt betyr ikke religiøse undertoner eller propaganda.",
+          "question": "Hvilke rettslige og fordelingsmessige alternativer er dokumentert?",
+          "status": "qualitative_candidate"
+        }
+      ]
+    },
+    {
+      "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "source_checked": "2026-12-14",
+      "scope": "To avgrensede kvalitative observasjoner fra tilgjengelig originalside, redaksjonell brødtekst; ingen fullstendig rubrikkvurdering eller uavhengig faktakontroll. Kun hovedkommentaren; separate spaltedeler utelatt.",
+      "findings": [
+        {
+          "type": "epistemisk usikkerhet",
+          "evidence": "Men hvordan kan du vite at teksten er skrevet av et menneske?",
+          "interpretation": "Skribenten stiller spørsmål om grunnlaget for tillit til avsender.",
+          "alternative": "Kritisk undersøkelse av verifikasjon, ikke påstand om skjult koordinering.",
+          "question": "Hvilke metoder kan faktisk skille avsender eller produksjonsprosess?",
+          "status": "qualitative_candidate"
+        },
+        {
+          "type": "historisk nyansering",
+          "evidence": "Som sjangermessig grep er ikke dette nytt.",
+          "interpretation": "Personlig journalistikk plasseres i en tidligere praksis, ikke bare KI-utviklingen.",
+          "alternative": "Historisk kontekst kan motvirke teknologisk determinisme.",
+          "question": "Hvor mye av endringen skyldes KI fremfor eldre sjangerutvikling?",
+          "status": "qualitative_candidate"
+        }
+      ]
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
+      "source_checked": "2026-12-14",
+      "scope": "To avgrensede kvalitative observasjoner fra tilgjengelig originalside, redaksjonell brødtekst; ingen fullstendig rubrikkvurdering eller uavhengig faktakontroll.",
+      "findings": [
+        {
+          "type": "fordelingspremiss",
+          "evidence": "Det er ingen vurdering av samfunnsnytte",
+          "interpretation": "Skribenten utfordrer en fordelingsregel for knapp kraft med samfunnsnytte som kriterium.",
+          "alternative": "Kritikk av en bestemt markedsordning er ikke nødvendigvis generell markedskritikk.",
+          "question": "Hvordan defineres og sammenlignes samfunnsnytte?",
+          "status": "qualitative_candidate"
+        },
+        {
+          "type": "verdiladet kontrast",
+          "evidence": "gjøre markedet til en tjener, og ikke herre",
+          "interpretation": "Markedet fremstilles som middel under politisk styring gjennom en hierarkisk metafor.",
+          "alternative": "Normativ posisjon, ikke bevis på manipulasjon eller skjult motiv.",
+          "question": "Hvilke beslutninger og fordelingskonsekvenser begrunner posisjonen?",
           "status": "qualitative_candidate"
         }
       ]
