@@ -4,6 +4,8 @@ on:
     paths:
       - 'nyhetsstats-medieobservatorium.mjs'
       - 'nyhetsstats.html'
+      - 'nyhetsstats-ideologi.mjs'
+      - 'tests/nyhetsstats-ideologi.test.mjs'
       - 'medieobservatorium/**'
       - 'tests/nyhetsstats-medieobservatorium.test.mjs'
       - '.github/workflows/nyhetsstats-medieobservatorium.yml'
@@ -20,3 +22,5 @@ jobs:
           node-version: '22'
       - run: node --check nyhetsstats-medieobservatorium.mjs
       - run: node tests/nyhetsstats-medieobservatorium.test.mjs
+      - run: node --check nyhetsstats-ideologi.mjs
+      - run: node tests/nyhetsstats-ideologi.test.mjs
