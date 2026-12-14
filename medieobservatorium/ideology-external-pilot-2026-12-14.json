@@ -4,7 +4,7 @@
   "method": "ideology-web-block-v1",
   "rubric_blob": "75c20fd134f6b51eed5b567d637dfa254c4e9c87",
   "status": "single_review_provisional",
-  "selection": "De første seks åpne eksterne lederartiklene i hovedutvalgets kildeorden. Ingen erstatning. V22: de tre åpne eksterne tekstene i suppleringsutvalget, i registerrekkefølge. V23: to kommentarer fra Journalisten og én fra Vårt Land i en egen profesjonsetisk og livssynspolitisk pulje.",
+  "selection": "De første seks åpne eksterne lederartiklene i hovedutvalgets kildeorden. Ingen erstatning. V22: de tre åpne eksterne tekstene i suppleringsutvalget, i registerrekkefølge. V23: to kommentarer fra Journalisten og én fra Vårt Land i en egen profesjonsetisk og livssynspolitisk pulje. V24: de fire siste tilgjengelige eksterne kommentarene i det opprinnelige kalibreringsutvalget.",
   "limitations": "Samme 14 akser som avsnittspiloten, men nettuttrekkets tekstblokker er ikke verifisert som originale HTML-avsnitt. Linjenummer gjelder det kontrollerte nettuttrekket og er ikke stabile identifikatorer på nettstedet. Kun korte tekstbelegg og begrunnelser, ikke fulltekst eller kildehash. Manuell enkeltkoding, ingen AHA-modellkall, ingen uavhengig dobbeltkoding. Ikke sammenlign prosent med HTML-avsnittspiloten. Uavklart betyr ikke fravær. Normer som faller utenfor de 14 aksene, registreres som uavklart fremfor fravær. Koding gjelder teksten og ikke skribentens personlige politiske eller religiøse tilhørighet. Kilder med ingen påvist aksekoding kan inneholde verdier utenfor rubrikken.",
   "articles": [
     {
@@ -2022,6 +2022,1065 @@
           "status": "none",
           "labels": [],
           "note": "Direkte sitat fra annen skribent."
+        }
+      ]
+    },
+    {
+      "title": "Var brexit virkelig så elendig?",
+      "medium": "ABC Nyheter",
+      "genre": "Kommentar",
+      "date": "2026-12-06",
+      "url": "https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975",
+      "source_checked": "2026-12-14",
+      "scope": "Nettuttrekk kontrollert 2026-12-14, linje 112–189. Brødtekst uten ingress, bilder, bildetekster, mellomtitler og relaterte lenker. Bokas argumentliste og gjengitte sitater beholdes som separate tekstblokker; tilskrives ikke automatisk kommentatoren.",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 112,
+          "status": "none",
+          "labels": [],
+          "note": "Innleder en diskusjon av framstillingen av britisk økonomi."
+        },
+        {
+          "id": 2,
+          "source_line": 117,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir økonomiske anslag med skeptisk avstand."
+        },
+        {
+          "id": 3,
+          "source_line": 119,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir meningsmålinger, ikke eget standpunkt."
+        },
+        {
+          "id": 4,
+          "source_line": 121,
+          "status": "unknown",
+          "labels": [],
+          "note": "Antyder at økonomidebatten også handler om EU-medlemskap; norm om nasjonal suverenitet er ikke eksplisitt."
+        },
+        {
+          "id": 5,
+          "source_line": 122,
+          "status": "unknown",
+          "labels": [],
+          "note": "Kontrasterer to fortellinger med ironisk språk, men støtte til en bestemt institusjonell ordning er ikke entydig."
+        },
+        {
+          "id": 6,
+          "source_line": 124,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir bokas alternative årsaksforklaring."
+        },
+        {
+          "id": 7,
+          "source_line": 127,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver politisk utvikling og et kommende lovforslag."
+        },
+        {
+          "id": 8,
+          "source_line": 129,
+          "status": "none",
+          "labels": [],
+          "note": "Innleder gjengitt uttalelse fra utenriksministeren."
+        },
+        {
+          "id": 9,
+          "source_line": 131,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir utenriksministerens vurdering, ikke skribentens egen."
+        },
+        {
+          "id": 10,
+          "source_line": 132,
+          "status": "none",
+          "labels": [],
+          "note": "Viser til bokas motpåstand."
+        },
+        {
+          "id": 11,
+          "source_line": 136,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir samlet eksportstatistikk."
+        },
+        {
+          "id": 12,
+          "source_line": 138,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir eksportstatistikk for EU."
+        },
+        {
+          "id": 13,
+          "source_line": 140,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir bokas skille mellom varer og tjenester."
+        },
+        {
+          "id": 14,
+          "source_line": 141,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir bokas innrømmelse og alternative årsaksforklaringer."
+        },
+        {
+          "id": 15,
+          "source_line": 143,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengitt forklaring om energikostnader."
+        },
+        {
+          "id": 16,
+          "source_line": 145,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengitt forklaring om olje- og gassvirksomhet."
+        },
+        {
+          "id": 17,
+          "source_line": 146,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengitt forklaring om etterspørsel."
+        },
+        {
+          "id": 18,
+          "source_line": 148,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengitt argument om eksport av finansielle tjenester."
+        },
+        {
+          "id": 19,
+          "source_line": 151,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir bokas anslag på økonomisk effekt."
+        },
+        {
+          "id": 20,
+          "source_line": 153,
+          "status": "none",
+          "labels": [],
+          "note": "Kontrafaktisk spørsmål; økonomisk vekst er målevariabel, ikke nødvendigvis overordnet ideal."
+        },
+        {
+          "id": 21,
+          "source_line": 156,
+          "status": "none",
+          "labels": [],
+          "note": "Sammenligner økonomiske resultater mellom land."
+        },
+        {
+          "id": 22,
+          "source_line": 158,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir kredittvurdering."
+        },
+        {
+          "id": 23,
+          "source_line": 159,
+          "status": "none",
+          "labels": [],
+          "note": "Knytter talldebatten til Stortingets behandling."
+        },
+        {
+          "id": 24,
+          "source_line": 161,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir partilederens kritikk."
+        },
+        {
+          "id": 25,
+          "source_line": 163,
+          "status": "none",
+          "labels": [],
+          "note": "Direkte sitat, ikke egen norm."
+        },
+        {
+          "id": 26,
+          "source_line": 165,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengitt sammenligning av økonomisk vekst."
+        },
+        {
+          "id": 27,
+          "source_line": 166,
+          "status": "none",
+          "labels": [],
+          "note": "Direkte sitat, ikke egen norm."
+        },
+        {
+          "id": 28,
+          "source_line": 169,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir alternativ forklaring om folketall."
+        },
+        {
+          "id": 29,
+          "source_line": 171,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir en analyse av vareeksport."
+        },
+        {
+          "id": 30,
+          "source_line": 175,
+          "status": "none",
+          "labels": [],
+          "note": "Kritikk av statistisk utelatelse; faglig argument, ikke automatisk ideologi."
+        },
+        {
+          "id": 31,
+          "source_line": 176,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir bokas tjenesteeksporttall."
+        },
+        {
+          "id": 32,
+          "source_line": 178,
+          "status": "none",
+          "labels": [],
+          "note": "Innleder motpartens kontrafaktiske argument."
+        },
+        {
+          "id": 33,
+          "source_line": 180,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengitt kontrafaktisk argument, ikke egen norm."
+        },
+        {
+          "id": 34,
+          "source_line": 182,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir forskjellige økonomiske anslag."
+        },
+        {
+          "id": 35,
+          "source_line": 183,
+          "status": "unknown",
+          "labels": [],
+          "note": "Mediekritikk og skepsis til økonomisk konsensus; norm om kildebalanse faller utenfor de etablerte aksene."
+        },
+        {
+          "id": 36,
+          "source_line": 185,
+          "status": "unknown",
+          "labels": [],
+          "note": "Valget av avsluttende sitat kan signalisere støtte til selvstyre, men dette er ikke entydig eget normativt utsagn."
+        },
+        {
+          "id": 37,
+          "source_line": 186,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengitt kommentar om selvstyre og økonomi; ikke automatisk tilslutning."
+        },
+        {
+          "id": 38,
+          "source_line": 188,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir meningsmålinger om utmeldingen."
+        },
+        {
+          "id": 39,
+          "source_line": 189,
+          "status": "unknown",
+          "labels": [],
+          "note": "Ironisk parallell til Norge uttrykker kritikk av samfunnsframstilling; ingen bestemt akse påvises sikkert."
+        }
+      ]
+    },
+    {
+      "title": "De spådde EUs død – vil de noen gang få rett?",
+      "medium": "ABC Nyheter",
+      "genre": "Kommentar",
+      "date": "2026-11-01",
+      "url": "https://www.abcnyheter.no/stemmer/de-spadde-eus-dod-vil-de-noen-gang-fa-rett/1715662",
+      "source_checked": "2026-12-14",
+      "scope": "Nettuttrekk kontrollert 2026-12-14, linje 112–203. Brødtekst uten ingress, illustrasjoner, mellomtitler, bildebeskrivelser og relaterte lenker. Gjengitte prognoser og sitater beholdes atskilt fra kommentatorens argument.",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 112,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir tidligere politisk kollapsprognose."
+        },
+        {
+          "id": 2,
+          "source_line": 114,
+          "status": "none",
+          "labels": [],
+          "note": "Innleder tidligere prognose med opplysning om eierskap."
+        },
+        {
+          "id": 3,
+          "source_line": 116,
+          "status": "none",
+          "labels": [],
+          "note": "Direkte sitat av avisens eier."
+        },
+        {
+          "id": 4,
+          "source_line": 117,
+          "status": "none",
+          "labels": [],
+          "note": "Innleder historisk argument fra tidligere statsminister."
+        },
+        {
+          "id": 5,
+          "source_line": 119,
+          "status": "none",
+          "labels": [],
+          "note": "Direkte sitat av tidligere statsminister."
+        },
+        {
+          "id": 6,
+          "source_line": 124,
+          "status": "none",
+          "labels": [],
+          "note": "Innleder en annen politikers kritikk."
+        },
+        {
+          "id": 7,
+          "source_line": 128,
+          "status": "none",
+          "labels": [],
+          "note": "Direkte sitat om EUs økonomiske styring."
+        },
+        {
+          "id": 8,
+          "source_line": 130,
+          "status": "none",
+          "labels": [],
+          "note": "Forklarer den siterte politikerens argument."
+        },
+        {
+          "id": 9,
+          "source_line": 131,
+          "status": "none",
+          "labels": [],
+          "note": "Direkte sitat om energi og konkurransekraft."
+        },
+        {
+          "id": 10,
+          "source_line": 136,
+          "status": "none",
+          "labels": [],
+          "note": "Konstaterer at tidligere kollapsprognoser ikke er innfridd."
+        },
+        {
+          "id": 11,
+          "source_line": 138,
+          "status": "none",
+          "labels": [],
+          "note": "Innleder en tilbakeblikkende uttalelse."
+        },
+        {
+          "id": 12,
+          "source_line": 140,
+          "status": "none",
+          "labels": [],
+          "note": "Direkte sitat med erkjennelse av tidligere feil."
+        },
+        {
+          "id": 13,
+          "source_line": 141,
+          "status": "none",
+          "labels": [],
+          "note": "Prognose om utvidelse; framtidspåstand er ikke selvstendig verdinorm."
+        },
+        {
+          "id": 14,
+          "source_line": 146,
+          "status": "none",
+          "labels": [],
+          "note": "Innleder eksempler på nåværende utfordringer."
+        },
+        {
+          "id": 15,
+          "source_line": 148,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver utviklingen i statsgjeld."
+        },
+        {
+          "id": 16,
+          "source_line": 153,
+          "status": "none",
+          "labels": [],
+          "note": "Vurderer gjeldsutvikling som bekymringsfull; ikke nødvendigvis generell ideologisk norm."
+        },
+        {
+          "id": 17,
+          "source_line": 154,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir økonomens forklaring om rentebelastning."
+        },
+        {
+          "id": 18,
+          "source_line": 158,
+          "status": "unknown",
+          "labels": [],
+          "note": "Problemer i skoledriften uttrykker mulig norm om forsvarlig offentlig tjeneste, men framstillingen er primært kausal."
+        },
+        {
+          "id": 19,
+          "source_line": 159,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver demonstrasjoner."
+        },
+        {
+          "id": 20,
+          "source_line": 161,
+          "status": "unknown",
+          "labels": [],
+          "note": "Kontrasten mellom velferd og forsvar kan uttrykke en ressursprioritering, men konkret preferanse er ikke fastslått."
+        },
+        {
+          "id": 21,
+          "source_line": 163,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir finansieringsforpliktelser og krav."
+        },
+        {
+          "id": 22,
+          "source_line": 164,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir en advarsel fra presidenten."
+        },
+        {
+          "id": 23,
+          "source_line": 170,
+          "status": "unknown",
+          "labels": [],
+          "note": "Kritisk framstilling av fordeling av krigskostnader og gevinster; ikke entydig norm om marked eller offentlig styring."
+        },
+        {
+          "id": 24,
+          "source_line": 173,
+          "status": "unknown",
+          "labels": [],
+          "note": "Kritiserer energipolitikkens påståtte følger; det er ikke i seg selv en avvisning av miljøhensyn."
+        },
+        {
+          "id": 25,
+          "source_line": 174,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver sanksjoner og gjengir importopplysninger."
+        },
+        {
+          "id": 26,
+          "source_line": 175,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir framtidig energipolitikk."
+        },
+        {
+          "id": 27,
+          "source_line": 180,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver varslede tiltak og ulike handelspolitiske valg."
+        },
+        {
+          "id": 28,
+          "source_line": 182,
+          "status": "none",
+          "labels": [],
+          "note": "Retorisk overgang til industridata."
+        },
+        {
+          "id": 29,
+          "source_line": 185,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir økonomens industriopplysninger."
+        },
+        {
+          "id": 30,
+          "source_line": 187,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir varslede endringer i bemanning."
+        },
+        {
+          "id": 31,
+          "source_line": 189,
+          "status": "none",
+          "labels": [],
+          "note": "Forutsier energipriseffekt av endret kvotesystem."
+        },
+        {
+          "id": 32,
+          "source_line": 190,
+          "status": "unknown",
+          "labels": [],
+          "note": "Setter klimapolitisk ambisjon opp mot konkurranseevne; normativ prioritering er antydet, ikke entydig."
+        },
+        {
+          "id": 33,
+          "source_line": 195,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver vanskelige forhandlinger."
+        },
+        {
+          "id": 34,
+          "source_line": 197,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir uenighet om langtidsbudsjett."
+        },
+        {
+          "id": 35,
+          "source_line": 198,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver manglende budsjettavklaring."
+        },
+        {
+          "id": 36,
+          "source_line": 200,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir politisk uenighet om klimatiltak."
+        },
+        {
+          "id": 37,
+          "source_line": 202,
+          "status": "none",
+          "labels": [],
+          "note": "Vurderer tidsrammen for videre forhandlinger."
+        },
+        {
+          "id": 38,
+          "source_line": 203,
+          "status": "none",
+          "labels": [],
+          "note": "Avslutter med åpent spørsmål om utviklingen."
+        }
+      ]
+    },
+    {
+      "title": "Stavanger-rektor vil slippe datasentrene løs i kampen om norsk kraft",
+      "medium": "ABC Nyheter",
+      "genre": "Kommentar",
+      "date": "2026-10-04",
+      "url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
+      "source_checked": "2026-12-14",
+      "scope": "Nettuttrekk kontrollert 2026-12-14, linje 112–205. Brødtekst uten ingress, mellomtitler, relaterte lenker, illustrasjoner og den særskilt kildebelagte faktaboksen om datasentre (125–138). Gjengitte forsker- og rektorstandpunkter holdes adskilt fra kommentatorens egne.",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 112,
+          "status": "unknown",
+          "labels": [],
+          "note": "Kritikk av manglende regulering innleder en mulig norm om offentlig kraftprioritering; begrunnelsen kommer senere."
+        },
+        {
+          "id": 2,
+          "source_line": 113,
+          "status": "value",
+          "evidence": "vurdering av samfunnsnytte",
+          "labels": [
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Etterlyser offentlig vurdering av hva begrensede kraftressurser bør brukes til, framfor kø alene."
+        },
+        {
+          "id": 3,
+          "source_line": 115,
+          "status": "unknown",
+          "labels": [],
+          "note": "Negativ vurdering av kraft til kryptoutvinning; ingen sikker generell teknologinorm."
+        },
+        {
+          "id": 4,
+          "source_line": 116,
+          "status": "none",
+          "labels": [],
+          "note": "Framsetter prognose om kraftbalanse og pris."
+        },
+        {
+          "id": 5,
+          "source_line": 118,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir politiske forslag og voteringer."
+        },
+        {
+          "id": 6,
+          "source_line": 122,
+          "status": "none",
+          "labels": [],
+          "note": "Introduserer en deltaker i kraftdebatten."
+        },
+        {
+          "id": 7,
+          "source_line": 124,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir rektorens standpunkt, ikke automatisk skribentens eget."
+        },
+        {
+          "id": 8,
+          "source_line": 140,
+          "status": "none",
+          "labels": [],
+          "note": "Plasserer debattinnlegget i en større politisk sammenheng."
+        },
+        {
+          "id": 9,
+          "source_line": 142,
+          "status": "unknown",
+          "labels": [],
+          "note": "Verdsetter etablert industri indirekte, men avsnittet er hovedsakelig en konsekvensprognose."
+        },
+        {
+          "id": 10,
+          "source_line": 145,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir rektorens argument om strømpris."
+        },
+        {
+          "id": 11,
+          "source_line": 147,
+          "status": "none",
+          "labels": [],
+          "note": "Direkte sitat av rektoren."
+        },
+        {
+          "id": 12,
+          "source_line": 149,
+          "status": "none",
+          "labels": [],
+          "note": "Retorisk spørsmål til rektorens kostnadsargument."
+        },
+        {
+          "id": 13,
+          "source_line": 150,
+          "status": "none",
+          "labels": [],
+          "note": "Kritikk av tallgrunnlaget og gjengivelse av beregninger."
+        },
+        {
+          "id": 14,
+          "source_line": 152,
+          "status": "none",
+          "labels": [],
+          "note": "Supplerer beregningen med andre inntekter."
+        },
+        {
+          "id": 15,
+          "source_line": 153,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir rapporterte utgiftstall."
+        },
+        {
+          "id": 16,
+          "source_line": 155,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver støttefordeling."
+        },
+        {
+          "id": 17,
+          "source_line": 157,
+          "status": "none",
+          "labels": [],
+          "note": "Retorisk innvending mot argument om framtidige generasjoner."
+        },
+        {
+          "id": 18,
+          "source_line": 160,
+          "status": "value",
+          "evidence": "virkninger på sysselsetting og verdiskaping",
+          "labels": [
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Fremmer vurdering av samfunnsøkonomiske virkninger ved offentlig prioritering, ikke arbeid som moralsk plikt."
+        },
+        {
+          "id": 19,
+          "source_line": 162,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir statistikk om kraftbasert verdiskaping."
+        },
+        {
+          "id": 20,
+          "source_line": 164,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir motstående produktivitetsindikator."
+        },
+        {
+          "id": 21,
+          "source_line": 165,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir rapporterte funn fra Teknologirådet."
+        },
+        {
+          "id": 22,
+          "source_line": 167,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir opplysninger om nasjonal verdikjede."
+        },
+        {
+          "id": 23,
+          "source_line": 168,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir forskernes analyse av hvor verdier oppstår."
+        },
+        {
+          "id": 24,
+          "source_line": 171,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver fordeling av verdiskaping i datasenterøkonomien."
+        },
+        {
+          "id": 25,
+          "source_line": 173,
+          "status": "unknown",
+          "labels": [],
+          "note": "Kritikk av internasjonale selskapers skattebidrag; norm om omfordeling eller marked generelt er ikke entydig."
+        },
+        {
+          "id": 26,
+          "source_line": 174,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir opplysninger og uttrykker skepsis om eierforhold."
+        },
+        {
+          "id": 27,
+          "source_line": 176,
+          "status": "none",
+          "labels": [],
+          "note": "Framsetter forklaring om intern finansiering; faktagrunnlag ikke særskilt kontrollert."
+        },
+        {
+          "id": 28,
+          "source_line": 179,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir forskeres oppfordring."
+        },
+        {
+          "id": 29,
+          "source_line": 181,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir forskernes argument om verdifordeling."
+        },
+        {
+          "id": 30,
+          "source_line": 182,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir forskernes beregninger."
+        },
+        {
+          "id": 31,
+          "source_line": 184,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir forskernes økonomiske vurdering."
+        },
+        {
+          "id": 32,
+          "source_line": 187,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver overlapp mellom debattantenes interesser."
+        },
+        {
+          "id": 33,
+          "source_line": 189,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir rektorens kombinasjon av markedsstyring og statlig regulering."
+        },
+        {
+          "id": 34,
+          "source_line": 194,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir rektorens beskrivelse av verdikjeden."
+        },
+        {
+          "id": 35,
+          "source_line": 196,
+          "status": "none",
+          "labels": [],
+          "note": "Direkte sitat fra rektor."
+        },
+        {
+          "id": 36,
+          "source_line": 197,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir rektorens råd."
+        },
+        {
+          "id": 37,
+          "source_line": 199,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir rektorens reguleringsforslag."
+        },
+        {
+          "id": 38,
+          "source_line": 200,
+          "status": "none",
+          "labels": [],
+          "note": "Direkte sitat fra rektor."
+        },
+        {
+          "id": 39,
+          "source_line": 202,
+          "status": "none",
+          "labels": [],
+          "note": "Vurderer mulig rettslig begrensning."
+        },
+        {
+          "id": 40,
+          "source_line": 203,
+          "status": "none",
+          "labels": [],
+          "note": "Etterlyser politiske avklaringer, uten egen ytterligere akse."
+        },
+        {
+          "id": 41,
+          "source_line": 205,
+          "status": "value",
+          "evidence": "markedet til en tjener, og ikke herre",
+          "labels": [
+            {
+              "axis": "market",
+              "stance": "critique"
+            },
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Formulerer politisk styring som overordnet markedets selvstendige allokering; ikke generell avvisning av alle markeder."
+        }
+      ]
+    },
+    {
+      "title": "Min fiendes fiende",
+      "medium": "Dagsavisen",
+      "genre": "Kommentar",
+      "date": "2026-12-05",
+      "url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
+      "source_checked": "2026-12-14",
+      "scope": "Nettuttrekk kontrollert 2026-12-14, linje 65–97. Brødtekst uten ingress, uthevet gjentakelse på linje 69, medieinnbygging og relatert lenke. Direkte sitat og ironiske gjengivelser holdes adskilt fra egen norm.",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 65,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir en typisk turistreaksjon."
+        },
+        {
+          "id": 2,
+          "source_line": 66,
+          "status": "none",
+          "labels": [],
+          "note": "Anekdote om en kulturell opplevelse."
+        },
+        {
+          "id": 3,
+          "source_line": 68,
+          "status": "none",
+          "labels": [],
+          "note": "Utbroderer anekdoten med ironisk distanse."
+        },
+        {
+          "id": 4,
+          "source_line": 71,
+          "status": "unknown",
+          "labels": [],
+          "note": "Kritiserer historisk ubevissthet; historisk ansvar er ikke entydig dekket av aksene."
+        },
+        {
+          "id": 5,
+          "source_line": 72,
+          "status": "none",
+          "labels": [],
+          "note": "Historisk fortelling om religiøs forfølgelse; ikke støtte til religiøse normer."
+        },
+        {
+          "id": 6,
+          "source_line": 73,
+          "status": "none",
+          "labels": [],
+          "note": "Historisk framstilling av ekspansjon."
+        },
+        {
+          "id": 7,
+          "source_line": 74,
+          "status": "unknown",
+          "labels": [],
+          "note": "Kritiserer ekskluderende identitetspolitikk; en bestemt norm om nasjon eller likhet er ikke entydig isolert i blokken."
+        },
+        {
+          "id": 8,
+          "source_line": 76,
+          "status": "none",
+          "labels": [],
+          "note": "Ironisk kommentar til historiske og politiske symboler."
+        },
+        {
+          "id": 9,
+          "source_line": 77,
+          "status": "none",
+          "labels": [],
+          "note": "Kritiserer andre debattanters risikoprioritering."
+        },
+        {
+          "id": 10,
+          "source_line": 80,
+          "status": "none",
+          "labels": [],
+          "note": "Forklarer valg av debattant som eksempel; ingen egen aksekoding."
+        },
+        {
+          "id": 11,
+          "source_line": 81,
+          "status": "value",
+          "evidence": "kampen for demokratiet overskygger våre politiske uenigheter",
+          "labels": [
+            {
+              "axis": "freedom",
+              "stance": "support"
+            }
+          ],
+          "note": "Uttrykker demokratisk frihet og pluralisme som felles overordnet prioritet; ikke en personklassifisering."
+        },
+        {
+          "id": 12,
+          "source_line": 82,
+          "status": "none",
+          "labels": [],
+          "note": "Kritiserer reaksjon på et valgutfall; ingen ytterligere norm isolert."
+        },
+        {
+          "id": 13,
+          "source_line": 83,
+          "status": "none",
+          "labels": [],
+          "note": "Drøfter forbindelsen mellom historisk og moderne politisk bevegelse."
+        },
+        {
+          "id": 14,
+          "source_line": 84,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir uttalelser fra politikere."
+        },
+        {
+          "id": 15,
+          "source_line": 85,
+          "status": "none",
+          "labels": [],
+          "note": "Fortolker partilederens historiske sammenligning."
+        },
+        {
+          "id": 16,
+          "source_line": 87,
+          "status": "none",
+          "labels": [],
+          "note": "Kritisk framstilling av debattantens argumenter; ikke tilskrevet som skribentens egne."
+        },
+        {
+          "id": 17,
+          "source_line": 88,
+          "status": "none",
+          "labels": [],
+          "note": "Ironisk utsagn, ikke støtte til det som omtales."
+        },
+        {
+          "id": 18,
+          "source_line": 92,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir motpartens vurdering av framtidige valg."
+        },
+        {
+          "id": 19,
+          "source_line": 93,
+          "status": "unknown",
+          "labels": [],
+          "note": "Demokratisk risiko og normalisering av autoritære ideer problematiseres; den særskilte demokratiaksen mangler."
+        },
+        {
+          "id": 20,
+          "source_line": 94,
+          "status": "unknown",
+          "labels": [],
+          "note": "Negativ vurdering av et historisk monument og omtale av minnearbeid; historisk ansvar er ikke en etablert akse."
+        },
+        {
+          "id": 21,
+          "source_line": 95,
+          "status": "none",
+          "labels": [],
+          "note": "Erkjenner usikkerhet om utviklingen."
+        },
+        {
+          "id": 22,
+          "source_line": 96,
+          "status": "unknown",
+          "labels": [],
+          "note": "Minnearbeid framheves indirekte; en separat historisk ansvarsakse mangler."
+        },
+        {
+          "id": 23,
+          "source_line": 97,
+          "status": "none",
+          "labels": [],
+          "note": "Kritiserer motpartens prioriteringer med ironi; gjengitte politiske standpunkter er ikke skribentens egne."
         }
       ]
     }
