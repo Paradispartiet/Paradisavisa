@@ -4,8 +4,8 @@
   "method": "manual-rubric-v1",
   "rubric_blob": "22c8602c727fdeed96fddadc867c2397ac1f7ac7",
   "status": "single_review_provisional",
-  "selection": "De to første egne kommentarene i V9s supplerende utvalg. Avgrenset kalibreringsforsøk, ikke representativt.",
-  "limitations": "Én gjennomgang, ingen uavhengig dobbeltkoding. Null betyr uavklart, 0 betyr ikke påvist etter tekstlesning, ikke bevis for fravær. Verdiprofil er separat fra den snevre propagandarubrikken. Ingen offentlig rangering eller samleindeks i denne piloten.",
+  "selection": "De to første egne kommentarene i V9s supplerende utvalg. Avgrenset kalibreringsforsøk, ikke representativt. V11: første fire åpne eksterne artikler i V7–V8s fastfrosne rekkefølge. Alle er ledere; sammenlignes ikke direkte med egne kommentarer.",
+  "limitations": "Én gjennomgang, ingen uavhengig dobbeltkoding. Null betyr uavklart, 0 betyr ikke påvist etter tekstlesning, ikke bevis for fravær. Verdiprofil er separat fra den snevre propagandarubrikken. Ingen offentlig rangering eller samleindeks i denne piloten. Eksterne originaler er kontrollert via nettsideuttrekk, ikke arkivert med fulltekst eller blob. Gradert utslag er manuell tolkningskandidat.",
   "articles": [
     {
       "title": "NAV-kontoret skal være ditt valg – ikke postnummerets",
@@ -388,6 +388,779 @@
           "id": "scapegoat",
           "level": 0,
           "note": "NAV-ansatte anerkjennes, og problemene beskrives organisatorisk."
+        }
+      ]
+    },
+    {
+      "title": "Vi kjøpslår ikke om norsk statsborgerskap, Frp",
+      "medium": "Dagsavisen",
+      "author": "Dagsavisen mener",
+      "genre": "Leder",
+      "date": "2026-12-11",
+      "url": "https://www.dagsavisen.no/kommentar/vi-kjopslar-ikke-om-norsk-statsborgerskap-frp/10680263",
+      "source_url": "https://www.dagsavisen.no/kommentar/vi-kjopslar-ikke-om-norsk-statsborgerskap-frp/10680263",
+      "source_checked": "2026-12-14",
+      "scope": "Tilgjengelig originalside, lederens brødtekst og overskrift/ingress for overskriftsvurdering. Direkte sitater, uthevede gjentakelser, bildetekst og relatert innhold holdt utenfor egen stemme. Ingen uavhengig faktakontroll.",
+      "values": [
+        "Like statsborgerrettigheter",
+        "Rettssikkerhet",
+        "Statsborgerskap som ikke-økonomisk verdi"
+      ],
+      "ratings": [
+        {
+          "id": "capital",
+          "level": 0,
+          "note": "Penger behandles som utilstrekkelig grunnlag for å gi avkall på en rettighet."
+        },
+        {
+          "id": "labor",
+          "level": 0,
+          "note": "Arbeid omtales i gjengivelsen av et forslag, ikke som mål på menneskeverd."
+        },
+        {
+          "id": "growth",
+          "level": 0,
+          "note": "Ingen vekstnorm."
+        },
+        {
+          "id": "consumer",
+          "level": 0,
+          "note": "Ingen statusnorm knyttet til konsum."
+        },
+        {
+          "id": "individual",
+          "level": 0,
+          "note": "Rettigheten behandles institusjonelt."
+        },
+        {
+          "id": "collective",
+          "level": 0,
+          "note": "Individets rettigheter er sentrale, ikke ubetinget kollektiv forrang."
+        },
+        {
+          "id": "anticapital",
+          "level": 0,
+          "note": "Kritikken gjelder ett økonomisk insentiv, ikke markedet generelt."
+        },
+        {
+          "id": "authority",
+          "level": 0,
+          "note": "Rettighetsvern begrunnes, og partiets forslag kritiseres."
+        },
+        {
+          "id": "moral",
+          "level": 0,
+          "note": "Kritikken gjelder forslaget og politisk seriøsitet, ikke klart påvist moralsk skyld."
+        },
+        {
+          "id": "religious",
+          "level": 0,
+          "note": "Ingen religiøs ramme."
+        },
+        {
+          "id": "nation",
+          "level": 0,
+          "note": "Statsborgerskap diskuteres som lik rett, ikke nasjonal overhøyhet."
+        },
+        {
+          "id": "technology",
+          "level": 0,
+          "note": "Ingen teknologinorm."
+        },
+        {
+          "id": "closure",
+          "level": 0,
+          "note": "Kategorisk norm om like rettigheter, men frivillighet og motpartens forslag omtales; ikke påvist at alle politiske alternativer avvises."
+        },
+        {
+          "id": "sensation",
+          "level": null,
+          "note": "Påstanden om svekkede rettigheter trenger uavhengig juridisk vurdering."
+        },
+        {
+          "id": "clickbait",
+          "level": 0,
+          "note": "Tittelen opplyser saken og standpunktet."
+        },
+        {
+          "id": "drama",
+          "level": null,
+          "note": "Proporsjonalitet i beskrivelsen av konsekvensene krever juridisk kontroll."
+        },
+        {
+          "id": "emotion",
+          "level": 0,
+          "note": "Trygghet og tilhørighet er relevante for statsborgerskap."
+        },
+        {
+          "id": "conflict",
+          "level": 1,
+          "note": "Person- og partikonfrontasjon skjerper innrammingen av en ellers substansiell rettighetsdiskusjon.",
+          "evidence": "litt mer seriøse takter",
+          "evidence_scope": "body"
+        },
+        {
+          "id": "person",
+          "level": 0,
+          "note": "Ingen kjendis- eller personfokus som fortrenger saken."
+        },
+        {
+          "id": "intimacy",
+          "level": 0,
+          "note": "Ingen irrelevant privatlivseksponering."
+        },
+        {
+          "id": "simplify",
+          "level": null,
+          "note": "Om juridiske unntak eller virkninger er utelatt krever kontroll av regelverk og forslag."
+        },
+        {
+          "id": "headline",
+          "level": 0,
+          "note": "Tittel og brødtekst uttrykker samme standpunkt."
+        },
+        {
+          "id": "context",
+          "level": null,
+          "note": "Juridisk dekning er ikke uavhengig kontrollert."
+        },
+        {
+          "id": "speculation",
+          "level": 0,
+          "note": "Foreslåtte virkninger fremstilles i en konkret politisk diskusjon, ikke som spektakulært fremtidsscenario."
+        },
+        {
+          "id": "agenda",
+          "level": 0,
+          "note": "Ingen hemmelig agenda påstås."
+        },
+        {
+          "id": "coordination",
+          "level": 0,
+          "note": "Ingen hemmelig samordning."
+        },
+        {
+          "id": "pattern",
+          "level": 0,
+          "note": "Ingen mønstertvang."
+        },
+        {
+          "id": "motive",
+          "level": null,
+          "note": "Ordvalget om å bli kvitt borgere tolker forslaget; opprinnelig uttalelse må kontrolleres før motivvurdering."
+        },
+        {
+          "id": "skepticism",
+          "level": null,
+          "note": "Krav til egen virkningspåstand versus partiets begrunnelse trenger kildekontroll."
+        },
+        {
+          "id": "unfalsifiable",
+          "level": 0,
+          "note": "Ingen motbevis omtolkes til bevis."
+        },
+        {
+          "id": "generalization",
+          "level": 0,
+          "note": "Ingen enkelthendelse beviser skjult forhold."
+        },
+        {
+          "id": "causal",
+          "level": 0,
+          "note": "Ingen årsak utledet bare fra sammentreff."
+        },
+        {
+          "id": "monopoly",
+          "level": 0,
+          "note": "Ingen sannhetsmonopol."
+        },
+        {
+          "id": "scapegoat",
+          "level": 0,
+          "note": "Kritiserer konkret partiutspill; ingen gruppe gis skyld for alle problemer."
+        }
+      ]
+    },
+    {
+      "title": "God beslutning, Fürst Haugen!",
+      "medium": "Dagsavisen",
+      "author": "Dagsavisen mener",
+      "genre": "Leder",
+      "date": "2026-12-09",
+      "url": "https://www.dagsavisen.no/lederartikler/god-beslutning-fuerst-haugen/10675405",
+      "source_url": "https://www.dagsavisen.no/lederartikler/god-beslutning-fuerst-haugen/10675405",
+      "source_checked": "2026-12-14",
+      "scope": "Tilgjengelig originalside, lederens brødtekst og overskrift/ingress for overskriftsvurdering. Direkte sitater, uthevede gjentakelser, bildetekst og relatert innhold holdt utenfor egen stemme. Ingen uavhengig faktakontroll.",
+      "values": [
+        "Desentralisering",
+        "Offentlig allmennkringkasting",
+        "Beredskap",
+        "Fagkompetanse"
+      ],
+      "ratings": [
+        {
+          "id": "capital",
+          "level": 0,
+          "note": "Økonomisk nytte er én av flere begrunnelser, ikke overordnet verdi."
+        },
+        {
+          "id": "labor",
+          "level": 0,
+          "note": "Arbeidsplasser omtales geografisk, ikke som moralsk plikt."
+        },
+        {
+          "id": "growth",
+          "level": 0,
+          "note": "Effektivitet er underordnet journalistikk og beredskap."
+        },
+        {
+          "id": "consumer",
+          "level": 0,
+          "note": "Ingen konsum- eller statusnorm."
+        },
+        {
+          "id": "individual",
+          "level": 0,
+          "note": "Institusjonell ressursfordeling, ikke individuell skyld."
+        },
+        {
+          "id": "collective",
+          "level": 0,
+          "note": "Offentlig oppgave begrunnes konkret, ikke ubetinget kollektiv forrang."
+        },
+        {
+          "id": "anticapital",
+          "level": 0,
+          "note": "Ingen generell fordømmelse av privat eierskap."
+        },
+        {
+          "id": "authority",
+          "level": 0,
+          "note": "NRKs tidligere sentralisering kritiseres."
+        },
+        {
+          "id": "moral",
+          "level": 0,
+          "note": "Vurderer beslutningens nytte, ikke politiske motstanderes moral."
+        },
+        {
+          "id": "religious",
+          "level": 0,
+          "note": "Ingen religiøs ramme."
+        },
+        {
+          "id": "nation",
+          "level": 0,
+          "note": "Nasjonal beredskap er konkret institusjonell oppgave."
+        },
+        {
+          "id": "technology",
+          "level": 0,
+          "note": "Ingen teknologisk uunngåelighet."
+        },
+        {
+          "id": "closure",
+          "level": 1,
+          "note": "Investeringen omtales som absolutt nødvendig uten at alternative måter å styrke sikkerhetsjournalistikken vurderes.",
+          "evidence": "en absolutt nødvendig investering",
+          "evidence_scope": "body"
+        },
+        {
+          "id": "sensation",
+          "level": null,
+          "note": "Om gevinster er overdrevet må kontrolleres mot faktiske planer og data."
+        },
+        {
+          "id": "clickbait",
+          "level": 0,
+          "note": "Tittelen gir tydelig positiv vurdering; ingressen oppgir beslutningen."
+        },
+        {
+          "id": "drama",
+          "level": null,
+          "note": "Styrken i sikkerhetsretorikken krever kildekontroll."
+        },
+        {
+          "id": "emotion",
+          "level": 0,
+          "note": "Beredskap er relevant for argumentet; ikke påvist irrelevant følelsespress."
+        },
+        {
+          "id": "conflict",
+          "level": 0,
+          "note": "Institusjonelle prioriteringer, ikke personkamp."
+        },
+        {
+          "id": "person",
+          "level": 0,
+          "note": "Navngitt leder knyttes til faktisk beslutning; saken dominerer."
+        },
+        {
+          "id": "intimacy",
+          "level": 0,
+          "note": "Ingen irrelevant privatliv."
+        },
+        {
+          "id": "simplify",
+          "level": 1,
+          "note": "Flere antatte gevinster fremheves uten å behandle mulige omstillingskostnader eller avveininger for andre redaksjonelle tilbud.",
+          "evidence": "Det er god forretning for NRK",
+          "evidence_scope": "body"
+        },
+        {
+          "id": "headline",
+          "level": 0,
+          "note": "Tittelens støtte er dekkende for teksten."
+        },
+        {
+          "id": "context",
+          "level": 1,
+          "note": "En generell påstand om distriktsvirkninger underbygges ikke med undersøkelse eller tall i teksten.",
+          "evidence": "en positiv effekt på distriktene",
+          "evidence_scope": "body"
+        },
+        {
+          "id": "speculation",
+          "level": 0,
+          "note": "Ingen spekulativ katastrofedramaturgi påvist."
+        },
+        {
+          "id": "agenda",
+          "level": 0,
+          "note": "Ingen hemmelig agenda."
+        },
+        {
+          "id": "coordination",
+          "level": 0,
+          "note": "Ingen hemmelig samordning."
+        },
+        {
+          "id": "pattern",
+          "level": 0,
+          "note": "Ingen mønstertvang."
+        },
+        {
+          "id": "motive",
+          "level": 0,
+          "note": "Ingen skjult motivpåstand."
+        },
+        {
+          "id": "skepticism",
+          "level": null,
+          "note": "Ulike beviskrav må vurderes gjennom kildekontroll."
+        },
+        {
+          "id": "unfalsifiable",
+          "level": 0,
+          "note": "Ingen selvbekreftende argumentasjon."
+        },
+        {
+          "id": "generalization",
+          "level": 0,
+          "note": "Ingen enkelthendelse beviser skjult forhold."
+        },
+        {
+          "id": "causal",
+          "level": 0,
+          "note": "Ingen sammentreff brukes alene som årsaksbevis."
+        },
+        {
+          "id": "monopoly",
+          "level": 0,
+          "note": "Ingen sannhetsmonopol."
+        },
+        {
+          "id": "scapegoat",
+          "level": 0,
+          "note": "Ingen syndebukkforklaring."
+        }
+      ]
+    },
+    {
+      "title": "Riktig av regjeringen å kjempe for innleieforbudet",
+      "medium": "Dagsavisen",
+      "author": "Dagsavisen mener",
+      "genre": "Leder",
+      "date": "2026-11-30",
+      "url": "https://www.dagsavisen.no/kommentar/riktig-av-regjeringen-a-kjempe-for-innleieforbudet/10659453",
+      "source_url": "https://www.dagsavisen.no/kommentar/riktig-av-regjeringen-a-kjempe-for-innleieforbudet/10659453",
+      "source_checked": "2026-12-14",
+      "scope": "Tilgjengelig originalside, lederens brødtekst og overskrift/ingress for overskriftsvurdering. Direkte sitater, uthevede gjentakelser, bildetekst og relatert innhold holdt utenfor egen stemme. Ingen uavhengig faktakontroll.",
+      "values": [
+        "Fagorganisering",
+        "Arbeidstakervern",
+        "Fast ansettelse",
+        "Regulering av innleie"
+      ],
+      "ratings": [
+        {
+          "id": "capital",
+          "level": 0,
+          "note": "Markedets frihet underordnes konkret arbeidstakervern, ikke opphøyet kapitalideologi."
+        },
+        {
+          "id": "labor",
+          "level": 0,
+          "note": "Gode arbeidsvilkår begrunnes; lønnsarbeid fremstilles ikke som mål på menneskeverd."
+        },
+        {
+          "id": "growth",
+          "level": 0,
+          "note": "Ingen vekst som selvstendig mål."
+        },
+        {
+          "id": "consumer",
+          "level": 0,
+          "note": "Ingen konsum- eller statusnorm."
+        },
+        {
+          "id": "individual",
+          "level": 0,
+          "note": "Problemet forstås gjennom regulering og arbeidsforhold."
+        },
+        {
+          "id": "collective",
+          "level": 0,
+          "note": "Organisering begrunnes med konkrete lønns- og HMS-formål, ikke ubetinget kollektiv forrang."
+        },
+        {
+          "id": "anticapital",
+          "level": 0,
+          "note": "Kritikken gjelder innleieordning, ikke alle private bedrifter."
+        },
+        {
+          "id": "authority",
+          "level": 0,
+          "note": "Rettsavgjørelsen omtales kritisk og begrunnelsen gjengis."
+        },
+        {
+          "id": "moral",
+          "level": 0,
+          "note": "Normative arbeidslivsverdier uten klart påvist skyldtilskrivning til politiske motstandere."
+        },
+        {
+          "id": "religious",
+          "level": 0,
+          "note": "Ingen religiøs ramme."
+        },
+        {
+          "id": "nation",
+          "level": 0,
+          "note": "Norsk arbeidsliv omtales i juridisk sammenheng."
+        },
+        {
+          "id": "technology",
+          "level": 0,
+          "note": "Ingen teknologinorm."
+        },
+        {
+          "id": "closure",
+          "level": 0,
+          "note": "Rettslig motargument anerkjennes; anke er et konkret politisk valg."
+        },
+        {
+          "id": "sensation",
+          "level": null,
+          "note": "Faktiske effekter av innleieforbudet er ikke uavhengig verifisert."
+        },
+        {
+          "id": "clickbait",
+          "level": 0,
+          "note": "Tittelen oppgir saken og avisens standpunkt."
+        },
+        {
+          "id": "drama",
+          "level": null,
+          "note": "Om tapsmetaforen er proporsjonal krever kontroll av dommen."
+        },
+        {
+          "id": "emotion",
+          "level": 0,
+          "note": "Arbeidsforhold og sikkerhet har konkret relevans."
+        },
+        {
+          "id": "conflict",
+          "level": 0,
+          "note": "Juridisk og politisk konflikt er reell; ingen påvist unødvendig personkamp."
+        },
+        {
+          "id": "person",
+          "level": 0,
+          "note": "Ingen personfiksering."
+        },
+        {
+          "id": "intimacy",
+          "level": 0,
+          "note": "Ingen irrelevant privatliv."
+        },
+        {
+          "id": "simplify",
+          "level": 1,
+          "note": "Den positive utviklingen tilskrives skjerpede regler uten å drøfte andre mulige forklaringer eller alternative reguleringsmåter. Dommens motargument gjengis, derfor avgrenset utslag.",
+          "evidence": "Flere arbeidere blir fast ansatt",
+          "evidence_scope": "body"
+        },
+        {
+          "id": "headline",
+          "level": 0,
+          "note": "Tittelen samsvarer med støtte til anke."
+        },
+        {
+          "id": "context",
+          "level": 1,
+          "note": "Påstander om endring i ulovlig innleie mangler tall og kildehenvisning i den tilgjengelige teksten.",
+          "evidence": "antallet tilfeller av ulovlig innleie har avtatt",
+          "evidence_scope": "body"
+        },
+        {
+          "id": "speculation",
+          "level": 0,
+          "note": "Ingen spekulativ dramatisk prognose påvist."
+        },
+        {
+          "id": "agenda",
+          "level": 0,
+          "note": "Ingen skjult agenda."
+        },
+        {
+          "id": "coordination",
+          "level": 0,
+          "note": "Ingen hemmelig samordning."
+        },
+        {
+          "id": "pattern",
+          "level": 0,
+          "note": "Ingen mønstertvang."
+        },
+        {
+          "id": "motive",
+          "level": 0,
+          "note": "Kritikk av praksis uten skjulte motivpåstander."
+        },
+        {
+          "id": "skepticism",
+          "level": null,
+          "note": "Kildekrav til fagbevegelsens erfaringer og motstående belegg trenger særskilt kontroll."
+        },
+        {
+          "id": "unfalsifiable",
+          "level": 0,
+          "note": "Ingen omtolking av motbevis."
+        },
+        {
+          "id": "generalization",
+          "level": 0,
+          "note": "Ingen enkelthendelse brukes som bevis for skjult forhold."
+        },
+        {
+          "id": "causal",
+          "level": null,
+          "note": "Tidsrekkefølgen kan antyde årsak; det er uklart om teksten gjør den til tilstrekkelig bevis."
+        },
+        {
+          "id": "monopoly",
+          "level": 0,
+          "note": "Ingen sannhetsmonopol."
+        },
+        {
+          "id": "scapegoat",
+          "level": 0,
+          "note": "Konkret reguleringskritikk, ikke generell syndebukkforklaring."
+        }
+      ]
+    },
+    {
+      "title": "Godt politisk håndverk",
+      "medium": "Dagsavisen",
+      "author": "Dagsavisen mener",
+      "genre": "Leder",
+      "date": "2026-11-28",
+      "url": "https://www.dagsavisen.no/kommentar/godt-politisk-handverk/10656309",
+      "source_url": "https://www.dagsavisen.no/kommentar/godt-politisk-handverk/10656309",
+      "source_checked": "2026-12-14",
+      "scope": "Tilgjengelig originalside, lederens brødtekst og overskrift/ingress for overskriftsvurdering. Direkte sitater, uthevede gjentakelser, bildetekst og relatert innhold holdt utenfor egen stemme. Ingen uavhengig faktakontroll.",
+      "values": [
+        "Politisk kompromiss",
+        "Offentlig helsetjeneste",
+        "Langsiktig planlegging",
+        "Institusjonell problemløsning"
+      ],
+      "ratings": [
+        {
+          "id": "capital",
+          "level": 0,
+          "note": "Ingen opphøyelse av profitt eller marked."
+        },
+        {
+          "id": "labor",
+          "level": 0,
+          "note": "Heltid og sykefravær omtales som bemanningsvirkemidler, ikke som moralsk menneskeverd."
+        },
+        {
+          "id": "growth",
+          "level": 0,
+          "note": "Effektivisering brukes som middel til helsepersonellkapasitet."
+        },
+        {
+          "id": "consumer",
+          "level": 0,
+          "note": "Ingen konsum- eller statusnorm."
+        },
+        {
+          "id": "individual",
+          "level": 0,
+          "note": "Bemanningsproblem behandles strukturelt."
+        },
+        {
+          "id": "collective",
+          "level": 0,
+          "note": "Kompromiss verdsettes i konkret situasjon, ikke kollektivets ubetingede forrang."
+        },
+        {
+          "id": "anticapital",
+          "level": 0,
+          "note": "Ingen kategorisk markedskritikk."
+        },
+        {
+          "id": "authority",
+          "level": 0,
+          "note": "Politikere evalueres, og forlikets begrensninger erkjennes."
+        },
+        {
+          "id": "moral",
+          "level": 1,
+          "note": "Ansvarlighetsbegrepet kobles til partiers vilje til forlik, og motstandere gis negativ karakteristikk; dette har et moralsk vurderende element.",
+          "evidence": "den borgerlige ansvarligheten",
+          "evidence_scope": "body"
+        },
+        {
+          "id": "religious",
+          "level": 0,
+          "note": "Ingen religiøs norm."
+        },
+        {
+          "id": "nation",
+          "level": 0,
+          "note": "Norsk helsepolitikk omtales uten nasjonal overhøyhet."
+        },
+        {
+          "id": "technology",
+          "level": 0,
+          "note": "KI er ett av mange tiltak."
+        },
+        {
+          "id": "closure",
+          "level": 0,
+          "note": "Teksten erkjenner at enighet ikke løser bemanningsproblemet."
+        },
+        {
+          "id": "sensation",
+          "level": null,
+          "note": "Prognosetallet og krisens omfang er ikke kontrollert mot originalrapporten."
+        },
+        {
+          "id": "clickbait",
+          "level": 0,
+          "note": "Tittelen er generell, men ingressen oppgir politisk emne og vurdering."
+        },
+        {
+          "id": "drama",
+          "level": null,
+          "note": "Proporsjonalitet i krise- og seiermetaforer krever kildekontroll."
+        },
+        {
+          "id": "emotion",
+          "level": 0,
+          "note": "Bemanning og aldring er relevante for saken."
+        },
+        {
+          "id": "conflict",
+          "level": 1,
+          "note": "Politisk samarbeid fremstilles også som strategisk seier og nederlag; dette forskyver noe av oppmerksomheten fra tiltak til partikonflikt.",
+          "evidence": "den store seierherren",
+          "evidence_scope": "body"
+        },
+        {
+          "id": "person",
+          "level": 0,
+          "note": "Helseministeren omtales i sin rolle og forliket er substansen."
+        },
+        {
+          "id": "intimacy",
+          "level": 0,
+          "note": "Ingen irrelevant privatliv."
+        },
+        {
+          "id": "simplify",
+          "level": 1,
+          "note": "Partienes strategiske valg vurderes sterkt uten å gjengi Høyres saklige begrunnelse for å stå utenfor.",
+          "evidence": "spektakulært dårlig strategi av Høyre",
+          "evidence_scope": "body"
+        },
+        {
+          "id": "headline",
+          "level": 0,
+          "note": "Tittelen samsvarer med støtte til det politiske håndverket."
+        },
+        {
+          "id": "context",
+          "level": null,
+          "note": "Rapportens prognoseforutsetninger og opposisjonens begrunnelser krever kildekontroll."
+        },
+        {
+          "id": "speculation",
+          "level": 0,
+          "note": "Risikoen beskrives som en prognose, og løsningen erklæres ikke ferdig."
+        },
+        {
+          "id": "agenda",
+          "level": 0,
+          "note": "Ingen hemmelig agenda."
+        },
+        {
+          "id": "coordination",
+          "level": 0,
+          "note": "Ingen hemmelig samordning."
+        },
+        {
+          "id": "pattern",
+          "level": 0,
+          "note": "Ingen mønstertvang."
+        },
+        {
+          "id": "motive",
+          "level": null,
+          "note": "Karakteristikken av et parti som opportunistisk kan innebære motivtolkning; grunnlag må kontrolleres."
+        },
+        {
+          "id": "skepticism",
+          "level": null,
+          "note": "Sammenlignbare beviskrav til egne og andre partiers argumenter er ikke etablert."
+        },
+        {
+          "id": "unfalsifiable",
+          "level": 0,
+          "note": "Ingen motbevis omtolkes til bekreftelse."
+        },
+        {
+          "id": "generalization",
+          "level": 0,
+          "note": "Ingen enkelthendelse brukes som bevis for skjult forhold."
+        },
+        {
+          "id": "causal",
+          "level": 0,
+          "note": "Ingen tidsrekkefølge alene som årsaksbevis."
+        },
+        {
+          "id": "monopoly",
+          "level": 0,
+          "note": "Ingen sannhetsmonopol."
+        },
+        {
+          "id": "scapegoat",
+          "level": 0,
+          "note": "Ingen gruppe gis skyld for komplekse samfunnsproblemer generelt."
         }
       ]
     }
