@@ -3,14 +3,15 @@ const assert=require("node:assert/strict"),fs=require("node:fs"),crypto=require(
 const {axes}=require("../medieobservatorium/ideology.js");
 const d=require("../medieobservatorium/ideology-external-pilot-2026-12-14.json");
 const main=require("../medieobservatorium/pilot-2026-12-14.json");
+const supplement=require("../medieobservatorium/pilot-supplement-2026-12-14.json");
 const bytes=fs.readFileSync("medieobservatorium/ideology.js");
 assert.equal(d.rubric_blob,crypto.createHash("sha1").update("blob "+bytes.length+"\0").update(bytes).digest("hex"));
 assert.equal(d.kind,"ideologimeter-external-pilot");assert.equal(d.method,"ideology-web-block-v1");
 assert.equal(d.status,"single_review_provisional");
-assert.deepEqual(d.articles.map(a=>a.url),main.articles.filter(a=>a.access==="open_manual").slice(0,6).map(a=>a.url));
+assert.deepEqual(d.articles.map(a=>a.url),[...main.articles.filter(a=>a.access==="open_manual").slice(0,6),...supplement.articles.filter(a=>a.access==="open_manual"&&a.medium!=="Paradisavisa")].map(a=>a.url));
 const axisIds=new Set(axes.map(a=>a[0]));
 for(const a of d.articles){
- assert.equal(a.genre,"Leder");assert.equal(new URL(a.url).protocol,"https:");
+ assert.ok(["Leder","Kommentar"].includes(a.genre));assert.equal(new URL(a.url).protocol,"https:");
  let last=0;
  for(const [i,r] of a.annotations.entries()){
   assert.equal(r.id,i+1);assert.ok(Number.isInteger(r.source_line)&&r.source_line>last);last=r.source_line;
@@ -22,5 +23,5 @@ for(const a of d.articles){
  assert.ok(a.annotations.filter(r=>r.evidence).map(r=>r.evidence).join(" ").trim().split(/\s+/).length<=25);
 }
 const rows=d.articles.flatMap(a=>a.annotations);
-assert.equal(rows.length,50);assert.equal(rows.filter(r=>r.status==="value").length,21);assert.equal(rows.filter(r=>r.status==="unknown").length,2);assert.equal(rows.flatMap(r=>r.labels).length,25);
-console.log("V21: strukturell kontroll av 50 eksterne tekstblokker. Ingen uavhengig kontroll av netttekst eller fortolkning.");
+assert.equal(rows.length,157);assert.equal(rows.filter(r=>r.status==="value").length,26);assert.equal(rows.filter(r=>r.status==="unknown").length,12);assert.equal(rows.flatMap(r=>r.labels).length,30);
+console.log("V22: strukturell kontroll av 157 eksterne tekstblokker. Ingen uavhengig kontroll av netttekst eller fortolkning.");
