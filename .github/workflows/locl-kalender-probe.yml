@@ -7,6 +7,8 @@ on:
       - 'tests/locl-kalender.test.cjs'
       - 'scripts/godkjenn-kalenderimport.cjs'
       - 'tests/godkjenn-kalenderimport.test.cjs'
+      - 'scripts/kalender-kildeendringer.cjs'
+      - 'tests/kalender-kildeendringer.test.cjs'
       - '.github/workflows/locl-kalender-probe.yml'
   workflow_dispatch:
 permissions:
@@ -19,7 +21,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test tests/locl-kalender.test.cjs tests/godkjenn-kalenderimport.test.cjs
+      - run: node --test tests/locl-kalender.test.cjs tests/godkjenn-kalenderimport.test.cjs tests/kalender-kildeendringer.test.cjs
   external-probe:
     if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
