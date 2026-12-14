@@ -16,3 +16,6 @@ Fase 37: Ticketmaster 9/11 tester bestått, to feil i positiv godkjenningsflyt (
 
 ## Fase 40 – Ticketmaster i endringshistorikken
 Utvider kildeavgrenset endringsrapport, oppdateringsforslag, redaksjonell arbeidsflate og historikkvalidator til Ticketmaster-ID-er. Locl beholder tidligere sammenligningsfelt. Ticketmaster-status og uavklarte kildefelt inngår i endringsrapporten; uavklarte kandidater kan ikke godkjennes. Separate source-changes.json i prøveimporten; fravær tolkes aldri som avlysning. Fem nye syntetiske tester. Fase 39 var samordnet med main 5425deb, CI 1/5 ferdig grønn ved kontroll. Ingen eksterne kall, ingen registerendring, ingen automatisk publisering. Ny CI gjenstår.
+
+## Fase 41 – samlet flerkildekontroll
+Fase 40 d0f923e: alle fem CI-jobber bestått, inkludert 17 Ticketmaster-tester, 45 tidligere importtester, historikk og nettleserflyt. Main 5425deb og ingen etterslep ved kontroll. Fem nye flerkildetester dekker godkjenning i samme kandidatpulje, blokkering av dubletter innen puljen, blandede redaksjonelle endringssaker med to historikkjeder, kollisjon ved oppdatering og foreldet/kildebyttet godkjenning. Syntetiske testdata; ingen ekstern kildeaktivitet eller endring i kalenderens 208 oppføringer. Ny CI gjenstår før fletting.

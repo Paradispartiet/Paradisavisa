@@ -5,6 +5,7 @@ on:
       - 'scripts/ticketmaster-kalender.cjs'
       - 'scripts/ticketmaster-probe.cjs'
       - 'tests/ticketmaster-kalender.test.cjs'
+      - 'tests/kalender-flerkilde.test.cjs'
       - 'scripts/godkjenn-kalenderimport.cjs'
       - 'scripts/godkjenn-kalenderoppdateringer.cjs'
       - 'scripts/kalender-kildeendringer.cjs'
@@ -23,4 +24,4 @@ jobs:
         with:
           node-version: '22'
       - run: node --check scripts/ticketmaster-probe.cjs
-      - run: node --test tests/ticketmaster-kalender.test.cjs
+      - run: node --test tests/ticketmaster-kalender.test.cjs tests/kalender-flerkilde.test.cjs
