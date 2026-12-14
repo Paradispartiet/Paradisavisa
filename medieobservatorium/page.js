@@ -171,6 +171,35 @@
    }
   }catch(e){out.textContent="Pilotutvalget kunne ikke lastes.";}
  }
+ async function loadCalibration(){
+  const out=$("mo-calibration");
+  try{
+   const res=await fetch("medieobservatorium/calibration-2026-12-14.json",{credentials:"same-origin"});
+   if(!res.ok)throw Error("Kalibreringen er utilgjengelig.");
+   const d=await res.json();
+   if(d.kind!=="medieobservatorium-calibration"||!Array.isArray(d.articles))throw Error("Ugyldig kalibrering.");
+   const rows=d.articles.flatMap(a=>a.ratings);
+   out.replaceChildren(node("p",d.articles.length+" artikler · "+rows.length+" kriterieposisjoner · "+rows.filter(r=>r.level!==null).length+" foreløpig gradert · "+rows.filter(r=>r.level===null).length+" uavklart."));
+   for(const a of d.articles){
+    const card=node("details"),link=node("a","Originalartikkel"),url=new URL(a.url);
+    if(url.protocol!=="https:")continue;
+    link.href=url.href;link.target="_blank";link.rel="noopener noreferrer";
+    card.append(node("summary",a.title),node("p",a.scope),link,node("p","Uttrykte verdier: "+a.values.join(" · ")));
+    for(const g of groups){
+     const details=node("details"),list=node("ul"),ids=new Set(g.criteria.map(c=>c[0])),ratings=a.ratings.filter(r=>ids.has(r.id));
+     details.append(node("summary",g.name+" · "+ratings.filter(r=>r.level!==null).length+"/"+g.criteria.length+" gradert"));
+     for(const r of ratings){
+      const li=node("li");li.append(node("strong",g.criteria.find(c=>c[0]===r.id)[1]+": "+(r.level===null?"Uavklart":r.level+"/3")),node("p",r.note));
+      if(r.evidence)li.append(node("p","Tekstbelegg ("+(r.evidence_scope==="headline"?"overskrift":"brødtekst")+"): "+r.evidence));
+      list.append(li);
+     }
+     details.append(list);card.append(details);
+    }
+    out.append(card);
+   }
+  }catch(e){out.textContent="Kalibreringsdata kunne ikke lastes.";}
+ }
+ loadCalibration();
  loadPilot();
  loadPilot("mo-supplement","medieobservatorium/pilot-supplement-2026-12-14.json");
  refreshArchive();
