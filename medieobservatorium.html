@@ -12,13 +12,14 @@
 <script defer src="medieobservatorium/archive.js"></script>
 <script defer src="medieobservatorium/premises.js"></script>
 <script defer src="medieobservatorium/dichotomies.js"></script>
+<script defer src="medieobservatorium/arguments.js"></script>
 <script defer src="medieobservatorium/page.js"></script>
 </head>
 <body class="arkiv-side sprak-side">
 <main id="hovedinnhold" class="arkiv-hoved">
 <p class="arkiv-kategori"><a href="sprak.html">Språk og Klisjémeteret</a> / Medieobservatoriet</p>
 <h1>Medieobservatoriet</h1>
-<p class="arkiv-ingress">Tre uavhengige, tekstnære analyseverktøy. Metodepilot V5 – automatiske kandidatsignaler og manuell vurdering, ikke automatisk ideologiklassifisering.</p>
+<p class="arkiv-ingress">Tre uavhengige, tekstnære analyseverktøy. Metodepilot V6 – automatiske kandidatsignaler og manuell vurdering, ikke automatisk ideologiklassifisering.</p>
 <section class="km-panel" aria-labelledby="mo-heading">
 <h2 id="mo-heading">Analyser en artikkel</h2>
 <p>Samme kriterier gjelder alle medier, inkludert Paradisavisa. Velg én sammenhengende tekststemme. Ikke bland journalistens påstander med sitater eller gjengitte motargumenter. Teksten behandles lokalt og lagres ikke.</p>
@@ -37,6 +38,7 @@
 <p id="mo-scan-status" role="status"></p><div id="mo-candidates" aria-live="polite"></div>
 <details><summary>Premissanalyse – mulige underliggende antakelser</summary><p>Forslag til tolkning av signaler, med motlesning og kontrollspørsmål. Dette er ikke bekreftede premisser eller kunnskap om skribentens motiver. Ingen automatisk poenggivning.</p><div id="mo-premises" aria-live="polite"></div></details>
 <details><summary>Dikotomianalyse – alternativer og motsetninger</summary><p>Språklige mønstre fra <a href="https://echonetaha.github.io/AHA-EchoNet/dikotomiatlas.html">Dikotomiatlaset i AHA</a>, med lokale kandidatregler. En motsetning er ikke i seg selv en falsk dikotomi. Funn gir ingen automatiske poeng.</p><div id="mo-dichotomies" aria-live="polite"></div></details>
+<details><summary>Argumentasjonsanalyse – påstander og begrunnelser</summary><p>Språklige markører og mulige argumentledd. En markør beviser ikke at en påstand er sann, at en konklusjon følger, eller at en ideologi ligger bak. Vurder tekststemme og kildebelegg.</p><div id="mo-arguments" aria-live="polite"></div></details>
 <label for="mo-meter">Velg meter</label><select id="mo-meter"></select>
 <div id="mo-criteria"></div>
 <label><input type="checkbox" id="mo-reviewed"> Jeg har gjennomgått hele det valgte tekstutdraget og skilt påstander fra gjengivelse.</label>
