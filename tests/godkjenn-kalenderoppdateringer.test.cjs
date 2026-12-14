@@ -17,3 +17,17 @@ test("manual source cannot be changed",()=>{const q=structuredClone(report);q.ch
 test("duplicate and replayed updates rejected",()=>{assert.throws(()=>proposeUpdates(register,report,[a,a],history,opt));const x=proposeUpdates(register,report,[a],history,opt);assert.throws(()=>proposeUpdates(register,report,[a],x.history,opt),/already recorded/)});
 test("editorial notes explicitly reconfirmed or removed",()=>{const r={...register,events:[{...old,timeNote:"Old note"},manual]},q=reportFor(r),p=approvalFor(q.changes[0]);assert.throws(()=>proposeUpdates(r,q,[p],history,opt),/note requires/);const x=proposeUpdates(r,q,[{...p,editorialNotes:{timeNote:null}}],history,opt);assert.equal(x.register.events[0].timeNote,undefined);assert.equal(x.history.entries[0].previous.timeNote,"Old note")});
 test("recheck against other published arrangements",()=>{const r={...register,events:[old,{...fresh,id:"manual",source:"Arrangør"}]},q=reportFor(r);assert.throws(()=>proposeUpdates(r,q,[approvalFor(q.changes[0])],history,opt),/conflicts/)});
+
+
+test("fase 84: source updates preserve an explicit editorial publication hold",()=>{
+ const held={...old,publicationStatus:"review-required",publicationNote:"Arrangørkilde må avklares."};
+ const r={...register,events:[held,manual]},q=reportFor(r),p=approvalFor(q.changes[0]);
+ const x=proposeUpdates(r,q,[p],history,opt);
+ assert.equal(x.register.events[0].time,"19:00");
+ assert.equal(x.register.events[0].publicationStatus,held.publicationStatus);
+ assert.equal(x.register.events[0].publicationNote,held.publicationNote);
+ assert.deepEqual(require("../kulturkalender.js").publicEvents(x.register.events),[manual]);
+ assert.equal(x.history.entries[0].next.publicationStatus,"review-required");
+ assert.equal(x.history.entries[0].previous.publicationNote,held.publicationNote);
+ assert.deepEqual(x.register.events[1],manual);
+});
