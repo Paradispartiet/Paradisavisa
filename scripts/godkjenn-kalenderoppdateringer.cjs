@@ -29,7 +29,7 @@ function proposeUpdates(register,report,approvals,history,{today=osloDate()}={})
   const changeId=fingerprint({id:old.id,previousHash:x.previousHash,candidateHash:x.candidateHash});
   if(historyIds.has(changeId))throw Error("Update already recorded");
   historyIds.add(changeId);
-  additions.push({changeId,id:old.id,checked:today,reviewer:a.reviewer.trim(),organizerUrl:approved.organizerUrl,previousHash:x.previousHash,candidateHash:x.candidateHash,nextHash:fingerprint(next),changes:verified.changes[0].changes,previous:old,next});
+  additions.push({changeId,id:old.id,checked:today,reviewer:a.reviewer.trim(),organizerUrl:approved.organizerUrl,previousHash:x.previousHash,candidateHash:x.candidateHash,nextHash:fingerprint(next),changes:verified.changes[0].changes,previous:old,candidate:fresh,next});
   events=events.map(e=>e.id===old.id?next:e);
  }
  return {register:{...register,events},history:{...history,entries:[...history.entries,...additions]},updated:additions.length,unchanged:events.length-additions.length,publication:"preview only"};

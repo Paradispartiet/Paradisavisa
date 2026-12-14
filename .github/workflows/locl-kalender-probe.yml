@@ -11,6 +11,10 @@ on:
       - 'tests/kalender-kildeendringer.test.cjs'
       - 'scripts/godkjenn-kalenderoppdateringer.cjs'
       - 'tests/godkjenn-kalenderoppdateringer.test.cjs'
+      - 'scripts/kalender-historikk.cjs'
+      - 'tests/kalender-historikk.test.cjs'
+      - 'redaksjon/kalender-endringshistorikk.json'
+      - 'data/kulturkalender.json'
       - '.github/workflows/locl-kalender-probe.yml'
   workflow_dispatch:
 permissions:
@@ -20,10 +24,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test tests/locl-kalender.test.cjs tests/godkjenn-kalenderimport.test.cjs tests/kalender-kildeendringer.test.cjs tests/godkjenn-kalenderoppdateringer.test.cjs
+      - run: node --test tests/locl-kalender.test.cjs tests/godkjenn-kalenderimport.test.cjs tests/kalender-kildeendringer.test.cjs tests/godkjenn-kalenderoppdateringer.test.cjs tests/kalender-historikk.test.cjs
+      - run: node scripts/kalender-historikk.cjs
+      - if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: node scripts/kalender-historikk.cjs "$BASE_SHA"
   external-probe:
     if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
