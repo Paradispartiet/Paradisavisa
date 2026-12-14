@@ -396,3 +396,7 @@ V76: 11 nye tekstetterkontroller 2020–2023 (10 direkte digitale tekststeder og
 ## Klisjétidslinjen – V77: 837 etterkontroller
 
 V77: 17 nye tekstetterkontroller 2022–2026 (9 direkte digitale tekststeder, 7 offentlige primærtekster og ett sekundærbelegg fra podkastkatalog). Skiller overskrift, indirekte tale, grammatisk variant, svardato, republisering og gjengitt uttalelse fra dokumentert faktapåstand. Kirken.no ga 404, HansPetter.info og Talentech blokkerte innsyn; disse punktene er ikke oppgradert. Ingen lyd- eller fysisk originalkollasjon. 837 etterkontroller, 337 originalspråklige digitale utgaver, 107 offentlige primærtekster og 379 sekundærbelegg. Alle 1000 punkter, 187 vandringer, 20 familier og tidligere kilder beholdt ved strukturell likhetskontroll.
+
+## Klisjétidslinjen – V78: 855 etterkontroller
+
+V78: 18 nye kildeetterkontroller av punkter datert 1926–2016 (8 direkte digitale tekststeder, 8 sekundærbelegg, én oversettelse og én offentlig primærtekst). Bibliografisk tittelbelegg, retrospektiv datering, senere sitat, separat kommentar og originaltekst holdes fra hverandre. To uttrykk deler samme artikkeltittel fra 1978; ikke uavhengige kilder. Originalutgaver og opptak ikke kollasjonert. 855 registrerte etterkontroller; 345 originalspråklige digitale utgaver, 387 sekundærbelegg, 108 offentlige primærtekster og 9 oversettelser. Alle 1000 punkter, 187 vandringer, 20 familier og tidligere kilder beholdt ved strukturell likhetskontroll.
