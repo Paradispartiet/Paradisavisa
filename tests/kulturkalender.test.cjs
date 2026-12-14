@@ -59,3 +59,19 @@ test("fase 83: Frank Znort har separate arrangørsider og dokumentert første se
  assert.equal(events.length,16);assert.equal(new Set(events.map(e=>e.url)).size,16);
  assert.ok(events.every(e=>e.time==="16:30"&&e.price===0&&e.timeNote.includes("15:00")&&e.timeNote.includes("20:30")));
 });
+
+
+test("fase 85: integrasjonseksport samsvarer med kalenderen og utelater redaksjonelle kandidater",()=>{
+ const {exportPublicCalendar}=require("../scripts/eksporter-kulturkalender.cjs");
+ const {publicEvents}=require("../kulturkalender.js");
+ const snapshot=JSON.stringify(data);
+ const exported=exportPublicCalendar(data);
+ assert.deepEqual(exported.events.map(e=>e.id),publicEvents(data.events).map(e=>e.id));
+ assert.ok(exported.events.every(e=>!Object.hasOwn(e,"publicationStatus")&&!Object.hasOwn(e,"publicationNote")));
+ assert.equal(JSON.stringify(data),snapshot);
+ assert.deepEqual(exported.categories,data.categories);
+ const sample={...data,events:[{id:"legacy"},{id:"approved",publicationStatus:"approved",publicationNote:"internal"},{id:"held",publicationStatus:"review-required"},{id:"unknown",publicationStatus:"unrecognized"}]};
+ assert.deepEqual(exportPublicCalendar(sample).events,[{id:"legacy"},{id:"approved"}]);
+ assert.throws(()=>exportPublicCalendar({...sample,events:[{id:"x"},{id:"x"}]}),/duplicate/);
+ assert.throws(()=>exportPublicCalendar({events:[]}),/Invalid/);
+});
