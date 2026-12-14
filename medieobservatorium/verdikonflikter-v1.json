@@ -1,0 +1,311 @@
+{
+  "schema": 1,
+  "kind": "paradisavisa.value-conflicts",
+  "version": "value-conflicts-v1",
+  "status": "method_pilot",
+  "source": {
+    "repository": "EchoNetAHA/AHA-EchoNet",
+    "path": "knowledge/dikotomiatlas/updates/2026-12-13-v17/data/leksikon/sprak/dikotomiatlas/preview.json",
+    "blob": "043579aa48a1e59629d6b8b42fdcc9a8fad33e82",
+    "status": "editorial_preview"
+  },
+  "value_atlas": {
+    "path": "medieobservatorium/verdiatlas-v1.json",
+    "blob": "70409398b6fd54294b095191647e8f63e508d7fa"
+  },
+  "policy": {
+    "automatic_conflict_detection": false,
+    "automatic_scoring": false,
+    "cooccurrence_is_conflict": false,
+    "source_evidence_required": true,
+    "person_classification": false
+  },
+  "entries": [
+    {
+      "id": "freedom_control",
+      "name": "Frihet og kontroll",
+      "left": "freedom",
+      "right": "security",
+      "relation": "conditional_tension",
+      "question": "Når beskytter kontroll andres frihet, og når begrenser den selvbestemmelse?",
+      "alternative": "Kontroll med maktutøvelse kan styrke friheten; skille mellom beskyttelse og inngrep.",
+      "status": "method_candidate",
+      "aha_link": {
+        "id": "general:institusjonell_kontroll_subkulturell_frihet",
+        "collection": "articles",
+        "poles": [
+          "Institusjonell kontroll",
+          "subkulturell frihet"
+        ],
+        "relation_type": "analytisk_skille",
+        "source_status": "editorial_draft",
+        "link_type": "related_not_equivalent",
+        "note": "Beslektet eksempel på institusjonell kontroll og frihet, ikke en identisk generell akse."
+      }
+    },
+    {
+      "id": "efficiency_robustness",
+      "name": "Effektivitet og robusthet",
+      "left": "growth",
+      "right": "maintenance",
+      "relation": "resource_tradeoff",
+      "question": "Går effektivisering på bekostning av reservekapasitet, vedlikehold eller evne til å håndtere avvik?",
+      "alternative": "Forebyggende vedlikehold kan både redusere kostnader og øke robusthet.",
+      "status": "method_candidate",
+      "aha_link": {
+        "id": "general:kortsiktig_utbygging_langsiktig_robusthet",
+        "collection": "articles",
+        "poles": [
+          "Kortsiktig utbygging",
+          "langsiktig robusthet"
+        ],
+        "relation_type": "analytisk_skille",
+        "source_status": "editorial_draft",
+        "link_type": "related_not_equivalent",
+        "note": "Beslektet eksempel på tidsavgrenset utvikling og robusthet."
+      }
+    },
+    {
+      "id": "growth_ecology",
+      "name": "Vekst og økologiske grenser",
+      "left": "growth",
+      "right": "ecology",
+      "relation": "conditional_tension",
+      "question": "Er økonomisk vekst knyttet til økt fysisk ressursbruk, eller kan målene forenes under angitte betingelser?",
+      "alternative": "Skill økonomisk verdi fra materialstrømmer; dokumenter konsekvensene i stedet for å anta frikobling.",
+      "status": "method_candidate",
+      "aha_link": null
+    },
+    {
+      "id": "individual_institution",
+      "name": "Individuelt og institusjonelt ansvar",
+      "left": "individual",
+      "right": "public",
+      "relation": "responsibility_allocation",
+      "question": "Hvem forventes å handle, bære kostnad eller forebygge problemet?",
+      "alternative": "Individuelt ansvar og offentlige forpliktelser kan være komplementære.",
+      "status": "method_candidate",
+      "aha_link": {
+        "id": "oppp_081e88f893d798d9",
+        "collection": "candidates",
+        "poles": [
+          "individuelt ansvar",
+          "institusjonelt mønster"
+        ],
+        "relation_type": null,
+        "source_status": "unreviewed",
+        "link_type": "related_not_equivalent",
+        "note": "Kandidat om individuelt ansvar og institusjonelle mønstre; ikke en godkjent synonymkobling."
+      }
+    },
+    {
+      "id": "profit_capacity",
+      "name": "Lønnsomhet og materiell produksjonskapasitet",
+      "left": "market",
+      "right": "material_capacity",
+      "relation": "resource_tradeoff",
+      "question": "Prioriteres regnskapsmessig avkastning foran faktisk evne til å levere nødvendige varer og tjenester?",
+      "alternative": "Lønnsomhet kan finansiere kapasitet, men penger alene dokumenterer ikke leveranseevne.",
+      "status": "method_candidate",
+      "aha_link": null
+    },
+    {
+      "id": "freedom_equality",
+      "name": "Frihet og likhet",
+      "left": "freedom",
+      "right": "equality",
+      "relation": "conditional_tension",
+      "question": "Hvilken frihet og hvilken likhet gjelder argumentet, og for hvem?",
+      "alternative": "Like rettigheter og reelle muligheter kan gjøre flere friere.",
+      "status": "method_candidate",
+      "aha_link": {
+        "id": "general:frihet_likhet",
+        "collection": "articles",
+        "poles": [
+          "Frihet",
+          "Likhet"
+        ],
+        "relation_type": "normativ_spenning",
+        "source_status": "editorial_draft",
+        "link_type": "related_not_equivalent",
+        "note": "Direkte tematisk forbindelse; AHA-posten er et redaksjonelt utkast."
+      }
+    },
+    {
+      "id": "market_public",
+      "name": "Marked og offentlig styring",
+      "left": "market",
+      "right": "public",
+      "relation": "possible_false_dichotomy",
+      "question": "Fremstilles marked og stat som eneste alternativer, eller vurderes ulike blandingsformer?",
+      "alternative": "Offentlig regulering og privat leveranse kan sameksistere.",
+      "status": "method_candidate",
+      "aha_link": {
+        "id": "general:stat_marked",
+        "collection": "articles",
+        "poles": [
+          "Stat",
+          "Marked"
+        ],
+        "relation_type": "mulig_falsk_dikotomi",
+        "source_status": "editorial_draft",
+        "link_type": "related_not_equivalent",
+        "note": "Direkte tematisk forbindelse; ingen påstand om nødvendig motsetning."
+      }
+    },
+    {
+      "id": "individual_solidarity",
+      "name": "Individuelt ansvar og solidaritet",
+      "left": "individual",
+      "right": "solidarity",
+      "relation": "responsibility_allocation",
+      "question": "Er ansvaret plassert hos individet, fellesskapet eller begge?",
+      "alternative": "Gjensidige forpliktelser kan støtte personlig handlekraft.",
+      "status": "method_candidate",
+      "aha_link": {
+        "id": "general:individualisme_fellesskapsorientering",
+        "collection": "articles",
+        "poles": [
+          "Individualisme",
+          "Fellesskapsorientering"
+        ],
+        "relation_type": "filosofisk_problem",
+        "source_status": "editorial_draft",
+        "link_type": "related_not_equivalent",
+        "note": "Beslektet filosofisk problem; ansvar er ikke identisk med individualisme."
+      }
+    },
+    {
+      "id": "efficiency_democracy",
+      "name": "Effektivitet og demokratisk prosess",
+      "left": "growth",
+      "right": "democracy",
+      "relation": "procedural_tradeoff",
+      "question": "Hvilke hensyn ved deltakelse og innsyn får mindre eller større plass ved effektivisering?",
+      "alternative": "Åpenhet og medvirkning kan forebygge feil og spare ressurser over tid.",
+      "status": "method_candidate",
+      "aha_link": {
+        "id": "conflict:effektivitet_vs_demokratisk_prosess",
+        "collection": "articles",
+        "poles": [
+          "Effektivitet",
+          "Demokratisk prosess"
+        ],
+        "relation_type": "institusjonell_spenning",
+        "source_status": "editorial_draft",
+        "link_type": "related_not_equivalent",
+        "note": "Direkte tematisk forbindelse."
+      }
+    },
+    {
+      "id": "short_long",
+      "name": "Kortsiktig gevinst og langsiktighet",
+      "left": "market",
+      "right": "long_term",
+      "relation": "temporal_tradeoff",
+      "question": "Hvordan fordeles gevinst og kostnad mellom nåtid og framtid?",
+      "alternative": "Investeringer kan gi lønnsomhet over tid; spesifiser tidshorisonten.",
+      "status": "method_candidate",
+      "aha_link": {
+        "id": "conflict:langsiktig_by_vs_kortsiktig_gevinst",
+        "collection": "articles",
+        "poles": [
+          "Langsiktig byutvikling",
+          "Kortsiktig gevinst"
+        ],
+        "relation_type": "temporal_interessekonflikt",
+        "source_status": "editorial_draft",
+        "link_type": "related_not_equivalent",
+        "note": "Beslektet eksempel fra byutvikling, ikke alle økonomiske beslutninger."
+      }
+    },
+    {
+      "id": "tradition_correction",
+      "name": "Tradisjon og kritisk selvkorreksjon",
+      "left": "cultural_continuity",
+      "right": "self_correction",
+      "relation": "conditional_tension",
+      "question": "Når bevares en praksis, og når bør erfaring eller motbelegg føre til endring?",
+      "alternative": "Kritisk fornyelse kan bevare tradisjonens relevante sider.",
+      "status": "method_candidate",
+      "aha_link": {
+        "id": "general:tradisjon_kritikk",
+        "collection": "articles",
+        "poles": [
+          "Tradisjon",
+          "Kritikk"
+        ],
+        "relation_type": "dialektisk_spenning",
+        "source_status": "editorial_draft",
+        "link_type": "related_not_equivalent",
+        "note": "Beslektet dialektisk spenning."
+      }
+    },
+    {
+      "id": "press_accountability",
+      "name": "Redaksjonell uavhengighet og faglig ansvar",
+      "left": "editorial_independence",
+      "right": "professional_integrity",
+      "relation": "procedural_tradeoff",
+      "question": "Hvordan begrunnes forholdet mellom redaksjonelt handlingsrom og ansvarlig publisering?",
+      "alternative": "Faglige standarder kan være et vern om uavhengighet, ikke et motstykke.",
+      "status": "method_candidate",
+      "aha_link": {
+        "id": "general:ansvarlig_publisering_pressefrihet",
+        "collection": "articles",
+        "poles": [
+          "Ansvarlig publisering",
+          "Pressefrihet"
+        ],
+        "relation_type": "analytisk_skille",
+        "source_status": "editorial_draft",
+        "link_type": "related_not_equivalent",
+        "note": "Direkte tematisk forbindelse, ikke nødvendigvis en konflikt."
+      }
+    },
+    {
+      "id": "truth_power",
+      "name": "Sannhet og maktutøvelse",
+      "left": "truth",
+      "right": "public",
+      "relation": "conditional_tension",
+      "question": "Skilles dokumenterte forhold fra institusjonelle interesser og påstander?",
+      "alternative": "Offentlig styring kan legge til rette for uavhengig kunnskap; ikke anta at myndigheter lyver.",
+      "status": "method_candidate",
+      "aha_link": {
+        "id": "general:makt_sannhet",
+        "collection": "articles",
+        "poles": [
+          "Makt",
+          "Sannhet"
+        ],
+        "relation_type": "analytisk_skille",
+        "source_status": "editorial_draft",
+        "link_type": "related_not_equivalent",
+        "note": "Beslektet analytisk skille; offentlig styring er bare én form for makt."
+      }
+    },
+    {
+      "id": "technology_freedom",
+      "name": "Teknologi og selvbestemmelse",
+      "left": "technology",
+      "right": "freedom",
+      "relation": "conditional_tension",
+      "question": "Fremmes teknologien som frigjørende, begrensende eller begge deler?",
+      "alternative": "Utforming, samtykke og menneskelig overprøving kan endre forholdet.",
+      "status": "method_candidate",
+      "aha_link": {
+        "id": "general:teknologi_som_frigjoring_teknologi_som_kontroll",
+        "collection": "articles",
+        "poles": [
+          "Teknologi som frigjøring",
+          "teknologi som kontroll"
+        ],
+        "relation_type": "analytisk_skille",
+        "source_status": "editorial_draft",
+        "link_type": "related_not_equivalent",
+        "note": "Beslektet analytisk skille."
+      }
+    }
+  ]
+}
