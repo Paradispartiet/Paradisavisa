@@ -2,7 +2,7 @@
   "schema_version": 1,
   "checked_date": "2026-12-13",
   "target": 100,
-  "selection": "Pilot: de to første lederartiklene og de to første kommentarene med eksplisitt egen redaksjonell rolle på hver av de tilgjengelige meningsoversiktene, i kildeorden. Eksterne skribenter utelatt. Ikke et representativt utvalg. Ingen erstatning av utilgjengelige tekster. V18: første to i hver separat sjangeroversikt for BT; Dagsavisen første to ledere og første to dokumenterte interne kommentatorer. BT-uttrekket er eldre enn øvrige aviser. Ikke sammenlign perioder. V19: Dagsavisens lederoversikt plass 3–7, alle beholdt; fire ytterligere kommentarer med dokumentert redaksjonell rolle fra kommentaroversikten. Kommentarutvalget er ikke dokumentert som uttømmende fortløpende utvalg. V20: en supplerende ABC Nyheter-kommentar identifisert i nettsøk; ikke en fortløpende eller representativ sekvens. V22: fem supplerende signerte kommentarer identifisert ved nettsøk, ikke uttømmende kildeorden; ABC Nyheter, Journalisten og Dagens Perspektiv. Eldre ABC-tekst brukes bare i pilot, ikke samme-periode-sammenligning. V23: fire supplerende kommentarer fra nettsøk, ikke en fortløpende sekvens. Vårt Land er fra oktober; Journalistens flerdelte spalte avventer avgrensning; Subjekts Pluss-tekster ikke målt.",
+  "selection": "Pilot: de to første lederartiklene og de to første kommentarene med eksplisitt egen redaksjonell rolle på hver av de tilgjengelige meningsoversiktene, i kildeorden. Eksterne skribenter utelatt. Ikke et representativt utvalg. Ingen erstatning av utilgjengelige tekster. V18: første to i hver separat sjangeroversikt for BT; Dagsavisen første to ledere og første to dokumenterte interne kommentatorer. BT-uttrekket er eldre enn øvrige aviser. Ikke sammenlign perioder. V19: Dagsavisens lederoversikt plass 3–7, alle beholdt; fire ytterligere kommentarer med dokumentert redaksjonell rolle fra kommentaroversikten. Kommentarutvalget er ikke dokumentert som uttømmende fortløpende utvalg. V20: en supplerende ABC Nyheter-kommentar identifisert i nettsøk; ikke en fortløpende eller representativ sekvens. V22: fem supplerende signerte kommentarer identifisert ved nettsøk, ikke uttømmende kildeorden; ABC Nyheter, Journalisten og Dagens Perspektiv. Eldre ABC-tekst brukes bare i pilot, ikke samme-periode-sammenligning. V23: fire supplerende kommentarer fra nettsøk, ikke en fortløpende sekvens. Vårt Land er fra oktober; Journalistens flerdelte spalte avventer avgrensning; Subjekts Pluss-tekster ikke målt. V24: ny supplerende ABC Nyheter-kommentar fra oktober og Vårt Land-kommentar fra september (betalingsmur). Journalisten sin registrerte spalte måles nå avgrenset til hovedkommentaren, ikke de etterfølgende separate nyhetsbrevdelene. Ingen sammenligning på tvers av datoer.",
   "method": "Mål leder og kommentar separat. Dokumenter rolle, dato, kilde og fullteksttilgang; avklar rett til systematisk analyse. Lønnsforhold er ikke dokumentert av byline. Ingen måling av betalingsmur-utdrag. Direkte sitater skilles ut; kandidater kontekstkontrolleres. Nyhetskampanjen fra V16 er separat. Åpen enkeltartikkel kan undersøkes manuelt i avgrenset pilot; ingen systematisk innhenting eller rettighetsavtale påstått.",
   "outlets": [
     {
@@ -527,6 +527,32 @@
       "author": "Danby Choi",
       "role": "Sjefredaktør",
       "role_source": "https://subjekt.no/profiler/danbychoi/",
+      "access": "paywall",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "ABC Nyheter",
+      "genre": "Kommentar",
+      "rank": 3,
+      "title": "Stavanger-rektor vil slippe datasentrene løs i kampen om norsk kraft",
+      "url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
+      "published": "2026-10-04",
+      "author": "Thomas Vermes",
+      "role": "Politisk kommentator",
+      "role_source": "https://www.abcnyheter.no/om-oss/thomas-vermes",
+      "access": "open_manual",
+      "status": "unmeasured"
+    },
+    {
+      "medium": "Vårt Land",
+      "genre": "Kommentar",
+      "rank": 2,
+      "title": "Er denne gjengen virkelig helt enige om alt?",
+      "url": "https://www.vl.no/meninger/er-denne-gjengen-virkelig-helt-enige-om-alt/10535584",
+      "published": "2026-09-21",
+      "author": "Elise Kruse",
+      "role": "Religionsredaktør og stedfortredende sjefredaktør",
+      "role_source": "https://www.vl.no/meninger/er-denne-gjengen-virkelig-helt-enige-om-alt/10535584",
       "access": "paywall",
       "status": "unmeasured"
     }
