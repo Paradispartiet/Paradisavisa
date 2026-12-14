@@ -17,3 +17,7 @@
 ## Pulje 5 – historiske serier
 
 7 nye fagkandidater. SSBs tabell 3 er kontrollert som tabelltekst; FIFA og FN er kontrollert mot offisielle søkeutdrag, der fulltekst ikke var tilgjengelig. Nasjonalbibliotekets musikkavlevering er kontrollert i fulltekst. De to første statistikkseriene har 16 datapunkter og vises i Nyhetsstats, Samfunnsatlaset og Sportsstatistikk. Kildesnapshot, enhet, dekning og kandidatlenker er eksplisitte. Ingen live oppdatering eller AHA-analyse. Redaksjonell godkjenning gjenstår.
+
+## Pulje 6 – 14. desember 2026
+
+Åtte nye fagkandidater med kildebelegg fra FN, Finansdepartementet, SSB, Nasjonalbiblioteket og UCI. FN, SSB og UCI er kontrollert mot offisielle søkeutdrag; Finansdepartementets og Nasjonalbibliotekets overordnede sider er også lest i tilgjengelig fulltekst. Nyhetsstats kan eksportere versjonert redaksjonell kontekst per atlas eller samlet, med separat status for kandidater, godkjente poster og historiske data. Eksport er ikke en import i AHA eller et analysekall. Originalkilder må kontrolleres før analyse.
