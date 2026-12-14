@@ -1640,6 +1640,340 @@
         "sportsstatistikk:uci-worldtour-lisenser-2026-2028",
         "sportsstatistikk:uci-ranking-lisenskriterium"
       ]
+    },
+    {
+      "id": "konfliktatlas:suveren-likhet",
+      "atlas_id": "konfliktatlas",
+      "key": "suveren-likhet",
+      "title": "Staters suverene likhet",
+      "topic": "Internasjonale institusjoner",
+      "summary": "FN-paktens artikkel 2 nr. 1 fastsetter at organisasjonen bygger på medlemsstatenes suverene likhet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FN",
+          "url": "https://www.un.org/about-us/un-charter/chapter-1",
+          "supports": "Artikkel 2 nr. 1"
+        }
+      ],
+      "related_article": {
+        "title": "Støre–Stubb: Den diplomatiske muligheten – og risikoen",
+        "url": "artikler/2026-11-02-store-stubb-diplomatisk-mulighet.html",
+        "date": "2026-11-02"
+      },
+      "related_candidates": [
+        "konfliktatlas:fredelig-tvisteloesning",
+        "konfliktatlas:wienkonvensjonen-1961"
+      ]
+    },
+    {
+      "id": "konfliktatlas:forbud-mot-maktbruk",
+      "atlas_id": "konfliktatlas",
+      "key": "forbud-mot-maktbruk",
+      "title": "FN-paktens forbud mot maktbruk",
+      "topic": "Internasjonal rett",
+      "summary": "Artikkel 2 nr. 4 i FN-pakten pålegger medlemsstatene å avstå fra trusler om eller bruk av makt mot andre staters territorielle integritet eller politiske uavhengighet, eller på annen måte i strid med FN-formålene. Bestemmelsen må leses sammen med paktens øvrige regler, blant annet om selvforsvar og Sikkerhetsrådet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FN",
+          "url": "https://www.un.org/about-us/un-charter/chapter-1",
+          "supports": "Artikkel 2 nr. 4"
+        },
+        {
+          "publisher": "FN",
+          "url": "https://www.un.org/en/about-us/un-charter/full-text",
+          "supports": "Artikkel 51 og kapittel VII"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:suveren-likhet",
+        "konfliktatlas:fns-sikkerhetsraad"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:fjernvarme-konsesjonsplikt",
+      "atlas_id": "samfunnsatlas",
+      "key": "fjernvarme-konsesjonsplikt",
+      "title": "Konsesjonsplikt for fjernvarme",
+      "topic": "Infrastruktur",
+      "summary": "NVE beskriver konsesjonsplikt etter energiloven for fjernvarmeanlegg som leverer til eksterne forbrukere og har en ytelse over 10 MW.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "NVE",
+          "url": "https://www.nve.no/konsesjon/konsesjonsbehandling-av-fjernvarme/",
+          "supports": "Vilkårene for konsesjonsplikt"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:fjernvarmesystem"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:fjernvarme-nettoproduksjon",
+      "atlas_id": "samfunnsatlas",
+      "key": "fjernvarme-nettoproduksjon",
+      "title": "Nettoproduksjon av fjernvarme",
+      "topic": "Infrastruktur",
+      "summary": "SSBs fjernvarmebalanse skiller bruttoproduksjon av varmt vann og damp fra nettoproduksjon etter fratrekk for varme levert til elektrisitetsproduksjon. I 2025 var nettoproduksjonen 7 475 GWh.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 2, brutto- og nettoproduksjon"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:fjernvarmesystem"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:fjernvarme-nettap",
+      "atlas_id": "samfunnsatlas",
+      "key": "fjernvarme-nettap",
+      "title": "Tap i fjernvarmenettet",
+      "topic": "Infrastruktur",
+      "summary": "SSB registrerer distribusjonstap separat fra nettoproduksjon og levert varme. I 2025 var rapportert nettap 898 GWh. Dette er en nasjonal årsverdi, ikke tap ved et bestemt rørbrudd.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 2, nettap"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-nettoproduksjon"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:fjernvarme-levert-2025",
+      "atlas_id": "samfunnsatlas",
+      "key": "fjernvarme-levert-2025",
+      "title": "Fjernvarme levert til forbrukere i 2025",
+      "topic": "Energi",
+      "summary": "I 2025 ble det levert 6 578 GWh fjernvarme til forbrukere i Norge. SSB oppgir at tjenesteytende virksomheter mottok 52,5 prosent og husholdninger 28,3 prosent av leveransene.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 1, total og sektorandeler"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-nettoproduksjon",
+        "samfunnsatlas:fjernvarme-nettap"
+      ]
+    },
+    {
+      "id": "kunstatlas:pliktavlevering-aviser",
+      "atlas_id": "kunstatlas",
+      "key": "pliktavlevering-aviser",
+      "title": "Pliktavlevering av aviser",
+      "topic": "Kulturarv",
+      "summary": "Nasjonalbibliotekets avisspesifikke veiledning oppgir at aviser normalt leveres i ett fysisk eksemplar sammen med den digitale filen som brukes som trykkegrunnlag.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/aviser/",
+          "supports": "Avisenes avleveringsordning"
+        }
+      ],
+      "related_article": {
+        "title": "En ny epoke for Aschehoug",
+        "url": "artikler/2026-12-08-aschehoug-ny-eier-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "kunstatlas:pliktavlevering-prinsipp",
+        "kunstatlas:nettarkivet"
+      ]
+    },
+    {
+      "id": "kunstatlas:pliktavlevering-tidsskrift",
+      "atlas_id": "kunstatlas",
+      "key": "pliktavlevering-tidsskrift",
+      "title": "Pliktavlevering av tidsskrifter",
+      "topic": "Kulturarv",
+      "summary": "Trykte tidsskrifter beregnet for offentlig spredning skal ifølge Nasjonalbibliotekets veiledning avleveres i opptil tre trykte eksemplarer, i tillegg til digital trykkefil.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/tidsskrift/",
+          "supports": "Avlevering av tidsskrifter"
+        }
+      ],
+      "related_article": {
+        "title": "En ny epoke for Aschehoug",
+        "url": "artikler/2026-12-08-aschehoug-ny-eier-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "kunstatlas:pliktavlevering-aviser",
+        "kunstatlas:pliktavlevering-prinsipp"
+      ]
+    },
+    {
+      "id": "kunstatlas:arkivtilgang-og-rettigheter",
+      "atlas_id": "kunstatlas",
+      "key": "arkivtilgang-og-rettigheter",
+      "title": "Tilgang til pliktavleverte aviser",
+      "topic": "Kulturarv",
+      "summary": "At en avis er bevart i Nasjonalbibliotekets samling betyr ikke at den kan leses fritt på nettet. Tilgangen varierer blant annet med rettigheter og formålet med bruken.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tilgang/rettigheter/",
+          "supports": "Tilgangsvilkår for aviser"
+        }
+      ],
+      "related_article": {
+        "title": "En ny epoke for Aschehoug",
+        "url": "artikler/2026-12-08-aschehoug-ny-eier-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "kunstatlas:pliktavlevering-aviser",
+        "kunstatlas:nettarkivet"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:barneidrett-definisjon",
+      "atlas_id": "sportsstatistikk",
+      "key": "barneidrett-definisjon",
+      "title": "Barneidrett i Norges idrettsforbund",
+      "topic": "Idrettspolitikk",
+      "summary": "NIFs barneidrettsbestemmelser gjelder idrettsaktiviteter til og med kalenderåret barnet fyller tolv. Bestemmelsene regulerer konkurranseaktiviteten og skal blant annet begrense reisebelastning og kostnader.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "NIF",
+          "url": "https://www.idrettsforbundet.no/en/tema/barneidrett/bestemmelser-om-barneidrett/",
+          "supports": "Punkt 1 og 2"
+        }
+      ],
+      "related_article": {
+        "title": "Idrettens ledere har i iveren mistet fokus på barna.",
+        "url": "artikler/2025-10-18-nar-systemet-begynner-a-styre-oss.html",
+        "date": "2025-10-18"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "sportsstatistikk:barneidrett-konkurransealder",
+      "atlas_id": "sportsstatistikk",
+      "key": "barneidrett-konkurransealder",
+      "title": "Aldersgrenser i barneidretten",
+      "topic": "Idrettspolitikk",
+      "summary": "NIFs hovedregler åpner for lokale konkurranser fra året barnet fyller seks, regionale fra ni og åpne konkurranser i Norge, Norden og Barentsregionen fra elleve. Godkjente særforbundstilpasninger kan forekomme.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "NIF",
+          "url": "https://www.idrettsforbundet.no/en/tema/barneidrett/bestemmelser-om-barneidrett/",
+          "supports": "Punkt 3 a–c og punkt 5"
+        }
+      ],
+      "related_article": {
+        "title": "Idrettens ledere har i iveren mistet fokus på barna.",
+        "url": "artikler/2025-10-18-nar-systemet-begynner-a-styre-oss.html",
+        "date": "2025-10-18"
+      },
+      "related_candidates": [
+        "sportsstatistikk:barneidrett-definisjon"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:barneidrett-resultatlister",
+      "atlas_id": "sportsstatistikk",
+      "key": "barneidrett-resultatlister",
+      "title": "Resultatlister og premiering i barneidretten",
+      "topic": "Idrettspolitikk",
+      "summary": "NIF åpner for resultatlister, tabeller og rangeringer fra året barnet fyller elleve dersom det er hensiktsmessig. Barn omfattes av mesterskapsforbudet til og med året de fyller tolv. Ved premiering skal alle få premie.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "NIF",
+          "url": "https://www.idrettsforbundet.no/en/tema/barneidrett/bestemmelser-om-barneidrett/",
+          "supports": "Punkt 3 e–g"
+        }
+      ],
+      "related_article": {
+        "title": "Idrettens ledere har i iveren mistet fokus på barna.",
+        "url": "artikler/2025-10-18-nar-systemet-begynner-a-styre-oss.html",
+        "date": "2025-10-18"
+      },
+      "related_candidates": [
+        "sportsstatistikk:barneidrett-definisjon",
+        "sportsstatistikk:barneidrett-konkurransealder"
+      ]
     }
   ]
 }
