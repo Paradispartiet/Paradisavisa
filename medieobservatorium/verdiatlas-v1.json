@@ -1,0 +1,396 @@
+{
+  "schema": 1,
+  "kind": "paradisavisa.value-atlas",
+  "version": "value-atlas-v1",
+  "status": "method_pilot",
+  "legacy_rubric_blob": "75c20fd134f6b51eed5b567d637dfa254c4e9c87",
+  "policy": {
+    "automatic_scoring": false,
+    "retroactive_reclassification": false,
+    "person_classification": false,
+    "original_evidence_required": true
+  },
+  "families": [
+    {
+      "id": "political_economic",
+      "name": "Politisk-økonomiske verdier",
+      "description": "Prioriteringer av ressurser, økonomisk organisering og samfunnets materielle grunnlag."
+    },
+    {
+      "id": "moral_cultural",
+      "name": "Moralsk-kulturelle verdier",
+      "description": "Normer for menneskeverd, tilhørighet, tradisjon og ansvar."
+    },
+    {
+      "id": "epistemic",
+      "name": "Kunnskapsmessige verdier",
+      "description": "Normer for sannhetssøking, dokumentasjon, etterprøving og faglighet."
+    },
+    {
+      "id": "institutional",
+      "name": "Institusjonelle verdier",
+      "description": "Normer for demokrati, rettigheter, kompetanse og varig drift."
+    }
+  ],
+  "axes": [
+    {
+      "id": "market",
+      "name": "Marked og privat eierskap",
+      "family": "political_economic",
+      "definition": "Marked, profitt og privat eierskap verdsettes eller kritiseres som ordningsprinsipp.",
+      "exclude": "Omtale av priser eller et enkelt kjøp.",
+      "origin": "ideology-v1",
+      "status": "legacy_reference",
+      "related": []
+    },
+    {
+      "id": "public",
+      "name": "Offentlig styring",
+      "family": "political_economic",
+      "definition": "Offentlig styring, koordinering eller eierskap framheves som ønsket eller uønsket.",
+      "exclude": "Beskrivelse av en offentlig etat.",
+      "origin": "ideology-v1",
+      "status": "legacy_reference",
+      "related": []
+    },
+    {
+      "id": "labor",
+      "name": "Arbeidsplikt og arbeidsmoral",
+      "family": "political_economic",
+      "definition": "Arbeid som plikt, dyd eller norm for samfunnsdeltakelse.",
+      "exclude": "Sysselsetting som empirisk variabel.",
+      "origin": "ideology-v1",
+      "status": "legacy_reference",
+      "related": []
+    },
+    {
+      "id": "growth",
+      "name": "Vekst og produktivitet",
+      "family": "political_economic",
+      "definition": "Økonomisk vekst eller effektivitet framheves som overordnet mål eller utfordres normativt.",
+      "exclude": "BNP-tall eller produktivitetsmåling alene.",
+      "origin": "ideology-v1",
+      "status": "legacy_reference",
+      "related": []
+    },
+    {
+      "id": "consumption",
+      "name": "Forbruk og materiell status",
+      "family": "political_economic",
+      "definition": "Forbruk eller materiell status verdsettes eller kritiseres som ideal.",
+      "exclude": "Omtale av varer eller levekostnader.",
+      "origin": "ideology-v1",
+      "status": "legacy_reference",
+      "related": []
+    },
+    {
+      "id": "individual",
+      "name": "Individuelt ansvar",
+      "family": "political_economic",
+      "definition": "Ansvar legges normativt på individet eller denne plasseringen utfordres.",
+      "exclude": "En beskrivelse av en persons handling.",
+      "origin": "ideology-v1",
+      "status": "legacy_reference",
+      "related": []
+    },
+    {
+      "id": "solidarity",
+      "name": "Fellesskap og solidaritet",
+      "family": "moral_cultural",
+      "definition": "Gjensidig hjelp, kollektivt ansvar og fellesskap framheves eller kritiseres.",
+      "exclude": "Enhver gruppetilhørighet.",
+      "origin": "ideology-v1",
+      "status": "legacy_reference",
+      "related": []
+    },
+    {
+      "id": "nation",
+      "name": "Nasjonal identitet og suverenitet",
+      "family": "moral_cultural",
+      "definition": "Nasjonal tilhørighet, selvstyre eller nasjonale interesser framheves normativt eller utfordres.",
+      "exclude": "Landnavn og geopolitisk beskrivelse alene.",
+      "origin": "ideology-v1",
+      "status": "legacy_reference",
+      "related": []
+    },
+    {
+      "id": "religion",
+      "name": "Religiøse normer",
+      "family": "moral_cultural",
+      "definition": "Religiøst begrunnede normer framheves eller utfordres.",
+      "exclude": "Omtale av religion eller religiøse institusjoner.",
+      "origin": "ideology-v1",
+      "status": "legacy_reference",
+      "related": []
+    },
+    {
+      "id": "technology",
+      "name": "Teknologi som samfunnsideal",
+      "family": "political_economic",
+      "definition": "Teknologisk utvikling framheves som samfunnsideal eller dens rolle utfordres normativt.",
+      "exclude": "Teknisk forklaring eller omtale av et verktøy.",
+      "origin": "ideology-v1",
+      "status": "legacy_reference",
+      "related": []
+    },
+    {
+      "id": "equality",
+      "name": "Likhet og omfordeling",
+      "family": "political_economic",
+      "definition": "Lik behandling, like muligheter eller omfordeling framheves eller utfordres.",
+      "exclude": "Beskrivende statistikk om ulikhet.",
+      "origin": "ideology-v1",
+      "status": "legacy_reference",
+      "related": []
+    },
+    {
+      "id": "ecology",
+      "name": "Natur og økologiske grenser",
+      "family": "political_economic",
+      "definition": "Naturvern og økologiske begrensninger gis normativ vekt eller utfordres.",
+      "exclude": "Beskrivelse av vær eller ressursmengde.",
+      "origin": "ideology-v1",
+      "status": "legacy_reference",
+      "related": []
+    },
+    {
+      "id": "freedom",
+      "name": "Individuell frihet og selvbestemmelse",
+      "family": "moral_cultural",
+      "definition": "Selvbestemmelse, handlingsrom og frihet gis normativ vekt eller utfordres.",
+      "exclude": "Beskrivelse av tilgjengelige alternativer.",
+      "origin": "ideology-v1",
+      "status": "legacy_reference",
+      "related": []
+    },
+    {
+      "id": "security",
+      "name": "Trygghet, orden og kontroll",
+      "family": "institutional",
+      "definition": "Trygghet, beredskap, orden eller kontroll framheves eller utfordres.",
+      "exclude": "Beskrivelse av risiko eller en ulykke.",
+      "origin": "ideology-v1",
+      "status": "legacy_reference",
+      "related": []
+    },
+    {
+      "id": "historical_memory",
+      "name": "Historisk ansvar og kollektiv hukommelse",
+      "family": "moral_cultural",
+      "definition": "Bevaring, formidling eller bearbeiding av historiske erfaringer gjøres til en norm.",
+      "exclude": "Historiske opplysninger alene; historisk ansvar er ikke det samme som arvet personlig skyld.",
+      "related": [
+        "nation",
+        "cultural_continuity",
+        "restitution"
+      ],
+      "origin": "value-atlas-v1",
+      "status": "candidate_method"
+    },
+    {
+      "id": "restitution",
+      "name": "Oppreisning og anerkjennelse",
+      "family": "moral_cultural",
+      "definition": "Anerkjennelse, reparasjon eller oppreisning etter urett framheves som norm.",
+      "exclude": "Omtale av erstatningsbeløp eller personlige minner uten normativ stillingtaken.",
+      "related": [
+        "historical_memory",
+        "dignity",
+        "rule_of_law"
+      ],
+      "origin": "value-atlas-v1",
+      "status": "candidate_method"
+    },
+    {
+      "id": "cultural_continuity",
+      "name": "Kulturell kontinuitet",
+      "family": "moral_cultural",
+      "definition": "Overføring eller fornyelse av kulturelle uttrykk, språk, tradisjoner og praksiser gis verdi.",
+      "exclude": "Omtale av tradisjon; nasjonal eller religiøs tilhørighet er ikke i seg selv kontinuitetsnorm.",
+      "related": [
+        "historical_memory",
+        "nation"
+      ],
+      "origin": "value-atlas-v1",
+      "status": "candidate_method"
+    },
+    {
+      "id": "dignity",
+      "name": "Menneskeverd og verdighet",
+      "family": "moral_cultural",
+      "definition": "Menneskers iboende verdi, integritet eller verdige behandling gjøres til norm.",
+      "exclude": "En følelsesladet personfortelling alene.",
+      "related": [
+        "freedom",
+        "equality",
+        "restitution"
+      ],
+      "origin": "value-atlas-v1",
+      "status": "candidate_method"
+    },
+    {
+      "id": "truth",
+      "name": "Sannhet og kunnskapsforpliktelse",
+      "family": "epistemic",
+      "definition": "Presisjon, redelig sannhetsframstilling og respekt for dokumenterte forhold gjøres til norm.",
+      "exclude": "En påstand om at noe er sant; selvutnevnt sannhetsmonopol.",
+      "related": [
+        "source_criticism",
+        "authenticity"
+      ],
+      "origin": "value-atlas-v1",
+      "status": "candidate_method"
+    },
+    {
+      "id": "source_criticism",
+      "name": "Kildekritikk og etterprøvbarhet",
+      "family": "epistemic",
+      "definition": "Krav om sporbare kilder, belegg, balansert prøving eller kritisk undersøkelse framheves.",
+      "exclude": "En kildelenke alene eller generell mistillit.",
+      "related": [
+        "truth",
+        "self_correction"
+      ],
+      "origin": "value-atlas-v1",
+      "status": "candidate_method"
+    },
+    {
+      "id": "self_correction",
+      "name": "Selvkorreksjon og intellektuell åpenhet",
+      "family": "epistemic",
+      "definition": "Vilje til å revidere egen vurdering, møte motargumenter eller erkjenne feil framheves.",
+      "exclude": "En endret mening uten uttrykt norm; rent taktisk forbehold.",
+      "related": [
+        "source_criticism",
+        "truth"
+      ],
+      "origin": "value-atlas-v1",
+      "status": "candidate_method"
+    },
+    {
+      "id": "authenticity",
+      "name": "Autentisitet og troverdighet",
+      "family": "epistemic",
+      "definition": "Åpenhet om opphav, menneskelig eller maskinell medvirkning og ekte erfaring framheves.",
+      "exclude": "Tekst skrevet i jeg-form eller omtale av KI.",
+      "related": [
+        "truth",
+        "professional_integrity"
+      ],
+      "origin": "value-atlas-v1",
+      "status": "candidate_method"
+    },
+    {
+      "id": "professional_integrity",
+      "name": "Faglig og profesjonell integritet",
+      "family": "epistemic",
+      "definition": "Faglige standarder, redelig rolleutøvelse og ansvarlig skjønn gjøres til norm.",
+      "exclude": "Yrkesbeskrivelse eller påstand om at en person er flink.",
+      "related": [
+        "authenticity",
+        "competence",
+        "editorial_independence"
+      ],
+      "origin": "value-atlas-v1",
+      "status": "candidate_method"
+    },
+    {
+      "id": "editorial_independence",
+      "name": "Pressefrihet og redaksjonell uavhengighet",
+      "family": "institutional",
+      "definition": "Redaksjonelt handlingsrom, kildevern og uavhengighet av press fra myndigheter eller eiere gis normativ vekt.",
+      "exclude": "Omtale av en avis, et politisk standpunkt eller en rettstvist alene.",
+      "related": [
+        "freedom",
+        "democracy",
+        "professional_integrity"
+      ],
+      "origin": "value-atlas-v1",
+      "status": "candidate_method"
+    },
+    {
+      "id": "democracy",
+      "name": "Demokrati og pluralisme",
+      "family": "institutional",
+      "definition": "Politisk deltakelse, legitim uenighet, maktskifte og demokratiske spilleregler gis normativ vekt.",
+      "exclude": "Et valgresultat eller omtale av partier alene.",
+      "related": [
+        "freedom",
+        "rule_of_law",
+        "editorial_independence"
+      ],
+      "origin": "value-atlas-v1",
+      "status": "candidate_method"
+    },
+    {
+      "id": "rule_of_law",
+      "name": "Rettssikkerhet og ansvarliggjøring",
+      "family": "institutional",
+      "definition": "Forutsigbar lovanvendelse, overprøving, rettferdig prosess og kontroll av makt gjøres til norm.",
+      "exclude": "Gjengivelse av en lovbestemmelse eller en rettsavgjørelse alene.",
+      "related": [
+        "democracy",
+        "restitution"
+      ],
+      "origin": "value-atlas-v1",
+      "status": "candidate_method"
+    },
+    {
+      "id": "competence",
+      "name": "Institusjonell kompetanse",
+      "family": "institutional",
+      "definition": "Evne til faglig forståelse, utførelse, læring og kompetansebevaring i institusjoner verdsettes.",
+      "exclude": "Omtale av en ekspert eller et utdanningsnivå alene.",
+      "related": [
+        "professional_integrity",
+        "material_capacity",
+        "maintenance"
+      ],
+      "origin": "value-atlas-v1",
+      "status": "candidate_method"
+    },
+    {
+      "id": "material_capacity",
+      "name": "Materiell produksjonskapasitet",
+      "family": "political_economic",
+      "definition": "Samfunnets faktiske evne til å produsere, levere og opprettholde nødvendige varer og tjenester gis normativ vekt.",
+      "exclude": "BNP, finansformue eller produksjonstall uten normativ prioritering.",
+      "related": [
+        "growth",
+        "competence",
+        "maintenance"
+      ],
+      "origin": "value-atlas-v1",
+      "status": "candidate_method"
+    },
+    {
+      "id": "maintenance",
+      "name": "Vedlikehold og fornyelse",
+      "family": "institutional",
+      "definition": "Bevaring, reparasjon, fornyelse og reservekapasitet i eksisterende systemer gis normativ vekt.",
+      "exclude": "Omtale av et reparasjonsprosjekt uten verdiutsagn.",
+      "related": [
+        "material_capacity",
+        "competence",
+        "long_term"
+      ],
+      "origin": "value-atlas-v1",
+      "status": "candidate_method"
+    },
+    {
+      "id": "long_term",
+      "name": "Langsiktighet og generasjonsansvar",
+      "family": "institutional",
+      "definition": "Langsiktige virkninger og ansvar for framtidige generasjoner prioriteres normativt.",
+      "exclude": "En prognose eller langsiktig kontrakt alene.",
+      "related": [
+        "maintenance",
+        "ecology",
+        "historical_memory"
+      ],
+      "origin": "value-atlas-v1",
+      "status": "candidate_method"
+    }
+  ],
+  "note": "Taksonomien er et faglig metodeforslag. De 14 eldre aksene er referanser, ikke en omskriving av V1. De 16 nye aksene er ikke empirisk kalibrert. Familiene er navigasjon, ikke gjensidig utelukkende ideologier."
+}
