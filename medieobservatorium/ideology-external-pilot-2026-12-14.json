@@ -4,8 +4,8 @@
   "method": "ideology-web-block-v1",
   "rubric_blob": "75c20fd134f6b51eed5b567d637dfa254c4e9c87",
   "status": "single_review_provisional",
-  "selection": "De første seks åpne eksterne lederartiklene i hovedutvalgets kildeorden. Ingen erstatning.",
-  "limitations": "Samme 14 akser som avsnittspiloten, men nettuttrekkets tekstblokker er ikke verifisert som originale HTML-avsnitt. Linjenummer gjelder det kontrollerte nettuttrekket og er ikke stabile identifikatorer på nettstedet. Kun korte tekstbelegg og begrunnelser, ikke fulltekst eller kildehash. Manuell enkeltkoding, ingen AHA-modellkall, ingen uavhengig dobbeltkoding. Ikke sammenlign prosent med HTML-avsnittspiloten. Uavklart betyr ikke fravær. Normer som faller utenfor de 14 aksene, registreres som uavklart fremfor fravær.",
+  "selection": "De første seks åpne eksterne lederartiklene i hovedutvalgets kildeorden. Ingen erstatning. V22: de tre åpne eksterne tekstene i suppleringsutvalget, i registerrekkefølge.",
+  "limitations": "Samme 14 akser som avsnittspiloten, men nettuttrekkets tekstblokker er ikke verifisert som originale HTML-avsnitt. Linjenummer gjelder det kontrollerte nettuttrekket og er ikke stabile identifikatorer på nettstedet. Kun korte tekstbelegg og begrunnelser, ikke fulltekst eller kildehash. Manuell enkeltkoding, ingen AHA-modellkall, ingen uavhengig dobbeltkoding. Ikke sammenlign prosent med HTML-avsnittspiloten. Uavklart betyr ikke fravær. Normer som faller utenfor de 14 aksene, registreres som uavklart fremfor fravær. Koding gjelder teksten og ikke skribentens personlige politiske eller religiøse tilhørighet. Kilder med ingen påvist aksekoding kan inneholde verdier utenfor rubrikken.",
   "articles": [
     {
       "title": "Vi kjøpslår ikke om norsk statsborgerskap, Frp",
@@ -562,6 +562,818 @@
             }
           ],
           "note": "Støtter regulering og boligbygging for et fungerende leiemarked; avviser ikke markedsmodellen generelt."
+        }
+      ]
+    },
+    {
+      "title": "Min far er et Waisenhusbarn",
+      "medium": "Document.no",
+      "genre": "Kommentar",
+      "date": "2026-12-13",
+      "url": "https://www.document.no/2026/12/13/min-far-er-et-waisenhusbarn",
+      "source_checked": "2026-12-14",
+      "scope": "Nettuttrekk kontrollert 2026-12-14, linje 47–89. Hovedbrødtekst, uten ingress, mellomtitler, illustrasjoner og bildetekster. Personlige vitnesbyrd og gjengitte saksopplysninger holdes adskilt fra normative utsagn. Ingen uavhengig faktakontroll av enkeltsaken.",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 47,
+          "status": "none",
+          "labels": [],
+          "note": "Innleder et personlig vitnesbyrd og beskriver offentlig engasjement."
+        },
+        {
+          "id": 2,
+          "source_line": 52,
+          "status": "none",
+          "labels": [],
+          "note": "Personlig respekt og familiær takknemlighet; ikke en generell ideologisk norm."
+        },
+        {
+          "id": 3,
+          "source_line": 54,
+          "status": "none",
+          "labels": [],
+          "note": "Historisk vitnesbyrd og gjengivelse av erfaringer, ikke en generell verdinorm."
+        },
+        {
+          "id": 4,
+          "source_line": 55,
+          "status": "none",
+          "labels": [],
+          "note": "Biografisk hendelsesbeskrivelse."
+        },
+        {
+          "id": 5,
+          "source_line": 56,
+          "status": "none",
+          "labels": [],
+          "note": "Institusjonshistorie og opplysninger om kompensasjon."
+        },
+        {
+          "id": 6,
+          "source_line": 59,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver en personlig samtale og avvisning av personlig skyldtilskrivning; ikke kodet som generell likhetsnorm."
+        },
+        {
+          "id": 7,
+          "source_line": 60,
+          "status": "none",
+          "labels": [],
+          "note": "Personlig erfaring med anerkjennelse og medfølelse."
+        },
+        {
+          "id": 8,
+          "source_line": 61,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir funn og vitnesbyrd; ikke en selvstendig norm på aksene."
+        },
+        {
+          "id": 9,
+          "source_line": 62,
+          "status": "none",
+          "labels": [],
+          "note": "Historisk vitnesbyrd, ikke en generell norm."
+        },
+        {
+          "id": 10,
+          "source_line": 64,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver etableringen av en støttegruppe."
+        },
+        {
+          "id": 11,
+          "source_line": 65,
+          "status": "unknown",
+          "labels": [],
+          "note": "Oppreisning og anerkjennelse framheves positivt, men beskrivelsen av andres arbeid gir ikke entydig grunnlag for en egen ideologisk akse."
+        },
+        {
+          "id": 12,
+          "source_line": 70,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver en rettslig prosess og videre organisering."
+        },
+        {
+          "id": 13,
+          "source_line": 71,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver utfallet av kompensasjons- og oppreisningsarbeidet."
+        },
+        {
+          "id": 14,
+          "source_line": 74,
+          "status": "none",
+          "labels": [],
+          "note": "Personlig takknemlighet og familiær tilknytning."
+        },
+        {
+          "id": 15,
+          "source_line": 75,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir en omstridt vurdering og avgrenser egen kunnskap."
+        },
+        {
+          "id": 16,
+          "source_line": 76,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver en konsekvens av den gjengitte vurderingen."
+        },
+        {
+          "id": 17,
+          "source_line": 77,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir institusjonens syn, ikke et standpunkt som automatisk tilskrives skribenten."
+        },
+        {
+          "id": 18,
+          "source_line": 78,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir omstridte påstander, ikke ideologisk støtte."
+        },
+        {
+          "id": 19,
+          "source_line": 80,
+          "status": "none",
+          "labels": [],
+          "note": "Personlig tilbakevisning av påstander; ingen generell akse kodet."
+        },
+        {
+          "id": 20,
+          "source_line": 85,
+          "status": "unknown",
+          "labels": [],
+          "note": "Personlig verdi knyttet til sårbarhet og uttrykksfrihet i nære relasjoner; uklart om dette er en bred samfunnsnorm."
+        },
+        {
+          "id": 21,
+          "source_line": 87,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver langvarige følger av historiske overgrep."
+        },
+        {
+          "id": 22,
+          "source_line": 88,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver alvorlige konsekvenser, ikke en ideologisk norm."
+        },
+        {
+          "id": 23,
+          "source_line": 89,
+          "status": "unknown",
+          "labels": [],
+          "note": "Eksplisitt norm om å bevare historisk erfaring i institusjonelt arbeid. Historisk ansvar er foreløpig ikke en egen akse."
+        }
+      ]
+    },
+    {
+      "title": "Milliardprosjektet som sporet av: Da Norge erstattet ingeniørkunst med kontraktsstyring",
+      "medium": "Steigan.no",
+      "genre": "Kommentar",
+      "date": "2026-12-13",
+      "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
+      "source_checked": "2026-12-14",
+      "scope": "Nettuttrekk kontrollert 2026-12-14, linje 52–172. Ingress, mellomtitler, byline, støtteoppfordringer og illustrasjon utelatt. Liste 98–104 behandles sammen med innledning 97 som én tekstblokk. Direkte sitat 72 holdes separat og er ikke kodet som skribentens standpunkt.",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 52,
+          "status": "unknown",
+          "labels": [],
+          "note": "Norm om samfunnets funksjonsevne er tydelig, men kan ikke entydig reduseres til offentlig eierskap eller produktivitetsvekst."
+        },
+        {
+          "id": 2,
+          "source_line": 60,
+          "status": "none",
+          "labels": [],
+          "note": "Refererer en journalistisk avsløring."
+        },
+        {
+          "id": 3,
+          "source_line": 61,
+          "status": "none",
+          "labels": [],
+          "note": "Oppgir kostnadstall og tidsusikkerhet."
+        },
+        {
+          "id": 4,
+          "source_line": 62,
+          "status": "none",
+          "labels": [],
+          "note": "Teknisk forklaring av signalsystem."
+        },
+        {
+          "id": 5,
+          "source_line": 63,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver konsekvenser for togtrafikk og reisende."
+        },
+        {
+          "id": 6,
+          "source_line": 65,
+          "status": "none",
+          "labels": [],
+          "note": "Kritikk av prosjektets resultat, ikke av teknologi som samfunnsideal i seg selv."
+        },
+        {
+          "id": 7,
+          "source_line": 67,
+          "status": "none",
+          "labels": [],
+          "note": "Retorisk spørsmål uten selvstendig norm."
+        },
+        {
+          "id": 8,
+          "source_line": 70,
+          "status": "none",
+          "labels": [],
+          "note": "Innleder en gjengitt myndighetsuttalelse."
+        },
+        {
+          "id": 9,
+          "source_line": 72,
+          "status": "none",
+          "labels": [],
+          "note": "Direkte sitat av myndighetenes standpunkt; ikke skribentens egen norm."
+        },
+        {
+          "id": 10,
+          "source_line": 73,
+          "status": "value",
+          "evidence": "avskaffet diskusjonen om teknologiske alternativer",
+          "labels": [
+            {
+              "axis": "technology",
+              "stance": "critique"
+            }
+          ],
+          "note": "Kritiserer at ett teknologivalg gjøres ufravikelig."
+        },
+        {
+          "id": 11,
+          "source_line": 75,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver binding til tidligere investeringer."
+        },
+        {
+          "id": 12,
+          "source_line": 77,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver selvforsterkende beslutningsmekanismer."
+        },
+        {
+          "id": 13,
+          "source_line": 80,
+          "status": "none",
+          "labels": [],
+          "note": "Funksjonell forklaring av et integrert teknisk system."
+        },
+        {
+          "id": 14,
+          "source_line": 82,
+          "status": "none",
+          "labels": [],
+          "note": "Historisk beskrivelse av en organisasjon."
+        },
+        {
+          "id": 15,
+          "source_line": 83,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver organisatorisk fragmentering."
+        },
+        {
+          "id": 16,
+          "source_line": 85,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver fordelingen av leveranser."
+        },
+        {
+          "id": 17,
+          "source_line": 87,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver en mulig kontraktsmekanisme."
+        },
+        {
+          "id": 18,
+          "source_line": 88,
+          "status": "none",
+          "labels": [],
+          "note": "Systemteoretisk forklaring, ikke i seg selv en ideologisk norm."
+        },
+        {
+          "id": 19,
+          "source_line": 90,
+          "status": "none",
+          "labels": [],
+          "note": "Illustrerer forskjellen mellom kontraktsoppfyllelse og funksjon."
+        },
+        {
+          "id": 20,
+          "source_line": 92,
+          "status": "unknown",
+          "labels": [],
+          "note": "Verdsetter helhetskompetanse, men spørsmålet fastslår ikke entydig hvem som bør eie eller styre systemet."
+        },
+        {
+          "id": 21,
+          "source_line": 95,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver en historisk styringsendring."
+        },
+        {
+          "id": 22,
+          "source_line": 97,
+          "status": "value",
+          "evidence": "robusthet og reservekapasitet",
+          "labels": [
+            {
+              "axis": "security",
+              "stance": "support"
+            }
+          ],
+          "note": "Kontrastlisten gir robusthet og beredskapskapasitet positiv vekt sammenlignet med ensidig kostnadsoptimalisering."
+        },
+        {
+          "id": 23,
+          "source_line": 105,
+          "status": "none",
+          "labels": [],
+          "note": "Drøfter en mulig samlet effekt av reformer."
+        },
+        {
+          "id": 24,
+          "source_line": 107,
+          "status": "none",
+          "labels": [],
+          "note": "Formulerer en risikohypotese."
+        },
+        {
+          "id": 25,
+          "source_line": 110,
+          "status": "none",
+          "labels": [],
+          "note": "Refererer inngåtte forlik."
+        },
+        {
+          "id": 26,
+          "source_line": 112,
+          "status": "none",
+          "labels": [],
+          "note": "Oppfordrer til å undersøke prosjektmodellen; metodisk norm snarere enn ideologisk akse."
+        },
+        {
+          "id": 27,
+          "source_line": 115,
+          "status": "none",
+          "labels": [],
+          "note": "Forklarer et økonomisk begrep."
+        },
+        {
+          "id": 28,
+          "source_line": 117,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver en mulig leverandørbinding."
+        },
+        {
+          "id": 29,
+          "source_line": 118,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver asymmetri mellom leverandør og offentlig bestiller."
+        },
+        {
+          "id": 30,
+          "source_line": 120,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver hvem som bærer kostnaden."
+        },
+        {
+          "id": 31,
+          "source_line": 122,
+          "status": "value",
+          "evidence": "sin egen tekniske kompetanse",
+          "labels": [
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Offentlig egenkompetanse framstilles som nødvendig for en kompetent bestiller."
+        },
+        {
+          "id": 32,
+          "source_line": 124,
+          "status": "none",
+          "labels": [],
+          "note": "Skiller mellom juridisk eierskap og teknologisk beherskelse."
+        },
+        {
+          "id": 33,
+          "source_line": 127,
+          "status": "none",
+          "labels": [],
+          "note": "Foreslår en sammenlignende undersøkelse."
+        },
+        {
+          "id": 34,
+          "source_line": 129,
+          "status": "none",
+          "labels": [],
+          "note": "Avgrenser årsakshypotesen."
+        },
+        {
+          "id": 35,
+          "source_line": 131,
+          "status": "none",
+          "labels": [],
+          "note": "Innleder en undersøkelseshypotese."
+        },
+        {
+          "id": 36,
+          "source_line": 132,
+          "status": "none",
+          "labels": [],
+          "note": "Lister mulige felles mekanismer."
+        },
+        {
+          "id": 37,
+          "source_line": 134,
+          "status": "none",
+          "labels": [],
+          "note": "Avviser utilstrekkelig individforklaring av systemfeil; ikke automatisk en norm om individuelt ansvar."
+        },
+        {
+          "id": 38,
+          "source_line": 136,
+          "status": "none",
+          "labels": [],
+          "note": "Foreslår å undersøke systemforklaring."
+        },
+        {
+          "id": 39,
+          "source_line": 139,
+          "status": "unknown",
+          "labels": [],
+          "note": "Teksten oppgir et eksplisitt teoretisk perspektiv og verdsetter produktivkrefter; dette er ikke uten videre en norm om vekst som mål."
+        },
+        {
+          "id": 40,
+          "source_line": 141,
+          "status": "unknown",
+          "labels": [],
+          "note": "Kritikk av finansielle formuemål, men ikke entydig kritikk av marked eller privat eierskap."
+        },
+        {
+          "id": 41,
+          "source_line": 143,
+          "status": "unknown",
+          "labels": [],
+          "note": "Materiell kapasitet og kompetanse som rikdomsbegrep; aksemessig uavklart."
+        },
+        {
+          "id": 42,
+          "source_line": 144,
+          "status": "unknown",
+          "labels": [],
+          "note": "Funksjonsevne, reparasjon og vedlikehold verdsettes; mangler egen akse."
+        },
+        {
+          "id": 43,
+          "source_line": 146,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver hvor praktisk kompetanse finnes."
+        },
+        {
+          "id": 44,
+          "source_line": 148,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver overføring mellom generasjoner."
+        },
+        {
+          "id": 45,
+          "source_line": 149,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver tid og vilkår for å bygge kompetanse."
+        },
+        {
+          "id": 46,
+          "source_line": 151,
+          "status": "none",
+          "labels": [],
+          "note": "Skiller finansiell vekst fra faktisk produksjonskapasitet."
+        },
+        {
+          "id": 47,
+          "source_line": 153,
+          "status": "none",
+          "labels": [],
+          "note": "Illustrerer kontrasten mellom finansielle midler og tjenestefunksjon."
+        },
+        {
+          "id": 48,
+          "source_line": 155,
+          "status": "none",
+          "labels": [],
+          "note": "Skiller formue fra teknologisk beherskelse."
+        },
+        {
+          "id": 49,
+          "source_line": 158,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver samfunnets nedarvede infrastruktur."
+        },
+        {
+          "id": 50,
+          "source_line": 160,
+          "status": "value",
+          "evidence": "må vedlikeholdes, fornyes og videreutvikles",
+          "labels": [
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Argumenterer for vedvarende oppbygging av samfunnets felles infrastruktur og kompetanse."
+        },
+        {
+          "id": 51,
+          "source_line": 162,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver en mulig konsekvens av manglende vedlikehold."
+        },
+        {
+          "id": 52,
+          "source_line": 163,
+          "status": "none",
+          "labels": [],
+          "note": "Analogi om tap av materiell kapasitet; ikke ytterligere aksekoding uten ny begrunnelse."
+        },
+        {
+          "id": 53,
+          "source_line": 165,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver forskjell mellom regnskap og underliggende funksjon."
+        },
+        {
+          "id": 54,
+          "source_line": 167,
+          "status": "none",
+          "labels": [],
+          "note": "Retorisk konsekvensmarkør."
+        },
+        {
+          "id": 55,
+          "source_line": 169,
+          "status": "none",
+          "labels": [],
+          "note": "Prioriterer et bredere spørsmål fremfor prosjektkostnad alene."
+        },
+        {
+          "id": 56,
+          "source_line": 171,
+          "status": "unknown",
+          "labels": [],
+          "note": "Tydelig norm om samfunnets evne til å opprettholde egne forutsetninger; passer ikke entydig til aksene."
+        },
+        {
+          "id": 57,
+          "source_line": 172,
+          "status": "none",
+          "labels": [],
+          "note": "Avsluttende spørsmål om funksjonell fattigdom; ikke kodet som ytterligere separat norm."
+        }
+      ]
+    },
+    {
+      "title": "Kina vil ikke og kan ikke ta over som hegemon etter USA",
+      "medium": "Steigan.no",
+      "genre": "Kommentar",
+      "date": "2026-12-12",
+      "url": "https://steigan.no/2026/12/kina-vil-ikke-og-kan-ikke-ta-over-som-hegemon-etter-usa/",
+      "source_checked": "2026-12-14",
+      "scope": "Nettuttrekk kontrollert 2026-12-14, linje 56–103. Ingress, mellomtitler, støtteoppfordring og lenkeboks utelatt. Nummererte argumenter 72–77 og punktlisten 66–68 er egne tekstenheter. Ingen uavhengig kontroll av historiske eller geopolitiske påstander.",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 56,
+          "status": "none",
+          "labels": [],
+          "note": "Innledning til en begrunnelse."
+        },
+        {
+          "id": 2,
+          "source_line": 58,
+          "status": "none",
+          "labels": [],
+          "note": "Kulturhistorisk forklaring; ikke en religiøs norm for leseren."
+        },
+        {
+          "id": 3,
+          "source_line": 65,
+          "status": "none",
+          "labels": [],
+          "note": "Innleder påberopt historisk støtte."
+        },
+        {
+          "id": 4,
+          "source_line": 66,
+          "status": "none",
+          "labels": [],
+          "note": "Historisk påstand om et økonomisk og politisk system."
+        },
+        {
+          "id": 5,
+          "source_line": 67,
+          "status": "none",
+          "labels": [],
+          "note": "Historisk påstand om ekspedisjoner."
+        },
+        {
+          "id": 6,
+          "source_line": 68,
+          "status": "none",
+          "labels": [],
+          "note": "Historisk påstand om kulturell spredning."
+        },
+        {
+          "id": 7,
+          "source_line": 69,
+          "status": "none",
+          "labels": [],
+          "note": "Beskrivelse av historiske diplomatiske ordninger."
+        },
+        {
+          "id": 8,
+          "source_line": 71,
+          "status": "none",
+          "labels": [],
+          "note": "Innleder seks analytiske argumenter."
+        },
+        {
+          "id": 9,
+          "source_line": 72,
+          "status": "none",
+          "labels": [],
+          "note": "Kulturhistorisk årsaksforklaring, ikke støtte til religiøse normer."
+        },
+        {
+          "id": 10,
+          "source_line": 73,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver valutamakt og økonomisk kontroll; ikke norm om marked eller stat."
+        },
+        {
+          "id": 11,
+          "source_line": 74,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver allianser og geopolitisk kapasitet."
+        },
+        {
+          "id": 12,
+          "source_line": 75,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver en påstått institusjonell kunnskapsbegrensning."
+        },
+        {
+          "id": 13,
+          "source_line": 76,
+          "status": "none",
+          "labels": [],
+          "note": "Drøfter ideers internasjonale appell, ikke egen norm om vekst."
+        },
+        {
+          "id": 14,
+          "source_line": 77,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver demografiske og økonomiske begrensninger."
+        },
+        {
+          "id": 15,
+          "source_line": 82,
+          "status": "none",
+          "labels": [],
+          "note": "Sammenligner handelsmakt og hjemmemarked."
+        },
+        {
+          "id": 16,
+          "source_line": 83,
+          "status": "value",
+          "evidence": "ikke bedre enn amerikanere",
+          "labels": [
+            {
+              "axis": "equality",
+              "stance": "support"
+            }
+          ],
+          "note": "Avviser en generell rangering av mennesker etter nasjonalitet, samtidig som analysen skiller staters forutsetninger."
+        },
+        {
+          "id": 17,
+          "source_line": 86,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir et realistisk forklaringsperspektiv og geografisk maktutvikling."
+        },
+        {
+          "id": 18,
+          "source_line": 88,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver regionale holdninger."
+        },
+        {
+          "id": 19,
+          "source_line": 89,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir territorial konflikt og skiller regional fra global makt."
+        },
+        {
+          "id": 20,
+          "source_line": 91,
+          "status": "none",
+          "labels": [],
+          "note": "Historisk sammenligning og tidsforløp."
+        },
+        {
+          "id": 21,
+          "source_line": 92,
+          "status": "none",
+          "labels": [],
+          "note": "Hypotetisk utviklingsbane."
+        },
+        {
+          "id": 22,
+          "source_line": 93,
+          "status": "none",
+          "labels": [],
+          "note": "Vurderer sannsynligheten for hypotesen."
+        },
+        {
+          "id": 23,
+          "source_line": 96,
+          "status": "none",
+          "labels": [],
+          "note": "Analytisk konklusjon om globalt hegemoni."
+        },
+        {
+          "id": 24,
+          "source_line": 98,
+          "status": "none",
+          "labels": [],
+          "note": "Prognose om multipolaritet, ikke en uttrykt preferanse."
+        },
+        {
+          "id": 25,
+          "source_line": 99,
+          "status": "none",
+          "labels": [],
+          "note": "Forklarer dynamisk likevekt med historisk analogi."
+        },
+        {
+          "id": 26,
+          "source_line": 101,
+          "status": "none",
+          "labels": [],
+          "note": "Avgrenser prognosen og avviser at multipolaritet nødvendigvis er stabilt."
+        },
+        {
+          "id": 27,
+          "source_line": 103,
+          "status": "none",
+          "labels": [],
+          "note": "Avslutter med kunnskapsmessig avgrensning."
         }
       ]
     }
