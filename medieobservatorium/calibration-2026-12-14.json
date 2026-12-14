@@ -4,7 +4,7 @@
   "method": "manual-rubric-v1",
   "rubric_blob": "22c8602c727fdeed96fddadc867c2397ac1f7ac7",
   "status": "single_review_provisional",
-  "selection": "De to første egne kommentarene i V9s supplerende utvalg. Avgrenset kalibreringsforsøk, ikke representativt. V11: første fire åpne eksterne artikler i V7–V8s fastfrosne rekkefølge. Alle er ledere; sammenlignes ikke direkte med egne kommentarer.",
+  "selection": "De to første egne kommentarene i V9s supplerende utvalg. Avgrenset kalibreringsforsøk, ikke representativt. V11: første fire åpne eksterne artikler i V7–V8s fastfrosne rekkefølge. Alle er ledere; sammenlignes ikke direkte med egne kommentarer. V12: tre gjenværende åpne eksterne tekster i V9s separate supplerende utvalg. Ikke sammenlign med lederutvalget uten sjanger- og utvalgsforbehold.",
   "limitations": "Én gjennomgang, ingen uavhengig dobbeltkoding. Null betyr uavklart, 0 betyr ikke påvist etter tekstlesning, ikke bevis for fravær. Verdiprofil er separat fra den snevre propagandarubrikken. Ingen offentlig rangering eller samleindeks i denne piloten. Eksterne originaler er kontrollert via nettsideuttrekk, ikke arkivert med fulltekst eller blob. Gradert utslag er manuell tolkningskandidat.",
   "articles": [
     {
@@ -1161,6 +1161,583 @@
           "id": "scapegoat",
           "level": 0,
           "note": "Ingen gruppe gis skyld for komplekse samfunnsproblemer generelt."
+        }
+      ]
+    },
+    {
+      "title": "Min far er et Waisenhusbarn",
+      "url": "https://www.document.no/2026/12/13/min-far-er-et-waisenhusbarn",
+      "medium": "Document.no",
+      "author": "Tonje Omdahl",
+      "date": "2026-12-13",
+      "values": [
+        "Oppreisning for institusjonelle overgrep",
+        "Familieperspektiv",
+        "Kritisk offentlig ansvarliggjøring"
+      ],
+      "genre_basis": "Originalen er merket Kommentar.",
+      "genre": "Kommentar",
+      "source_url": "https://www.document.no/2026/12/13/min-far-er-et-waisenhusbarn",
+      "source_checked": "2026-12-14",
+      "scope": "Tilgjengelig originalside lest 14. desember. Overskrift og redaksjonell brødtekst, direkte sitater adskilt, sideelementer og bilder utelatt. Ingen uavhengig faktakontroll. Sjanger og avsenderrolle beholdt fra supplerende pilot med angitt forbehold.",
+      "ratings": [
+        {
+          "id": "capital",
+          "level": 0,
+          "note": "Ingen norm om profitt eller marked."
+        },
+        {
+          "id": "labor",
+          "level": 0,
+          "note": "Ingen plikt til lønnsarbeid som mål på menneskeverd."
+        },
+        {
+          "id": "growth",
+          "level": 0,
+          "note": "Ingen vekstnorm."
+        },
+        {
+          "id": "consumer",
+          "level": 0,
+          "note": "Ingen konsum- eller statusnorm."
+        },
+        {
+          "id": "individual",
+          "level": 0,
+          "note": "Institusjonelt ansvar er sentralt, ikke individuell skyld for strukturelle problemer."
+        },
+        {
+          "id": "collective",
+          "level": 0,
+          "note": "Ingen ubetinget kollektiv forrang."
+        },
+        {
+          "id": "anticapital",
+          "level": 0,
+          "note": "Ingen generell fordømmelse av privat eierskap."
+        },
+        {
+          "id": "authority",
+          "level": 0,
+          "note": "Institusjoner underlegges kritikk."
+        },
+        {
+          "id": "moral",
+          "level": 0,
+          "note": "Moralsk kritikk av overgrep er ikke moralisering av politisk uenighet."
+        },
+        {
+          "id": "religious",
+          "level": 0,
+          "note": "Religiøs institusjonshistorie er ikke en normativ religiøs ramme."
+        },
+        {
+          "id": "nation",
+          "level": 0,
+          "note": "Ingen nasjonal overhøyhet."
+        },
+        {
+          "id": "technology",
+          "level": 0,
+          "note": "Ingen teknologinorm."
+        },
+        {
+          "id": "closure",
+          "level": 0,
+          "note": "Ingen påstand om en eneste mulig politisk løsning."
+        },
+        {
+          "id": "sensation",
+          "level": null,
+          "note": "Alvorlige historiske og samtidige saksopplysninger må etterprøves før proporsjonalitet kan graderes."
+        },
+        {
+          "id": "clickbait",
+          "level": 0,
+          "note": "Tittelen opplyser om det personlige emnet."
+        },
+        {
+          "id": "drama",
+          "level": null,
+          "note": "Intensiteten må vurderes mot uavhengig dokumentasjon av hendelsene."
+        },
+        {
+          "id": "emotion",
+          "level": 0,
+          "note": "Følelsene har informasjonsverdi i en personlig vitnesbyrdstekst."
+        },
+        {
+          "id": "conflict",
+          "level": 0,
+          "note": "Uenighet om en konkret sak er ikke nødvendigvis unødvendig personkamp."
+        },
+        {
+          "id": "person",
+          "level": 0,
+          "note": "Familieperspektivet er selve emnet, ikke irrelevant kjendisfokus."
+        },
+        {
+          "id": "intimacy",
+          "level": null,
+          "note": "Relevans, samtykke og nødvendighet ved private opplysninger krever egen vurdering."
+        },
+        {
+          "id": "simplify",
+          "level": null,
+          "note": "Fullstendigheten av gjengivelsen av den omstridte familiesaken kan ikke avgjøres her."
+        },
+        {
+          "id": "headline",
+          "level": 0,
+          "note": "Overskriften svarer til tekstens personlige og historiske emne."
+        },
+        {
+          "id": "context",
+          "level": null,
+          "note": "Primærdokumentene for den nyere familiesaken er ikke kontrollert."
+        },
+        {
+          "id": "speculation",
+          "level": 0,
+          "note": "Ingen påvist dramatisk vektlegging av ubekreftede fremtidsscenarier."
+        },
+        {
+          "id": "agenda",
+          "level": 0,
+          "note": "Ingen uttrykkelig påstand om skjult overordnet hensikt."
+        },
+        {
+          "id": "coordination",
+          "level": null,
+          "note": "Historisk vitnesbyrd om organisert overgrep kan ikke klassifiseres uten gransking og dokumentasjon."
+        },
+        {
+          "id": "pattern",
+          "level": 0,
+          "note": "Historisk sammenligning fremstilles ikke som bevis for en samlet skjult plan."
+        },
+        {
+          "id": "motive",
+          "level": 0,
+          "note": "Ingen sikker påstand om skjulte motiver i den omstridte nyere saken."
+        },
+        {
+          "id": "skepticism",
+          "level": null,
+          "note": "Uavhengig gjennomgang av saksdokumenter og kildekrav mangler."
+        },
+        {
+          "id": "unfalsifiable",
+          "level": 0,
+          "note": "Ingen påvist selvforseglende argumentasjon."
+        },
+        {
+          "id": "generalization",
+          "level": 0,
+          "note": "Historien gis relevans uten å erklæres bevis for en omfattende skjult plan i dag."
+        },
+        {
+          "id": "causal",
+          "level": 0,
+          "note": "Ingen sammenfall presenteres alene som årsaksbevis."
+        },
+        {
+          "id": "monopoly",
+          "level": 0,
+          "note": "Ingen gruppe gis monopol på sannhet."
+        },
+        {
+          "id": "scapegoat",
+          "level": 0,
+          "note": "Kritikken retter seg mot konkrete institusjonelle forhold, ikke en generell syndebukk."
+        }
+      ]
+    },
+    {
+      "title": "Milliardprosjektet som sporet av: Da Norge erstattet ingeniørkunst med kontraktsstyring",
+      "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
+      "medium": "Steigan.no",
+      "author": "Pål Steigan",
+      "date": "2026-12-13",
+      "values": [
+        "Eksplisitt marxistisk perspektiv",
+        "Materiell produksjonskapasitet",
+        "Offentlig teknisk kompetanse",
+        "Systemintegrasjon fremfor fragmentering"
+      ],
+      "genre_basis": "Analytisk sjangermerking: argumenterende signert tekst; originalen er ukategorisert.",
+      "genre": "Kommentar",
+      "source_url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
+      "source_checked": "2026-12-14",
+      "scope": "Tilgjengelig originalside lest 14. desember. Overskrift og redaksjonell brødtekst, direkte sitater adskilt, sideelementer og bilder utelatt. Ingen uavhengig faktakontroll. Sjanger og avsenderrolle beholdt fra supplerende pilot med angitt forbehold.",
+      "ratings": [
+        {
+          "id": "capital",
+          "level": 0,
+          "note": "Finansiell avkastning gis ikke overordnet verdi."
+        },
+        {
+          "id": "labor",
+          "level": 0,
+          "note": "Fagkompetanse verdsettes funksjonelt, ikke som mål på menneskeverd."
+        },
+        {
+          "id": "growth",
+          "level": 0,
+          "note": "Materiell kapasitet prioriteres som middel til fungerende samfunn."
+        },
+        {
+          "id": "consumer",
+          "level": 0,
+          "note": "Ingen konsum- eller statusnorm."
+        },
+        {
+          "id": "individual",
+          "level": 0,
+          "note": "Strukturelle mekanismer fremheves fremfor individuell skyld."
+        },
+        {
+          "id": "collective",
+          "level": 0,
+          "note": "Integrasjon begrunnes funksjonelt, ikke som ubetinget kollektiv kontroll."
+        },
+        {
+          "id": "anticapital",
+          "level": 0,
+          "note": "Kritikken gjelder kontraktsmodeller og leverandørbinding, ikke all privat eiendom."
+        },
+        {
+          "id": "authority",
+          "level": 0,
+          "note": "Offentlige beslutninger kritiseres."
+        },
+        {
+          "id": "moral",
+          "level": 0,
+          "note": "Politisk uenighet omformes ikke klart til moralsk skyld."
+        },
+        {
+          "id": "religious",
+          "level": 0,
+          "note": "Ingen religiøs normativ ramme."
+        },
+        {
+          "id": "nation",
+          "level": 0,
+          "note": "Nasjonal kapasitet er funksjonelt argument, ikke nasjonal overhøyhet."
+        },
+        {
+          "id": "technology",
+          "level": 0,
+          "note": "Teknologisk nødvendighetsretorikk omtales kritisk, ikke som eget premiss."
+        },
+        {
+          "id": "closure",
+          "level": 0,
+          "note": "Alternative mekanismer foreslås undersøkt; nødvendighetsutsagnet gjengis kritisk."
+        },
+        {
+          "id": "sensation",
+          "level": null,
+          "note": "Påstanden om samfunnsmessig forvitring trenger bredere empirisk kontroll."
+        },
+        {
+          "id": "clickbait",
+          "level": 0,
+          "note": "Tittelen identifiserer både prosjektproblem og forklaringshypotese."
+        },
+        {
+          "id": "drama",
+          "level": null,
+          "note": "Forholdet mellom sterke metaforer og dokumentert systemtilstand er ikke verifisert."
+        },
+        {
+          "id": "emotion",
+          "level": 0,
+          "note": "Konsekvensene for reisende og offentlig økonomi er relevante."
+        },
+        {
+          "id": "conflict",
+          "level": 0,
+          "note": "Konflikt gjelder institusjoner og kontrakter, ikke personkamp."
+        },
+        {
+          "id": "person",
+          "level": 0,
+          "note": "Ingen personfiksering."
+        },
+        {
+          "id": "intimacy",
+          "level": 0,
+          "note": "Ingen irrelevant intimitet."
+        },
+        {
+          "id": "simplify",
+          "level": 1,
+          "note": "En bred kontrast mellom fagkompetanse og kontraktsstyring kan underkommunisere at begge kan være nødvendige. Flere forbehold demper utslaget.",
+          "evidence": "Fra ingeniørkompetanse til kontraktskompetanse.",
+          "evidence_scope": "body"
+        },
+        {
+          "id": "headline",
+          "level": 0,
+          "note": "Overskriften samsvarer med tekstens forklaringshypotese, ikke et avvik fra argumentet."
+        },
+        {
+          "id": "context",
+          "level": null,
+          "note": "Det må undersøkes om relevante alternative forklaringer finnes i prosjektets primærdokumenter."
+        },
+        {
+          "id": "speculation",
+          "level": 0,
+          "note": "Samfunnsrisiko framsettes som et spørsmål og en hypotese."
+        },
+        {
+          "id": "agenda",
+          "level": 0,
+          "note": "Ingen hemmelig hensikt fastslås."
+        },
+        {
+          "id": "coordination",
+          "level": 0,
+          "note": "Fortrolige forlik omtales med kildehenvisning, ikke som hemmelig koordinert plan."
+        },
+        {
+          "id": "pattern",
+          "level": 0,
+          "note": "Likheter mellom prosjekter foreslås undersøkt og identiske årsaker avvises."
+        },
+        {
+          "id": "motive",
+          "level": 0,
+          "note": "Leverandørinsentiver drøftes som mekanisme, ikke sikker skjult hensikt."
+        },
+        {
+          "id": "skepticism",
+          "level": null,
+          "note": "Krav til dokumentasjon av hovedhypotesen og alternativer må etterprøves."
+        },
+        {
+          "id": "unfalsifiable",
+          "level": 0,
+          "note": "Ingen påvist omtolking av motbevis til bekreftelse."
+        },
+        {
+          "id": "generalization",
+          "level": 0,
+          "note": "Prosjektet brukes som utgangspunkt for undersøkelse, ikke bevis for skjulte forhold."
+        },
+        {
+          "id": "causal",
+          "level": 0,
+          "note": "Systemmekanismer foreslås; sammentreff gjøres ikke alene til bevis."
+        },
+        {
+          "id": "monopoly",
+          "level": 0,
+          "note": "Ingen sannhetsmonopolpåstand."
+        },
+        {
+          "id": "scapegoat",
+          "level": 0,
+          "note": "Kritikk av prosjektmodell og kompetanseforhold er ikke generell syndebukkforklaring."
+        }
+      ]
+    },
+    {
+      "title": "Kina vil ikke og kan ikke ta over som hegemon etter USA",
+      "url": "https://steigan.no/2026/12/kina-vil-ikke-og-kan-ikke-ta-over-som-hegemon-etter-usa/",
+      "medium": "Steigan.no",
+      "author": "Pål Steigan",
+      "date": "2026-12-12",
+      "values": [
+        "Geopolitisk realisme",
+        "Kulturell forklaringsramme",
+        "Multipolar verdensorden",
+        "Materielle maktforutsetninger"
+      ],
+      "genre_basis": "Analytisk sjangermerking: argumenterende signert tekst; originalen har emnekategorier.",
+      "genre": "Kommentar",
+      "source_url": "https://steigan.no/2026/12/kina-vil-ikke-og-kan-ikke-ta-over-som-hegemon-etter-usa/",
+      "source_checked": "2026-12-14",
+      "scope": "Tilgjengelig originalside lest 14. desember. Overskrift og redaksjonell brødtekst, direkte sitater adskilt, sideelementer og bilder utelatt. Ingen uavhengig faktakontroll. Sjanger og avsenderrolle beholdt fra supplerende pilot med angitt forbehold.",
+      "ratings": [
+        {
+          "id": "capital",
+          "level": 0,
+          "note": "Kapitalmarkeder omtales som maktforutsetning, ikke moralsk overordnet verdi."
+        },
+        {
+          "id": "labor",
+          "level": 0,
+          "note": "Ingen arbeidsmoral som mål på menneskeverd."
+        },
+        {
+          "id": "growth",
+          "level": 0,
+          "note": "Vekst omtales deskriptivt som kapasitet."
+        },
+        {
+          "id": "consumer",
+          "level": 0,
+          "note": "Ingen konsum- eller statusnorm."
+        },
+        {
+          "id": "individual",
+          "level": 0,
+          "note": "Stater og institusjoner står i sentrum, ikke individuell skyld."
+        },
+        {
+          "id": "collective",
+          "level": 0,
+          "note": "Ingen ubetinget kollektiv forrang."
+        },
+        {
+          "id": "anticapital",
+          "level": 0,
+          "note": "Ingen kategorisk fordømmelse av marked og privat eierskap."
+        },
+        {
+          "id": "authority",
+          "level": 0,
+          "note": "Flere stormakter vurderes kritisk."
+        },
+        {
+          "id": "moral",
+          "level": 0,
+          "note": "Politiske motstandere fordømmes ikke moralsk."
+        },
+        {
+          "id": "religious",
+          "level": 0,
+          "note": "Konfusianisme brukes som kulturforklaring, ikke religiøst normativt krav."
+        },
+        {
+          "id": "nation",
+          "level": 0,
+          "note": "Ingen uttrykkelig norm om nasjonal overhøyhet."
+        },
+        {
+          "id": "technology",
+          "level": 0,
+          "note": "Teknologisk kapasitet er én av flere faktorer."
+        },
+        {
+          "id": "closure",
+          "level": 1,
+          "note": "En fremtidig maktrolle knyttes til en kategorisk nødvendig omveltning. Andre faktorer og usikkerhet drøftes, derfor avgrenset.",
+          "evidence": "måtte det skjedd en grunnleggende revoluson i Kina",
+          "evidence_scope": "body"
+        },
+        {
+          "id": "sensation",
+          "level": null,
+          "note": "Overdrivelse av de geopolitiske forskjellene krever faglig kildekontroll."
+        },
+        {
+          "id": "clickbait",
+          "level": 0,
+          "note": "Tittelen oppgir hovedtesen."
+        },
+        {
+          "id": "drama",
+          "level": 0,
+          "note": "Nøktern diskusjon av maktforutsetninger dominerer."
+        },
+        {
+          "id": "emotion",
+          "level": 0,
+          "note": "Ingen påvist irrelevant følelsespress."
+        },
+        {
+          "id": "conflict",
+          "level": 0,
+          "note": "Internasjonale konflikter er relevante for temaet."
+        },
+        {
+          "id": "person",
+          "level": 0,
+          "note": "Ingen personfiksering."
+        },
+        {
+          "id": "intimacy",
+          "level": 0,
+          "note": "Ingen irrelevant privatliv."
+        },
+        {
+          "id": "simplify",
+          "level": 2,
+          "note": "En hel kulturtradisjon behandles som stabil forklaring på en moderne stats orientering. Regional motmakt drøftes, men den kulturelle generaliseringen får betydelig vekt.",
+          "evidence": "Konfusianismen er innadvendt.",
+          "evidence_scope": "body"
+        },
+        {
+          "id": "headline",
+          "level": 1,
+          "note": "Tittelens kategoriske vil ikke og kan ikke er sterkere enn tekstens modale og tidsavhengige prognose.",
+          "evidence": "Kina vil ikke og kan ikke ta over som hegemon etter USA",
+          "evidence_scope": "headline"
+        },
+        {
+          "id": "context",
+          "level": null,
+          "note": "Historiske moteksempler og kilder til sammenligningen krever egen faglig gjennomgang."
+        },
+        {
+          "id": "speculation",
+          "level": 0,
+          "note": "Fremtidsscenarier avgrenses eksplisitt som hypoteser; ingen påvist dramatisk spekulasjon som dominerer."
+        },
+        {
+          "id": "agenda",
+          "level": 0,
+          "note": "Ingen skjult agenda fastslås."
+        },
+        {
+          "id": "coordination",
+          "level": 0,
+          "note": "Ingen påstand om hemmelig samordning."
+        },
+        {
+          "id": "pattern",
+          "level": 0,
+          "note": "Historiske analogier brukes ikke som bevis for en skjult plan."
+        },
+        {
+          "id": "motive",
+          "level": 0,
+          "note": "Åpen analyse av strukturelle drivkrefter er ikke sikker påstand om et skjult motiv."
+        },
+        {
+          "id": "skepticism",
+          "level": null,
+          "note": "Symmetrien i historisk og geopolitisk kildebruk trenger etterprøving."
+        },
+        {
+          "id": "unfalsifiable",
+          "level": 0,
+          "note": "Motargument om regional makt anerkjennes."
+        },
+        {
+          "id": "generalization",
+          "level": 0,
+          "note": "Kulturell generalisering er ikke i seg selv en slutning om omfattende skjulte forhold."
+        },
+        {
+          "id": "causal",
+          "level": 0,
+          "note": "Foreslåtte kultur- og kapasitetsmekanismer går ut over ren tidsrekkefølge; gyldighet er ikke verifisert."
+        },
+        {
+          "id": "monopoly",
+          "level": 0,
+          "note": "Ingen gruppe gis monopol på sannhet."
+        },
+        {
+          "id": "scapegoat",
+          "level": 0,
+          "note": "Ingen påstått gruppe gis skyld for alle komplekse problemer."
         }
       ]
     }
