@@ -23,3 +23,4 @@ jobs:
       - run: node tests/medieobservatorium-archive.test.cjs
       - run: node tests/medieobservatorium-premises.test.cjs
       - run: node tests/medieobservatorium-dichotomies.test.cjs
+      - run: node tests/medieobservatorium-arguments.test.cjs
