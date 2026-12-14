@@ -23,7 +23,7 @@
     "unreviewed_is_absence": false,
     "person_classification": false
   },
-  "scope": "Manuell førstegangsvurdering av to egne kommentarer. Alle 18 artikler og 14 relasjoner inngår i arbeidsmatrisen; ikke gjennomgåtte posisjoner forblir i kø. Tidligere akser er kun prioriteringshjelp, ikke belegg for konflikt. Ingen ny ekstern kildelesning.",
+  "scope": "Manuelle førstegangsvurderinger av to egne kommentarer og to eksterne kommentarer. Eksterne sitatbelegg kontrollert manuelt mot nettuttrekk 14. desember 2026, uten fulltekstlagring, hash eller verifiserte HTML-avsnitt. Alle 18 artikler og 14 relasjoner inngår i arbeidsmatrisen. Tidligere akser brukes bare til køprioritering.",
   "reviews": [
     {
       "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
@@ -192,6 +192,106 @@
       "alternative": "Det er ikke et argument mot all individuell innsats eller et løfte om ubetingede ytelser.",
       "review": "manual_provisional",
       "score": null
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "relation_id": "individual_solidarity",
+      "status": "prioritizes_right",
+      "voice": "editorial",
+      "evidence": {
+        "left": {
+          "source_paragraph": 34,
+          "text": "Folk skal ikke måtte forstå kommunale ansvarsgrenser for å få hjelp."
+        },
+        "right": {
+          "source_paragraph": 38,
+          "text": "Den som ikke har penger til mat, skal få hjelp"
+        },
+        "relation": {
+          "source_paragraph": 38,
+          "text": "skal få hjelp – ikke bli sendt videre mellom kontorer."
+        }
+      },
+      "reason": "Hjelp ved grunnleggende behov prioriteres over krav om at mottakeren selv finner riktig administrativ enhet.",
+      "alternative": "Dette gjelder tilgang til akutt hjelp, ikke avvisning av alle plikter eller individuelt ansvar.",
+      "review": "manual_provisional",
+      "score": null
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "relation_id": "freedom_control",
+      "status": "reconciles",
+      "voice": "editorial",
+      "evidence": {
+        "left": {
+          "source_paragraph": 27,
+          "text": "Alle skal kunne forstå avgjørelsene, rette feil og kreve en menneskelig vurdering."
+        },
+        "right": {
+          "source_paragraph": 24,
+          "text": "nødvendige kontroller og etterprøving i etterkant der loven tillater det."
+        },
+        "relation": {
+          "source_paragraph": 27,
+          "text": "Teknologien må være underlagt demokratisk kontroll, og den må ikke brukes til å overvåke borgernes privatliv unødvendig."
+        }
+      },
+      "reason": "Teksten forener nødvendig kontroll og overprøving med personvern, og setter grenser for overvåking.",
+      "alternative": "Teksten foreslår en normativ ramme, men dokumenterer ikke at konkrete kontrolltiltak vil oppfylle den.",
+      "review": "manual_provisional",
+      "score": null
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
+      "relation_id": "market_public",
+      "status": "prioritizes_right",
+      "voice": "editorial",
+      "evidence": {
+        "left": {
+          "source_line": 205,
+          "text": "markedet til en tjener"
+        },
+        "right": {
+          "source_line": 113,
+          "text": "vurdering av samfunnsnytte"
+        },
+        "relation": {
+          "source_line": 205,
+          "text": "markedet til en tjener, og ikke herre"
+        }
+      },
+      "reason": "Kommentatorens egen avslutning underordner markedets allokering politiske samfunnsmål; dette gjelder kraftprioriteringen.",
+      "alternative": "Markedet avvises ikke som virkemiddel. Rektorens gjengitte standpunkter er ikke tillagt kommentatoren.",
+      "review": "manual_provisional",
+      "score": null,
+      "source_checked": "2026-12-14",
+      "source_method": "web_extract_manual"
+    },
+    {
+      "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
+      "relation_id": "efficiency_robustness",
+      "status": "tension",
+      "voice": "editorial",
+      "evidence": {
+        "left": {
+          "source_line": 103,
+          "text": "kostnadsoptimalisering"
+        },
+        "right": {
+          "source_line": 103,
+          "text": "robusthet og reservekapasitet"
+        },
+        "relation": {
+          "source_line": 105,
+          "text": "Men summen av dem kan ha vært det motsatte."
+        }
+      },
+      "reason": "Forfatteren stiller kostnadsoptimalisering opp mot robusthet og argumenterer for å undersøke om enkeltvise effektiviseringer har svekket helheten.",
+      "alternative": "Dette er en hypotese om reformvirkninger, ikke dokumentasjon på at effektivitet og robusthet alltid står i konflikt.",
+      "review": "manual_provisional",
+      "score": null,
+      "source_checked": "2026-12-14",
+      "source_method": "web_extract_manual"
     }
   ],
   "queue": [
@@ -257,12 +357,12 @@
     {
       "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
       "relation_id": "individual_solidarity",
-      "status": "pending_original_review",
+      "status": "reviewed_provisional",
       "prior_axes_present": [
         "individual",
         "solidarity"
       ],
-      "priority": "both_prior_axes"
+      "priority": "reviewed"
     },
     {
       "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
@@ -314,12 +414,12 @@
     {
       "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
       "relation_id": "freedom_control",
-      "status": "pending_original_review",
+      "status": "reviewed_provisional",
       "prior_axes_present": [
         "freedom",
         "security"
       ],
-      "priority": "both_prior_axes"
+      "priority": "reviewed"
     },
     {
       "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
@@ -1172,9 +1272,9 @@
     {
       "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
       "relation_id": "efficiency_robustness",
-      "status": "pending_original_review",
+      "status": "reviewed_provisional",
       "prior_axes_present": [],
-      "priority": "no_prior_axis"
+      "priority": "reviewed"
     },
     {
       "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
@@ -1921,12 +2021,12 @@
     {
       "url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
       "relation_id": "market_public",
-      "status": "pending_original_review",
+      "status": "reviewed_provisional",
       "prior_axes_present": [
         "market",
         "public"
       ],
-      "priority": "both_prior_axes"
+      "priority": "reviewed"
     },
     {
       "url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
