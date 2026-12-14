@@ -108,6 +108,186 @@
         "sportsstatistikk:fotball-vm-2022-format",
         "sportsstatistikk:fotball-vm-2026-format"
       ]
+    },
+    {
+      "id": "fjernvarme-nettoproduksjon-2016-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fjernvarme – nettoproduksjon",
+      "unit": "GWh",
+      "coverage": "Nasjonale årsverdier 2016–2025. SSBs reviderte tabell: Svalbard inkludert tilbake til 1996; produksjon og nettap 2022–2024 er korrigert, samt enkelte 2024-tall. Endrede forbruksgrupper i 2017 påvirker sammenlignbarhet. Avrunding kan gi avvik i balansen.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+        "reference": "Tabell 2, Fjernvarmebalanse – Nettoproduksjon av fjernvarme",
+        "checked_at": "2026-12-14",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 5973
+        },
+        {
+          "year": 2017,
+          "value": 6218
+        },
+        {
+          "year": 2018,
+          "value": 6545
+        },
+        {
+          "year": 2019,
+          "value": 6669
+        },
+        {
+          "year": 2020,
+          "value": 6163
+        },
+        {
+          "year": 2021,
+          "value": 7450
+        },
+        {
+          "year": 2022,
+          "value": 7100
+        },
+        {
+          "year": 2023,
+          "value": 7884
+        },
+        {
+          "year": 2024,
+          "value": 7669
+        },
+        {
+          "year": 2025,
+          "value": 7475
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-nettoproduksjon",
+        "samfunnsatlas:fjernvarmesystem"
+      ]
+    },
+    {
+      "id": "fjernvarme-nettap-2016-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fjernvarme – tap i fordelingsnett",
+      "unit": "GWh",
+      "coverage": "Nasjonale årsverdier 2016–2025. SSBs reviderte tabell: Svalbard inkludert tilbake til 1996; produksjon og nettap 2022–2024 er korrigert, samt enkelte 2024-tall. Endrede forbruksgrupper i 2017 påvirker sammenlignbarhet. Avrunding kan gi avvik i balansen.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+        "reference": "Tabell 2, Fjernvarmebalanse – Tap i fordelingsnett",
+        "checked_at": "2026-12-14",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 671
+        },
+        {
+          "year": 2017,
+          "value": 676
+        },
+        {
+          "year": 2018,
+          "value": 738
+        },
+        {
+          "year": 2019,
+          "value": 735
+        },
+        {
+          "year": 2020,
+          "value": 735
+        },
+        {
+          "year": 2021,
+          "value": 778
+        },
+        {
+          "year": 2022,
+          "value": 800
+        },
+        {
+          "year": 2023,
+          "value": 840
+        },
+        {
+          "year": 2024,
+          "value": 819
+        },
+        {
+          "year": 2025,
+          "value": 898
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-nettap",
+        "samfunnsatlas:fjernvarmesystem"
+      ]
+    },
+    {
+      "id": "fjernvarme-levert-2016-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fjernvarme – levert til forbrukere",
+      "unit": "GWh",
+      "coverage": "Nasjonale årsverdier 2016–2025. SSBs reviderte tabell: Svalbard inkludert tilbake til 1996; produksjon og nettap 2022–2024 er korrigert, samt enkelte 2024-tall. Endrede forbruksgrupper i 2017 påvirker sammenlignbarhet. Avrunding kan gi avvik i balansen.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+        "reference": "Tabell 2, Fjernvarmebalanse – Levert til forbruker",
+        "checked_at": "2026-12-14",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 5302
+        },
+        {
+          "year": 2017,
+          "value": 5543
+        },
+        {
+          "year": 2018,
+          "value": 5808
+        },
+        {
+          "year": 2019,
+          "value": 5934
+        },
+        {
+          "year": 2020,
+          "value": 5428
+        },
+        {
+          "year": 2021,
+          "value": 6672
+        },
+        {
+          "year": 2022,
+          "value": 6300
+        },
+        {
+          "year": 2023,
+          "value": 7045
+        },
+        {
+          "year": 2024,
+          "value": 6850
+        },
+        {
+          "year": 2025,
+          "value": 6578
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-levert-2025",
+        "samfunnsatlas:fjernvarmesystem"
+      ]
     }
   ]
 }

@@ -21,3 +21,7 @@
 ## Pulje 6 – 14. desember 2026
 
 Åtte nye fagkandidater med kildebelegg fra FN, Finansdepartementet, SSB, Nasjonalbiblioteket og UCI. FN, SSB og UCI er kontrollert mot offisielle søkeutdrag; Finansdepartementets og Nasjonalbibliotekets overordnede sider er også lest i tilgjengelig fulltekst. Nyhetsstats kan eksportere versjonert redaksjonell kontekst per atlas eller samlet, med separat status for kandidater, godkjente poster og historiske data. Eksport er ikke en import i AHA eller et analysekall. Originalkilder må kontrolleres før analyse.
+
+## Pulje 7 – 14. desember 2026
+
+12 nye manuelt kildeundersøkte kandidater fra FN, NVE, SSB, Nasjonalbiblioteket og NIF. Nasjonalbibliotekets avisspesifikke veiledning er brukt, ikke den generelle siden om trykt materiale, som gir avvikende eksemplartall. Tre nye historiske fjernvarmeserier med 30 datapunkter er avlest fra SSBs tabell 2; fotnoter om revisjoner, Svalbard og forbruksgrupper følger med. Egen balansetest tillater maksimalt 1 GWh avrundingsavvik. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning er utført.
