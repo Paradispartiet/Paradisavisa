@@ -4,7 +4,7 @@
   "method": "ideology-web-block-v1",
   "rubric_blob": "75c20fd134f6b51eed5b567d637dfa254c4e9c87",
   "status": "single_review_provisional",
-  "selection": "De første seks åpne eksterne lederartiklene i hovedutvalgets kildeorden. Ingen erstatning. V22: de tre åpne eksterne tekstene i suppleringsutvalget, i registerrekkefølge.",
+  "selection": "De første seks åpne eksterne lederartiklene i hovedutvalgets kildeorden. Ingen erstatning. V22: de tre åpne eksterne tekstene i suppleringsutvalget, i registerrekkefølge. V23: to kommentarer fra Journalisten og én fra Vårt Land i en egen profesjonsetisk og livssynspolitisk pulje.",
   "limitations": "Samme 14 akser som avsnittspiloten, men nettuttrekkets tekstblokker er ikke verifisert som originale HTML-avsnitt. Linjenummer gjelder det kontrollerte nettuttrekket og er ikke stabile identifikatorer på nettstedet. Kun korte tekstbelegg og begrunnelser, ikke fulltekst eller kildehash. Manuell enkeltkoding, ingen AHA-modellkall, ingen uavhengig dobbeltkoding. Ikke sammenlign prosent med HTML-avsnittspiloten. Uavklart betyr ikke fravær. Normer som faller utenfor de 14 aksene, registreres som uavklart fremfor fravær. Koding gjelder teksten og ikke skribentens personlige politiske eller religiøse tilhørighet. Kilder med ingen påvist aksekoding kan inneholde verdier utenfor rubrikken.",
   "articles": [
     {
@@ -1374,6 +1374,654 @@
           "status": "none",
           "labels": [],
           "note": "Avslutter med kunnskapsmessig avgrensning."
+        }
+      ]
+    },
+    {
+      "title": "Alt blir litt vanskeligere når man får tenkt seg om",
+      "medium": "Journalisten",
+      "genre": "Kommentar",
+      "date": "2026-12-03",
+      "url": "https://www.journalisten.no/alt-blir-litt-vanskeligere-nar-man-far-tenkt-seg-om/690830",
+      "source_checked": "2026-12-14",
+      "scope": "Nettuttrekk 2026-12-14, linje 33–90. Hovedkommentar uten ingress, nyhetsbrevboks, skjema og lenkeboks. Direkte sitater vurderes separat.",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 33,
+          "status": "none",
+          "labels": [],
+          "note": "Tidligere reaksjon og planlagt kommentar."
+        },
+        {
+          "id": 2,
+          "source_line": 35,
+          "status": "none",
+          "labels": [],
+          "note": "Identifiserer dokumentaren."
+        },
+        {
+          "id": 3,
+          "source_line": 45,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver hendelsesforløpet."
+        },
+        {
+          "id": 4,
+          "source_line": 47,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver praksis ved utleveringskrav."
+        },
+        {
+          "id": 5,
+          "source_line": 48,
+          "status": "unknown",
+          "labels": [],
+          "note": "Anerkjenner pressens reaksjon; begrunnelsen følger."
+        },
+        {
+          "id": 6,
+          "source_line": 50,
+          "status": "none",
+          "labels": [],
+          "note": "Innleder advokatsitat."
+        },
+        {
+          "id": 7,
+          "source_line": 52,
+          "status": "none",
+          "labels": [],
+          "note": "Direkte sitat fra advokat."
+        },
+        {
+          "id": 8,
+          "source_line": 53,
+          "status": "value",
+          "evidence": "helt riktig – og viktig",
+          "labels": [
+            {
+              "axis": "freedom",
+              "stance": "support"
+            }
+          ],
+          "note": "Slutter seg til foregående argument om pressens uavhengighet."
+        },
+        {
+          "id": 9,
+          "source_line": 55,
+          "status": "none",
+          "labels": [],
+          "note": "Selvkorrigering av opprinnelig vurdering."
+        },
+        {
+          "id": 10,
+          "source_line": 56,
+          "status": "unknown",
+          "labels": [],
+          "note": "Ansvarliggjøring og rettferdighet er ikke egne akser."
+        },
+        {
+          "id": 11,
+          "source_line": 58,
+          "status": "none",
+          "labels": [],
+          "note": "Innleder politiets uttalelse."
+        },
+        {
+          "id": 12,
+          "source_line": 59,
+          "status": "none",
+          "labels": [],
+          "note": "Direkte sitat fra politiet."
+        },
+        {
+          "id": 13,
+          "source_line": 60,
+          "status": "unknown",
+          "labels": [],
+          "note": "Anerkjenner beviskrav; rettssikkerhet og fagmetode er ikke egne akser."
+        },
+        {
+          "id": 14,
+          "source_line": 62,
+          "status": "none",
+          "labels": [],
+          "note": "Avgrenser tilslutning til politiets ønske."
+        },
+        {
+          "id": 15,
+          "source_line": 63,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir kontakt mellom partene."
+        },
+        {
+          "id": 16,
+          "source_line": 65,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver neste rettslige trinn."
+        },
+        {
+          "id": 17,
+          "source_line": 67,
+          "status": "none",
+          "labels": [],
+          "note": "Spørsmål om begjæringens omfang."
+        },
+        {
+          "id": 18,
+          "source_line": 68,
+          "status": "none",
+          "labels": [],
+          "note": "Foreslår konkret alternativ saksrekkefølge."
+        },
+        {
+          "id": 19,
+          "source_line": 73,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir andres diskusjon om løsninger."
+        },
+        {
+          "id": 20,
+          "source_line": 74,
+          "status": "none",
+          "labels": [],
+          "note": "Uttrykker usikkerhet om mulighetene."
+        },
+        {
+          "id": 21,
+          "source_line": 76,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver endring av presseetiske regler."
+        },
+        {
+          "id": 22,
+          "source_line": 78,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir tidligere regeltekst."
+        },
+        {
+          "id": 23,
+          "source_line": 79,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir gjeldende regeltekst."
+        },
+        {
+          "id": 24,
+          "source_line": 81,
+          "status": "none",
+          "labels": [],
+          "note": "Forklarer den redaksjonelle betydningen av endringen."
+        },
+        {
+          "id": 25,
+          "source_line": 82,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir kanalens tidligere syn."
+        },
+        {
+          "id": 26,
+          "source_line": 86,
+          "status": "none",
+          "labels": [],
+          "note": "Forklarer skillet mellom juridisk og presseetisk myndighet."
+        },
+        {
+          "id": 27,
+          "source_line": 87,
+          "status": "value",
+          "evidence": "prinsipielt viktig at TV 2 har anket saken",
+          "labels": [
+            {
+              "axis": "freedom",
+              "stance": "support"
+            }
+          ],
+          "note": "Forsvarer redaksjonelt handlingsrom og prøving av pålegget."
+        },
+        {
+          "id": 28,
+          "source_line": 89,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver konflikt mellom frivillighet og pålegg."
+        },
+        {
+          "id": 29,
+          "source_line": 90,
+          "status": "none",
+          "labels": [],
+          "note": "Selvkorrigerer personkarakteristikk."
+        }
+      ]
+    },
+    {
+      "title": "Medlemsjuks og kundeklubber",
+      "medium": "Vårt Land",
+      "genre": "Kommentar",
+      "date": "2026-10-30",
+      "url": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
+      "source_checked": "2026-12-14",
+      "scope": "Nettuttrekk 2026-12-14, linje 60–100. Brødtekst uten ingress, bildebeskrivelse, mellomtitler og gjentatt utheving på linje 75.",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 60,
+          "status": "unknown",
+          "labels": [],
+          "note": "Opprydding og diskusjon av støtteordningens virkning, uten entydig akse."
+        },
+        {
+          "id": 2,
+          "source_line": 61,
+          "status": "none",
+          "labels": [],
+          "note": "Avstår fra motivspekulasjon; administrativ forbedring."
+        },
+        {
+          "id": 3,
+          "source_line": 66,
+          "status": "value",
+          "evidence": "tettere til samfunnsveven",
+          "labels": [
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            }
+          ],
+          "note": "Verdsetter lokal integrering."
+        },
+        {
+          "id": 4,
+          "source_line": 68,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver insentivstruktur."
+        },
+        {
+          "id": 5,
+          "source_line": 71,
+          "status": "none",
+          "labels": [],
+          "note": "Forklarer finansieringsmekanismen."
+        },
+        {
+          "id": 6,
+          "source_line": 72,
+          "status": "unknown",
+          "labels": [],
+          "note": "Vurderer forskjellen negativt; likhetsnormen utdypes senere."
+        },
+        {
+          "id": 7,
+          "source_line": 74,
+          "status": "none",
+          "labels": [],
+          "note": "Avviser juridisk og politisk framstilling."
+        },
+        {
+          "id": 8,
+          "source_line": 77,
+          "status": "value",
+          "evidence": "ikke likebehandling",
+          "labels": [
+            {
+              "axis": "equality",
+              "stance": "support"
+            }
+          ],
+          "note": "Norm om sammenlignbar behandling med ulike forpliktelser."
+        },
+        {
+          "id": 9,
+          "source_line": 79,
+          "status": "value",
+          "evidence": "reell likebehandling",
+          "labels": [
+            {
+              "axis": "equality",
+              "stance": "support"
+            }
+          ],
+          "note": "Skiller lik sats fra like krav."
+        },
+        {
+          "id": 10,
+          "source_line": 82,
+          "status": "value",
+          "evidence": "lik behandling",
+          "labels": [
+            {
+              "axis": "equality",
+              "stance": "support"
+            }
+          ],
+          "note": "Alternative fordelingskriterier kan ivareta likhetsidealet."
+        },
+        {
+          "id": 11,
+          "source_line": 83,
+          "status": "none",
+          "labels": [],
+          "note": "Forklarer politiske valg og gjengir rettslig begrunnelse."
+        },
+        {
+          "id": 12,
+          "source_line": 85,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir tidligere kritikk."
+        },
+        {
+          "id": 13,
+          "source_line": 88,
+          "status": "unknown",
+          "labels": [],
+          "note": "Lokal aktivitet kan være en norm, men blokken avgrenser primært en insentivpåstand."
+        },
+        {
+          "id": 14,
+          "source_line": 89,
+          "status": "value",
+          "evidence": "lim i mange lokalsamfunn",
+          "labels": [
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            }
+          ],
+          "note": "Verdsetter sosial funksjon, ikke nødvendigvis religiøs tro."
+        },
+        {
+          "id": 15,
+          "source_line": 91,
+          "status": "value",
+          "evidence": "religiøs polarisering",
+          "labels": [
+            {
+              "axis": "security",
+              "stance": "support"
+            }
+          ],
+          "note": "Støtten begrunnes med forebygging av polarisering."
+        },
+        {
+          "id": 16,
+          "source_line": 92,
+          "status": "none",
+          "labels": [],
+          "note": "Kritiserer registreringsinsentiver, ikke marked generelt."
+        },
+        {
+          "id": 17,
+          "source_line": 93,
+          "status": "value",
+          "evidence": "deltagere i lokalsamfunnet",
+          "labels": [
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            }
+          ],
+          "note": "Lokal aktivitet foretrekkes fremfor medlemsverving alene."
+        },
+        {
+          "id": 18,
+          "source_line": 96,
+          "status": "none",
+          "labels": [],
+          "note": "Anerkjenner praktiske ulemper ved eget forslag."
+        },
+        {
+          "id": 19,
+          "source_line": 97,
+          "status": "value",
+          "evidence": "idealet om likebehandling",
+          "labels": [
+            {
+              "axis": "equality",
+              "stance": "support"
+            },
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            }
+          ],
+          "note": "Begrunner forslaget med likhet og lokal integrering."
+        },
+        {
+          "id": 20,
+          "source_line": 99,
+          "status": "value",
+          "evidence": "felles liv til gode",
+          "labels": [
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            }
+          ],
+          "note": "Felles midler skal fremme samfunnets fellesskap."
+        },
+        {
+          "id": 21,
+          "source_line": 100,
+          "status": "none",
+          "labels": [],
+          "note": "Avsluttende oppfordring til diskusjon."
+        }
+      ]
+    },
+    {
+      "title": "Må jeg skrive mer «jeg» for at du skal tro at jeg har skrevet denne teksten?",
+      "medium": "Journalisten",
+      "genre": "Kommentar",
+      "date": "2026-12-11",
+      "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "source_checked": "2026-12-14",
+      "scope": "Nettuttrekk 2026-12-14, linje 34–94. Hovedkommentar før skilletegn 96, uten ingress, forfatterboks, mellomtitler og relaterte lenker. Sitater vurderes separat.",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 34,
+          "status": "none",
+          "labels": [],
+          "note": "Innleder hypotetisk samtale om leseren."
+        },
+        {
+          "id": 2,
+          "source_line": 36,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir undersøkelser av leserpreferanser."
+        },
+        {
+          "id": 3,
+          "source_line": 37,
+          "status": "none",
+          "labels": [],
+          "note": "Spørsmål om identifisering av menneskelig forfatterskap."
+        },
+        {
+          "id": 4,
+          "source_line": 39,
+          "status": "unknown",
+          "labels": [],
+          "note": "Tillit til autentisk forfatterskap er en profesjonsetisk norm uten entydig akse."
+        },
+        {
+          "id": 5,
+          "source_line": 42,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver framtidspublikasjon."
+        },
+        {
+          "id": 6,
+          "source_line": 53,
+          "status": "none",
+          "labels": [],
+          "note": "Identifiserer tekst som kilde."
+        },
+        {
+          "id": 7,
+          "source_line": 55,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir andres observasjon."
+        },
+        {
+          "id": 8,
+          "source_line": 56,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir prognose og nyanserer utbredelsen av kritikk."
+        },
+        {
+          "id": 9,
+          "source_line": 58,
+          "status": "none",
+          "labels": [],
+          "note": "Prioriterer undersøkelse av tiltak; metodisk valg."
+        },
+        {
+          "id": 10,
+          "source_line": 61,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir prognose om personlig journalistikk."
+        },
+        {
+          "id": 11,
+          "source_line": 63,
+          "status": "none",
+          "labels": [],
+          "note": "Avgrenser egen reaksjon."
+        },
+        {
+          "id": 12,
+          "source_line": 64,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver journalistisk eksempel."
+        },
+        {
+          "id": 13,
+          "source_line": 65,
+          "status": "none",
+          "labels": [],
+          "note": "Innleder flere eksempler."
+        },
+        {
+          "id": 14,
+          "source_line": 66,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir andre artikler og ingress."
+        },
+        {
+          "id": 15,
+          "source_line": 68,
+          "status": "none",
+          "labels": [],
+          "note": "Oppsummerer sjangertrekk."
+        },
+        {
+          "id": 16,
+          "source_line": 71,
+          "status": "none",
+          "labels": [],
+          "note": "Historisk og yrkesmessig sammenligning."
+        },
+        {
+          "id": 17,
+          "source_line": 73,
+          "status": "unknown",
+          "labels": [],
+          "note": "Menneskelig særpreg: uklart om egen norm eller forklaring av praksis."
+        },
+        {
+          "id": 18,
+          "source_line": 76,
+          "status": "unknown",
+          "labels": [],
+          "note": "Avviser konstruert personlig erfaring; autentisitet er ikke automatisk teknologikritikk."
+        },
+        {
+          "id": 19,
+          "source_line": 77,
+          "status": "none",
+          "labels": [],
+          "note": "Avveier fordeler og ulemper ved sjangergrep."
+        },
+        {
+          "id": 20,
+          "source_line": 79,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver krav til skribenter og personlig smak."
+        },
+        {
+          "id": 21,
+          "source_line": 82,
+          "status": "value",
+          "evidence": "trenger vi eksperimentering",
+          "labels": [
+            {
+              "axis": "technology",
+              "stance": "mixed"
+            }
+          ],
+          "note": "Åpner for teknologiske forsøk samtidig som menneskets rolle problematiseres."
+        },
+        {
+          "id": 22,
+          "source_line": 84,
+          "status": "none",
+          "labels": [],
+          "note": "Foreslår mulig fortolkning av en trend."
+        },
+        {
+          "id": 23,
+          "source_line": 87,
+          "status": "unknown",
+          "labels": [],
+          "note": "Direkte kontakt og tillit er profesjonelle verdier, ikke automatisk kollektivisme."
+        },
+        {
+          "id": 24,
+          "source_line": 89,
+          "status": "none",
+          "labels": [],
+          "note": "Direkte sitat fra annen skribent."
+        },
+        {
+          "id": 25,
+          "source_line": 91,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir mulig behov for verifisering med usikkerhet."
+        },
+        {
+          "id": 26,
+          "source_line": 92,
+          "status": "none",
+          "labels": [],
+          "note": "Innleder sitat."
+        },
+        {
+          "id": 27,
+          "source_line": 94,
+          "status": "none",
+          "labels": [],
+          "note": "Direkte sitat fra annen skribent."
         }
       ]
     }
