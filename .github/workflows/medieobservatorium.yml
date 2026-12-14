@@ -4,6 +4,7 @@ on:
     paths:
       - 'medieobservatorium/**'
       - 'medieobservatorium.html'
+      - 'ideologimeter.html'
       - 'tests/medieobservatorium*.test.cjs'
       - '.github/workflows/medieobservatorium.yml'
   workflow_dispatch:
@@ -26,3 +27,5 @@ jobs:
       - run: node tests/medieobservatorium-arguments.test.cjs
       - run: node tests/medieobservatorium-pilot.test.cjs
       - run: node tests/medieobservatorium-calibration.test.cjs
+      - run: node --check medieobservatorium/ideology-page.js
+      - run: node tests/medieobservatorium-ideology.test.cjs
