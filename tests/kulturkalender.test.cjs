@@ -75,3 +75,40 @@ test("fase 85: integrasjonseksport samsvarer med kalenderen og utelater redaksjo
  assert.throws(()=>exportPublicCalendar({...sample,events:[{id:"x"},{id:"x"}]}),/duplicate/);
  assert.throws(()=>exportPublicCalendar({events:[]}),/Invalid/);
 });
+
+
+test("fase 88: publiseringsrevisjon skiller eksplisitt godkjenning, legacy og sperre",()=>{
+ const {auditPublication}=require("../scripts/kulturkalender-publiseringskontroll.cjs");
+ const before=JSON.stringify(data),a=auditPublication(data,{today:"2026-12-14"});
+ assert.equal(a.total,data.events.length);
+ assert.equal(a.visible+a.held,a.total);
+ assert.equal(a.explicitlyApproved+a.legacyVisible,a.visible);
+ assert.equal(a.queue.length,a.held);
+ assert.equal(Object.values(a.urgency).reduce((x,y)=>x+y,0),a.held);
+ assert.ok(a.queue.every(e=>e.reason&&e.url));
+ assert.equal(JSON.stringify(data),before);
+ const sample={...data,events:[
+ {id:"old",date:"2026-12-13",publicationStatus:"review-required",publicationNote:"Kontroll",venue:"Scene"},
+ {id:"today",date:"2026-12-14",publicationStatus:"review-required",publicationNote:"Kontroll",venue:"Scene"},
+ {id:"soon",date:"2026-12-21",publicationStatus:"review-required",publicationNote:"Kontroll",venue:"Scene"},
+ {id:"later",date:"2026-12-22",publicationStatus:"review-required",publicationNote:"Kontroll",venue:"Scene"},
+ {id:"approved",date:"2026-12-15",publicationStatus:"approved",publicationNote:"Bekreftet",url:"https://example.org"},
+ {id:"legacy",date:"2026-12-15"}
+ ]};
+ const q=auditPublication(sample,{today:"2026-12-14"});
+ assert.deepEqual(q.urgency,{expired:1,today:1,"next-seven-days":1,later:1});
+ assert.equal(q.visible,2);assert.equal(q.explicitlyApproved,1);assert.equal(q.legacyVisible,1);
+ assert.throws(()=>auditPublication({...sample,events:[{id:"x",date:"2026-12-15",publicationStatus:"unknown"}]},{today:"2026-12-14"}),/Unknown publication status/);
+ assert.throws(()=>auditPublication({...sample,events:[{id:"x",date:"2026-12-15",publicationStatus:"review-required"}]},{today:"2026-12-14"}),/Missing publication note/);
+ assert.throws(()=>auditPublication(sample,{today:"2026-02-31"}),/Invalid audit date/);
+});
+test("fase 87: galleriets fem dager og nyttårsaften er frigitt med individuell kilde",()=>{
+ const {publicEvents}=require("../kulturkalender.js");
+ const selected=data.events.filter(e=>e.id.startsWith("riis-final-throes-")||e.id==="bla-gode-venner-20261231");
+ assert.equal(selected.length,6);
+ assert.ok(selected.every(e=>e.publicationStatus==="approved"&&e.publicationNote));
+ assert.equal(publicEvents(selected).length,6);
+ assert.ok(selected.filter(e=>e.id.startsWith("riis-final-throes-")).every(e=>e.url==="https://galleririis.com/exhibitions/499"&&e.date<="2026-12-19"));
+ const party=selected.find(e=>e.id==="bla-gode-venner-20261231");
+ assert.equal(party.time,"23:00");assert.equal(party.price,150);
+});
