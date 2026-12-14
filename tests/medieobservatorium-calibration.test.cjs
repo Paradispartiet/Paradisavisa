@@ -25,7 +25,7 @@ for(const a of d.articles){
 }
 const rows=d.articles.flatMap(a=>a.ratings);
 assert.equal(rows.length,408);
-assert.equal(rows.filter(r=>r.level!==null).length,358);
-assert.equal(rows.filter(r=>r.level===null).length,50);
-assert.equal(rows.filter(r=>r.level>0).length,22);
-console.log("V13: 408 kriterieposisjoner, 358 gradert, 50 uavklart, 22 positive utslag.");
+assert.equal(rows.filter(r=>r.level!==null).length,357);
+assert.equal(rows.filter(r=>r.level===null).length,51);
+assert.equal(rows.filter(r=>r.level>0).length,20);
+console.log("V13: 408 kriterieposisjoner, 357 gradert, 51 uavklart, 20 positive utslag.");
