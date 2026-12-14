@@ -3,12 +3,44 @@
  const {axes,segment,profile}=window.Ideologimeter,$=id=>document.getElementById(id);
  const el=(tag,txt)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;return n;};
  const source=$("im-text"),status=$("im-status"),out=$("im-result"),root=$("im-units"),run=$("im-run");
- let draft=[];
+ let draft=[],importEpoch=0;
+ const ahaFile=$("im-aha-file"),ahaStatus=$("im-aha-status"),ahaResults=$("im-aha-results");
+ function resetImport(enabled=false){
+  importEpoch++;ahaFile.value="";ahaFile.disabled=!enabled;
+  ahaResults.replaceChildren();for(const r of draft)r.suggestions.replaceChildren();
+  ahaStatus.textContent=enabled?"Importer eventuelt AHA-resultatet.":"Klargjør originalavsnittene først.";
+ }
+ ahaFile.addEventListener("change",async()=>{
+  const file=ahaFile.files[0];resetImport(true);if(!file)return;
+  const epoch=importEpoch,text=source.value;
+  try{
+   if(file.size>1000000)throw Error("Filen overstiger 1 MB.");
+   const result=await window.IdeologiAHA.importSuggestions(JSON.parse(await file.text()),text,segment);
+   if(epoch!==importEpoch||source.value!==text)return;
+   function renderSuggestion(s,parent,target){
+    const card=el("details");card.append(el("summary",({source_claim:"Kildepåstand",interpretation:"Tolkning",inference:"Mulig slutning",unresolved:"Uavklart slutning"})[s.kind]),el("p",s.text),el("p","Modellens tillitsangivelse: "+s.confidence+" · Ikke godkjent"));
+    for(const quote of s.evidence){
+     card.append(el("p","Tekstbelegg: "+quote));
+     if(target&&quote.length>=8){const btn=el("button","Kopier belegg til egen vurdering");btn.type="button";btn.addEventListener("click",()=>{
+      if(target.evidence.value&&target.evidence.value!==quote){ahaStatus.textContent="Et annet belegg er allerede registrert. Rediger feltet manuelt.";return;}
+      if(target.choice.value!=="value"){ahaStatus.textContent="Velg først selv om avsnittet har et verdipremiss.";return;}
+      target.evidence.value=quote;invalidate();ahaStatus.textContent="Belegg kopiert. Retning og begrunnelse må fortsatt vurderes manuelt.";
+     });card.append(btn);}
+    }
+    if(s.reason)card.append(el("p",s.reason));
+    parent.append(card);
+   }
+   ahaResults.append(el("p",result.source.title+" · "+result.mapped.length+" knyttet til avsnitt · "+result.unmapped.length+" uten entydig avsnitt."));
+   for(const s of result.mapped){const target=draft.find(r=>r.id===s.paragraph);if(target)renderSuggestion(s,target.suggestions,target);}
+   if(result.unmapped.length){const other=el("details");other.append(el("summary","Flertydige eller avsnittsovergripende forslag"));for(const s of result.unmapped)renderSuggestion(s,other,null);ahaResults.append(other);}
+   ahaStatus.textContent="Teksthash og ordrette belegg kontrollert. Ingen vurderinger er automatisk endret.";
+  }catch(e){if(epoch===importEpoch)ahaStatus.textContent="Import avvist: "+e.message;}
+ });
  function invalidate(){out.replaceChildren();status.textContent="Vurdering endret. Beregn på nytt.";}
- source.addEventListener("input",()=>{draft=[];root.replaceChildren();out.replaceChildren();run.disabled=true;status.textContent="Tekst endret. Klargjør avsnittene på nytt."});
+ source.addEventListener("input",()=>{resetImport();draft=[];root.replaceChildren();out.replaceChildren();run.disabled=true;status.textContent="Tekst endret. Klargjør avsnittene på nytt."});
  $("im-segment").addEventListener("click",()=>{
   try{
-   const units=segment(source.value);if(!units.length)throw Error("Legg inn tekst.");
+   resetImport();const units=segment(source.value);if(!units.length)throw Error("Legg inn tekst.");
    root.replaceChildren();out.replaceChildren();draft=[];run.disabled=true;
    if(units.length>300)throw Error("Avgrens teksten til maksimalt 300 avsnitt om gangen.");
    for(const u of units){
@@ -24,12 +56,12 @@
      for(const [v,t] of [["","Ikke registrert"],["support","Støtter"],["critique","Kritiserer"],["mixed","Blandet / ambivalent"]])select.append(opt(v,t));
      add(directions,name+" ",select);return {axis:id,select};
     });
-    card.append(directions);root.append(card);
+    const suggestions=el("div");card.append(directions, suggestions);root.append(card);
     const sync=()=>{const yes=choice.value==="value";directions.hidden=!yes;evidence.disabled=!yes;note.disabled=choice.value==="unknown";};
     choice.addEventListener("change",()=>{sync();invalidate();});card.addEventListener("input",invalidate);card.addEventListener("change",invalidate);sync();
-    draft.push({id:u.id,choice,evidence,note,fields});
+    draft.push({id:u.id,choice,evidence,note,fields,suggestions});
    }
-   run.disabled=false;status.textContent=units.length+" avsnitt klargjort. Alle er uavklarte inntil vurdert.";
+   run.disabled=false;resetImport(source.value.length<=8000);status.textContent=units.length+" avsnitt klargjort. Alle er uavklarte inntil vurdert.";
   }catch(e){root.replaceChildren();draft=[];run.disabled=true;status.textContent=e.message;}
  });
  run.addEventListener("click",()=>{
