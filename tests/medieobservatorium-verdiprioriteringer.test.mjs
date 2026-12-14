@@ -1,0 +1,27 @@
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import crypto from "node:crypto";
+import {validateRelationPilot} from "../medieobservatorium/verdiprioriteringer-page.mjs";
+import {reviewValueRelation} from "../medieobservatorium/verdikonflikter-page.mjs";
+const read=n=>JSON.parse(fs.readFileSync("medieobservatorium/"+n,"utf8"));
+const d=read("verdiprioriteringer-pilot-v1.json"),reg=read("verdikonflikter-v1.json"),own=read("ideology-pilot-2026-12-14.json"),external=read("ideology-external-pilot-2026-12-14.json");
+const blob=path=>{const b=fs.readFileSync(path);return crypto.createHash("sha1").update("blob "+b.length+"\0").update(b).digest("hex");};
+for(const s of d.source_registers)assert.equal(blob(s.path),s.blob);
+assert.deepEqual(validateRelationPilot(d,reg,own,external),{articles:18,relations:14,positions:252,reviewed:7,both_prior_axes:4,one_prior_axis:47,no_prior_axis:194});
+for(const a of own.articles){
+ assert.equal(blob(a.source_path),a.source_blob);
+ const html=fs.readFileSync(a.source_path,"utf8"),main=html.slice(html.indexOf("<main"),html.lastIndexOf("</main>"));
+ const p=[...main.matchAll(/<p\b([^>]*)>([\s\S]*?)<\/p>/g)].map(x=>x[2].replace(/<[^>]+>/g,"").replace(/&nbsp;/g," ").replace(/&amp;/g,"&").replace(/&quot;/g,'"').trim());
+ const text=a.annotations.map(r=>p[r.source_paragraph-1]).join("\n");
+ for(const r of d.reviews.filter(r=>r.url===a.url)){
+  for(const v of Object.values(r.evidence))assert.ok(p[v.source_paragraph-1].includes(v.text));
+  const result=reviewValueRelation(reg.entries.find(e=>e.id===r.relation_id),text,{status:r.status,voice:r.voice,leftEvidence:r.evidence.left.text,rightEvidence:r.evidence.right.text,relationEvidence:r.evidence.relation.text,reason:r.reason,alternative:r.alternative});
+  assert.equal(result.status,r.status);assert.equal(result.score,null);
+ }
+}
+assert.equal(d.reviews.filter(r=>r.status==="reconciles").length,4);
+assert.equal(d.reviews.filter(r=>r.status==="prioritizes_right").length,3);
+const bad=structuredClone(d);bad.queue.find(q=>q.status==="pending_original_review").status="reviewed_provisional";assert.throws(()=>validateRelationPilot(bad,reg,own,external));
+assert.throws(()=>validateRelationPilot({...d,queue:d.queue.slice(1)},reg,own,external));
+const duplicate=structuredClone(d);duplicate.queue[0]=duplicate.queue[1];assert.throws(()=>validateRelationPilot(duplicate,reg,own,external));
+console.log("V28: 7 kildebundne relasjonsvurderinger, 245 åpne posisjoner, full arbeidsmatrise.");
