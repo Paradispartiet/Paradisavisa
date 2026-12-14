@@ -1,0 +1,12 @@
+"use strict";
+const {test}=require("node:test"),assert=require("node:assert/strict");
+const {sourceChanges}=require("../scripts/kalender-kildeendringer.cjs");
+const {fingerprint}=require("../scripts/godkjenn-kalenderimport.cjs");
+const e={id:"locl:test",source:"Locl",title:"Test",date:"2026-12-15",time:"18:00",venue:"Scene",status:"planlagt",price:null,priceFrom:200,district:"Frogner"};
+const run=(events,old=[e])=>sourceChanges({events:old},{checked:"2026-12-14",generatedAt:"2026-12-14T08:00:00Z",events,rejected:[]});
+test("reports cancellation, time and price changes including before/after and hashes",()=>{const fresh={...e,status:"avlyst",time:"19:00",priceFrom:250};const x=run([fresh]).changes[0];assert.deepEqual(x.changes.map(d=>d.field),["time","status","priceFrom"]);assert.equal(x.previousHash,fingerprint(e));assert.equal(x.candidateHash,fingerprint(fresh));assert.equal(x.reviewRequired,true)});
+test("no change from observation timestamps or editorial fields alone",()=>{const fresh={...e,checked:"2026-12-14",sourceUpdatedAt:"now",district:undefined};assert.deepEqual(run([fresh]).unchanged,[e.id])});
+test("missing source record does not imply cancellation and expired events omitted",()=>{const x=run([], [e,{...e,id:"locl:expired",date:"2026-12-13"},{...e,id:"locl:later",date:"2027-01-01"}]);assert.equal(x.changes.length,0);assert.deepEqual(x.unobserved,[{id:e.id,date:e.date,reason:"not_observed_no_status_inference"}])});
+test("manual sources never overwritten by matching title or date",()=>assert.equal(run([{...e,status:"avlyst"}],[{...e,id:"manual",source:"Arrangør"}]).changes.length,0));
+test("duplicate source IDs fail closed",()=>{assert.throws(()=>run([e,e]));assert.throws(()=>run([e],[e,e]))});
+test("published register and observed candidate are unchanged",()=>{const fresh={...e,priceFrom:300},before=JSON.stringify([e,fresh]);run([fresh]);assert.equal(JSON.stringify([e,fresh]),before)});

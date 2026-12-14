@@ -2,7 +2,7 @@
 const test=require("node:test"),assert=require("node:assert/strict"),fs=require("node:fs");
 const {mandatory,selectCandidates}=require("../scripts/publisering-klisjemeter.cjs");
 const fake=(missing=[],size=10,dirs=[])=>({existsSync:p=>!missing.includes(p),statSync:p=>({isFile:()=>!dirs.includes(p),size})});
-test("all 18 mandatory public files exist in repository",()=>{assert.equal(mandatory.length,18);assert.deepEqual(selectCandidates([],[]),mandatory);for(const p of mandatory)assert.ok(fs.statSync(p).isFile())});
+test("all 19 mandatory public files exist in repository",()=>{assert.equal(mandatory.length,19);assert.deepEqual(selectCandidates([],[]),mandatory);for(const p of mandatory)assert.ok(fs.statSync(p).isFile())});
 test("language page, timeline and both source snapshots are always selected",()=>{const selected=selectCandidates(["index.html"],[],fake());for(const p of ["sprak.html","klisjemeter/timeline.json","klisjemeter/timeline-aha-sources-v27.json","klisjemeter/timeline-aha-sources-v28.json"])assert.ok(selected.includes(p))});
 test("mandatory missing file fails closed",()=>{for(const p of mandatory)assert.throws(()=>selectCandidates([],[],fake([p])),/Obligatorisk Klisjemeter-fil mangler/)});
 test("directory cannot stand in for mandatory file",()=>assert.throws(()=>selectCandidates([],[],fake([],10,["klisjemeter/timeline.json"])),/Obligatorisk/));

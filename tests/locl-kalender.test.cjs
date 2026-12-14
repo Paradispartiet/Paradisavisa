@@ -1,0 +1,15 @@
+"use strict";const {test}=require("node:test");const assert=require("node:assert/strict");const {normalize,reconcile}=require("../scripts/locl-kalender.cjs");
+const event={slug:"fixture",title:"Testforestilling",venue:"Testscene",start:"2026-12-15T18:30:00Z",url:"https://locl.no/event/fixture",link:"https://example.org/program",category:"theatre",price_from:200,is_free:false,cancelled:false,sold_out:false};
+const wrap=events=>({city:"oslo",days:14,count:events.length,generated_at:"2026-12-13T12:00:00Z",events});
+const norm=events=>normalize(wrap(events),{today:"2026-12-13"});
+test("normaliserer tid, pris, kategori og obligatorisk kreditering",()=>{const e=norm([event]).events[0];assert.equal(e.time,"19:30");assert.equal(e.category,"Teater");assert.equal(e.price,null);assert.equal(e.priceFrom,200);assert.equal(e.source,"Locl");assert.equal(e.url,event.url)});
+test("avlyst prioriteres fremfor utsolgt; gratis er eksplisitt",()=>{const e=norm([{...event,cancelled:true,sold_out:true,is_free:true}]).events[0];assert.equal(e.status,"avlyst");assert.equal(e.price,0)});
+test("avviser manglende tidssone og utrygge kildelenker",()=>assert.equal(norm([{...event,start:"2026-12-15T18:30:00"},{...event,url:"https://evil.example/event/a"}]).rejected.length,2));
+test("bevarer ukjent pris og avviser identisk ID",()=>{const n=norm([{...event,price_from:null},event]);assert.equal(n.events[0].price,null);assert.equal(n.rejected.length,1)});
+test("utelater gamle datoer og feil by",()=>{assert.equal(norm([{...event,start:"2026-12-12T18:00:00Z"}]).events.length,0);assert.throws(()=>normalize({...wrap([event]),city:"bergen"}))});
+test("bevarer gjentakelser, avstemmer eksakte dubletter uten å endre manuell data",()=>{const e=norm([event]).events[0],m={...e,id:"manual"};const x=reconcile([m],[e,{...e,id:"repeat",date:"2026-12-16"}]);assert.equal(x.duplicates.length,1);assert.equal(x.accepted.length,1);assert.equal(m.id,"manual")});
+test("feil respons og antall avvises",()=>{assert.throws(()=>normalize({...wrap([event]),count:2}));assert.throws(()=>normalize({...wrap([]),generated_at:"invalid"}))});
+
+test("fra-pris er ikke fastpris; null kroner uten eksplisitt gratis er ukjent",()=>{const e=norm([{...event,price_from:0}]).events[0];assert.equal(e.price,null);assert.equal(e.priceFrom,undefined)});
+test("ID-konflikt og manglende starttid sendes til manuell kontroll",()=>{const e=norm([event]).events[0];const manual=[{...e,id:"manual",time:null},{...e,id:"locl:other",title:"Annen forestilling"}];const before=JSON.stringify(manual);const r=reconcile(manual,[e,{...e,id:"locl:other",date:"2026-12-17"}]);assert.deepEqual(r.review.map(x=>x.reason),["uncertain_start_time","source_id_conflict"]);assert.equal(r.accepted.length,0);assert.equal(JSON.stringify(manual),before)});
+test("to ulike sikre starttider beholdes som separate forestillinger",()=>{const e=norm([event]).events[0];const r=reconcile([{...e,id:"manual",time:"17:00"}],[e]);assert.equal(r.accepted.length,1);assert.equal(r.review.length,0)});

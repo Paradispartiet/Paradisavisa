@@ -1,0 +1,37 @@
+name: AHA og Paradisavisa – ende-til-ende-kontrakt
+on:
+  pull_request:
+    paths:
+      - 'kategoriatlas*'
+      - 'nyhetsstats*'
+      - 'scripts/*aha*'
+      - 'scripts/atlas-kunnskapsregister.mjs'
+      - 'tests/aha-paradisavisa-cross-repo.test.mjs'
+      - '.github/workflows/aha-paradisavisa-cross-repo.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: EchoNetAHA/AHA-EchoNet
+          ref: f2b13467282f69aeb708b96e580b24e715e88cc1
+          path: _aha-integration
+          persist-credentials: false
+          sparse-checkout: |
+            js/ahaParadisEditorialContext.mjs
+            server
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test begge repositoriene uten eksterne API-kall
+        env:
+          AHA_CHECKOUT_DIR: _aha-integration
+        run: node --test tests/aha-paradisavisa-cross-repo.test.mjs

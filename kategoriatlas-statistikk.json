@@ -1,0 +1,113 @@
+{
+  "schema": "paradisavisa.atlas-statistics.v1",
+  "series": [
+    {
+      "id": "kpi-aar-2015-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Konsumprisindeks – årsgjennomsnitt",
+      "unit": "indeks (2025 = 100)",
+      "coverage": "Årsgjennomsnitt 2015–2025. Indeksnivå, ikke årlig inflasjon. Historisk utdrag, ikke sanntidsdata.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/en/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 3, Consumer Price Index, historical indices from 1920 (2025=100)",
+        "checked_at": "2026-12-13",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2015,
+          "value": 72.6
+        },
+        {
+          "year": 2016,
+          "value": 75.2
+        },
+        {
+          "year": 2017,
+          "value": 76.6
+        },
+        {
+          "year": 2018,
+          "value": 78.7
+        },
+        {
+          "year": 2019,
+          "value": 80.4
+        },
+        {
+          "year": 2020,
+          "value": 81.5
+        },
+        {
+          "year": 2021,
+          "value": 84.3
+        },
+        {
+          "year": 2022,
+          "value": 89.2
+        },
+        {
+          "year": 2023,
+          "value": 94.1
+        },
+        {
+          "year": 2024,
+          "value": 97.1
+        },
+        {
+          "year": 2025,
+          "value": 100
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:kpi-referanseaar-2025",
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "vm-lag-milepaeler",
+      "atlas_id": "sportsstatistikk",
+      "title": "Fotball-VM for menn – antall lag",
+      "unit": "lag",
+      "coverage": "Utvalgte historiske utgaver og formatmilepæler. Ikke alle sluttspill. 2026 viser vedtatt format.",
+      "source": {
+        "publisher": "FIFA",
+        "url": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-format-evolution-change-history-1930-2026",
+        "reference": "World Cup format evolution; supplert med FIFAs oversikt over lag per utgave",
+        "checked_at": "2026-12-13",
+        "access": "official_search_excerpt",
+        "additional_url": "https://www.fifa.com/es/tournaments/mens/worldcup/articles/numero-selecciones-por-edicion"
+      },
+      "points": [
+        {
+          "year": 1930,
+          "value": 13
+        },
+        {
+          "year": 1982,
+          "value": 24
+        },
+        {
+          "year": 1998,
+          "value": 32
+        },
+        {
+          "year": 2022,
+          "value": 32
+        },
+        {
+          "year": 2026,
+          "value": 48
+        }
+      ],
+      "related_candidates": [
+        "sportsstatistikk:fotball-vm-1930-format",
+        "sportsstatistikk:fotball-vm-1982-format",
+        "sportsstatistikk:fotball-vm-1998-format",
+        "sportsstatistikk:fotball-vm-2022-format",
+        "sportsstatistikk:fotball-vm-2026-format"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# AHA × Paradisavisa – ende-til-ende-kontrakt V1
+
+Integrasjonstesten leser gjeldende atlasregistre og bruker AHA-koden fra den eksplisitt låste commiten f2b13467282f69aeb708b96e580b24e715e88cc1. Den kaller den eksisterende semantiske HTTP-handleren med en injisert fiktiv modellrespons, ikke en modell på nett. Ingen API-kreditter brukes. Kilde, resultat, godkjenning og revisjon kontrolleres på begge sider; fiktive oppføringer forblir i minnet. En virkelig modellrespons, godkjent motoradresse og menneskelig kontroll er fremdeles nødvendig før reell kunnskap godkjennes. Låst AHA-referanse må oppdateres og testes når kontrakten endres.

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-12-13",
+  "sample_blob": "b7a01383b3f547dee7d383429c16ed9cd9e8ffa4",
+  "register_revision": "a7028ea78508f0caaa159592fc01ab90c65ded91",
+  "scope": "Manuell kontekstkontroll av de to registrerte treffene i V20-snapshotet. Ikke fullstendig ny motorkontroll eller bevis på klisjéfrihet for de seks øvrige tekstene.",
+  "rows": [
+    {
+      "url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
+      "field": "editorial",
+      "entry_id": "kl-00537",
+      "segment": 22,
+      "decision": "confirmed_editorial",
+      "reason": "Kommentatorens egen konvensjonelle metafor om hvem som vil ta ledelsen i et minnearbeid; ikke sitat, omtale eller bokstavelig bruk. Bekreftelse gjelder pilotens manuelle kriterium for metaforisk klisjebruk, ikke tekstens kvalitet."
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/var-brexit-virkelig-sa-elendig/1752975",
+      "field": "editorial",
+      "entry_id": "kl-00354",
+      "segment": 5,
+      "decision": "excluded_title_reference",
+      "reason": "Treffet er i norsk gjengivelse av en omtalt boktittel. Det er en tittelreferanse, ikke selvstendig argumentativ klisjebruk."
+    }
+  ]
+}

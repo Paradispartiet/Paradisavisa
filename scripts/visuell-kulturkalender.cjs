@@ -1,0 +1,63 @@
+"use strict";
+const assert=require("node:assert/strict");
+const fs=require("node:fs");
+const path=require("node:path");
+const http=require("node:http");
+const {chromium}=require("playwright");
+const {filterEvents}=require("../kulturkalender.js");
+const {filterNews}=require("../paradisoslo.js");
+const data=require("../data/kulturkalender.json");
+const news=require("../data/paradisoslo-nyheter.json");
+const root=path.resolve(__dirname,"..");
+const mime={".html":"text/html; charset=utf-8",".css":"text/css",".js":"text/javascript",".json":"application/json",".webp":"image/webp"};
+const server=http.createServer((req,res)=>{
+  const p=path.resolve(root,"."+new URL(req.url,"http://localhost").pathname);
+  if(!p.startsWith(root+path.sep)){res.writeHead(403);return res.end()}
+  fs.readFile(p,(err,body)=>{if(err){res.writeHead(404);return res.end()}res.writeHead(200,{"Content-Type":mime[path.extname(p)]||"application/octet-stream"});res.end(body)});
+});
+(async()=>{
+  await new Promise(resolve=>server.listen(0,"127.0.0.1",resolve));
+  const base="http://127.0.0.1:"+server.address().port;
+  const browser=await chromium.launch({headless:true,args:["--no-sandbox"]});
+  try{
+    for(const [label,viewport] of [["mobil",{width:390,height:844}],["ipad",{width:834,height:1194}],["pc",{width:1366,height:900}]]){
+      const context=await browser.newContext({viewport,serviceWorkers:"block"});
+      const page=await context.newPage();const errors=[];
+      page.on("pageerror",e=>errors.push(e.message));
+      await page.clock.setFixedTime(new Date("2026-12-13T12:00:00Z"));
+      for(const file of ["kulturkalender.html","paradisoslo.html"]){
+        const response=await page.goto(base+"/"+file);
+        assert.ok(response.ok(),file);
+        const mount=page.locator("[data-kalender]");
+        await mount.locator('select[name="district"] option[value="Gamle Oslo"]').waitFor({state:"attached"});
+        const cards=mount.locator("[data-events] article");
+        await mount.locator('select[name="period"]').selectOption("all");
+        await mount.locator('select[name="district"]').selectOption("Gamle Oslo");
+        await mount.locator('select[name="category"]').selectOption("Fotball og idrett");
+        const expected=filterEvents(data.events,{today:"2026-12-13",period:"all",district:"Gamle Oslo",category:"Fotball og idrett"});
+        assert.ok(expected.length>0);
+        assert.deepEqual(await cards.locator("h3").allTextContents(),expected.map(e=>e.title),label+" "+file+" filter");
+        await mount.locator('input[name="query"]').fill("zzzz-ingen-treff");
+        assert.equal(await cards.count(),0);
+        assert.match(await mount.locator("[data-events]").innerText(),/Ingen registrerte arrangementer/);
+        const bounds=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth}));
+        assert.ok(bounds.width<=bounds.viewport+4,label+" "+file+" horisontalt overløp");
+        if(file==="paradisoslo.html"){
+          const n=page.locator("[data-oslo-nyheter]");
+          await n.locator('[data-news-district] option[value="Søndre Nordstrand"]').waitFor({state:"attached"});
+          await n.locator("[data-news-district]").selectOption("Søndre Nordstrand");
+          await n.locator("[data-news-category]").selectOption("Barn og fritid");
+          await n.locator("[data-news-query]").fill("juleferie");
+          const expectedNews=filterNews(news.items,"Barn og fritid","Søndre Nordstrand","juleferie");
+          assert.ok(expectedNews.length>0);
+          assert.deepEqual(await n.locator("[data-news-list] h3").allTextContents(),expectedNews.map(e=>e.title));
+          await n.locator("[data-news-query]").fill("zzzz-ingen-treff");
+          assert.equal(await n.locator("[data-news-list] article").count(),0);
+        }
+      }
+      assert.deepEqual(errors,[],label+" JavaScript-feil");
+      await context.close();
+      console.log(label+": begge kalenderflater, kombinerte filtre og lokalnyheter bestått");
+    }
+  }finally{await browser.close()}
+})().catch(e=>{console.error(e);process.exitCode=1}).finally(()=>server.close());

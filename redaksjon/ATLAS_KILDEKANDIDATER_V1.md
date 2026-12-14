@@ -1,0 +1,23 @@
+# Kildekandidater, første pulje
+
+10 manuelle, kildekontrollerte kandidater er registrert med eksterne fagkilder og kobling til eksisterende avisartikler. Ingen reell AHA-analyse er utført i denne puljen. Kandidatene er synlige i separat seksjon, tydelig adskilt fra godkjente permanente fagoppføringer. Kildetekst er ikke lagret. Kildene er undersøkt 13. desember 2026; uavhengig redaksjonell godkjenning gjenstår. Relasjonen til en artikkel betyr tematisk relevans, ikke at alle artikkelens påstander er kontrollert. Det skal ikke publiseres fulltekst eller private AHA-data. Videre produksjon: nye kildekandidater kan legges til uten å overskrive historikk; bruk redaksjonsbroens eksisterende AHA-kontrakt ved faktisk analyse. Ingen falske modell-ID-er eller godkjenningsattester.
+
+## Pulje 2 – 13. desember 2026
+
+11 nye kandidater, totalt 21. Tidligere kildehenvisninger er presisert der direkte fagkilder er funnet. Relasjoner er navigerbare begge veier, også mellom Konfliktatlaset og Kunstatlaset for kulturvern. Koblingen til en avisartikkel er fortsatt tematisk; ikke en påstand om at akkurat den hendelsen omfattes av en bestemt traktat. Ingen AHA-kall eller godkjenningsattester er konstruert. Historiske sportstall og økonomiske mål er datert; ingen påstand om løpende dekning.
+
+## Pulje 3 – 13. desember 2026
+
+8 nye kandidater fra UNESCO, Norges Bank, SSB, Sceneweb, Nationaltheatret og FIFA. FIFA-oppføringen bygger på søkeutdrag fra den offisielle siden; fullteksten lot seg ikke hente. De øvrige oppføringene bygger på tilgjengelig fagkildetekst. Nyhetsstats beregner registerstatistikk direkte fra kilderegistrene, med eget skille mellom kandidater, godkjente oppføringer og revisjoner. Antall kildelenker er ikke antall uavhengige kilder. Ingen live AHA-analyse eller godkjenningsattest er utført.
+
+## Pulje 4 – 13. desember 2026
+
+15 nye fagkandidater, totalt 44. Nye fagområder: diplomati, luftfart, energimarked, statsbudsjett, infrastruktur, havmiljø, litteratur, filmbevaring og sykkelsport. Alle 15 er kontrollert mot tilgjengelige kildesider fra FN, ICAO, NVE, Finansdepartementet, Klima- og miljødepartementet, Nasjonalbiblioteket og UCI. Historiske data er tidsfestet og ikke presentert som løpende status. Ingen reell AHA-analyse eller redaksjonell godkjenning er utført. Nyhetsstats oppdateres fra registeret uten hardkodede tall.
+
+## Pulje 5 – historiske serier
+
+7 nye fagkandidater. SSBs tabell 3 er kontrollert som tabelltekst; FIFA og FN er kontrollert mot offisielle søkeutdrag, der fulltekst ikke var tilgjengelig. Nasjonalbibliotekets musikkavlevering er kontrollert i fulltekst. De to første statistikkseriene har 16 datapunkter og vises i Nyhetsstats, Samfunnsatlaset og Sportsstatistikk. Kildesnapshot, enhet, dekning og kandidatlenker er eksplisitte. Ingen live oppdatering eller AHA-analyse. Redaksjonell godkjenning gjenstår.
+
+## Pulje 6 – 14. desember 2026
+
+Åtte nye fagkandidater med kildebelegg fra FN, Finansdepartementet, SSB, Nasjonalbiblioteket og UCI. FN, SSB og UCI er kontrollert mot offisielle søkeutdrag; Finansdepartementets og Nasjonalbibliotekets overordnede sider er også lest i tilgjengelig fulltekst. Nyhetsstats kan eksportere versjonert redaksjonell kontekst per atlas eller samlet, med separat status for kandidater, godkjente poster og historiske data. Eksport er ikke en import i AHA eller et analysekall. Originalkilder må kontrolleres før analyse.

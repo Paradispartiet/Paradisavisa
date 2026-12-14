@@ -1,0 +1,2 @@
+import {readFile} from "node:fs/promises";import {receiveAhaEditorialResult} from "./motta-aha-redaksjonsresultat.mjs";
+try{const args=process.argv.slice(2);if(args.length!==2)throw Error("Bruk: node scripts/importer-aha-redaksjonsresultat.mjs kilde.json aha-resultat.json");const [source,result]=await Promise.all(args.map(async path=>JSON.parse(await readFile(path,"utf8"))));process.stdout.write(JSON.stringify(receiveAhaEditorialResult(source,result),null,2)+"\n");}catch(e){process.stderr.write("Import stoppet: "+String(e.message)+"\n");process.exitCode=1;}

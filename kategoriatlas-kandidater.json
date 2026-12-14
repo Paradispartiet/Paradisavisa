@@ -1,0 +1,1645 @@
+{
+  "schema": "paradisavisa.atlas-source-candidates.v1",
+  "candidates": [
+    {
+      "id": "konfliktatlas:genevekonvensjonene",
+      "atlas_id": "konfliktatlas",
+      "key": "genevekonvensjonene",
+      "title": "Genèvekonvensjonene",
+      "topic": "Internasjonal rett",
+      "summary": "De fire Genèvekonvensjonene ble vedtatt 12. august 1949. De regulerer beskyttelsen av blant annet sårede, syke, krigsfanger og sivile under væpnet konflikt.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "ICRC",
+          "url": "https://www.icrc.org/en/publication/0173-geneva-conventions-august-12-1949",
+          "supports": "Fire konvensjoner, dato og beskyttede grupper"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "konfliktatlas:distinksjonsprinsippet",
+      "atlas_id": "konfliktatlas",
+      "key": "distinksjonsprinsippet",
+      "title": "Distinksjonsprinsippet",
+      "topic": "Internasjonal rett",
+      "summary": "Partene i en væpnet konflikt må skille mellom sivile og militære mål. Angrep rettet mot sivile og vilkårlige angrep er forbudt.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "ICRC",
+          "url": "https://www.icrc.org/en/document/FAQ-rules-of-war-ihl?language=en",
+          "supports": "Beskyttelse av sivile og forbud mot vilkårlige angrep"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:genevekonvensjonene"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:konsumprisindeksen",
+      "atlas_id": "samfunnsatlas",
+      "key": "konsumprisindeksen",
+      "title": "Konsumprisindeksen (KPI)",
+      "topic": "Økonomi",
+      "summary": "KPI måler prisutviklingen på varer og tjenester som norske husholdninger kjøper. SSB publiserer blant annet månedsendring og tolvmånedersendring.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/statistikker/kpi/maaned",
+          "supports": "Definisjon"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "samfunnsatlas:kpi-jae",
+      "atlas_id": "samfunnsatlas",
+      "key": "kpi-jae",
+      "title": "KPI-JAE",
+      "topic": "Økonomi",
+      "summary": "KPI-JAE er konsumprisindeksen justert for avgiftsendringer og uten energivarer. Den brukes som en indikator på den underliggende utviklingen i konsumprisene.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/a/metadata/conceptvariable/vardok/3240/nb",
+          "supports": "Definisjon og underliggende inflasjon"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:aarsvekst-og-tolvmaanedersvekst",
+      "atlas_id": "samfunnsatlas",
+      "key": "aarsvekst-og-tolvmaanedersvekst",
+      "title": "Årsvekst og tolvmånedersvekst",
+      "topic": "Økonomi",
+      "summary": "Årsvekst i KPI sammenligner gjennomsnittlig indeksnivå i to kalenderår. Tolvmånedersvekst sammenligner én måned med samme måned året før. Målene må ikke blandes.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/artikler/dyrere-tjenester-preget-prisveksten-i-2025",
+          "supports": "Skillet mellom årsvekst og tolvmånedersvekst"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kunstatlas:nationaltheatret",
+      "atlas_id": "kunstatlas",
+      "key": "nationaltheatret",
+      "title": "Nationaltheatret",
+      "topic": "Scenekunst",
+      "summary": "Nationaltheatret åpnet 1. september 1899 og overtok den nasjonale teaterrollen etter Christiania Teater.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nationaltheatret",
+          "url": "https://www.nationaltheatret.no/om-oss/organisasjon/historie/",
+          "supports": "Åpningsdato og institusjonshistorie"
+        },
+        {
+          "publisher": "Oslo byleksikon",
+          "url": "https://oslobyleksikon.no/side/Nationaltheatret",
+          "supports": "Historisk hovedscene"
+        }
+      ],
+      "related_article": {
+        "title": "Nationaltheatret får biscener på Tøyen",
+        "url": "artikler/2026-11-10-nationaltheatret-gamle-munch-toyen.html",
+        "date": "2026-11-10"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "kunstatlas:nationaltheatret-forestillingsarkiv",
+      "atlas_id": "kunstatlas",
+      "key": "nationaltheatret-forestillingsarkiv",
+      "title": "Nationaltheatrets forestillingsarkiv",
+      "topic": "Scenekunst",
+      "summary": "Teatrets forestillingsarkiv dokumenterer oppsetninger fra 1899, med blant annet premieredatoer, medvirkende og rollefigurer.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nationaltheatret",
+          "url": "https://www.nationaltheatret.no/om-oss/forestillingsarkiv",
+          "supports": "Arkivets tidsdekning og opplysninger"
+        }
+      ],
+      "related_article": {
+        "title": "Nationaltheatret får biscener på Tøyen",
+        "url": "artikler/2026-11-10-nationaltheatret-gamle-munch-toyen.html",
+        "date": "2026-11-10"
+      },
+      "related_candidates": [
+        "kunstatlas:nationaltheatret"
+      ]
+    },
+    {
+      "id": "kunstatlas:guggenheim-abu-dhabi",
+      "atlas_id": "kunstatlas",
+      "key": "guggenheim-abu-dhabi",
+      "title": "Guggenheim Abu Dhabi",
+      "topic": "Visuell kunst",
+      "summary": "Museumsbygningen på Saadiyat Island er tegnet av arkitekten Frank Gehry. Her registreres institusjon og arkitektur uten å bruke avisens åpningsdato som uavhengig verifisert fakta.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Guggenheim Foundation",
+          "url": "https://www.guggenheim.org/about-us/architecture",
+          "supports": "Arkitekt og plassering på Saadiyat"
+        }
+      ],
+      "related_article": {
+        "title": "Guggenheim Abu Dhabi åpner – et nytt kapittel i moderne kunst",
+        "url": "artikler/2026-12-13-guggenheim-abu-dhabi-aapner-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "sportsstatistikk:fotball-vm-2026-format",
+      "atlas_id": "sportsstatistikk",
+      "key": "fotball-vm-2026-format",
+      "title": "Fotball-VM 2026 – turneringsformat",
+      "topic": "Fotball",
+      "summary": "FIFA innførte 48 lag fordelt på 12 grupper med fire lag i VM 2026. Formatet har 104 kamper, mot 64 i VM 2022.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FIFA",
+          "url": "https://gpcustomersupportfwc2026.tickets.fifa.com/hc/en-gb/articles/28784798873117-10-What-is-the-format-for-the-FIFA-World-Cup-2026-tournament",
+          "supports": "48 lag og 12 grupper"
+        },
+        {
+          "publisher": "FIFA",
+          "url": "https://www.fifa.com/en/articles/match-schedule-fixtures-results-teams-stadiums",
+          "supports": "104 kamper"
+        },
+        {
+          "publisher": "FIFA",
+          "url": "https://inside.fifa.com/tournament-organisation/world-cup-2022-in-numbers/fifa-world-cup-qatar-2022-at-a-glance",
+          "supports": "64 kamper i 2022"
+        }
+      ],
+      "related_article": {
+        "title": "Norge knuste Wales og sikret VM-plassen",
+        "url": "artikler/2026-12-08-norge-wales-vm-20261205.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "sportsstatistikk:langrenn-nasjonscup",
+      "atlas_id": "sportsstatistikk",
+      "key": "langrenn-nasjonscup",
+      "title": "Langrenn – nasjonscupen",
+      "topic": "Langrenn",
+      "summary": "FIS har egne sesongtabeller for nasjonscupen i langrenn. Lag- og nasjonsstatistikk må holdes atskilt fra individuelle seire og individuelle verdenscupstillinger.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FIS",
+          "url": "https://www.fis-ski.com/DB/cross-country/cup-standings.html?cupcode=NC-WC&disciplinecode=ALL&gendercode=A&seasoncode=2026",
+          "supports": "Offisiell nasjonscupoversikt for sesongkode 2026"
+        }
+      ],
+      "related_article": {
+        "title": "Klæbo historisk med 115 verdenscupseire",
+        "url": "artikler/2026-12-08-klaebo-115-seire-20261206.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "konfliktatlas:felles-artikkel-3",
+      "atlas_id": "konfliktatlas",
+      "key": "felles-artikkel-3",
+      "title": "Felles artikkel 3",
+      "topic": "Internasjonal rett",
+      "summary": "Artikkel 3 er felles for de fire Genèvekonvensjonene og fastsetter et minimumsvern for mennesker som rammes av ikke-internasjonale væpnede konflikter.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "ICRC",
+          "url": "https://www.icrc.org/en/publication/0173-geneva-conventions-august-12-1949",
+          "supports": "Felles minimumsvern"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:genevekonvensjonene"
+      ]
+    },
+    {
+      "id": "konfliktatlas:proporsjonalitetsprinsippet",
+      "atlas_id": "konfliktatlas",
+      "key": "proporsjonalitetsprinsippet",
+      "title": "Proporsjonalitetsprinsippet",
+      "topic": "Internasjonal rett",
+      "summary": "Internasjonal humanitærrett forbyr angrep der den forventede utilsiktede sivile skaden vil være uforholdsmessig stor sammenlignet med den konkrete og direkte militære fordelen som forventes.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "ICRC",
+          "url": "https://www.icrc.org/en/document/FAQ-rules-of-war-ihl?language=en",
+          "supports": "Prinsippet og vern av sivile"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:distinksjonsprinsippet"
+      ]
+    },
+    {
+      "id": "konfliktatlas:forholdsregler-for-sivilbeskyttelse",
+      "atlas_id": "konfliktatlas",
+      "key": "forholdsregler-for-sivilbeskyttelse",
+      "title": "Forholdsregler for å beskytte sivile",
+      "topic": "Internasjonal rett",
+      "summary": "Partene skal ta alle gjennomførbare forholdsregler for å unngå eller begrense utilsiktede sivile tap og skade på sivile objekter.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "ICRC",
+          "url": "https://www.icrc.org/en/document/FAQ-rules-of-war-ihl?language=en",
+          "supports": "Plikt til forholdsregler"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:distinksjonsprinsippet",
+        "konfliktatlas:proporsjonalitetsprinsippet"
+      ]
+    },
+    {
+      "id": "konfliktatlas:haagkonvensjonen-1954",
+      "atlas_id": "konfliktatlas",
+      "key": "haagkonvensjonen-1954",
+      "title": "Haagkonvensjonen av 1954",
+      "topic": "Internasjonal rett",
+      "summary": "Konvensjonen gir et særskilt folkerettslig vern av kulturverdier under væpnet konflikt. Den ble supplert av tilleggsprotokollene til Genèvekonvensjonene i 1977.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "ICRC",
+          "url": "https://www.icrc.org/en/law-and-policy/cultural-property",
+          "supports": "Særskilt vern og tilleggsprotokoller"
+        },
+        {
+          "publisher": "UNESCO",
+          "url": "https://www.unesco.org/en/heritage-armed-conflicts/1954-convention",
+          "supports": "Konvensjonens formål"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:genevekonvensjonene",
+        "kunstatlas:kulturverdier-i-krig"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:prisvekst-2025",
+      "atlas_id": "samfunnsatlas",
+      "key": "prisvekst-2025",
+      "title": "Prisveksten i Norge i 2025",
+      "topic": "Økonomi",
+      "summary": "Årsveksten i konsumprisindeksen var 3,1 prosent i 2025. Det samme gjaldt 2024. Dette er historiske årsverdier, ikke den siste månedsmålingen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/artikler/dyrere-tjenester-preget-prisveksten-i-2025",
+          "supports": "Årsvekst 2024 og 2025"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen",
+        "samfunnsatlas:aarsvekst-og-tolvmaanedersvekst"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:vare-og-tjenestepriser-2025",
+      "atlas_id": "samfunnsatlas",
+      "key": "vare-og-tjenestepriser-2025",
+      "title": "Vare- og tjenestepriser i 2025",
+      "topic": "Økonomi",
+      "summary": "SSB rapporterer at tjenesteprisene steg 3,6 prosent fra 2024 til 2025, mens vareprisene steg 2,5 prosent. Forskjellen er 1,1 prosentpoeng.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/artikler/dyrere-tjenester-preget-prisveksten-i-2025",
+          "supports": "Årsvekst for varer og tjenester; differanse beregnet fra tallene"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:prisvekst-2025"
+      ]
+    },
+    {
+      "id": "kunstatlas:christiania-theater",
+      "atlas_id": "kunstatlas",
+      "key": "christiania-theater",
+      "title": "Christiania Theater",
+      "topic": "Scenekunst",
+      "summary": "Christiania Theater på Bankplassen stengte i juni 1899. Nationaltheatret åpnet i september samme år og videreførte store deler av det tidligere teatrets virksomhet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nationaltheatret",
+          "url": "https://www.nationaltheatret.no/om-oss/organisasjon/historie/historien-bak-nationaltheatret",
+          "supports": "Institusjonenes historiske forbindelse"
+        }
+      ],
+      "related_article": {
+        "title": "Nationaltheatret får biscener på Tøyen",
+        "url": "artikler/2026-11-10-nationaltheatret-gamle-munch-toyen.html",
+        "date": "2026-11-10"
+      },
+      "related_candidates": [
+        "kunstatlas:nationaltheatret"
+      ]
+    },
+    {
+      "id": "kunstatlas:guggenheim-bilbao",
+      "atlas_id": "kunstatlas",
+      "key": "guggenheim-bilbao",
+      "title": "Guggenheim Museum Bilbao",
+      "topic": "Visuell kunst",
+      "summary": "Frank Gehry tegnet også Guggenheim-museet i Bilbao, som åpnet i 1997. Museet er kjent for sin skulpturelle arkitektur med titanflater.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Guggenheim Foundation",
+          "url": "https://www.guggenheim.org/about-us/architecture",
+          "supports": "Arkitekt, åpningsår og materialbruk"
+        }
+      ],
+      "related_article": {
+        "title": "Guggenheim Abu Dhabi åpner – et nytt kapittel i moderne kunst",
+        "url": "artikler/2026-12-13-guggenheim-abu-dhabi-aapner-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "kunstatlas:guggenheim-abu-dhabi"
+      ]
+    },
+    {
+      "id": "kunstatlas:kulturverdier-i-krig",
+      "atlas_id": "kunstatlas",
+      "key": "kulturverdier-i-krig",
+      "title": "Kulturverdier under væpnet konflikt",
+      "topic": "Kulturarv",
+      "summary": "Haagkonvensjonen av 1954 omfatter blant annet betydningsfulle kunstverk, historiske bygninger, arkeologiske steder og samlinger. Også institusjoner som oppbevarer slike kulturverdier kan omfattes av vernet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "UNESCO",
+          "url": "https://www.unesco.org/en/heritage-armed-conflicts/faq",
+          "supports": "Definisjonen av kulturverdier og verneverdige institusjoner"
+        }
+      ],
+      "related_article": {
+        "title": "Guggenheim Abu Dhabi åpner – et nytt kapittel i moderne kunst",
+        "url": "artikler/2026-12-13-guggenheim-abu-dhabi-aapner-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "konfliktatlas:haagkonvensjonen-1954"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:fotball-vm-2022-format",
+      "atlas_id": "sportsstatistikk",
+      "key": "fotball-vm-2022-format",
+      "title": "Fotball-VM 2022 – turneringsformat",
+      "topic": "Fotball",
+      "summary": "VM i Qatar i 2022 hadde 32 deltakende lag og 64 kamper. Det gir et dokumentert historisk sammenligningsgrunnlag for turneringsutvidelsen i 2026.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FIFA",
+          "url": "https://inside.fifa.com/tournament-organisation/world-cup-2022-in-numbers/fifa-world-cup-qatar-2022-at-a-glance",
+          "supports": "Antall lag og kamper"
+        }
+      ],
+      "related_article": {
+        "title": "Norge knuste Wales og sikret VM-plassen",
+        "url": "artikler/2026-12-08-norge-wales-vm-20261205.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "sportsstatistikk:fotball-vm-2026-format"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:fotball-vm-2026-avancering",
+      "atlas_id": "sportsstatistikk",
+      "key": "fotball-vm-2026-avancering",
+      "title": "Fotball-VM 2026 – avansement fra gruppespill",
+      "topic": "Fotball",
+      "summary": "I 2026 gikk de to best plasserte lagene i hver av de tolv gruppene videre, sammen med de åtte beste treerne. Til sammen gikk 32 lag til utslagsrundene.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FIFA",
+          "url": "https://gpcustomersupportfwc2026.tickets.fifa.com/hc/en-gb/articles/28784798873117-10-What-is-the-format-for-the-FIFA-World-Cup-2026-tournament",
+          "supports": "Regler for avansement"
+        }
+      ],
+      "related_article": {
+        "title": "Norge knuste Wales og sikret VM-plassen",
+        "url": "artikler/2026-12-08-norge-wales-vm-20261205.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "sportsstatistikk:fotball-vm-2026-format",
+        "sportsstatistikk:fotball-vm-2022-format"
+      ]
+    },
+    {
+      "id": "konfliktatlas:haag-forste-protokoll",
+      "atlas_id": "konfliktatlas",
+      "key": "haag-forste-protokoll",
+      "title": "Haagkonvensjonens første protokoll",
+      "topic": "Internasjonal rett",
+      "summary": "Protokollen fra 1954 regulerer beskyttelse av kulturverdier under okkupasjon, blant annet mot utførsel og tilbakeholdelse.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "UNESCO",
+          "url": "https://www.unesco.org/en/heritage-armed-conflicts/about",
+          "supports": "Første protokoll og okkupasjon"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:haagkonvensjonen-1954",
+        "kunstatlas:kulturverdier-i-krig"
+      ]
+    },
+    {
+      "id": "konfliktatlas:haag-andre-protokoll",
+      "atlas_id": "konfliktatlas",
+      "key": "haag-andre-protokoll",
+      "title": "Haagkonvensjonens andre protokoll",
+      "topic": "Internasjonal rett",
+      "summary": "Protokollen fra 1999 styrket kulturvernet med en ordning for forsterket beskyttelse, straffebestemmelser og en mellomstatlig komité.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "UNESCO",
+          "url": "https://www.unesco.org/en/heritage-armed-conflicts/about",
+          "supports": "Forsterket vern og komité"
+        },
+        {
+          "publisher": "UNESCO",
+          "url": "https://www.unesco.org/en/legal-affairs/second-protocol-hague-convention-1954-protection-cultural-property-event-armed-conflict?hub=180145",
+          "supports": "Traktattekst og dato"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:haagkonvensjonen-1954"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:inflasjonsmaal",
+      "atlas_id": "samfunnsatlas",
+      "key": "inflasjonsmaal",
+      "title": "Inflasjonsmålet i Norge",
+      "topic": "Økonomi",
+      "summary": "Bestemmelsen vedtatt 18. september 2026 viderefører et operativt mål om konsumprisvekst nær 2 prosent over tid. Målet er ikke en grense for hver enkelt måned.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Norges Bank",
+          "url": "https://www.norges-bank.no/aktuelt/nyheter/Pressemeldinger/2026/2026-09-18-mandat/",
+          "supports": "Bestemmelse § 2 og dato"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen",
+        "samfunnsatlas:kpi-jae"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:kpi-vekter",
+      "atlas_id": "samfunnsatlas",
+      "key": "kpi-vekter",
+      "title": "Vekter i konsumprisindeksen",
+      "topic": "Økonomi",
+      "summary": "Vektandelene i KPI tar utgangspunkt i husholdningenes konsum i nasjonalregnskapet. En prisendrings bidrag til samlet indeks avhenger derfor av varens eller tjenestens vekt.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+          "supports": "Vektgrunnlag og indeksberegning"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen",
+        "samfunnsatlas:vare-og-tjenestepriser-2025"
+      ]
+    },
+    {
+      "id": "kunstatlas:henrik-bull-nationaltheatret",
+      "atlas_id": "kunstatlas",
+      "key": "henrik-bull-nationaltheatret",
+      "title": "Henrik Bull og Nationaltheatret",
+      "topic": "Scenekunst",
+      "summary": "Henrik Bull tegnet teaterbygningen etter å ha vunnet arkitektkonkurransen i 1891. Den opprinnelige salen er utformet i nyrokokko.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Sceneweb",
+          "url": "https://sceneweb.no/nb/organisation/2667/Nationaltheatret",
+          "supports": "Arkitekt, konkurranse og hovedscene"
+        }
+      ],
+      "related_article": {
+        "title": "Nationaltheatret får biscener på Tøyen",
+        "url": "artikler/2026-11-10-nationaltheatret-gamle-munch-toyen.html",
+        "date": "2026-11-10"
+      },
+      "related_candidates": [
+        "kunstatlas:nationaltheatret"
+      ]
+    },
+    {
+      "id": "kunstatlas:nationaltheatret-aapningsforestillinger",
+      "atlas_id": "kunstatlas",
+      "key": "nationaltheatret-aapningsforestillinger",
+      "title": "Nationaltheatrets åpningsforestillinger",
+      "topic": "Scenekunst",
+      "summary": "Åpningen i september 1899 omfattet tre kvelder: et Holberg-program, Ibsens En folkefiende og Bjørnsons Sigurd Jorsalfar.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Sceneweb",
+          "url": "https://sceneweb.no/nb/organisation/2667/Nationaltheatret",
+          "supports": "Programmet 1.–3. september"
+        },
+        {
+          "publisher": "Nationaltheatret",
+          "url": "https://www.nationaltheatret.no/om-oss/organisasjon/historie/historien-bak-nationaltheatret/",
+          "supports": "Institusjonens åpningshistorie"
+        }
+      ],
+      "related_article": {
+        "title": "Nationaltheatret får biscener på Tøyen",
+        "url": "artikler/2026-11-10-nationaltheatret-gamle-munch-toyen.html",
+        "date": "2026-11-10"
+      },
+      "related_candidates": [
+        "kunstatlas:nationaltheatret",
+        "kunstatlas:nationaltheatret-forestillingsarkiv"
+      ]
+    },
+    {
+      "id": "kunstatlas:nationaltheatret-brann-og-gjenaapning",
+      "atlas_id": "kunstatlas",
+      "key": "nationaltheatret-brann-og-gjenaapning",
+      "title": "Nationaltheatrets brann og gjenåpning",
+      "topic": "Scenekunst",
+      "summary": "En brann i 1980 ødela sceneområdet. Hovedscenen ble tatt i bruk igjen i 1985, med Peer Gynt som åpningsproduksjon.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Sceneweb",
+          "url": "https://sceneweb.no/nb/organisation/2667/Nationaltheatret",
+          "supports": "Brann og gjenåpning"
+        }
+      ],
+      "related_article": {
+        "title": "Nationaltheatret får biscener på Tøyen",
+        "url": "artikler/2026-11-10-nationaltheatret-gamle-munch-toyen.html",
+        "date": "2026-11-10"
+      },
+      "related_candidates": [
+        "kunstatlas:nationaltheatret"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:fotball-vm-1998-format",
+      "atlas_id": "sportsstatistikk",
+      "key": "fotball-vm-1998-format",
+      "title": "Fotball-VM 1998 – turneringsutvidelse",
+      "topic": "Fotball",
+      "summary": "VM i Frankrike i 1998 var første sluttspill med 32 lag. Utvidelsen gir historisk kontekst for overgangen til 48 lag i 2026.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FIFA",
+          "url": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-format-evolution-change-history-1930-2026",
+          "supports": "Første VM med 32 lag; historisk formatutvikling"
+        }
+      ],
+      "related_article": {
+        "title": "Norge knuste Wales og sikret VM-plassen",
+        "url": "artikler/2026-12-08-norge-wales-vm-20261205.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "sportsstatistikk:fotball-vm-2022-format",
+        "sportsstatistikk:fotball-vm-2026-format"
+      ]
+    },
+    {
+      "id": "konfliktatlas:wienkonvensjonen-1961",
+      "atlas_id": "konfliktatlas",
+      "key": "wienkonvensjonen-1961",
+      "title": "Wienkonvensjonen om diplomatisk samkvem",
+      "topic": "Diplomati",
+      "summary": "Konvensjonen ble vedtatt 18. april 1961 og regulerer diplomatisk samkvem mellom stater.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FN",
+          "url": "https://legal.un.org/diplconf_records/1961_dipl_intercourse/",
+          "supports": "Dato og konvensjonens emne"
+        }
+      ],
+      "related_article": {
+        "title": "Norge har fortsatt en vei til Moskva – mens EU står på sidelinjen",
+        "url": "artikler/2026-11-11-norge-russland-eu-abu-dhabi.html",
+        "date": "2026-11-11"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "konfliktatlas:diplomatiske-oppgaver",
+      "atlas_id": "konfliktatlas",
+      "key": "diplomatiske-oppgaver",
+      "title": "Diplomatiske representasjoners oppgaver",
+      "topic": "Diplomati",
+      "summary": "En diplomatisk representasjon skal blant annet representere hjemstaten, forhandle med vertslandets regjering og rapportere om forhold i vertslandet ved lovlige metoder.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FN",
+          "url": "https://legal.un.org/diplconf_records/1961_dipl_intercourse/",
+          "supports": "Diplomatiske funksjoner i artikkel 3"
+        }
+      ],
+      "related_article": {
+        "title": "Støre–Stubb: Den diplomatiske muligheten – og risikoen",
+        "url": "artikler/2026-11-02-store-stubb-diplomatisk-mulighet.html",
+        "date": "2026-11-02"
+      },
+      "related_candidates": [
+        "konfliktatlas:wienkonvensjonen-1961"
+      ]
+    },
+    {
+      "id": "konfliktatlas:luftromsuverenitet",
+      "atlas_id": "konfliktatlas",
+      "key": "luftromsuverenitet",
+      "title": "Statlig suverenitet over luftrom",
+      "topic": "Luftfart",
+      "summary": "Chicago-konvensjonen fra 1944 fastslår i artikkel 1 at en stat har eksklusiv suverenitet over luftrommet over eget territorium.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "ICAO",
+          "url": "https://www.icao.int/news/icao-statement-state-sovereignty-over-airspace-and-safety-assessments",
+          "supports": "Artikkel 1"
+        }
+      ],
+      "related_article": {
+        "title": "Stengte luftrom ga flyselskapene 73 millioner ekstra kilometer",
+        "url": "artikler/2026-12-09-flyruter-midtosten-20261209.html",
+        "date": "2026-12-09"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "samfunnsatlas:stroemprisomraader",
+      "atlas_id": "samfunnsatlas",
+      "key": "stroemprisomraader",
+      "title": "Norges fem strømprisområder",
+      "topic": "Energi",
+      "summary": "Norge er delt inn i NO1 (Østlandet), NO2 (Sørlandet), NO3 (Midt-Norge), NO4 (Nord-Norge) og NO5 (Vestlandet). Markedsprisen kan variere mellom områdene.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "NVE",
+          "url": "https://www.nve.no/reguleringsmyndigheten/kunde/stroem/dette-er-norgespris/forklaring-av-begreper/",
+          "supports": "Prisområder og geografiske navn"
+        }
+      ],
+      "related_article": {
+        "title": "Hvem skal få Norges strøm?",
+        "url": "artikler/2026-11-10-hvem-skal-fa-norges-strom.html",
+        "date": "2026-11-10"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "samfunnsatlas:spotpris-stroem",
+      "atlas_id": "samfunnsatlas",
+      "key": "spotpris-stroem",
+      "title": "Spotpris på strøm",
+      "topic": "Energi",
+      "summary": "Spotprisen er markedsprisen på elektrisk kraft. Den bestemmes av tilbud og etterspørsel, og det er én slik pris innen hvert budområde for samme markedsperiode.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "NVE",
+          "url": "https://www.nve.no/energi/analyser-og-statistikk/kraftpriser-og-kraftsystemdata/",
+          "supports": "Prisområdedefinisjon"
+        },
+        {
+          "publisher": "NVE",
+          "url": "https://www.nve.no/reguleringsmyndigheten/kunde/stroem/dette-er-norgespris/forklaring-av-begreper/",
+          "supports": "Tilbud og etterspørsel"
+        }
+      ],
+      "related_article": {
+        "title": "Hvem skal få Norges strøm?",
+        "url": "artikler/2026-11-10-hvem-skal-fa-norges-strom.html",
+        "date": "2026-11-10"
+      },
+      "related_candidates": [
+        "samfunnsatlas:stroemprisomraader"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:handlingsregelen",
+      "atlas_id": "samfunnsatlas",
+      "key": "handlingsregelen",
+      "title": "Handlingsregelen",
+      "topic": "Statsbudsjett",
+      "summary": "Nasjonalbudsjettet 2026 beskriver en langsiktig rettesnor for bruk av fondsmidler tilsvarende forventet realavkastning av Statens pensjonsfond utland, anslått til tre prosent. Bruken i enkeltår kan avvike fra rettesnoren.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Finansdepartementet",
+          "url": "https://www.regjeringen.no/no/dokumenter/meld.-st.-1-20252026/id3123808/?ch=3",
+          "supports": "Boks 3.2 om forventet realavkastning og tilpasning i enkeltår"
+        }
+      ],
+      "related_article": {
+        "title": "Fem partier enige om statsbudsjettet i siste liten",
+        "url": "artikler/2026-12-08-statsbudsjettet-2027-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "samfunnsatlas:strukturelt-oljekorrigert-underskudd",
+      "atlas_id": "samfunnsatlas",
+      "key": "strukturelt-oljekorrigert-underskudd",
+      "title": "Strukturelt oljekorrigert budsjettunderskudd",
+      "topic": "Statsbudsjett",
+      "summary": "Det strukturelle oljekorrigerte underskuddet er målet som vanligvis benyttes for bruk av oljepenger i statsbudsjettet. Det må skilles fra det faktiske oljekorrigerte underskuddet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Finansdepartementet",
+          "url": "https://www.regjeringen.no/no/tema/okonomi-og-budsjett/statsbudsjett/ord-og-begreper-i-statsbudsjettet/strukturelt-oljekorrigert-budsjettunderskudd/id2860071/",
+          "supports": "Skillet mellom faktisk og strukturelt underskudd"
+        }
+      ],
+      "related_article": {
+        "title": "Fem partier enige om statsbudsjettet i siste liten",
+        "url": "artikler/2026-12-08-statsbudsjettet-2027-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "samfunnsatlas:handlingsregelen"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:fjernvarmesystem",
+      "atlas_id": "samfunnsatlas",
+      "key": "fjernvarmesystem",
+      "title": "Fjernvarmesystem",
+      "topic": "Infrastruktur",
+      "summary": "Et fjernvarmeanlegg leverer varme til eksterne forbrukere gjennom distribusjon av varmt vann eller en annen varmebærer.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "NVE",
+          "url": "https://www.nve.no/konsesjon/konsesjonsbehandling-av-fjernvarme/",
+          "supports": "Definisjon av fjernvarmeanlegg"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "samfunnsatlas:iskantsonen-historisk-avgrensning",
+      "atlas_id": "samfunnsatlas",
+      "key": "iskantsonen-historisk-avgrensning",
+      "title": "Iskantsonen i havforvaltningsplanene",
+      "topic": "Havmiljø",
+      "summary": "Forvaltningsplanene fra 2006 og 2011 avgrenset det sårbare iskantområdet med grunnlag i isobservasjoner fra 1967–1989. I 2015 ble beregningsgrunnlaget oppdatert til 1985–2014. Dette beskriver historiske avgrensninger, ikke dagens gjeldende grense.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Klima- og miljødepartementet",
+          "url": "https://www.regjeringen.no/no/dokumenter/meld.-st.-20-2014-2015/id2408321/?ch=2",
+          "supports": "Historiske observasjonsperioder"
+        }
+      ],
+      "related_article": {
+        "title": "Iskantsonen utvides – større havområder skjermes mot oljeleting",
+        "url": "artikler/2026-12-08-iskantsonen-barentshavet-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "kunstatlas:pliktavlevering-boeker",
+      "atlas_id": "kunstatlas",
+      "key": "pliktavlevering-boeker",
+      "title": "Pliktavlevering av trykte bøker",
+      "topic": "Litteratur",
+      "summary": "Nasjonalbiblioteket opplyser at trykte bøker beregnet på allmennheten skal avleveres i tre eksemplarer. Digital avlevering av trykkgrunnlaget erstatter ikke plikten til å avlevere den trykte utgaven.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/boker/",
+          "supports": "Antall eksemplarer og forholdet til digitalt grunnlag"
+        }
+      ],
+      "related_article": {
+        "title": "En ny epoke for Aschehoug",
+        "url": "artikler/2026-12-08-aschehoug-ny-eier-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "kunstatlas:nasjonalbiblioteket-filmsamling",
+      "atlas_id": "kunstatlas",
+      "key": "nasjonalbiblioteket-filmsamling",
+      "title": "Nasjonalbibliotekets filmsamling",
+      "topic": "Film",
+      "summary": "Samlingen dekker norskprodusert og norskrelatert film fra 1903 og fremover, på tvers av sjangre og formater. Den omfatter også utenlandsk film. Tilveksten skjer hovedsakelig gjennom pliktavlevering.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/samlingen/film/",
+          "supports": "Historisk dekning og tilvekst"
+        }
+      ],
+      "related_article": {
+        "title": "Filmåret 2026 – kritikernes favoritter",
+        "url": "artikler/2026-12-08-filmaaret-2026-20261204.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "kunstatlas:pliktavlevering-boeker"
+      ]
+    },
+    {
+      "id": "kunstatlas:filmbevaring-masterkopi",
+      "atlas_id": "kunstatlas",
+      "key": "filmbevaring-masterkopi",
+      "title": "Masterkopier og filmbevaring",
+      "topic": "Film",
+      "summary": "Ved pliktavlevering benyttes masterkopier av høy kvalitet til langtidsbevaring. Bevaringsarbeidet må også ta hensyn til fremtidige endringer i teknologi og filformater.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/film/",
+          "supports": "Formålet med masterkopi og digitalt sikringsmagasin"
+        }
+      ],
+      "related_article": {
+        "title": "Filmåret 2026 – kritikernes favoritter",
+        "url": "artikler/2026-12-08-filmaaret-2026-20261204.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "kunstatlas:nasjonalbiblioteket-filmsamling"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:uci-worldtour-lisenser-2026-2028",
+      "atlas_id": "sportsstatistikk",
+      "key": "uci-worldtour-lisenser-2026-2028",
+      "title": "UCI WorldTour – lisensperioden 2026–2028",
+      "topic": "Sykling",
+      "summary": "UCI tildelte 18 WorldTeam-lisenser for herreklassen og 14 WorldTour-lisenser for kvinneklassen ved inngangen til perioden 2026–2028. Lisenser er underlagt årlig registrering, og enkelte fikk begrenset varighet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "UCI",
+          "url": "https://www.uci.org/pressrelease/allocation-of-the-14-uci-womens-worldtour-licences-and-18-uci-worldtour/6QRootu0WfaZVcXXJVQerE",
+          "supports": "Antall lisenser, kriterier og årlig registrering"
+        }
+      ],
+      "related_article": {
+        "title": "Uno-X klare for WorldTour",
+        "url": "artikler/2025-10-20-UnoX-opprykk.html",
+        "date": "2025-10-20"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "sportsstatistikk:uno-x-worldteam-2026",
+      "atlas_id": "sportsstatistikk",
+      "key": "uno-x-worldteam-2026",
+      "title": "Uno-X Mobility – WorldTeam-status 2026",
+      "topic": "Sykling",
+      "summary": "Uno-X Mobility ble oppført blant lagene som fikk WorldTour-lisens i begge klasser ved starten av lisensperioden 2026–2028.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "UCI",
+          "url": "https://www.uci.org/pressrelease/allocation-of-the-14-uci-womens-worldtour-licences-and-18-uci-worldtour/6QRootu0WfaZVcXXJVQerE",
+          "supports": "Laglistene for kvinner og menn"
+        }
+      ],
+      "related_article": {
+        "title": "Uno-X klare for WorldTour",
+        "url": "artikler/2025-10-20-UnoX-opprykk.html",
+        "date": "2025-10-20"
+      },
+      "related_candidates": [
+        "sportsstatistikk:uci-worldtour-lisenser-2026-2028"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:uci-ranking-lisenskriterium",
+      "atlas_id": "sportsstatistikk",
+      "key": "uci-ranking-lisenskriterium",
+      "title": "UCI-rankingen som lisenskriterium",
+      "topic": "Sykling",
+      "summary": "Ved tildelingen av herrelisenser for 2026–2028 ble lagenes poeng i UCI-verdensrankingen fra sesongene 2023, 2024 og 2025 brukt i vurderingen da antallet søkere oversteg antallet tilgjengelige lisenser. Sportslige resultater er ett av flere kriterier.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "UCI",
+          "url": "https://www.uci.org/pressrelease/allocation-of-the-14-uci-womens-worldtour-licences-and-18-uci-worldtour/6QRootu0WfaZVcXXJVQerE",
+          "supports": "Rankingperioden og øvrige lisenskriterier"
+        }
+      ],
+      "related_article": {
+        "title": "Uno-X klare for WorldTour",
+        "url": "artikler/2025-10-20-UnoX-opprykk.html",
+        "date": "2025-10-20"
+      },
+      "related_candidates": [
+        "sportsstatistikk:uci-worldtour-lisenser-2026-2028",
+        "sportsstatistikk:uno-x-worldteam-2026"
+      ]
+    },
+    {
+      "id": "konfliktatlas:fns-sikkerhetsraad",
+      "atlas_id": "konfliktatlas",
+      "key": "fns-sikkerhetsraad",
+      "title": "FNs sikkerhetsråd",
+      "topic": "Internasjonale institusjoner",
+      "summary": "Sikkerhetsrådet består av fem faste medlemmer og ti medlemmer valgt av Generalforsamlingen for to år.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FN",
+          "url": "https://main.un.org/securitycouncil/en/content/current-members",
+          "supports": "Medlemsfordeling og valgperiode"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "konfliktatlas:vetoretten",
+      "atlas_id": "konfliktatlas",
+      "key": "vetoretten",
+      "title": "Vetoretten i FNs sikkerhetsråd",
+      "topic": "Internasjonale institusjoner",
+      "summary": "De fem faste medlemmene har en særskilt stemmerett ved ikke-prosedurale vedtak. Et negativt votum fra et fast medlem kan hindre et slikt vedtak.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FN",
+          "url": "https://main.un.org/securitycouncil/content/voting-system",
+          "supports": "Stemmesystem og vetorett"
+        },
+        {
+          "publisher": "FN",
+          "url": "https://ask.un.org/faq/269232",
+          "supports": "Artikkel 27 og ikke-prosedurale saker"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:fns-sikkerhetsraad"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:kpi-referanseaar-2025",
+      "atlas_id": "samfunnsatlas",
+      "key": "kpi-referanseaar-2025",
+      "title": "KPI – referanseår 2025",
+      "topic": "Økonomi",
+      "summary": "SSBs historiske KPI-serie har årsgjennomsnittet for 2025 som referanseverdi 100. Et indeksnivå uttrykker et relativt prisnivå, ikke prosentvis prisvekst i et enkelt år.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/en/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+          "supports": "Tabell 3, årsgjennomsnitt og referanseår"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen",
+        "samfunnsatlas:aarsvekst-og-tolvmaanedersvekst"
+      ]
+    },
+    {
+      "id": "kunstatlas:pliktavlevering-musikk",
+      "atlas_id": "kunstatlas",
+      "key": "pliktavlevering-musikk",
+      "title": "Pliktavlevering av musikk",
+      "topic": "Musikk",
+      "summary": "Nasjonalbiblioteket oppgir at fysiske musikkutgivelser avleveres i to eksemplarer og digitale lydutgivelser i ett eksemplar. Også privat utgitt musikk omfattes dersom den gjøres tilgjengelig for allmennheten.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/musikk/",
+          "supports": "Avleveringskrav for musikkutgivelser"
+        }
+      ],
+      "related_article": {
+        "title": "Juleroser – en levende norsk juletradisjon",
+        "url": "artikler/2026-12-08-juleroser-20261203.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "kunstatlas:pliktavlevering-boeker"
+      ]
+    },
+    {
+      "id": "kunstatlas:norsk-nasjonaldiskografi",
+      "atlas_id": "kunstatlas",
+      "key": "norsk-nasjonaldiskografi",
+      "title": "Norsk nasjonaldiskografi",
+      "topic": "Musikk",
+      "summary": "Nordisko katalogiserer musikk utgitt i Norge og utenlandske utgivelser av norske utøvere eller komponister. Nasjonalbiblioteket opplyser at katalogen foreløpig i hovedsak dekker utgivelser etter 1990.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/musikk/",
+          "supports": "Katalogens omfang og dekning"
+        }
+      ],
+      "related_article": {
+        "title": "Juleroser – en levende norsk juletradisjon",
+        "url": "artikler/2026-12-08-juleroser-20261203.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "kunstatlas:pliktavlevering-musikk"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:fotball-vm-1930-format",
+      "atlas_id": "sportsstatistikk",
+      "key": "fotball-vm-1930-format",
+      "title": "Fotball-VM 1930 – første sluttspill",
+      "topic": "Fotball",
+      "summary": "Det første fotball-VM for menn fant sted i 1930 med 13 deltakende landslag.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FIFA",
+          "url": "https://www.fifa.com/es/tournaments/mens/worldcup/articles/numero-selecciones-por-edicion",
+          "supports": "Antall deltakere i 1930"
+        }
+      ],
+      "related_article": {
+        "title": "Norge knuste Wales og sikret VM-plassen",
+        "url": "artikler/2026-12-08-norge-wales-vm-20261205.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "sportsstatistikk:fotball-vm-1998-format"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:fotball-vm-1982-format",
+      "atlas_id": "sportsstatistikk",
+      "key": "fotball-vm-1982-format",
+      "title": "Fotball-VM 1982 – utvidelse til 24 lag",
+      "topic": "Fotball",
+      "summary": "I 1982 ble sluttspillet utvidet til 24 lag. Formatet ble beholdt frem til og med 1994, før utvidelsen til 32 i 1998.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-13",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FIFA",
+          "url": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-format-evolution-change-history-1930-2026",
+          "supports": "Utvikling i turneringsformat"
+        }
+      ],
+      "related_article": {
+        "title": "Norge knuste Wales og sikret VM-plassen",
+        "url": "artikler/2026-12-08-norge-wales-vm-20261205.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "sportsstatistikk:fotball-vm-1998-format"
+      ]
+    },
+    {
+      "id": "konfliktatlas:fredelig-tvisteloesning",
+      "atlas_id": "konfliktatlas",
+      "key": "fredelig-tvisteloesning",
+      "title": "Fredelig tvisteløsning",
+      "topic": "Diplomati",
+      "summary": "FN-paktens artikkel 33 pålegger partene i tvister som kan true internasjonal fred og sikkerhet, først å søke en fredelig løsning. Forhandling, mekling og rettslig avgjørelse er blant de mulige fremgangsmåtene.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FN",
+          "url": "https://www.un.org/en/about-us/un-charter/chapter-6",
+          "supports": "Artikkel 33"
+        },
+        {
+          "publisher": "FNs sikkerhetsråd",
+          "url": "https://main.un.org/securitycouncil/en/content/pacific-settlement-disputes-chapter-vi-un-charter",
+          "supports": "Fredelig tvisteløsning"
+        }
+      ],
+      "related_article": {
+        "title": "Støre–Stubb: Den diplomatiske muligheten – og risikoen",
+        "url": "artikler/2026-11-02-store-stubb-diplomatisk-mulighet.html",
+        "date": "2026-11-02"
+      },
+      "related_candidates": [
+        "konfliktatlas:diplomatiske-oppgaver",
+        "konfliktatlas:fns-sikkerhetsraad"
+      ]
+    },
+    {
+      "id": "konfliktatlas:sikkerhetsraadets-kapittel-vi",
+      "atlas_id": "konfliktatlas",
+      "key": "sikkerhetsraadets-kapittel-vi",
+      "title": "Sikkerhetsrådets rolle ved fredelig tvisteløsning",
+      "topic": "Internasjonale institusjoner",
+      "summary": "Kapittel VI i FN-pakten gir Sikkerhetsrådet en rolle i å anbefale fremgangsmåter og løsninger i internasjonale tvister. Dette må skilles fra tvangstiltak etter kapittel VII.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FN",
+          "url": "https://main.un.org/securitycouncil/en/content/pacific-settlement-disputes-chapter-vi-un-charter",
+          "supports": "Anbefalinger under kapittel VI"
+        },
+        {
+          "publisher": "FN",
+          "url": "https://www.un.org/en/about-us/un-charter/full-text",
+          "supports": "Skillet mellom kapittel VI og VII"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:fredelig-tvisteloesning",
+        "konfliktatlas:fns-sikkerhetsraad"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:spu-etablering",
+      "atlas_id": "samfunnsatlas",
+      "key": "spu-etablering",
+      "title": "Statens pensjonsfond utland – etablering",
+      "topic": "Statsbudsjett",
+      "summary": "Statens petroleumsfond ble etablert i 1990. Den første avsetningen til fondet kom i 1996. Fondet fikk senere navnet Statens pensjonsfond utland.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Finansdepartementet",
+          "url": "https://www.regjeringen.no/no/tema/okonomi-og-budsjett/norsk_okonomi/bruk-av-oljepenger-/id449281/",
+          "supports": "Etablering og historikk"
+        },
+        {
+          "publisher": "Finansdepartementet",
+          "url": "https://www.regjeringen.no/no/tema/okonomi-og-budsjett/norsk_okonomi/hvor-mye-av-olje--og-gassinntektene-bruker-vi/id450461/",
+          "supports": "Første avsetning"
+        }
+      ],
+      "related_article": {
+        "title": "Fem partier enige om statsbudsjettet i siste liten",
+        "url": "artikler/2026-12-08-statsbudsjettet-2027-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "samfunnsatlas:handlingsregelen"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:spu-budsjettmekanisme",
+      "atlas_id": "samfunnsatlas",
+      "key": "spu-budsjettmekanisme",
+      "title": "Overføring mellom oljefondet og statsbudsjettet",
+      "topic": "Statsbudsjett",
+      "summary": "Statens netto kontantstrøm fra petroleumsvirksomheten tilføres fondet. Overføringer tilbake til statsbudsjettet krever stortingsvedtak og inngår i den ordinære budsjettprosessen, ikke et separat øremerket utgiftsbudsjett.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Finansdepartementet",
+          "url": "https://www.regjeringen.no/no/tema/okonomi-og-budsjett/norsk_okonomi/bruk-av-oljepenger-/id449281/",
+          "supports": "Fondsmidlenes plass i budsjettprosessen"
+        }
+      ],
+      "related_article": {
+        "title": "Fem partier enige om statsbudsjettet i siste liten",
+        "url": "artikler/2026-12-08-statsbudsjettet-2027-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "samfunnsatlas:spu-etablering",
+        "samfunnsatlas:handlingsregelen"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:kpi-basisaarsskifte-2026",
+      "atlas_id": "samfunnsatlas",
+      "key": "kpi-basisaarsskifte-2026",
+      "title": "KPI – skifte av basisår i 2026",
+      "topic": "Økonomi",
+      "summary": "Fra januar 2026 benytter SSB en oppdatert konsumklassifisering og endrer KPI-basisåret fra 2015 til 2025. Indeksserier med ulike basisår må ikke skjøtes sammen uten omregning.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/artikler/endringer-i-konsumprisindeksen-kpi",
+          "supports": "Klassifiserings- og basisårsskifte"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:kpi-referanseaar-2025",
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kunstatlas:pliktavlevering-prinsipp",
+      "atlas_id": "kunstatlas",
+      "key": "pliktavlevering-prinsipp",
+      "title": "Pliktavlevering som kulturbevaring",
+      "topic": "Kulturarv",
+      "summary": "Nasjonalbiblioteket opplyser at allment tilgjengelig dokumentmateriale i Norge omfattes av pliktavlevering uavhengig av medium. Ordningen omfatter også digitalt publisert materiale og digitale grunnlagsdokumenter.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/",
+          "supports": "Avleveringspliktens omfang"
+        }
+      ],
+      "related_article": {
+        "title": "En ny epoke for Aschehoug",
+        "url": "artikler/2026-12-08-aschehoug-ny-eier-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "kunstatlas:pliktavlevering-boeker",
+        "kunstatlas:pliktavlevering-musikk"
+      ]
+    },
+    {
+      "id": "kunstatlas:nettarkivet",
+      "atlas_id": "kunstatlas",
+      "key": "nettarkivet",
+      "title": "Nasjonalbibliotekets nettarkiv",
+      "topic": "Kulturarv",
+      "summary": "Nasjonalbiblioteket bevarer norsk nettpublisering gjennom nettarkivering. Offentlig tilgjengelige norske nettsider omfattes av avleveringsplikten; arkivering og allmenn tilgang til arkivkopier er forskjellige spørsmål.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/nettsider/",
+          "supports": "Avlevering av nettpublisering"
+        },
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/samlingen/nettarkivet/tilgang-til-nettarkivet/",
+          "supports": "Tilgangsvilkår"
+        }
+      ],
+      "related_article": {
+        "title": "En ny epoke for Aschehoug",
+        "url": "artikler/2026-12-08-aschehoug-ny-eier-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "kunstatlas:pliktavlevering-prinsipp"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:uci-registrering-2027",
+      "atlas_id": "sportsstatistikk",
+      "key": "uci-registrering-2027",
+      "title": "UCI – årlig lagregistrering i 2027",
+      "topic": "Sykling",
+      "summary": "UCI beskriver 2027 som andre år i lisensperioden 2026–2028. Årlig registrering vurderer etiske, økonomiske, administrative og organisatoriske vilkår, også for lag som allerede har lisens.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-14",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "UCI",
+          "url": "https://www.uci.org/pressrelease/road-cycling-registration-of-uci-professional-teams-for-the-2027-season/6kHhKJ0M2vAEBCe5O0y1HA",
+          "supports": "Lisensperioden og årlige registreringskriterier"
+        }
+      ],
+      "related_article": {
+        "title": "Uno-X klare for WorldTour",
+        "url": "artikler/2025-10-20-UnoX-opprykk.html",
+        "date": "2025-10-20"
+      },
+      "related_candidates": [
+        "sportsstatistikk:uci-worldtour-lisenser-2026-2028",
+        "sportsstatistikk:uci-ranking-lisenskriterium"
+      ]
+    }
+  ]
+}
