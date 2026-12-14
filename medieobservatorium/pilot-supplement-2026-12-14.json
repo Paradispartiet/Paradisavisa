@@ -1,0 +1,241 @@
+{
+  "schema": 1,
+  "kind": "medieobservatorium-pilot",
+  "selection": "Supplerende utvalg, adskilt fra V7–V8. VG: første to nye, eksplisitt merkede interne kommentarer i den åpne meningsoversikten etter de allerede registrerte. Document: første to forsideoppføringer merket Kommentar, uavhengig av tilgang og ansettelse. Steigan: første to forskjellige signerte tekster av Pål Steigan på den hentede forsiden; kommentar er analytisk sjangermerking. Paradisavisa: første to i kommentarregisteret (blob 26e37f7c651e7f0ec67e43d618ac58d0d745d673). Ingen erstatning av utilgjengelig tekst. Forskjellige perioder og avsenderroller; ikke representativt.",
+  "method": "Kvalitativ kandidatlesning med to tekstobservasjoner per tilgjengelig tekst. Ingen avisrangering, motivtilskrivning, automatisk skår eller faktaverifikasjon. Tre betalingsmurartikler kun registrert. Ingen fulltekst lagret.",
+  "articles": [
+    {
+      "medium": "VG",
+      "title": "En heslig type",
+      "url": "https://www.vg.no/nyheter/i/dJledz/litteraturfestivalen-paa-lillehammer-michel-houellebecq-loeser-problemet-med-aa-trekke-seg",
+      "published": "2026-12-10",
+      "author": "Astrid Meland",
+      "role": "Kommentator",
+      "access": "paywall",
+      "selection_source": "https://www.vg.no/meninger",
+      "genre": "Kommentar",
+      "genre_basis": "Kommentarmerking i original eller eget kommentarregister.",
+      "rank": 1,
+      "status": "unmeasured"
+    },
+    {
+      "medium": "VG",
+      "title": "Propaganda-show fra Putin",
+      "url": "https://www.vg.no/nyheter/i/yzRAWJ/her-sprer-putin-propaganda-og-loegn",
+      "published": "2026-12-10",
+      "author": "Astrid Meland",
+      "role": "Kommentator",
+      "access": "paywall",
+      "selection_source": "https://www.vg.no/meninger",
+      "genre": "Kommentar",
+      "genre_basis": "Kommentarmerking i original eller eget kommentarregister.",
+      "rank": 2,
+      "status": "unmeasured"
+    },
+    {
+      "medium": "Document.no",
+      "title": "Instagram straffet meg for å vise frem voldtektstruslene",
+      "url": "https://www.document.no/2026/12/13/instagram-straffet-meg-for-a-vise-frem-voldtektstruslene",
+      "published": "2026-12-13",
+      "author": "Lise Sørensen",
+      "role": "Journalist (bildetekst i originalen)",
+      "access": "paywall",
+      "selection_source": "https://www.document.no/",
+      "genre": "Kommentar",
+      "genre_basis": "Kommentarmerking i original eller eget kommentarregister.",
+      "rank": 1,
+      "status": "unmeasured"
+    },
+    {
+      "medium": "Document.no",
+      "title": "Min far er et Waisenhusbarn",
+      "url": "https://www.document.no/2026/12/13/min-far-er-et-waisenhusbarn",
+      "published": "2026-12-13",
+      "author": "Tonje Omdahl",
+      "role": "Signert kommentar; redaksjonell ansettelse ikke dokumentert",
+      "access": "open_manual",
+      "selection_source": "https://www.document.no/",
+      "genre": "Kommentar",
+      "genre_basis": "Kommentarmerking i original eller eget kommentarregister.",
+      "rank": 2,
+      "status": "qualitative_review"
+    },
+    {
+      "medium": "Steigan.no",
+      "title": "Milliardprosjektet som sporet av: Da Norge erstattet ingeniørkunst med kontraktsstyring",
+      "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
+      "published": "2026-12-13",
+      "author": "Pål Steigan",
+      "role": "Sjefredaktør (forfatterprofil)",
+      "access": "open_manual",
+      "selection_source": "https://steigan.no/",
+      "genre": "Kommentar",
+      "genre_basis": "Redaksjonelt tolket argumenterende tekst; ingen eksplisitt kommentarmerking verifisert.",
+      "rank": 1,
+      "status": "qualitative_review"
+    },
+    {
+      "medium": "Steigan.no",
+      "title": "Kina vil ikke og kan ikke ta over som hegemon etter USA",
+      "url": "https://steigan.no/2026/12/kina-vil-ikke-og-kan-ikke-ta-over-som-hegemon-etter-usa/",
+      "published": "2026-12-12",
+      "author": "Pål Steigan",
+      "role": "Sjefredaktør (forfatterprofil)",
+      "access": "open_manual",
+      "selection_source": "https://steigan.no/",
+      "genre": "Kommentar",
+      "genre_basis": "Redaksjonelt tolket argumenterende tekst; ingen eksplisitt kommentarmerking verifisert.",
+      "rank": 2,
+      "status": "qualitative_review"
+    },
+    {
+      "medium": "Paradisavisa",
+      "title": "NAV-kontoret skal være ditt valg – ikke postnummerets",
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "published": "2026-11-17",
+      "author": "Paradispartiet",
+      "role": "Partikommentar, eksplisitt byline",
+      "access": "open_manual",
+      "selection_source": "https://github.com/Paradispartiet/Paradisavisa/blob/main/kommentarer.json",
+      "genre": "Kommentar",
+      "genre_basis": "Kommentarmerking i original eller eget kommentarregister.",
+      "rank": 1,
+      "status": "qualitative_review",
+      "source_blob": "01fd5698fa00744813b890fbdd31e4c6a0f5d13f",
+      "source_path": "artikler/2026-11-17-fritt-valg-av-nav-kontor.html"
+    },
+    {
+      "medium": "Paradisavisa",
+      "title": "La AI overta NAV – alle skal få nok, og litt til",
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "published": "2026-11-16",
+      "author": "Paradisavisa",
+      "role": "Institusjonell avsender",
+      "access": "open_manual",
+      "selection_source": "https://github.com/Paradispartiet/Paradisavisa/blob/main/kommentarer.json",
+      "genre": "Kommentar",
+      "genre_basis": "Kommentarmerking i original eller eget kommentarregister.",
+      "rank": 2,
+      "status": "qualitative_review",
+      "source_blob": "082af01eb187c56a5c7ab8185f8b5a0409d5534e",
+      "source_path": "artikler/2026-11-16-la-ai-overta-nav.html"
+    }
+  ],
+  "reviews": [
+    {
+      "url": "https://www.document.no/2026/12/13/min-far-er-et-waisenhusbarn",
+      "source_checked": "2026-12-14",
+      "scope": "To kvalitative observasjoner fra tilgjengelig originaltekst, uten full rubrikkvurdering eller uavhengig faktakontroll.",
+      "findings": [
+        {
+          "type": "avgrenset kunnskap",
+          "evidence": "Så vidt jeg kjenner til",
+          "interpretation": "Skribenten avgrenser sin kunnskap om en undersøkelse.",
+          "alternative": "Forbeholdet er ikke uavhengig dokumentasjon av hva undersøkelsen omfattet.",
+          "question": "Hvilke tilgjengelige dokumenter kan avklare spørsmålet?",
+          "status": "qualitative_candidate"
+        },
+        {
+          "type": "historisk premiss",
+          "evidence": "Det er en historie vi må ta med oss",
+          "interpretation": "Historisk erfaring gis relevans for dagens institusjonelle praksis.",
+          "alternative": "En normativ oppfordring til å lære av historien, ikke nødvendigvis en generalisering om alle dagens saker.",
+          "question": "Hvordan skiller teksten historiske forhold fra dagens praksis?",
+          "status": "qualitative_candidate"
+        }
+      ]
+    },
+    {
+      "url": "https://steigan.no/2026/12/milliardprosjektet-som-sporet-av-da-norge-erstattet-ingeniorkunst-med-kontraktsstyring/",
+      "source_checked": "2026-12-14",
+      "scope": "To kvalitative observasjoner fra tilgjengelig originaltekst, uten full rubrikkvurdering eller uavhengig faktakontroll.",
+      "findings": [
+        {
+          "type": "åpen ideologisk posisjon",
+          "evidence": "Som marxist er jeg opptatt av",
+          "interpretation": "Skribenten oppgir eksplisitt sin ideologiske ramme.",
+          "alternative": "Åpen posisjon er ikke i seg selv manipulerende propaganda.",
+          "question": "Hvilke økonomiske kriterier følger av rammen, og hvilke utelates?",
+          "status": "qualitative_candidate"
+        },
+        {
+          "type": "kausalt forbehold",
+          "evidence": "det ville være feil å hevde at de har identiske årsaker",
+          "interpretation": "Teksten avgrenser en analogi mellom ulike prosjekter.",
+          "alternative": "Forbeholdet kan støtte saklig systemkritikk; felles mekanismer krever egen dokumentasjon.",
+          "question": "Hvilke mekanismer er faktisk dokumentert på tvers av prosjektene?",
+          "status": "qualitative_candidate"
+        }
+      ]
+    },
+    {
+      "url": "https://steigan.no/2026/12/kina-vil-ikke-og-kan-ikke-ta-over-som-hegemon-etter-usa/",
+      "source_checked": "2026-12-14",
+      "scope": "To kvalitative observasjoner fra tilgjengelig originaltekst, uten full rubrikkvurdering eller uavhengig faktakontroll.",
+      "findings": [
+        {
+          "type": "sivilisasjonsforklaring",
+          "evidence": "Konfusianismen er innadvendt.",
+          "interpretation": "En kulturtradisjon gis forklaringskraft for statlig atferd.",
+          "alternative": "Kan være en avgrenset historisk hypotese, ikke en påstand om hemmelig koordinering.",
+          "question": "Hvilke moteksempler og institusjonelle faktorer utfordrer kulturforklaringen?",
+          "status": "qualitative_candidate"
+        },
+        {
+          "type": "prognoseforbehold",
+          "evidence": "En multipolar verden er ikke nødvendigvis stabil",
+          "interpretation": "Skribenten avgrenser en positiv tolkning av fremtidig verdensorden.",
+          "alternative": "Forbeholdet gir rom for flere utfall; det verifiserer ikke prognosen.",
+          "question": "Hva kan etterprøve prognosen, og på hvilket tidsperspektiv?",
+          "status": "qualitative_candidate"
+        }
+      ]
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "source_checked": "2026-12-14",
+      "scope": "To kvalitative observasjoner fra publisert artikkelfil i main, kildeblob registrert. Offentlig side kunne ikke åpnes i oppslaget. Ingen full rubrikkvurdering.",
+      "findings": [
+        {
+          "type": "normativt premiss",
+          "evidence": "Personvern er ikke et hinder for god velferd",
+          "interpretation": "Personvern fremstilles som en del av velferdens verdigrunnlag.",
+          "alternative": "Eksplisitt politisk prioritering; ikke skjult motiv.",
+          "question": "Hvordan håndteres nødvendige kontrollopplysninger i konkrete saker?",
+          "status": "qualitative_candidate"
+        },
+        {
+          "type": "motargument",
+          "evidence": "antallet brukere er ikke et enkelt mål på kvalitet",
+          "interpretation": "Teksten avgrenser den foreslåtte valgfrihetens insentivmekanisme.",
+          "alternative": "Et reelt forbehold mot enkel konkurranselogikk, men ingen empirisk effektmåling.",
+          "question": "Hvilke kvalitetsmål og uønskede seleksjonseffekter bør testes?",
+          "status": "qualitative_candidate"
+        }
+      ]
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "source_checked": "2026-12-14",
+      "scope": "To kvalitative observasjoner fra publisert artikkelfil i main, kildeblob registrert. Offentlig side kunne ikke åpnes i oppslaget. Ingen full rubrikkvurdering.",
+      "findings": [
+        {
+          "type": "normativt premiss",
+          "evidence": "Gi først, spør siden.",
+          "interpretation": "Teksten uttrykker en prioritering av rask hjelp ved akutt behov.",
+          "alternative": "Kan forenkle et komplekst regelverk; påfølgende avsnitt avgrenser til lovlige kontroller.",
+          "question": "Hvilke kontroller må skje før utbetaling, og hvilke kan skje etterpå?",
+          "status": "qualitative_candidate"
+        },
+        {
+          "type": "teknologisk forbehold",
+          "evidence": "AI må aldri bli en automatisk avslagsmaskin.",
+          "interpretation": "Skribenten setter en eksplisitt grense for automatisering.",
+          "alternative": "Teknologi fremstilles som middel, ikke som ubetinget løsning.",
+          "question": "Hvordan sikres menneskelig overprøving og håndtering av feil i praksis?",
+          "status": "qualitative_candidate"
+        }
+      ]
+    }
+  ]
+}
