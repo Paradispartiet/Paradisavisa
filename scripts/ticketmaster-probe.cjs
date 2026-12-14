@@ -13,5 +13,6 @@ const fs=require("node:fs"),{preparePreview}=require("./ticketmaster-kalender.cj
  const preview=preparePreview(require("../data/kulturkalender.json"),payload);
  fs.mkdirSync("tmp-ticketmaster",{recursive:true});
  fs.writeFileSync("tmp-ticketmaster/preview.json",JSON.stringify(preview,null,2)+"\n",{flag:"wx"});
- console.log(JSON.stringify({received:preview.received,newCandidates:preview.events.length,duplicates:preview.duplicates.length,review:preview.review.length,rejected:preview.rejected.length,partial:preview.partial,publication:preview.publication}));
+ fs.writeFileSync("tmp-ticketmaster/source-changes.json",JSON.stringify(preview.sourceChanges,null,2)+"\n",{flag:"wx"});
+ console.log(JSON.stringify({sourceChanges:preview.sourceChanges.changes.length,received:preview.received,newCandidates:preview.events.length,duplicates:preview.duplicates.length,review:preview.review.length,rejected:preview.rejected.length,partial:preview.partial,publication:preview.publication}));
 })().catch(()=>{console.error("Ticketmaster probe failed; no publication performed");process.exitCode=1});

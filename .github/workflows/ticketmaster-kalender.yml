@@ -6,6 +6,9 @@ on:
       - 'scripts/ticketmaster-probe.cjs'
       - 'tests/ticketmaster-kalender.test.cjs'
       - 'scripts/godkjenn-kalenderimport.cjs'
+      - 'scripts/godkjenn-kalenderoppdateringer.cjs'
+      - 'scripts/kalender-kildeendringer.cjs'
+      - 'scripts/kalender-historikk.cjs'
       - 'redaksjon/kalender-redaksjon*'
       - '.github/workflows/ticketmaster-kalender.yml'
   workflow_dispatch:

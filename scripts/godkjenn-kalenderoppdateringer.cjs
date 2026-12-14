@@ -1,6 +1,6 @@
 "use strict";
 const {propose,fingerprint}=require("./godkjenn-kalenderimport.cjs");
-const {sourceChanges}=require("./kalender-kildeendringer.cjs");
+const {sourceChanges,importedIdentity}=require("./kalender-kildeendringer.cjs");
 const {osloDate}=require("../kulturkalender.js");
 const sourceFields=["title","date","time","venue","category","status","price","priceFrom","priceTo","url","sourceOriginal","sourceUpdatedAt"];
 function proposeUpdates(register,report,approvals,history,{today=osloDate()}={}){
@@ -14,15 +14,15 @@ function proposeUpdates(register,report,approvals,history,{today=osloDate()}={})
  for(const a of approvals){
   if(!a?.id||seen.has(a.id)||!cases.has(a.id))throw Error("Unknown or repeated update approval");seen.add(a.id);
   const x=cases.get(a.id),old=index.get(a.id),fresh=x.candidate;
-  if(!old||old.source!=="Locl"||fresh?.id!==old.id||!old.id.startsWith("locl:"))throw Error("Only existing Locl IDs may be updated");
+  if(!importedIdentity(old)||!importedIdentity(fresh)||fresh.id!==old.id||fresh.source!==old.source)throw Error("Only existing Locl or Ticketmaster IDs may be updated");
   if(x.previousHash!==fingerprint(old)||x.previousHash!==fingerprint(x.previous)||a.previousHash!==x.previousHash||a.candidateHash!==x.candidateHash||x.candidateHash!==fingerprint(fresh))throw Error("Stale or altered update");
-  const verified=sourceChanges({events:[old]},{events:[fresh],rejected:[],checked:today,generatedAt:report.generatedAt});
+  const verified=sourceChanges({events:[old]},{events:[fresh],rejected:[],source:old.source,checked:today,generatedAt:report.generatedAt});
   if(verified.changes.length!==1||fingerprint(verified.changes[0].changes)!==fingerprint(x.changes))throw Error("Invalid change details");
   const remaining=events.filter(e=>e.id!==old.id);
   const result=propose({...register,events:remaining},{events:[fresh]},[a],{today});
   const approved=result.register.events.at(-1);
   const next={...old};
-  for(const k of sourceFields){if(Object.hasOwn(approved,k))next[k]=approved[k];else delete next[k]}
+  for(const k of [...sourceFields,...(old.source==="Ticketmaster"?["sourceStatus","reviewFlags"]:[])]){if(Object.hasOwn(approved,k))next[k]=approved[k];else delete next[k]}
   Object.assign(next,{district:approved.district,organizerUrl:approved.organizerUrl,checked:today,review:approved.review});
   // Existing editorial notes are not silently reused after a material source update.
   for(const k of ["priceNote","timeNote","endTime"]){if(Object.hasOwn(old,k)){if(!Object.hasOwn(a,"editorialNotes")||!Object.hasOwn(a.editorialNotes||{},k))throw Error("Editorial note requires explicit reconfirmation: "+k);const v=a.editorialNotes[k];if(v===null)delete next[k];else if(typeof v==="string"&&v.trim())next[k]=v;else throw Error("Invalid editorial note")}}

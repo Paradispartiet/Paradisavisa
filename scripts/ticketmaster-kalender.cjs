@@ -1,6 +1,7 @@
 "use strict";
 const {osloDate,plusDays}=require("../kulturkalender.js");
 const {reconcile}=require("./locl-kalender.cjs");
+const {sourceChanges}=require("./kalender-kildeendringer.cjs");
 const clean=x=>typeof x==="string"?x.trim():"";
 const dateOK=s=>/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s;
 const categories={"Music":"Musikk","Sports":"Fotball og idrett","Film":"Film","Arts & Theatre":"Teater"};
@@ -25,5 +26,5 @@ function normalizeTicketmaster(payload,{today=osloDate(),days=14}={}){
  }
  return {source:"Ticketmaster",checked:today,received:list.length,totalElements:payload.page.totalElements,partial:payload.page.totalPages>1,events,rejected};
 }
-function preparePreview(register,payload,options){if(!Array.isArray(register?.events))throw Error("Invalid calendar");const n=normalizeTicketmaster(payload,options);const c=reconcile(register.events,n.events);return {source:n.source,checked:n.checked,received:n.received,totalElements:n.totalElements,partial:n.partial,events:c.accepted,duplicates:c.duplicates,review:c.review,rejected:n.rejected,publication:"disabled",approvalCompatibility:"new candidates with no reviewFlags only; updates not integrated"}}
+function preparePreview(register,payload,options){if(!Array.isArray(register?.events))throw Error("Invalid calendar");const n=normalizeTicketmaster(payload,options);const c=reconcile(register.events,n.events);const updates=sourceChanges(register,{...n,generatedAt:options?.observedAt||new Date().toISOString()},{days:options?.days||14});return {source:n.source,checked:n.checked,received:n.received,totalElements:n.totalElements,partial:n.partial,events:c.accepted,duplicates:c.duplicates,review:c.review,rejected:n.rejected,publication:"disabled",sourceChanges:updates,approvalCompatibility:"new and updated candidates with no reviewFlags only"}}
 module.exports={normalizeTicketmaster,preparePreview};

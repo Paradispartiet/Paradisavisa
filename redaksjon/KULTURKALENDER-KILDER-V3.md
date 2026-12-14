@@ -13,3 +13,6 @@ Fase 36: tre av tre CI-jobber bestått. Nye Ticketmaster-kandidater uten uavklar
 
 ## Fase 38 – reparasjon av godkjenningsport
 Fase 37: Ticketmaster 9/11 tester bestått, to feil i positiv godkjenningsflyt (Invalid candidate). GitHub-loggene bekrefter feilen; dobbelt escapet domeneregex i servervalidatoren erstattes med eksplisitt vertsnavn eller punktavgrenset underdomene. Én ekstra regresjonstest for fire gyldige og fire ugyldige domenenavn. Ingen test er fjernet eller svekket. Ny CI gjenstår. Ingen ekstern import eller registerendring.
+
+## Fase 40 – Ticketmaster i endringshistorikken
+Utvider kildeavgrenset endringsrapport, oppdateringsforslag, redaksjonell arbeidsflate og historikkvalidator til Ticketmaster-ID-er. Locl beholder tidligere sammenligningsfelt. Ticketmaster-status og uavklarte kildefelt inngår i endringsrapporten; uavklarte kandidater kan ikke godkjennes. Separate source-changes.json i prøveimporten; fravær tolkes aldri som avlysning. Fem nye syntetiske tester. Fase 39 var samordnet med main 5425deb, CI 1/5 ferdig grønn ved kontroll. Ingen eksterne kall, ingen registerendring, ingen automatisk publisering. Ny CI gjenstår.
