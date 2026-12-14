@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medieobservatoriet | Paradisavisa</title>
+<link rel="stylesheet" href="styles.css?v=44">
+<link rel="stylesheet" href="avisdesign.css?v=10">
+<link rel="stylesheet" href="sprak.css">
+<script defer src="medieobservatorium/measure.js"></script>
+<script defer src="medieobservatorium/candidates.js"></script>
+<script defer src="medieobservatorium/archive.js"></script>
+<script defer src="medieobservatorium/premises.js"></script>
+<script defer src="medieobservatorium/dichotomies.js"></script>
+<script defer src="medieobservatorium/arguments.js"></script>
+<script defer src="medieobservatorium/page.js"></script>
+</head>
+<body class="arkiv-side sprak-side">
+<main id="hovedinnhold" class="arkiv-hoved">
+<p class="arkiv-kategori"><a href="sprak.html">Språk og Klisjémeteret</a> / Medieobservatoriet</p>
+<h1>Medieobservatoriet</h1>
+<p class="arkiv-ingress">Tre uavhengige, tekstnære analyseverktøy. Metodepilot V14 – automatiske kandidatsignaler og manuell vurdering, ikke automatisk ideologiklassifisering.</p>
+<section class="km-panel" aria-labelledby="mo-heading">
+<h2 id="mo-heading">Analyser en artikkel</h2>
+<p>Samme kriterier gjelder alle medier, inkludert Paradisavisa. Velg én sammenhengende tekststemme. Ikke bland journalistens påstander med sitater eller gjengitte motargumenter. Teksten behandles lokalt og lagres ikke.</p>
+<div class="km-meta">
+<label for="mo-title">Artikkeltittel</label><input id="mo-title" maxlength="240">
+<label for="mo-medium">Medium</label><input id="mo-medium" maxlength="120">
+<label for="mo-author">Skribent</label><input id="mo-author" maxlength="120">
+<label for="mo-genre">Sjanger</label><select id="mo-genre"><option>Kommentar</option><option>Leder</option><option>Nyhet</option><option>Kronikk</option><option>Annet</option></select>
+<label for="mo-url">Originaladresse</label><input id="mo-url" type="url" maxlength="2000">
+<label for="mo-date">Publiseringsdato</label><input id="mo-date" type="date">
+<label for="mo-voice">Analysert tekststemme</label><select id="mo-voice"><option>Redaksjonell tekst</option><option>Direkte sitat</option><option>Overskrift</option></select>
+</div>
+<label for="mo-text">Analysetekst (ordrett)</label><textarea id="mo-text" rows="9" maxlength="50000"></textarea>
+<p>0 = gjennomgått, ingen påvist forekomst. 1 = avgrenset. 2 = gjennomgående eller vesentlig. 3 = dominerende. Ikke vurdert betyr ukjent. Ved positive utslag kreves ordrett belegg og begrunnelse. Vurder også kontekst, negasjon, satire og alternative forklaringer. For overskriftsavvik må brødteksten være kontrollert; ellers velg ikke vurdert.</p>
+<div class="km-actions"><button type="button" id="mo-scan">Finn kandidater i alle tre meterne</button></div>
+<p id="mo-scan-status" role="status"></p><div id="mo-candidates" aria-live="polite"></div>
+<details><summary>Premissanalyse – mulige underliggende antakelser</summary><p>Forslag til tolkning av signaler, med motlesning og kontrollspørsmål. Dette er ikke bekreftede premisser eller kunnskap om skribentens motiver. Ingen automatisk poenggivning.</p><div id="mo-premises" aria-live="polite"></div></details>
+<details><summary>Dikotomianalyse – alternativer og motsetninger</summary><p>Språklige mønstre fra <a href="https://echonetaha.github.io/AHA-EchoNet/dikotomiatlas.html">Dikotomiatlaset i AHA</a>, med lokale kandidatregler. En motsetning er ikke i seg selv en falsk dikotomi. Funn gir ingen automatiske poeng.</p><div id="mo-dichotomies" aria-live="polite"></div></details>
+<details><summary>Argumentasjonsanalyse – påstander og begrunnelser</summary><p>Språklige markører og mulige argumentledd. En markør beviser ikke at en påstand er sann, at en konklusjon følger, eller at en ideologi ligger bak. Vurder tekststemme og kildebelegg.</p><div id="mo-arguments" aria-live="polite"></div></details>
+<label for="mo-meter">Velg meter</label><select id="mo-meter"></select>
+<div id="mo-criteria"></div>
+<label><input type="checkbox" id="mo-reviewed"> Jeg har gjennomgått hele det valgte tekstutdraget og skilt påstander fra gjengivelse.</label>
+<div class="km-actions"><button id="mo-run" type="button">Beregn manuell profil</button><button id="mo-clear" type="button">Tøm</button></div>
+<p id="mo-status" role="status" aria-live="polite"></p>
+<div id="mo-result" aria-live="polite"></div>
+<p>Indeksen er et foreløpig likt vektet gjennomsnitt av kriteriene, ikke sannsynlighet for propaganda eller konspirasjon. Ingen indeks før alle kriterier i et meter er vurdert. Ingen generell medie- eller personrangering.</p>
+</section>
+<section class="km-panel" aria-labelledby="mo-archive-title">
+<h2 id="mo-archive-title">Felles målearkiv</h2>
+<p>Legg til fullstendig manuelt vurderte profiler. Arkivet ligger i denne økten; eksporter JSON før du lukker siden. Kun metadata og kriterietall, ikke artikkeltekst eller begrunnelser. Importerte målinger er ikke uavhengig verifisert.</p>
+<p id="mo-archive-count" role="status">0 målinger</p>
+<div class="km-actions"><button type="button" id="mo-save" disabled>Legg til siste profil</button><button type="button" id="mo-export" disabled>Eksporter målearkiv</button></div>
+<label for="mo-import">Importer målearkiv</label><input id="mo-import" type="file" accept=".json,application/json">
+<p id="mo-archive-status" role="status"></p>
+<h3>Sammenlign artikkelutvalget</h3>
+<p>Utvalgsstatistikk, ikke en representativ rangering av aviser. Velg samme meter, sjanger, tekststemme og måned. Gjennomsnitt per artikkel.</p>
+<label for="mo-month">Måned</label><input id="mo-month" type="month">
+<button type="button" id="mo-compare">Vis statistikk for valgte filtre</button>
+<div id="mo-stats" aria-live="polite"></div>
+<details><summary>Registrerte artikler</summary><div id="mo-archive-list"></div></details>
+</section>
+<section class="km-panel" aria-labelledby="mo-pilot-title">
+<h2 id="mo-pilot-title">Meningsutvalget – første kvalitative pilot</h2>
+<p>Felles kildeutvalg med Klisjémeteret, fast kildeversjon. Registrert er ikke det samme som målt. Kvalitative tekstobservasjoner er ikke fullstendige måleprofiler.</p>
+<div id="mo-pilot" aria-live="polite">Laster pilot …</div>
+<p><a href="medieobservatorium/pilot-2026-12-14.json">Kildeutvalg og observasjoner (JSON)</a></p>
+</section>
+<section class="km-panel" aria-labelledby="mo-supplement-title">
+<h2 id="mo-supplement-title">Supplerende utvalg – VG, Document, Steigan og Paradisavisa</h2>
+<p>Separat pilot med andre utvalgsregler, avsenderroller og datoer. Ingen sammenlignbar medierangering. Også egne politiske kommentarer undersøkes.</p>
+<div id="mo-supplement" aria-live="polite">Laster supplerende pilot …</div>
+<p><a href="medieobservatorium/pilot-supplement-2026-12-14.json">Supplerende kilderegister (JSON)</a></p>
+</section>
+<section class="km-panel" aria-labelledby="mo-calibration-title">
+<h2 id="mo-calibration-title">Kalibrering – full kriteriegjennomgang</h2>
+<p>Foreløpig enkeltkoding av egne politiske kommentarer, eksterne lederartikler og supplerende signerte tekster. Sjanger og utvalg holdes atskilt. 0 betyr ikke påvist, 1–3 er grad av påvist fenomen, og uavklart betyr at nødvendig belegg eller kontekst mangler. Den separate verdiprofilen viser uttrykte prioriteringer, også der propagandarubrikken ikke gir utslag. Ingen samlet indeks eller medierangering i denne kalibreringspiloten.</p>
+<div id="mo-calibration" aria-live="polite">Laster kriteriegjennomgang …</div>
+<p><a href="medieobservatorium/calibration-2026-12-14.json">Kriterievurderinger og kildeversjoner (JSON)</a></p>
+</section>
+<noscript><p>JavaScript må aktiveres for den lokale målingen.</p></noscript>
+</main>
+<footer class="site-footer"><p>© 2025–2026 Paradisavisa · <a href="sprak.html">Tilbake til språk</a></p></footer>
+</body>
+</html>

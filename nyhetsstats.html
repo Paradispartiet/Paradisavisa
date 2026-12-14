@@ -2,7 +2,7 @@
 <html lang="nb"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nyhetsstats | Paradisavisa</title><meta name="description" content="Paradisavisas statistikk- og presseanalysetjeneste.">
 <link rel="icon" href="ikon-paradis.png"><link rel="stylesheet" href="styles.css?v=44"><link rel="stylesheet" href="avisdesign.css?v=10"><link rel="stylesheet" href="sprak.css"><link rel="stylesheet" href="nyhetsstats.css">
-<script defer src="script.js?v=48"></script><script type="module" src="nyhetsstats.mjs"></script><script type="module" src="nyhetsstats-atlas.mjs"></script><script type="module" src="kategoriatlas-statistikk.mjs"></script><script type="module" src="nyhetsstats-aha-kontekst.mjs"></script></head>
+<script defer src="script.js?v=48"></script><script type="module" src="nyhetsstats.mjs"></script><script type="module" src="nyhetsstats-atlas.mjs"></script><script type="module" src="kategoriatlas-statistikk.mjs"></script><script type="module" src="nyhetsstats-aha-kontekst.mjs"></script><script type="module" src="nyhetsstats-medieobservatorium.mjs"></script></head>
 <body class="arkiv-side sprak-side nyhetsstats-side"><div id="header-placeholder"><a href="index.html">← Til Paradisavisa</a></div>
 <main class="arkiv-hoved" id="hovedinnhold"><p class="arkiv-kategori"><a href="sprak.html">Språk og kommentar</a> / Nyhetsstats</p><h1>Nyhetsstats</h1><p class="arkiv-ingress">Hva skriver pressen om, hvordan skriver den, og hva kan vi faktisk dokumentere? Statistikk, språk og redaksjonell analyse.</p>
 <section class="sprak-felt" aria-labelledby="ns-stat"><h2 id="ns-stat">Meningsproduksjon – første statistikk</h2><p>Dokumentert pilotutvalg av ledere og kommentarer. Dette er ikke en telling av all norsk presse. Registrert, tilgjengelig og målt er forskjellige statuser.</p><p id="ns-status" role="status">Laster kildeutvalget …</p>
@@ -15,6 +15,16 @@
 <section><h3>Tabloidmeteret</h3><p>Planlagt: sensasjon, emosjonalisering, personfokus og overskriftens forhold til brødteksten.</p></section>
 <section><h3>Konspimeteret</h3><p>Planlagt: påstander om skjult koordinering, kildegrunnlag, falsifiserbarhet og alternative forklaringer. Samme metode for alle medier.</p></section>
 </div></section>
+<section class="sprak-felt" aria-labelledby="ns-mo-heading">
+<h2 id="ns-mo-heading">Medieobservatoriet – kalibreringsstatistikk</h2>
+<p>Avgrensede pilotutvalg, ikke representativ mediestatistikk. Kriterieutslag er foreløpige tolkninger, ikke avisskårer. Uavklart er ikke null. Verdier og ideologisk retning registreres separat fra propagandistiske virkemidler.</p>
+<p id="ns-mo-status" role="status">Laster Medieobservatoriet …</p>
+<div class="ns-filters"><label>Medium <select id="ns-mo-medium"><option value="">Alle medier</option></select></label><label>Sjanger <select id="ns-mo-genre"><option value="">Alle sjangre</option></select></label></div>
+<div id="ns-mo-kpis" class="sprak-grid" aria-live="polite"></div>
+<div class="ns-table-wrap"><table><caption>Kriterieposisjoner i gjennomgåtte artikler – ikke indekser eller sammenligning av medier</caption><thead><tr><th>Meter</th><th>Posisjoner</th><th>Gradert</th><th>Uavklart</th><th>Positive utslag</th></tr></thead><tbody id="ns-mo-rows"></tbody></table></div>
+<details><summary>Uttrykte verdier per artikkel</summary><div id="ns-mo-values"></div></details>
+<p><a href="medieobservatorium.html">Full metode og kriteriebelegg</a> · <a href="medieobservatorium/calibration-2026-12-14.json">Kalibreringsregister (JSON)</a></p>
+</section>
 <section class="sprak-felt"><h2>Andre statistikker under utvikling</h2><div class="sprak-grid"><section><h3>Temastatistikk</h3><p>Fordeling av artikler på tema, geografi og samfunnsområde.</p></section><section><h3>Kilde- og stemmestatistikk</h3><p>Hvem blir sitert, hvilke roller får plass, og hvilke kilder er uavhengige?</p></section><section><h3>Publiseringsstatistikk</h3><p>Volum, sjanger, rettelser og endring over tid, med eksplisitt dekningsgrad.</p></section><section><h3>Meningsstatistikk</h3><p>Ledere og redaksjonelle kommentarer, skilt fra gjestekronikker og nyhetsstoff.</p></section></div><p>Disse statistikkene er ikke målt ennå; ingen eksempelverdier presenteres som virkelige data.</p></section>
 <section class="sprak-felt"><h2>Fagbibliotekene</h2><div class="sprak-grid">
 <section><h3><a href="nyhetsstats.html">Nyhetsstats</a></h3><p>Statistikk og presseanalyse, med dokumenterte målinger og kildeutvalg.</p></section>

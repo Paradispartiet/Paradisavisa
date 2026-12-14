@@ -1,0 +1,3 @@
+# Medieobservatoriet V6 – argumentmarkører
+
+Åtte kategorier: begrunnelse, årsak/konsekvens, konklusjon, forbehold, kontrast/motargument, betingelse, normativ påstand og kildehenvisning. Lokal frasebasert deteksjon med ordrett markør, posisjon, nærliggende tekstledd og kontrollspørsmål. Mulig gjengivelse, negasjon, modalitet, flertydighet og ufullstendige ledd markeres. Markører er kandidater, ikke en full argumentgraf, kildeverifikasjon eller automatisk gyldighetsdom. V4-premissmodeller er fortsatt separate hypoteser; ingen nye skårer eller motivtilskrivninger. Åtte konstruerte rolleeksempler og tre grensekontroller kjørt i JS; egen Node-test lagt i metode-CI. Ingen faktiske avismålinger. Neste: forhåndsdefinert, dobbeltkodet artikkelpilot og semantisk AHA-integrasjon.
