@@ -1,0 +1,125 @@
+{
+  "schema": "paradisavisa.atlas-source-recheck.v1",
+  "entries": [
+    {
+      "candidate_id": "sportsstatistikk:fotball-vm-kvinner-1991",
+      "previous_checked_at": "2026-12-14",
+      "previous_summary": "Det første kvinne-VM i fotball fant sted i 1991 med tolv landslag. FIFAs historiske fremstilling oppgir 26 kamper. Kilden er kontrollert via offisielt søkeutdrag.",
+      "previous_sources": [
+        {
+          "publisher": "FIFA",
+          "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/facts-history-launch-start",
+          "supports": "Første kvinne-VM, deltakere og kamper; søkeutdrag"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "RSSSF – David Shannon",
+          "url": "https://www.rsssf.org/tablesw/wwc91f.html",
+          "supports": "Final Tournament, gruppetabeller og kampregister; sekundærkilde, egen opptelling",
+          "access": "full_text"
+        }
+      ],
+      "checked_at": "2026-12-15",
+      "outcome": "supports_with_precision",
+      "note": "Lesbar alternativ kilde; tilgangsstatus gjelder oppførte kildesider, ikke tidligere utilgjengelig originalside."
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-vm-kvinner-2023",
+      "previous_checked_at": "2026-12-14",
+      "previous_summary": "Kvinne-VM i Australia og New Zealand i 2023 hadde 32 deltakende landslag. FIFAs historiske oversikt beskriver det utvidede formatet med 64 kamper. Offisielt søkeutdrag, ikke fulltekst.",
+      "previous_sources": [
+        {
+          "publisher": "FIFA",
+          "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/number-nations-teams-every-edition",
+          "supports": "Antall lag 2023; søkeutdrag"
+        },
+        {
+          "publisher": "FIFA",
+          "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/facts-history-launch-start",
+          "supports": "Formatets utvikling; søkeutdrag"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "FIFA",
+          "url": "https://publications.fifa.com/en/annual-report-2022/tournaments-and-events/fifa-womens-world-cup-australia-new-zealand-2023/",
+          "supports": "Årsrapport 2022, turneringsformat og vertsland",
+          "access": "full_text"
+        },
+        {
+          "publisher": "RSSSF",
+          "url": "https://www.rsssf.org/tablesw/wwc2023f.html",
+          "supports": "Final Tournament, åtte grupper og utslagsrunder; sekundærkilde, egen opptelling",
+          "access": "full_text"
+        }
+      ],
+      "checked_at": "2026-12-15",
+      "outcome": "supports_with_precision",
+      "note": "Lesbar alternativ kilde; tilgangsstatus gjelder oppførte kildesider, ikke tidligere utilgjengelig originalside."
+    },
+    {
+      "candidate_id": "samfunnsatlas:nettmarkedsplass-kontaktpunkt",
+      "previous_checked_at": "2026-12-15",
+      "previous_summary": "Artikkel 22 i forordning 2023/988 pålegger tilbydere av nettmarkedsplasser å ha et kontaktpunkt for elektronisk kommunikasjon med markedstilsynsmyndighetene og å registrere kontaktopplysninger i Safety Gate-portalen.",
+      "previous_sources": [
+        {
+          "publisher": "EUR-Lex",
+          "url": "https://eur-lex.europa.eu/eli/reg/2023/988",
+          "supports": "Artikkel 22 nr. 1; konsolidert rettsakt, søkeutdrag"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Regelex – gjengivelse av EU-rettsakt",
+          "url": "https://regelex.com/legislation/02023R0988-20260529/art_22",
+          "supports": "Artikkel 22 nr. 1, konsolidert versjon 29. mai 2026",
+          "access": "full_text"
+        },
+        {
+          "publisher": "UK Office for Product Safety and Standards",
+          "url": "https://www.gov.uk/government/publications/eu-regulation-2023988-on-general-product-safety/eu-regulation-on-general-product-safety-2023988",
+          "supports": "Providers of online marketplaces, myndighetsveiledning for Nord-Irland",
+          "access": "full_text"
+        }
+      ],
+      "checked_at": "2026-12-15",
+      "outcome": "supports_with_precision",
+      "note": "Lesbar alternativ kilde; tilgangsstatus gjelder oppførte kildesider, ikke tidligere utilgjengelig originalside."
+    },
+    {
+      "candidate_id": "kunstatlas:nobelpris-opprinnelige-kategorier",
+      "previous_checked_at": "2026-12-15",
+      "previous_summary": "Nobelprisene har vært utdelt siden 1901. Alfred Nobels testament omfatter fysikk, kjemi, fysiologi eller medisin, litteratur og fred. Litteratur er dermed en av de opprinnelige priskategoriene.",
+      "previous_sources": [
+        {
+          "publisher": "Nobel Prize",
+          "url": "https://data.nobelprize.org/specification/",
+          "supports": "Historisk innledning; offisielt søkeutdrag"
+        },
+        {
+          "publisher": "Nobel Prize",
+          "url": "https://careers.nobelprize.org/",
+          "supports": "Fem kategorier i testamentet; offisielt søkeutdrag"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Det Norske Nobelinstitutt – Nobel Peace Prize",
+          "url": "https://www.nobelpeaceprize.org/nobel-peace-prize/history/alfred-nobel-s-will",
+          "supports": "Testamentets prisbestemmelser og første utdeling; lesbar gjengivelse av relevant testamentutdrag",
+          "access": "full_text"
+        },
+        {
+          "publisher": "US Department of State – Office of the Historian",
+          "url": "https://history.state.gov/historicaldocuments/frus1901/d442",
+          "supports": "Diplomatisk rapport 11. desember 1901 om første utdeling",
+          "access": "full_text"
+        }
+      ],
+      "checked_at": "2026-12-15",
+      "outcome": "supports_with_precision",
+      "note": "Lesbar alternativ kilde; tilgangsstatus gjelder oppførte kildesider, ikke tidligere utilgjengelig originalside."
+    }
+  ]
+}

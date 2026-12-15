@@ -69,3 +69,15 @@ Den første regresjonstesten avdekket at 2023-raden i SSBs publiserte tabell 1 i
 ## Pulje 17 – faktisk fulltekstetterkontroll (15. desember 2026)
 
 Ni tidligere utdragsmerkede kandidater er etterkontrollert mot lesbar traktattekst hos US National Archives og tilgjengelige FN-sider om fredsbevaring. De tidligere formuleringene og kildeadressene er bevart i redaksjon/atlas-kildeetterkontroll-2026-12-15.json; tilgangsnivået gjelder den nye kilden, ikke den tidligere utilgjengelige URL-en. Seks nye kandidater om FN-paktens institusjonelle bestemmelser. Artikkel 27 er avgrenset til ordlyden, ikke all avstemningspraksis. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning.
+
+## Pulje 18 – fulltekstetterkontroll V25
+
+Fire utdragsmerkede kandidater etterkontrollert mot lesbar nettsidetekst fra FNs mandatregister, FN i Indonesia, EU-kommisjonen og Sveriges Riksbank. Syv nye kandidater. Historikken er bevart i redaksjon/atlas-kildeetterkontroll-v25.json. FN-siden i Indonesia har feil årstall i overskriften, men brødteksten og mandatregisteret dokumenterer 2025-prosessen. EU-kommisjonens oversikt er ikke fulltekst av forordningen; den detaljerte artikkel 22-oppføringen forblir utdragsmerket. FIFA, RSF, Nobelprisens opprinnelige kategorier og artikkel 22 er ikke oppgradert. Ingen redaksjonell godkjenning eller AHA-kall.
+
+## Pulje 19 – fulltekstetterkontroll V26 (15. desember 2026)
+
+Fire oppføringer etterkontrollert mot lesbare alternative kilder: RSSSFs komplette turneringsregistre 1991 og 2023 (sekundærkilder, opptelling av grupper og kamper), FIFAs årsrapport 2022 (planlagt 2023-format), Det Norske Nobelinstitutts gjengivelse av testamentets relevante del, US Department of States samtidige rapport fra 1901, Regelex' gjengivelse av artikkel 22 (konsolidert 29. mai 2026), og britisk myndighetsveiledning. Originalsidene hos FIFA, Nobelprize.org og EUR-Lex er fortsatt utilgjengelige i fulltekst; ingen påstand om at disse er lest. Ti nye kandidater. De to RSF-oppføringene beholdes som utdragsmerkede; sekundærkilden https://cran.imr.no/web/packages/pressfreedom.data/vignettes/getting-started.html omtaler en 2011-luke, som må undersøkes ved senere primærkildekontroll. Tidligere opplysninger bevart i redaksjon/atlas-kildeetterkontroll-v26.json. Ingen nye godkjente oppføringer, betalt AHA-kall eller statistikkserier.
+
+## Pulje 20 – samlet V25–V27 mot main
+
+V24 er merget. V25 og V26 har hver bestått fire CI-kontroller. Disse pakkene er bevart og samlet mot gjeldende main etter bytekontroll av de tre berørte eksisterende filene mot V24. Seks eldre kandidater er etterkontrollert mot US National Archives' lesbare FN-pakt og får eksplisitt tilgangsmetadata, med tidligere kilder arkivert. Åtte nye institusjonelle kandidater. Artikkel 27 er også kontrollert mot FNs juridiske avdeling (https://legal.un.org/repertory/art27.shtml). RSFs to originalsider lot seg ikke åpne; utdragsstatus beholdes. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning.
