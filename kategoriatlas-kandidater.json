@@ -10566,6 +10566,628 @@
         "samfunnsatlas:nr-tfp",
         "samfunnsatlas:nr-produktivitet-revisjon"
       ]
+    },
+    {
+      "id": "samfunnsatlas:dem-folkemengde",
+      "atlas_id": "samfunnsatlas",
+      "key": "dem-folkemengde",
+      "title": "Folkemengde",
+      "topic": "Befolkning og demografi",
+      "summary": "Registrert bosatt befolkning på en bestemt referansedato; må holdes adskilt fra antall hendelser i en periode.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+          "supports": "Tabell 1 og 2",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:periodelevealder"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:dem-middelfolkemengde",
+      "atlas_id": "samfunnsatlas",
+      "key": "dem-middelfolkemengde",
+      "title": "Middelfolkemengde",
+      "topic": "Befolkning og demografi",
+      "summary": "Gjennomsnittet av folketallet ved begynnelsen og slutten av året; et befolkningsgrunnlag for rater.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+          "supports": "Definisjoner: middelfolkemengd",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:dem-folkemengde",
+        "samfunnsatlas:raa-doedsrate"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:dem-folkevekst",
+      "atlas_id": "samfunnsatlas",
+      "key": "dem-folkevekst",
+      "title": "Folkevekst",
+      "topic": "Befolkning og demografi",
+      "summary": "Forskjellen mellom folkemengden ved slutten og starten av en periode. Fødselsoverskudd og nettoflytting kan avvike fra denne forskjellen på grunn av korreksjoner.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+          "supports": "Definisjoner: folketilvekst",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:dem-folkemengde"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:dem-korreksjonspost",
+      "atlas_id": "samfunnsatlas",
+      "key": "dem-korreksjonspost",
+      "title": "Korreksjonspost i befolkningsregnskapet",
+      "topic": "Befolkning og demografi",
+      "summary": "Avvik mellom registrert folkevekst og summen av fødselsoverskudd og nettoflytting. Kan blant annet skyldes korrigeringer og forsinkede meldinger.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+          "supports": "Definisjoner: korreksjonspost",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:dem-folkevekst"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:dem-fodselsoverskudd",
+      "atlas_id": "samfunnsatlas",
+      "key": "dem-fodselsoverskudd",
+      "title": "Fødselsoverskudd",
+      "topic": "Befolkning og demografi",
+      "summary": "Antall levendefødte minus antall døde i perioden. Negativ verdi betyr fødselsunderskudd.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+          "supports": "Definisjoner: fødselsoverskot",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:dem-folkevekst"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:dem-nettoinnvandring",
+      "atlas_id": "samfunnsatlas",
+      "key": "dem-nettoinnvandring",
+      "title": "Nettoinnvandring",
+      "topic": "Befolkning og demografi",
+      "summary": "Registrerte innvandringer fratrukket registrerte utvandringer. Flyttehendelser er ikke nødvendigvis unike personer.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+          "supports": "Tabell 1 og definisjoner av flytting",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:dem-folkevekst"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:dem-bosatt",
+      "atlas_id": "samfunnsatlas",
+      "key": "dem-bosatt",
+      "title": "Bosatt etter folkeregisterregler",
+      "topic": "Befolkning og demografi",
+      "summary": "Befolkningsstatistikken avgrenser bosatte etter registreringsregler. Opphold kortere enn seks måneder er normalt ikke med.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+          "supports": "Definisjoner: busett; opprydding i folkeregisteret",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:dem-folkemengde"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:dem-alder",
+      "atlas_id": "samfunnsatlas",
+      "key": "dem-alder",
+      "title": "Aldersfordeling",
+      "topic": "Befolkning og demografi",
+      "summary": "Antall personer i aldersgrupper ved en bestemt referansedato. Endringstall for en gruppe viser ikke hvordan de samme individene har utviklet seg.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+          "supports": "Tabell 4, 1. januar",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:dem-folkemengde"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:dem-statsborgerskap",
+      "atlas_id": "samfunnsatlas",
+      "key": "dem-statsborgerskap",
+      "title": "Statsborgerskap i befolkningsstatistikk",
+      "topic": "Befolkning og demografi",
+      "summary": "Statsborgerskap er en egen klassifikasjon og må ikke forveksles med fødeland eller innvandrerbakgrunn.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+          "supports": "Tabell 3 og 5",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:dem-nettoinnvandring"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:dem-fruktbarhet",
+      "atlas_id": "samfunnsatlas",
+      "key": "dem-fruktbarhet",
+      "title": "Samlet fruktbarhetstall",
+      "topic": "Befolkning og demografi",
+      "summary": "Et hypotetisk periodemål for antall levendefødte barn per kvinne dersom periodens aldersspesifikke fødselsrater gjelder gjennom hele den fødedyktige alderen. Ikke et faktisk fullført barnetall.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/fodte",
+          "supports": "Definisjoner: samlet fruktbarhetstall",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:dem-fodselsoverskudd"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:dem-fodselsrate",
+      "atlas_id": "samfunnsatlas",
+      "key": "dem-fodselsrate",
+      "title": "Aldersspesifikk fødselsrate",
+      "topic": "Befolkning og demografi",
+      "summary": "Levendefødte i en periode relativt til antallet kvinner i den aktuelle aldersgruppen, vanligvis uttrykt per 1 000 kvinner.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/fodte",
+          "supports": "Definisjoner: fødselsrater",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:dem-fruktbarhet"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:dem-fodealder",
+      "atlas_id": "samfunnsatlas",
+      "key": "dem-fodealder",
+      "title": "Observert og hypotetisk fødealder",
+      "topic": "Befolkning og demografi",
+      "summary": "Observert fødealder bygger på faktiske fødsler; hypotetisk fødealder er beregnet uavhengig av forskjeller i størrelsen på årskullene.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/fodte",
+          "supports": "Definisjoner: fødealder",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:dem-fruktbarhet"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:dem-levendefodt",
+      "atlas_id": "samfunnsatlas",
+      "key": "dem-levendefodt",
+      "title": "Levendefødte",
+      "topic": "Befolkning og demografi",
+      "summary": "Barn som viser livstegn ved fødselen. Antall levendefødte barn er ikke det samme som antall fødsler, fordi én fødsel kan omfatte flere barn.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/fodte",
+          "supports": "Definisjoner: levendefødt; tabell 1 og 2",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:dem-fodselsoverskudd"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:dem-flerfodsel",
+      "atlas_id": "samfunnsatlas",
+      "key": "dem-flerfodsel",
+      "title": "Enkeltfødsler og flerfødsler",
+      "topic": "Befolkning og demografi",
+      "summary": "Fødsler klassifisert etter antall barn ved fødselen. Flerfødsler per 1 000 fødsler bruker fødsler, ikke barn, som nevner.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/fodte",
+          "supports": "Tabell 2, 05532",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:dem-levendefodt"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:dem-reproduksjonstall",
+      "atlas_id": "samfunnsatlas",
+      "key": "dem-reproduksjonstall",
+      "title": "Brutto og netto reproduksjonstall",
+      "topic": "Befolkning og demografi",
+      "summary": "Bruttomålet gjelder gjennomsnittlig antall døtre under periodens fruktbarhetsforhold. Nettomålet tar i tillegg hensyn til dødelighet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/fodte",
+          "supports": "Definisjoner: reproduksjonstall",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:dem-fruktbarhet",
+        "samfunnsatlas:periodelevealder"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:dem-kohort-barnetall",
+      "atlas_id": "samfunnsatlas",
+      "key": "dem-kohort-barnetall",
+      "title": "Barnetall etter fødselskohort",
+      "topic": "Befolkning og demografi",
+      "summary": "Observerte barnetall for personer fra samme fødselskull ved bestemte aldre. Må ikke blandes med periodens hypotetiske fruktbarhetstall.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/fodte",
+          "supports": "Tabell 3",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:dem-fruktbarhet"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:dem-framskriving",
+      "atlas_id": "samfunnsatlas",
+      "key": "dem-framskriving",
+      "title": "Befolkningsframskriving",
+      "topic": "Befolkning og demografi",
+      "summary": "Betinget beregning av framtidig folkemengde og sammensetning med antakelser om fruktbarhet, dødelighet og migrasjon. Ikke en registrert observasjon.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/befolkningsframskrivinger/statistikk/nasjonale-befolkningsframskrivinger",
+          "supports": "Definisjoner",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:dem-folkemengde",
+        "samfunnsatlas:dem-fruktbarhet"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:dem-framskriving-alternativ",
+      "atlas_id": "samfunnsatlas",
+      "key": "dem-framskriving-alternativ",
+      "title": "Framskrivingsalternativer",
+      "topic": "Befolkning og demografi",
+      "summary": "Nasjonale alternativkoder beskriver forutsetninger om fruktbarhet, levealder og innvandring; M er middels, L lav og H høy. Regional modell har i tillegg innenlands flytting.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/befolkningsframskrivinger/artikler/slik-lager-ssb-befolkningsframskrivinger",
+          "supports": "Alternativer og komponenter",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:dem-framskriving"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:dem-framskriving-folketall-2026",
+      "atlas_id": "samfunnsatlas",
+      "key": "dem-framskriving-folketall-2026",
+      "title": "Framskrevet folkemengde, 2026-utgaven",
+      "topic": "Befolkning og demografi",
+      "summary": "I 2050 er hovedalternativet 6 214 071, lavalternativet 5 499 807 og høyalternativet 6 911 208. I 2100 er alternativene henholdsvis 6 384 547, 3 827 160 og 9 712 698. Scenarioer, ikke observasjoner.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/befolkningsframskrivinger/statistikk/nasjonale-befolkningsframskrivinger",
+          "supports": "Tabell 2, 12. juni 2026",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:dem-framskriving-alternativ"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:dem-framskriving-fruktbarhet-2026",
+      "atlas_id": "samfunnsatlas",
+      "key": "dem-framskriving-fruktbarhet-2026",
+      "title": "Framtidig fruktbarhet i 2026-framskrivingen",
+      "topic": "Befolkning og demografi",
+      "summary": "For 2050 er SFT 1,63 i MMM, 1,19 i LMM og 1,87 i HMM. Alternativene endrer fruktbarhetsforutsetningen, ikke alle komponentene samtidig.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/befolkningsframskrivinger/statistikk/nasjonale-befolkningsframskrivinger",
+          "supports": "Tabell 3",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:dem-framskriving-alternativ",
+        "samfunnsatlas:dem-fruktbarhet"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:dem-framskriving-levealder-2026",
+      "atlas_id": "samfunnsatlas",
+      "key": "dem-framskriving-levealder-2026",
+      "title": "Framtidig levealder i 2026-framskrivingen",
+      "topic": "Befolkning og demografi",
+      "summary": "Middels alternativ for 2050 gir 85,8 år for menn og 88,5 år for kvinner. Dette er beregnede framtidige periodemål, ikke observerte levealdre.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/befolkningsframskrivinger/statistikk/nasjonale-befolkningsframskrivinger",
+          "supports": "Tabell 4",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:dem-framskriving",
+        "samfunnsatlas:periodelevealder"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:dem-framskriving-migrasjon-2026",
+      "atlas_id": "samfunnsatlas",
+      "key": "dem-framskriving-migrasjon-2026",
+      "title": "Framtidig nettoinnvandring i 2026-framskrivingen",
+      "topic": "Befolkning og demografi",
+      "summary": "I 2050 gir MMM 17 071, MML 6 741 og MMH 35 240 nettoinnvandringer. Forutsetningsbaserte tall, ikke registrerte flyttinger.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/befolkningsframskrivinger/statistikk/nasjonale-befolkningsframskrivinger",
+          "supports": "Tabell 5",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:dem-framskriving-alternativ",
+        "samfunnsatlas:dem-nettoinnvandring"
+      ]
     }
   ]
 }
