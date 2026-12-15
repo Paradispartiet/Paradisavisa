@@ -1,3 +1,4 @@
+import {renderAtlas} from "./verdiprofil-atlas-view.mjs";
 import {ATLAS_BLOB,METHOD,loadAtlas,createProfile,summarize} from "./verdiprofil-v2.mjs";
 const ok=(v,m)=>{if(!v)throw Error(m);};
 const hex=b=>Array.from(new Uint8Array(b),x=>x.toString(16).padStart(2,"0")).join("");
@@ -44,9 +45,10 @@ if(typeof document!=="undefined")(async()=>{
  const {atlas,profiles}=await verifyNavPilot(d,bytes),names=new Map(atlas.axes.map(x=>[x.id,x.name])),labels={support:"Støtter",critique:"Kritiserer",mixed:"Blandet",none:"Ingen påvist",unresolved:"Uavklart"};
  const counts=profiles.reduce((s,x)=>({reviewed:s.reviewed+x.summary.counts.reviewed,positions:s.positions+x.summary.counts.positions,unresolved:s.unresolved+x.summary.counts.unresolved}),{reviewed:0,positions:0,unresolved:0});
  status.textContent=counts.reviewed+" av "+counts.positions+" posisjoner gjennomgått · "+counts.unresolved+" uavklart. "+d.axes.length+" akser gjennomgått i alle 69 avsnitt. Ingen totalskår.";
+ renderAtlas(root,atlas,profiles);
  for(const x of profiles){const card=el("section"),link=el("a","Originalartikkel"),download=el("button","Eksporter kildekontrollert V2-profil");link.href=x.path;download.addEventListener("click",()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(x.profile,null,2)],{type:"application/json"})),a=el("a");a.href=url;a.download=x.path.split("/").pop().replace(".html","-verdiprofil-v2.json");a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});
  card.append(el("h3",x.profile.source.title),el("p",x.profile.source.scope),link,download);
- for(const a of x.summary.axes.filter(a=>d.axes.includes(a.id))){const group=el("details");group.append(el("summary",names.get(a.id)+" · "+a.support+" støtte · "+a.critique+" kritikk · "+a.mixed+" blandet · "+a.none+" ingen påvist · "+a.unresolved+" uavklart"));
+ for(const a of x.summary.axes.filter(a=>d.axes.includes(a.id))){const group=el("details");group.id="vn-detail-"+profiles.indexOf(x)+"-"+a.id;group.append(el("summary",names.get(a.id)+" · "+a.support+" støtte · "+a.critique+" kritikk · "+a.mixed+" blandet · "+a.none+" ingen påvist · "+a.unresolved+" uavklart"));
  for(const r of x.profile.rows.filter(r=>r.axis===a.id)){const sec=el("section");sec.append(el("h4","Avsnitt "+r.unit+" (original "+x.ordinals[r.unit-1]+") · "+labels[r.state]),el("p",r.note),el("p","Alternativ lesning: "+r.alternative));for(const q of r.evidence)sec.append(el("blockquote",q));group.append(sec);}card.append(group);}root.append(card);
  }
  }catch(e){root.replaceChildren();status.textContent="Pilot kunne ikke verifiseres. Ingen erstatningstall vises.";}
