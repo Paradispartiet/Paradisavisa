@@ -1,0 +1,739 @@
+{
+  "schema": 1,
+  "kind": "ideologimeter-expansion",
+  "method": "ideology-web-block-v1",
+  "rubric_blob": "75c20fd134f6b51eed5b567d637dfa254c4e9c87",
+  "status": "single_review_provisional",
+  "selection": "Formålsutvalg av to redaksjonelle ledere og to signerte kommentarer. Utvidelse utenfor opprinnelig pilot. Ikke representativt, ingen påstand om lønnsforhold.",
+  "limitations": "Nettuttrekk, ikke verifiserte HTML-avsnitt; avgrensede korte belegg. Ingen uavhengig dobbeltkoding eller faktakontroll. Utdrag gir ingen artikkelomfattende tetthet. Ingen sammenligning av medier.",
+  "articles": [
+    {
+      "title": "Riktig å røske i Norgespris",
+      "medium": "VG",
+      "genre": "Leder",
+      "author": "VG mener",
+      "date": "2026-10-07",
+      "url": "https://www.vg.no/nyheter/i/VgzmEV/riktig-aa-roeske-i-norgespris",
+      "scope": "Nettuttrekk 118–154. Brødtekst uten ingress, bilder og redaksjonell merknad.",
+      "coverage": "body",
+      "source_checked": "2026-12-15",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 118,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver foreslått prisendring."
+        },
+        {
+          "id": 2,
+          "source_line": 120,
+          "status": "value",
+          "evidence": "evigvarende velferdsgode",
+          "labels": [
+            {
+              "axis": "public",
+              "stance": "critique"
+            }
+          ],
+          "note": "Avviser varig etablering av akkurat denne offentlige støtteordningen."
+        },
+        {
+          "id": 3,
+          "source_line": 122,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir reaksjoner fra budsjettpartnere."
+        },
+        {
+          "id": 4,
+          "source_line": 125,
+          "status": "unknown",
+          "labels": [],
+          "note": "Positiv vurdering av økningen; konkret økonomisk vurdering."
+        },
+        {
+          "id": 5,
+          "source_line": 126,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir mulig motargument."
+        },
+        {
+          "id": 6,
+          "source_line": 128,
+          "status": "value",
+          "evidence": "ikke være hugget i stein",
+          "labels": [
+            {
+              "axis": "public",
+              "stance": "critique"
+            }
+          ],
+          "note": "Avviser automatisk videreføring av støttevilkår."
+        },
+        {
+          "id": 7,
+          "source_line": 130,
+          "status": "value",
+          "evidence": "ikke sidestilles med folketrygden",
+          "labels": [
+            {
+              "axis": "public",
+              "stance": "critique"
+            }
+          ],
+          "note": "Avgrenser hvilke ytelser som bør ha varig status."
+        },
+        {
+          "id": 8,
+          "source_line": 131,
+          "status": "unknown",
+          "labels": [],
+          "note": "Positiv vurdering av en ordning som reduserte usikkerhet; akse uklart isolert."
+        },
+        {
+          "id": 9,
+          "source_line": 135,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver historisk prisøkning."
+        },
+        {
+          "id": 10,
+          "source_line": 136,
+          "status": "value",
+          "evidence": "klokt å dempe den usikkerheten",
+          "labels": [
+            {
+              "axis": "security",
+              "stance": "support"
+            }
+          ],
+          "note": "Verdsetter forutsigbare strømutgifter."
+        },
+        {
+          "id": 11,
+          "source_line": 138,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver energisystem og diplomatiske konsekvenser."
+        },
+        {
+          "id": 12,
+          "source_line": 140,
+          "status": "value",
+          "evidence": "mer økonomisk trygghet",
+          "labels": [
+            {
+              "axis": "security",
+              "stance": "support"
+            }
+          ],
+          "note": "Forsvarer tiltakets trygghetseffekt."
+        },
+        {
+          "id": 13,
+          "source_line": 141,
+          "status": "none",
+          "labels": [],
+          "note": "Drøfter statsfinansiell kostnad."
+        },
+        {
+          "id": 14,
+          "source_line": 144,
+          "status": "value",
+          "evidence": "betaler litt mer selv",
+          "labels": [
+            {
+              "axis": "individual",
+              "stance": "support"
+            }
+          ],
+          "note": "Forsvarer større egenbetaling i denne ordningen."
+        },
+        {
+          "id": 15,
+          "source_line": 146,
+          "status": "unknown",
+          "labels": [],
+          "note": "Kritikk av svekkede spareinsentiver; ikke nødvendigvis en generell økologisk norm."
+        },
+        {
+          "id": 16,
+          "source_line": 147,
+          "status": "unknown",
+          "labels": [],
+          "note": "Etterlyser hensyn til kraftkapasitet; ikke entydig miljøstandpunkt."
+        },
+        {
+          "id": 17,
+          "source_line": 149,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver forhandlingssituasjonen."
+        },
+        {
+          "id": 18,
+          "source_line": 150,
+          "status": "none",
+          "labels": [],
+          "note": "Forutsier budsjettendringer."
+        },
+        {
+          "id": 19,
+          "source_line": 152,
+          "status": "none",
+          "labels": [],
+          "note": "Drøfter mulig valgeffekt."
+        },
+        {
+          "id": 20,
+          "source_line": 154,
+          "status": "none",
+          "labels": [],
+          "note": "Avsluttende tidsmarkør."
+        }
+      ]
+    },
+    {
+      "title": "Heia Jensen",
+      "medium": "Dagsavisen",
+      "genre": "Leder",
+      "author": "Dagsavisen mener",
+      "date": "2026-08-12",
+      "url": "https://www.dagsavisen.no/lederartikler/heia-jensen/10476556",
+      "scope": "Nettuttrekk 67–77, brødtekst uten ingress og mellomtittel.",
+      "coverage": "body",
+      "source_checked": "2026-12-15",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 67,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir en politisk debatt."
+        },
+        {
+          "id": 2,
+          "source_line": 68,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir Jensens budsjettargument."
+        },
+        {
+          "id": 3,
+          "source_line": 71,
+          "status": "unknown",
+          "labels": [],
+          "note": "Ros av budsjettkritikk og påpekning av tidligere praksis; ansvarlighet er ikke egen V1-akse."
+        },
+        {
+          "id": 4,
+          "source_line": 72,
+          "status": "unknown",
+          "labels": [],
+          "note": "Uttrykker norm om politisk ansvarlighet i posisjon."
+        },
+        {
+          "id": 5,
+          "source_line": 73,
+          "status": "unknown",
+          "labels": [],
+          "note": "Kritiserer manglende budsjettprioritering; ikke generell motstand mot offentlig styring."
+        },
+        {
+          "id": 6,
+          "source_line": 74,
+          "status": "unknown",
+          "labels": [],
+          "note": "Ros av budsjettansvar, ikke entydig markedsideal."
+        },
+        {
+          "id": 7,
+          "source_line": 76,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir annen politikers vurdering."
+        },
+        {
+          "id": 8,
+          "source_line": 77,
+          "status": "unknown",
+          "labels": [],
+          "note": "Slutter seg til kritikken; ansvarlig budsjettering faller delvis utenfor V1."
+        }
+      ]
+    },
+    {
+      "title": "Et episk shitshow",
+      "medium": "VG",
+      "genre": "Kommentar",
+      "author": "Ayesha Wolasmal",
+      "date": "2026-12-03",
+      "url": "https://www.vg.no/nyheter/i/GPa6bm/et-episk-shitshow",
+      "scope": "Nettuttrekk 121–182, brødtekst uten ingress, forfatterboks, bilder og bildetekster.",
+      "coverage": "body",
+      "source_checked": "2026-12-15",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 121,
+          "status": "none",
+          "labels": [],
+          "note": "Innleder hendelsesforløpet."
+        },
+        {
+          "id": 2,
+          "source_line": 123,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir presidentens påstand."
+        },
+        {
+          "id": 3,
+          "source_line": 125,
+          "status": "unknown",
+          "labels": [],
+          "note": "Delvis tilslutning til kritikk uten selvstendig norm."
+        },
+        {
+          "id": 4,
+          "source_line": 127,
+          "status": "unknown",
+          "labels": [],
+          "note": "Negativ vurdering av håndteringen; institusjonell verdighet uten egen V1-akse."
+        },
+        {
+          "id": 5,
+          "source_line": 129,
+          "status": "unknown",
+          "labels": [],
+          "note": "Verdsetter fredsprisens omdømme; ikke nødvendigvis nasjonalistisk norm."
+        },
+        {
+          "id": 6,
+          "source_line": 132,
+          "status": "none",
+          "labels": [],
+          "note": "Vurderer konsekvens for omdømme."
+        },
+        {
+          "id": 7,
+          "source_line": 134,
+          "status": "none",
+          "labels": [],
+          "note": "Forklarer bakgrunn for intern uenighet."
+        },
+        {
+          "id": 8,
+          "source_line": 135,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver økonomisk konflikt."
+        },
+        {
+          "id": 9,
+          "source_line": 137,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir anerkjennelse av tidligere arbeid."
+        },
+        {
+          "id": 10,
+          "source_line": 140,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir positiv vurdering av komitéarbeid."
+        },
+        {
+          "id": 11,
+          "source_line": 142,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver reaksjon på økonomisk styring."
+        },
+        {
+          "id": 12,
+          "source_line": 144,
+          "status": "unknown",
+          "labels": [],
+          "note": "Etterlyser ydmykhet og forsoning; faglig selvkorreksjon mangler egen V1-akse."
+        },
+        {
+          "id": 13,
+          "source_line": 146,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver anledning til utskifting."
+        },
+        {
+          "id": 14,
+          "source_line": 149,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir statsministerens vurdering."
+        },
+        {
+          "id": 15,
+          "source_line": 151,
+          "status": "unknown",
+          "labels": [],
+          "note": "Skiller riktig prosess fra korrekt prognose; ingen entydig V1-akse."
+        },
+        {
+          "id": 16,
+          "source_line": 153,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver offentlig oppmerksomhet."
+        },
+        {
+          "id": 17,
+          "source_line": 154,
+          "status": "unknown",
+          "labels": [],
+          "note": "Verdsetter diskresjon og institusjonell troverdighet."
+        },
+        {
+          "id": 18,
+          "source_line": 156,
+          "status": "none",
+          "labels": [],
+          "note": "Kritiserer lekkasjepraksis."
+        },
+        {
+          "id": 19,
+          "source_line": 158,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver internasjonal spredning."
+        },
+        {
+          "id": 20,
+          "source_line": 160,
+          "status": "none",
+          "labels": [],
+          "note": "Drøfter avveining mellom interne og utenrikspolitiske hensyn."
+        },
+        {
+          "id": 21,
+          "source_line": 162,
+          "status": "unknown",
+          "labels": [],
+          "note": "Kritiserer unngåelig krise; profesjonell ansvarlighet."
+        },
+        {
+          "id": 22,
+          "source_line": 165,
+          "status": "unknown",
+          "labels": [],
+          "note": "Fremhever institusjonell uavhengighet, som ikke er egen V1-akse."
+        },
+        {
+          "id": 23,
+          "source_line": 167,
+          "status": "none",
+          "labels": [],
+          "note": "Historisk sammenligning."
+        },
+        {
+          "id": 24,
+          "source_line": 168,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver diplomatiske og økonomiske konsekvenser."
+        },
+        {
+          "id": 25,
+          "source_line": 170,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver aktualisering av uavhengighetsspørsmålet."
+        },
+        {
+          "id": 26,
+          "source_line": 172,
+          "status": "none",
+          "labels": [],
+          "note": "Karakteriserer presidentens interesse."
+        },
+        {
+          "id": 27,
+          "source_line": 175,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir myndighetenes standpunkt."
+        },
+        {
+          "id": 28,
+          "source_line": 177,
+          "status": "unknown",
+          "labels": [],
+          "note": "Skiller faktisk uavhengighet fra opplevd uavhengighet."
+        },
+        {
+          "id": 29,
+          "source_line": 179,
+          "status": "unknown",
+          "labels": [],
+          "note": "Kritiserer mulig partipolitisk instrumentalisering."
+        },
+        {
+          "id": 30,
+          "source_line": 180,
+          "status": "unknown",
+          "labels": [],
+          "note": "Prioriterer institusjonelt omdømme og internasjonal dømmekraft."
+        },
+        {
+          "id": 31,
+          "source_line": 182,
+          "status": "none",
+          "labels": [],
+          "note": "Avsluttende retorisk karakteristikk."
+        }
+      ]
+    },
+    {
+      "title": "Svar til Norsk Redaktørforening",
+      "medium": "Document.no",
+      "genre": "Kommentar",
+      "author": "Hans Rustad",
+      "date": "2026-10-13",
+      "url": "https://www.document.no/2026/10/13/svar-til-norsk-redaktorforening",
+      "scope": "Avgrenset utdrag av brødtekst, nettuttrekk 45–100. Mellomtitler utelatt. Ikke hele artikkelen; ingen artikkelomfattende tetthet.",
+      "coverage": "excerpt",
+      "source_checked": "2026-12-15",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 45,
+          "status": "unknown",
+          "labels": [],
+          "note": "Etterlyser eksempler som belegg; kildekritikk uten egen V1-akse."
+        },
+        {
+          "id": 2,
+          "source_line": 47,
+          "status": "unknown",
+          "labels": [],
+          "note": "Kombinerer krav om belegg med uttrykt mistanke om andre; ikke fastslått motiv."
+        },
+        {
+          "id": 3,
+          "source_line": 49,
+          "status": "none",
+          "labels": [],
+          "note": "Framsetter en retorisk karakteristikk."
+        },
+        {
+          "id": 4,
+          "source_line": 50,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver påstått meningsavstand."
+        },
+        {
+          "id": 5,
+          "source_line": 52,
+          "status": "none",
+          "labels": [],
+          "note": "Framsetter en forklaringshypotese om motpartens reaksjon."
+        },
+        {
+          "id": 6,
+          "source_line": 54,
+          "status": "none",
+          "labels": [],
+          "note": "Retorisk anklage; ikke tilstrekkelig som egen religiøs norm."
+        },
+        {
+          "id": 7,
+          "source_line": 55,
+          "status": "unknown",
+          "labels": [],
+          "note": "Kritikk av påstått uriktig gjengivelse; sannhetsnorm uten egen V1-akse."
+        },
+        {
+          "id": 8,
+          "source_line": 57,
+          "status": "unknown",
+          "labels": [],
+          "note": "Kritiserer påstått ekskludering, men blander beskrivelse og forklaring."
+        },
+        {
+          "id": 9,
+          "source_line": 60,
+          "status": "unknown",
+          "labels": [],
+          "note": "Spør om institusjonen tåler motstemmer."
+        },
+        {
+          "id": 10,
+          "source_line": 62,
+          "status": "none",
+          "labels": [],
+          "note": "Kritiserer en påstått begrunnelse."
+        },
+        {
+          "id": 11,
+          "source_line": 66,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir tidligere spørsmål."
+        },
+        {
+          "id": 12,
+          "source_line": 68,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver tidligere klasseperspektiv."
+        },
+        {
+          "id": 13,
+          "source_line": 69,
+          "status": "unknown",
+          "labels": [],
+          "note": "Krav om maktansvar; rettssikkerhet og ansvarliggjøring mangler egen V1-akse."
+        },
+        {
+          "id": 14,
+          "source_line": 71,
+          "status": "none",
+          "labels": [],
+          "note": "Framsetter kritisk påstand om pressen."
+        },
+        {
+          "id": 15,
+          "source_line": 73,
+          "status": "none",
+          "labels": [],
+          "note": "Retorisk overgang."
+        },
+        {
+          "id": 16,
+          "source_line": 75,
+          "status": "value",
+          "evidence": "lukke det offentlige rom",
+          "labels": [
+            {
+              "axis": "freedom",
+              "stance": "support"
+            }
+          ],
+          "note": "Avviser ensidig begrensning av offentlig debatt."
+        },
+        {
+          "id": 17,
+          "source_line": 77,
+          "status": "none",
+          "labels": [],
+          "note": "Karakteriserer spørsmålets alvor."
+        },
+        {
+          "id": 18,
+          "source_line": 78,
+          "status": "none",
+          "labels": [],
+          "note": "Framsetter en betinget tolkning av eventuell eksklusjon."
+        },
+        {
+          "id": 19,
+          "source_line": 80,
+          "status": "none",
+          "labels": [],
+          "note": "Henviser til øvrige tegn uten ny norm."
+        },
+        {
+          "id": 20,
+          "source_line": 82,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir kritikk og oppgir egen politisk identifikasjon; ikke en separat norm."
+        },
+        {
+          "id": 21,
+          "source_line": 83,
+          "status": "unknown",
+          "labels": [],
+          "note": "Positiv vurdering av demokratisk utvikling; institusjonell demokratiakse mangler."
+        },
+        {
+          "id": 22,
+          "source_line": 85,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver uenighet om virkelighetsoppfatning."
+        },
+        {
+          "id": 23,
+          "source_line": 89,
+          "status": "value",
+          "evidence": "åpninger hvor kritikk kan komme frem",
+          "labels": [
+            {
+              "axis": "freedom",
+              "stance": "support"
+            }
+          ],
+          "note": "Tilslutning til argument om ytringsrom."
+        },
+        {
+          "id": 24,
+          "source_line": 90,
+          "status": "none",
+          "labels": [],
+          "note": "Retorisk påstand om samfunnsutvikling."
+        },
+        {
+          "id": 25,
+          "source_line": 92,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir tidligere uttalelser."
+        },
+        {
+          "id": 26,
+          "source_line": 94,
+          "status": "unknown",
+          "labels": [],
+          "note": "Kritiserer en fortelling om historisk toleranse."
+        },
+        {
+          "id": 27,
+          "source_line": 96,
+          "status": "value",
+          "evidence": "all den dissens vi kan få",
+          "labels": [
+            {
+              "axis": "freedom",
+              "stance": "support"
+            }
+          ],
+          "note": "Fremmer rom for meningsmotstand."
+        },
+        {
+          "id": 28,
+          "source_line": 99,
+          "status": "unknown",
+          "labels": [],
+          "note": "Drøfter representasjon; demokrati uten egen V1-akse."
+        },
+        {
+          "id": 29,
+          "source_line": 100,
+          "status": "value",
+          "evidence": "rett til å bli hørt",
+          "labels": [
+            {
+              "axis": "freedom",
+              "stance": "support"
+            }
+          ],
+          "note": "Forsvarer offentlig deltakelse også for egne lesere."
+        }
+      ]
+    }
+  ]
+}
