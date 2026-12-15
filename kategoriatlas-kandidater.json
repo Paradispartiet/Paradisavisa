@@ -5035,6 +5035,469 @@
         "sportsstatistikk:fotball-innkast-2025-26",
         "sportsstatistikk:fotball-offside-unntak-2025-26"
       ]
+    },
+    {
+      "id": "konfliktatlas:unhcr-frivillig-retur",
+      "atlas_id": "konfliktatlas",
+      "key": "unhcr-frivillig-retur",
+      "title": "Frivillig retur som varig løsning",
+      "topic": "Tvangsfordrivelse",
+      "summary": "UNHCR beskriver trygg, verdig retur basert på et fritt og informert valg som en mulig varig løsning for flyktninger.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/insights/explainers/forcibly-displaced-faq.html",
+          "supports": "Avsnitt e, voluntary repatriation"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:unhcr-beholdning-og-strom"
+      ]
+    },
+    {
+      "id": "konfliktatlas:unhcr-gjenbosetting",
+      "atlas_id": "konfliktatlas",
+      "key": "unhcr-gjenbosetting",
+      "title": "Gjenbosetting i tredjeland",
+      "topic": "Tvangsfordrivelse",
+      "summary": "Gjenbosetting innebærer overføring til et annet land som kan gi beskyttelse. UNHCR beskriver ordningen som særlig viktig ved spesifikke beskyttelsesbehov.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/insights/explainers/forcibly-displaced-faq.html",
+          "supports": "Avsnitt e, resettlement"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:unhcr-flyktningstatistikk"
+      ]
+    },
+    {
+      "id": "konfliktatlas:unhcr-lokal-integrasjon",
+      "atlas_id": "konfliktatlas",
+      "key": "unhcr-lokal-integrasjon",
+      "title": "Lokal integrasjon og statsborgerskap",
+      "topic": "Tvangsfordrivelse",
+      "summary": "Ervervet statsborgerskap brukes av UNHCR som en ufullstendig indikator på lokal integrasjon. Manglende data og ulike nasjonale regler begrenser sammenlignbarheten.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/definition",
+          "supports": "Naturalized refugees"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:unhcr-statsloshet"
+      ]
+    },
+    {
+      "id": "konfliktatlas:unhcr-retur-aarsstrom",
+      "atlas_id": "konfliktatlas",
+      "key": "unhcr-retur-aarsstrom",
+      "title": "Returstatistikk og kalenderår",
+      "topic": "Konfliktstatistikk",
+      "summary": "UNHCRs returstatistikk omfatter flyktninger som vendte tilbake i det aktuelle kalenderåret. Bistand etter retur kan vare lenger enn rapporteringsperioden.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/definition",
+          "supports": "Returned refugees"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:unhcr-frivillig-retur",
+        "konfliktatlas:unhcr-beholdning-og-strom"
+      ]
+    },
+    {
+      "id": "kunstatlas:nb-privatarkiv-kulturpersoner",
+      "atlas_id": "kunstatlas",
+      "key": "nb-privatarkiv-kulturpersoner",
+      "title": "Privatarkiver etter kulturpersoner",
+      "topic": "Kulturarv",
+      "summary": "Nasjonalbiblioteket bevarer arkiver etter blant andre forfattere, kunstnere og forskere. Arkivene kan inneholde både manuskripter, korrespondanse og audiovisuelle kilder.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/samlingen/privatarkiv/",
+          "supports": "Samlingsbeskrivelse"
+        }
+      ],
+      "related_article": {
+        "title": "Sjelesorg – stillheten som samtale",
+        "url": "artikler/2025-10-24-sjelesorg-stillheten-som-samtale.html",
+        "date": "2025-10-24"
+      },
+      "related_candidates": [
+        "kunstatlas:pliktavlevering-prinsipp"
+      ]
+    },
+    {
+      "id": "kunstatlas:nb-privatarkiv-institusjoner",
+      "atlas_id": "kunstatlas",
+      "key": "nb-privatarkiv-institusjoner",
+      "title": "Privatarkiver etter kulturinstitusjoner",
+      "topic": "Kulturarv",
+      "summary": "Nasjonalbibliotekets privatarkiver omfatter også foretak, institusjoner og foreninger innen norsk kultur og akademia. De kan belyse institusjonell historie utover det enkelte verket.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/samlingen/privatarkiv/",
+          "supports": "Samlingsbeskrivelse, institusjoner"
+        }
+      ],
+      "related_article": {
+        "title": "Nationaltheatret får biscener på Tøyen",
+        "url": "artikler/2026-11-10-nationaltheatret-gamle-munch-toyen.html",
+        "date": "2026-11-10"
+      },
+      "related_candidates": [
+        "kunstatlas:nb-privatarkiv-kulturpersoner"
+      ]
+    },
+    {
+      "id": "kunstatlas:nb-privatarkiv-innsyn",
+      "atlas_id": "kunstatlas",
+      "key": "nb-privatarkiv-innsyn",
+      "title": "Innsyn i privatarkiv",
+      "topic": "Kulturarv",
+      "summary": "Privatarkivene er i hovedsak tilgjengelige for bruk, men avtalte klausuler og sensitive personopplysninger kan begrense innsyn. I slike tilfeller kreves tillatelse.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/bruk-av-privatarkivmateriale/",
+          "supports": "Regler for tilgang"
+        }
+      ],
+      "related_article": {
+        "title": "Sjelesorg – stillheten som samtale",
+        "url": "artikler/2025-10-24-sjelesorg-stillheten-som-samtale.html",
+        "date": "2025-10-24"
+      },
+      "related_candidates": [
+        "kunstatlas:nb-privatarkiv-kulturpersoner",
+        "kunstatlas:arkivtilgang-og-rettigheter"
+      ]
+    },
+    {
+      "id": "kunstatlas:nb-bildesamling",
+      "atlas_id": "kunstatlas",
+      "key": "nb-bildesamling",
+      "title": "Nasjonalbibliotekets bildesamling",
+      "topic": "Visuell kunst",
+      "summary": "Samlingen omfatter fotografier, illustrasjoner, grafiske trykk og postkort med tilknytning til Norge. Både publiserte bilder og enkelte upubliserte originaler bevares.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/samlingen/bilder/om-samlingen/",
+          "supports": "Om samlingen"
+        }
+      ],
+      "related_article": {
+        "title": "Grafisk memoar: Majorstua (Blue Master)",
+        "url": "artikler/2025-10-08-grafisk-memoar-majorstua.html",
+        "date": "2025-10-08"
+      },
+      "related_candidates": [
+        "kunstatlas:pliktavlevering-plakater"
+      ]
+    },
+    {
+      "id": "kunstatlas:nb-fotobevaring",
+      "atlas_id": "kunstatlas",
+      "key": "nb-fotobevaring",
+      "title": "Nasjonal fotobevaring",
+      "topic": "Visuell kunst",
+      "summary": "Nasjonalbiblioteket har en nasjonal fotobevaringsfunksjon og bistår også andre institusjoner med bevaring av bildesamlinger.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/samlingen/bilder/om-samlingen/",
+          "supports": "Institusjonens bevaringsrolle"
+        }
+      ],
+      "related_article": {
+        "title": "Grafisk memoar: Majorstua (Blue Master)",
+        "url": "artikler/2025-10-08-grafisk-memoar-majorstua.html",
+        "date": "2025-10-08"
+      },
+      "related_candidates": [
+        "kunstatlas:nb-bildesamling"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:fotball-maalspark-2025-26",
+      "atlas_id": "sportsstatistikk",
+      "key": "fotball-maalspark-2025-26",
+      "title": "Målspark – regelutgave 2025/26",
+      "topic": "Fotball",
+      "summary": "Målspark tildeles når hele ballen går over mållinjen uten scoring og en angripende spiller sist berørte den.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "IFAB",
+          "url": "https://theifab.com/laws/2025-26/the-goal-kick/",
+          "supports": "Regel 16, innledning"
+        }
+      ],
+      "related_article": {
+        "title": "Ronaldo var en gigant. Men hvem tok løpene for ham?",
+        "url": "artikler/2026-11-05-ronaldo-landslagsavskjed.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "sportsstatistikk:fotball-ball-i-spill-2025-26"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:fotball-hjoernespark-2025-26",
+      "atlas_id": "sportsstatistikk",
+      "key": "fotball-hjoernespark-2025-26",
+      "title": "Hjørnespark – regelutgave 2025/26",
+      "topic": "Fotball",
+      "summary": "Når ballen passerer mållinjen uten scoring etter siste berøring av forsvarende lag, er hjørnespark ordinær igangsetting. Regelutgaven har også særtilfeller for hjørnespark.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "IFAB",
+          "url": "https://theifab.com/laws/2025-26/the-corner-kick/",
+          "supports": "Regel 17, innledning"
+        }
+      ],
+      "related_article": {
+        "title": "Ronaldo var en gigant. Men hvem tok løpene for ham?",
+        "url": "artikler/2026-11-05-ronaldo-landslagsavskjed.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "sportsstatistikk:fotball-maalspark-2025-26"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:fotball-avspark-2025-26",
+      "atlas_id": "sportsstatistikk",
+      "key": "fotball-avspark-2025-26",
+      "title": "Avspark etter mål – 2025/26",
+      "topic": "Fotball",
+      "summary": "Laget som slipper inn mål, tar avsparket. Bortsett fra spilleren som tar avsparket skal spillerne befinne seg på egen banehalvdel ved igangsetting.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "IFAB",
+          "url": "https://www.theifab.com/laws/2025-26/the-start-and-restart-of-play/",
+          "supports": "Regel 8.1"
+        }
+      ],
+      "related_article": {
+        "title": "Ronaldo var en gigant. Men hvem tok løpene for ham?",
+        "url": "artikler/2026-11-05-ronaldo-landslagsavskjed.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "sportsstatistikk:fotball-kampvarighet-2025-26"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:fotball-dropp-2025-26",
+      "atlas_id": "sportsstatistikk",
+      "key": "fotball-dropp-2025-26",
+      "title": "Dropp og tidspunkt for ball i spill – 2025/26",
+      "topic": "Fotball",
+      "summary": "Ved dropp er ballen i spill når den treffer bakken. Dersom en spiller berører ballen før dette tidspunktet, må dommeren droppe den på nytt.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "IFAB",
+          "url": "https://www.theifab.com/laws/2025-26/the-start-and-restart-of-play/",
+          "supports": "Regel 8.2"
+        }
+      ],
+      "related_article": {
+        "title": "Ronaldo var en gigant. Men hvem tok løpene for ham?",
+        "url": "artikler/2026-11-05-ronaldo-landslagsavskjed.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "sportsstatistikk:fotball-ball-i-spill-2025-26"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:fotball-direkte-maal-dropp-2025-26",
+      "atlas_id": "sportsstatistikk",
+      "key": "fotball-direkte-maal-dropp-2025-26",
+      "title": "Mål etter dropp – 2025/26",
+      "topic": "Fotball",
+      "summary": "Etter dropp må ballen ha berørt minst to spillere for at scoring skal kunne godkjennes. Ellers blir igangsettingen målspark eller hjørnespark, avhengig av hvilket mål ballen går inn i.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "IFAB",
+          "url": "https://www.theifab.com/laws/2025-26/the-start-and-restart-of-play/",
+          "supports": "Regel 8.2, sanksjoner"
+        }
+      ],
+      "related_article": {
+        "title": "Ronaldo var en gigant. Men hvem tok løpene for ham?",
+        "url": "artikler/2026-11-05-ronaldo-landslagsavskjed.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "sportsstatistikk:fotball-dropp-2025-26"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:idrett-medlemskap-barn-2025",
+      "atlas_id": "sportsstatistikk",
+      "key": "idrett-medlemskap-barn-2025",
+      "title": "Medlemskap i alderen 0–12 år",
+      "topic": "Idrettspolitikk",
+      "summary": "SSBs 2025-rad viser 290 484 medlemskap blant gutter og 259 910 blant jenter i aldersgruppen 0–12 år. Dette er klubbmedlemskap, ikke antall individuelle barn.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/idrett-og-friluftsliv/tabeller/tabell-1-antall-idrettslag-og-medlemskap-etter-idrettskrets",
+          "supports": "Tabell 1, 2025, 0–12 år"
+        }
+      ],
+      "related_article": {
+        "title": "Idrettens ledere har i iveren mistet fokus på barna.",
+        "url": "artikler/2025-10-18-nar-systemet-begynner-a-styre-oss.html",
+        "date": "2025-10-18"
+      },
+      "related_candidates": [
+        "sportsstatistikk:idrett-medlemskap-alder",
+        "sportsstatistikk:barneidrett-definisjon"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:idrett-medlemskap-ungdom-2025",
+      "atlas_id": "sportsstatistikk",
+      "key": "idrett-medlemskap-ungdom-2025",
+      "title": "Medlemskap i alderen 13–19 år",
+      "topic": "Idrettspolitikk",
+      "summary": "SSBs 2025-rad viser 186 012 medlemskap for gutter og 134 656 for jenter i aldersgruppen 13–19 år.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/idrett-og-friluftsliv/tabeller/tabell-1-antall-idrettslag-og-medlemskap-etter-idrettskrets",
+          "supports": "Tabell 1, 2025, 13–19 år"
+        }
+      ],
+      "related_article": {
+        "title": "Idrettens ledere har i iveren mistet fokus på barna.",
+        "url": "artikler/2025-10-18-nar-systemet-begynner-a-styre-oss.html",
+        "date": "2025-10-18"
+      },
+      "related_candidates": [
+        "sportsstatistikk:idrett-medlemskap-alder"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:idrett-medlemskap-sporreundersokelse",
+      "atlas_id": "sportsstatistikk",
+      "key": "idrett-medlemskap-sporreundersokelse",
+      "title": "Selvrapportert medlemskap i idrettslag",
+      "topic": "Idrettspolitikk",
+      "summary": "I Norsk kulturbarometer 2025 oppga 28 prosent medlemskap i idrettslag de siste tolv månedene. Undersøkelsesandelen kan ikke erstatte NIFs opptelling av klubbmedlemskap.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/frivillig-og-betalt-innsats-i-kulturen/tabeller/tabell-2-andel-av-befolkningen-som-er-medlem-i-teatergruppe-kunstforening-eller-idrettslag-pa-fritiden-etter-ulike-befolkningsgrupper.2021.prosent",
+          "supports": "Tabell 2, 2025 og fotnote 1"
+        }
+      ],
+      "related_article": {
+        "title": "Idrettens ledere har i iveren mistet fokus på barna.",
+        "url": "artikler/2025-10-18-nar-systemet-begynner-a-styre-oss.html",
+        "date": "2025-10-18"
+      },
+      "related_candidates": [
+        "sportsstatistikk:idrett-medlemskap-ssb-serie",
+        "sportsstatistikk:idrett-arrangement-kulturbarometer"
+      ]
     }
   ]
 }

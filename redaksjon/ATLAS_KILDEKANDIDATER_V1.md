@@ -53,3 +53,11 @@ To artikkelreferanser fra køen, 20 nye fagkandidater og 11 serier med 33 årspu
 ## Pulje 14 – kulturbruk, museumsressurser og idrettsdeltakelse (15. desember 2026)
 
 18 fagkandidater kontrollert mot SSBs åpne tabelltekst og IFAB-regel 15 i 2025/26-utgaven. 17 nye historiske serier med 103 datapunkter: kulturbarometer, museumsårsverk og besøk før metodebruddet, idrettslag og medlemskap. Kulturbarometerets designendring fra 2021 og museumstabellens metodebrudd i 2025 er eksplisitt merket. Medlemskapstall bevarer SSB-tabellens publiserte årsetikett; ingen sammenslåing med årsrapportenes andre avgrensninger. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning.
+
+## Pulje 15 – 200 fagkandidater (15. desember 2026)
+
+17 nye kandidater fra UNHCR, Nasjonalbiblioteket, IFAB (2025/26) og SSB. Kontrollert tilgjengelig fulltekst og tabelltekst 15. desember. Alle 32 eksisterende nasjonale lag- og medlemskapspunkter fra 2018–2025 er etterkontrollert mot SSBs tabell 1 uten avvik. Seks aldersfordelte medlemskapsserier (48 datapunkter) og tre selvrapporterte medlemskapsserier (33 datapunkter) er lagt til. Egen regresjonstest for alle 80 verdier i lag-/medlemskapstabellen og toleranse på én enhet ved summasjon. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning. Kandidatmålet 200 er nådd i denne utviklingspakken, ikke 200 godkjente fagoppføringer.
+
+### Etterkontroll V20.1
+
+Den første regresjonstesten avdekket at 2023-raden i SSBs publiserte tabell 1 ikke balanserer. Total 1 862 007, menn 1 104 752, kvinner 757 390; differanse total minus delsummer −135. Mannsaldersgruppene summerer til 1 104 751. Originaltabellen ble lest på nytt 15. desember 2026, og alle 80 tall er bekreftet. Årsaken til differansen er ukjent. Testen kontrollerer eksakte publiserte tall og eksakte differanser per år, ikke en generell utvidet toleranse. Kildeavvik er merket i alle relevante serier. Ingen tall endret.
