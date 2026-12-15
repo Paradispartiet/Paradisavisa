@@ -1,15 +1,15 @@
 "use strict";
 const test=require("node:test"),assert=require("node:assert/strict");
 const {opinionContextReview}=require("../klisjemeter/measure.js"),sample=require("../klisjemeter/opinion-sample-2026-12-13.json"),review=require("../klisjemeter/opinion-context-2026-12-13.json");
-test("all ten observed hits reviewed; context exclusions distinguished",()=>{const r=opinionContextReview(sample,review);assert.equal(r.total,10);assert.equal(r.reviewed,10);assert.equal(r.confirmed,2);assert.equal(r.excluded,8);});
+test("previous ten reviewed; new candidates await review",()=>{const r=opinionContextReview(sample,review);assert.equal(r.total,10);assert.equal(r.reviewed,10);assert.equal(r.confirmed,2);assert.equal(r.excluded,8);});
 test("reject duplicate and unknown candidate",()=>{assert.throws(()=>opinionContextReview(sample,{...review,rows:[review.rows[0],review.rows[0]]}));assert.throws(()=>opinionContextReview(sample,{...review,rows:[{...review.rows[0],entry_id:"unknown"}]}));});
 test("reject cross-revision review and allow incomplete future review",()=>{assert.throws(()=>opinionContextReview(sample,{...review,register_revision:"other"}));assert.equal(opinionContextReview(sample,{...review,rows:[]}).reviewed,0);});
 
 const {opinionAuthorStats}=require("../klisjemeter/measure.js"),data=require("../klisjemeter/opinion-campaign.json");
 test("commentator aggregates exclude institutional editorials and keep blocked authors",()=>{
  const rows=opinionAuthorStats(data,sample,review);
- assert.equal(rows.reduce((n,r)=>n+r.measured,0),10);
- assert.equal(rows.reduce((n,r)=>n+r.words,0),9044);
+ assert.equal(rows.reduce((n,r)=>n+r.measured,0),12);
+ assert.equal(rows.reduce((n,r)=>n+r.words,0),11019);
  assert.equal(rows.reduce((n,r)=>n+r.candidates,0),8);
  assert.equal(rows.reduce((n,r)=>n+r.confirmed,0),2);
  assert.equal(rows.reduce((n,r)=>n+r.excluded,0),6);
