@@ -33,3 +33,7 @@
 ## Pulje 9 – 15. desember 2026
 
 Samordner V11/V12 med gjeldende main, inkludert nettbrettarbeidsrommets CI. 14 nye manuelt undersøkte fagkandidater, totalt 100. FN-kildene er offisielle søkeutdrag, øvrige nye oppføringer er kontrollert i tilgjengelig kildetekst. To nye SSB-forbruksserier, 20 datapunkter. Ingen automatisert AHA-produksjonsanalyse eller redaksjonell godkjenning. Tidligere kandidater og serier er bevart byteidentisk på oppføringsnivå.
+
+## Pulje 10 – 15. desember 2026: redaksjonell arbeidskø
+
+Fire artikler fra den nye arbeidskøen er fagplassert etter manuell vurdering. Elleve nye kandidater: generalsekretærens institusjonelle rolle, kritiske råvarer, pressefrihetsindeks og nobelprisenes kategorier. Mineralstrategien og EU-kommisjonens råvareoversikt er kontrollert i tilgjengelig fulltekst; FN, RSF og Nobel Prize bygger på offisielle søkeutdrag, uttrykkelig merket i kildehenvisningene. Artiklenes nyhetspåstander er ikke etterprøvd i denne runden. Tematisk tilknytning er ikke bekreftelse av hele artikkelen. Utenriksstoff om romforskning forblir i kø til riktig fagspor finnes. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning.
