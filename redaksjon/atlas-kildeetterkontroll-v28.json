@@ -1,0 +1,258 @@
+{
+  "schema": "paradisavisa.atlas-source-recheck.v1",
+  "entries": [
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-nettoproduksjon",
+      "previous_checked_at": "2026-12-14",
+      "previous_summary": "SSBs fjernvarmebalanse skiller bruttoproduksjon av varmt vann og damp fra nettoproduksjon etter fratrekk for varme levert til elektrisitetsproduksjon. I 2025 var nettoproduksjonen 7 475 GWh.",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 2, brutto- og nettoproduksjon"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 2, brutto- og nettoproduksjon",
+          "access": "table_text"
+        }
+      ],
+      "checked_at": "2026-12-15",
+      "outcome": "supports_unchanged",
+      "note": "Etterkontrollert i lesbar SSB-tabell eller tilhørende metode/artikkel 15. desember 2026."
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-nettap",
+      "previous_checked_at": "2026-12-14",
+      "previous_summary": "SSB registrerer distribusjonstap separat fra nettoproduksjon og levert varme. I 2025 var rapportert nettap 898 GWh. Dette er en nasjonal årsverdi, ikke tap ved et bestemt rørbrudd.",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 2, nettap"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 2, nettap",
+          "access": "table_text"
+        }
+      ],
+      "checked_at": "2026-12-15",
+      "outcome": "supports_unchanged",
+      "note": "Etterkontrollert i lesbar SSB-tabell eller tilhørende metode/artikkel 15. desember 2026."
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-levert-2025",
+      "previous_checked_at": "2026-12-14",
+      "previous_summary": "I 2025 ble det levert 6 578 GWh fjernvarme til forbrukere i Norge. SSB oppgir at tjenesteytende virksomheter mottok 52,5 prosent og husholdninger 28,3 prosent av leveransene.",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 1, total og sektorandeler"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 1, total og sektorandeler",
+          "access": "table_text"
+        }
+      ],
+      "checked_at": "2026-12-15",
+      "outcome": "supports_unchanged",
+      "note": "Etterkontrollert i lesbar SSB-tabell eller tilhørende metode/artikkel 15. desember 2026."
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-gjennomsnittspris",
+      "previous_checked_at": "2026-12-14",
+      "previous_summary": "SSB oppgir en gjennomsnittspris på 95,8 øre per kWh uten merverdiavgift i 2025. Det nasjonale gjennomsnittet er ikke en bestemt kundes tariff.",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 1 og 3, gjennomsnittspris"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 1 og 3, gjennomsnittspris",
+          "access": "table_text"
+        }
+      ],
+      "checked_at": "2026-12-15",
+      "outcome": "supports_unchanged",
+      "note": "Etterkontrollert i lesbar SSB-tabell eller tilhørende metode/artikkel 15. desember 2026."
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-pris-forbruksgrupper",
+      "previous_checked_at": "2026-12-14",
+      "previous_summary": "I 2025 var den rapporterte gjennomsnittsprisen 94,9 øre/kWh for husholdninger, 66,2 for industri m.m. og 106,0 for tjenesteyting, alle uten merverdiavgift. Gruppene har ulike forbruksmønstre.",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 3, forbruksgruppenes priser"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 3, forbruksgruppenes priser",
+          "access": "table_text"
+        }
+      ],
+      "checked_at": "2026-12-15",
+      "outcome": "supports_unchanged",
+      "note": "Etterkontrollert i lesbar SSB-tabell eller tilhørende metode/artikkel 15. desember 2026."
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-nettlengde",
+      "previous_checked_at": "2026-12-14",
+      "previous_summary": "SSBs rapporterte lengde på distribusjonsnettet økte fra 1 897,8 km i 2016 til 2 327,3 km i 2025. Dette er nasjonale statistikkverdier, ikke en kartlegging av enkelte lokale rørnett.",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 3, lengde på distribusjonsnett"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 3, lengde på distribusjonsnett",
+          "access": "table_text"
+        }
+      ],
+      "checked_at": "2026-12-15",
+      "outcome": "supports_unchanged",
+      "note": "Etterkontrollert i lesbar SSB-tabell eller tilhørende metode/artikkel 15. desember 2026."
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-statistikkpopulasjon",
+      "previous_checked_at": "2026-12-14",
+      "previous_summary": "SSB avgrenser i utgangspunktet statistikken til rørbasert varme- og kjøleleveranse fra sentraler med dimensjonerende effekt minst 1 MW. Mindre anlegg kan inngå i foretakets samlede rapportering. Dette må skilles fra konsesjonsplikten.",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Om statistikken, populasjon"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Om statistikken, produksjon og omfang",
+          "access": "full_text"
+        }
+      ],
+      "checked_at": "2026-12-15",
+      "outcome": "supports_unchanged",
+      "note": "Etterkontrollert i lesbar SSB-tabell eller tilhørende metode/artikkel 15. desember 2026."
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernkjoeling",
+      "previous_checked_at": "2026-12-15",
+      "previous_summary": "Fjernkjøling distribuerer kaldt vann gjennom isolerte rør. Kjøling kan blant annet produseres ved hjelp av kjølemaskiner eller frikjøling.",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Om statistikken, definisjon av fjernkjøling"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Om statistikken, definisjon av fjernkjøling",
+          "access": "full_text"
+        }
+      ],
+      "checked_at": "2026-12-15",
+      "outcome": "supports_unchanged",
+      "note": "Etterkontrollert i lesbar SSB-tabell eller tilhørende metode/artikkel 15. desember 2026."
+    },
+    {
+      "candidate_id": "samfunnsatlas:kraftvarmeanlegg",
+      "previous_checked_at": "2026-12-15",
+      "previous_summary": "Et kraftvarmeanlegg produserer både varme til fjernvarmesystemet og elektrisitet. Produksjonen må skilles fra mengden varme levert til sluttbrukere.",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Om statistikken, kraftvarmeanlegg og fjernvarmebalansen"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Om statistikken, kraftvarmeanlegg",
+          "access": "full_text"
+        }
+      ],
+      "checked_at": "2026-12-15",
+      "outcome": "supports_unchanged",
+      "note": "Etterkontrollert i lesbar SSB-tabell eller tilhørende metode/artikkel 15. desember 2026."
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-husholdninger-stoette-2025",
+      "previous_checked_at": "2026-12-15",
+      "previous_summary": "Fra 1. oktober 2025 kunne husholdningskunder velge Norgespris for fjernvarme. SSB beskriver hvordan støtteordninger påvirket husholdningenes rapporterte gjennomsnittspris i 2025.",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/artikler/nedgang-i-bruk-av-fjernvarme-i-2025",
+          "supports": "Avsnitt om Norgespris og husholdningspriser"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/artikler/nedgang-i-bruk-av-fjernvarme-i-2025",
+          "supports": "Norgespris på fjernvarme",
+          "access": "full_text"
+        }
+      ],
+      "checked_at": "2026-12-15",
+      "outcome": "supports_unchanged",
+      "note": "Etterkontrollert i lesbar SSB-tabell eller tilhørende metode/artikkel 15. desember 2026."
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-energibruk-2025",
+      "previous_checked_at": "2026-12-15",
+      "previous_summary": "SSB beskriver leveransene på 6 578 GWh i 2025 som omtrent to prosent av Norges samlede energiforbruk. Dette er en historisk andel og ikke et mål på all varmebruk.",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/artikler/nedgang-i-bruk-av-fjernvarme-i-2025",
+          "supports": "Oppgitt andel av energiforbruket"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/artikler/nedgang-i-bruk-av-fjernvarme-i-2025",
+          "supports": "Innledning, 6578 GWh og om lag 2 prosent",
+          "access": "full_text"
+        }
+      ],
+      "checked_at": "2026-12-15",
+      "outcome": "supports_unchanged",
+      "note": "Etterkontrollert i lesbar SSB-tabell eller tilhørende metode/artikkel 15. desember 2026."
+    }
+  ]
+}

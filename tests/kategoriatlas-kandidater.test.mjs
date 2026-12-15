@@ -22,3 +22,6 @@ test("V26 alternativ fulltekst bevarer tidligere utdrag og presis kildeidentitet
 
 
 test("V27 eldre kandidater beholder kildehistorikk og dokumentert tilgang",()=>{const audit=read("redaksjon/atlas-kildeetterkontroll-v27.json");assert.equal(audit.entries.length,6);for(const e of audit.entries){const c=reg.candidates.find(x=>x.id===e.candidate_id);assert.ok(c);assert.deepEqual(c.sources,e.new_sources);assert.equal(c.summary,e.previous_summary);assert.equal(candidateAccess(c),"access_documented");assert.ok(e.previous_sources.every(s=>sourceAccess(s)==="unspecified"));}});
+
+
+test("V28 SSB-etterkontroll har kildehistorikk og bevart sammendrag",()=>{const audit=read("redaksjon/atlas-kildeetterkontroll-v28.json");assert.equal(audit.entries.length,11);for(const e of audit.entries){const c=reg.candidates.find(x=>x.id===e.candidate_id);assert.ok(c);assert.deepEqual(c.sources,e.new_sources);assert.equal(c.summary,e.previous_summary);assert.equal(candidateAccess(c),"access_documented");}});
