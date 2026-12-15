@@ -2,16 +2,16 @@ import {ATLAS_BLOB,METHOD,loadAtlas,createProfile,summarize} from "./verdiprofil
 const ok=(v,m)=>{if(!v)throw Error(m);};
 const hex=b=>Array.from(new Uint8Array(b),x=>x.toString(16).padStart(2,"0")).join("");
 export async function verifyNavPilot(d,loadBytes,cryptoImpl=globalThis.crypto){
- ok(d?.schema===1&&d.kind==="paradisavisa.value-profile-source-pilot"&&["nav-v2-pilot-v1","nav-v2-pilot-v2","nav-v2-pilot-v3","nav-v2-pilot-v4","nav-v2-pilot-v5"].includes(d.version)&&d.method===METHOD&&d.atlas_blob===ATLAS_BLOB&&d.status==="single_review_provisional"&&d.policy?.auto_score===false&&d.policy.legacy_reclassification===false&&d.policy.independence_verified===false,"Ukjent pilot");
+ ok(d?.schema===1&&d.kind==="paradisavisa.value-profile-source-pilot"&&["nav-v2-pilot-v1","nav-v2-pilot-v2","nav-v2-pilot-v3","nav-v2-pilot-v4","nav-v2-pilot-v5","nav-v2-pilot-v6"].includes(d.version)&&d.method===METHOD&&d.atlas_blob===ATLAS_BLOB&&d.status==="single_review_provisional"&&d.policy?.auto_score===false&&d.policy.legacy_reclassification===false&&d.policy.independence_verified===false,"Ukjent pilot");
  const version=Number(d.version.slice(-1)),expanded=version>=2,latest=version>=3;
- const expectedAxes=["freedom","rule_of_law",...(expanded?["individual","solidarity","equality","public"]:[]),...(latest?["technology","dignity","security","professional_integrity","competence","material_capacity"]:[]),...(version>=4?["market","labor","growth","consumption","ecology","long_term"]:[]),...(version>=5?["truth","source_criticism","self_correction","authenticity","editorial_independence","democracy"]:[])];
+ const expectedAxes=["freedom","rule_of_law",...(expanded?["individual","solidarity","equality","public"]:[]),...(latest?["technology","dignity","security","professional_integrity","competence","material_capacity"]:[]),...(version>=4?["market","labor","growth","consumption","ecology","long_term"]:[]),...(version>=5?["truth","source_criticism","self_correction","authenticity","editorial_independence","democracy"]:[]),...(version>=6?["nation","religion","historical_memory","restitution","cultural_continuity","maintenance"]:[])];
  ok(JSON.stringify(d.axes)===JSON.stringify(expectedAxes)&&Array.isArray(d.articles)&&d.articles.length===2,"Ukjent utvalg");
  const atlas=await loadAtlas(await loadBytes("medieobservatorium/verdiatlas-v1.json"),cryptoImpl);
  async function verified(path,blob){const bytes=new Uint8Array(await loadBytes(path)),prefix=new TextEncoder().encode("blob "+bytes.length+"\0"),joined=new Uint8Array(prefix.length+bytes.length);joined.set(prefix);joined.set(bytes,prefix.length);ok(hex(await cryptoImpl.subtle.digest("SHA-1",joined))===blob,"Kildens Git-blob er endret: "+path);return new TextDecoder("utf-8",{fatal:true}).decode(bytes);}
  const prior=JSON.parse(await verified("medieobservatorium/ideology-pilot-2026-12-14.json",d.pilot_blob));
  let earlier=null;
  if(expanded){
-  const priorBlobs={2:"0798e0b0f0df9324d901911f1b7249b651315a9e",3:"1616a6c9cec009e1bccc8ad392b321eb7e466be7",4:"5e8d669706bad787c97931218dbe816005fb869a",5:"9fbf52988dcac5899a22853536b302698af46ba3"};
+  const priorBlobs={2:"0798e0b0f0df9324d901911f1b7249b651315a9e",3:"1616a6c9cec009e1bccc8ad392b321eb7e466be7",4:"5e8d669706bad787c97931218dbe816005fb869a",5:"9fbf52988dcac5899a22853536b302698af46ba3",6:"3593cbfea12221f66441381bdc188dd8f804c31b"};
   ok(d.previous?.path==="medieobservatorium/verdiprofil-nav-pilot-v"+(version-1)+".json"&&d.previous.blob===priorBlobs[version],"Ukjent tidligere pilotversjon");
   earlier=JSON.parse(await verified(d.previous.path,d.previous.blob));
   ok(earlier.articles.length===d.articles.length&&earlier.pilot_blob===d.pilot_blob,"Tidligere pilotgrunnlag avviker");
@@ -40,7 +40,7 @@ if(typeof document!=="undefined")(async()=>{
  const el=(tag,text)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n;};
  try{
  const bytes=async path=>{const r=await fetch(path,{credentials:"same-origin"});ok(r.ok,"Kilde utilgjengelig");return r.arrayBuffer();};
- const d=JSON.parse(new TextDecoder().decode(await bytes("medieobservatorium/verdiprofil-nav-pilot-v5.json")));
+ const d=JSON.parse(new TextDecoder().decode(await bytes("medieobservatorium/verdiprofil-nav-pilot-v6.json")));
  const {atlas,profiles}=await verifyNavPilot(d,bytes),names=new Map(atlas.axes.map(x=>[x.id,x.name])),labels={support:"Støtter",critique:"Kritiserer",mixed:"Blandet",none:"Ingen påvist",unresolved:"Uavklart"};
  const counts=profiles.reduce((s,x)=>({reviewed:s.reviewed+x.summary.counts.reviewed,positions:s.positions+x.summary.counts.positions,unresolved:s.unresolved+x.summary.counts.unresolved}),{reviewed:0,positions:0,unresolved:0});
  status.textContent=counts.reviewed+" av "+counts.positions+" posisjoner gjennomgått · "+counts.unresolved+" uavklart. "+d.axes.length+" akser gjennomgått i alle 69 avsnitt. Ingen totalskår.";
