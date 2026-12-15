@@ -1,3 +1,4 @@
+import {renderCorpus} from "./verdiprofil-corpus.mjs";
 import {renderSharedSource} from "./verdiprofil-shared-source.mjs";
 import {publicationDate,renderTimeline} from "./verdiprofil-timeline.mjs";
 import {renderComparison} from "./verdiprofil-compare-view.mjs";
@@ -54,6 +55,7 @@ if(typeof document!=="undefined")(async()=>{
  renderTimeline(root,atlas,profiles);
  renderReview(root,atlas,profiles);
  await renderSharedSource(root,profiles,bytes,window.MedieDikotomier?.detectDichotomies);
+ await renderCorpus(root,profiles,bytes);
  for(const x of profiles){const card=el("section"),link=el("a","Originalartikkel"),download=el("button","Eksporter kildekontrollert V2-profil");link.href=x.path;download.addEventListener("click",()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(x.profile,null,2)],{type:"application/json"})),a=el("a");a.href=url;a.download=x.path.split("/").pop().replace(".html","-verdiprofil-v2.json");a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});
  card.append(el("h3",x.profile.source.title),el("p",x.profile.source.scope),link,download);
  for(const a of x.summary.axes.filter(a=>d.axes.includes(a.id))){const group=el("details");group.id="vn-detail-"+profiles.indexOf(x)+"-"+a.id;group.append(el("summary",names.get(a.id)+" · "+a.support+" støtte · "+a.critique+" kritikk · "+a.mixed+" blandet · "+a.none+" ingen påvist · "+a.unresolved+" uavklart"));
