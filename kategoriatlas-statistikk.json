@@ -1339,6 +1339,246 @@
       "related_candidates": [
         "kunstatlas:kommunale-kulturutgifter"
       ]
+    },
+    {
+      "id": "global-fordrivelse-2016-2025",
+      "atlas_id": "konfliktatlas",
+      "title": "Global tvangsfordrivelse ved årets slutt",
+      "unit": "millioner personer",
+      "coverage": "Årsavslutning 2016–2025, samme UNHCR-tabellsnapshot (17. november 2026). Halvårstallet 2026 er utelatt. Millioner, samlet estimat. Ikke en sum av de øvrige seriene; følg UNHCRs samlede metode.",
+      "source": {
+        "publisher": "UNHCR",
+        "url": "https://www.unhcr.org/about-unhcr/overview/figures-glance",
+        "reference": "Figures at a glance – Global forced displacement trend; Mid-Year Trends 2026, 17. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 64.17
+        },
+        {
+          "year": 2017,
+          "value": 67.9
+        },
+        {
+          "year": 2018,
+          "value": 72.56
+        },
+        {
+          "year": 2019,
+          "value": 78.38
+        },
+        {
+          "year": 2020,
+          "value": 81.49
+        },
+        {
+          "year": 2021,
+          "value": 88.23
+        },
+        {
+          "year": 2022,
+          "value": 107.22
+        },
+        {
+          "year": 2023,
+          "value": 116.36
+        },
+        {
+          "year": 2024,
+          "value": 123.25
+        },
+        {
+          "year": 2025,
+          "value": 117.83
+        }
+      ],
+      "related_candidates": [
+        "konfliktatlas:unhcr-global-fordrivelse-2025",
+        "konfliktatlas:unhcr-beholdning-og-strom"
+      ]
+    },
+    {
+      "id": "global-flyktninger-2016-2025",
+      "atlas_id": "konfliktatlas",
+      "title": "Global flyktningbefolkning, bred UNHCR-kategori",
+      "unit": "millioner personer",
+      "coverage": "Årsavslutning 2016–2025, samme UNHCR-tabellsnapshot (17. november 2026). Halvårstallet 2026 er utelatt. Millioner. Tabellen omfatter også UNRWA-flyktninger og andre personer med internasjonalt beskyttelsesbehov etter kildens definisjon; kategorien OIP innført i 2022.",
+      "source": {
+        "publisher": "UNHCR",
+        "url": "https://www.unhcr.org/about-unhcr/overview/figures-glance",
+        "reference": "Figures at a glance – Total Ref, rounded to nearest 1000; Mid-Year Trends 2026, 17. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 22.52
+        },
+        {
+          "year": 2017,
+          "value": 25.38
+        },
+        {
+          "year": 2018,
+          "value": 28.5
+        },
+        {
+          "year": 2019,
+          "value": 29.63
+        },
+        {
+          "year": 2020,
+          "value": 30.23
+        },
+        {
+          "year": 2021,
+          "value": 31.53
+        },
+        {
+          "year": 2022,
+          "value": 40.53
+        },
+        {
+          "year": 2023,
+          "value": 43.36
+        },
+        {
+          "year": 2024,
+          "value": 42.75
+        },
+        {
+          "year": 2025,
+          "value": 41.6
+        }
+      ],
+      "related_candidates": [
+        "konfliktatlas:unhcr-flyktningstatistikk",
+        "konfliktatlas:unhcr-beholdning-og-strom"
+      ]
+    },
+    {
+      "id": "global-internfordrevne-2016-2025",
+      "atlas_id": "konfliktatlas",
+      "title": "Internt fordrevne grunnet konflikt og vold",
+      "unit": "millioner personer",
+      "coverage": "Årsavslutning 2016–2025, samme UNHCR-tabellsnapshot (17. november 2026). Halvårstallet 2026 er utelatt. Millioner. UNHCR/IDMC; ikke katastrofefordrivelse.",
+      "source": {
+        "publisher": "UNHCR",
+        "url": "https://www.unhcr.org/about-unhcr/overview/figures-glance",
+        "reference": "Figures at a glance – Total IDP, rounded to nearest 1000; Mid-Year Trends 2026, 17. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 38.92
+        },
+        {
+          "year": 2017,
+          "value": 39.42
+        },
+        {
+          "year": 2018,
+          "value": 40.56
+        },
+        {
+          "year": 2019,
+          "value": 44.6
+        },
+        {
+          "year": 2020,
+          "value": 47.08
+        },
+        {
+          "year": 2021,
+          "value": 52.09
+        },
+        {
+          "year": 2022,
+          "value": 61.25
+        },
+        {
+          "year": 2023,
+          "value": 67.33
+        },
+        {
+          "year": 2024,
+          "value": 73.57
+        },
+        {
+          "year": 2025,
+          "value": 68.65
+        }
+      ],
+      "related_candidates": [
+        "konfliktatlas:unhcr-idmc-kilder",
+        "konfliktatlas:unhcr-beholdning-og-strom"
+      ]
+    },
+    {
+      "id": "global-asylsoekere-2016-2025",
+      "atlas_id": "konfliktatlas",
+      "title": "Asylsøkere ved årets slutt",
+      "unit": "millioner personer",
+      "coverage": "Årsavslutning 2016–2025, samme UNHCR-tabellsnapshot (17. november 2026). Halvårstallet 2026 er utelatt. Millioner. Uavklarte søknader, ikke alle søknader mottatt i året.",
+      "source": {
+        "publisher": "UNHCR",
+        "url": "https://www.unhcr.org/about-unhcr/overview/figures-glance",
+        "reference": "Figures at a glance – Total ASY, rounded to nearest 1000; Mid-Year Trends 2026, 17. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 2.73
+        },
+        {
+          "year": 2017,
+          "value": 3.09
+        },
+        {
+          "year": 2018,
+          "value": 3.5
+        },
+        {
+          "year": 2019,
+          "value": 4.15
+        },
+        {
+          "year": 2020,
+          "value": 4.18
+        },
+        {
+          "year": 2021,
+          "value": 4.62
+        },
+        {
+          "year": 2022,
+          "value": 5.44
+        },
+        {
+          "year": 2023,
+          "value": 6.86
+        },
+        {
+          "year": 2024,
+          "value": 8.35
+        },
+        {
+          "year": 2025,
+          "value": 9
+        }
+      ],
+      "related_candidates": [
+        "konfliktatlas:unhcr-asylsoekere",
+        "konfliktatlas:unhcr-beholdning-og-strom"
+      ]
     }
   ]
 }
