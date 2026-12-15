@@ -61,3 +61,7 @@ To artikkelreferanser fra køen, 20 nye fagkandidater og 11 serier med 33 årspu
 ### Etterkontroll V20.1
 
 Den første regresjonstesten avdekket at 2023-raden i SSBs publiserte tabell 1 ikke balanserer. Total 1 862 007, menn 1 104 752, kvinner 757 390; differanse total minus delsummer −135. Mannsaldersgruppene summerer til 1 104 751. Originaltabellen ble lest på nytt 15. desember 2026, og alle 80 tall er bekreftet. Årsaken til differansen er ukjent. Testen kontrollerer eksakte publiserte tall og eksakte differanser per år, ikke en generell utvidet toleranse. Kildeavvik er merket i alle relevante serier. Ingen tall endret.
+
+## Pulje 16 – ungt utenforskap og barns rettigheter (15. desember 2026)
+
+14 nye kandidater fra SSB, ILOSTAT og Barne- og familiedepartementet, basert på tilgjengelig nettsidetekst. To tidligere uindekserte artikler er fagplassert. Foreløpige registertall sammenlignes med foreløpige registertall; AKU, internasjonal SDG-aldersgrense og registermål holdes adskilt. Varighetsanalysen er avgrenset etter observasjonskull, ikke en telling av kontinuerlig kalenderfravær. Barnekonvensjonsoppføringene gjelder norsk rett og generelle prinsipper, ikke britiske lovforslag. Nyhetspåstandene i de relaterte artiklene er ikke verifisert i denne puljen. Ingen betalt modellkall, nye godkjenningsattester eller nye statistikkserier.
