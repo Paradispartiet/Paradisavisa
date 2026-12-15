@@ -156,3 +156,21 @@ artificial[1].published=null;assert.equal(timeline(r6.atlas,artificial,"freedom"
 assert.equal(timeline(r5.atlas,r5.profiles,"maintenance").points[0].counts.unreviewed,69);
 assert.throws(()=>timeline(r6.atlas,r6.profiles,"freedom","week"));assert.throws(()=>timeline(r6.atlas,[...r6.profiles,r6.profiles[0]],"freedom"));
 console.log("V48: publiseringsdatoer fra originaler, måned/kvartal/år, vektede andeler, manglende perioder og usikkerhet; ingen trend påstått.");
+
+const {loadSharedCalibration,sharedSourceReport}=await import("../medieobservatorium/verdiprofil-shared-source.mjs");
+const {createRequire}=await import("node:module");
+const {detectDichotomies}=createRequire(import.meta.url)("../medieobservatorium/dichotomies.js");
+const calibration=await loadSharedCalibration(async path=>fs.readFileSync(path),webcrypto);
+const shared=await Promise.all(r6.profiles.map(p=>sharedSourceReport(p,calibration,detectDichotomies,webcrypto)));
+assert.deepEqual(shared.map(x=>x.values.reviewed),[990,1080]);
+assert.deepEqual(shared.map(x=>x.propaganda.graded),[13,13]);
+assert.deepEqual(shared.map(x=>x.propaganda.positive),[0,0]);
+assert.deepEqual(shared.map(x=>x.dichotomies.hits.length),[3,0]);
+assert.ok(shared.every(x=>x.combinedScore===null&&x.propaganda.sameScope===false&&x.dichotomies.sameScope===true&&x.independence_verified===false));
+assert.ok(shared[0].dichotomies.hits.every(x=>x.status==="candidate"&&x.falseDichotomy==="undetermined"));
+await assert.rejects(loadSharedCalibration(async path=>Buffer.concat([fs.readFileSync(path),Buffer.from(" ")]),webcrypto));
+await assert.rejects(sharedSourceReport({...r6.profiles[0],sourceBlob:"0".repeat(40)},calibration,detectDichotomies,webcrypto));
+await assert.rejects(sharedSourceReport({...r6.profiles[0],text:r6.profiles[0].text+" endret"},calibration,detectDichotomies,webcrypto));
+const missing=await sharedSourceReport(r6.profiles[0],{...calibration,articles:[]},detectDichotomies,webcrypto);assert.equal(missing.propaganda,null);
+assert.deepEqual(r6.profiles.map(p=>p.profile.rows.length),[990,1080]);
+console.log("V49: to identiske kildefiler, 26 propagandakriterier, tre dikotomikandidater, separate avgrensninger og ingen felles skår.");
