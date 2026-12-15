@@ -85,3 +85,7 @@ V24 er merget. V25 og V26 har hver bestått fire CI-kontroller. Disse pakkene er
 ## Pulje 21 – V28, fjernvarmens ressursregnskap
 
 Elleve eldre oppføringer etterkontrollert mot lesbar SSB-tabell og metode/artikkel. Ti nye fagkandidater og 15 serier med 150 datapunkter fra tabell 2–5, 2016–2025. Historiske kildeverdier er transkribert uten utfylling; ingen interpolasjon. Nominelle investeringer, tilført energi og nettoproduksjon er adskilt. Kildehistorikk i redaksjon/atlas-kildeetterkontroll-v28.json. Ingen ny AHA-analyse eller redaksjonell godkjenning.
+
+## Pulje 22 – V29, historisk konsumprisindeks
+
+Åtte eldre kandidater etterkontrollert mot tilgjengelig SSB-tekst, og tolv nye kandidater om prisstatistikk. Tabell 3, publisert 10. desember 2026, gir 95 nye historiske årsgjennomsnitt 1920–2014 på basis 2025=100. Alle elleve eksisterende årsverdier 2015–2025 samsvarer med samme tabell. Beholder eksisterende serie separat uten overlapp. 1920 mangler to månedsobservasjoner og 2026 mangler fullstendig årsverdi. Ingen utfylling, interpolasjon eller beregnet årsvekst fra avrundede historiske indeksnivåer. Kildehistorikk i redaksjon/atlas-kildeetterkontroll-v29.json. Ingen ny redaksjonell godkjenning eller betalt AHA-analyse.
