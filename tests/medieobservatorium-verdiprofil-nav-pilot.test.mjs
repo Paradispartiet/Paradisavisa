@@ -37,3 +37,16 @@ for(const [axis,state,n] of [["technology","support",8],["technology","critique"
 for(const a of v3.articles){const prev=expanded.articles.find(p=>p.path===a.path);assert.deepEqual(a.rows.filter(r=>expanded.axes.includes(r.axis)),prev.rows);assert.equal(a.scope,prev.scope);}
 for(const edit of [x=>x.articles[0].rows[0].note+=" endret",x=>x.previous.blob="0".repeat(40),x=>x.articles[1].rows.pop(),x=>x.axes.pop(),x=>x.articles[0].scope+=" endret",x=>x.articles[0].rows.find(r=>r.state==="mixed").evidence.pop()]){const b=structuredClone(v3);edit(b);await assert.rejects(run(b));}
 console.log("V41: 828 vurderinger, 12 fullstendig gjennomgåtte akser, 1242 åpne; V39 og V40 bevart.");
+
+const v4=JSON.parse(fs.readFileSync("medieobservatorium/verdiprofil-nav-pilot-v4.json","utf8"));
+const r4=await run(v4),rows4=r4.profiles.flatMap(p=>p.profile.rows);
+assert.equal(rows4.length,1242);
+assert.equal(r4.profiles.reduce((s,p)=>s+p.summary.counts.unreviewed,0),828);
+assert.deepEqual(["support","critique","mixed","none","unresolved"].map(state=>rows4.filter(r=>r.state===state).length),[190,31,11,980,30]);
+assert.deepEqual(v4.axes,[...v3.axes,"market","labor","growth","consumption","ecology","long_term"]);
+for(const [axis,none,unresolved,critique] of [["market",66,3,0],["labor",68,1,0],["growth",58,7,4],["consumption",68,1,0],["ecology",69,0,0],["long_term",69,0,0]]){
+ const rows=rows4.filter(r=>r.axis===axis);assert.equal(rows.length,69);assert.deepEqual(["none","unresolved","critique"].map(s=>rows.filter(r=>r.state===s).length),[none,unresolved,critique]);
+}
+for(const a of v4.articles){const prev=v3.articles.find(p=>p.path===a.path);assert.deepEqual(a.rows.filter(r=>v3.axes.includes(r.axis)),prev.rows);assert.equal(a.scope,prev.scope);}
+for(const edit of [x=>x.articles[0].rows[0].note+=" endret",x=>x.previous.blob="0".repeat(40),x=>x.articles[1].rows.pop(),x=>x.axes.pop(),x=>x.articles[0].scope+=" endret"]){const b=structuredClone(v4);edit(b);await assert.rejects(run(b));}
+console.log("V42: 1242 vurderinger, atten akser gjennomgått, 828 åpne; V39–V41 bevart.");
