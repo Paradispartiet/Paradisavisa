@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "checked_date": "2026-12-15",
-  "sample_blob": "f0c0ae283a81edc29819bf052a4dbc82f2945a65",
+  "sample_blob": "77520aa7bd0a2ed9c34dfbcbeab223a4a9782f62",
   "register_revision": "a7028ea78508f0caaa159592fc01ab90c65ded91",
-  "scope": "V21-vurderingene beholdt. V26: de tre nye registrerte treffene kontrollert på originalsidene 15.12.2026. Alle fem registrerte treff er gjennomgått, ikke alle mulige klisjeer i tekstene. Historiske kandidatmålinger uendret; fulltekst og registerdekning er fortsatt begrenset.",
+  "scope": "V21 og V26 bevart. V29: fem ytterligere registrerte kandidater vurdert i kontekst av originalsidene 15.12.2026. Ti av ti registrerte treff gjennomgått. Dette er ikke en fullstendig ny kartlegging av alle mulige klisjeer.",
   "rows": [
     {
       "url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
@@ -44,7 +44,47 @@
       "segment": 2,
       "decision": "excluded_attributed_speech",
       "reason": "Lederartikkelen tilskriver formuleringen fagbevegelsens budskap. Den står i indirekte referat, ikke som avisens egen selvstendige påstand. Behold som automatisk treff, men utelat fra bekreftet egen klisjebruk."
+    },
+    {
+      "url": "https://www.journalisten.no/selv-om-hans-rustad-blir-kastet-ut-er-det-ikke-han-som-star-igjen-som-den-storste-taperen-1/684244",
+      "field": "editorial",
+      "entry_id": "kl-01005",
+      "segment": 30,
+      "decision": "excluded_precise_reference",
+      "reason": "Tidspunktet for skrivingen avgrenser hvilken informasjon redaktøren har før en ventet avgjørelse. Formuleringen har en konkret tidsfunksjon."
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/vestens-krise-ligger-i-nome-og-eigersund/1670105",
+      "field": "editorial",
+      "entry_id": "kl-00922",
+      "segment": 4,
+      "decision": "excluded_precise_reference",
+      "reason": "Betegner omleggingen av energi- og industrisystemet i forbindelse med mineralverdikjeder. Her har formuleringen en konkret saksreferanse, ikke bare et positivt slagord."
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/vestens-krise-ligger-i-nome-og-eigersund/1670105",
+      "field": "editorial",
+      "entry_id": "kl-00511",
+      "segment": 9,
+      "decision": "confirmed_editorial",
+      "reason": "Skribentens egen etablerte kroppslige metafor for manglende handlekraft. Ikke bokstavelig, sitert eller en presis fagbetegnelse."
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/vestens-krise-ligger-i-nome-og-eigersund/1670105",
+      "field": "editorial",
+      "entry_id": "kl-00922",
+      "segment": 10,
+      "decision": "excluded_precise_reference",
+      "reason": "Knytter sjeldne jordarter til industriell og teknologisk omstilling. Samme saksreferanse som tidligere, ikke en selvstendig tom begrunnelse."
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/vestens-krise-ligger-i-nome-og-eigersund/1670105",
+      "field": "quotes",
+      "entry_id": "kl-00924",
+      "segment": 2,
+      "decision": "excluded_direct_quote",
+      "reason": "Formuleringen står i Arbeiderpartiets partiprogram, gjengitt som direkte sitat; ikke kommentatorens egen formulering."
     }
   ],
-  "previous_sample_blob": "b7a01383b3f547dee7d383429c16ed9cd9e8ffa4"
+  "previous_sample_blob": "f0c0ae283a81edc29819bf052a4dbc82f2945a65"
 }
