@@ -125,3 +125,13 @@ test("fase 96: konserters generelle fra-pris er ikke fastpris eller voksenpris",
  assert.ok(e.priceNote.includes("avgift"));
  assert.ok(!filterEvents(data.events,{today:"2026-12-15",period:"all",priceFilter:"free"}).some(x=>x.id===e.id));
 });
+
+test("fase 97: Revolver er knyttet til St. Hanshaugen via grunnkrets",()=>{
+ const rows=data.events.filter(e=>e.venue==="Revolver");
+ assert.equal(rows.length,14);
+ assert.ok(rows.every(e=>e.district==="St. Hanshaugen"&&e.timeNote.includes("03010205")&&e.timeNote.includes("030104")));
+ const filtered=filterEvents(data.events,{today:"2026-12-15",period:"all",district:"St. Hanshaugen"});
+ assert.ok(rows.every(e=>filtered.includes(e)));
+ const other=filterEvents(data.events,{today:"2026-12-15",period:"all",district:"Sentrum"});
+ assert.ok(rows.every(e=>!other.includes(e)));
+});
