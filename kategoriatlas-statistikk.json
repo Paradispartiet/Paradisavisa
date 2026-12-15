@@ -11306,6 +11306,4865 @@
       "related_candidates": [
         "samfunnsatlas:kpi-leveringssektor"
       ]
+    },
+    {
+      "id": "ifh-median-2023-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median inntekt etter skatt, husholdninger",
+      "unit": "prisjusterte 2024-kr",
+      "coverage": "2023–2024, studenthusholdninger utelatt. Kildens prisgrunnlag og populasjon beholdt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 1, korrigert 12. februar 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2023,
+          "value": 655000
+        },
+        {
+          "year": 2024,
+          "value": 676100
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-median-eu-2023-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median inntekt per forbruksenhet",
+      "unit": "prisjusterte 2024-kr",
+      "coverage": "2023–2024, studenthusholdninger utelatt. Kildens prisgrunnlag og populasjon beholdt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 1, korrigert 12. februar 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2023,
+          "value": 495400
+        },
+        {
+          "year": 2024,
+          "value": 513500
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:inntekt-eu-forbruksenhet"
+      ]
+    },
+    {
+      "id": "ifh-lavinntekt-2023-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Årlig lavinntekt (EU60), personer",
+      "unit": "prosent",
+      "coverage": "2023–2024, studenthusholdninger utelatt. Kildens prisgrunnlag og populasjon beholdt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 1, korrigert 12. februar 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2023,
+          "value": 10.9
+        },
+        {
+          "year": 2024,
+          "value": 11.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:lavinntekt-eu60"
+      ]
+    },
+    {
+      "id": "ifh-lavinntekt-barn-2023-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Årlig lavinntekt (EU60), barn under 18 år",
+      "unit": "prosent",
+      "coverage": "2023–2024, studenthusholdninger utelatt. Kildens prisgrunnlag og populasjon beholdt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 1, korrigert 12. februar 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2023,
+          "value": 11.6
+        },
+        {
+          "year": 2024,
+          "value": 11.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:lavinntekt-eu60"
+      ]
+    },
+    {
+      "id": "ifh-gini-2023-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gini-koeffisient",
+      "unit": "koeffisient",
+      "coverage": "2023–2024, studenthusholdninger utelatt. Kildens prisgrunnlag og populasjon beholdt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 1, korrigert 12. februar 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2023,
+          "value": 0.248
+        },
+        {
+          "year": 2024,
+          "value": 0.248
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:inntektsulikhet-gini"
+      ]
+    },
+    {
+      "id": "ifh-p90-p10-2023-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "P90/P10",
+      "unit": "forholdstall",
+      "coverage": "2023–2024, studenthusholdninger utelatt. Kildens prisgrunnlag og populasjon beholdt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 1, korrigert 12. februar 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2023,
+          "value": 2.8
+        },
+        {
+          "year": 2024,
+          "value": 2.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:inntektsulikhet-p90-p10"
+      ]
+    },
+    {
+      "id": "ifh-nettoformue-2023-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig beregnet nettoformue, alle husholdninger",
+      "unit": "løpende kr",
+      "coverage": "2023–2024, studenthusholdninger utelatt. Kildens prisgrunnlag og populasjon beholdt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 1, korrigert 12. februar 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2023,
+          "value": 3742800
+        },
+        {
+          "year": 2024,
+          "value": 3890400
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-nettoformue"
+      ]
+    },
+    {
+      "id": "ifh-formue-nederste50-2023-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nederste halvdel av formuesfordelingens andel",
+      "unit": "prosent",
+      "coverage": "2023–2024, studenthusholdninger utelatt. Kildens prisgrunnlag og populasjon beholdt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 1, korrigert 12. februar 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2023,
+          "value": 3.6
+        },
+        {
+          "year": 2024,
+          "value": 3.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-topp1-2023-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Øverste én prosents andel av nettoformue",
+      "unit": "prosent",
+      "coverage": "2023–2024, studenthusholdninger utelatt. Kildens prisgrunnlag og populasjon beholdt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 1, korrigert 12. februar 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2023,
+          "value": 21.8
+        },
+        {
+          "year": 2024,
+          "value": 21.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-yrke-alene-under30-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig yrkesinntekt – Aleneboende under 30 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 413000
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-kapital-alene-under30-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig kapitalinntekt – Aleneboende under 30 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 12700
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-overfoering-alene-under30-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlige overføringer – Aleneboende under 30 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 56400
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-samlet-alene-under30-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig samlet inntekt – Aleneboende under 30 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 482200
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-snitt-alene-under30-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig inntekt etter skatt – Aleneboende under 30 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 372700
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-median-alene-under30-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median inntekt etter skatt – Aleneboende under 30 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 363900
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-realvekst-alene-under30-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Realvekst i median inntekt etter skatt – Aleneboende under 30 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Prisjustert endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 3.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-yrke-alene-30-44-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig yrkesinntekt – Aleneboende 30–44 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 501800
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-kapital-alene-30-44-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig kapitalinntekt – Aleneboende 30–44 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 21800
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-overfoering-alene-30-44-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlige overføringer – Aleneboende 30–44 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 93400
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-samlet-alene-30-44-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig samlet inntekt – Aleneboende 30–44 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 617000
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-snitt-alene-30-44-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig inntekt etter skatt – Aleneboende 30–44 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 459700
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-median-alene-30-44-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median inntekt etter skatt – Aleneboende 30–44 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 445300
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-realvekst-alene-30-44-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Realvekst i median inntekt etter skatt – Aleneboende 30–44 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Prisjustert endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-yrke-alene-45-66-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig yrkesinntekt – Aleneboende 45–66 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 445700
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-kapital-alene-45-66-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig kapitalinntekt – Aleneboende 45–66 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 49000
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-overfoering-alene-45-66-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlige overføringer – Aleneboende 45–66 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 176000
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-samlet-alene-45-66-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig samlet inntekt – Aleneboende 45–66 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 670700
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-snitt-alene-45-66-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig inntekt etter skatt – Aleneboende 45–66 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 488100
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-median-alene-45-66-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median inntekt etter skatt – Aleneboende 45–66 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 437000
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-realvekst-alene-45-66-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Realvekst i median inntekt etter skatt – Aleneboende 45–66 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Prisjustert endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 2.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-yrke-alene-67-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig yrkesinntekt – Aleneboende 67 år og eldre",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 36200
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-kapital-alene-67-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig kapitalinntekt – Aleneboende 67 år og eldre",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 60200
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-overfoering-alene-67-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlige overføringer – Aleneboende 67 år og eldre",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 409300
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-samlet-alene-67-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig samlet inntekt – Aleneboende 67 år og eldre",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 505800
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-snitt-alene-67-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig inntekt etter skatt – Aleneboende 67 år og eldre",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 407100
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-median-alene-67-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median inntekt etter skatt – Aleneboende 67 år og eldre",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 362100
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-realvekst-alene-67-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Realvekst i median inntekt etter skatt – Aleneboende 67 år og eldre",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Prisjustert endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 3.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-yrke-par-under30-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig yrkesinntekt – Par uten barn, eldste under 30 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 921400
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-kapital-par-under30-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig kapitalinntekt – Par uten barn, eldste under 30 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 31300
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-overfoering-par-under30-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlige overføringer – Par uten barn, eldste under 30 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 70800
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-samlet-par-under30-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig samlet inntekt – Par uten barn, eldste under 30 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1023500
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-snitt-par-under30-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig inntekt etter skatt – Par uten barn, eldste under 30 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 789700
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-median-par-under30-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median inntekt etter skatt – Par uten barn, eldste under 30 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 774200
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-realvekst-par-under30-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Realvekst i median inntekt etter skatt – Par uten barn, eldste under 30 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Prisjustert endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 3.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-yrke-par-30-44-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig yrkesinntekt – Par uten barn, eldste 30–44 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1145100
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-kapital-par-30-44-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig kapitalinntekt – Par uten barn, eldste 30–44 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 52700
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-overfoering-par-30-44-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlige overføringer – Par uten barn, eldste 30–44 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 100800
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-samlet-par-30-44-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig samlet inntekt – Par uten barn, eldste 30–44 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1298600
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-snitt-par-30-44-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig inntekt etter skatt – Par uten barn, eldste 30–44 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 964000
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-median-par-30-44-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median inntekt etter skatt – Par uten barn, eldste 30–44 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 936200
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-realvekst-par-30-44-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Realvekst i median inntekt etter skatt – Par uten barn, eldste 30–44 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Prisjustert endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 3.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-yrke-par-45-66-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig yrkesinntekt – Par uten barn, eldste 45–66 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1213200
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-kapital-par-45-66-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig kapitalinntekt – Par uten barn, eldste 45–66 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 150400
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-overfoering-par-45-66-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlige overføringer – Par uten barn, eldste 45–66 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 287200
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-samlet-par-45-66-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig samlet inntekt – Par uten barn, eldste 45–66 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1650700
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-snitt-par-45-66-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig inntekt etter skatt – Par uten barn, eldste 45–66 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1161700
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-median-par-45-66-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median inntekt etter skatt – Par uten barn, eldste 45–66 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1043800
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-realvekst-par-45-66-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Realvekst i median inntekt etter skatt – Par uten barn, eldste 45–66 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Prisjustert endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 3.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-yrke-par-67-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig yrkesinntekt – Par uten barn, eldste 67 år og eldre",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 191100
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-kapital-par-67-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig kapitalinntekt – Par uten barn, eldste 67 år og eldre",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 148500
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-overfoering-par-67-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlige overføringer – Par uten barn, eldste 67 år og eldre",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 766300
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-samlet-par-67-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig samlet inntekt – Par uten barn, eldste 67 år og eldre",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1105900
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-snitt-par-67-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig inntekt etter skatt – Par uten barn, eldste 67 år og eldre",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 863500
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-median-par-67-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median inntekt etter skatt – Par uten barn, eldste 67 år og eldre",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 763200
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-realvekst-par-67-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Realvekst i median inntekt etter skatt – Par uten barn, eldste 67 år og eldre",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Prisjustert endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 3.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-yrke-par-barn-0-5-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig yrkesinntekt – Par med barn, yngste 0–5 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1175500
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-kapital-par-barn-0-5-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig kapitalinntekt – Par med barn, yngste 0–5 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 72900
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-overfoering-par-barn-0-5-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlige overføringer – Par med barn, yngste 0–5 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 269400
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-samlet-par-barn-0-5-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig samlet inntekt – Par med barn, yngste 0–5 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1517700
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-snitt-par-barn-0-5-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig inntekt etter skatt – Par med barn, yngste 0–5 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1132300
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-median-par-barn-0-5-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median inntekt etter skatt – Par med barn, yngste 0–5 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1067700
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-realvekst-par-barn-0-5-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Realvekst i median inntekt etter skatt – Par med barn, yngste 0–5 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Prisjustert endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 3.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-yrke-par-barn-6-17-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig yrkesinntekt – Par med barn, yngste 6–17 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1535700
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-kapital-par-barn-6-17-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig kapitalinntekt – Par med barn, yngste 6–17 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 116800
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-overfoering-par-barn-6-17-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlige overføringer – Par med barn, yngste 6–17 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 188500
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-samlet-par-barn-6-17-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig samlet inntekt – Par med barn, yngste 6–17 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1841000
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-snitt-par-barn-6-17-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig inntekt etter skatt – Par med barn, yngste 6–17 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1323600
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-median-par-barn-6-17-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median inntekt etter skatt – Par med barn, yngste 6–17 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1211500
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-realvekst-par-barn-6-17-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Realvekst i median inntekt etter skatt – Par med barn, yngste 6–17 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Prisjustert endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 3.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-yrke-par-barn-18-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig yrkesinntekt – Par med barn, yngste 18 år og eldre",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1562300
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-kapital-par-barn-18-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig kapitalinntekt – Par med barn, yngste 18 år og eldre",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 158400
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-overfoering-par-barn-18-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlige overføringer – Par med barn, yngste 18 år og eldre",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 329600
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-samlet-par-barn-18-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig samlet inntekt – Par med barn, yngste 18 år og eldre",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 2050400
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-snitt-par-barn-18-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig inntekt etter skatt – Par med barn, yngste 18 år og eldre",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1483000
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-median-par-barn-18-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median inntekt etter skatt – Par med barn, yngste 18 år og eldre",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1372700
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-realvekst-par-barn-18-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Realvekst i median inntekt etter skatt – Par med barn, yngste 18 år og eldre",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Prisjustert endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 3.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-yrke-enslig-barn-0-5-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig yrkesinntekt – Mor/far med barn, yngste 0–5 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 334800
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-kapital-enslig-barn-0-5-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig kapitalinntekt – Mor/far med barn, yngste 0–5 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 18300
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-overfoering-enslig-barn-0-5-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlige overføringer – Mor/far med barn, yngste 0–5 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 295600
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-samlet-enslig-barn-0-5-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig samlet inntekt – Mor/far med barn, yngste 0–5 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 648700
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-snitt-enslig-barn-0-5-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig inntekt etter skatt – Mor/far med barn, yngste 0–5 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 525800
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-median-enslig-barn-0-5-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median inntekt etter skatt – Mor/far med barn, yngste 0–5 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 506600
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-realvekst-enslig-barn-0-5-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Realvekst i median inntekt etter skatt – Mor/far med barn, yngste 0–5 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Prisjustert endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 4.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-yrke-enslig-barn-6-17-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig yrkesinntekt – Mor/far med barn, yngste 6–17 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 563400
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-kapital-enslig-barn-6-17-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig kapitalinntekt – Mor/far med barn, yngste 6–17 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 40100
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-overfoering-enslig-barn-6-17-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlige overføringer – Mor/far med barn, yngste 6–17 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 226700
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-samlet-enslig-barn-6-17-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig samlet inntekt – Mor/far med barn, yngste 6–17 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 830200
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-snitt-enslig-barn-6-17-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig inntekt etter skatt – Mor/far med barn, yngste 6–17 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 641100
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-median-enslig-barn-6-17-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median inntekt etter skatt – Mor/far med barn, yngste 6–17 år",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 586400
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-realvekst-enslig-barn-6-17-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Realvekst i median inntekt etter skatt – Mor/far med barn, yngste 6–17 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Prisjustert endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 4.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-yrke-enslig-barn-18-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig yrkesinntekt – Mor/far med barn, yngste 18 år og eldre",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 729900
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-kapital-enslig-barn-18-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig kapitalinntekt – Mor/far med barn, yngste 18 år og eldre",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 63100
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-overfoering-enslig-barn-18-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlige overføringer – Mor/far med barn, yngste 18 år og eldre",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 288300
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-samlet-enslig-barn-18-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig samlet inntekt – Mor/far med barn, yngste 18 år og eldre",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1081400
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-snitt-enslig-barn-18-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig inntekt etter skatt – Mor/far med barn, yngste 18 år og eldre",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 822000
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-median-enslig-barn-18-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median inntekt etter skatt – Mor/far med barn, yngste 18 år og eldre",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 762000
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-realvekst-enslig-barn-18-pluss-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Realvekst i median inntekt etter skatt – Mor/far med barn, yngste 18 år og eldre",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Prisjustert endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 3.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-yrke-flerfamilie-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig yrkesinntekt – Flerfamiliehusholdninger",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 942200
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-kapital-flerfamilie-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig kapitalinntekt – Flerfamiliehusholdninger",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 77200
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-overfoering-flerfamilie-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlige overføringer – Flerfamiliehusholdninger",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 408100
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-samlet-flerfamilie-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig samlet inntekt – Flerfamiliehusholdninger",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1427500
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-snitt-flerfamilie-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig inntekt etter skatt – Flerfamiliehusholdninger",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1094800
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-etter-skatt-median-flerfamilie-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median inntekt etter skatt – Flerfamiliehusholdninger",
+      "unit": "kr",
+      "coverage": "Inntektsåret 2024, per husholdning, løpende kroner. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 994900
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-realvekst-flerfamilie-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Realvekst i median inntekt etter skatt – Flerfamiliehusholdninger",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Prisjustert endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 2, kildetabell 10678 og 14484",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 2.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "ifh-formue-realkapital-snitt-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Realkapital – gjennomsnitt blant husholdninger med beløp",
+      "unit": "kr",
+      "coverage": "2024. Gjennomsnitt kun for husholdninger med beløp, ikke alle husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 4489200
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-realkapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-realkapital-andel-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Realkapital – husholdninger med beløp",
+      "unit": "prosent",
+      "coverage": "2024. Andel av husholdninger med beløp. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 84.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-realkapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-realkapital-sum-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Realkapital – samlet beløp",
+      "unit": "mill. kr",
+      "coverage": "2024. Sum for alle inkluderte husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 9937819
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-realkapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-realkapital-sumendring-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Realkapital – endring i samlet beløp",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "2024. Nominell endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 3.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-realkapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-primaerbolig-snitt-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Primærbolig – gjennomsnitt blant husholdninger med beløp",
+      "unit": "kr",
+      "coverage": "2024. Gjennomsnitt kun for husholdninger med beløp, ikke alle husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 4576100
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-realkapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-primaerbolig-andel-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Primærbolig – husholdninger med beløp",
+      "unit": "prosent",
+      "coverage": "2024. Andel av husholdninger med beløp. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 68.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-realkapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-primaerbolig-sum-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Primærbolig – samlet beløp",
+      "unit": "mill. kr",
+      "coverage": "2024. Sum for alle inkluderte husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 8245797
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-realkapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-primaerbolig-sumendring-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Primærbolig – endring i samlet beløp",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "2024. Nominell endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 3.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-realkapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-sekundaerbolig-snitt-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sekundærbolig – gjennomsnitt blant husholdninger med beløp",
+      "unit": "kr",
+      "coverage": "2024. Gjennomsnitt kun for husholdninger med beløp, ikke alle husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 3568900
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-realkapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-sekundaerbolig-andel-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sekundærbolig – husholdninger med beløp",
+      "unit": "prosent",
+      "coverage": "2024. Andel av husholdninger med beløp. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 9.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-realkapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-sekundaerbolig-sum-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sekundærbolig – samlet beløp",
+      "unit": "mill. kr",
+      "coverage": "2024. Sum for alle inkluderte husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 913257
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-realkapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-sekundaerbolig-sumendring-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sekundærbolig – endring i samlet beløp",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "2024. Nominell endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 4.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-realkapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-finanskapital-snitt-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruttofinanskapital – gjennomsnitt blant husholdninger med beløp",
+      "unit": "kr",
+      "coverage": "2024. Gjennomsnitt kun for husholdninger med beløp, ikke alle husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1873900
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-bruttofinanskapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-finanskapital-andel-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruttofinanskapital – husholdninger med beløp",
+      "unit": "prosent",
+      "coverage": "2024. Andel av husholdninger med beløp. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 98.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-bruttofinanskapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-finanskapital-sum-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruttofinanskapital – samlet beløp",
+      "unit": "mill. kr",
+      "coverage": "2024. Sum for alle inkluderte husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 4841252
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-bruttofinanskapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-finanskapital-sumendring-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruttofinanskapital – endring i samlet beløp",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "2024. Nominell endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 7.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-bruttofinanskapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-bankinnskudd-snitt-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bankinnskudd – gjennomsnitt blant husholdninger med beløp",
+      "unit": "kr",
+      "coverage": "2024. Gjennomsnitt kun for husholdninger med beløp, ikke alle husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 647800
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-bruttofinanskapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-bankinnskudd-andel-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bankinnskudd – husholdninger med beløp",
+      "unit": "prosent",
+      "coverage": "2024. Andel av husholdninger med beløp. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 98.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-bruttofinanskapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-bankinnskudd-sum-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bankinnskudd – samlet beløp",
+      "unit": "mill. kr",
+      "coverage": "2024. Sum for alle inkluderte husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1672938
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-bruttofinanskapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-bankinnskudd-sumendring-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bankinnskudd – endring i samlet beløp",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "2024. Nominell endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 5.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-bruttofinanskapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-aksjer-snitt-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Aksjer og andre verdipapir – gjennomsnitt blant husholdninger med beløp",
+      "unit": "kr",
+      "coverage": "2024. Gjennomsnitt kun for husholdninger med beløp, ikke alle husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 3425500
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-bruttofinanskapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-aksjer-andel-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Aksjer og andre verdipapir – husholdninger med beløp",
+      "unit": "prosent",
+      "coverage": "2024. Andel av husholdninger med beløp. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 23.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-bruttofinanskapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-aksjer-sum-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Aksjer og andre verdipapir – samlet beløp",
+      "unit": "mill. kr",
+      "coverage": "2024. Sum for alle inkluderte husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 2111126
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-bruttofinanskapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-aksjer-sumendring-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Aksjer og andre verdipapir – endring i samlet beløp",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "2024. Nominell endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 4.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-bruttofinanskapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-aksjesparekonto-snitt-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Aksjesparekonto – gjennomsnitt blant husholdninger med beløp",
+      "unit": "kr",
+      "coverage": "2024. Gjennomsnitt kun for husholdninger med beløp, ikke alle husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 558700
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-bruttofinanskapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-aksjesparekonto-andel-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Aksjesparekonto – husholdninger med beløp",
+      "unit": "prosent",
+      "coverage": "2024. Andel av husholdninger med beløp. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 32.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-bruttofinanskapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-aksjesparekonto-sum-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Aksjesparekonto – samlet beløp",
+      "unit": "mill. kr",
+      "coverage": "2024. Sum for alle inkluderte husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 481562
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-bruttofinanskapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-aksjesparekonto-sumendring-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Aksjesparekonto – endring i samlet beløp",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "2024. Nominell endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 30.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-bruttofinanskapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-fond-snitt-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Verdipapirfond – gjennomsnitt blant husholdninger med beløp",
+      "unit": "kr",
+      "coverage": "2024. Gjennomsnitt kun for husholdninger med beløp, ikke alle husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 302500
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-bruttofinanskapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-fond-andel-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Verdipapirfond – husholdninger med beløp",
+      "unit": "prosent",
+      "coverage": "2024. Andel av husholdninger med beløp. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 30
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-bruttofinanskapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-fond-sum-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Verdipapirfond – samlet beløp",
+      "unit": "mill. kr",
+      "coverage": "2024. Sum for alle inkluderte husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 237141
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-bruttofinanskapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-fond-sumendring-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Verdipapirfond – endring i samlet beløp",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "2024. Nominell endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 15.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-bruttofinanskapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-utland-snitt-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Skattepliktig formue i utlandet ekskl. fast eiendom – gjennomsnitt blant husholdninger med beløp",
+      "unit": "kr",
+      "coverage": "2024. Gjennomsnitt kun for husholdninger med beløp, ikke alle husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 516000
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-bruttofinanskapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-utland-andel-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Skattepliktig formue i utlandet ekskl. fast eiendom – husholdninger med beløp",
+      "unit": "prosent",
+      "coverage": "2024. Andel av husholdninger med beløp. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 4.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-bruttofinanskapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-utland-sum-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Skattepliktig formue i utlandet ekskl. fast eiendom – samlet beløp",
+      "unit": "mill. kr",
+      "coverage": "2024. Sum for alle inkluderte husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 64050
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-bruttofinanskapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-utland-sumendring-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Skattepliktig formue i utlandet ekskl. fast eiendom – endring i samlet beløp",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "2024. Nominell endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": -6.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-bruttofinanskapital"
+      ]
+    },
+    {
+      "id": "ifh-formue-bruttoformue-snitt-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Beregnet bruttoformue – gjennomsnitt blant husholdninger med beløp",
+      "unit": "kr",
+      "coverage": "2024. Gjennomsnitt kun for husholdninger med beløp, ikke alle husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 5716600
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-nettoformue"
+      ]
+    },
+    {
+      "id": "ifh-formue-bruttoformue-andel-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Beregnet bruttoformue – husholdninger med beløp",
+      "unit": "prosent",
+      "coverage": "2024. Andel av husholdninger med beløp. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 98.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-nettoformue"
+      ]
+    },
+    {
+      "id": "ifh-formue-bruttoformue-sum-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Beregnet bruttoformue – samlet beløp",
+      "unit": "mill. kr",
+      "coverage": "2024. Sum for alle inkluderte husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 14779072
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-nettoformue"
+      ]
+    },
+    {
+      "id": "ifh-formue-bruttoformue-sumendring-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Beregnet bruttoformue – endring i samlet beløp",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "2024. Nominell endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 4.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-nettoformue"
+      ]
+    },
+    {
+      "id": "ifh-formue-gjeld-snitt-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjeld – gjennomsnitt blant husholdninger med beløp",
+      "unit": "kr",
+      "coverage": "2024. Gjennomsnitt kun for husholdninger med beløp, ikke alle husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 2071800
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-gjeld"
+      ]
+    },
+    {
+      "id": "ifh-formue-gjeld-andel-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjeld – husholdninger med beløp",
+      "unit": "prosent",
+      "coverage": "2024. Andel av husholdninger med beløp. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 84.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-gjeld"
+      ]
+    },
+    {
+      "id": "ifh-formue-gjeld-sum-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjeld – samlet beløp",
+      "unit": "mill. kr",
+      "coverage": "2024. Sum for alle inkluderte husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 4598482
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-gjeld"
+      ]
+    },
+    {
+      "id": "ifh-formue-gjeld-sumendring-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjeld – endring i samlet beløp",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "2024. Nominell endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 3.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-gjeld"
+      ]
+    },
+    {
+      "id": "ifh-formue-studiegjeld-snitt-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Studiegjeld – gjennomsnitt blant husholdninger med beløp",
+      "unit": "kr",
+      "coverage": "2024. Gjennomsnitt kun for husholdninger med beløp, ikke alle husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 320200
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-gjeld"
+      ]
+    },
+    {
+      "id": "ifh-formue-studiegjeld-andel-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Studiegjeld – husholdninger med beløp",
+      "unit": "prosent",
+      "coverage": "2024. Andel av husholdninger med beløp. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 26.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-gjeld"
+      ]
+    },
+    {
+      "id": "ifh-formue-studiegjeld-sum-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Studiegjeld – samlet beløp",
+      "unit": "mill. kr",
+      "coverage": "2024. Sum for alle inkluderte husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 223436
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-gjeld"
+      ]
+    },
+    {
+      "id": "ifh-formue-studiegjeld-sumendring-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Studiegjeld – endring i samlet beløp",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "2024. Nominell endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 7.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-gjeld"
+      ]
+    },
+    {
+      "id": "ifh-formue-netto-snitt-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Beregnet nettoformue – gjennomsnitt blant husholdninger med beløp",
+      "unit": "kr",
+      "coverage": "2024. Gjennomsnitt kun for husholdninger med beløp, ikke alle husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 3926400
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-nettoformue"
+      ]
+    },
+    {
+      "id": "ifh-formue-netto-andel-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Beregnet nettoformue – husholdninger med beløp",
+      "unit": "prosent",
+      "coverage": "2024. Andel av husholdninger med beløp. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 99.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-nettoformue"
+      ]
+    },
+    {
+      "id": "ifh-formue-netto-sum-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Beregnet nettoformue – samlet beløp",
+      "unit": "mill. kr",
+      "coverage": "2024. Sum for alle inkluderte husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 10180589
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-nettoformue"
+      ]
+    },
+    {
+      "id": "ifh-formue-netto-sumendring-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Beregnet nettoformue – endring i samlet beløp",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "2024. Nominell endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 5.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-nettoformue"
+      ]
+    },
+    {
+      "id": "ifh-formue-positiv-snitt-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Positiv nettoformue – gjennomsnitt blant husholdninger med beløp",
+      "unit": "kr",
+      "coverage": "2024. Gjennomsnitt kun for husholdninger med beløp, ikke alle husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 4800400
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-nettoformue"
+      ]
+    },
+    {
+      "id": "ifh-formue-positiv-andel-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Positiv nettoformue – husholdninger med beløp",
+      "unit": "prosent",
+      "coverage": "2024. Andel av husholdninger med beløp. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 83.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-nettoformue"
+      ]
+    },
+    {
+      "id": "ifh-formue-positiv-sum-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Positiv nettoformue – samlet beløp",
+      "unit": "mill. kr",
+      "coverage": "2024. Sum for alle inkluderte husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 10463507
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-nettoformue"
+      ]
+    },
+    {
+      "id": "ifh-formue-positiv-sumendring-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Positiv nettoformue – endring i samlet beløp",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "2024. Nominell endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 5.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-nettoformue"
+      ]
+    },
+    {
+      "id": "ifh-formue-negativ-snitt-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Negativ nettoformue – gjennomsnitt blant husholdninger med beløp",
+      "unit": "kr",
+      "value_domain": "signed",
+      "coverage": "2024. Gjennomsnitt kun for husholdninger med beløp, ikke alle husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": -684800
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-nettoformue"
+      ]
+    },
+    {
+      "id": "ifh-formue-negativ-andel-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Negativ nettoformue – husholdninger med beløp",
+      "unit": "prosent",
+      "coverage": "2024. Andel av husholdninger med beløp. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 15.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-nettoformue"
+      ]
+    },
+    {
+      "id": "ifh-formue-negativ-sum-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Negativ nettoformue – samlet beløp",
+      "unit": "mill. kr",
+      "value_domain": "signed",
+      "coverage": "2024. Sum for alle inkluderte husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": -282918
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-nettoformue"
+      ]
+    },
+    {
+      "id": "ifh-formue-negativ-sumendring-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Negativ nettoformue – endring i samlet beløp",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "2024. Nominell endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-nettoformue"
+      ]
+    },
+    {
+      "id": "ifh-formue-formuesskatt-snitt-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Formuesskatt – gjennomsnitt blant husholdninger med beløp",
+      "unit": "kr",
+      "coverage": "2024. Gjennomsnitt kun for husholdninger med beløp, ikke alle husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 63200
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-nettoformue"
+      ]
+    },
+    {
+      "id": "ifh-formue-formuesskatt-andel-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Formuesskatt – husholdninger med beløp",
+      "unit": "prosent",
+      "coverage": "2024. Andel av husholdninger med beløp. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 18.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-nettoformue"
+      ]
+    },
+    {
+      "id": "ifh-formue-formuesskatt-sum-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Formuesskatt – samlet beløp",
+      "unit": "mill. kr",
+      "coverage": "2024. Sum for alle inkluderte husholdninger. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 30874
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-nettoformue"
+      ]
+    },
+    {
+      "id": "ifh-formue-formuesskatt-sumendring-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Formuesskatt – endring i samlet beløp",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "2024. Nominell endring 2023–2024, sluttåret 2024. Studenthusholdninger utelatt; før skattemessige verdsettingsrabatter. Korrigert 12. februar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 3, kildetabell 10315",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 8.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-nettoformue"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil1-snitt-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 1 – gjennomsnitt",
+      "unit": "kr",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": -1031500
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil1-andel-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 1 – andel av samlet nettoformue",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": -2.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil2-grense-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 2 – laveste verdi",
+      "unit": "kr",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": -192800
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil2-snitt-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 2 – gjennomsnitt",
+      "unit": "kr",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": -42900
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil2-andel-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 2 – andel av samlet nettoformue",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": -0.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil3-grense-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 3 – laveste verdi",
+      "unit": "kr",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 20800
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil3-snitt-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 3 – gjennomsnitt",
+      "unit": "kr",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 159700
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil3-andel-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 3 – andel av samlet nettoformue",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 0.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil4-grense-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 4 – laveste verdi",
+      "unit": "kr",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 390300
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil4-snitt-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 4 – gjennomsnitt",
+      "unit": "kr",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 748600
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil4-andel-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 4 – andel av samlet nettoformue",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil5-grense-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 5 – laveste verdi",
+      "unit": "kr",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1131000
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil5-snitt-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 5 – gjennomsnitt",
+      "unit": "kr",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1538100
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil5-andel-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 5 – andel av samlet nettoformue",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil6-grense-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 6 – laveste verdi",
+      "unit": "kr",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1955700
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil6-snitt-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 6 – gjennomsnitt",
+      "unit": "kr",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 2406400
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil6-andel-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 6 – andel av samlet nettoformue",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 6.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil7-grense-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 7 – laveste verdi",
+      "unit": "kr",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 2880100
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil7-snitt-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 7 – gjennomsnitt",
+      "unit": "kr",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 3415800
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil7-andel-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 7 – andel av samlet nettoformue",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 8.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil8-grense-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 8 – laveste verdi",
+      "unit": "kr",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 3996700
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil8-snitt-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 8 – gjennomsnitt",
+      "unit": "kr",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 4715300
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil8-andel-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 8 – andel av samlet nettoformue",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 12.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil9-grense-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 9 – laveste verdi",
+      "unit": "kr",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 5543100
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil9-snitt-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 9 – gjennomsnitt",
+      "unit": "kr",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 6787800
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil9-andel-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 9 – andel av samlet nettoformue",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 17.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil10-grense-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 10 – laveste verdi",
+      "unit": "kr",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 8454200
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil10-snitt-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 10 – gjennomsnitt",
+      "unit": "kr",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 20211300
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
+    },
+    {
+      "id": "ifh-formue-desil10-andel-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoformue, desil 10 – andel av samlet nettoformue",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "2024. Rangert etter beregnet nettoformue, studenthusholdninger utelatt. Desil 1 har ingen publisert nedre grense.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+        "reference": "Tabell 4, kildetabell 10318",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 51.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:husholdning-formue-desiler"
+      ]
     }
   ]
 }

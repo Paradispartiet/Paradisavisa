@@ -8693,6 +8693,458 @@
       "related_candidates": [
         "samfunnsatlas:konsumprisindeksen"
       ]
+    },
+    {
+      "id": "samfunnsatlas:husholdning-inntektsbegrep",
+      "atlas_id": "samfunnsatlas",
+      "key": "husholdning-inntektsbegrep",
+      "title": "Samlet husholdningsinntekt",
+      "topic": "Inntekt, formue og økonomisk ulikhet",
+      "summary": "Årets arbeids- og næringsinntekter, kapitalinntekter og overføringer før fradrag for fastsatt skatt og negative overføringer.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+          "supports": "Definisjoner, samlet inntekt",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:maanedsloenn"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:husholdning-inntekt-etter-skatt",
+      "atlas_id": "samfunnsatlas",
+      "key": "husholdning-inntekt-etter-skatt",
+      "title": "Inntekt etter skatt",
+      "topic": "Inntekt, formue og økonomisk ulikhet",
+      "summary": "Samlet inntekt fratrukket skatt og negative overføringer. I denne statistikken er renteutgifter ikke trukket fra.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger/artikler/sterk-inntektsvekst-og-hoye-renteutgifter",
+          "supports": "Avsnitt om rentebelastning",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep",
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:inntekt-eu-forbruksenhet",
+      "atlas_id": "samfunnsatlas",
+      "key": "inntekt-eu-forbruksenhet",
+      "title": "Forbruksjustert inntekt (EU-skala)",
+      "topic": "Inntekt, formue og økonomisk ulikhet",
+      "summary": "Husholdningsinntekt deles på en vekt: 1 for første voksne, 0,5 for øvrige voksne og 0,3 for barn under 17 år. Målet tar hensyn til stordriftsfordeler i husholdningen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+          "supports": "Definisjoner, EU-skala",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntekt-etter-skatt"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:inntekt-oecd-forbruksenhet",
+      "atlas_id": "samfunnsatlas",
+      "key": "inntekt-oecd-forbruksenhet",
+      "title": "OECD-skala for forbruksenheter",
+      "topic": "Inntekt, formue og økonomisk ulikhet",
+      "summary": "Den eldre OECD-skalaen i SSBs definisjoner bruker vektene 1, 0,7 og 0,5; resultatene kan avvike fra EU-skalaen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+          "supports": "Definisjoner, OECD-skala",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:inntekt-eu-forbruksenhet"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:lavinntekt-eu60",
+      "atlas_id": "samfunnsatlas",
+      "key": "lavinntekt-eu60",
+      "title": "Årlig relativ lavinntekt (EU60)",
+      "topic": "Inntekt, formue og økonomisk ulikhet",
+      "summary": "Personer i husholdninger under 60 prosent av medianen for forbruksjustert inntekt etter skatt. Dette er en relativ indikator, ikke en fullstendig definisjon av fattigdom.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+          "supports": "Definisjoner, lavinntektsgrense",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:inntekt-eu-forbruksenhet"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:lavinntekt-fast-grense",
+      "atlas_id": "samfunnsatlas",
+      "key": "lavinntekt-fast-grense",
+      "title": "Fast real lavinntektsgrense",
+      "topic": "Inntekt, formue og økonomisk ulikhet",
+      "summary": "En terskel fra et valgt basisår videreføres med prisjustering i stedet for å følge samtidens median. Resultatet avhenger av basisåret.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/artikler/flere-barn-med-vedvarende-lavinntekt-i-2024",
+          "supports": "Fast og løpende lavinntektsgrense",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:lavinntekt-eu60",
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:lavinntekt-vedvarende-tre-aar",
+      "atlas_id": "samfunnsatlas",
+      "key": "lavinntekt-vedvarende-tre-aar",
+      "title": "Vedvarende lavinntekt over tre år",
+      "topic": "Inntekt, formue og økonomisk ulikhet",
+      "summary": "Gjennomsnittsinntekt for tre år sammenholdes med en relativ terskel; personer må ha vært bosatt gjennom hele perioden. Ikke det samme som å ha lavinntekt hvert enkelt år.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/artikler/flere-barn-med-vedvarende-lavinntekt-i-2024",
+          "supports": "Definisjon og populasjon",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:lavinntekt-eu60"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:inntektsulikhet-gini",
+      "atlas_id": "samfunnsatlas",
+      "key": "inntektsulikhet-gini",
+      "title": "Gini-koeffisient for inntekt",
+      "topic": "Inntekt, formue og økonomisk ulikhet",
+      "summary": "Mål mellom 0 og 1 for hvordan inntekt er fordelt i populasjonen. 0 svarer til lik fordeling, 1 til at én person har hele inntekten.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+          "supports": "Definisjoner, Gini",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:inntekt-eu-forbruksenhet"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:inntektsulikhet-p90-p10",
+      "atlas_id": "samfunnsatlas",
+      "key": "inntektsulikhet-p90-p10",
+      "title": "P90/P10",
+      "topic": "Inntekt, formue og økonomisk ulikhet",
+      "summary": "Forholdet mellom grenseverdiene for øverste og nederste tidel av inntektsfordelingen, ikke forholdet mellom gruppenes gjennomsnitt.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+          "supports": "Definisjoner, P90/P10",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:inntektsulikhet-gini"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:inntektsulikhet-s80-s20",
+      "atlas_id": "samfunnsatlas",
+      "key": "inntektsulikhet-s80-s20",
+      "title": "S80/S20",
+      "topic": "Inntekt, formue og økonomisk ulikhet",
+      "summary": "Forholdet mellom gjennomsnittsinntektene til øverste og nederste femdel, i motsetning til P90/P10 som sammenligner grenser.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+          "supports": "Definisjoner, S80/S20",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:inntektsulikhet-p90-p10"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:husholdning-realkapital",
+      "atlas_id": "samfunnsatlas",
+      "key": "husholdning-realkapital",
+      "title": "Beregnet realkapital og boligformue",
+      "topic": "Inntekt, formue og økonomisk ulikhet",
+      "summary": "Primærbolig og sekundærbolig verdsettes i statistikken med beregnede markedsverdier. Disse er ikke nødvendigvis realiserbare salgspriser.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+          "supports": "Definisjoner, primær- og sekundærbolig",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:bruktbolig-prisindeks"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:husholdning-bruttofinanskapital",
+      "atlas_id": "samfunnsatlas",
+      "key": "husholdning-bruttofinanskapital",
+      "title": "Beregnet bruttofinanskapital",
+      "topic": "Inntekt, formue og økonomisk ulikhet",
+      "summary": "Omfatter blant annet innskudd, aksjer, fond og andre verdipapirer; verdsettingsrabatter er justert opp i statistikken fra 2017.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+          "supports": "Definisjoner, bruttofinanskapital",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:husholdning-realkapital"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:husholdning-nettoformue",
+      "atlas_id": "samfunnsatlas",
+      "key": "husholdning-nettoformue",
+      "title": "Beregnet nettoformue",
+      "topic": "Inntekt, formue og økonomisk ulikhet",
+      "summary": "Bruttoformue fratrukket gjeld; kan være negativ. Formuesstatistikken bruker verdier før eventuelle skattemessige rabatter.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+          "supports": "Tabell 3–4",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:husholdning-bruttofinanskapital"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:husholdning-gjeld",
+      "atlas_id": "samfunnsatlas",
+      "key": "husholdning-gjeld",
+      "title": "Husholdningenes gjeld",
+      "topic": "Inntekt, formue og økonomisk ulikhet",
+      "summary": "Registermålet omfatter gjeld til banker og andre fordringshavere, samt andel av boligselskapets gjeld.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+          "supports": "Definisjoner, gjeld",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:husholdning-nettoformue",
+        "samfunnsatlas:boliglaan-gjenstaaende"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:husholdning-formue-desiler",
+      "atlas_id": "samfunnsatlas",
+      "key": "husholdning-formue-desiler",
+      "title": "Formuesdesiler",
+      "topic": "Inntekt, formue og økonomisk ulikhet",
+      "summary": "Husholdninger rangeres etter beregnet nettoformue i ti grupper. Nederste gruppers gjeldsoverheng kan gi negative gjennomsnitt og andeler.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger",
+          "supports": "Tabell 4",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:husholdning-nettoformue"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:husholdning-rentebelastning",
+      "atlas_id": "samfunnsatlas",
+      "key": "husholdning-rentebelastning",
+      "title": "Stor rentebelastning",
+      "topic": "Inntekt, formue og økonomisk ulikhet",
+      "summary": "I SSBs analyse er stor rentebelastning renteutgifter på minst 15 prosent av samlet inntekt før skatt. Dette er ikke samme mål som samlet boutgiftsbelastning.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger/artikler/sterk-inntektsvekst-og-hoye-renteutgifter",
+          "supports": "Figur 3, fotnote 2",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:boutgiftsbelastning",
+        "samfunnsatlas:husholdning-gjeld"
+      ]
     }
   ]
 }
