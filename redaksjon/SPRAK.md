@@ -392,3 +392,15 @@ V75: 10 nye tekstetterkontroller fra åpne kildesider 2015–2020 (8 digitale or
 ## Klisjétidslinjen – V76: 820 etterkontroller
 
 V76: 11 nye tekstetterkontroller 2020–2023 (10 direkte digitale tekststeder og ett sekundærbelegg fra bokomtale). Skiller kritisk omtale, polemikk, sitat, grammatisk variant, markedsføring og brukeromtale fra dokumentert faktapåstand; bokutgivelsesår er ikke sikkert publiseringsår for forhandlerteksten. Ingen fysisk originalkollasjon eller opptakskontroll. 820 registrerte etterkontroller, 328 originalspråklige digitale utgaver og 378 sekundærbelegg. Alle 1000 punkter, 187 vandringer, 20 familier og tidligere kilder beholdt ved strukturell likhetskontroll.
+
+## Klisjétidslinjen – V77: 837 etterkontroller
+
+V77: 17 nye tekstetterkontroller 2022–2026 (9 direkte digitale tekststeder, 7 offentlige primærtekster og ett sekundærbelegg fra podkastkatalog). Skiller overskrift, indirekte tale, grammatisk variant, svardato, republisering og gjengitt uttalelse fra dokumentert faktapåstand. Kirken.no ga 404, HansPetter.info og Talentech blokkerte innsyn; disse punktene er ikke oppgradert. Ingen lyd- eller fysisk originalkollasjon. 837 etterkontroller, 337 originalspråklige digitale utgaver, 107 offentlige primærtekster og 379 sekundærbelegg. Alle 1000 punkter, 187 vandringer, 20 familier og tidligere kilder beholdt ved strukturell likhetskontroll.
+
+## Klisjétidslinjen – V78: 855 etterkontroller
+
+V78: 18 nye kildeetterkontroller av punkter datert 1926–2016 (8 direkte digitale tekststeder, 8 sekundærbelegg, én oversettelse og én offentlig primærtekst). Bibliografisk tittelbelegg, retrospektiv datering, senere sitat, separat kommentar og originaltekst holdes fra hverandre. To uttrykk deler samme artikkeltittel fra 1978; ikke uavhengige kilder. Originalutgaver og opptak ikke kollasjonert. 855 registrerte etterkontroller; 345 originalspråklige digitale utgaver, 387 sekundærbelegg, 108 offentlige primærtekster og 9 oversettelser. Alle 1000 punkter, 187 vandringer, 20 familier og tidligere kilder beholdt ved strukturell likhetskontroll.
+
+## Klisjétidslinjen – V79: 871 etterkontroller
+
+V79: 16 nye etterkontroller 1908–2020, med 9 daterte NAOB-sitater, 6 direkte digitale tekststeder og én norsk oversettelse av journalistikk. Korrekt hjemme-homonym dokumentert; tidligere kildeadresse bevart. Skiller varianter, sitattilskrivning, bildetekst, betalingsmur og språklig bruk fra faktapåstand. Ingen originaltrykk kollasjonert. Tidligere V77 og V78 overført uendret fra godkjente grener til ny main etter identitetskontroll av tre filer. 871 registrerte etterkontroller. Alle 1000 punkter, 187 vandringer, 20 familier og tidligere kilder beholdt ved strukturell likhetskontroll.
