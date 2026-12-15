@@ -112,3 +112,16 @@ test("fase 87: galleriets fem dager og nyttårsaften er frigitt med individuell 
  const party=selected.find(e=>e.id==="bla-gode-venner-20261231");
  assert.equal(party.time,"23:00");assert.equal(party.price,150);
 });
+
+test("fase 96: konserters generelle fra-pris er ikke fastpris eller voksenpris",()=>{
+ const e=data.events.find(e=>e.id==="mir-superjupiter-20270130");
+ assert.ok(e);
+ assert.equal(e.price,null);
+ assert.equal(e.priceFrom,295);
+ assert.equal(e.priceTo??null,null);
+ assert.notEqual(e.priceBasis,"adult-from");
+ assert.equal(formatPrice(e),"Fra 295 kr");
+ assert.equal(e.time,null);
+ assert.ok(e.priceNote.includes("avgift"));
+ assert.ok(!filterEvents(data.events,{today:"2026-12-15",period:"all",priceFilter:"free"}).some(x=>x.id===e.id));
+});
