@@ -1,17 +1,20 @@
+import {renderComparison} from "./verdiprofil-compare-view.mjs";
+import {renderReview} from "./verdiprofil-review.mjs";
+import {renderAtlas} from "./verdiprofil-atlas-view.mjs";
 import {ATLAS_BLOB,METHOD,loadAtlas,createProfile,summarize} from "./verdiprofil-v2.mjs";
 const ok=(v,m)=>{if(!v)throw Error(m);};
 const hex=b=>Array.from(new Uint8Array(b),x=>x.toString(16).padStart(2,"0")).join("");
 export async function verifyNavPilot(d,loadBytes,cryptoImpl=globalThis.crypto){
- ok(d?.schema===1&&d.kind==="paradisavisa.value-profile-source-pilot"&&["nav-v2-pilot-v1","nav-v2-pilot-v2","nav-v2-pilot-v3","nav-v2-pilot-v4"].includes(d.version)&&d.method===METHOD&&d.atlas_blob===ATLAS_BLOB&&d.status==="single_review_provisional"&&d.policy?.auto_score===false&&d.policy.legacy_reclassification===false&&d.policy.independence_verified===false,"Ukjent pilot");
+ ok(d?.schema===1&&d.kind==="paradisavisa.value-profile-source-pilot"&&["nav-v2-pilot-v1","nav-v2-pilot-v2","nav-v2-pilot-v3","nav-v2-pilot-v4","nav-v2-pilot-v5","nav-v2-pilot-v6"].includes(d.version)&&d.method===METHOD&&d.atlas_blob===ATLAS_BLOB&&d.status==="single_review_provisional"&&d.policy?.auto_score===false&&d.policy.legacy_reclassification===false&&d.policy.independence_verified===false,"Ukjent pilot");
  const version=Number(d.version.slice(-1)),expanded=version>=2,latest=version>=3;
- const expectedAxes=["freedom","rule_of_law",...(expanded?["individual","solidarity","equality","public"]:[]),...(latest?["technology","dignity","security","professional_integrity","competence","material_capacity"]:[]),...(version>=4?["market","labor","growth","consumption","ecology","long_term"]:[])];
+ const expectedAxes=["freedom","rule_of_law",...(expanded?["individual","solidarity","equality","public"]:[]),...(latest?["technology","dignity","security","professional_integrity","competence","material_capacity"]:[]),...(version>=4?["market","labor","growth","consumption","ecology","long_term"]:[]),...(version>=5?["truth","source_criticism","self_correction","authenticity","editorial_independence","democracy"]:[]),...(version>=6?["nation","religion","historical_memory","restitution","cultural_continuity","maintenance"]:[])];
  ok(JSON.stringify(d.axes)===JSON.stringify(expectedAxes)&&Array.isArray(d.articles)&&d.articles.length===2,"Ukjent utvalg");
  const atlas=await loadAtlas(await loadBytes("medieobservatorium/verdiatlas-v1.json"),cryptoImpl);
  async function verified(path,blob){const bytes=new Uint8Array(await loadBytes(path)),prefix=new TextEncoder().encode("blob "+bytes.length+"\0"),joined=new Uint8Array(prefix.length+bytes.length);joined.set(prefix);joined.set(bytes,prefix.length);ok(hex(await cryptoImpl.subtle.digest("SHA-1",joined))===blob,"Kildens Git-blob er endret: "+path);return new TextDecoder("utf-8",{fatal:true}).decode(bytes);}
  const prior=JSON.parse(await verified("medieobservatorium/ideology-pilot-2026-12-14.json",d.pilot_blob));
  let earlier=null;
  if(expanded){
-  const priorBlobs={2:"0798e0b0f0df9324d901911f1b7249b651315a9e",3:"1616a6c9cec009e1bccc8ad392b321eb7e466be7",4:"5e8d669706bad787c97931218dbe816005fb869a"};
+  const priorBlobs={2:"0798e0b0f0df9324d901911f1b7249b651315a9e",3:"1616a6c9cec009e1bccc8ad392b321eb7e466be7",4:"5e8d669706bad787c97931218dbe816005fb869a",5:"9fbf52988dcac5899a22853536b302698af46ba3",6:"3593cbfea12221f66441381bdc188dd8f804c31b"};
   ok(d.previous?.path==="medieobservatorium/verdiprofil-nav-pilot-v"+(version-1)+".json"&&d.previous.blob===priorBlobs[version],"Ukjent tidligere pilotversjon");
   earlier=JSON.parse(await verified(d.previous.path,d.previous.blob));
   ok(earlier.articles.length===d.articles.length&&earlier.pilot_blob===d.pilot_blob,"Tidligere pilotgrunnlag avviker");
@@ -31,7 +34,7 @@ export async function verifyNavPilot(d,loadBytes,cryptoImpl=globalThis.crypto){
   const text=selected.join("\n");
   const profile=await createProfile(text,a.rows,{title:a.title,url:a.url,scope:a.scope},cryptoImpl),summary=summarize(text,profile.rows);
   ok(profile.source.units===a.ordinals.length&&summary.counts.reviewed===a.ordinals.length*d.axes.length&&summary.axes.every(x=>d.axes.includes(x.id)?x.unreviewed===0:x.unreviewed===a.ordinals.length),"Ufullstendig eller uventet akseutvalg");
-  profiles.push({path:a.path,ordinals:a.ordinals,profile,summary});
+  profiles.push({path:a.path,ordinals:a.ordinals,text,profile,summary});
  }
  return {atlas,profiles};
 }
@@ -40,13 +43,16 @@ if(typeof document!=="undefined")(async()=>{
  const el=(tag,text)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n;};
  try{
  const bytes=async path=>{const r=await fetch(path,{credentials:"same-origin"});ok(r.ok,"Kilde utilgjengelig");return r.arrayBuffer();};
- const d=JSON.parse(new TextDecoder().decode(await bytes("medieobservatorium/verdiprofil-nav-pilot-v4.json")));
+ const d=JSON.parse(new TextDecoder().decode(await bytes("medieobservatorium/verdiprofil-nav-pilot-v6.json")));
  const {atlas,profiles}=await verifyNavPilot(d,bytes),names=new Map(atlas.axes.map(x=>[x.id,x.name])),labels={support:"Støtter",critique:"Kritiserer",mixed:"Blandet",none:"Ingen påvist",unresolved:"Uavklart"};
  const counts=profiles.reduce((s,x)=>({reviewed:s.reviewed+x.summary.counts.reviewed,positions:s.positions+x.summary.counts.positions,unresolved:s.unresolved+x.summary.counts.unresolved}),{reviewed:0,positions:0,unresolved:0});
  status.textContent=counts.reviewed+" av "+counts.positions+" posisjoner gjennomgått · "+counts.unresolved+" uavklart. "+d.axes.length+" akser gjennomgått i alle 69 avsnitt. Ingen totalskår.";
+ renderAtlas(root,atlas,profiles);
+ renderComparison(root,atlas,profiles);
+ renderReview(root,atlas,profiles);
  for(const x of profiles){const card=el("section"),link=el("a","Originalartikkel"),download=el("button","Eksporter kildekontrollert V2-profil");link.href=x.path;download.addEventListener("click",()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(x.profile,null,2)],{type:"application/json"})),a=el("a");a.href=url;a.download=x.path.split("/").pop().replace(".html","-verdiprofil-v2.json");a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});
  card.append(el("h3",x.profile.source.title),el("p",x.profile.source.scope),link,download);
- for(const a of x.summary.axes.filter(a=>d.axes.includes(a.id))){const group=el("details");group.append(el("summary",names.get(a.id)+" · "+a.support+" støtte · "+a.critique+" kritikk · "+a.mixed+" blandet · "+a.none+" ingen påvist · "+a.unresolved+" uavklart"));
+ for(const a of x.summary.axes.filter(a=>d.axes.includes(a.id))){const group=el("details");group.id="vn-detail-"+profiles.indexOf(x)+"-"+a.id;group.append(el("summary",names.get(a.id)+" · "+a.support+" støtte · "+a.critique+" kritikk · "+a.mixed+" blandet · "+a.none+" ingen påvist · "+a.unresolved+" uavklart"));
  for(const r of x.profile.rows.filter(r=>r.axis===a.id)){const sec=el("section");sec.append(el("h4","Avsnitt "+r.unit+" (original "+x.ordinals[r.unit-1]+") · "+labels[r.state]),el("p",r.note),el("p","Alternativ lesning: "+r.alternative));for(const q of r.evidence)sec.append(el("blockquote",q));group.append(sec);}card.append(group);}root.append(card);
  }
  }catch(e){root.replaceChildren();status.textContent="Pilot kunne ikke verifiseres. Ingen erstatningstall vises.";}

@@ -50,3 +50,91 @@ for(const [axis,none,unresolved,critique] of [["market",66,3,0],["labor",68,1,0]
 for(const a of v4.articles){const prev=v3.articles.find(p=>p.path===a.path);assert.deepEqual(a.rows.filter(r=>v3.axes.includes(r.axis)),prev.rows);assert.equal(a.scope,prev.scope);}
 for(const edit of [x=>x.articles[0].rows[0].note+=" endret",x=>x.previous.blob="0".repeat(40),x=>x.articles[1].rows.pop(),x=>x.axes.pop(),x=>x.articles[0].scope+=" endret"]){const b=structuredClone(v4);edit(b);await assert.rejects(run(b));}
 console.log("V42: 1242 vurderinger, atten akser gjennomgått, 828 åpne; V39–V41 bevart.");
+
+const v5=JSON.parse(fs.readFileSync("medieobservatorium/verdiprofil-nav-pilot-v5.json","utf8"));
+const r5=await run(v5),rows5=r5.profiles.flatMap(p=>p.profile.rows);
+assert.equal(rows5.length,1656);
+assert.equal(r5.profiles.reduce((s,p)=>s+p.summary.counts.unreviewed,0),414);
+assert.deepEqual(["support","critique","mixed","none","unresolved"].map(state=>rows5.filter(r=>r.state===state).length),[193,31,11,1380,41]);
+assert.deepEqual(v5.axes,[...v4.axes,"truth","source_criticism","self_correction","authenticity","editorial_independence","democracy"]);
+for(const [axis,support,none,unresolved] of [["truth",0,65,4],["source_criticism",2,62,5],["self_correction",0,68,1],["authenticity",0,69,0],["editorial_independence",0,69,0],["democracy",1,67,1]]){
+ const rows=rows5.filter(r=>r.axis===axis);assert.equal(rows.length,69);assert.deepEqual(["support","none","unresolved"].map(s=>rows.filter(r=>r.state===s).length),[support,none,unresolved]);
+}
+for(const a of v5.articles){const prev=v4.articles.find(p=>p.path===a.path);assert.deepEqual(a.rows.filter(r=>v4.axes.includes(r.axis)),prev.rows);assert.equal(a.scope,prev.scope);}
+for(const edit of [x=>x.articles[0].rows[0].note+=" endret",x=>x.previous.blob="0".repeat(40),x=>x.articles[1].rows.pop(),x=>x.axes.pop(),x=>x.articles[0].scope+=" endret",x=>x.articles[0].rows.find(r=>r.axis==="source_criticism"&&r.state==="support").evidence=["oppdiktet"]]){const b=structuredClone(v5);edit(b);await assert.rejects(run(b));}
+console.log("V43: 1656 vurderinger, 24 akser gjennomgått, 414 åpne; V39–V42 bevart.");
+
+const v6=JSON.parse(fs.readFileSync("medieobservatorium/verdiprofil-nav-pilot-v6.json","utf8"));
+const r6=await run(v6),rows6=r6.profiles.flatMap(p=>p.profile.rows);
+assert.equal(rows6.length,2070);
+assert.equal(r6.profiles.reduce((s,p)=>s+p.summary.counts.unreviewed,0),0);
+assert.deepEqual(["support","critique","mixed","none","unresolved"].map(state=>rows6.filter(r=>r.state===state).length),[216,31,11,1762,50]);
+assert.deepEqual(v6.axes,[...v5.axes,"nation","religion","historical_memory","restitution","cultural_continuity","maintenance"]);
+for(const [axis,support,none,unresolved] of [["nation",0,69,0],["religion",0,69,0],["historical_memory",0,69,0],["restitution",0,64,5],["cultural_continuity",0,68,1],["maintenance",23,43,3]]){
+ const rows=rows6.filter(r=>r.axis===axis);assert.equal(rows.length,69);assert.deepEqual(["support","none","unresolved"].map(s=>rows.filter(r=>r.state===s).length),[support,none,unresolved]);
+}
+for(const a of v6.articles){const prev=v5.articles.find(p=>p.path===a.path);assert.deepEqual(a.rows.filter(r=>v5.axes.includes(r.axis)),prev.rows);assert.equal(a.scope,prev.scope);}
+for(const edit of [x=>x.articles[0].rows[0].note+=" endret",x=>x.previous.blob="0".repeat(40),x=>x.articles[1].rows.pop(),x=>x.axes.pop(),x=>x.articles[0].scope+=" endret",x=>x.articles[0].rows.find(r=>r.axis==="maintenance"&&r.state==="support").evidence=["oppdiktet"]]){const b=structuredClone(v6);edit(b);await assert.rejects(run(b));}
+console.log("V44: 2070 vurderinger, alle 30 akser gjennomgått, 50 uavklarte, ingen ikke gjennomgåtte; V39–V43 bevart.");
+
+const {atlasDistribution,STATES}=await import("../medieobservatorium/verdiprofil-atlas-view.mjs");
+const all=atlasDistribution(r6.atlas,r6.profiles);
+assert.equal(all.rows.length,30);assert.equal(all.units,69);assert.equal(all.positions,2070);
+assert.deepEqual(STATES.map(s=>all.totals[s]),[216,31,11,1762,50,0]);assert.equal(all.score,null);
+const families=["political_economic","moral_cultural","epistemic","institutional"].map(f=>atlasDistribution(r6.atlas,r6.profiles,"all",f));
+assert.equal(families.reduce((n,d)=>n+d.positions,0),2070);
+assert.equal(families.reduce((n,d)=>n+d.rows.length,0),30);
+for(const s of STATES)assert.equal(families.reduce((n,d)=>n+d.totals[s],0),all.totals[s]);
+const separate=r6.profiles.map(p=>atlasDistribution(r6.atlas,r6.profiles,p.path));
+assert.deepEqual(separate.map(d=>d.units),[33,36]);
+for(const s of STATES)assert.equal(separate.reduce((n,d)=>n+d.totals[s],0),all.totals[s]);
+for(const row of all.rows)assert.equal(STATES.reduce((n,s)=>n+row[s],0),69);
+const partial=atlasDistribution(r5.atlas,r5.profiles);assert.equal(partial.totals.unreviewed,414);
+assert.throws(()=>atlasDistribution(r6.atlas,r6.profiles,"ukjent"));assert.throws(()=>atlasDistribution(r6.atlas,r6.profiles,"all","ukjent"));
+const broken=structuredClone(r6.profiles);broken[0].summary.axes[0].none++;assert.throws(()=>atlasDistribution(r6.atlas,broken));
+console.log("V45: 30 akser, fire verdifamilier, to artikkelfiltre, full statusfordeling uten totalskår.");
+
+const {reviewPacket,readReviewPacket,unresolvedQueue,compareReview}=await import("../medieobservatorium/verdiprofil-review.mjs");
+const queue=unresolvedQueue(r6.profiles);assert.equal(queue.length,50);
+assert.equal(new Set(queue.map(q=>q.path+":"+q.unit+":"+q.axis)).size,50);
+for(const p of r6.profiles){
+ const before=JSON.stringify(p.profile);
+ const packet=await reviewPacket(p,webcrypto),parsed=await readReviewPacket(packet,webcrypto);
+ assert.equal(packet.positions,p.profile.source.units*30);
+ assert.equal(parsed.text,p.text);
+ assert.equal(parsed.meta.title,p.profile.source.title);
+ assert.deepEqual(Object.keys(packet).sort(),["schema","method","atlas_blob","source","text","instructions","positions"].sort());
+ assert.equal(Object.hasOwn(packet,"rows"),false);assert.equal(Object.hasOwn(packet,"priority"),false);
+ await assert.rejects(readReviewPacket({...packet,text:packet.text+" endret"},webcrypto));
+ await assert.rejects(readReviewPacket({...packet,positions:1},webcrypto));
+ await assert.rejects(readReviewPacket({...packet,atlas_blob:"0".repeat(40)},webcrypto));
+ const copy=await compareReview(p,p.profile,webcrypto);
+ assert.equal(copy.counts.bothReviewed,p.profile.rows.length);
+ assert.equal(copy.counts.differentResolved,0);
+ assert.equal(copy.independence_verified,false);assert.equal(copy.score,null);
+ const partial=structuredClone(p.profile);partial.rows=partial.rows.slice(0,1);
+ const report=await compareReview(p,partial,webcrypto);
+ assert.equal(report.counts.bothReviewed,1);assert.equal(report.counts.oneReviewed,p.profile.rows.length-1);
+ assert.equal(report.priority.length,p.profile.rows.filter(x=>x.state==="unresolved").length);
+ const different=structuredClone(p.profile);
+ const index=different.rows.findIndex(x=>x.state==="support");assert.ok(index>=0);
+ different.rows[index]={...different.rows[index],state:"none",evidence:[],note:"Konstruert avvik i regresjonstest, ikke en virkelig vurdering.",alternative:"Kun test av at en avvikende vurdering registreres."};
+ const disagreement=await compareReview(p,different,webcrypto);assert.equal(disagreement.counts.differentResolved,1);assert.equal(disagreement.differences.length,1);
+ await assert.rejects(compareReview(p,{...p.profile,source:{...p.profile.source,scope:"En annen avgrensning enn originalen."}},webcrypto));
+ assert.equal(JSON.stringify(p.profile),before);
+}
+console.log("V46: 50 prioriterte posisjoner, to ukodede pakker, kildehash, separat import og avviksrapport; ingen autentisert dobbeltkoding.");
+
+const {compareArticles}=await import("../medieobservatorium/verdiprofil-compare-view.mjs");
+const [leftPath,rightPath]=r6.profiles.map(p=>p.path);
+const comparison=compareArticles(r6.atlas,r6.profiles,leftPath,rightPath);
+assert.equal(comparison.rows.length,30);assert.equal(comparison.leftUnits,33);assert.equal(comparison.rightUnits,36);
+assert.equal(comparison.score,null);assert.equal(comparison.representative,false);assert.equal(comparison.independence_verified,false);
+const freedom=comparison.rows.find(r=>r.id==="freedom");assert.equal(freedom.left.counts.support,19);assert.equal(freedom.right.counts.support,4);
+assert.ok(Math.abs(freedom.delta.support-(100*19/33-100*4/36))<1e-10);
+for(const row of comparison.rows){for(const side of [row.left,row.right]){assert.equal(STATES.reduce((n,s)=>n+side.counts[s],0),side.total);assert.ok(Math.abs(STATES.reduce((n,s)=>n+side.rates[s],0)-100)<1e-10);assert.equal(side.unknown,side.counts.unresolved+side.counts.unreviewed);}}
+const reverse=compareArticles(r6.atlas,r6.profiles,rightPath,leftPath);for(const row of comparison.rows)for(const s of STATES)assert.ok(Math.abs(row.delta[s]+reverse.rows.find(r=>r.id===row.id).delta[s])<1e-10);
+const ep=compareArticles(r6.atlas,r6.profiles,leftPath,rightPath,"epistemic");assert.equal(ep.rows.length,5);
+const incomplete=compareArticles(r5.atlas,r5.profiles,leftPath,rightPath);assert.equal(incomplete.rows.find(r=>r.id==="maintenance").left.rates.unreviewed,100);
+assert.throws(()=>compareArticles(r6.atlas,r6.profiles,leftPath,leftPath));assert.throws(()=>compareArticles(r6.atlas,r6.profiles,leftPath,"ukjent"));
+console.log("V47: to artikler, 30 akser, seks separate statusandeler, riktig nevner, differanser og usikkerhet.");
