@@ -7738,6 +7738,344 @@
       "related_candidates": [
         "samfunnsatlas:bruktbolig-prisindeks"
       ]
+    },
+    {
+      "id": "samfunnsatlas:loenn-desil",
+      "atlas_id": "samfunnsatlas",
+      "key": "loenn-desil",
+      "title": "Lønnsdesiler",
+      "topic": "Lønn, fordeling og kjøpekraft",
+      "summary": "Ved å rangere heltidsekvivalentene etter lønn kan de deles i ti like store grupper. Desilgruppenes gjennomsnitt beskriver ulike deler av fordelingen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn",
+          "supports": "Definisjoner, desil- og persentilfordeling",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:medianloenn"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:loenn-persentil",
+      "atlas_id": "samfunnsatlas",
+      "key": "loenn-persentil",
+      "title": "Lønnspersentiler",
+      "topic": "Lønn, fordeling og kjøpekraft",
+      "summary": "Hundre like store grupper, vektet etter heltidsekvivalenter, gir en finere inndeling av lønnsfordelingen enn desiler.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+          "supports": "Figur 3 og forklaring",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:loenn-desil"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:loenn-nedre-kvartil",
+      "atlas_id": "samfunnsatlas",
+      "key": "loenn-nedre-kvartil",
+      "title": "Nedre lønnskvartil",
+      "topic": "Lønn, fordeling og kjøpekraft",
+      "summary": "Nedre kvartil er et grensenivå for den laveste fjerdedelen av lønnsfordelingen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+          "supports": "Et mer detaljert bilde, tabell 3",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:medianloenn"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:loenn-oevre-kvartil",
+      "atlas_id": "samfunnsatlas",
+      "key": "loenn-oevre-kvartil",
+      "title": "Øvre lønnskvartil",
+      "topic": "Lønn, fordeling og kjøpekraft",
+      "summary": "Øvre kvartil avgrenser den høyest lønnede fjerdedelen. Intervallet fra nedre til øvre kvartil beskriver midtre halvdel.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+          "supports": "Et mer detaljert bilde, tabell 3",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:loenn-nedre-kvartil"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:loenn-bonus",
+      "atlas_id": "samfunnsatlas",
+      "key": "loenn-bonus",
+      "title": "Bonus i lønnsstatistikken",
+      "topic": "Lønn, fordeling og kjøpekraft",
+      "summary": "Bonus er kontant godtgjørelse som ikke nødvendigvis følger ordinære arbeidsperioder. Den fordeles i beregnet månedlig gjennomsnitt i den årlige lønnsstatistikken.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn",
+          "supports": "Definisjoner, bonuser",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:maanedsloenn"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:loenn-uregelmessige-tillegg",
+      "atlas_id": "samfunnsatlas",
+      "key": "loenn-uregelmessige-tillegg",
+      "title": "Uregelmessige lønnstillegg",
+      "topic": "Lønn, fordeling og kjøpekraft",
+      "summary": "Tillegg knyttet til blant annet arbeid på ubekvemme tider inngår i beregnet månedslønn.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn",
+          "supports": "Definisjoner, uregelmessige tillegg",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:maanedsloenn"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:loenn-overtid",
+      "atlas_id": "samfunnsatlas",
+      "key": "loenn-overtid",
+      "title": "Overtidsgodtgjørelse",
+      "topic": "Lønn, fordeling og kjøpekraft",
+      "summary": "Kontant tillegg for arbeid utover avtalt tid er en egen statistikkvariabel, ikke en del av hovedmålet månedslønn.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn",
+          "supports": "Definisjoner, overtidsgodtgjørelse",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:maanedsloenn"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:loenn-kjoennsgap-2025",
+      "atlas_id": "samfunnsatlas",
+      "key": "loenn-kjoennsgap-2025",
+      "title": "Ujustert lønnsgap etter kjønn i 2025",
+      "topic": "Lønn, fordeling og kjøpekraft",
+      "summary": "SSBs publisering 5. februar 2026 oppgir et gjennomsnittlig gap på 12,1 prosent for november 2025. Dette er en aggregert forskjell, ikke et mål på forskjellig lønn for identisk arbeid.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn/artikler/hoyest-lonnsvekst-i-toppen",
+          "supports": "Lønnsgapet mellom kvinner og menn øker",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:loenn-sektor"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:loenn-aordningen-2015",
+      "atlas_id": "samfunnsatlas",
+      "key": "loenn-aordningen-2015",
+      "title": "Lønnsstatistikkens overgang til a-ordningen",
+      "topic": "Lønn, fordeling og kjøpekraft",
+      "summary": "Fra 2015 bygger lønnsstatistikken på registerdata fra a-ordningen. Overgangen endret datagrunnlaget, og historiske sammenligninger krever oppmerksomhet på seriebrudd.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn",
+          "supports": "Produksjon og sammenlignbarhet over tid",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:maanedsloenn"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:aarsloenn-utbetalt-2025",
+      "atlas_id": "samfunnsatlas",
+      "key": "aarsloenn-utbetalt-2025",
+      "title": "Utbetalt årslønn i 2025",
+      "topic": "Lønn, fordeling og kjøpekraft",
+      "summary": "SSBs faktaside angir beregnet utbetalt årslønn på 741 300 kroner. Etterbetalinger følger utbetalingsåret; målet er derfor ikke identisk med nasjonalregnskapets påløpte årslønn.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/faktaside/arslonn",
+          "supports": "Faktaside, 2025 og definisjon",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:paaloept-aarsloenn"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:aarsloenn-historisk-kildesnapshot",
+      "atlas_id": "samfunnsatlas",
+      "key": "aarsloenn-historisk-kildesnapshot",
+      "title": "Historisk årslønn – kildeutgave 2008–2013",
+      "topic": "Lønn, fordeling og kjøpekraft",
+      "summary": "En eldre SSB-tabell viser nominell årslønn og lønnsvekst 2008–2013. Siste år var foreløpig i denne utgaven; tallene skal ikke blandes med senere reviderte serier.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/206893/%C3%A5rsl%C3%B8nn-p%C3%A5l%C3%B8pt.nominelt-og-reelt.gjennomsnitt-for-alle-l%C3%B8nnstakere",
+          "supports": "Hele arkivtabellen og fotnote 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:paaloept-aarsloenn",
+        "samfunnsatlas:realloenn"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:aarsloenn-tabell-14858",
+      "atlas_id": "samfunnsatlas",
+      "key": "aarsloenn-tabell-14858",
+      "title": "Historisk lønnsserie 14858",
+      "topic": "Lønn, fordeling og kjøpekraft",
+      "summary": "SSBs tabellmetadata identifiserer 56 år fra 1970 til 2025 med nominelt nivå, nominell vekst og realvekst. Datacellene er ikke hentet i denne runden; metadata dokumenterer kun seriens omfang og definisjon.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://data.ssb.no/api/pxwebapi/v2/tables/14858/metadata?lang=no",
+          "supports": "API-metadata, oppdatert 20. august 2026; ingen datauttrekk",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:aarsloenn-historisk-kildesnapshot",
+        "samfunnsatlas:realloenn"
+      ]
     }
   ]
 }

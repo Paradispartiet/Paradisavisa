@@ -94,3 +94,8 @@ Elleve eldre oppføringer etterkontrollert mot lesbar SSB-tabell og metode/artik
 ## V30 – lønn og husholdningsøkonomi (15. desember 2026)
 
 12 nye kandidater, 42 nye serier og 84 datapunkter fra SSBs lønnstabeller 1–3 og dokumentert medianlønn. Novembernivå, nominell bruttolønn per heltidsekvivalent, ikke kalenderårslønn. Totalrader fra tabell 2–3 er utelatt for å unngå gjentakelse. Yrkes- og næringsgrupper skal ikke summeres. Historiske årslønns- og realrenteserier er ikke importert uten lesbar tabell. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning.
+
+
+## V31 – historiske kildeutgaver og lønnsfordeling (15. desember 2026)
+
+12 nye kandidater, 54 nye statistikkserier og 88 datapunkter fra SSBs arkivtabell 206893 og lesbare tabeller i artiklene om lønnsvekst og vanlig lønn. Tre historiske serier 2008–2013 er merket eldre kildeutgave; 2013 er foreløpig. Ingen sammenkobling med reviderte tall. Tabell 14858 er identifisert via API-metadata (56 år, 3 variabler), men dataendepunktet lot seg ikke lese. Ingen konstruerte verdier eller import av 1970–2025. Yrkesgjennomsnitt for administrerende direktører og gjentatte gjennomsnitt/medianer utelatt som duplikater. V30s tabell 1–3 er kontrollert mot SSBs åpne tabelltekst (82 datapunkter); median 2025 bekreftet i SSBs artikkel. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning.
