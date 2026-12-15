@@ -15,6 +15,7 @@ on:
       - 'tests/medieobservatorium-verdiatlas.test.mjs'
       - 'tests/medieobservatorium-verdiatlas-calibration.test.mjs'
       - 'tests/medieobservatorium-verdiatlas-source-sample.test.mjs'
+      - 'tests/medieobservatorium-verdiatlas-external-source-sample.test.mjs'
       - 'tests/medieobservatorium*.test.cjs'
       - '.github/workflows/medieobservatorium.yml'
   workflow_dispatch:
@@ -58,3 +59,5 @@ jobs:
       - run: node tests/medieobservatorium-verdiatlas-calibration.test.mjs
       - run: node --check medieobservatorium/verdiatlas-source-sample.mjs
       - run: node tests/medieobservatorium-verdiatlas-source-sample.test.mjs
+      - run: node --check medieobservatorium/verdiatlas-external-source-sample.mjs
+      - run: node tests/medieobservatorium-verdiatlas-external-source-sample.test.mjs

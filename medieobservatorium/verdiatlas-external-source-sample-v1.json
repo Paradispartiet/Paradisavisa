@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "kind": "value-atlas-external-source-sample",
+  "version": "value-atlas-external-source-sample-v1",
+  "status": "single_review_provisional",
+  "atlas": {
+    "path": "medieobservatorium/verdiatlas-v1.json",
+    "blob": "70409398b6fd54294b095191647e8f63e508d7fa"
+  },
+  "prior": {
+    "path": "medieobservatorium/ideology-external-pilot-2026-12-14.json",
+    "blob": "a4384fe95af0bb07b986ba0f0c1e25ffa897894b"
+  },
+  "policy": {
+    "auto_score": false,
+    "legacy_reclassification": false,
+    "unreviewed_is_absence": false,
+    "independent_review": false,
+    "article_profile_complete": false,
+    "original_file_hash_available": false
+  },
+  "scope": "Korte tekstbelegg lest på tilgjengelige originalartiklers nettuttrekk 15. desember 2026. Ingen fulltekstlagring eller originalfilhash. Validering av registeret er ikke automatisk verifisering mot nettuttrekket. Ingen uavhengig faktakontroll eller dobbeltkoding.",
+  "sources": [
+    {
+      "url": "https://www.document.no/2026/12/13/min-far-er-et-waisenhusbarn",
+      "title": "Min far er et Waisenhus-barn",
+      "medium": "Document.no",
+      "author": "Tonje Omdahl",
+      "date": "2026-12-13",
+      "genre": "Kommentar",
+      "checked": "2026-12-15",
+      "method": "web_excerpt_checked",
+      "prior_profile": true,
+      "scope": "Avgrensede kildeprøver, ikke ny fullartikkelkoding. Linjenummer gjelder nettuttrekket ved kontroll."
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/26-november/10650519",
+      "title": "26. november",
+      "medium": "Dagsavisen",
+      "author": "Dagsavisen mener",
+      "date": "2026-11-26",
+      "genre": "Leder",
+      "checked": "2026-12-15",
+      "method": "web_excerpt_checked",
+      "prior_profile": true,
+      "scope": "Avgrensede kildeprøver, ikke ny fullartikkelkoding. Linjenummer gjelder nettuttrekket ved kontroll."
+    },
+    {
+      "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "title": "Må jeg skrive mer «jeg» for at du skal tro at jeg har skrevet denne teksten?",
+      "medium": "Journalisten",
+      "author": "Roger Aarli-Grøndalen",
+      "date": "2026-12-11",
+      "genre": "Kommentar",
+      "checked": "2026-12-15",
+      "method": "web_excerpt_checked",
+      "prior_profile": true,
+      "scope": "Avgrensede kildeprøver, ikke ny fullartikkelkoding. Linjenummer gjelder nettuttrekket ved kontroll."
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/tusen-ars-arv-bor-markeres/8065177",
+      "title": "Tusen års arv bør markeres",
+      "medium": "Dagsavisen",
+      "author": "Kjell Werner",
+      "date": "2021-09-12",
+      "genre": "Kommentar",
+      "checked": "2026-12-15",
+      "method": "web_excerpt_checked",
+      "prior_profile": false,
+      "scope": "Avgrensede kildeprøver, ikke ny fullartikkelkoding. Linjenummer gjelder nettuttrekket ved kontroll."
+    },
+    {
+      "url": "https://www.arkitektur.no/meninger/kommentar/i-beredskap-for-kulturarven/",
+      "title": "I beredskap for kulturarven",
+      "medium": "Arkitektur",
+      "author": "Hanna Geiran",
+      "date": "2026-08-13",
+      "genre": "Fagkommentar",
+      "checked": "2026-12-15",
+      "method": "web_excerpt_checked",
+      "prior_profile": false,
+      "scope": "Avgrensede kildeprøver, ikke ny fullartikkelkoding. Linjenummer gjelder nettuttrekket ved kontroll."
+    }
+  ],
+  "records": [
+    {
+      "url": "https://www.document.no/2026/12/13/min-far-er-et-waisenhusbarn",
+      "source_line": 59,
+      "axis": "restitution",
+      "decision": "support",
+      "voice": "editorial",
+      "evidence": "bli møtt med forståelse og medfølelse",
+      "reason": "Personlig anerkjennelse av tidligere urett verdsettes uttrykkelig i fortellingen.",
+      "alternative": "Avgrenset til anerkjennelse i en konkret samtale, ikke et generelt krav om erstatning.",
+      "prior_annotation": {
+        "id": 6,
+        "status": "none"
+      },
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://www.document.no/2026/12/13/min-far-er-et-waisenhusbarn",
+      "source_line": 65,
+      "axis": "restitution",
+      "decision": "not_supported",
+      "voice": "reported",
+      "evidence": "bli trodd og få oppreisning",
+      "reason": "Formålet til en støttegruppe gjengis; sitatet alene tilordnes ikke skribentens egen norm.",
+      "alternative": "Den positive helhetsframstillingen kan støtte en videre tolkning, men krever mer belegg.",
+      "prior_annotation": {
+        "id": 11,
+        "status": "unknown"
+      },
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://www.document.no/2026/12/13/min-far-er-et-waisenhusbarn",
+      "source_line": 89,
+      "axis": "historical_memory",
+      "decision": "support",
+      "voice": "editorial",
+      "evidence": "Det er en historie vi må ta med oss",
+      "reason": "Forfatteren begrunner historisk erindring med relevans for dagens institusjonelle praksis.",
+      "alternative": "Norm om å lære av fortiden, ikke arvet skyld hos dagens ansatte.",
+      "prior_annotation": {
+        "id": 23,
+        "status": "unknown"
+      },
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/26-november/10650519",
+      "source_line": 75,
+      "axis": "historical_memory",
+      "decision": "support",
+      "voice": "editorial",
+      "evidence": "Vi kjemper mot glemselen.",
+      "reason": "Lederen uttrykker en norm om å bevare historisk erindring på tvers av generasjoner.",
+      "alternative": "Gjelder den konkrete historiske erfaringen; gir ikke en generell ideologisk plassering.",
+      "prior_annotation": {
+        "id": 7,
+        "status": "unknown"
+      },
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/26-november/10650519",
+      "source_line": 72,
+      "axis": "restitution",
+      "decision": "not_supported",
+      "voice": "editorial",
+      "evidence": "skal ikke anklages for medvirkning",
+      "reason": "Avviser kollektiv skyld, men det valgte belegget formulerer ikke oppreisning etter urett.",
+      "alternative": "Kan være støtte for rettssikkerhet og likeverd, uten å oppfylle oppreisningsaksen.",
+      "prior_annotation": {
+        "id": 4,
+        "status": "value"
+      },
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "source_line": 39,
+      "axis": "authenticity",
+      "decision": "support",
+      "voice": "editorial",
+      "evidence": "du stoler på at den er skrevet av meg",
+      "reason": "Skribenten framhever tillit til faktisk forfatterskap som ønskelig.",
+      "alternative": "Tentativ vurdering av forholdet til leseren, ikke et krav om en bestemt KI-detektor.",
+      "prior_annotation": {
+        "id": 4,
+        "status": "unknown"
+      },
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "source_line": 76,
+      "axis": "authenticity",
+      "decision": "support",
+      "voice": "editorial",
+      "evidence": "vil det være juks på mange nivåer",
+      "reason": "I konteksten avvises en konstruert personlig erfaring som uredelig journalistikk.",
+      "alternative": "Avviser falsk opplevelsesattribusjon, ikke KI-assistert skriving som sådan.",
+      "prior_annotation": {
+        "id": 18,
+        "status": "unknown"
+      },
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "source_line": 91,
+      "axis": "authenticity",
+      "decision": "not_supported",
+      "voice": "reported",
+      "evidence": "Kahn spør om vi også trenger",
+      "reason": "Her innføres en annen skribents forslag om verifisering; ikke i seg selv eget krav.",
+      "alternative": "Kan være relevant i helhetsdrøftingen, men kildestemmen må holdes atskilt.",
+      "prior_annotation": {
+        "id": 25,
+        "status": "none"
+      },
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/tusen-ars-arv-bor-markeres/8065177",
+      "source_line": 69,
+      "axis": "cultural_continuity",
+      "decision": "support",
+      "voice": "editorial",
+      "evidence": "bygge videre på det positive i den kristne kulturarven",
+      "reason": "Videreføring av utvalgte sider ved kulturarven gjøres til en norm.",
+      "alternative": "Skribenten åpner også for kritikk av negativ arv; ikke krav om ukritisk videreføring.",
+      "prior_annotation": null,
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/tusen-ars-arv-bor-markeres/8065177",
+      "source_line": 69,
+      "axis": "historical_memory",
+      "decision": "support",
+      "voice": "editorial",
+      "evidence": "lære av historien for ikke å gjenta gamle feil",
+      "reason": "Formulerer læring av historien som norm for nåtidige valg.",
+      "alternative": "Ikke en påstand om at historiske hendelser kan gjentas identisk.",
+      "prior_annotation": null,
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/tusen-ars-arv-bor-markeres/8065177",
+      "source_line": 58,
+      "axis": "cultural_continuity",
+      "decision": "not_supported",
+      "voice": "reported",
+      "evidence": "lære, diskutere og skape en større forståelse",
+      "reason": "Avsnittet gjengir en politikers begrunnelse for jubileet.",
+      "alternative": "Skribentens egen tilslutning finnes senere; dette sitatet kodes ikke som eget standpunkt.",
+      "prior_annotation": null,
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://www.arkitektur.no/meninger/kommentar/i-beredskap-for-kulturarven/",
+      "source_line": 36,
+      "axis": "cultural_continuity",
+      "decision": "support",
+      "voice": "editorial",
+      "evidence": "ansvar for å redde kulturarven når krisen inntreffer",
+      "reason": "Norm om å bevare kulturarv gjennom kriser, i sammenheng med levende kultur og tradisjoner.",
+      "alternative": "Fagkommentar fra riksantikvaren, ikke nødvendigvis tidsskriftets redaksjonelle standpunkt.",
+      "prior_annotation": null,
+      "status": "single_review_provisional"
+    }
+  ]
+}
