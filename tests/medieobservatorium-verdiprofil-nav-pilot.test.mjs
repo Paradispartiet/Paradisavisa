@@ -50,3 +50,16 @@ for(const [axis,none,unresolved,critique] of [["market",66,3,0],["labor",68,1,0]
 for(const a of v4.articles){const prev=v3.articles.find(p=>p.path===a.path);assert.deepEqual(a.rows.filter(r=>v3.axes.includes(r.axis)),prev.rows);assert.equal(a.scope,prev.scope);}
 for(const edit of [x=>x.articles[0].rows[0].note+=" endret",x=>x.previous.blob="0".repeat(40),x=>x.articles[1].rows.pop(),x=>x.axes.pop(),x=>x.articles[0].scope+=" endret"]){const b=structuredClone(v4);edit(b);await assert.rejects(run(b));}
 console.log("V42: 1242 vurderinger, atten akser gjennomgått, 828 åpne; V39–V41 bevart.");
+
+const v5=JSON.parse(fs.readFileSync("medieobservatorium/verdiprofil-nav-pilot-v5.json","utf8"));
+const r5=await run(v5),rows5=r5.profiles.flatMap(p=>p.profile.rows);
+assert.equal(rows5.length,1656);
+assert.equal(r5.profiles.reduce((s,p)=>s+p.summary.counts.unreviewed,0),414);
+assert.deepEqual(["support","critique","mixed","none","unresolved"].map(state=>rows5.filter(r=>r.state===state).length),[193,31,11,1380,41]);
+assert.deepEqual(v5.axes,[...v4.axes,"truth","source_criticism","self_correction","authenticity","editorial_independence","democracy"]);
+for(const [axis,support,none,unresolved] of [["truth",0,65,4],["source_criticism",2,62,5],["self_correction",0,68,1],["authenticity",0,69,0],["editorial_independence",0,69,0],["democracy",1,67,1]]){
+ const rows=rows5.filter(r=>r.axis===axis);assert.equal(rows.length,69);assert.deepEqual(["support","none","unresolved"].map(s=>rows.filter(r=>r.state===s).length),[support,none,unresolved]);
+}
+for(const a of v5.articles){const prev=v4.articles.find(p=>p.path===a.path);assert.deepEqual(a.rows.filter(r=>v4.axes.includes(r.axis)),prev.rows);assert.equal(a.scope,prev.scope);}
+for(const edit of [x=>x.articles[0].rows[0].note+=" endret",x=>x.previous.blob="0".repeat(40),x=>x.articles[1].rows.pop(),x=>x.axes.pop(),x=>x.articles[0].scope+=" endret",x=>x.articles[0].rows.find(r=>r.axis==="source_criticism"&&r.state==="support").evidence=["oppdiktet"]]){const b=structuredClone(v5);edit(b);await assert.rejects(run(b));}
+console.log("V43: 1656 vurderinger, 24 akser gjennomgått, 414 åpne; V39–V42 bevart.");
