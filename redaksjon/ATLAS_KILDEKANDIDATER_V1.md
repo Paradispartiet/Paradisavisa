@@ -45,3 +45,23 @@ Fire nye artikkelreferanser og 16 fagkandidater. Seks SSB-serier fra tabell 2 og
 ## Pulje 12 – kulturtilbud og idrettens organisering (15. desember 2026)
 
 To artikkelreferanser fra køen, 20 nye fagkandidater og 11 serier med 33 årspunkter fra SSBs Kulturtilbod, tabell 1–4. Nye oppføringer fra NB, NIF og IFABs daterte regelutgave 2025/26. NIFs medlemskapstall gjelder 2024 selv om årsrapporten heter 2025; rapporteringsdekning er dokumentert. Statistikkseriene skiller enheter, aldersgrupper og nominelle utgifter. Ingen AHA-produksjonsanalyse, ingen redaksjonell godkjenning. Statistikk vises i Nyhetsstats; Kunstatlasets egen side får også seriemodulen.
+
+## Pulje 13 – fredsoperasjoner og konfliktstatistikk (15. desember 2026)
+
+18 nye kildekandidater i Konfliktatlaset. FN-fredsbevaring bygger på offisielle søkeutdrag; UNHCRs definisjoner og tabeller og SIPRIs metodebeskrivelse ble kontrollert i tilgjengelig fulltekst; UCDP-datasett identifisert via offisiell nedlastingsside. Fire UNHCR-serier med 40 punkter fra samme publiserte tabellsnapshot (17. november 2026), bare årsavslutninger 2016–2025. Halvår 2026 er utelatt. Kategorier må ikke summeres til en egen global total. Omregning av avrundede persontall til millioner. Konfliktatlaset får egen statistikkvisning. Ingen godkjenning av avisens nyhetspåstander, ingen live AHA-analyse.
+
+## Pulje 14 – kulturbruk, museumsressurser og idrettsdeltakelse (15. desember 2026)
+
+18 fagkandidater kontrollert mot SSBs åpne tabelltekst og IFAB-regel 15 i 2025/26-utgaven. 17 nye historiske serier med 103 datapunkter: kulturbarometer, museumsårsverk og besøk før metodebruddet, idrettslag og medlemskap. Kulturbarometerets designendring fra 2021 og museumstabellens metodebrudd i 2025 er eksplisitt merket. Medlemskapstall bevarer SSB-tabellens publiserte årsetikett; ingen sammenslåing med årsrapportenes andre avgrensninger. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning.
+
+## Pulje 15 – 200 fagkandidater (15. desember 2026)
+
+17 nye kandidater fra UNHCR, Nasjonalbiblioteket, IFAB (2025/26) og SSB. Kontrollert tilgjengelig fulltekst og tabelltekst 15. desember. Alle 32 eksisterende nasjonale lag- og medlemskapspunkter fra 2018–2025 er etterkontrollert mot SSBs tabell 1 uten avvik. Seks aldersfordelte medlemskapsserier (48 datapunkter) og tre selvrapporterte medlemskapsserier (33 datapunkter) er lagt til. Egen regresjonstest for alle 80 verdier i lag-/medlemskapstabellen og toleranse på én enhet ved summasjon. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning. Kandidatmålet 200 er nådd i denne utviklingspakken, ikke 200 godkjente fagoppføringer.
+
+### Etterkontroll V20.1
+
+Den første regresjonstesten avdekket at 2023-raden i SSBs publiserte tabell 1 ikke balanserer. Total 1 862 007, menn 1 104 752, kvinner 757 390; differanse total minus delsummer −135. Mannsaldersgruppene summerer til 1 104 751. Originaltabellen ble lest på nytt 15. desember 2026, og alle 80 tall er bekreftet. Årsaken til differansen er ukjent. Testen kontrollerer eksakte publiserte tall og eksakte differanser per år, ikke en generell utvidet toleranse. Kildeavvik er merket i alle relevante serier. Ingen tall endret.
+
+## Pulje 16 – ungt utenforskap og barns rettigheter (15. desember 2026)
+
+14 nye kandidater fra SSB, ILOSTAT og Barne- og familiedepartementet, basert på tilgjengelig nettsidetekst. To tidligere uindekserte artikler er fagplassert. Foreløpige registertall sammenlignes med foreløpige registertall; AKU, internasjonal SDG-aldersgrense og registermål holdes adskilt. Varighetsanalysen er avgrenset etter observasjonskull, ikke en telling av kontinuerlig kalenderfravær. Barnekonvensjonsoppføringene gjelder norsk rett og generelle prinsipper, ikke britiske lovforslag. Nyhetspåstandene i de relaterte artiklene er ikke verifisert i denne puljen. Ingen betalt modellkall, nye godkjenningsattester eller nye statistikkserier.

@@ -1,0 +1,3 @@
+# Kildeetterkontroll V1
+
+Kandidatregisteret skiller tre gjensidig utelukkende tilgangsstatuser: søkeutdrag registrert (prioriter fulltekst), manglende eksplisitt tilgangsnivå, og tilgang dokumentert. Per kilde kan access være search_excerpt, full_text, table_text eller unspecified. Gamle fritekstmarkeringer med «søkeutdrag» i supports eller sammendrag gir en konservativ prioritering; fravær av ordet betyr ikke fulltekst. Ingen historiske påstander, datoer eller tilgangsnivåer omskrives. Ingen autorisasjon, publisering, AHA-analyse eller ny faglig godkjenning. Nyhetsstats viser beregnet fordeling per atlas; atlasenes kandidatvisning kan filtreres. Etterkontroll må utføres på originalkilden før eksplisitt tilgangsmetadata registreres.

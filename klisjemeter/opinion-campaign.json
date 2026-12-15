@@ -2,7 +2,7 @@
   "schema_version": 1,
   "checked_date": "2026-12-15",
   "target": 100,
-  "selection": "Pilot: de to første lederartiklene og de to første kommentarene med eksplisitt egen redaksjonell rolle på hver av de tilgjengelige meningsoversiktene, i kildeorden. Eksterne skribenter utelatt. Ikke et representativt utvalg. Ingen erstatning av utilgjengelige tekster. V18: første to i hver separat sjangeroversikt for BT; Dagsavisen første to ledere og første to dokumenterte interne kommentatorer. BT-uttrekket er eldre enn øvrige aviser. Ikke sammenlign perioder. V19: Dagsavisens lederoversikt plass 3–7, alle beholdt; fire ytterligere kommentarer med dokumentert redaksjonell rolle fra kommentaroversikten. Kommentarutvalget er ikke dokumentert som uttømmende fortløpende utvalg. V20: en supplerende ABC Nyheter-kommentar identifisert i nettsøk; ikke en fortløpende eller representativ sekvens. V22: fem supplerende signerte kommentarer identifisert ved nettsøk, ikke uttømmende kildeorden; ABC Nyheter, Journalisten og Dagens Perspektiv. Eldre ABC-tekst brukes bare i pilot, ikke samme-periode-sammenligning. V23: fire supplerende kommentarer fra nettsøk, ikke en fortløpende sekvens. Vårt Land er fra oktober; Journalistens flerdelte spalte avventer avgrensning; Subjekts Pluss-tekster ikke målt. V24: ny supplerende ABC Nyheter-kommentar fra oktober og Vårt Land-kommentar fra september (betalingsmur). Journalisten sin registrerte spalte måles nå avgrenset til hovedkommentaren, ikke de etterfølgende separate nyhetsbrevdelene. Ingen sammenligning på tvers av datoer. V25, 14.12.2026: Dagsavisens lederoversikt plass 8–10 (første sju beholdt), én aktuell signert kommentar og fire DN-kommentarer fra søk (ikke fortløpende DN-utvalg). V27: én supplerende signert kommentar fra Journalistens arkiv, september 2026; ikke representativ tidsserie. V28: to supplerende arkivkommentarer fra september, samme navngitte ABC Nyheter-kommentator; ikke et fortløpende representativt utvalg.",
+  "selection": "Pilot: de to første lederartiklene og de to første kommentarene med eksplisitt egen redaksjonell rolle på hver av de tilgjengelige meningsoversiktene, i kildeorden. Eksterne skribenter utelatt. Ikke et representativt utvalg. Ingen erstatning av utilgjengelige tekster. V18: første to i hver separat sjangeroversikt for BT; Dagsavisen første to ledere og første to dokumenterte interne kommentatorer. BT-uttrekket er eldre enn øvrige aviser. Ikke sammenlign perioder. V19: Dagsavisens lederoversikt plass 3–7, alle beholdt; fire ytterligere kommentarer med dokumentert redaksjonell rolle fra kommentaroversikten. Kommentarutvalget er ikke dokumentert som uttømmende fortløpende utvalg. V20: en supplerende ABC Nyheter-kommentar identifisert i nettsøk; ikke en fortløpende eller representativ sekvens. V22: fem supplerende signerte kommentarer identifisert ved nettsøk, ikke uttømmende kildeorden; ABC Nyheter, Journalisten og Dagens Perspektiv. Eldre ABC-tekst brukes bare i pilot, ikke samme-periode-sammenligning. V23: fire supplerende kommentarer fra nettsøk, ikke en fortløpende sekvens. Vårt Land er fra oktober; Journalistens flerdelte spalte avventer avgrensning; Subjekts Pluss-tekster ikke målt. V24: ny supplerende ABC Nyheter-kommentar fra oktober og Vårt Land-kommentar fra september (betalingsmur). Journalisten sin registrerte spalte måles nå avgrenset til hovedkommentaren, ikke de etterfølgende separate nyhetsbrevdelene. Ingen sammenligning på tvers av datoer. V25, 14.12.2026: Dagsavisens lederoversikt plass 8–10 (første sju beholdt), én aktuell signert kommentar og fire DN-kommentarer fra søk (ikke fortløpende DN-utvalg). V27: én supplerende signert kommentar fra Journalistens arkiv, september 2026; ikke representativ tidsserie. V28: to supplerende arkivkommentarer fra september, samme navngitte ABC Nyheter-kommentator; ikke et fortløpende representativt utvalg. V30: to åpne signerte kommentarer fra forskning.no, supplerende fagmediepilot med artikler fra juni og november; ikke sammenlignbare perioder. V31: tre ytterligere VG-kommentarer med dokumentert redaksjonell rolle registrert fra originalsidene; ikke fortløpende uttømmende kildeutvalg. Tidligere ranger beholdt. VGs vilkår krever avklaring av systematisk tekstutvinning.",
   "method": "Mål leder og kommentar separat. Dokumenter rolle, dato, kilde og fullteksttilgang; avklar rett til systematisk analyse. Lønnsforhold er ikke dokumentert av byline. Ingen måling av betalingsmur-utdrag. Direkte sitater skilles ut; kandidater kontekstkontrolleres. Nyhetskampanjen fra V16 er separat. Åpen enkeltartikkel kan undersøkes manuelt i avgrenset pilot; ingen systematisk innhenting eller rettighetsavtale påstått.",
   "outlets": [
     {
@@ -79,6 +79,13 @@
       "role_source": "https://www.dn.no/kommentar/helse/tannleger/regjeringen/tannhelsereform-full-av-hull/2-1-2084141",
       "status": "pilot",
       "note": "Fire supplerende signerte kommentarer fra søk 14.12. Brødtekst ikke tilgjengelig i oppslaget. Ikke et representativt utvalg."
+    },
+    {
+      "name": "forskning.no",
+      "source": "https://www.forskning.no/",
+      "role_source": "https://www.forskning.no/forskningsetikk-kommentar/derfor-skriver-vi-om-forskning-finansiert-av-naeringsliv-og-industri/2734162",
+      "status": "pilot",
+      "note": "Supplerende fagmediepilot, to signerte redaksjonelle kommentarer; ikke representativt utvalg."
     }
   ],
   "articles": [
@@ -721,6 +728,94 @@
       "access": "open_manual",
       "status": "unmeasured",
       "checked_date": "2026-12-15"
+    },
+    {
+      "medium": "forskning.no",
+      "genre": "Kommentar",
+      "rank": 1,
+      "title": "Derfor skriver vi om forskning finansiert av næringsliv og industri",
+      "url": "https://www.forskning.no/forskningsetikk-kommentar/derfor-skriver-vi-om-forskning-finansiert-av-naeringsliv-og-industri/2734162",
+      "published": "2026-11-06",
+      "author": "Aksel Kjær Vidnes",
+      "role": "Ansvarlig redaktør",
+      "role_source": "https://www.forskning.no/forskningsetikk-kommentar/derfor-skriver-vi-om-forskning-finansiert-av-naeringsliv-og-industri/2734162",
+      "access": "open_manual",
+      "status": "unmeasured",
+      "checked_date": "2026-12-15"
+    },
+    {
+      "medium": "forskning.no",
+      "genre": "Kommentar",
+      "rank": 2,
+      "title": "Vi kan ikke drive med ulovlig forskning i Norge, selv om vi trenger forskningen",
+      "url": "https://www.forskning.no/etikk-forskning-transpersoner-forskningsetikk/vi-kan-ikke-drive-med-ulovlig-forskning-i-norge-selv-om-vi-trenger-forskningen/2682778",
+      "published": "2026-06-24",
+      "author": "Aksel Kjær Vidnes",
+      "role": "Ansvarlig redaktør",
+      "role_source": "https://www.forskning.no/etikk-forskning-transpersoner-forskningsetikk/vi-kan-ikke-drive-med-ulovlig-forskning-i-norge-selv-om-vi-trenger-forskningen/2682778",
+      "access": "open_manual",
+      "status": "unmeasured",
+      "checked_date": "2026-12-15"
+    },
+    {
+      "medium": "VG",
+      "genre": "Kommentar",
+      "rank": 3,
+      "title": "Ja, Støre kan ryke",
+      "url": "https://www.vg.no/nyheter/i/1vBvJe/vgs-kommentar-stoere-har-et-mdg-problem",
+      "published": "2026-12-02",
+      "author": "Frøy Gudbrandsen",
+      "role": "Politisk redaktør",
+      "role_source": "https://www.vg.no/nyheter/i/1vBvJe/vgs-kommentar-stoere-har-et-mdg-problem",
+      "access": "permission_pending",
+      "status": "unmeasured",
+      "checked_date": "2026-12-15",
+      "access_note": "Brødtekst synlig i originaloppslag; VG krever avtale for tekst- og datautvinning. Ingen måling utført."
+    },
+    {
+      "medium": "VG",
+      "genre": "Kommentar",
+      "rank": 4,
+      "title": "Elever slår, mens politikere krangler",
+      "url": "https://www.vg.no/nyheter/i/0vnwdo/elever-slaar-mens-politikere-krangler",
+      "published": "2026-11-28",
+      "author": "Hanne Skartveit",
+      "role": "Redaktør",
+      "role_source": "https://www.vg.no/nyheter/i/0vnwdo/elever-slaar-mens-politikere-krangler",
+      "access": "permission_pending",
+      "status": "unmeasured",
+      "checked_date": "2026-12-15",
+      "access_note": "Brødtekst synlig i originaloppslag; VG krever avtale for tekst- og datautvinning. Ingen måling utført."
+    },
+    {
+      "medium": "VG",
+      "genre": "Kommentar",
+      "rank": 5,
+      "title": "En oppvisning i avmakt",
+      "url": "https://www.vg.no/nyheter/i/KL3wM4/vg-kommentar-mdg-og-de-roedgroenne",
+      "published": "2026-11-25",
+      "author": "Hans Petter Sjøli",
+      "role": "Kommentator",
+      "role_source": "https://www.vg.no/nyheter/i/KL3wM4/vg-kommentar-mdg-og-de-roedgroenne",
+      "access": "permission_pending",
+      "status": "unmeasured",
+      "checked_date": "2026-12-15",
+      "access_note": "Brødtekst synlig i originaloppslag; VG krever avtale for tekst- og datautvinning. Ingen måling utført."
     }
-  ]
+  ],
+  "balanced_design": {
+    "outlets": [
+      "Aftenposten",
+      "VG",
+      "Dagbladet",
+      "Bergens Tidende",
+      "Dagsavisen"
+    ],
+    "genres": [
+      "Leder",
+      "Kommentar"
+    ],
+    "per_group": 10,
+    "rule": "Første ti registrerte kilder per avis og sjanger; ingen erstatning av utilgjengelige artikler. Supplerende medier og eventuelle kilder utover kvoten vises separat. Dekning av samme tidsperiode må kontrolleres før sammenligning."
+  }
 }
