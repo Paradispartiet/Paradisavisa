@@ -62,13 +62,14 @@
       "summary": "KPI måler prisutviklingen på varer og tjenester som norske husholdninger kjøper. SSB publiserer blant annet månedsendring og tolvmånedersendring.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-15",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
-          "url": "https://www.ssb.no/priser-og-prisindekser/statistikker/kpi/maaned",
-          "supports": "Definisjon"
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+          "supports": "Innledning og Om statistikken – omfang",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -87,13 +88,20 @@
       "summary": "KPI-JAE er konsumprisindeksen justert for avgiftsendringer og uten energivarer. Den brukes som en indikator på den underliggende utviklingen i konsumprisene.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-15",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
-          "url": "https://www.ssb.no/a/metadata/conceptvariable/vardok/3240/nb",
-          "supports": "Definisjon og underliggende inflasjon"
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+          "supports": "Om statistikken, KPI-JAE",
+          "access": "full_text"
+        },
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/artikler/dyrere-tjenester-preget-prisveksten-i-2025",
+          "supports": "Årsvekst i KPI-JAE",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -114,13 +122,20 @@
       "summary": "Årsvekst i KPI sammenligner gjennomsnittlig indeksnivå i to kalenderår. Tolvmånedersvekst sammenligner én måned med samme måned året før. Målene må ikke blandes.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-15",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/artikler/dyrere-tjenester-preget-prisveksten-i-2025",
-          "supports": "Skillet mellom årsvekst og tolvmånedersvekst"
+          "supports": "Skillet mellom årsvekst og tolvmånedersvekst",
+          "access": "full_text"
+        },
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+          "supports": "Tabell 3, fotnote 1",
+          "access": "table_text"
         }
       ],
       "related_article": {
@@ -398,13 +413,14 @@
       "summary": "Årsveksten i konsumprisindeksen var 3,1 prosent i 2025. Det samme gjaldt 2024. Dette er historiske årsverdier, ikke den siste månedsmålingen.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-15",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/artikler/dyrere-tjenester-preget-prisveksten-i-2025",
-          "supports": "Årsvekst 2024 og 2025"
+          "supports": "Innledning, årsvekst 2024 og 2025",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -426,13 +442,14 @@
       "summary": "SSB rapporterer at tjenesteprisene steg 3,6 prosent fra 2024 til 2025, mens vareprisene steg 2,5 prosent. Forskjellen er 1,1 prosentpoeng.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-15",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/artikler/dyrere-tjenester-preget-prisveksten-i-2025",
-          "supports": "Årsvekst for varer og tjenester; differanse beregnet fra tallene"
+          "supports": "Årsvekst i varer og tjenester; differanse beregnet",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -677,13 +694,14 @@
       "summary": "Vektandelene i KPI tar utgangspunkt i husholdningenes konsum i nasjonalregnskapet. En prisendrings bidrag til samlet indeks avhenger derfor av varens eller tjenestens vekt.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-15",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
-          "supports": "Vektgrunnlag og indeksberegning"
+          "supports": "Om statistikken, datakilder og beregninger",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -1273,13 +1291,14 @@
       "summary": "SSBs historiske KPI-serie har årsgjennomsnittet for 2025 som referanseverdi 100. Et indeksnivå uttrykker et relativt prisnivå, ikke prosentvis prisvekst i et enkelt år.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-15",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
-          "url": "https://www.ssb.no/en/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
-          "supports": "Tabell 3, årsgjennomsnitt og referanseår"
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+          "supports": "Tabell 3, 2025=100",
+          "access": "table_text"
         }
       ],
       "related_article": {
@@ -1527,13 +1546,14 @@
       "summary": "Fra januar 2026 benytter SSB en oppdatert konsumklassifisering og endrer KPI-basisåret fra 2015 til 2025. Indeksserier med ulike basisår må ikke skjøtes sammen uten omregning.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/artikler/endringer-i-konsumprisindeksen-kpi",
-          "supports": "Klassifiserings- og basisårsskifte"
+          "supports": "Ny konsumklassifisering og endret basisår fra 2026",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -7043,6 +7063,343 @@
       },
       "related_candidates": [
         "samfunnsatlas:fjernvarme-levert-2025"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:kpi-historisk-grunnlag",
+      "atlas_id": "samfunnsatlas",
+      "key": "kpi-historisk-grunnlag",
+      "title": "Historisk grunnlag for konsumprisindeksen",
+      "topic": "Prisstatistikk",
+      "summary": "SSBs historiske sammenstilling bygger blant annet på levekostnadsindeksen i perioden 1914–1959 og KPI fra 1959. Historiske observasjoner bør ikke forstås som en uendret undersøkelsesmetode.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+          "supports": "Om statistikken, sammenlignbarhet over tid",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:kpi-historisk-aarsgjennomsnitt",
+      "atlas_id": "samfunnsatlas",
+      "key": "kpi-historisk-aarsgjennomsnitt",
+      "title": "Historisk KPI – årsgjennomsnitt fra 1920",
+      "topic": "Prisstatistikk",
+      "summary": "SSBs tabell 3 publiserer historiske indeksverdier med 2025 som referanseår. Årsverdiene er gjennomsnitt av månedsindeksene; januar og februar 1920 mangler i tabellen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+          "supports": "Tabell 3, årsgjennomsnitt og fotnote",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:kpi-referanseaar-2025"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:kpi-2026-manglende-aarsverdi",
+      "atlas_id": "samfunnsatlas",
+      "key": "kpi-2026-manglende-aarsverdi",
+      "title": "Ufullstendig kalenderår i KPI",
+      "topic": "Prisstatistikk",
+      "summary": "Publiseringen 10. desember 2026 har observasjoner til november. Årsgjennomsnitt og desemberverdi for 2026 er ennå ikke oppgitt. Manglende verdier skal ikke erstattes med null eller novemberverdien.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+          "supports": "Tabell 3, 2026-raden",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:kpi-historisk-aarsgjennomsnitt"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:kpi-ja-definisjon",
+      "atlas_id": "samfunnsatlas",
+      "key": "kpi-ja-definisjon",
+      "title": "KPI justert for avgiftsendringer",
+      "topic": "Prisstatistikk",
+      "summary": "KPI-JA er et avledet mål som justerer prisindeksen for avgiftsendringer. Det må holdes adskilt fra KPI-JAE, som i tillegg utelater energivarer.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+          "supports": "Om statistikken, KPI-JA og KPI-JAE",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:kpi-jae"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:kpi-xadm",
+      "atlas_id": "samfunnsatlas",
+      "key": "kpi-xadm",
+      "title": "KPI uten administrerte priser",
+      "topic": "Prisstatistikk",
+      "summary": "KPI-XADM utelater varer og tjenester der prisene i betydelig grad påvirkes av myndighetene, og ble introdusert i februar 2025.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/artikler/endringer-i-konsumprisindeksen-kpi",
+          "supports": "KPI uten administrerte priser fra 2025",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:kpi-jae"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:kpi-vektkilde-2011",
+      "atlas_id": "samfunnsatlas",
+      "key": "kpi-vektkilde-2011",
+      "title": "Nasjonalregnskapet som vektkilde",
+      "topic": "Prisstatistikk",
+      "summary": "Fra 2011 bruker SSB nasjonalregnskapet i stedet for Forbruksundersøkelsen som kilde til KPI-vektene.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+          "supports": "Om statistikken, historikk og datakilder",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:kpi-vekter"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:kpi-vekter-oppdatering",
+      "atlas_id": "samfunnsatlas",
+      "key": "kpi-vekter-oppdatering",
+      "title": "Årlig oppdatering av KPI-vekter",
+      "topic": "Prisstatistikk",
+      "summary": "SSBs tabell 2 viser vektandeler i promille. Vektene oppdateres i januar og holdes konstante i kalenderåret; de er ikke prisendringer.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+          "supports": "Tabell 2, fotnote 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:kpi-vekter"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:kpi-coicop-2026",
+      "atlas_id": "samfunnsatlas",
+      "key": "kpi-coicop-2026",
+      "title": "Konsumklassifisering COICOP 2018",
+      "topic": "Prisstatistikk",
+      "summary": "Den oppdaterte klassifiseringen innføres i norsk KPI fra januar 2026. SSB har beregnet indeksserier tilbake i tid etter den nye inndelingen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/artikler/endringer-i-konsumprisindeksen-kpi",
+          "supports": "Ny konsumklassifisering fra 2026",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:kpi-basisaarsskifte-2026"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:kpi-strekkoder-2023",
+      "atlas_id": "samfunnsatlas",
+      "key": "kpi-strekkoder-2023",
+      "title": "Sammenlignbare varekoder i KPI",
+      "topic": "Prisstatistikk",
+      "summary": "Fra januar 2023 knytter SSB i større grad sammen strekkoder for varer med tilnærmet samme innhold. Mindre mengdeendringer tas hensyn til ved prissammenligningen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/artikler/endringer-i-konsumprisindeksen-kpi",
+          "supports": "Endringer i KPI og HKPI fra 2023",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:kpi-hkpi-formaal",
+      "atlas_id": "samfunnsatlas",
+      "key": "kpi-hkpi-formaal",
+      "title": "Harmonisert konsumprisindeks",
+      "topic": "Prisstatistikk",
+      "summary": "HKPI bygger på harmoniserte standarder for sammenligning mellom europeiske land. Målet skiller seg fra nasjonal KPI blant annet ved behandlingen av selveiernes boligkonsum.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+          "supports": "Om statistikken, HKPI, omfang og sammenlignbarhet",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:kpi-sesongjustering-revisjon",
+      "atlas_id": "samfunnsatlas",
+      "key": "kpi-sesongjustering-revisjon",
+      "title": "Revisjon av sesongjustert KPI",
+      "topic": "Prisstatistikk",
+      "summary": "SSB skiller originale indekser fra sesongjusterte tall. Nye observasjoner kan medføre revisjon av de sesongjusterte seriene, som oppdateres fire år tilbake.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+          "supports": "Om statistikken, sesongjustering og revisjonsrutiner",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:kpi-jae"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:kpi-november-2026",
+      "atlas_id": "samfunnsatlas",
+      "key": "kpi-november-2026",
+      "title": "KPI – november 2026",
+      "topic": "Prisstatistikk",
+      "summary": "Tabell 1 publisert 10. desember 2026 angir totalindeks 104,2, månedsendring −0,1 prosent og tolvmånedersendring 3,3 prosent. KPI-JAE har tolvmånedersendring 3,0 prosent. Dette er en datert månedsobservasjon.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+          "supports": "Tabell 1, november 2026",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:kpi-2026-manglende-aarsverdi",
+        "samfunnsatlas:aarsvekst-og-tolvmaanedersvekst"
       ]
     }
   ]
