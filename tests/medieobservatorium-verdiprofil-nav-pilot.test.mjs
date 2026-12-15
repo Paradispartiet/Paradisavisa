@@ -15,3 +15,14 @@ assert.equal(rows.filter(x=>x.axis==="rule_of_law"&&x.state==="support").length,
 for(const mutate of [x=>x.articles[0].rows.pop(),x=>x.articles[0].rows[0].evidence=["oppdiktet"],x=>x.articles[0].rows[0].axis="market",x=>x.articles[0].ordinals.reverse(),x=>x.articles[0].blob="0".repeat(40),x=>x.policy.auto_score=true]){const b=structuredClone(d);mutate(b);await assert.rejects(run(b));}
 await assert.rejects(run(d,async p=>p===d.articles[0].path?Buffer.concat([fs.readFileSync(p),Buffer.from(" ")]):fs.readFileSync(p)),/Git-blob/);
 console.log("V39: 138 manuelle vurderinger, 2 gjennomgåtte akser i 69 originale avsnitt, 1932 ikke gjennomgåtte posisjoner.");
+
+const expanded=JSON.parse(fs.readFileSync("medieobservatorium/verdiprofil-nav-pilot-v2.json","utf8"));
+const r2=await run(expanded),rows2=r2.profiles.flatMap(p=>p.profile.rows);
+assert.equal(rows2.length,414);
+assert.equal(r2.profiles.reduce((s,p)=>s+p.summary.counts.unreviewed,0),1656);
+assert.deepEqual(["support","critique","none","unresolved"].map(state=>rows2.filter(x=>x.state===state).length),[122,21,262,9]);
+assert.deepEqual(expanded.axes,["freedom","rule_of_law","individual","solidarity","equality","public"]);
+for(const [axis,state,count] of [["individual","critique",21],["solidarity","support",20],["equality","support",11],["public","support",31]])assert.equal(rows2.filter(r=>r.axis===axis&&r.state===state).length,count);
+for(const a of expanded.articles){const prev=d.articles.find(p=>p.path===a.path);assert.deepEqual(a.rows.filter(r=>d.axes.includes(r.axis)),prev.rows);}
+for(const edit of [x=>x.articles[0].rows[0].note+=" endret",x=>x.previous.blob="0".repeat(40),x=>x.articles[1].rows.pop(),x=>x.axes.pop()]){const b=structuredClone(expanded);edit(b);await assert.rejects(run(b));}
+console.log("V40: 414 aksevurderinger, seks akser fullstendig gjennomgått, 1656 åpne; V39 bevart.");
