@@ -174,3 +174,22 @@ await assert.rejects(sharedSourceReport({...r6.profiles[0],text:r6.profiles[0].t
 const missing=await sharedSourceReport(r6.profiles[0],{...calibration,articles:[]},detectDichotomies,webcrypto);assert.equal(missing.propaganda,null);
 assert.deepEqual(r6.profiles.map(p=>p.profile.rows.length),[990,1080]);
 console.log("V49: to identiske kildefiler, 26 propagandakriterier, tre dikotomikandidater, separate avgrensninger og ingen felles skår.");
+
+const {loadCorpusSources,buildCorpus}=await import("../medieobservatorium/verdiprofil-corpus.mjs");
+const corpusSources=await loadCorpusSources(async path=>fs.readFileSync(path),webcrypto);
+const corpus=buildCorpus(corpusSources,r6.profiles);
+assert.deepEqual(corpus.counts,{registered:62,v2:2,legacy:26,legacyBlocks:609,sampleArticles:5,samples:12,calibrated:18});
+assert.equal(new Set(corpus.rows.map(a=>a.medium)).size,13);
+assert.equal(corpus.rows.filter(a=>a.genre==="Leder").length,21);
+assert.equal(corpus.rows.filter(a=>a.genre==="Kommentar").length,40);
+assert.equal(corpus.rows.filter(a=>a.genre==="Fagkommentar").length,1);
+assert.equal(corpus.rows.filter(a=>a.status==="v2_reviewed").length,2);
+assert.equal(corpus.rows.filter(a=>a.status==="legacy_only").length,26);
+assert.equal(corpus.rows.filter(a=>a.status==="sample_only").length,2);
+assert.equal(corpus.rows.filter(a=>a.status==="registered_only").length,32);
+assert.equal(corpus.rows.reduce((n,a)=>n+(a.v2?.reviewed||0),0),2070);
+assert.equal(corpus.score,null);assert.equal(corpus.representative,false);
+assert.equal(corpus.rows.find(a=>a.title==="Selvsagt skal vi være stolte").access,"body_unavailable");
+assert.throws(()=>buildCorpus(corpusSources,[...r6.profiles,r6.profiles[0]]));
+await assert.rejects(loadCorpusSources(async path=>Buffer.concat([fs.readFileSync(path),Buffer.from(" ")]),webcrypto));
+console.log("V50: 62 kilder fra sju låste registre, 13 medier, 609 tidligere tekstblokker og 12 kildeprøver; kun to fullstendige V2-profiler.");
