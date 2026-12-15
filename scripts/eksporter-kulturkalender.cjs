@@ -11,9 +11,24 @@ function exportPublicCalendar(register){
 module.exports={exportPublicCalendar};
 if(require.main===module){
  try{
-  if(process.argv.length>3)throw Error("Usage: node scripts/eksporter-kulturkalender.cjs [register.json]");
-  const input=process.argv[2]||path.resolve(__dirname,"../data/kulturkalender.json");
-  const result=exportPublicCalendar(JSON.parse(fs.readFileSync(input,"utf8")));
-  process.stdout.write(JSON.stringify(result,null,2)+"\n");
+  const args=process.argv.slice(2),mode=args[0];
+  const input=path.resolve(__dirname,"../data/kulturkalender.json");
+  const snapshot=path.resolve(__dirname,"../data/kulturkalender-offentlig.json");
+  const generate=file=>JSON.stringify(exportPublicCalendar(JSON.parse(fs.readFileSync(file,"utf8"))),null,2)+"\n";
+  if(mode==="--sync"||mode==="--check"){
+   if(args.length!==1)throw Error("Usage: node scripts/eksporter-kulturkalender.cjs [--sync | --check | register.json]");
+   const expected=generate(input);
+   if(mode==="--sync"){
+    const temp=snapshot+".tmp-"+process.pid;
+    try{fs.writeFileSync(temp,expected,{encoding:"utf8",flag:"wx"});fs.renameSync(temp,snapshot)}
+    finally{if(fs.existsSync(temp))fs.unlinkSync(temp)}
+   }else if(fs.readFileSync(snapshot,"utf8")!==expected){
+    throw Error("Public snapshot is out of sync; run node scripts/eksporter-kulturkalender.cjs --sync");
+   }
+   process.stdout.write("Public snapshot "+(mode==="--sync"?"updated":"verified")+"\n");
+  }else{
+   if(args.length>1||mode?.startsWith("--"))throw Error("Usage: node scripts/eksporter-kulturkalender.cjs [--sync | --check | register.json]");
+   process.stdout.write(generate(mode||input));
+  }
  }catch(e){console.error(e.message);process.exitCode=1}
 }
