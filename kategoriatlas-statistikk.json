@@ -8639,6 +8639,2673 @@
       "related_candidates": [
         "samfunnsatlas:boligeierskap-alder"
       ]
+    },
+    {
+      "id": "rente-utestaaende-2026m09-m10",
+      "atlas_id": "samfunnsatlas",
+      "title": "Utestående boliglån",
+      "unit": "prosent per år",
+      "frequency": "monthly",
+      "coverage": "September–oktober 2026, SSBs månedsutvalg av banker og kredittforetak. Annualisert rentesats, ikke månedskostnad. Flytende omfatter også rammelån der aktuelt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/renter-i-banker-og-kredittforetak",
+        "reference": "Tabell 1, publisert 27. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-09",
+          "value": 5.31
+        },
+        {
+          "period": "2026-10",
+          "value": 5.31
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-rente-ny-utestaaende"
+      ]
+    },
+    {
+      "id": "rente-utestaaende-flytende-2026m09-m10",
+      "atlas_id": "samfunnsatlas",
+      "title": "Utestående boliglån, flytende",
+      "unit": "prosent per år",
+      "frequency": "monthly",
+      "coverage": "September–oktober 2026, SSBs månedsutvalg av banker og kredittforetak. Annualisert rentesats, ikke månedskostnad. Flytende omfatter også rammelån der aktuelt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/renter-i-banker-og-kredittforetak",
+        "reference": "Tabell 1, publisert 27. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-09",
+          "value": 5.35
+        },
+        {
+          "period": "2026-10",
+          "value": 5.35
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-rentebinding"
+      ]
+    },
+    {
+      "id": "rente-utestaaende-fast-2026m09-m10",
+      "atlas_id": "samfunnsatlas",
+      "title": "Utestående boliglån, fast",
+      "unit": "prosent per år",
+      "frequency": "monthly",
+      "coverage": "September–oktober 2026, SSBs månedsutvalg av banker og kredittforetak. Annualisert rentesats, ikke månedskostnad. Flytende omfatter også rammelån der aktuelt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/renter-i-banker-og-kredittforetak",
+        "reference": "Tabell 1, publisert 27. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-09",
+          "value": 4.24
+        },
+        {
+          "period": "2026-10",
+          "value": 4.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-rentebinding"
+      ]
+    },
+    {
+      "id": "rente-nye-2026m09-m10",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nye boliglån",
+      "unit": "prosent per år",
+      "frequency": "monthly",
+      "coverage": "September–oktober 2026, SSBs månedsutvalg av banker og kredittforetak. Annualisert rentesats, ikke månedskostnad. Flytende omfatter også rammelån der aktuelt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/renter-i-banker-og-kredittforetak",
+        "reference": "Tabell 1, publisert 27. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-09",
+          "value": 5.3
+        },
+        {
+          "period": "2026-10",
+          "value": 5.39
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-rente-ny-utestaaende"
+      ]
+    },
+    {
+      "id": "rente-nye-flytende-2026m09-m10",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nye boliglån, flytende",
+      "unit": "prosent per år",
+      "frequency": "monthly",
+      "coverage": "September–oktober 2026, SSBs månedsutvalg av banker og kredittforetak. Annualisert rentesats, ikke månedskostnad. Flytende omfatter også rammelån der aktuelt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/renter-i-banker-og-kredittforetak",
+        "reference": "Tabell 1, publisert 27. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-09",
+          "value": 5.3
+        },
+        {
+          "period": "2026-10",
+          "value": 5.39
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-rentebinding"
+      ]
+    },
+    {
+      "id": "rente-nye-fast-2026m09-m10",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nye boliglån, fast",
+      "unit": "prosent per år",
+      "frequency": "monthly",
+      "coverage": "September–oktober 2026, SSBs månedsutvalg av banker og kredittforetak. Annualisert rentesats, ikke månedskostnad. Flytende omfatter også rammelån der aktuelt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/renter-i-banker-og-kredittforetak",
+        "reference": "Tabell 1, publisert 27. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-09",
+          "value": 5.53
+        },
+        {
+          "period": "2026-10",
+          "value": 5.59
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-rentebinding"
+      ]
+    },
+    {
+      "id": "rente-innskudd-2026m09-m10",
+      "atlas_id": "samfunnsatlas",
+      "title": "Husholdningenes innskudd",
+      "unit": "prosent per år",
+      "frequency": "monthly",
+      "coverage": "September–oktober 2026, SSBs månedsutvalg av banker og kredittforetak. Annualisert rentesats, ikke månedskostnad. Flytende omfatter også rammelån der aktuelt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/renter-i-banker-og-kredittforetak",
+        "reference": "Tabell 1, publisert 27. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-09",
+          "value": 3.16
+        },
+        {
+          "period": "2026-10",
+          "value": 3.19
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:renter-innskudd-husholdninger"
+      ]
+    },
+    {
+      "id": "nybolig-indeks-alle-2025q3-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Alle nye boliger – prisindeks",
+      "unit": "indeks (2015=100)",
+      "frequency": "quarterly",
+      "coverage": "3. kvartal 2025 til 3. kvartal 2026, publiserte indeksnivåer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-nye-boliger",
+        "reference": "Tabell 1, kildetabell 11386, 20. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q3",
+          "value": 171.2
+        },
+        {
+          "period": "2025-Q4",
+          "value": 172.5
+        },
+        {
+          "period": "2026-Q1",
+          "value": 181.3
+        },
+        {
+          "period": "2026-Q2",
+          "value": 182.5
+        },
+        {
+          "period": "2026-Q3",
+          "value": 180.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-nye-boliger"
+      ]
+    },
+    {
+      "id": "nybolig-aarsendring-alle-2025q3-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Alle nye boliger – endring fra samme kvartal året før",
+      "unit": "prosent",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Endring mot tilsvarende kvartal året før, ikke fra foregående kvartal.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-nye-boliger",
+        "reference": "Tabell 1, kildetabell 11386, 20. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q3",
+          "value": 4.7
+        },
+        {
+          "period": "2025-Q4",
+          "value": 6
+        },
+        {
+          "period": "2026-Q1",
+          "value": 9.9
+        },
+        {
+          "period": "2026-Q2",
+          "value": 6
+        },
+        {
+          "period": "2026-Q3",
+          "value": 5.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-nye-boliger"
+      ]
+    },
+    {
+      "id": "nybolig-indeks-eneboliger-2025q3-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nye eneboliger – prisindeks",
+      "unit": "indeks (2015=100)",
+      "frequency": "quarterly",
+      "coverage": "3. kvartal 2025 til 3. kvartal 2026, publiserte indeksnivåer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-nye-boliger",
+        "reference": "Tabell 1, kildetabell 11386, 20. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q3",
+          "value": 153.1
+        },
+        {
+          "period": "2025-Q4",
+          "value": 157.9
+        },
+        {
+          "period": "2026-Q1",
+          "value": 164
+        },
+        {
+          "period": "2026-Q2",
+          "value": 164.2
+        },
+        {
+          "period": "2026-Q3",
+          "value": 163.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-nye-eneboliger"
+      ]
+    },
+    {
+      "id": "nybolig-aarsendring-eneboliger-2025q3-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nye eneboliger – endring fra samme kvartal året før",
+      "unit": "prosent",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Endring mot tilsvarende kvartal året før, ikke fra foregående kvartal.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-nye-boliger",
+        "reference": "Tabell 1, kildetabell 11386, 20. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q3",
+          "value": 0.3
+        },
+        {
+          "period": "2025-Q4",
+          "value": 4.5
+        },
+        {
+          "period": "2026-Q1",
+          "value": 8.8
+        },
+        {
+          "period": "2026-Q2",
+          "value": 6.8
+        },
+        {
+          "period": "2026-Q3",
+          "value": 6.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-nye-eneboliger"
+      ]
+    },
+    {
+      "id": "nybolig-indeks-flerboliger-2025q3-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nye flerboliger – prisindeks",
+      "unit": "indeks (2015=100)",
+      "frequency": "quarterly",
+      "coverage": "3. kvartal 2025 til 3. kvartal 2026, publiserte indeksnivåer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-nye-boliger",
+        "reference": "Tabell 1, kildetabell 11386, 20. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q3",
+          "value": 180.6
+        },
+        {
+          "period": "2025-Q4",
+          "value": 181
+        },
+        {
+          "period": "2026-Q1",
+          "value": 190.2
+        },
+        {
+          "period": "2026-Q2",
+          "value": 192
+        },
+        {
+          "period": "2026-Q3",
+          "value": 189.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-nye-flerboliger"
+      ]
+    },
+    {
+      "id": "nybolig-aarsendring-flerboliger-2025q3-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nye flerboliger – endring fra samme kvartal året før",
+      "unit": "prosent",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Endring mot tilsvarende kvartal året før, ikke fra foregående kvartal.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-nye-boliger",
+        "reference": "Tabell 1, kildetabell 11386, 20. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q3",
+          "value": 6.7
+        },
+        {
+          "period": "2025-Q4",
+          "value": 6.6
+        },
+        {
+          "period": "2026-Q1",
+          "value": 10.5
+        },
+        {
+          "period": "2026-Q2",
+          "value": 5.7
+        },
+        {
+          "period": "2026-Q3",
+          "value": 5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-nye-flerboliger"
+      ]
+    },
+    {
+      "id": "bruktbolig-kvartalsendring-hele-landet-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruktboligpriser – Hele landet, kvartalsendring",
+      "unit": "prosent",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Sesongjustert endring fra 2. til 3. kvartal 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger",
+        "reference": "Tabell 1, kildetabell 07221, 12. oktober 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 0.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-sesongjustert-kvartal"
+      ]
+    },
+    {
+      "id": "bruktbolig-aarsendring-hele-landet-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruktboligpriser – Hele landet, tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Endring fra 3. kvartal 2025 til 3. kvartal 2026; ikke sesongjustert kvartalsendring.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger",
+        "reference": "Tabell 1, kildetabell 07221, 12. oktober 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 3.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-regioner"
+      ]
+    },
+    {
+      "id": "bruktbolig-kvartalsendring-oslo-baerum-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruktboligpriser – Oslo med Bærum, kvartalsendring",
+      "unit": "prosent",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Sesongjustert endring fra 2. til 3. kvartal 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger",
+        "reference": "Tabell 1, kildetabell 07221, 12. oktober 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 0
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-sesongjustert-kvartal"
+      ]
+    },
+    {
+      "id": "bruktbolig-aarsendring-oslo-baerum-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruktboligpriser – Oslo med Bærum, tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Endring fra 3. kvartal 2025 til 3. kvartal 2026; ikke sesongjustert kvartalsendring.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger",
+        "reference": "Tabell 1, kildetabell 07221, 12. oktober 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 0.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-regioner"
+      ]
+    },
+    {
+      "id": "bruktbolig-kvartalsendring-stavanger-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruktboligpriser – Stavanger, kvartalsendring",
+      "unit": "prosent",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Sesongjustert endring fra 2. til 3. kvartal 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger",
+        "reference": "Tabell 1, kildetabell 07221, 12. oktober 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": -0.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-sesongjustert-kvartal"
+      ]
+    },
+    {
+      "id": "bruktbolig-aarsendring-stavanger-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruktboligpriser – Stavanger, tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Endring fra 3. kvartal 2025 til 3. kvartal 2026; ikke sesongjustert kvartalsendring.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger",
+        "reference": "Tabell 1, kildetabell 07221, 12. oktober 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 5.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-regioner"
+      ]
+    },
+    {
+      "id": "bruktbolig-kvartalsendring-bergen-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruktboligpriser – Bergen, kvartalsendring",
+      "unit": "prosent",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Sesongjustert endring fra 2. til 3. kvartal 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger",
+        "reference": "Tabell 1, kildetabell 07221, 12. oktober 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 2.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-sesongjustert-kvartal"
+      ]
+    },
+    {
+      "id": "bruktbolig-aarsendring-bergen-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruktboligpriser – Bergen, tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Endring fra 3. kvartal 2025 til 3. kvartal 2026; ikke sesongjustert kvartalsendring.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger",
+        "reference": "Tabell 1, kildetabell 07221, 12. oktober 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 11.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-regioner"
+      ]
+    },
+    {
+      "id": "bruktbolig-kvartalsendring-trondheim-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruktboligpriser – Trondheim, kvartalsendring",
+      "unit": "prosent",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Sesongjustert endring fra 2. til 3. kvartal 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger",
+        "reference": "Tabell 1, kildetabell 07221, 12. oktober 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 0.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-sesongjustert-kvartal"
+      ]
+    },
+    {
+      "id": "bruktbolig-aarsendring-trondheim-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruktboligpriser – Trondheim, tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Endring fra 3. kvartal 2025 til 3. kvartal 2026; ikke sesongjustert kvartalsendring.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger",
+        "reference": "Tabell 1, kildetabell 07221, 12. oktober 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 2.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-regioner"
+      ]
+    },
+    {
+      "id": "bruktbolig-kvartalsendring-akershus-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruktboligpriser – Akershus uten Bærum, kvartalsendring",
+      "unit": "prosent",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Sesongjustert endring fra 2. til 3. kvartal 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger",
+        "reference": "Tabell 1, kildetabell 07221, 12. oktober 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 0.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-sesongjustert-kvartal"
+      ]
+    },
+    {
+      "id": "bruktbolig-aarsendring-akershus-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruktboligpriser – Akershus uten Bærum, tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Endring fra 3. kvartal 2025 til 3. kvartal 2026; ikke sesongjustert kvartalsendring.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger",
+        "reference": "Tabell 1, kildetabell 07221, 12. oktober 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 1.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-regioner"
+      ]
+    },
+    {
+      "id": "bruktbolig-kvartalsendring-oestfold-vestfold-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruktboligpriser – Østfold, Buskerud, Vestfold og Telemark, kvartalsendring",
+      "unit": "prosent",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Sesongjustert endring fra 2. til 3. kvartal 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger",
+        "reference": "Tabell 1, kildetabell 07221, 12. oktober 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 0.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-sesongjustert-kvartal"
+      ]
+    },
+    {
+      "id": "bruktbolig-aarsendring-oestfold-vestfold-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruktboligpriser – Østfold, Buskerud, Vestfold og Telemark, tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Endring fra 3. kvartal 2025 til 3. kvartal 2026; ikke sesongjustert kvartalsendring.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger",
+        "reference": "Tabell 1, kildetabell 07221, 12. oktober 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-regioner"
+      ]
+    },
+    {
+      "id": "bruktbolig-kvartalsendring-innlandet-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruktboligpriser – Innlandet, kvartalsendring",
+      "unit": "prosent",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Sesongjustert endring fra 2. til 3. kvartal 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger",
+        "reference": "Tabell 1, kildetabell 07221, 12. oktober 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 0.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-sesongjustert-kvartal"
+      ]
+    },
+    {
+      "id": "bruktbolig-aarsendring-innlandet-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruktboligpriser – Innlandet, tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Endring fra 3. kvartal 2025 til 3. kvartal 2026; ikke sesongjustert kvartalsendring.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger",
+        "reference": "Tabell 1, kildetabell 07221, 12. oktober 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 0.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-regioner"
+      ]
+    },
+    {
+      "id": "bruktbolig-kvartalsendring-agder-rogaland-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruktboligpriser – Agder og Rogaland uten Stavanger, kvartalsendring",
+      "unit": "prosent",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Sesongjustert endring fra 2. til 3. kvartal 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger",
+        "reference": "Tabell 1, kildetabell 07221, 12. oktober 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": -0.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-sesongjustert-kvartal"
+      ]
+    },
+    {
+      "id": "bruktbolig-aarsendring-agder-rogaland-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruktboligpriser – Agder og Rogaland uten Stavanger, tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Endring fra 3. kvartal 2025 til 3. kvartal 2026; ikke sesongjustert kvartalsendring.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger",
+        "reference": "Tabell 1, kildetabell 07221, 12. oktober 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 6.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-regioner"
+      ]
+    },
+    {
+      "id": "bruktbolig-kvartalsendring-vestlandet-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruktboligpriser – Møre og Romsdal og Vestland uten Bergen, kvartalsendring",
+      "unit": "prosent",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Sesongjustert endring fra 2. til 3. kvartal 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger",
+        "reference": "Tabell 1, kildetabell 07221, 12. oktober 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 0.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-sesongjustert-kvartal"
+      ]
+    },
+    {
+      "id": "bruktbolig-aarsendring-vestlandet-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruktboligpriser – Møre og Romsdal og Vestland uten Bergen, tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Endring fra 3. kvartal 2025 til 3. kvartal 2026; ikke sesongjustert kvartalsendring.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger",
+        "reference": "Tabell 1, kildetabell 07221, 12. oktober 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 7.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-regioner"
+      ]
+    },
+    {
+      "id": "bruktbolig-kvartalsendring-troendelag-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruktboligpriser – Trøndelag uten Trondheim, kvartalsendring",
+      "unit": "prosent",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Sesongjustert endring fra 2. til 3. kvartal 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger",
+        "reference": "Tabell 1, kildetabell 07221, 12. oktober 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 0.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-sesongjustert-kvartal"
+      ]
+    },
+    {
+      "id": "bruktbolig-aarsendring-troendelag-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruktboligpriser – Trøndelag uten Trondheim, tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Endring fra 3. kvartal 2025 til 3. kvartal 2026; ikke sesongjustert kvartalsendring.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger",
+        "reference": "Tabell 1, kildetabell 07221, 12. oktober 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 1.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-regioner"
+      ]
+    },
+    {
+      "id": "bruktbolig-kvartalsendring-nord-norge-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruktboligpriser – Nord-Norge, kvartalsendring",
+      "unit": "prosent",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Sesongjustert endring fra 2. til 3. kvartal 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger",
+        "reference": "Tabell 1, kildetabell 07221, 12. oktober 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 1.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-sesongjustert-kvartal"
+      ]
+    },
+    {
+      "id": "bruktbolig-aarsendring-nord-norge-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruktboligpriser – Nord-Norge, tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Endring fra 3. kvartal 2025 til 3. kvartal 2026; ikke sesongjustert kvartalsendring.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger",
+        "reference": "Tabell 1, kildetabell 07221, 12. oktober 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 6.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligpris-regioner"
+      ]
+    },
+    {
+      "id": "kpi-indeks-total-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "KPI total – indeks",
+      "unit": "indeks (2025=100)",
+      "frequency": "monthly",
+      "coverage": "Indeksnivå i november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 104.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-maanedsendring-total-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "KPI total – månedsendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra oktober til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": -0.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-tolvmaanedersendring-total-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "KPI total – tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra november 2025 til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 3.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-indeks-mat-drikke-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Matvarer og alkoholfrie drikkevarer – indeks",
+      "unit": "indeks (2025=100)",
+      "frequency": "monthly",
+      "coverage": "Indeksnivå i november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 104.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-maanedsendring-mat-drikke-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Matvarer og alkoholfrie drikkevarer – månedsendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra oktober til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 0.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-tolvmaanedersendring-mat-drikke-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Matvarer og alkoholfrie drikkevarer – tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra november 2025 til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 3.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-indeks-mat-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Matvarer – indeks",
+      "unit": "indeks (2025=100)",
+      "frequency": "monthly",
+      "coverage": "Indeksnivå i november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 104.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-maanedsendring-mat-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Matvarer – månedsendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra oktober til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 0.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-tolvmaanedersendring-mat-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Matvarer – tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra november 2025 til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-indeks-alkoholfri-drikke-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Alkoholfrie drikkevarer – indeks",
+      "unit": "indeks (2025=100)",
+      "frequency": "monthly",
+      "coverage": "Indeksnivå i november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 106.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-maanedsendring-alkoholfri-drikke-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Alkoholfrie drikkevarer – månedsendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra oktober til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 1.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-tolvmaanedersendring-alkoholfri-drikke-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Alkoholfrie drikkevarer – tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra november 2025 til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 3.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-indeks-alkohol-tobakk-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Alkoholholdige drikkevarer og tobakk – indeks",
+      "unit": "indeks (2025=100)",
+      "frequency": "monthly",
+      "coverage": "Indeksnivå i november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 103.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-maanedsendring-alkohol-tobakk-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Alkoholholdige drikkevarer og tobakk – månedsendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra oktober til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 0.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-tolvmaanedersendring-alkohol-tobakk-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Alkoholholdige drikkevarer og tobakk – tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra november 2025 til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 2.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-indeks-klaer-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Klær og skotøy – indeks",
+      "unit": "indeks (2025=100)",
+      "frequency": "monthly",
+      "coverage": "Indeksnivå i november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 103.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-maanedsendring-klaer-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Klær og skotøy – månedsendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra oktober til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 0.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-tolvmaanedersendring-klaer-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Klær og skotøy – tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra november 2025 til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 0.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-indeks-bolig-energi-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bolig, elektrisitet og brensel – indeks",
+      "unit": "indeks (2025=100)",
+      "frequency": "monthly",
+      "coverage": "Indeksnivå i november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 105.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-maanedsendring-bolig-energi-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bolig, elektrisitet og brensel – månedsendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra oktober til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 0.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-tolvmaanedersendring-bolig-energi-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bolig, elektrisitet og brensel – tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra november 2025 til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 3.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-indeks-moebler-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Møbler, husholdningsartikler og vedlikehold av innbo – indeks",
+      "unit": "indeks (2025=100)",
+      "frequency": "monthly",
+      "coverage": "Indeksnivå i november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 99
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-maanedsendring-moebler-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Møbler, husholdningsartikler og vedlikehold av innbo – månedsendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra oktober til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": -0.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-tolvmaanedersendring-moebler-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Møbler, husholdningsartikler og vedlikehold av innbo – tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra november 2025 til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": -0.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-indeks-helse-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Helse – indeks",
+      "unit": "indeks (2025=100)",
+      "frequency": "monthly",
+      "coverage": "Indeksnivå i november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 105.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-maanedsendring-helse-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Helse – månedsendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra oktober til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 0.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-tolvmaanedersendring-helse-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Helse – tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra november 2025 til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 4.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-indeks-transport-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Transport – indeks",
+      "unit": "indeks (2025=100)",
+      "frequency": "monthly",
+      "coverage": "Indeksnivå i november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 103.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-maanedsendring-transport-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Transport – månedsendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra oktober til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": -2.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-tolvmaanedersendring-transport-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Transport – tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra november 2025 til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 4.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-indeks-informasjon-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Informasjon og kommunikasjon – indeks",
+      "unit": "indeks (2025=100)",
+      "frequency": "monthly",
+      "coverage": "Indeksnivå i november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 101.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-maanedsendring-informasjon-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Informasjon og kommunikasjon – månedsendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra oktober til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": -0.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-tolvmaanedersendring-informasjon-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Informasjon og kommunikasjon – tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra november 2025 til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 2.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-indeks-fritid-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fritid, sport og kultur – indeks",
+      "unit": "indeks (2025=100)",
+      "frequency": "monthly",
+      "coverage": "Indeksnivå i november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 105.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-maanedsendring-fritid-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fritid, sport og kultur – månedsendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra oktober til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 0.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-tolvmaanedersendring-fritid-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fritid, sport og kultur – tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra november 2025 til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 3.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-indeks-utdanning-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Utdanning – indeks",
+      "unit": "indeks (2025=100)",
+      "frequency": "monthly",
+      "coverage": "Indeksnivå i november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 106
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-maanedsendring-utdanning-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Utdanning – månedsendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra oktober til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 0
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-tolvmaanedersendring-utdanning-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Utdanning – tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra november 2025 til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 4.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-indeks-servering-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Serverings- og overnattingstjenester – indeks",
+      "unit": "indeks (2025=100)",
+      "frequency": "monthly",
+      "coverage": "Indeksnivå i november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 107.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-maanedsendring-servering-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Serverings- og overnattingstjenester – månedsendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra oktober til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 0.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-tolvmaanedersendring-servering-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Serverings- og overnattingstjenester – tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra november 2025 til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 4.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-indeks-finans-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Forsikring og finansielle tjenester – indeks",
+      "unit": "indeks (2025=100)",
+      "frequency": "monthly",
+      "coverage": "Indeksnivå i november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 109.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-maanedsendring-finans-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Forsikring og finansielle tjenester – månedsendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra oktober til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 0
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-tolvmaanedersendring-finans-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Forsikring og finansielle tjenester – tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra november 2025 til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 6.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-indeks-andre-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Andre varer og tjenester – indeks",
+      "unit": "indeks (2025=100)",
+      "frequency": "monthly",
+      "coverage": "Indeksnivå i november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 101.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-maanedsendring-andre-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Andre varer og tjenester – månedsendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra oktober til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 0.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-tolvmaanedersendring-andre-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Andre varer og tjenester – tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra november 2025 til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 3.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "kpi-indeks-ja-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "KPI-JA – indeks",
+      "unit": "indeks (2025=100)",
+      "frequency": "monthly",
+      "coverage": "Indeksnivå i november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 107
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:kpi-ja-definisjon"
+      ]
+    },
+    {
+      "id": "kpi-maanedsendring-ja-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "KPI-JA – månedsendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra oktober til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:kpi-ja-definisjon"
+      ]
+    },
+    {
+      "id": "kpi-tolvmaanedersendring-ja-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "KPI-JA – tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra november 2025 til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 5.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:kpi-ja-definisjon"
+      ]
+    },
+    {
+      "id": "kpi-indeks-jae-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "KPI-JAE – indeks",
+      "unit": "indeks (2025=100)",
+      "frequency": "monthly",
+      "coverage": "Indeksnivå i november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 103.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:kpi-jae"
+      ]
+    },
+    {
+      "id": "kpi-maanedsendring-jae-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "KPI-JAE – månedsendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra oktober til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 0
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:kpi-jae"
+      ]
+    },
+    {
+      "id": "kpi-tolvmaanedersendring-jae-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "KPI-JAE – tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra november 2025 til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:kpi-jae"
+      ]
+    },
+    {
+      "id": "kpi-indeks-varer-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Varer – indeks",
+      "unit": "indeks (2025=100)",
+      "frequency": "monthly",
+      "coverage": "Indeksnivå i november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 103.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:kpi-leveringssektor"
+      ]
+    },
+    {
+      "id": "kpi-maanedsendring-varer-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Varer – månedsendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra oktober til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 0.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:kpi-leveringssektor"
+      ]
+    },
+    {
+      "id": "kpi-tolvmaanedersendring-varer-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Varer – tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra november 2025 til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 2.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:kpi-leveringssektor"
+      ]
+    },
+    {
+      "id": "kpi-indeks-tjenester-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Tjenester – indeks",
+      "unit": "indeks (2025=100)",
+      "frequency": "monthly",
+      "coverage": "Indeksnivå i november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 104.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:kpi-leveringssektor"
+      ]
+    },
+    {
+      "id": "kpi-maanedsendring-tjenester-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Tjenester – månedsendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra oktober til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": -0.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:kpi-leveringssektor"
+      ]
+    },
+    {
+      "id": "kpi-tolvmaanedersendring-tjenester-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Tjenester – tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra november 2025 til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 3.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:kpi-leveringssektor"
+      ]
+    },
+    {
+      "id": "kpi-indeks-arbeidskraft-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Tjenester hvor arbeidskraft dominerer – indeks",
+      "unit": "indeks (2025=100)",
+      "frequency": "monthly",
+      "coverage": "Indeksnivå i november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 102.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:kpi-leveringssektor"
+      ]
+    },
+    {
+      "id": "kpi-maanedsendring-arbeidskraft-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Tjenester hvor arbeidskraft dominerer – månedsendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra oktober til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 0.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:kpi-leveringssektor"
+      ]
+    },
+    {
+      "id": "kpi-tolvmaanedersendring-arbeidskraft-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Tjenester hvor arbeidskraft dominerer – tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra november 2025 til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:kpi-leveringssektor"
+      ]
+    },
+    {
+      "id": "kpi-indeks-arbeidskraft-uten-admin-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Tjenester hvor arbeidskraft dominerer, uten administrerte priser – indeks",
+      "unit": "indeks (2025=100)",
+      "frequency": "monthly",
+      "coverage": "Indeksnivå i november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 105.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:kpi-leveringssektor"
+      ]
+    },
+    {
+      "id": "kpi-maanedsendring-arbeidskraft-uten-admin-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Tjenester hvor arbeidskraft dominerer, uten administrerte priser – månedsendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra oktober til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 0.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:kpi-leveringssektor"
+      ]
+    },
+    {
+      "id": "kpi-tolvmaanedersendring-arbeidskraft-uten-admin-2026m11",
+      "atlas_id": "samfunnsatlas",
+      "title": "Tjenester hvor arbeidskraft dominerer, uten administrerte priser – tolvmånedersendring",
+      "unit": "prosent",
+      "frequency": "monthly",
+      "value_domain": "signed",
+      "coverage": "Endring fra november 2025 til november 2026. Grupper kan overlappe; ikke summer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "reference": "Tabell 1, 10. desember 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-11",
+          "value": 4.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:kpi-leveringssektor"
+      ]
     }
   ]
 }

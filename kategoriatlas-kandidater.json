@@ -8469,6 +8469,230 @@
       "related_candidates": [
         "samfunnsatlas:rentestatistikk-utvalg-totaltelling"
       ]
+    },
+    {
+      "id": "samfunnsatlas:boligpris-nye-boliger",
+      "atlas_id": "samfunnsatlas",
+      "key": "boligpris-nye-boliger",
+      "title": "Prisindeks for nye boliger",
+      "topic": "Prisindekser og rentestatistikk",
+      "summary": "SSBs samlede indeks kombinerer delindeksene for nye eneboliger og nye flerboliger. Basisåret er 2015.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-nye-boliger",
+          "supports": "Definisjoner og tabell 1",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:bruktbolig-prisindeks"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:boligpris-nye-eneboliger",
+      "atlas_id": "samfunnsatlas",
+      "key": "boligpris-nye-eneboliger",
+      "title": "Prisindeks for nye eneboliger",
+      "topic": "Prisindekser og rentestatistikk",
+      "summary": "Prisen på en ny enebolig måles uten tomtekostnad og med merverdiavgift; observasjonen knyttes til tinglysingskvartalet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-nye-boliger",
+          "supports": "Definisjoner, eneboliger",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:boligpris-nye-boliger"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:boligpris-nye-flerboliger",
+      "atlas_id": "samfunnsatlas",
+      "key": "boligpris-nye-flerboliger",
+      "title": "Prisindeks for nye flerboliger",
+      "topic": "Prisindekser og rentestatistikk",
+      "summary": "Ny flerbolig registreres ved kontraktsinngåelse; tomt, merverdiavgift og eventuell andel fellesgjeld inngår.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-nye-boliger",
+          "supports": "Definisjoner, flerboliger",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:boligpris-nye-boliger"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:boligpris-hedonisk-metode",
+      "atlas_id": "samfunnsatlas",
+      "key": "boligpris-hedonisk-metode",
+      "title": "Hedonisk boligprisindeks",
+      "topic": "Prisindekser og rentestatistikk",
+      "summary": "Regresjonsmodellen justerer for egenskaper ved de omsatte boligene slik at endret sammensetning ikke uten videre blir tolket som prisvekst.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger",
+          "supports": "Produksjon, beregninger",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:bruktbolig-prisindeks"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:boligpris-sesongjustert-kvartal",
+      "atlas_id": "samfunnsatlas",
+      "key": "boligpris-sesongjustert-kvartal",
+      "title": "Sesongjustert kvartalsendring",
+      "topic": "Prisindekser og rentestatistikk",
+      "summary": "Bruktboligprisene viser et tilbakevendende sesongmønster. Sesongjustert endring fra foregående kvartal må holdes separat fra endring fra samme kvartal året før.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger",
+          "supports": "Innledning og tabell 1",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:bruktbolig-prisindeks"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:renter-veide-gjennomsnitt",
+      "atlas_id": "samfunnsatlas",
+      "key": "renter-veide-gjennomsnitt",
+      "title": "Veide utlånsrenter",
+      "topic": "Prisindekser og rentestatistikk",
+      "summary": "Rentestatistikken kombinerer renter og utlånsbeløp; gjennomsnittene er annualiserte etterskuddsvise satser, ikke månedlige prosentkostnader.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/renter-i-banker-og-kredittforetak",
+          "supports": "Produksjon, beregninger",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-rente-ny-utestaaende"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:renter-innskudd-husholdninger",
+      "atlas_id": "samfunnsatlas",
+      "key": "renter-innskudd-husholdninger",
+      "title": "Innskuddsrente for husholdninger",
+      "topic": "Prisindekser og rentestatistikk",
+      "summary": "Innskuddsrenter i månedsutvalget er gjennomsnitt av renter som gjelder ved månedens slutt. Dette målet er adskilt fra nye boliglån.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/renter-i-banker-og-kredittforetak",
+          "supports": "Beregninger og tabell 1",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:renter-veide-gjennomsnitt"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:kpi-leveringssektor",
+      "atlas_id": "samfunnsatlas",
+      "key": "kpi-leveringssektor",
+      "title": "KPI etter leveringssektor",
+      "topic": "Prisindekser og rentestatistikk",
+      "summary": "Tabell 1 skiller blant annet varer og tjenester. Leveringssektor er en annen gruppering enn konsumformål, og de to inndelingene skal ikke summeres.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+          "supports": "Tabell 1, leveringssektor",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:konsumprisindeksen"
+      ]
     }
   ]
 }

@@ -104,3 +104,8 @@ Elleve eldre oppføringer etterkontrollert mot lesbar SSB-tabell og metode/artik
 ## V32 – boligøkonomi (15. desember 2026)
 
 14 nye kandidater, 83 nye statistikkserier, 90 datapunkter. SSB Boforhold, levekårsundersøkelsen, tabell 1–4, avlest 15. desember 2026. Fire manglende celler i tabell 2 er ikke gjort om til null. Samlede utgifter for alle leiere i tabell 3 er allerede i tabell 1 og er utelatt. Ulike gjennomsnittsgrunnlag må ikke summeres; utgifter med og uten avdrag er separate mål. Eierstatus etter alder gjelder personer. Rente- og boligprisbegreper er kildeundersøkt, men måneds-/kvartalsrenter er ikke presset inn i det årlige serieskjemaet. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning.
+
+
+## V33 – tidsoppløsning i statistikkmotoren (15. desember 2026)
+
+8 nye kandidater, 103 nye serier og 134 datapunkter fra SSBs åpne tabelltekst, kontrollert 15. desember. Alle 254 eldre serier (924 datapunkter) beholder originalt årsformat. Nye observasjoner har frequency monthly/quarterly og period YYYY-MM / YYYY-Qn; streng rekkefølge, entydige perioder og eksplisitt value_domain signed for endringsserier. Ingen konvertering til kunstige årsverdier. Nettleserfilter og periodekolonner; AHA-konteksteksport bevarer perioder og fortegn. SSB rentestatistikk tabell 1, nyboligindeks tabell 1, bruktboligindeks tabell 1, KPI tabell 1. Rente- og prisuttrekk er daterte snapshots, ikke kontinuerlig oppdatering. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning.
