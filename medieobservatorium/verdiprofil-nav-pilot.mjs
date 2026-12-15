@@ -1,3 +1,4 @@
+import {renderReview} from "./verdiprofil-review.mjs";
 import {renderAtlas} from "./verdiprofil-atlas-view.mjs";
 import {ATLAS_BLOB,METHOD,loadAtlas,createProfile,summarize} from "./verdiprofil-v2.mjs";
 const ok=(v,m)=>{if(!v)throw Error(m);};
@@ -32,7 +33,7 @@ export async function verifyNavPilot(d,loadBytes,cryptoImpl=globalThis.crypto){
   const text=selected.join("\n");
   const profile=await createProfile(text,a.rows,{title:a.title,url:a.url,scope:a.scope},cryptoImpl),summary=summarize(text,profile.rows);
   ok(profile.source.units===a.ordinals.length&&summary.counts.reviewed===a.ordinals.length*d.axes.length&&summary.axes.every(x=>d.axes.includes(x.id)?x.unreviewed===0:x.unreviewed===a.ordinals.length),"Ufullstendig eller uventet akseutvalg");
-  profiles.push({path:a.path,ordinals:a.ordinals,profile,summary});
+  profiles.push({path:a.path,ordinals:a.ordinals,text,profile,summary});
  }
  return {atlas,profiles};
 }
@@ -46,6 +47,7 @@ if(typeof document!=="undefined")(async()=>{
  const counts=profiles.reduce((s,x)=>({reviewed:s.reviewed+x.summary.counts.reviewed,positions:s.positions+x.summary.counts.positions,unresolved:s.unresolved+x.summary.counts.unresolved}),{reviewed:0,positions:0,unresolved:0});
  status.textContent=counts.reviewed+" av "+counts.positions+" posisjoner gjennomgått · "+counts.unresolved+" uavklart. "+d.axes.length+" akser gjennomgått i alle 69 avsnitt. Ingen totalskår.";
  renderAtlas(root,atlas,profiles);
+ renderReview(root,atlas,profiles);
  for(const x of profiles){const card=el("section"),link=el("a","Originalartikkel"),download=el("button","Eksporter kildekontrollert V2-profil");link.href=x.path;download.addEventListener("click",()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(x.profile,null,2)],{type:"application/json"})),a=el("a");a.href=url;a.download=x.path.split("/").pop().replace(".html","-verdiprofil-v2.json");a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});
  card.append(el("h3",x.profile.source.title),el("p",x.profile.source.scope),link,download);
  for(const a of x.summary.axes.filter(a=>d.axes.includes(a.id))){const group=el("details");group.id="vn-detail-"+profiles.indexOf(x)+"-"+a.id;group.append(el("summary",names.get(a.id)+" · "+a.support+" støtte · "+a.critique+" kritikk · "+a.mixed+" blandet · "+a.none+" ingen påvist · "+a.unresolved+" uavklart"));
