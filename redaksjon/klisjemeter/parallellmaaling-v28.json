@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-12-15",
+  "local_blob": "b28c0db8cce834cb52b4e1fb01b8e2672aa6afaa",
+  "aha_blob": "2cafbba12eaccde53aed9b1dcfef8e4308fcee1b",
+  "engine_source_commit": "25af7221b9ece9b9212e8e8fa12de87ecc6d592b",
+  "method": "Samme manuelt avgrensede tekst og kildeidentiske kjernefunksjoner, to registre. Ikke representativ sensitivitetsmåling. Kandidater ikke kontekstkontrollert. Ingen fulltekst lagret.",
+  "articles": [
+    {
+      "url": "https://www.abcnyheter.no/stemmer/ja-sidens-forkvaklede-syn-pa-samarbeid/1655957",
+      "local": {
+        "editorial": {
+          "words": 862,
+          "segments": 30,
+          "candidates": []
+        },
+        "quotes": {
+          "words": 38,
+          "segments": 3,
+          "candidates": []
+        },
+        "headline": {
+          "words": 6,
+          "segments": 1,
+          "candidates": []
+        }
+      },
+      "aha": {
+        "editorial": {
+          "words": 862,
+          "segments": 30,
+          "candidates": []
+        },
+        "quotes": {
+          "words": 38,
+          "segments": 3,
+          "candidates": []
+        },
+        "headline": {
+          "words": 6,
+          "segments": 1,
+          "candidates": []
+        }
+      }
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/vestens-krise-ligger-i-nome-og-eigersund/1670105",
+      "local": {
+        "editorial": {
+          "words": 1036,
+          "segments": 42,
+          "candidates": [
+            {
+              "entry_id": "kl-00922",
+              "segment": 4
+            },
+            {
+              "entry_id": "kl-00511",
+              "segment": 9
+            },
+            {
+              "entry_id": "kl-00922",
+              "segment": 10
+            }
+          ]
+        },
+        "quotes": {
+          "words": 50,
+          "segments": 3,
+          "candidates": [
+            {
+              "entry_id": "kl-00924",
+              "segment": 2
+            }
+          ]
+        },
+        "headline": {
+          "words": 7,
+          "segments": 1,
+          "candidates": []
+        }
+      },
+      "aha": {
+        "editorial": {
+          "words": 1036,
+          "segments": 42,
+          "candidates": [
+            {
+              "entry_id": "kl-00922",
+              "segment": 4
+            },
+            {
+              "entry_id": "kl-00511",
+              "segment": 9
+            },
+            {
+              "entry_id": "kl-00922",
+              "segment": 10
+            }
+          ]
+        },
+        "quotes": {
+          "words": 50,
+          "segments": 3,
+          "candidates": [
+            {
+              "entry_id": "kl-00924",
+              "segment": 2
+            }
+          ]
+        },
+        "headline": {
+          "words": 7,
+          "segments": 1,
+          "candidates": []
+        }
+      }
+    }
+  ]
+}
