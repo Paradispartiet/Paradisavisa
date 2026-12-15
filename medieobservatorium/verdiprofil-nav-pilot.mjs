@@ -1,3 +1,4 @@
+import {renderComparison} from "./verdiprofil-compare-view.mjs";
 import {renderReview} from "./verdiprofil-review.mjs";
 import {renderAtlas} from "./verdiprofil-atlas-view.mjs";
 import {ATLAS_BLOB,METHOD,loadAtlas,createProfile,summarize} from "./verdiprofil-v2.mjs";
@@ -47,6 +48,7 @@ if(typeof document!=="undefined")(async()=>{
  const counts=profiles.reduce((s,x)=>({reviewed:s.reviewed+x.summary.counts.reviewed,positions:s.positions+x.summary.counts.positions,unresolved:s.unresolved+x.summary.counts.unresolved}),{reviewed:0,positions:0,unresolved:0});
  status.textContent=counts.reviewed+" av "+counts.positions+" posisjoner gjennomgått · "+counts.unresolved+" uavklart. "+d.axes.length+" akser gjennomgått i alle 69 avsnitt. Ingen totalskår.";
  renderAtlas(root,atlas,profiles);
+ renderComparison(root,atlas,profiles);
  renderReview(root,atlas,profiles);
  for(const x of profiles){const card=el("section"),link=el("a","Originalartikkel"),download=el("button","Eksporter kildekontrollert V2-profil");link.href=x.path;download.addEventListener("click",()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(x.profile,null,2)],{type:"application/json"})),a=el("a");a.href=url;a.download=x.path.split("/").pop().replace(".html","-verdiprofil-v2.json");a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});
  card.append(el("h3",x.profile.source.title),el("p",x.profile.source.scope),link,download);
