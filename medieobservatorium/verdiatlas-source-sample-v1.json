@@ -1,0 +1,377 @@
+{
+  "schema": 1,
+  "kind": "value-atlas-source-sample",
+  "version": "value-atlas-source-sample-v1",
+  "status": "single_review_provisional",
+  "atlas": {
+    "path": "medieobservatorium/verdiatlas-v1.json",
+    "blob": "70409398b6fd54294b095191647e8f63e508d7fa"
+  },
+  "policy": {
+    "auto_score": false,
+    "legacy_reclassification": false,
+    "unreviewed_is_absence": false,
+    "independent_review": false,
+    "article_profile_complete": false
+  },
+  "scope": "Utvalgte avsnitt–akse-prøver fra seks egne artikler. Originalfil og tekstbelegg kontrollert; ikke fullartikkelkoding, uavhengig dobbeltkoding eller kontroll av artiklenes eksterne faktapåstander.",
+  "sources": [
+    {
+      "path": "artikler/2026-11-10-pressen-ma-vaere-fri.html",
+      "blob": "09dc5516fe4a12a8462b1aedc3f18a395cbc5ca3",
+      "title": "Pressen må være fri – fri for storkapital og betalingsmurer",
+      "genre": "Kommentar"
+    },
+    {
+      "path": "artikler/2026-11-06-staten-bor-lage-ting-som-varer.html",
+      "blob": "f53a76faa4402ff8ca45029c5f57c2448f6ce4a5",
+      "title": "Kan staten lage produkter som varer lenger?",
+      "genre": "Kommentar"
+    },
+    {
+      "path": "artikler/2026-12-05-sannheten-ligger-ikke-i-midten-20261204.html",
+      "blob": "3cb815d9887dd7441ad8d2803e7b97b41f392463",
+      "title": "Sannheten ligger ikke nødvendigvis i midten",
+      "genre": "Klisjeanalyse"
+    },
+    {
+      "path": "artikler/2026-11-11-maskinene-laerer-aa-skrive.html",
+      "blob": "9ab23b7696ac31e93576b9bf896bb29db4142109",
+      "title": "Når maskinene lærer å skrive, mister de lærde sitt monopol",
+      "genre": "Kommentar"
+    },
+    {
+      "path": "artikler/2026-12-05-det-ble-gjort-feil-20261205.html",
+      "blob": "bbbbc4a22baf2ff4d1ef3fea5c128c475fb973af",
+      "title": "«Det ble gjort feil» – når den som handler, forsvinner fra setningen",
+      "genre": "Språkanalyse"
+    },
+    {
+      "path": "artikler/2026-11-10-nationaltheatret-gamle-munch-toyen.html",
+      "blob": "88d49ca7ec5810770cc7f0c4423d44c2387a5c36",
+      "title": "Nationaltheatret får en ny adresse på Tøyen – og to hjem for framtiden",
+      "genre": "Nyhetsanalyse"
+    }
+  ],
+  "records": [
+    {
+      "path": "artikler/2026-11-10-pressen-ma-vaere-fri.html",
+      "source_paragraph": 18,
+      "axis": "professional_integrity",
+      "decision": "support",
+      "evidence": "En journalist som løper eierens ærend, må tåle moralsk kritikk.",
+      "reason": "Redelig rolleutøvelse settes opp mot eierinteresser.",
+      "alternative": "Normativ kritikk, ikke dokumentasjon på at en bestemt journalist har handlet slik.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-11-10-pressen-ma-vaere-fri.html",
+      "source_paragraph": 34,
+      "axis": "editorial_independence",
+      "decision": "support",
+      "evidence": "En virkelig fri presse bør også være frigjort fra kapitalens makt.",
+      "reason": "Eksplisitt norm om uavhengighet av kapitalinteresser.",
+      "alternative": "Uttrykker forfatterens ideal, ikke en universell definisjon av pressefrihet.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-11-10-pressen-ma-vaere-fri.html",
+      "source_paragraph": 35,
+      "axis": "editorial_independence",
+      "decision": "support",
+      "evidence": "det journalistiske innholdet formes etter hva som gir størst økonomisk avkastning",
+      "reason": "Avviser økonomisk avkastning som styringsprinsipp for journalistisk innhold.",
+      "alternative": "Kritikk av innholdsavhengighet, ikke nødvendigvis av all kommersiell drift.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-11-10-pressen-ma-vaere-fri.html",
+      "source_paragraph": 38,
+      "axis": "self_correction",
+      "decision": "not_supported",
+      "evidence": "Ellefsen kan ha rett i mye av kritikken mot Choi.",
+      "reason": "Anerkjennelse av et motargument er ikke alene norm om å revidere egne vurderinger.",
+      "alternative": "Kan inngå i en bredere argumentasjon om åpenhet, men dette belegget er for svakt.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-11-06-staten-bor-lage-ting-som-varer.html",
+      "source_paragraph": 2,
+      "axis": "maintenance",
+      "decision": "support",
+      "evidence": "varer lenge, kan repareres og ikke koster mer enn nødvendig",
+      "reason": "Levetid og reparerbarhet uttrykkes som produktkrav.",
+      "alternative": "Norm om reparerbarhet, ikke dokumentasjon på at konkrete produkter oppfyller den.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-11-06-staten-bor-lage-ting-som-varer.html",
+      "source_paragraph": 4,
+      "axis": "long_term",
+      "decision": "support",
+      "evidence": "får programvareoppdateringer over lang tid, og som ikke er designet for rask utskifting",
+      "reason": "Prioriterer langsiktig støtte fremfor rask utskifting.",
+      "alternative": "Langsiktighet på produktnivå, ikke nødvendigvis ansvar mellom generasjoner.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-11-06-staten-bor-lage-ting-som-varer.html",
+      "source_paragraph": 11,
+      "axis": "source_criticism",
+      "decision": "support",
+      "evidence": "kildegrunnlag og etterprøvbarhet som sentrale krav",
+      "reason": "Kildegrunnlag og etterprøving gjøres til krav for offentlig KI.",
+      "alternative": "Foreslåtte krav, ikke målt ytelse.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-11-06-staten-bor-lage-ting-som-varer.html",
+      "source_paragraph": 18,
+      "axis": "competence",
+      "decision": "support",
+      "evidence": "Offentlige virksomheter må bygge opp kompetanse på produktutvikling, vedlikehold, sikkerhet og kvalitet.",
+      "reason": "Norm om institusjonell kompetanse.",
+      "alternative": "Politisk forslag, ikke etablert produksjonsmiljø.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-11-06-staten-bor-lage-ting-som-varer.html",
+      "source_paragraph": 35,
+      "axis": "long_term",
+      "decision": "support",
+      "evidence": "et begrenset, reparerbart og langsiktig forvaltet grunnsortiment",
+      "reason": "Langsiktig forvaltning formuleres som en del av forslagets kjerne.",
+      "alternative": "Ikke et kostnadsestimat eller bevis på bedre kvalitet.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-11-06-staten-bor-lage-ting-som-varer.html",
+      "source_paragraph": 36,
+      "axis": "source_criticism",
+      "decision": "support",
+      "evidence": "åpne ressursregnskap, uavhengige kvalitetskontroller",
+      "reason": "Krav om uavhengig kontroll av kvalitet og åpent ressursgrunnlag.",
+      "alternative": "Norm om etterprøvbarhet, ikke faktiske resultater fra kontroll.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-11-06-staten-bor-lage-ting-som-varer.html",
+      "source_paragraph": 38,
+      "axis": "material_capacity",
+      "decision": "support",
+      "evidence": "fellesskapet skal ha kapasitet til å utvikle et gjennomtenkt grunnsortiment av varer og tjenester",
+      "reason": "Faktisk utviklings- og leveranseevne prioriteres.",
+      "alternative": "Ikke dokumentasjon på eksisterende offentlig produksjonskapasitet.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-12-05-sannheten-ligger-ikke-i-midten-20261204.html",
+      "source_paragraph": 4,
+      "axis": "truth",
+      "decision": "support",
+      "evidence": "Den andre krever dokumentasjon.",
+      "reason": "Skiller sannhetssøking fra forhandling og krever dokumentasjon.",
+      "alternative": "Ikke et argument mot politiske kompromisser.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-12-05-sannheten-ligger-ikke-i-midten-20261204.html",
+      "source_paragraph": 6,
+      "axis": "professional_integrity",
+      "decision": "support",
+      "evidence": "journalisten har et selvstendig ansvar for å undersøke påstandene",
+      "reason": "Norm om journalistens faglige ansvar.",
+      "alternative": "Belegget støtter en profesjonell norm; artikkelens eksterne PFU-referanser er ikke kontrollert her.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-12-05-sannheten-ligger-ikke-i-midten-20261204.html",
+      "source_paragraph": 8,
+      "axis": "truth",
+      "decision": "support",
+      "evidence": "Vi må skille dokumentert kunnskap fra ubesvarte spørsmål.",
+      "reason": "Krav om presis epistemisk status.",
+      "alternative": "Ingen påstand om at alle refererte fakta er kontrollert i denne runden.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-12-05-sannheten-ligger-ikke-i-midten-20261204.html",
+      "source_paragraph": 16,
+      "axis": "self_correction",
+      "decision": "support",
+      "evidence": "Det er mulig å være åpen for flere syn uten å betrakte alle påstander som like godt begrunnet.",
+      "reason": "Åpenhet for motargumenter kombineres med evidenskrav.",
+      "alternative": "Støtter intellektuell åpenhet, ikke plikt til å godta alle syn.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-12-05-sannheten-ligger-ikke-i-midten-20261204.html",
+      "source_paragraph": 17,
+      "axis": "truth",
+      "decision": "support",
+      "evidence": "Sannheten må undersøkes, uansett hvor den befinner seg i forhold til våre standpunkter.",
+      "reason": "Eksplisitt sannhetsforpliktelse uavhengig av eget standpunkt.",
+      "alternative": "Normativ formulering, ikke en vurdering av artikkelens faktiske sannhetsgehalt.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-11-11-maskinene-laerer-aa-skrive.html",
+      "source_paragraph": 15,
+      "axis": "authenticity",
+      "decision": "not_supported",
+      "evidence": "Et slikt detektorutslag er ikke et sikkert mål på hvem som har formet historien, argumentene eller den ferdige teksten.",
+      "reason": "Advarer mot usikker attribusjon, men uttrykker ikke eksplisitt krav om åpenhet om opphav.",
+      "alternative": "Kan være relevant for autentisitetsdebatten uten å være et positivt normbelegg.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-11-11-maskinene-laerer-aa-skrive.html",
+      "source_paragraph": 19,
+      "axis": "authenticity",
+      "decision": "not_supported",
+      "evidence": "hvilke forventninger leserne skal kunne ha",
+      "reason": "Anerkjenner temaet, men presiserer ikke en norm om åpenhet om forfatterskap.",
+      "alternative": "Konteksten argumenterer primært for kvalitetsvurdering.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-11-11-maskinene-laerer-aa-skrive.html",
+      "source_paragraph": 23,
+      "axis": "source_criticism",
+      "decision": "support",
+      "evidence": "hvor godt den er begrunnet",
+      "reason": "Begrunnelse gis forrang i kvalitetsvurdering av tekst.",
+      "alternative": "Ikke en full metode for kildekontroll.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-11-11-maskinene-laerer-aa-skrive.html",
+      "source_paragraph": 28,
+      "axis": "source_criticism",
+      "decision": "support",
+      "evidence": "Det stiller større krav til kildekritikk, etterprøving og selvstendig dømmekraft, ikke mindre.",
+      "reason": "Eksplisitt norm om kritisk vurdering av modellens påstander.",
+      "alternative": "Ikke dokumentasjon på at artikkelen oppfyller normen.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-11-11-maskinene-laerer-aa-skrive.html",
+      "source_paragraph": 33,
+      "axis": "professional_integrity",
+      "decision": "support",
+      "evidence": "Mennesket må fortsatt ta ansvar for påstandene.",
+      "reason": "Plasserer faglig ansvar hos mennesket ved KI-assistert skriving.",
+      "alternative": "Ansvar for påstander er ikke identisk med krav om å deklarere verktøybruk.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-11-11-maskinene-laerer-aa-skrive.html",
+      "source_paragraph": 35,
+      "axis": "democracy",
+      "decision": "support",
+      "evidence": "er det en demokratisk mulighet",
+      "reason": "Formidler at bredere tilgang til faglig språk gir demokratisk deltakelsesmulighet.",
+      "alternative": "Norm om adgang til offentlig debatt, ikke målt deltakelseseffekt.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-12-05-det-ble-gjort-feil-20261205.html",
+      "source_paragraph": 15,
+      "axis": "historical_memory",
+      "decision": "not_supported",
+      "evidence": "Eksempelet viser verdien av presis ansvarsplassering.",
+      "reason": "Historisk eksempel anvendes analytisk; ingen selvstendig norm om kollektiv hukommelse.",
+      "alternative": "Historisk læring kan være relevant, men er ikke eksplisitt her.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-12-05-det-ble-gjort-feil-20261205.html",
+      "source_paragraph": 18,
+      "axis": "rule_of_law",
+      "decision": "support",
+      "evidence": "begrunnelsen må være mer enn en meddelelse om resultatet",
+      "reason": "Norm om forståelig begrunnelse for dem som berøres av vedtak.",
+      "alternative": "Ikke dom om lovligheten av konkrete vedtak.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-12-05-det-ble-gjort-feil-20261205.html",
+      "source_paragraph": 19,
+      "axis": "truth",
+      "decision": "support",
+      "evidence": "bør ikke utpeke en ansvarlig aktør bare for å få en aktiv setning",
+      "reason": "Redelighet om ukjent ansvar prioriteres foran språklig form.",
+      "alternative": "Avgrenset norm om journalistisk presisjon.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-12-05-det-ble-gjort-feil-20261205.html",
+      "source_paragraph": 23,
+      "axis": "truth",
+      "decision": "support",
+      "evidence": "bør skille mellom det som skjedde, årsakene som er dokumentert, ansvarsforholdene og tiltakene som skal gjennomføres",
+      "reason": "Krav om å skille dokumenterte årsaker fra øvrige opplysninger.",
+      "alternative": "Norm om presisjon, ikke verifisering av eksterne årsakspåstander.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-12-05-det-ble-gjort-feil-20261205.html",
+      "source_paragraph": 25,
+      "axis": "self_correction",
+      "decision": "not_supported",
+      "evidence": "hvem som har mulighet og ansvar for å rette det opp",
+      "reason": "Rette opp institusjonell svikt er ikke nødvendigvis intellektuell selvkorreksjon.",
+      "alternative": "Kan kodes som ansvarliggjøring i annen akse.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-11-10-nationaltheatret-gamle-munch-toyen.html",
+      "source_paragraph": 6,
+      "axis": "cultural_continuity",
+      "decision": "not_supported",
+      "evidence": "den gamle bygningen ved Johanne Dybwads plass skal bevares og settes i stand",
+      "reason": "Gjengir en plan om bevaring; ikke nødvendigvis redaksjonens normative støtte.",
+      "alternative": "Kan være belegg for aktørens kulturpolitikk, men ikke uten videre for tekstens egen norm.",
+      "voice": "reported",
+      "status": "single_review_provisional"
+    },
+    {
+      "path": "artikler/2026-11-10-nationaltheatret-gamle-munch-toyen.html",
+      "source_paragraph": 38,
+      "axis": "source_criticism",
+      "decision": "support",
+      "evidence": "bør følges opp med kommunen, teateret og dem det gjelder",
+      "reason": "Redaksjonell oppfordring om videre kildeinnhenting.",
+      "alternative": "Krav om oppfølging, ikke dokumentasjon på at den er gjennomført.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    }
+  ]
+}
