@@ -25,3 +25,9 @@ test("V27 eldre kandidater beholder kildehistorikk og dokumentert tilgang",()=>{
 
 
 test("V28 SSB-etterkontroll har kildehistorikk og bevart sammendrag",()=>{const audit=read("redaksjon/atlas-kildeetterkontroll-v28.json");assert.equal(audit.entries.length,11);for(const e of audit.entries){const c=reg.candidates.find(x=>x.id===e.candidate_id);assert.ok(c);assert.deepEqual(c.sources,e.new_sources);assert.equal(c.summary,e.previous_summary);assert.equal(candidateAccess(c),"access_documented");}});
+
+
+test("V29 KPI-etterkontroll bevarer tidligere kilder",()=>{const audit=read("redaksjon/atlas-kildeetterkontroll-v29.json");assert.equal(audit.entries.length,8);for(const e of audit.entries){const c=reg.candidates.find(x=>x.id===e.candidate_id);assert.ok(c);assert.deepEqual(c.sources,e.new_sources);assert.equal(c.summary,e.previous_summary);assert.equal(candidateAccess(c),"access_documented");}});
+
+
+test("V30 lønnsbegreper er kildebelagt og ikke redaksjonelt godkjent",()=>{for(const id of ["samfunnsatlas:maanedsloenn","samfunnsatlas:avtalt-maanedsloenn","samfunnsatlas:heltidsekvivalent-loenn","samfunnsatlas:medianloenn","samfunnsatlas:gjennomsnittsloenn","samfunnsatlas:loenn-sektor","samfunnsatlas:loenn-yrke","samfunnsatlas:loenn-naering","samfunnsatlas:paaloept-aarsloenn","samfunnsatlas:realloenn","samfunnsatlas:bruktbolig-prisindeks","samfunnsatlas:boliglaan-rente-ny-utestaaende"]){const c=reg.candidates.find(x=>x.id===id);assert.ok(c);assert.equal(candidateAccess(c),"access_documented");assert.equal(c.aha_analysis,"not_run");}});
