@@ -4546,6 +4546,495 @@
       "related_candidates": [
         "konfliktatlas:ucdp-voldskategorier"
       ]
+    },
+    {
+      "id": "kunstatlas:kulturbarometer-utvalg",
+      "atlas_id": "kunstatlas",
+      "key": "kulturbarometer-utvalg",
+      "title": "Kulturbarometerets undersøkelsesgrunnlag",
+      "topic": "Kulturtilbud",
+      "summary": "Kulturbarometeret er en spørreundersøkelse om kulturbruk, fra 2021 med et hovedutvalg på 6 000 personer fra ni år og oppover. Utvalgsestimater må skilles fra institusjonenes registrerte besøkstall.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+          "supports": "Om statistikken: populasjon og utvalg"
+        }
+      ],
+      "related_article": {
+        "title": "Kulturkirke for hvem?",
+        "url": "artikler/2025-10-16-kulturkirke-for-hvem.html",
+        "date": "2025-10-16"
+      },
+      "related_candidates": [
+        "kunstatlas:kommunale-kulturskoler"
+      ]
+    },
+    {
+      "id": "kunstatlas:kulturbarometer-metodeskifte",
+      "atlas_id": "kunstatlas",
+      "key": "kulturbarometer-metodeskifte",
+      "title": "Metodeskifte i kulturbruksundersøkelsen",
+      "topic": "Kulturtilbud",
+      "summary": "Fra 2021 er kulturbruksundersøkelsen separat fra mediebruksundersøkelsen og gjennomføres annethvert år med telefon eller web. Tidligere ble telefonintervjuer fordelt på fire måneder i undersøkelsesåret.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+          "supports": "Datainnsamling og hyppighet"
+        }
+      ],
+      "related_article": {
+        "title": "Kulturkirke for hvem?",
+        "url": "artikler/2025-10-16-kulturkirke-for-hvem.html",
+        "date": "2025-10-16"
+      },
+      "related_candidates": [
+        "kunstatlas:kulturbarometer-utvalg"
+      ]
+    },
+    {
+      "id": "kunstatlas:kulturbarometer-bibliotek",
+      "atlas_id": "kunstatlas",
+      "key": "kulturbarometer-bibliotek",
+      "title": "Befolkningens bruk av folkebibliotek",
+      "topic": "Litteratur",
+      "summary": "I 2025 oppga 49 prosent av personer fra ni år og oppover at de hadde brukt folkebiblioteket i løpet av de foregående tolv månedene. Dette er en andel personer, ikke antall utlån.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+          "supports": "Tabell 1: folkebibliotek"
+        }
+      ],
+      "related_article": {
+        "title": "Sjelesorg – stillheten som samtale",
+        "url": "artikler/2025-10-24-sjelesorg-stillheten-som-samtale.html",
+        "date": "2025-10-24"
+      },
+      "related_candidates": [
+        "kunstatlas:folkebibliotek-bokutlaan",
+        "kunstatlas:kulturbarometer-utvalg"
+      ]
+    },
+    {
+      "id": "kunstatlas:kulturbarometer-scenekunst",
+      "atlas_id": "kunstatlas",
+      "key": "kulturbarometer-scenekunst",
+      "title": "Bruk av scenekunsttilbud",
+      "topic": "Scenekunst",
+      "summary": "Kulturbarometeret skiller teater, musikal eller revy fra opera og ballett eller danseforestillinger. En person kan ha brukt flere av tilbudene; prosentandelene skal ikke summeres.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+          "supports": "Tabell 1: scenekunstkategorier"
+        }
+      ],
+      "related_article": {
+        "title": "Nationaltheatret får biscener på Tøyen",
+        "url": "artikler/2026-11-10-nationaltheatret-gamle-munch-toyen.html",
+        "date": "2026-11-10"
+      },
+      "related_candidates": [
+        "kunstatlas:kulturbarometer-utvalg"
+      ]
+    },
+    {
+      "id": "kunstatlas:kulturbarometer-konsert-festival",
+      "atlas_id": "kunstatlas",
+      "key": "kulturbarometer-konsert-festival",
+      "title": "Konsert- og festivalbruk",
+      "topic": "Musikk",
+      "summary": "I Kulturbarometeret 2025 oppga henholdsvis 60 og 32 prosent at de hadde brukt konsert- og festivaltilbud i løpet av de siste tolv månedene.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+          "supports": "Tabell 1: konsert og festival"
+        }
+      ],
+      "related_article": {
+        "title": "Juleroser – en levende norsk juletradisjon",
+        "url": "artikler/2026-12-08-juleroser-20261203.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "kunstatlas:kulturbarometer-utvalg"
+      ]
+    },
+    {
+      "id": "kunstatlas:kulturbarometer-museum-kunst",
+      "atlas_id": "kunstatlas",
+      "key": "kulturbarometer-museum-kunst",
+      "title": "Museum og kunstutstilling i kulturbarometeret",
+      "topic": "Visuell kunst",
+      "summary": "I 2025 oppga 46 prosent museumsbruk og 26 prosent bruk av kunstutstillinger. Undersøkelsen rapporterer separate tilbudskategorier, ikke nødvendigvis gjensidig utelukkende grupper.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+          "supports": "Tabell 1: museum og kunstutstilling"
+        }
+      ],
+      "related_article": {
+        "title": "Guggenheim Abu Dhabi åpner – et nytt kapittel i moderne kunst",
+        "url": "artikler/2026-12-13-guggenheim-abu-dhabi-aapner-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "kunstatlas:kulturbarometer-utvalg"
+      ]
+    },
+    {
+      "id": "kunstatlas:museum-statistikk-populasjon",
+      "atlas_id": "kunstatlas",
+      "key": "museum-statistikk-populasjon",
+      "title": "Rapporterende museer og samlinger",
+      "topic": "Visuell kunst",
+      "summary": "SSBs museumstabell omfatter 102 museer i 2023 og 98 i 2025. Endringer i antall rapporterende enheter kan påvirke sammenligninger.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/museum-og-samlingar",
+          "supports": "Tabell 1 og fotnote 1"
+        }
+      ],
+      "related_article": {
+        "title": "Guggenheim Abu Dhabi åpner – et nytt kapittel i moderne kunst",
+        "url": "artikler/2026-12-13-guggenheim-abu-dhabi-aapner-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "kunstatlas:kulturbarometer-museum-kunst"
+      ]
+    },
+    {
+      "id": "kunstatlas:museum-besok-metodebrudd-2025",
+      "atlas_id": "kunstatlas",
+      "key": "museum-besok-metodebrudd-2025",
+      "title": "Metodebrudd i museumsbesøk 2025",
+      "topic": "Visuell kunst",
+      "summary": "I 2025 ble skillet mellom enkelt- og gruppebesøk erstattet av besøk fra voksne og barn eller unge. SSB advarer mot direkte sammenligning av totalt besøk mellom 2024 og 2025.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/museum-og-samlingar",
+          "supports": "Tabell 1, fotnote 2"
+        }
+      ],
+      "related_article": {
+        "title": "Guggenheim Abu Dhabi åpner – et nytt kapittel i moderne kunst",
+        "url": "artikler/2026-12-13-guggenheim-abu-dhabi-aapner-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "kunstatlas:museum-statistikk-populasjon"
+      ]
+    },
+    {
+      "id": "kunstatlas:museum-aarsverk",
+      "atlas_id": "kunstatlas",
+      "key": "museum-aarsverk",
+      "title": "Årsverk ved museer",
+      "topic": "Visuell kunst",
+      "summary": "Museumsstatistikken skiller alle årsverk fra lønnede årsverk og årsverk i faste stillinger. Årsverk må ikke leses som antall ansatte personer.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/museum-og-samlingar",
+          "supports": "Tabell 2, årsverk"
+        }
+      ],
+      "related_article": {
+        "title": "Guggenheim Abu Dhabi åpner – et nytt kapittel i moderne kunst",
+        "url": "artikler/2026-12-13-guggenheim-abu-dhabi-aapner-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "kunstatlas:museum-statistikk-populasjon"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:idrettslag-ssb-serie",
+      "atlas_id": "sportsstatistikk",
+      "key": "idrettslag-ssb-serie",
+      "title": "Idrettslag i SSBs historiske oversikt",
+      "topic": "Idrettspolitikk",
+      "summary": "SSBs kulturstatistikk gjengir NIF-tall med antall lag per år. Tabellen har 7 359 lag for 2025 og dokumenterer historiske revisjoner; endring i antall rapporterte lag er ikke nødvendigvis antall opprettelser eller nedleggelser.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/idrett-og-friluftsliv/tabeller/tabell-1-antall-idrettslag-og-medlemskap-etter-idrettskrets",
+          "supports": "Tabell 1 og fotnote 2"
+        }
+      ],
+      "related_article": {
+        "title": "Idrettens ledere har i iveren mistet fokus på barna.",
+        "url": "artikler/2025-10-18-nar-systemet-begynner-a-styre-oss.html",
+        "date": "2025-10-18"
+      },
+      "related_candidates": [
+        "sportsstatistikk:nif-idrettsraad"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:idrett-medlemskap-ssb-serie",
+      "atlas_id": "sportsstatistikk",
+      "key": "idrett-medlemskap-ssb-serie",
+      "title": "Medlemskap som statistisk enhet",
+      "topic": "Idrettspolitikk",
+      "summary": "SSBs oversikt summerer klubbmedlemskap. Samme person kan ha flere medlemskap. Serien skal bevares med sin egen kilde og årsetikett, ikke blandes ukritisk med NIFs årsrapporter.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/idrett-og-friluftsliv/tabeller/tabell-1-antall-idrettslag-og-medlemskap-etter-idrettskrets",
+          "supports": "Tabell 1, fotnote 1"
+        }
+      ],
+      "related_article": {
+        "title": "Idrettens ledere har i iveren mistet fokus på barna.",
+        "url": "artikler/2025-10-18-nar-systemet-begynner-a-styre-oss.html",
+        "date": "2025-10-18"
+      },
+      "related_candidates": [
+        "sportsstatistikk:nif-medlemskap-2024"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:idrett-medlemskap-alder",
+      "atlas_id": "sportsstatistikk",
+      "key": "idrett-medlemskap-alder",
+      "title": "Aldersgrupper i medlemskapsstatistikken",
+      "topic": "Idrettspolitikk",
+      "summary": "Oversikten deler medlemskap etter kjønn og alder: 0–12, 13–19 og 20 år eller eldre. Den teller ikke unike barn, ungdommer eller voksne.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/idrett-og-friluftsliv/tabeller/tabell-1-antall-idrettslag-og-medlemskap-etter-idrettskrets",
+          "supports": "Tabell 1, kolonneoverskrifter"
+        }
+      ],
+      "related_article": {
+        "title": "Idrettens ledere har i iveren mistet fokus på barna.",
+        "url": "artikler/2025-10-18-nar-systemet-begynner-a-styre-oss.html",
+        "date": "2025-10-18"
+      },
+      "related_candidates": [
+        "sportsstatistikk:idrett-medlemskap-ssb-serie"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:idrett-arrangement-kulturbarometer",
+      "atlas_id": "sportsstatistikk",
+      "key": "idrett-arrangement-kulturbarometer",
+      "title": "Publikumsbruk av idrettsarrangementer",
+      "topic": "Idrettspolitikk",
+      "summary": "Kulturbarometeret registrerer andelen fra ni år og oppover som har besøkt idrettsarrangementer de siste tolv månedene. Publikumsbruk er en annen størrelse enn medlemskap og egenaktivitet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+          "supports": "Tabell 1, idrettsarrangement"
+        }
+      ],
+      "related_article": {
+        "title": "Idrettens ledere har i iveren mistet fokus på barna.",
+        "url": "artikler/2025-10-18-nar-systemet-begynner-a-styre-oss.html",
+        "date": "2025-10-18"
+      },
+      "related_candidates": [
+        "sportsstatistikk:idrett-medlemskap-ssb-serie"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:idrett-egenaktivitet-2024",
+      "atlas_id": "sportsstatistikk",
+      "key": "idrett-egenaktivitet-2024",
+      "title": "Organisert og uorganisert trening",
+      "topic": "Idrettspolitikk",
+      "summary": "SSBs levekårsundersøkelse 2024 skiller trening med idrettslag fra trening alene, sammen med andre og på treningssenter. Kategoriene kan overlappe.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/idrett-og-friluftsliv/statistikk/idrett-og-friluftsliv-levekarsundersokelsen",
+          "supports": "Tabell: organisert og uorganisert trening, 16 år og over"
+        }
+      ],
+      "related_article": {
+        "title": "Idrettens ledere har i iveren mistet fokus på barna.",
+        "url": "artikler/2025-10-18-nar-systemet-begynner-a-styre-oss.html",
+        "date": "2025-10-18"
+      },
+      "related_candidates": [
+        "sportsstatistikk:idrett-medlemskap-ssb-serie"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:idrett-trening-alene-2024",
+      "atlas_id": "sportsstatistikk",
+      "key": "idrett-trening-alene-2024",
+      "title": "Trening alene og med idrettslag i 2024",
+      "topic": "Idrettspolitikk",
+      "summary": "I levekårsundersøkelsen 2024 oppga 80 prosent av personer fra 16 år at de hadde trent alene, mens 11,4 prosent hadde trent med et idrettslag. Dette er selvrapportert aktivitet, ikke klubbregisterdata.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/idrett-og-friluftsliv/statistikk/idrett-og-friluftsliv-levekarsundersokelsen",
+          "supports": "Organisert og uorganisert trening, 2024"
+        }
+      ],
+      "related_article": {
+        "title": "Idrettens ledere har i iveren mistet fokus på barna.",
+        "url": "artikler/2025-10-18-nar-systemet-begynner-a-styre-oss.html",
+        "date": "2025-10-18"
+      },
+      "related_candidates": [
+        "sportsstatistikk:idrett-egenaktivitet-2024"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:idrett-trening-konkurranse-2024",
+      "atlas_id": "sportsstatistikk",
+      "key": "idrett-trening-konkurranse-2024",
+      "title": "Idrettskonkurranse som egenaktivitet",
+      "topic": "Idrettspolitikk",
+      "summary": "I samme levekårsundersøkelse rapporterte 9,9 prosent av personer fra 16 år deltakelse i idrettskonkurranse. Det må ikke forveksles med å være tilskuer.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/idrett-og-friluftsliv/statistikk/idrett-og-friluftsliv-levekarsundersokelsen",
+          "supports": "Organisert og uorganisert trening, konkurransedeltakelse"
+        }
+      ],
+      "related_article": {
+        "title": "Idrettens ledere har i iveren mistet fokus på barna.",
+        "url": "artikler/2025-10-18-nar-systemet-begynner-a-styre-oss.html",
+        "date": "2025-10-18"
+      },
+      "related_candidates": [
+        "sportsstatistikk:idrett-egenaktivitet-2024",
+        "sportsstatistikk:idrett-arrangement-kulturbarometer"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:fotball-innkast-2025-26",
+      "atlas_id": "sportsstatistikk",
+      "key": "fotball-innkast-2025-26",
+      "title": "Innkast – regelutgave 2025/26",
+      "topic": "Fotball",
+      "summary": "Når hele ballen passerer sidelinjen, får motstanderlaget til spilleren som sist berørte ballen innkast. Dette er en egen igangsetting, ikke et frispark.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "IFAB",
+          "url": "https://theifab.com/laws/2025-26/the-throw-in/",
+          "supports": "Regel 15, innledning"
+        }
+      ],
+      "related_article": {
+        "title": "Ronaldo var en gigant. Men hvem tok løpene for ham?",
+        "url": "artikler/2026-11-05-ronaldo-landslagsavskjed.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "sportsstatistikk:fotball-ball-i-spill-2025-26"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:fotball-direkte-innkast-maal-2025-26",
+      "atlas_id": "sportsstatistikk",
+      "key": "fotball-direkte-innkast-maal-2025-26",
+      "title": "Direkte mål fra innkast – 2025/26",
+      "topic": "Fotball",
+      "summary": "Mål kan ikke scores direkte fra innkast. Ball direkte i motstandernes mål gir målspark; ball direkte i eget mål gir hjørnespark.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "IFAB",
+          "url": "https://theifab.com/laws/2025-26/the-throw-in/",
+          "supports": "Regel 15, innledning"
+        }
+      ],
+      "related_article": {
+        "title": "Ronaldo var en gigant. Men hvem tok løpene for ham?",
+        "url": "artikler/2026-11-05-ronaldo-landslagsavskjed.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "sportsstatistikk:fotball-innkast-2025-26",
+        "sportsstatistikk:fotball-offside-unntak-2025-26"
+      ]
     }
   ]
 }
