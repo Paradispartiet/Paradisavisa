@@ -10052,6 +10052,520 @@
       "related_candidates": [
         "samfunnsatlas:nr-bni"
       ]
+    },
+    {
+      "id": "samfunnsatlas:nr-timeverk-arkiv-2004-2012",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-timeverk-arkiv-2004-2012",
+      "title": "Historisk arbeidsinnsats 2004–2012",
+      "topic": "Historisk arbeidsinnsats og produktivitet",
+      "summary": "Arkivtabell 96195 viser faktisk utførte timeverk i millioner etter næring. Denne kildeutgaven skal ikke blandes med reviderte nasjonalregnskapsserier.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/96195/utf%C3%B8rt-timeverk-etter-hovedn%C3%A6ring.l%C3%B8nnstakere-og-selvstendige.millioner",
+          "supports": "Arkivtabell 96195, 2004–2012",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-timeverk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-produktivitet-arkiv-2004-2012",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-produktivitet-arkiv-2004-2012",
+      "title": "Historisk timeverksproduktivitet 2004–2012",
+      "topic": "Historisk arbeidsinnsats og produktivitet",
+      "summary": "Arkivtabell 96200 viser årlig volumendring i bruttoprodukt per timeverk. Boligtjenester for egen bolig har ingen oppgitte produktivitetsverdier.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/96200/bruttoprodukt-per-utf%C3%B8rte-timeverk-etter-hovedn%C3%A6ring.%C3%A5rlig-volumendring-i-prosent",
+          "supports": "Arkivtabell 96200, 2004–2012",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-produktivitet"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-produktivitet-arkiv-2011-2016",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-produktivitet-arkiv-2011-2016",
+      "title": "Historisk timeverksproduktivitet 2011–2016",
+      "topic": "Historisk arbeidsinnsats og produktivitet",
+      "summary": "Arkivtabell 294875 gir en separat kildeutgave med overlappende år 2011–2012. 2016 er foreløpig i tabellen. Overlapp beholdes med separat kildeidentitet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/294875/bruttoprodukt-per-utforte-timeverk-etter-hovednaering.arlig-volumendring-i-prosent",
+          "supports": "Arkivtabell 294875, fotnote 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-produktivitet-arkiv-2004-2012"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-timeverk-kalender",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-timeverk-kalender",
+      "title": "Kalendereffekt i arbeidsinnsatsen",
+      "topic": "Historisk arbeidsinnsats og produktivitet",
+      "summary": "Antall faktisk utførte timer påvirkes av skuddår og hvordan helligdager faller. En årlig endring er derfor ikke nødvendigvis en endring i normal arbeidstid.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/a/metadata/conceptvariable/vardok/1794/nb",
+          "supports": "Definisjon av utførte timeverk",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-timeverk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-produktivitet-boligtjenester",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-produktivitet-boligtjenester",
+      "title": "Boligtjenester uten målt arbeidsinnsats",
+      "topic": "Historisk arbeidsinnsats og produktivitet",
+      "summary": "Beregnet produksjon fra selveide boliger har per definisjon ingen arbeidsinnsats. Manglende produktivitetsrater i arkivtabellene er ikke nullvekst.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer",
+          "supports": "Avgrensning, boligtjenester",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-produktivitet-avgrensning"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-produktivitet-grunnrente",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-produktivitet-grunnrente",
+      "title": "Grunnrente og produktivitetsnivå",
+      "topic": "Historisk arbeidsinnsats og produktivitet",
+      "summary": "Utvinning av olje og gass påvirkes av verdien av naturressursene. SSBs særberegninger av produktivitet utelater derfor denne aktiviteten.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer",
+          "supports": "Avgrensning, grunnrente",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-produktivitet-avgrensning"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-produktivitet-revisjon",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-produktivitet-revisjon",
+      "title": "Revisjoner av produktivitetsseriene",
+      "topic": "Historisk arbeidsinnsats og produktivitet",
+      "summary": "SSB opplyser om tilbakegående revisjoner i 2019, 2022 og 2024. Oppdateringen 29. januar 2026 bygger på hovedrevisjonen 2024; eldre arkivtabeller representerer andre dataversjoner.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer",
+          "supports": "Innledning, revisjoner",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-produktivitet-arkiv-2011-2016"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-produktivitet-kostnadsandel",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-produktivitet-kostnadsandel",
+      "title": "Kapitalens kostnadsandel i TFP",
+      "topic": "Historisk arbeidsinnsats og produktivitet",
+      "summary": "I vekstregnskapet trekkes et bidrag fra kapitalintensitet vektet med kapitalens kostnadsandel fra veksten i arbeidsproduktivitet. Resten er TFP.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer",
+          "supports": "Total faktorproduktivitet, formel",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-tfp",
+        "samfunnsatlas:nr-kapitalintensitet"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-produktivitet-usikkerhet",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-produktivitet-usikkerhet",
+      "title": "Usikkerhet i produktivitetsmåling",
+      "topic": "Historisk arbeidsinnsats og produktivitet",
+      "summary": "Produktivitetsratene arver måleusikkerhet i produksjons- og innsatsmålene; særlig oppdeling av tjenesteproduksjon i pris og volum er krevende.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer",
+          "supports": "Kort om tallene",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-produktivitet"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-09174-omfang",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-09174-omfang",
+      "title": "Statistikkbankens tabell 09174",
+      "topic": "Historisk arbeidsinnsats og produktivitet",
+      "summary": "Tabellens offentlige katalog identifiserer lønn, sysselsetting og produktivitet etter næring og år 1970–2025. Det fullstendige datauttrekket var utilgjengelig; ikke registrert som importerte observasjoner.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/statbank/table/09174",
+          "supports": "Tabellens tittel og katalogopplysninger",
+          "access": "search_excerpt"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-arbeidskraftregnskap",
+        "samfunnsatlas:nr-produktivitet"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-perioder-ap-marked",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-perioder-ap-marked",
+      "title": "Arbeidskraftproduktivitet – Markedsrettet fastlandsvirksomhet uten boligtjenester",
+      "topic": "Historisk arbeidsinnsats og produktivitet",
+      "summary": "Gjennomsnittlige årlige vekstrater i avgrensede flerårsperioder: 1973–1983: 2,6 %; 1984–1991: 2,2 %; 1992–2003: 2,8 %; 2004–2011: 1,7 %; 2012–2016: 1,3 %; 2017–2024: 0,9 %. Dette er ikke seks enkeltårsverdier.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer/tabell-1.produktivitetsvekst-over-perioder-i-markedsrettede-fastlandsnaeringer.gjennomsnittlige-arlige-vekstrater.prosent",
+          "supports": "Tabell 1, oppdatert 29. januar 2026",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-produktivitet",
+        "samfunnsatlas:nr-produktivitet-revisjon"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-perioder-tfp-marked",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-perioder-tfp-marked",
+      "title": "Total faktorproduktivitet – Markedsrettet fastlandsvirksomhet uten boligtjenester",
+      "topic": "Historisk arbeidsinnsats og produktivitet",
+      "summary": "Gjennomsnittlige årlige vekstrater i avgrensede flerårsperioder: 1973–1983: 1,1 %; 1984–1991: 1,5 %; 1992–2003: 2,2 %; 2004–2011: 1,2 %; 2012–2016: 1 %; 2017–2024: 0,4 %. Dette er ikke seks enkeltårsverdier.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer/tabell-1.produktivitetsvekst-over-perioder-i-markedsrettede-fastlandsnaeringer.gjennomsnittlige-arlige-vekstrater.prosent",
+          "supports": "Tabell 1, oppdatert 29. januar 2026",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-tfp",
+        "samfunnsatlas:nr-produktivitet-revisjon"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-perioder-ap-industri",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-perioder-ap-industri",
+      "title": "Arbeidskraftproduktivitet – Industri",
+      "topic": "Historisk arbeidsinnsats og produktivitet",
+      "summary": "Gjennomsnittlige årlige vekstrater i avgrensede flerårsperioder: 1973–1983: 2,7 %; 1984–1991: 2,1 %; 1992–2003: 2,1 %; 2004–2011: 1,8 %; 2012–2016: 0,9 %; 2017–2024: 0,9 %. Dette er ikke seks enkeltårsverdier.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer/tabell-1.produktivitetsvekst-over-perioder-i-markedsrettede-fastlandsnaeringer.gjennomsnittlige-arlige-vekstrater.prosent",
+          "supports": "Tabell 1, oppdatert 29. januar 2026",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-produktivitet",
+        "samfunnsatlas:nr-produktivitet-revisjon"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-perioder-tfp-industri",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-perioder-tfp-industri",
+      "title": "Total faktorproduktivitet – Industri",
+      "topic": "Historisk arbeidsinnsats og produktivitet",
+      "summary": "Gjennomsnittlige årlige vekstrater i avgrensede flerårsperioder: 1973–1983: 1,5 %; 1984–1991: 1,2 %; 1992–2003: 1,6 %; 2004–2011: 1,6 %; 2012–2016: 0,7 %; 2017–2024: 0,7 %. Dette er ikke seks enkeltårsverdier.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer/tabell-1.produktivitetsvekst-over-perioder-i-markedsrettede-fastlandsnaeringer.gjennomsnittlige-arlige-vekstrater.prosent",
+          "supports": "Tabell 1, oppdatert 29. januar 2026",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-tfp",
+        "samfunnsatlas:nr-produktivitet-revisjon"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-perioder-ap-varer",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-perioder-ap-varer",
+      "title": "Arbeidskraftproduktivitet – Andre vareproduserende fastlandsnæringer",
+      "topic": "Historisk arbeidsinnsats og produktivitet",
+      "summary": "Gjennomsnittlige årlige vekstrater i avgrensede flerårsperioder: 1973–1983: 3,5 %; 1984–1991: 3,6 %; 1992–2003: 1,9 %; 2004–2011: 1,7 %; 2012–2016: 0,5 %; 2017–2024: −0,9 %. Dette er ikke seks enkeltårsverdier.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer/tabell-1.produktivitetsvekst-over-perioder-i-markedsrettede-fastlandsnaeringer.gjennomsnittlige-arlige-vekstrater.prosent",
+          "supports": "Tabell 1, oppdatert 29. januar 2026",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-produktivitet",
+        "samfunnsatlas:nr-produktivitet-revisjon"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-perioder-tfp-varer",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-perioder-tfp-varer",
+      "title": "Total faktorproduktivitet – Andre vareproduserende fastlandsnæringer",
+      "topic": "Historisk arbeidsinnsats og produktivitet",
+      "summary": "Gjennomsnittlige årlige vekstrater i avgrensede flerårsperioder: 1973–1983: 2,4 %; 1984–1991: 2,6 %; 1992–2003: 1,5 %; 2004–2011: 1,1 %; 2012–2016: −0,1 %; 2017–2024: −1,7 %. Dette er ikke seks enkeltårsverdier.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer/tabell-1.produktivitetsvekst-over-perioder-i-markedsrettede-fastlandsnaeringer.gjennomsnittlige-arlige-vekstrater.prosent",
+          "supports": "Tabell 1, oppdatert 29. januar 2026",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-tfp",
+        "samfunnsatlas:nr-produktivitet-revisjon"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-perioder-ap-tjenester",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-perioder-ap-tjenester",
+      "title": "Arbeidskraftproduktivitet – Privat tjenesteyting uten boligtjenester",
+      "topic": "Historisk arbeidsinnsats og produktivitet",
+      "summary": "Gjennomsnittlige årlige vekstrater i avgrensede flerårsperioder: 1973–1983: 2 %; 1984–1991: 1,7 %; 1992–2003: 3,3 %; 2004–2011: 1,7 %; 2012–2016: 1,6 %; 2017–2024: 1,6 %. Dette er ikke seks enkeltårsverdier.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer/tabell-1.produktivitetsvekst-over-perioder-i-markedsrettede-fastlandsnaeringer.gjennomsnittlige-arlige-vekstrater.prosent",
+          "supports": "Tabell 1, oppdatert 29. januar 2026",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-produktivitet",
+        "samfunnsatlas:nr-produktivitet-revisjon"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-perioder-tfp-tjenester",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-perioder-tfp-tjenester",
+      "title": "Total faktorproduktivitet – Privat tjenesteyting uten boligtjenester",
+      "topic": "Historisk arbeidsinnsats og produktivitet",
+      "summary": "Gjennomsnittlige årlige vekstrater i avgrensede flerårsperioder: 1973–1983: 0,4 %; 1984–1991: 1,1 %; 1992–2003: 2,6 %; 2004–2011: 1,1 %; 2012–2016: 1,4 %; 2017–2024: 1,1 %. Dette er ikke seks enkeltårsverdier.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer/tabell-1.produktivitetsvekst-over-perioder-i-markedsrettede-fastlandsnaeringer.gjennomsnittlige-arlige-vekstrater.prosent",
+          "supports": "Tabell 1, oppdatert 29. januar 2026",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-tfp",
+        "samfunnsatlas:nr-produktivitet-revisjon"
+      ]
     }
   ]
 }

@@ -124,3 +124,8 @@ Elleve eldre oppføringer etterkontrollert mot lesbar SSB-tabell og metode/artik
 ## V36 – nasjonalregnskap og produktivitet (15. desember 2026)
 
 16 nye fagkandidater, 90 serier og 274 punkter. SSB nasjonalregnskap tabell 1, 4 og 6, oppdatert 26. november 2026; kontrollert 15. desember. Nominelle nivåer adskilt fra volumvekst og sesongjustert endring. Tall fra 2025 foreløpige. Overlappende aggregater skal ikke summeres. Månedsdata for arbeidsinnsats mangler i tabell 1 og er ikke konstruert. Produktivitetsmetoden og dens avgrensning dokumentert fra SSBs artikkel oppdatert 29. januar 2026, men CSV-serier ikke importert. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning.
+
+
+## V37 – historiske timeverk og produktivitet (15. desember 2026)
+
+18 nye kandidater, 106 serier og 849 datapunkter fra lesbare SSB-arkivtabeller 96195, 96200 og 294875. Separate historiske kildeutgaver; overlapp 2011–2012 er ikke sammenflettet, 2016 er foreløpig i sin utgave. Boligtjenestenes null timeverk beholdt; manglende produktivitet ikke imputert. Åtte kandidater dokumenterer 48 publiserte flerårsgjennomsnitt i revidert tabell 1 (29. januar 2026), ikke registrert som enkeltårsverdier eller medregnet i datapunkttallet. CSV-utilgjengelig og tabell 09174s komplette uttrekk ikke hentet. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning.
