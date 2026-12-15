@@ -6702,6 +6702,1943 @@
         "samfunnsatlas:loenn-oevre-kvartil",
         "samfunnsatlas:loenn-yrke"
       ]
+    },
+    {
+      "id": "boligokonomi-alle-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Samlede årlige boutgifter – Alle husholdninger",
+      "unit": "kr per år",
+      "coverage": "2024 og 2025; husholdninger. Kronebeløp i løpende kroner, ikke inflasjonsjustert. Andelene kan avvike fra 100 grunnet avrunding.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 14059",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 175302
+        },
+        {
+          "year": 2025,
+          "value": 178912
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligokonomi-selveier-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Samlede årlige boutgifter – Selveiere",
+      "unit": "kr per år",
+      "coverage": "2024 og 2025; husholdninger. Kronebeløp i løpende kroner, ikke inflasjonsjustert. Andelene kan avvike fra 100 grunnet avrunding.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 14059",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 200805
+        },
+        {
+          "year": 2025,
+          "value": 201397
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligokonomi-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Samlede årlige boutgifter – Andelseiere",
+      "unit": "kr per år",
+      "coverage": "2024 og 2025; husholdninger. Kronebeløp i løpende kroner, ikke inflasjonsjustert. Andelene kan avvike fra 100 grunnet avrunding.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 14059",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 191611
+        },
+        {
+          "year": 2025,
+          "value": 194378
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligokonomi-leier-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Samlede årlige boutgifter – Leiere",
+      "unit": "kr per år",
+      "coverage": "2024 og 2025; husholdninger. Kronebeløp i løpende kroner, ikke inflasjonsjustert. Andelene kan avvike fra 100 grunnet avrunding.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 14059",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 113683
+        },
+        {
+          "year": 2025,
+          "value": 118307
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligokonomi-belastning-under20-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Boutgifter under 20 prosent av inntekt",
+      "unit": "prosent av husholdninger",
+      "coverage": "2024 og 2025; husholdninger. Kronebeløp i løpende kroner, ikke inflasjonsjustert. Andelene kan avvike fra 100 grunnet avrunding.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 14059",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 33.1
+        },
+        {
+          "year": 2025,
+          "value": 35.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgiftsbelastning"
+      ]
+    },
+    {
+      "id": "boligokonomi-belastning-20-39-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Boutgifter 20–39 prosent av inntekt",
+      "unit": "prosent av husholdninger",
+      "coverage": "2024 og 2025; husholdninger. Kronebeløp i løpende kroner, ikke inflasjonsjustert. Andelene kan avvike fra 100 grunnet avrunding.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 14059",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 45.4
+        },
+        {
+          "year": 2025,
+          "value": 45.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgiftsbelastning"
+      ]
+    },
+    {
+      "id": "boligokonomi-belastning-40-pluss-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Boutgifter minst 40 prosent av inntekt",
+      "unit": "prosent av husholdninger",
+      "coverage": "2024 og 2025; husholdninger. Kronebeløp i løpende kroner, ikke inflasjonsjustert. Andelene kan avvike fra 100 grunnet avrunding.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 14059",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 21.6
+        },
+        {
+          "year": 2025,
+          "value": 18.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgiftsbelastning"
+      ]
+    },
+    {
+      "id": "boligeier-gjeld-alle-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjenstående boliglån – Alle eiere",
+      "unit": "kr",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 2288302
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-gjenstaaende"
+      ]
+    },
+    {
+      "id": "boligeier-gjeld-under1m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjenstående boliglån – Under 1 million",
+      "unit": "kr",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 526012
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-gjenstaaende"
+      ]
+    },
+    {
+      "id": "boligeier-gjeld-1-2m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjenstående boliglån – 1–2 millioner",
+      "unit": "kr",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 1455311
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-gjenstaaende"
+      ]
+    },
+    {
+      "id": "boligeier-gjeld-2-3m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjenstående boliglån – 2–3 millioner",
+      "unit": "kr",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 2386711
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-gjenstaaende"
+      ]
+    },
+    {
+      "id": "boligeier-gjeld-over3m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjenstående boliglån – Over 3 millioner",
+      "unit": "kr",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 4521865
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-gjenstaaende"
+      ]
+    },
+    {
+      "id": "boligeier-avdragsfritt-alle-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Avdragsfritt lån – Alle eiere",
+      "unit": "prosent",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 6.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-gjenstaaende"
+      ]
+    },
+    {
+      "id": "boligeier-avdragsfritt-under1m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Avdragsfritt lån – Under 1 million",
+      "unit": "prosent",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 5.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-gjenstaaende"
+      ]
+    },
+    {
+      "id": "boligeier-avdragsfritt-1-2m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Avdragsfritt lån – 1–2 millioner",
+      "unit": "prosent",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 6.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-gjenstaaende"
+      ]
+    },
+    {
+      "id": "boligeier-avdragsfritt-2-3m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Avdragsfritt lån – 2–3 millioner",
+      "unit": "prosent",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 6.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-gjenstaaende"
+      ]
+    },
+    {
+      "id": "boligeier-avdragsfritt-over3m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Avdragsfritt lån – Over 3 millioner",
+      "unit": "prosent",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 8.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-gjenstaaende"
+      ]
+    },
+    {
+      "id": "boligeier-renter-avdrag-alle-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Renter og avdrag – Alle eiere",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 186232
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-gjenstaaende"
+      ]
+    },
+    {
+      "id": "boligeier-renter-avdrag-under1m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Renter og avdrag – Under 1 million",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 80884
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-gjenstaaende"
+      ]
+    },
+    {
+      "id": "boligeier-renter-avdrag-1-2m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Renter og avdrag – 1–2 millioner",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 132739
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-gjenstaaende"
+      ]
+    },
+    {
+      "id": "boligeier-renter-avdrag-2-3m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Renter og avdrag – 2–3 millioner",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 191423
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-gjenstaaende"
+      ]
+    },
+    {
+      "id": "boligeier-renter-avdrag-over3m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Renter og avdrag – Over 3 millioner",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 323925
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-gjenstaaende"
+      ]
+    },
+    {
+      "id": "boligeier-renter-alle-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Renter – Alle eiere",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 121204
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-gjenstaaende"
+      ]
+    },
+    {
+      "id": "boligeier-renter-under1m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Renter – Under 1 million",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 27811
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-gjenstaaende"
+      ]
+    },
+    {
+      "id": "boligeier-renter-1-2m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Renter – 1–2 millioner",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 77038
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-gjenstaaende"
+      ]
+    },
+    {
+      "id": "boligeier-renter-2-3m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Renter – 2–3 millioner",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 126577
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-gjenstaaende"
+      ]
+    },
+    {
+      "id": "boligeier-renter-over3m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Renter – Over 3 millioner",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 239464
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-gjenstaaende"
+      ]
+    },
+    {
+      "id": "boligeier-felles-alle-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fellesutgifter – Alle eiere",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 51279
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-felles-uten-laan-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fellesutgifter – Uten boliglån",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 53933
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-felles-under1m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fellesutgifter – Under 1 million",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 53833
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-felles-1-2m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fellesutgifter – 1–2 millioner",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 54709
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-felles-2-3m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fellesutgifter – 2–3 millioner",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 41745
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-felles-over3m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fellesutgifter – Over 3 millioner",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 50750
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-avgifter-alle-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Kommunale avgifter og eiendomsskatt – Alle eiere",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 18180
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-avgifter-uten-laan-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Kommunale avgifter og eiendomsskatt – Uten boliglån",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 17549
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-avgifter-under1m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Kommunale avgifter og eiendomsskatt – Under 1 million",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 17350
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-avgifter-1-2m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Kommunale avgifter og eiendomsskatt – 1–2 millioner",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 17752
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-avgifter-2-3m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Kommunale avgifter og eiendomsskatt – 2–3 millioner",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 18307
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-avgifter-over3m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Kommunale avgifter og eiendomsskatt – Over 3 millioner",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 19942
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-forsikring-alle-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Boligforsikring – Alle eiere",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 9836
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-forsikring-uten-laan-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Boligforsikring – Uten boliglån",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 9713
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-forsikring-under1m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Boligforsikring – Under 1 million",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 9783
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-forsikring-1-2m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Boligforsikring – 1–2 millioner",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 9699
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-forsikring-2-3m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Boligforsikring – 2–3 millioner",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 9294
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-forsikring-over3m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Boligforsikring – Over 3 millioner",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 10564
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-energi-alle-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Strøm og fyring – Alle eiere",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 25169
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-energi-uten-laan-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Strøm og fyring – Uten boliglån",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 24969
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-energi-under1m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Strøm og fyring – Under 1 million",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 22240
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-energi-1-2m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Strøm og fyring – 1–2 millioner",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 24164
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-energi-2-3m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Strøm og fyring – 2–3 millioner",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 24526
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-energi-over3m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Strøm og fyring – Over 3 millioner",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 29472
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-samlet-alle-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Samlede boutgifter – Alle eiere",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 199926
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-samlet-uten-laan-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Samlede boutgifter – Uten boliglån",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 67039
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-samlet-under1m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Samlede boutgifter – Under 1 million",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 146971
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-samlet-1-2m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Samlede boutgifter – 1–2 millioner",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 201214
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-samlet-2-3m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Samlede boutgifter – 2–3 millioner",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 256948
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-samlet-over3m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Samlede boutgifter – Over 3 millioner",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 398739
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "boligeier-uten-avdrag-alle-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Boutgifter uten avdrag – Alle eiere",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 154003
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-uten-avdrag"
+      ]
+    },
+    {
+      "id": "boligeier-uten-avdrag-uten-laan-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Boutgifter uten avdrag – Uten boliglån",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 67039
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-uten-avdrag"
+      ]
+    },
+    {
+      "id": "boligeier-uten-avdrag-under1m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Boutgifter uten avdrag – Under 1 million",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 93897
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-uten-avdrag"
+      ]
+    },
+    {
+      "id": "boligeier-uten-avdrag-1-2m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Boutgifter uten avdrag – 1–2 millioner",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 145513
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-uten-avdrag"
+      ]
+    },
+    {
+      "id": "boligeier-uten-avdrag-2-3m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Boutgifter uten avdrag – 2–3 millioner",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 192101
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-uten-avdrag"
+      ]
+    },
+    {
+      "id": "boligeier-uten-avdrag-over3m-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Boutgifter uten avdrag – Over 3 millioner",
+      "unit": "kr per år",
+      "coverage": "2025, eierhusholdninger gruppert etter gjenstående boliglån. Publiserte gjennomsnitt med ulike beregningsgrunnlag; delgjennomsnitt skal ikke summeres. Manglende celler er utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 2, 14066",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 314277
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-uten-avdrag"
+      ]
+    },
+    {
+      "id": "leie-husleie-alle-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Husleie for betalende – Alle leiere",
+      "unit": "kr per år",
+      "coverage": "2025, leiehusholdninger; nominelle beløp. Husleie for betalende har annet beregningsgrunnlag enn samlede boutgifter.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 3, 14064",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 114688
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:leie-markedsleie-redusert"
+      ]
+    },
+    {
+      "id": "leie-husleie-redusert-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Husleie for betalende – Redusert husleie",
+      "unit": "kr per år",
+      "coverage": "2025, leiehusholdninger; nominelle beløp. Husleie for betalende har annet beregningsgrunnlag enn samlede boutgifter.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 3, 14064",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 83605
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:leie-markedsleie-redusert"
+      ]
+    },
+    {
+      "id": "leie-husleie-marked-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Husleie for betalende – Markedsleie",
+      "unit": "kr per år",
+      "coverage": "2025, leiehusholdninger; nominelle beløp. Husleie for betalende har annet beregningsgrunnlag enn samlede boutgifter.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 3, 14064",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 122558
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:leie-markedsleie-redusert"
+      ]
+    },
+    {
+      "id": "leie-energi-alle-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Strøm og fyring – Alle leiere",
+      "unit": "kr per år",
+      "coverage": "2025, leiehusholdninger; nominelle beløp. Husleie for betalende har annet beregningsgrunnlag enn samlede boutgifter.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 3, 14064",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 16047
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:leie-markedsleie-redusert"
+      ]
+    },
+    {
+      "id": "leie-energi-redusert-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Strøm og fyring – Redusert husleie",
+      "unit": "kr per år",
+      "coverage": "2025, leiehusholdninger; nominelle beløp. Husleie for betalende har annet beregningsgrunnlag enn samlede boutgifter.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 3, 14064",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 16474
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:leie-markedsleie-redusert"
+      ]
+    },
+    {
+      "id": "leie-energi-marked-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Strøm og fyring – Markedsleie",
+      "unit": "kr per år",
+      "coverage": "2025, leiehusholdninger; nominelle beløp. Husleie for betalende har annet beregningsgrunnlag enn samlede boutgifter.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 3, 14064",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 15687
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:leie-markedsleie-redusert"
+      ]
+    },
+    {
+      "id": "leie-samlet-redusert-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Samlede boutgifter – Redusert husleie",
+      "unit": "kr per år",
+      "coverage": "2025, leiehusholdninger; nominelle beløp. Husleie for betalende har annet beregningsgrunnlag enn samlede boutgifter.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 3, 14064",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 92959
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:leie-markedsleie-redusert"
+      ]
+    },
+    {
+      "id": "leie-samlet-marked-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Samlede boutgifter – Markedsleie",
+      "unit": "kr per år",
+      "coverage": "2025, leiehusholdninger; nominelle beløp. Husleie for betalende har annet beregningsgrunnlag enn samlede boutgifter.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 3, 14064",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 132263
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:leie-markedsleie-redusert"
+      ]
+    },
+    {
+      "id": "boligeierskap-selveier-16-24-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Selveiere – 16–24 år",
+      "unit": "prosent av personer",
+      "coverage": "2025, personer etter alder; ikke andel av husholdninger.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 4, 14070",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 55.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligeierskap-alder"
+      ]
+    },
+    {
+      "id": "boligeierskap-selveier-25-44-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Selveiere – 25–44 år",
+      "unit": "prosent av personer",
+      "coverage": "2025, personer etter alder; ikke andel av husholdninger.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 4, 14070",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 55.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligeierskap-alder"
+      ]
+    },
+    {
+      "id": "boligeierskap-selveier-45-66-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Selveiere – 45–66 år",
+      "unit": "prosent av personer",
+      "coverage": "2025, personer etter alder; ikke andel av husholdninger.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 4, 14070",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 75
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligeierskap-alder"
+      ]
+    },
+    {
+      "id": "boligeierskap-selveier-67-pluss-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Selveiere – 67 år eller eldre",
+      "unit": "prosent av personer",
+      "coverage": "2025, personer etter alder; ikke andel av husholdninger.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 4, 14070",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 72.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligeierskap-alder"
+      ]
+    },
+    {
+      "id": "boligeierskap-andel-16-24-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Andelseiere – 16–24 år",
+      "unit": "prosent av personer",
+      "coverage": "2025, personer etter alder; ikke andel av husholdninger.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 4, 14070",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 8.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligeierskap-alder"
+      ]
+    },
+    {
+      "id": "boligeierskap-andel-25-44-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Andelseiere – 25–44 år",
+      "unit": "prosent av personer",
+      "coverage": "2025, personer etter alder; ikke andel av husholdninger.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 4, 14070",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 14.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligeierskap-alder"
+      ]
+    },
+    {
+      "id": "boligeierskap-andel-45-66-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Andelseiere – 45–66 år",
+      "unit": "prosent av personer",
+      "coverage": "2025, personer etter alder; ikke andel av husholdninger.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 4, 14070",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 13
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligeierskap-alder"
+      ]
+    },
+    {
+      "id": "boligeierskap-andel-67-pluss-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Andelseiere – 67 år eller eldre",
+      "unit": "prosent av personer",
+      "coverage": "2025, personer etter alder; ikke andel av husholdninger.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 4, 14070",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 16.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligeierskap-alder"
+      ]
+    },
+    {
+      "id": "boligeierskap-leier-16-24-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Leiere – 16–24 år",
+      "unit": "prosent av personer",
+      "coverage": "2025, personer etter alder; ikke andel av husholdninger.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 4, 14070",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 35.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligeierskap-alder"
+      ]
+    },
+    {
+      "id": "boligeierskap-leier-25-44-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Leiere – 25–44 år",
+      "unit": "prosent av personer",
+      "coverage": "2025, personer etter alder; ikke andel av husholdninger.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 4, 14070",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 30.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligeierskap-alder"
+      ]
+    },
+    {
+      "id": "boligeierskap-leier-45-66-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Leiere – 45–66 år",
+      "unit": "prosent av personer",
+      "coverage": "2025, personer etter alder; ikke andel av husholdninger.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 4, 14070",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 12
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligeierskap-alder"
+      ]
+    },
+    {
+      "id": "boligeierskap-leier-67-pluss-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Leiere – 67 år eller eldre",
+      "unit": "prosent av personer",
+      "coverage": "2025, personer etter alder; ikke andel av husholdninger.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+        "reference": "Tabell 4, 14070",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 10.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:boligeierskap-alder"
+      ]
     }
   ]
 }
