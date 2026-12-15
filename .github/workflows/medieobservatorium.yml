@@ -5,6 +5,9 @@ on:
       - 'medieobservatorium/**'
       - 'medieobservatorium.html'
       - 'ideologimeter.html'
+      - 'aha-ideologi-modellprove.html'
+      - 'tests/medieobservatorium-aha-modellprove.test.mjs'
+      - 'tests/medieobservatorium-aha-etterkontroll.test.mjs'
       - 'verdiatlas.html'
       - 'verdikonflikter.html'
       - 'tests/medieobservatorium-verdikonflikter.test.mjs'
@@ -45,3 +48,7 @@ jobs:
       - run: node tests/medieobservatorium-verdikonflikter.test.mjs
       - run: node --check medieobservatorium/verdiprioriteringer-page.mjs
       - run: node tests/medieobservatorium-verdiprioriteringer.test.mjs
+      - run: node --check medieobservatorium/aha-ideologi-modellprove.mjs
+      - run: node tests/medieobservatorium-aha-modellprove.test.mjs
+      - run: node --check medieobservatorium/aha-ideologi-etterkontroll.mjs
+      - run: node tests/medieobservatorium-aha-etterkontroll.test.mjs
