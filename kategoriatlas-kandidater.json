@@ -5498,6 +5498,380 @@
         "sportsstatistikk:idrett-medlemskap-ssb-serie",
         "sportsstatistikk:idrett-arrangement-kulturbarometer"
       ]
+    },
+    {
+      "id": "samfunnsatlas:neet-definisjon-norge",
+      "atlas_id": "samfunnsatlas",
+      "key": "neet-definisjon-norge",
+      "title": "NEET – unge utenfor arbeid og opplæring",
+      "topic": "Arbeid og ungdom",
+      "summary": "SSBs registermål avgrenser gruppen til bosatte 15–29-åringer uten arbeid, utdanning eller arbeidsmarkedstiltak.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/faktaside/hva-er-neet",
+          "supports": "Definisjon og aldersgruppe"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "samfunnsatlas:neet-register-aku",
+      "atlas_id": "samfunnsatlas",
+      "key": "neet-register-aku",
+      "title": "To norske mål på ungt utenforskap",
+      "topic": "Arbeid og ungdom",
+      "summary": "Registerstatistikken og Arbeidskraftundersøkelsen bruker forskjellige datagrunnlag og avgrensninger. Registermålet fanger ikke opp all uformell aktivitet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/faktaside/hva-er-neet",
+          "supports": "Ulike tall om NEET"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:neet-definisjon-norge"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:neet-kvartal-oyeblikksbilde",
+      "atlas_id": "samfunnsatlas",
+      "key": "neet-kvartal-oyeblikksbilde",
+      "title": "Måletidspunkt i registerstatistikken",
+      "topic": "Arbeid og ungdom",
+      "summary": "SSBs registermål beskriver status i fjerde kvartal, ikke sammenhengende fravær fra aktivitet gjennom hele året.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/faktaside/hva-er-neet",
+          "supports": "Måletidspunkt"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:neet-register-aku"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:neet-ukjent-status",
+      "atlas_id": "samfunnsatlas",
+      "key": "neet-ukjent-status",
+      "title": "Ukjent status i NEET-statistikken",
+      "topic": "Arbeid og ungdom",
+      "summary": "Ukjent status betyr at personen finnes i Folkeregisteret, men ikke i de relevante aktivitets- og ytelsesregistrene. Det innebærer ikke nødvendigvis inaktivitet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/faktaside/hva-er-neet",
+          "supports": "Hva mer vet vi om unge utenfor?"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:neet-register-aku"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:neet-internasjonal-aldersgrense",
+      "atlas_id": "samfunnsatlas",
+      "key": "neet-internasjonal-aldersgrense",
+      "title": "FNs NEET-indikator og norsk aldersgrense",
+      "topic": "Arbeid og ungdom",
+      "summary": "Bærekraftsmålindikator 8.6.1 gjelder 15–24-åringer. Norske NEET-tall for 15–29-åringer kan derfor ikke sammenlignes direkte med denne indikatoren.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "ILO",
+          "url": "https://ilostat.ilo.org/databases/lfs/description/",
+          "supports": "SDG indicator 8.6.1"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:neet-definisjon-norge"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:neet-arbeidsledighet-forskjell",
+      "atlas_id": "samfunnsatlas",
+      "key": "neet-arbeidsledighet-forskjell",
+      "title": "NEET er ikke det samme som arbeidsledighet",
+      "topic": "Arbeid og ungdom",
+      "summary": "NEET omfatter også personer utenfor arbeidsstyrken som ikke er under utdanning eller opplæring; ungdomsledighet bruker arbeidsstyrken som nevner.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "ILO",
+          "url": "https://ilostat.ilo.org/databases/lfs/description/",
+          "supports": "Youth NEET rate, interpretation and uses"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:neet-internasjonal-aldersgrense"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:neet-register-forelopige-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "key": "neet-register-forelopige-2024-2025",
+      "title": "Foreløpige NEET-tall for 2024 og 2025",
+      "topic": "Arbeid og ungdom",
+      "summary": "SSBs publisering sammenligner foreløpige registertall: 104 400 (10,0 prosent) i 2024 og 105 300 (10,1 prosent) i 2025. Sammenlign samme revisjonsstatus.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/artikler/svaert-fa-eldre-som-bare-jobber-uten-a-ta-ut-pensjon",
+          "supports": "Knapp økning i andel unge utenfor"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:neet-register-aku"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:neet-nye-utenfor",
+      "atlas_id": "samfunnsatlas",
+      "key": "neet-nye-utenfor",
+      "title": "Nye utenfor og beholdning",
+      "topic": "Arbeid og ungdom",
+      "summary": "Omtrent halvparten av NEET-gruppen var ikke registrert utenfor året før i SSBs analyse. Ny status kan også skyldes innflytting.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/mange-unge-er-utenfor-arbeid-og-utdanning-men-de-fleste-i-bare-en-kort-periode",
+          "supports": "Rundt halvparten av NEET-gruppen er nye"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:neet-kvartal-oyeblikksbilde"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:neet-varighet-observasjon",
+      "atlas_id": "samfunnsatlas",
+      "key": "neet-varighet-observasjon",
+      "title": "Varighet målt ved gjentatte observasjoner",
+      "topic": "Arbeid og ungdom",
+      "summary": "SSBs analyse teller observerte år utenfor, normalt ved novembermålinger. Manglende observasjoner kan gi hull; målet er ikke kontinuerlig registrert fravær.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/mange-unge-er-utenfor-arbeid-og-utdanning-men-de-fleste-i-bare-en-kort-periode",
+          "supports": "Hvordan måler vi lengde på utenforskapet?"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:neet-nye-utenfor"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:neet-varighet-ett-aar",
+      "atlas_id": "samfunnsatlas",
+      "key": "neet-varighet-ett-aar",
+      "title": "Korte utenforskapsperioder i 2016–2023",
+      "topic": "Arbeid og ungdom",
+      "summary": "Blant nye utenfor i 2016–2023 var om lag 61 prosent registrert utenfor bare ett år i SSBs analyse.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/mange-unge-er-utenfor-arbeid-og-utdanning-men-de-fleste-i-bare-en-kort-periode",
+          "supports": "6 av 10 er bare utenfor i ett år"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:neet-varighet-observasjon"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:neet-varighet-fem-aar",
+      "atlas_id": "samfunnsatlas",
+      "key": "neet-varighet-fem-aar",
+      "title": "Langvarig utenforskap i 2016–2020-kullene",
+      "topic": "Arbeid og ungdom",
+      "summary": "Omtrent 12 prosent av nye utenfor i 2016–2020 hadde minst fem observerte år utenfor. Avgrensningen gir lengre oppfølgingstid enn for nyere kull.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/mange-unge-er-utenfor-arbeid-og-utdanning-men-de-fleste-i-bare-en-kort-periode",
+          "supports": "6 av 10 er bare utenfor i ett år; femårsavgrensning"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:neet-varighet-observasjon"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:barnekonvensjon-norsk-lov",
+      "atlas_id": "samfunnsatlas",
+      "key": "barnekonvensjon-norsk-lov",
+      "title": "Barnekonvensjonen i norsk rett",
+      "topic": "Barn og digitale rettigheter",
+      "summary": "Norge sluttet seg til konvensjonen i 1991. Fra 2003 gjelder den som norsk lov med forrang ved motstrid med annen lovgivning.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Barne- og familiedepartementet",
+          "url": "https://www.regjeringen.no/no/tema/familie-og-barn/innsiktsartikler/fns-barnekonvensjon/fns-konvensjon-om-barnets-rettigheter/id2511390/",
+          "supports": "Konvensjonens status i Norge"
+        }
+      ],
+      "related_article": {
+        "title": "Storbritannia innfører 16-årsgrense for sosiale medier",
+        "url": "artikler/2026-12-09-storbritannia-sosiale-medier-20261209.html",
+        "date": "2026-12-09"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "samfunnsatlas:barnekonvensjon-grunnprinsipper",
+      "atlas_id": "samfunnsatlas",
+      "key": "barnekonvensjon-grunnprinsipper",
+      "title": "Barnekonvensjonens fire grunnprinsipper",
+      "topic": "Barn og digitale rettigheter",
+      "summary": "Konvensjonens generelle prinsipper gjelder likebehandling, barnets beste, liv og utvikling, samt retten til å bli hørt.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Barne- og familiedepartementet",
+          "url": "https://www.regjeringen.no/no/tema/familie-og-barn/innsiktsartikler/fns-barnekonvensjon/fns-konvensjon-om-barnets-rettigheter/id2511390/",
+          "supports": "Fire generelle prinsipper"
+        }
+      ],
+      "related_article": {
+        "title": "Storbritannia innfører 16-årsgrense for sosiale medier",
+        "url": "artikler/2026-12-09-storbritannia-sosiale-medier-20261209.html",
+        "date": "2026-12-09"
+      },
+      "related_candidates": [
+        "samfunnsatlas:barnekonvensjon-norsk-lov"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:barnekonvensjon-barnets-beste",
+      "atlas_id": "samfunnsatlas",
+      "key": "barnekonvensjon-barnets-beste",
+      "title": "Vurdering av barnets beste",
+      "topic": "Barn og digitale rettigheter",
+      "summary": "Myndigheter må vurdere barnets beste som et grunnleggende hensyn når avgjørelser berører barn. Deres synspunkter inngår i vurderingen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Barne- og familiedepartementet",
+          "url": "https://www.regjeringen.no/no/tema/familie-og-barn/innsiktsartikler/fns-barnekonvensjon/fns-konvensjon-om-barnets-rettigheter/id2511390/",
+          "supports": "Barnets beste"
+        }
+      ],
+      "related_article": {
+        "title": "Storbritannia innfører 16-årsgrense for sosiale medier",
+        "url": "artikler/2026-12-09-storbritannia-sosiale-medier-20261209.html",
+        "date": "2026-12-09"
+      },
+      "related_candidates": [
+        "samfunnsatlas:barnekonvensjon-grunnprinsipper"
+      ]
     }
   ]
 }
