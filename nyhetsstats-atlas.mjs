@@ -1,4 +1,4 @@
-import {validateCandidates} from "./kategoriatlas-kandidater.mjs";
+import {validateCandidates,sourceAccessOverview} from "./kategoriatlas-kandidater.mjs";
 export function atlasOverview(refs,candidates,knowledge){
  validateCandidates(candidates,refs);
  if(knowledge?.schema!=="paradisavisa.atlas-knowledge.v1"||!Array.isArray(knowledge.records))throw Error("invalid_knowledge_register");
@@ -17,6 +17,12 @@ if(typeof document!=="undefined"&&document.getElementById("ns-atlas-status")){
  const [refs,candidates,knowledge]=await Promise.all(["kategoriatlas-data.json","kategoriatlas-kandidater.json","kategoriatlas-kunnskap.json"].map(load));const {rows,totals}=atlasOverview(refs,candidates,knowledge);
  for(const [label,n] of [["Unike artikkelreferanser",totals.uniqueArticles],["Kildekandidater",totals.candidates],["Godkjente fagoppføringer",totals.approved],["Unike kildelenker",totals.uniqueSources],["Registrerte fagkoblinger",totals.links],["Koblinger på tvers av atlas",totals.crossAtlasLinks]]){const card=el("section","");card.append(el("h3",label),el("p",n.toLocaleString("nb-NO")));$("ns-atlas-kpis").append(card);}
  for(const r of rows){const tr=el("tr",""),cell=el("td",""),link=el("a",r.name);link.href=r.id+".html";cell.append(link);tr.append(cell);for(const v of [r.articles,r.candidates,r.approved,r.revisions,r.links,r.sources])tr.append(el("td",v));$("ns-atlas-rows").append(tr);}
+ const access=sourceAccessOverview(candidates,refs);
+ if($("ns-access-rows")){
+ for(const row of access.rows){const tr=el("tr",""),cell=el("td",""),link=el("a",row.name);link.href=row.id+".html#candidate-heading";cell.append(link);tr.append(cell);for(const n of [row.excerpt_recheck,row.access_unspecified,row.access_documented,row.total])tr.append(el("td",n));$("ns-access-rows").append(tr);}
+ const tr=el("tr","");tr.append(el("th","Totalt"));for(const n of [access.totals.excerpt_recheck,access.totals.access_unspecified,access.totals.access_documented,access.totals.total])tr.append(el("td",n));$("ns-access-rows").append(tr);
+ $("ns-access-status").textContent="Alle kandidater er med; kategoriene beskriver registrert tilgang, ikke faglig godkjenning.";
+ }
  $("ns-atlas-status").textContent="Beregnet fra atlasenes egne registre. Kildekandidater er ikke godkjente fagoppføringer. Kildelenker er URL-er, ikke nødvendigvis uavhengige kilder.";
  }catch{$("ns-atlas-status").textContent="Atlasoversikten kunne ikke lastes. Ingen erstatningstall vises.";}})();
 }
