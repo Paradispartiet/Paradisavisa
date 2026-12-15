@@ -65,3 +65,7 @@ Den første regresjonstesten avdekket at 2023-raden i SSBs publiserte tabell 1 i
 ## Pulje 16 – ungt utenforskap og barns rettigheter (15. desember 2026)
 
 14 nye kandidater fra SSB, ILOSTAT og Barne- og familiedepartementet, basert på tilgjengelig nettsidetekst. To tidligere uindekserte artikler er fagplassert. Foreløpige registertall sammenlignes med foreløpige registertall; AKU, internasjonal SDG-aldersgrense og registermål holdes adskilt. Varighetsanalysen er avgrenset etter observasjonskull, ikke en telling av kontinuerlig kalenderfravær. Barnekonvensjonsoppføringene gjelder norsk rett og generelle prinsipper, ikke britiske lovforslag. Nyhetspåstandene i de relaterte artiklene er ikke verifisert i denne puljen. Ingen betalt modellkall, nye godkjenningsattester eller nye statistikkserier.
+
+## Pulje 17 – faktisk fulltekstetterkontroll (15. desember 2026)
+
+Ni tidligere utdragsmerkede kandidater er etterkontrollert mot lesbar traktattekst hos US National Archives og tilgjengelige FN-sider om fredsbevaring. De tidligere formuleringene og kildeadressene er bevart i redaksjon/atlas-kildeetterkontroll-2026-12-15.json; tilgangsnivået gjelder den nye kilden, ikke den tidligere utilgjengelige URL-en. Seks nye kandidater om FN-paktens institusjonelle bestemmelser. Artikkel 27 er avgrenset til ordlyden, ikke all avstemningspraksis. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning.
