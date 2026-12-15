@@ -227,6 +227,21 @@ function opinionCampaignProgress(data,sample={articles:[]}){
  }
  return {target:data.target,discovered:urls.size,measured:measured.size,paywall:data.articles.filter(a=>a.access==="paywall").length,permission_pending:data.articles.filter(a=>a.access==="permission_pending").length,groups:[...groups.values()]};
 }
+function opinionBalancedProgress(data,sample={articles:[]}){
+ const overall=opinionCampaignProgress(data,sample);
+ const fail=()=>{throw Error("Ugyldig balansert meningsutvalg.");};
+ const design=data.balanced_design;
+ if(!design||!Array.isArray(design.outlets)||!design.outlets.length||new Set(design.outlets).size!==design.outlets.length||design.outlets.some(n=>!data.outlets.some(o=>o.name===n))||!Array.isArray(design.genres)||design.genres.length!==2||!design.genres.includes("Leder")||!design.genres.includes("Kommentar")||!Number.isSafeInteger(design.per_group)||design.per_group<1||design.outlets.length*design.genres.length*design.per_group!==overall.target||typeof design.rule!=="string"||!design.rule.trim())fail();
+ const measured=new Set(sample.articles.map(a=>a.url)),core=new Set(),groups=[];
+ for(const medium of design.outlets)for(const genre of design.genres){
+  const rows=data.articles.filter(a=>a.medium===medium&&a.genre===genre&&a.rank<=design.per_group);
+  for(const a of rows)core.add(a.url);
+  const discovered=rows.length,done=rows.filter(a=>measured.has(a.url)).length;
+  groups.push({medium,genre,target:design.per_group,discovered,measured:done,undiscovered:design.per_group-discovered,paywall:rows.filter(a=>a.access==="paywall").length,permission_pending:rows.filter(a=>a.access==="permission_pending").length,ready:rows.filter(a=>!measured.has(a.url)&&["open_manual","available_authorized"].includes(a.access)).length,remaining:design.per_group-done});
+ }
+ const done=groups.reduce((n,g)=>n+g.measured,0);
+ return {target:overall.target,discovered:core.size,measured:done,remaining:overall.target-done,undiscovered:overall.target-core.size,groups,supplement:{discovered:overall.discovered-core.size,measured:overall.measured-done}};
+}
 function opinionContextReview(sample,review){
  const fail=()=>{throw Error("Ugyldig kontekstkontroll.");};
  if(!sample||!Array.isArray(sample.articles)||!review||review.schema_version!==1||sample.register_revision!==review.register_revision||!Array.isArray(review.rows)||!review.scope)fail();
@@ -271,7 +286,7 @@ function opinionMeasurementPreparation(article){
  if(!url||typeof article.title!=="string"||!article.title.trim()||typeof article.medium!=="string"||!article.medium.trim()||!["Leder","Kommentar"].includes(article.genre)||!["open_manual","available_authorized","paywall","permission_pending"].includes(article.access)||typeof article.published!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(article.published))throw Error("Ugyldig meningskilde.");
  return {url,title:article.title,medium:article.medium,date:article.published,genre:article.genre,editorial:"",quotes:"",requiresAuthorizedText:article.access!=="open_manual"};
 }
-const api={measure,summarize,rankArticles,safeHttps,paginateTimeline,filterJourneys,comparisonStats,measureSegments,measureArticle,summarizeArticle,fetchArticleHtml,extractArticleHtml,normalizeMeasurement,measurementKey,mergeMeasurementArchives,exportMeasurementArchive,importMeasurementArchive,archiveMethod,validateArticleQueue,validateQueueContinuation,sampleProgress,opinionCampaignProgress,opinionContextReview,opinionAuthorStats,opinionMeasurementPreparation};
+const api={measure,summarize,rankArticles,safeHttps,paginateTimeline,filterJourneys,comparisonStats,measureSegments,measureArticle,summarizeArticle,fetchArticleHtml,extractArticleHtml,normalizeMeasurement,measurementKey,mergeMeasurementArchives,exportMeasurementArchive,importMeasurementArchive,archiveMethod,validateArticleQueue,validateQueueContinuation,sampleProgress,opinionCampaignProgress,opinionContextReview,opinionAuthorStats,opinionMeasurementPreparation,opinionBalancedProgress};
 root.Klisjemeter=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })(typeof window!=="undefined"?window:globalThis);

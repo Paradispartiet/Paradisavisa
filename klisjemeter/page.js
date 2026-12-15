@@ -272,7 +272,12 @@ function renderOpinionCampaign(data,sample,review){
  const context=window.Klisjemeter.opinionContextReview(sample,review);
  const measured=new Map(sample.articles.map(a=>[a.url,a]));
  const progress=window.Klisjemeter.opinionCampaignProgress(data,sample),root=$("km-opinion-campaign");root.replaceChildren();
- root.append(node("p",progress.measured+" av "+progress.target+" nye meningsartikler målt · "+progress.discovered+" kildeoppføringer · "+progress.paywall+" bak betalingsmur · "+progress.permission_pending+" avventer avklaring"),node("p",data.selection),node("p",data.method));
+ const balanced=window.Klisjemeter.opinionBalancedProgress(data,sample);
+ root.append(node("p","Balansert hovedutvalg: "+balanced.measured+" av "+balanced.target+" kandidatmålt · "+balanced.discovered+" registrert · "+balanced.undiscovered+" kilder gjenstår å registrere"),node("p","Supplerende målinger: "+balanced.supplement.measured+" av "+balanced.supplement.discovered+" registrerte · Totalt "+progress.measured+" målte artikler · "+progress.paywall+" bak betalingsmur · "+progress.permission_pending+" avventer tilgang eller tillatelse"));
+ const meter=node("progress","");meter.max=balanced.target;meter.value=balanced.measured;meter.setAttribute("aria-label","Balansert hovedutvalg");root.append(meter,node("p",data.balanced_design.rule));
+ const quota=node("details","");quota.append(node("summary","Dekning per avis og sjanger"));
+ const quotaList=node("ul","");for(const g of balanced.groups){quotaList.append(node("li",g.medium+" – "+g.genre+": "+g.measured+"/"+g.target+" målt · "+g.discovered+" registrert · "+g.paywall+" betalingsmur · "+g.permission_pending+" avventer avklaring · "+g.ready+" tilgjengelige umålte"));}
+ quota.append(quotaList);root.append(quota,node("p",data.selection),node("p",data.method));
  root.append(node("p","Kontekstkontroll: "+context.reviewed+" av "+context.total+" registrerte treff gjennomgått · "+context.confirmed+" bekreftet i egen tekst · "+context.excluded+" utelatt"),node("p",review.scope));
  const authors=window.Klisjemeter.opinionAuthorStats(data,sample,review);
  const authorPanel=node("details","");authorPanel.append(node("summary","Kommentatoroversikt ("+authors.length+" navngitte avsendere)"),node("p","Alfabetisk etter medium og navn. Bare signerte kommentarer; ledere holdes utenfor. Summerte ord og treff, ikke gjennomsnitt av artikkelskårer. Små og ujevne utvalg; ingen rangering. Null treff betyr ikke klisjéfri tekst."));
