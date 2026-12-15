@@ -2,14 +2,14 @@
 const test=require("node:test"),assert=require("node:assert/strict");
 const {opinionCampaignProgress}=require("../klisjemeter/measure.js"),data=require("../klisjemeter/opinion-campaign.json");
 const copy=()=>JSON.parse(JSON.stringify(data));
-test("forty-eight discovered, no measurement without snapshot",()=>{const p=opinionCampaignProgress(data);assert.equal(p.discovered,48);assert.equal(p.measured,0);assert.equal(p.paywall,23);assert.equal(p.permission_pending,6);assert.equal(p.groups.length,14);assert.ok(p.groups.every(g=>g.discovered>=1));});
+test("fifty discovered, no measurement without snapshot",()=>{const p=opinionCampaignProgress(data);assert.equal(p.discovered,50);assert.equal(p.measured,0);assert.equal(p.paywall,23);assert.equal(p.permission_pending,6);assert.equal(p.groups.length,15);assert.ok(p.groups.every(g=>g.discovered>=1));});
 test("reject mixed news or external genre",()=>{const x=copy();x.articles[0].genre="Nyhet";assert.throws(()=>opinionCampaignProgress(x));});
 test("reject missing author or named institutional leader",()=>{for(const [i,a] of [[0,null],[2,"Person"]]){const x=copy();x.articles[i].author=a;assert.throws(()=>opinionCampaignProgress(x));}});
 test("reject duplicate URL and false measurement",()=>{let x=copy();x.articles[1].url=x.articles[0].url;assert.throws(()=>opinionCampaignProgress(x));x=copy();x.articles[0].status="measured";assert.throws(()=>opinionCampaignProgress(x));});
 test("reject invalid date or unsafe role evidence",()=>{for(const o of [{published:"2026-02-30"},{role_source:"javascript:alert(1)"}]){const x=copy();Object.assign(x.articles[0],o);assert.throws(()=>opinionCampaignProgress(x));}});
 
 const sample=require("../klisjemeter/opinion-sample-2026-12-13.json");
-test("nineteen open opinion candidate measurements only",()=>{const p=opinionCampaignProgress(data,sample);assert.equal(p.measured,19);assert.equal(p.discovered,48);assert.equal(p.groups.find(g=>g.medium==="Dagsavisen"&&g.genre==="Leder").measured,9);});
+test("twenty-one open opinion candidate measurements only",()=>{const p=opinionCampaignProgress(data,sample);assert.equal(p.measured,21);assert.equal(p.discovered,50);assert.equal(p.groups.find(g=>g.medium==="Dagsavisen"&&g.genre==="Leder").measured,9);});
 test("reject measuring paywalled or duplicated source",()=>{const m=sample.articles[0];assert.throws(()=>opinionCampaignProgress(data,{articles:[m,m]}));assert.throws(()=>opinionCampaignProgress(data,{articles:[{...m,url:data.articles[0].url,genre:data.articles[0].genre,medium:data.articles[0].medium}]}));});
 
 test("one measured named commentary and nine institutional editorials",()=>{const p=opinionCampaignProgress(data,sample);assert.equal(p.groups.find(g=>g.medium==="Dagsavisen"&&g.genre==="Kommentar").measured,1);assert.equal(p.groups.find(g=>g.medium==="Dagsavisen"&&g.genre==="Leder").measured,9);});
@@ -23,3 +23,5 @@ test("Vårt Land is a separate measured outlet; Subjekt not measured",()=>{const
 test("two new source-verified core measurements retain scope and source blobs",()=>{const rows=sample.articles.filter(a=>a.engine_verification?.source_commit==="d450487a54a11457e037a9d0a52e4e455ec30f2c");assert.equal(rows.length,2);for(const r of rows){assert.ok(r.scope);assert.equal(r.engine_verification.source_commit,"d450487a54a11457e037a9d0a52e4e455ec30f2c");assert.match(r.engine_verification.matcher_blob,/^[0-9a-f]{40}$/);assert.match(r.engine_verification.adapter_blob,/^[0-9a-f]{40}$/);}});
 
 test("V25 three new leaders have exact source metadata; DN is not measured",()=>{const p=opinionCampaignProgress(data,sample);assert.equal(p.groups.find(g=>g.medium==="Dagens Næringsliv").measured,0);const rows=sample.articles.filter(a=>a.engine_verification?.source_commit==="c5010fc9a82f9214f3f44c6bc0a0cf8814584ac6");assert.equal(rows.length,3);assert.ok(rows.every(r=>r.genre==="Leder"&&r.scope&&r.engine_verification.matcher_blob==="985f291e483c61c80a8bce6723f0033108cb3d3c"&&r.engine_verification.adapter_blob==="1dbaa88a1c76fce77cc6f2a22d0999f72a1553d0"));});
+
+test("forskning.no comments are a separate supplement",()=>{const p=opinionCampaignProgress(data,sample);assert.equal(p.groups.find(g=>g.medium==="forskning.no"&&g.genre==="Kommentar").measured,2);});
