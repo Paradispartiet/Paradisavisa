@@ -281,7 +281,16 @@ function renderOpinionCampaign(data,sample,review){
   root.append(node("h4",g.medium+" – "+g.genre),node("p",g.discovered+" kandidater · "+g.paywall+" betalingsmur · "+g.permission_pending+" avventer tillatelse · "+g.measured+" kandidatmålt"));
   const list=node("ul","");
   for(const a of data.articles.filter(a=>a.medium===g.medium&&a.genre===g.genre)){
-   const item=node("li",""),link=node("a",a.title);link.href=window.Klisjemeter.safeHttps(a.url);link.target="_blank";link.rel="noopener noreferrer";item.append(link,node("p",a.published+" · "+(a.author||"Avisens stemme")+" · "+a.role+" · "+(measured.has(a.url)?"Kandidatmålt":"Ikke målt")));const m=measured.get(a.url);if(m)item.append(node("p",m.editorial.words+" ord i egen tekst · "+m.editorial.candidates.length+" kandidater · "+m.quotes.words+" sitatord"));for(const r of context.byUrl.get(a.url)||[])item.append(node("p",(r.decision==="confirmed_editorial"?"Bekreftet kandidat: ":"Utelatt kandidat: ")+r.reason));list.append(item);
+   const item=node("li",""),link=node("a",a.title);link.href=window.Klisjemeter.safeHttps(a.url);link.target="_blank";link.rel="noopener noreferrer";item.append(link,node("p",a.published+" · "+(a.author||"Avisens stemme")+" · "+a.role+" · "+(measured.has(a.url)?"Kandidatmålt":"Ikke målt")));const m=measured.get(a.url);if(m)item.append(node("p",m.editorial.words+" ord i egen tekst · "+m.editorial.candidates.length+" kandidater · "+m.quotes.words+" sitatord"));for(const r of context.byUrl.get(a.url)||[])item.append(node("p",(r.decision==="confirmed_editorial"?"Bekreftet kandidat: ":"Utelatt kandidat: ")+r.reason));
+   if(!m){const button=node("button","Klargjør måling");button.type="button";button.addEventListener("click",()=>{
+    if(importPending){$("km-queue-status").textContent="Vent til pågående import er avsluttet.";return;}
+    if(["km-title","km-text","km-quotes","km-url"].some(id=>$(id).value)&&!window.confirm("Erstatte gjeldende artikkelfelt?"))return;
+    const prepared=window.Klisjemeter.opinionMeasurementPreparation(a);
+    clear();$("km-title").value=prepared.title;$("km-url").value=prepared.url;$("km-medium").value=prepared.medium;$("km-date").value=prepared.date;$("km-genre").value=prepared.genre;$("km-text").value=prepared.editorial;$("km-quotes").value=prepared.quotes;$("km-import-permission").checked=false;
+    $("km-queue-status").textContent=(prepared.requiresAuthorizedText?"Tilgang eller tillatelse må avklares. ":"")+"Metadata klargjort for "+(a.author||"avisens leder")+". Lim inn tekst du har lovlig tilgang til, skill direkte sitater, og gjennomgå før måling. Ingen automatisk innhenting.";
+    $("km-text").focus();
+   });item.append(button);}
+   list.append(item);
   }root.append(list);
  }
  root.append(node("p",sample.method),node("p","Planlagte aviser: "+data.outlets.map(o=>o.name).join(", ")+". Ingen rangering før tilstrekkelige, sammenlignbare målinger."));

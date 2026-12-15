@@ -236,7 +236,7 @@ function opinionContextReview(sample,review){
  const seen=new Map(),byUrl=new Map();let confirmed=0,excluded=0;
  for(const r of review.rows){
   const k=key(r.url,r.field,r.entry_id,r.segment),n=(seen.get(k)||0)+1;
-  if(n>(counts.get(k)||0)||!["confirmed_editorial","excluded_title_reference","excluded_ordinary_usage","excluded_precise_reference","excluded_attributed_speech"].includes(r.decision)||typeof r.reason!=="string"||!r.reason.trim()||(r.decision==="confirmed_editorial"&&r.field!=="editorial"))fail();
+  if(n>(counts.get(k)||0)||!["confirmed_editorial","excluded_title_reference","excluded_ordinary_usage","excluded_precise_reference","excluded_attributed_speech","excluded_direct_quote"].includes(r.decision)||typeof r.reason!=="string"||!r.reason.trim()||(r.decision==="confirmed_editorial"&&r.field!=="editorial")||(r.decision==="excluded_direct_quote"&&r.field!=="quotes"))fail();
   seen.set(k,n);const rows=byUrl.get(r.url)||[];rows.push(r);byUrl.set(r.url,rows);
   if(r.decision==="confirmed_editorial")confirmed++;else excluded++;
  }
@@ -266,7 +266,12 @@ function opinionAuthorStats(data,sample,review){
   confirmedDensity:g.words&&g.reviewed===g.candidates?100*g.confirmed/g.words:null
  })).sort((a,b)=>a.medium.localeCompare(b.medium,"nb-NO")||a.author.localeCompare(b.author,"nb-NO"));
 }
-const api={measure,summarize,rankArticles,safeHttps,paginateTimeline,filterJourneys,comparisonStats,measureSegments,measureArticle,summarizeArticle,fetchArticleHtml,extractArticleHtml,normalizeMeasurement,measurementKey,mergeMeasurementArchives,exportMeasurementArchive,importMeasurementArchive,archiveMethod,validateArticleQueue,validateQueueContinuation,sampleProgress,opinionCampaignProgress,opinionContextReview,opinionAuthorStats};
+function opinionMeasurementPreparation(article){
+ const url=safeHttps(article?.url);
+ if(!url||typeof article.title!=="string"||!article.title.trim()||typeof article.medium!=="string"||!article.medium.trim()||!["Leder","Kommentar"].includes(article.genre)||!["open_manual","available_authorized","paywall","permission_pending"].includes(article.access)||typeof article.published!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(article.published))throw Error("Ugyldig meningskilde.");
+ return {url,title:article.title,medium:article.medium,date:article.published,genre:article.genre,editorial:"",quotes:"",requiresAuthorizedText:article.access!=="open_manual"};
+}
+const api={measure,summarize,rankArticles,safeHttps,paginateTimeline,filterJourneys,comparisonStats,measureSegments,measureArticle,summarizeArticle,fetchArticleHtml,extractArticleHtml,normalizeMeasurement,measurementKey,mergeMeasurementArchives,exportMeasurementArchive,importMeasurementArchive,archiveMethod,validateArticleQueue,validateQueueContinuation,sampleProgress,opinionCampaignProgress,opinionContextReview,opinionAuthorStats,opinionMeasurementPreparation};
 root.Klisjemeter=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })(typeof window!=="undefined"?window:globalThis);
