@@ -9,6 +9,8 @@ on:
       - 'tests/medieobservatorium-aha-modellprove.test.mjs'
       - 'tests/medieobservatorium-aha-etterkontroll.test.mjs'
       - 'verdiatlas.html'
+      - 'verdiprofil.html'
+      - 'tests/medieobservatorium-verdiprofil-v2.test.mjs'
       - 'verdikonflikter.html'
       - 'tests/medieobservatorium-verdikonflikter.test.mjs'
       - 'tests/medieobservatorium-verdiprioriteringer.test.mjs'
@@ -61,3 +63,6 @@ jobs:
       - run: node tests/medieobservatorium-verdiatlas-source-sample.test.mjs
       - run: node --check medieobservatorium/verdiatlas-external-source-sample.mjs
       - run: node tests/medieobservatorium-verdiatlas-external-source-sample.test.mjs
+      - run: node --check medieobservatorium/verdiprofil-v2.mjs
+      - run: node --check medieobservatorium/verdiprofil-page.mjs
+      - run: node tests/medieobservatorium-verdiprofil-v2.test.mjs
