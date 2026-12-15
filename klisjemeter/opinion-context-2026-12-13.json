@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_date": "2026-12-13",
-  "sample_blob": "b7a01383b3f547dee7d383429c16ed9cd9e8ffa4",
+  "checked_date": "2026-12-15",
+  "sample_blob": "f0c0ae283a81edc29819bf052a4dbc82f2945a65",
   "register_revision": "a7028ea78508f0caaa159592fc01ab90c65ded91",
-  "scope": "Manuell kontekstkontroll av de to registrerte treffene i V20-snapshotet. Ikke fullstendig ny motorkontroll eller bevis på klisjéfrihet for de seks øvrige tekstene.",
+  "scope": "V21-vurderingene beholdt. V26: de tre nye registrerte treffene kontrollert på originalsidene 15.12.2026. Alle fem registrerte treff er gjennomgått, ikke alle mulige klisjeer i tekstene. Historiske kandidatmålinger uendret; fulltekst og registerdekning er fortsatt begrenset.",
   "rows": [
     {
       "url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
@@ -20,6 +20,31 @@
       "segment": 5,
       "decision": "excluded_title_reference",
       "reason": "Treffet er i norsk gjengivelse av en omtalt boktittel. Det er en tittelreferanse, ikke selvstendig argumentativ klisjebruk."
+    },
+    {
+      "url": "https://www.journalisten.no/ma-jeg-skrive-mer-jeg-for-at-du-skal-tro-at-jeg-har-skrevet-denne-teksten/691671",
+      "field": "editorial",
+      "entry_id": "kl-00095",
+      "segment": 9,
+      "decision": "excluded_ordinary_usage",
+      "reason": "Skribenten skiller personer med offentlig stemme fra befolkningen ellers. Uttrykket brukes som vanlig gruppebetegnelse, ikke som selvstendig argument. Generaliseringen kan drøftes separat."
+    },
+    {
+      "url": "https://www.abcnyheter.no/stemmer/stavanger-rektor-vil-slippe-datasentrene-los-i-kampen-om-norsk-kraft/1684870",
+      "field": "editorial",
+      "entry_id": "kl-00690",
+      "segment": 2,
+      "decision": "excluded_precise_reference",
+      "reason": "Uttrykket brukes i anførselstegn som kort beskrivelse av prioritering etter kørekkefølge. Konteksten forklarer konkret hva regelen innebærer. Ikke tell det som tom argumentativ metafor."
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/lo-vs-arbeiderpartiet/10635750",
+      "field": "editorial",
+      "entry_id": "kl-00489",
+      "segment": 2,
+      "decision": "excluded_attributed_speech",
+      "reason": "Lederartikkelen tilskriver formuleringen fagbevegelsens budskap. Den står i indirekte referat, ikke som avisens egen selvstendige påstand. Behold som automatisk treff, men utelat fra bekreftet egen klisjebruk."
     }
-  ]
+  ],
+  "previous_sample_blob": "b7a01383b3f547dee7d383429c16ed9cd9e8ffa4"
 }

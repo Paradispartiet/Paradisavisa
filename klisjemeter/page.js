@@ -274,6 +274,9 @@ function renderOpinionCampaign(data,sample,review){
  const progress=window.Klisjemeter.opinionCampaignProgress(data,sample),root=$("km-opinion-campaign");root.replaceChildren();
  root.append(node("p",progress.measured+" av "+progress.target+" nye meningsartikler målt · "+progress.discovered+" kildeoppføringer · "+progress.paywall+" bak betalingsmur · "+progress.permission_pending+" avventer avklaring"),node("p",data.selection),node("p",data.method));
  root.append(node("p","Kontekstkontroll: "+context.reviewed+" av "+context.total+" registrerte treff gjennomgått · "+context.confirmed+" bekreftet i egen tekst · "+context.excluded+" utelatt"),node("p",review.scope));
+ const authors=window.Klisjemeter.opinionAuthorStats(data,sample,review);
+ const authorPanel=node("details","");authorPanel.append(node("summary","Kommentatoroversikt ("+authors.length+" navngitte avsendere)"),node("p","Alfabetisk etter medium og navn. Bare signerte kommentarer; ledere holdes utenfor. Summerte ord og treff, ikke gjennomsnitt av artikkelskårer. Små og ujevne utvalg; ingen rangering. Null treff betyr ikke klisjéfri tekst."));
+ const authorList=node("ul","");for(const a of authors){const row=node("li","");row.append(node("strong",a.author+" – "+a.medium),node("p",a.measured+" av "+a.registered+" registrerte kommentarer kandidatmålt"+(a.measured?" · "+a.words+" ord · "+a.candidates+" kandidater · "+a.confirmed+" bekreftet · "+a.excluded+" utelatt · "+a.unreviewed+" avventer kontekst":" · ingen måling")));authorList.append(row);}authorPanel.append(authorList);root.append(authorPanel);
  for(const g of progress.groups){
   root.append(node("h4",g.medium+" – "+g.genre),node("p",g.discovered+" kandidater · "+g.paywall+" betalingsmur · "+g.permission_pending+" avventer tillatelse · "+g.measured+" kandidatmålt"));
   const list=node("ul","");
