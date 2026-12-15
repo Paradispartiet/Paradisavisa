@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_date": "2026-12-14",
+  "checked_date": "2026-12-15",
   "target": 100,
-  "selection": "Pilot: de to første lederartiklene og de to første kommentarene med eksplisitt egen redaksjonell rolle på hver av de tilgjengelige meningsoversiktene, i kildeorden. Eksterne skribenter utelatt. Ikke et representativt utvalg. Ingen erstatning av utilgjengelige tekster. V18: første to i hver separat sjangeroversikt for BT; Dagsavisen første to ledere og første to dokumenterte interne kommentatorer. BT-uttrekket er eldre enn øvrige aviser. Ikke sammenlign perioder. V19: Dagsavisens lederoversikt plass 3–7, alle beholdt; fire ytterligere kommentarer med dokumentert redaksjonell rolle fra kommentaroversikten. Kommentarutvalget er ikke dokumentert som uttømmende fortløpende utvalg. V20: en supplerende ABC Nyheter-kommentar identifisert i nettsøk; ikke en fortløpende eller representativ sekvens. V22: fem supplerende signerte kommentarer identifisert ved nettsøk, ikke uttømmende kildeorden; ABC Nyheter, Journalisten og Dagens Perspektiv. Eldre ABC-tekst brukes bare i pilot, ikke samme-periode-sammenligning. V23: fire supplerende kommentarer fra nettsøk, ikke en fortløpende sekvens. Vårt Land er fra oktober; Journalistens flerdelte spalte avventer avgrensning; Subjekts Pluss-tekster ikke målt. V24: ny supplerende ABC Nyheter-kommentar fra oktober og Vårt Land-kommentar fra september (betalingsmur). Journalisten sin registrerte spalte måles nå avgrenset til hovedkommentaren, ikke de etterfølgende separate nyhetsbrevdelene. Ingen sammenligning på tvers av datoer. V25, 14.12.2026: Dagsavisens lederoversikt plass 8–10 (første sju beholdt), én aktuell signert kommentar og fire DN-kommentarer fra søk (ikke fortløpende DN-utvalg).",
+  "selection": "Pilot: de to første lederartiklene og de to første kommentarene med eksplisitt egen redaksjonell rolle på hver av de tilgjengelige meningsoversiktene, i kildeorden. Eksterne skribenter utelatt. Ikke et representativt utvalg. Ingen erstatning av utilgjengelige tekster. V18: første to i hver separat sjangeroversikt for BT; Dagsavisen første to ledere og første to dokumenterte interne kommentatorer. BT-uttrekket er eldre enn øvrige aviser. Ikke sammenlign perioder. V19: Dagsavisens lederoversikt plass 3–7, alle beholdt; fire ytterligere kommentarer med dokumentert redaksjonell rolle fra kommentaroversikten. Kommentarutvalget er ikke dokumentert som uttømmende fortløpende utvalg. V20: en supplerende ABC Nyheter-kommentar identifisert i nettsøk; ikke en fortløpende eller representativ sekvens. V22: fem supplerende signerte kommentarer identifisert ved nettsøk, ikke uttømmende kildeorden; ABC Nyheter, Journalisten og Dagens Perspektiv. Eldre ABC-tekst brukes bare i pilot, ikke samme-periode-sammenligning. V23: fire supplerende kommentarer fra nettsøk, ikke en fortløpende sekvens. Vårt Land er fra oktober; Journalistens flerdelte spalte avventer avgrensning; Subjekts Pluss-tekster ikke målt. V24: ny supplerende ABC Nyheter-kommentar fra oktober og Vårt Land-kommentar fra september (betalingsmur). Journalisten sin registrerte spalte måles nå avgrenset til hovedkommentaren, ikke de etterfølgende separate nyhetsbrevdelene. Ingen sammenligning på tvers av datoer. V25, 14.12.2026: Dagsavisens lederoversikt plass 8–10 (første sju beholdt), én aktuell signert kommentar og fire DN-kommentarer fra søk (ikke fortløpende DN-utvalg). V27: én supplerende signert kommentar fra Journalistens arkiv, september 2026; ikke representativ tidsserie. V28: to supplerende arkivkommentarer fra september, samme navngitte ABC Nyheter-kommentator; ikke et fortløpende representativt utvalg.",
   "method": "Mål leder og kommentar separat. Dokumenter rolle, dato, kilde og fullteksttilgang; avklar rett til systematisk analyse. Lønnsforhold er ikke dokumentert av byline. Ingen måling av betalingsmur-utdrag. Direkte sitater skilles ut; kandidater kontekstkontrolleres. Nyhetskampanjen fra V16 er separat. Åpen enkeltartikkel kan undersøkes manuelt i avgrenset pilot; ingen systematisk innhenting eller rettighetsavtale påstått.",
   "outlets": [
     {
@@ -679,6 +679,48 @@
       "status": "unmeasured",
       "checked_date": "2026-12-14",
       "access_note": "Originalside krever aktivt abonnement."
+    },
+    {
+      "medium": "Journalisten",
+      "genre": "Kommentar",
+      "rank": 3,
+      "title": "Selv om Hans Rustad blir kastet ut, er det ikke han som står igjen som den største taperen",
+      "url": "https://www.journalisten.no/selv-om-hans-rustad-blir-kastet-ut-er-det-ikke-han-som-star-igjen-som-den-storste-taperen-1/684244",
+      "published": "2026-09-28",
+      "author": "Roger Aarli-Grøndalen",
+      "role": "Ansvarlig redaktør",
+      "role_source": "https://www.journalisten.no/selv-om-hans-rustad-blir-kastet-ut-er-det-ikke-han-som-star-igjen-som-den-storste-taperen-1/684244",
+      "access": "open_manual",
+      "status": "unmeasured",
+      "checked_date": "2026-12-15"
+    },
+    {
+      "medium": "ABC Nyheter",
+      "genre": "Kommentar",
+      "rank": 4,
+      "title": "Ja-sidens forkvaklede syn på samarbeid",
+      "url": "https://www.abcnyheter.no/stemmer/ja-sidens-forkvaklede-syn-pa-samarbeid/1655957",
+      "published": "2026-09-06",
+      "author": "Thomas Vermes",
+      "role": "Politisk kommentator",
+      "role_source": "https://www.abcnyheter.no/stemmer/ja-sidens-forkvaklede-syn-pa-samarbeid/1655957",
+      "access": "open_manual",
+      "status": "unmeasured",
+      "checked_date": "2026-12-15"
+    },
+    {
+      "medium": "ABC Nyheter",
+      "genre": "Kommentar",
+      "rank": 5,
+      "title": "Vestens krise ligger i Nome og Eigersund",
+      "url": "https://www.abcnyheter.no/stemmer/vestens-krise-ligger-i-nome-og-eigersund/1670105",
+      "published": "2026-09-20",
+      "author": "Thomas Vermes",
+      "role": "Politisk kommentator",
+      "role_source": "https://www.abcnyheter.no/stemmer/vestens-krise-ligger-i-nome-og-eigersund/1670105",
+      "access": "open_manual",
+      "status": "unmeasured",
+      "checked_date": "2026-12-15"
     }
   ]
 }

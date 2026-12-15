@@ -33,3 +33,15 @@
 ## Pulje 9 – 15. desember 2026
 
 Samordner V11/V12 med gjeldende main, inkludert nettbrettarbeidsrommets CI. 14 nye manuelt undersøkte fagkandidater, totalt 100. FN-kildene er offisielle søkeutdrag, øvrige nye oppføringer er kontrollert i tilgjengelig kildetekst. To nye SSB-forbruksserier, 20 datapunkter. Ingen automatisert AHA-produksjonsanalyse eller redaksjonell godkjenning. Tidligere kandidater og serier er bevart byteidentisk på oppføringsnivå.
+
+## Pulje 10 – 15. desember 2026: redaksjonell arbeidskø
+
+Fire artikler fra den nye arbeidskøen er fagplassert etter manuell vurdering. Elleve nye kandidater: generalsekretærens institusjonelle rolle, kritiske råvarer, pressefrihetsindeks og nobelprisenes kategorier. Mineralstrategien og EU-kommisjonens råvareoversikt er kontrollert i tilgjengelig fulltekst; FN, RSF og Nobel Prize bygger på offisielle søkeutdrag, uttrykkelig merket i kildehenvisningene. Artiklenes nyhetspåstander er ikke etterprøvd i denne runden. Tematisk tilknytning er ikke bekreftelse av hele artikkelen. Utenriksstoff om romforskning forblir i kø til riktig fagspor finnes. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning.
+
+## Pulje 11 – demografi, forbrukervern og institusjoner (15. desember 2026)
+
+Fire nye artikkelreferanser og 16 fagkandidater. Seks SSB-serier fra tabell 2 og 4 i Døde, med 44 historiske datapunkter; utvalgte år, ingen interpolasjon eller individuell prognose. Merk at tabell 5 oppgir litt andre avrundede verdier for enkelte år; spedbarnsdødelighetsserien bruker utelukkende tabell 2. Stortinget og Norskpetroleum.no er lest i tilgjengelig fulltekst. EU-kildene og Nobelprisens historikk er kontrollert via offisielle søkeutdrag, med tilgangsnivå merket. Ingen godkjenning av aktuelle nyhetspåstander eller live AHA-analyse. Alle tidligere oppføringer bevares.
+
+## Pulje 12 – kulturtilbud og idrettens organisering (15. desember 2026)
+
+To artikkelreferanser fra køen, 20 nye fagkandidater og 11 serier med 33 årspunkter fra SSBs Kulturtilbod, tabell 1–4. Nye oppføringer fra NB, NIF og IFABs daterte regelutgave 2025/26. NIFs medlemskapstall gjelder 2024 selv om årsrapporten heter 2025; rapporteringsdekning er dokumentert. Statistikkseriene skiller enheter, aldersgrupper og nominelle utgifter. Ingen AHA-produksjonsanalyse, ingen redaksjonell godkjenning. Statistikk vises i Nyhetsstats; Kunstatlasets egen side får også seriemodulen.

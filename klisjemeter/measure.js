@@ -236,13 +236,37 @@ function opinionContextReview(sample,review){
  const seen=new Map(),byUrl=new Map();let confirmed=0,excluded=0;
  for(const r of review.rows){
   const k=key(r.url,r.field,r.entry_id,r.segment),n=(seen.get(k)||0)+1;
-  if(n>(counts.get(k)||0)||!["confirmed_editorial","excluded_title_reference"].includes(r.decision)||typeof r.reason!=="string"||!r.reason.trim()||(r.decision==="confirmed_editorial"&&r.field!=="editorial"))fail();
+  if(n>(counts.get(k)||0)||!["confirmed_editorial","excluded_title_reference","excluded_ordinary_usage","excluded_precise_reference","excluded_attributed_speech"].includes(r.decision)||typeof r.reason!=="string"||!r.reason.trim()||(r.decision==="confirmed_editorial"&&r.field!=="editorial"))fail();
   seen.set(k,n);const rows=byUrl.get(r.url)||[];rows.push(r);byUrl.set(r.url,rows);
   if(r.decision==="confirmed_editorial")confirmed++;else excluded++;
  }
  return {reviewed:confirmed+excluded,confirmed,excluded,total:[...counts.values()].reduce((a,b)=>a+b,0),byUrl};
 }
-const api={measure,summarize,rankArticles,safeHttps,paginateTimeline,filterJourneys,comparisonStats,measureSegments,measureArticle,summarizeArticle,fetchArticleHtml,extractArticleHtml,normalizeMeasurement,measurementKey,mergeMeasurementArchives,exportMeasurementArchive,importMeasurementArchive,archiveMethod,validateArticleQueue,validateQueueContinuation,sampleProgress,opinionCampaignProgress,opinionContextReview};
+function opinionAuthorStats(data,sample,review){
+ opinionCampaignProgress(data,sample);
+ const context=opinionContextReview(sample,review);
+ const measured=new Map(sample.articles.map(a=>[a.url,a])),groups=new Map();
+ for(const a of data.articles){
+  if(a.genre!=="Kommentar")continue;
+  const key=JSON.stringify([a.medium,a.author]);
+  const g=groups.get(key)||{medium:a.medium,author:a.author,registered:0,measured:0,words:0,candidates:0,reviewed:0,confirmed:0,excluded:0};
+  g.registered++;
+  const m=measured.get(a.url);
+  if(m){
+   g.measured++;g.words+=m.editorial.words;g.candidates+=m.editorial.candidates.length;
+   for(const r of context.byUrl.get(a.url)||[]){
+    if(r.field!=="editorial")continue;
+    g.reviewed++;if(r.decision==="confirmed_editorial")g.confirmed++;else g.excluded++;
+   }
+  }
+  groups.set(key,g);
+ }
+ return [...groups.values()].map(g=>({...g,unreviewed:g.candidates-g.reviewed,
+  candidateDensity:g.words?100*g.candidates/g.words:null,
+  confirmedDensity:g.words&&g.reviewed===g.candidates?100*g.confirmed/g.words:null
+ })).sort((a,b)=>a.medium.localeCompare(b.medium,"nb-NO")||a.author.localeCompare(b.author,"nb-NO"));
+}
+const api={measure,summarize,rankArticles,safeHttps,paginateTimeline,filterJourneys,comparisonStats,measureSegments,measureArticle,summarizeArticle,fetchArticleHtml,extractArticleHtml,normalizeMeasurement,measurementKey,mergeMeasurementArchives,exportMeasurementArchive,importMeasurementArchive,archiveMethod,validateArticleQueue,validateQueueContinuation,sampleProgress,opinionCampaignProgress,opinionContextReview,opinionAuthorStats};
 root.Klisjemeter=api;
 if(typeof module!=="undefined"&&module.exports)module.exports=api;
 })(typeof window!=="undefined"?window:globalThis);

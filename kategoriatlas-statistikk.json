@@ -708,6 +708,637 @@
         "samfunnsatlas:fjernvarme-levert-2025",
         "samfunnsatlas:fjernvarme-energibruk-2025"
       ]
+    },
+    {
+      "id": "levealder-menn-1995-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Forventet levealder ved fødselen – menn",
+      "unit": "år",
+      "coverage": "Utvalgte historiske år, ikke sammenhengende årsserie. Hypotetisk periodemål under årets dødelighetsforhold, ikke individuell prognose.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+        "reference": "Tabell 4, menn, 0 år",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 1995,
+          "value": 74.8
+        },
+        {
+          "year": 2005,
+          "value": 77.72
+        },
+        {
+          "year": 2015,
+          "value": 80.36
+        },
+        {
+          "year": 2020,
+          "value": 81.48
+        },
+        {
+          "year": 2023,
+          "value": 81.39
+        },
+        {
+          "year": 2024,
+          "value": 81.59
+        },
+        {
+          "year": 2025,
+          "value": 81.61
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:periodelevealder"
+      ]
+    },
+    {
+      "id": "levealder-kvinner-1995-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Forventet levealder ved fødselen – kvinner",
+      "unit": "år",
+      "coverage": "Utvalgte historiske år, ikke sammenhengende årsserie. Hypotetisk periodemål under årets dødelighetsforhold, ikke individuell prognose.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+        "reference": "Tabell 4, kvinner, 0 år",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 1995,
+          "value": 80.82
+        },
+        {
+          "year": 2005,
+          "value": 82.52
+        },
+        {
+          "year": 2015,
+          "value": 84.15
+        },
+        {
+          "year": 2020,
+          "value": 84.89
+        },
+        {
+          "year": 2023,
+          "value": 84.63
+        },
+        {
+          "year": 2024,
+          "value": 84.8
+        },
+        {
+          "year": 2025,
+          "value": 84.85
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:periodelevealder"
+      ]
+    },
+    {
+      "id": "gjenstaaende-70-menn-1995-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Forventet gjenstående levetid ved 70 år – menn",
+      "unit": "år",
+      "coverage": "Utvalgte historiske år, ikke sammenhengende årsserie. Hypotetisk periodemål under årets dødelighetsforhold, ikke individuell prognose.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+        "reference": "Tabell 4, menn, 70 år",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 1995,
+          "value": 11.8
+        },
+        {
+          "year": 2005,
+          "value": 13.42
+        },
+        {
+          "year": 2015,
+          "value": 14.89
+        },
+        {
+          "year": 2020,
+          "value": 15.7
+        },
+        {
+          "year": 2023,
+          "value": 15.71
+        },
+        {
+          "year": 2024,
+          "value": 15.81
+        },
+        {
+          "year": 2025,
+          "value": 15.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:gjenstaaende-levetid"
+      ]
+    },
+    {
+      "id": "gjenstaaende-70-kvinner-1995-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Forventet gjenstående levetid ved 70 år – kvinner",
+      "unit": "år",
+      "coverage": "Utvalgte historiske år, ikke sammenhengende årsserie. Hypotetisk periodemål under årets dødelighetsforhold, ikke individuell prognose.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+        "reference": "Tabell 4, kvinner, 70 år",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 1995,
+          "value": 15.19
+        },
+        {
+          "year": 2005,
+          "value": 16.54
+        },
+        {
+          "year": 2015,
+          "value": 17.32
+        },
+        {
+          "year": 2020,
+          "value": 17.81
+        },
+        {
+          "year": 2023,
+          "value": 17.67
+        },
+        {
+          "year": 2024,
+          "value": 17.71
+        },
+        {
+          "year": 2025,
+          "value": 17.65
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:gjenstaaende-levetid"
+      ]
+    },
+    {
+      "id": "spedbarnsdoedelighet-1985-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Spedbarnsdødelighet – begge kjønn",
+      "unit": "per 1 000 levendefødte",
+      "coverage": "Utvalgte historiske år, ikke sammenhengende årsserie. Definisjon og verdier fra tabell 2; ikke bland med tabell 5.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+        "reference": "Tabell 2, døde under 1 år per 1 000 levendefødte",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 1985,
+          "value": 8.5
+        },
+        {
+          "year": 1995,
+          "value": 4
+        },
+        {
+          "year": 2005,
+          "value": 3.1
+        },
+        {
+          "year": 2015,
+          "value": 2.4
+        },
+        {
+          "year": 2020,
+          "value": 1.7
+        },
+        {
+          "year": 2023,
+          "value": 2
+        },
+        {
+          "year": 2024,
+          "value": 2
+        },
+        {
+          "year": 2025,
+          "value": 1.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:spedbarnsdoedelighet"
+      ]
+    },
+    {
+      "id": "raa-doedsrate-1985-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Dødsfall per 1 000 middelfolkemengde",
+      "unit": "per 1 000 innbyggere",
+      "coverage": "Utvalgte historiske år, ikke sammenhengende årsserie. Rå rate, ikke aldersstandardisert. SSB endret omfanget av dødsfall i 1999.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+        "reference": "Tabell 2, døde per 1 000 middelfolkemengde",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 1985,
+          "value": 10.7
+        },
+        {
+          "year": 1995,
+          "value": 10.4
+        },
+        {
+          "year": 2005,
+          "value": 8.9
+        },
+        {
+          "year": 2015,
+          "value": 7.8
+        },
+        {
+          "year": 2020,
+          "value": 7.5
+        },
+        {
+          "year": 2023,
+          "value": 7.9
+        },
+        {
+          "year": 2024,
+          "value": 7.9
+        },
+        {
+          "year": 2025,
+          "value": 8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:raa-doedsrate"
+      ]
+    },
+    {
+      "id": "kultur-bokutlaan-barn-skjonn-2023-2025",
+      "atlas_id": "kunstatlas",
+      "title": "Folkebibliotek – skjønnlitteratur for barn",
+      "unit": "utlån",
+      "coverage": "Nasjonale årsverdier 2023–2025 fra SSBs Kulturtilbod. Registrerte utlån, ikke unike lånere.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
+        "reference": "Tabell 3, barnebøker – skjønnlitteratur",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2023,
+          "value": 6088075
+        },
+        {
+          "year": 2024,
+          "value": 6594674
+        },
+        {
+          "year": 2025,
+          "value": 7108274
+        }
+      ],
+      "related_candidates": [
+        "kunstatlas:folkebibliotek-bokutlaan"
+      ]
+    },
+    {
+      "id": "kultur-bokutlaan-barn-fag-2023-2025",
+      "atlas_id": "kunstatlas",
+      "title": "Folkebibliotek – faglitteratur for barn",
+      "unit": "utlån",
+      "coverage": "Nasjonale årsverdier 2023–2025 fra SSBs Kulturtilbod. Registrerte utlån, ikke unike lånere.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
+        "reference": "Tabell 3, barnebøker – faglitteratur",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2023,
+          "value": 1065394
+        },
+        {
+          "year": 2024,
+          "value": 1188910
+        },
+        {
+          "year": 2025,
+          "value": 1234961
+        }
+      ],
+      "related_candidates": [
+        "kunstatlas:folkebibliotek-bokutlaan"
+      ]
+    },
+    {
+      "id": "kultur-bokutlaan-voksne-skjonn-2023-2025",
+      "atlas_id": "kunstatlas",
+      "title": "Folkebibliotek – skjønnlitteratur for voksne",
+      "unit": "utlån",
+      "coverage": "Nasjonale årsverdier 2023–2025 fra SSBs Kulturtilbod. Registrerte utlån, ikke unike lånere.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
+        "reference": "Tabell 3, voksenbøker – skjønnlitteratur",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2023,
+          "value": 3488509
+        },
+        {
+          "year": 2024,
+          "value": 3663463
+        },
+        {
+          "year": 2025,
+          "value": 3763868
+        }
+      ],
+      "related_candidates": [
+        "kunstatlas:folkebibliotek-bokutlaan"
+      ]
+    },
+    {
+      "id": "kultur-bokutlaan-voksne-fag-2023-2025",
+      "atlas_id": "kunstatlas",
+      "title": "Folkebibliotek – faglitteratur for voksne",
+      "unit": "utlån",
+      "coverage": "Nasjonale årsverdier 2023–2025 fra SSBs Kulturtilbod. Registrerte utlån, ikke unike lånere.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
+        "reference": "Tabell 3, voksenbøker – faglitteratur",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2023,
+          "value": 1918124
+        },
+        {
+          "year": 2024,
+          "value": 1960622
+        },
+        {
+          "year": 2025,
+          "value": 1966680
+        }
+      ],
+      "related_candidates": [
+        "kunstatlas:folkebibliotek-bokutlaan"
+      ]
+    },
+    {
+      "id": "kultur-ebokutlaan-2023-2025",
+      "atlas_id": "kunstatlas",
+      "title": "Folkebibliotek – e-bøker",
+      "unit": "utlån",
+      "coverage": "Nasjonale årsverdier 2023–2025 fra SSBs Kulturtilbod. Registrerte utlån, ikke unike lånere.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
+        "reference": "Tabell 3, e-bøker",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2023,
+          "value": 890792
+        },
+        {
+          "year": 2024,
+          "value": 840649
+        },
+        {
+          "year": 2025,
+          "value": 877582
+        }
+      ],
+      "related_candidates": [
+        "kunstatlas:folkebibliotek-digitale-medier"
+      ]
+    },
+    {
+      "id": "kultur-kulturskole-elever-2023-2025",
+      "atlas_id": "kunstatlas",
+      "title": "Kommunale kulturskoler – elever",
+      "unit": "elever",
+      "coverage": "Nasjonale årsverdier 2023–2025 fra SSBs Kulturtilbod. Måleenheten og populasjonen følger den angitte tabellraden.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
+        "reference": "Tabell 2, elever i kommunens kulturskole",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2023,
+          "value": 97231
+        },
+        {
+          "year": 2024,
+          "value": 97575
+        },
+        {
+          "year": 2025,
+          "value": 98238
+        }
+      ],
+      "related_candidates": [
+        "kunstatlas:kommunale-kulturskoler"
+      ]
+    },
+    {
+      "id": "kultur-kulturskole-barn-2023-2025",
+      "atlas_id": "kunstatlas",
+      "title": "Kommunale kulturskoler – barn 6–15 år",
+      "unit": "prosent",
+      "coverage": "Nasjonale årsverdier 2023–2025 fra SSBs Kulturtilbod. Måleenheten og populasjonen følger den angitte tabellraden.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
+        "reference": "Tabell 2, barn 6–15 år i kulturskole (prosent)",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2023,
+          "value": 12.9
+        },
+        {
+          "year": 2024,
+          "value": 12.9
+        },
+        {
+          "year": 2025,
+          "value": 12.9
+        }
+      ],
+      "related_candidates": [
+        "kunstatlas:kommunale-kulturskoler"
+      ]
+    },
+    {
+      "id": "kultur-kinobesok-2023-2025",
+      "atlas_id": "kunstatlas",
+      "title": "Kinobesøk i Norge",
+      "unit": "besøk",
+      "coverage": "Nasjonale årsverdier 2023–2025 fra SSBs Kulturtilbod. Registrerte besøk, ikke unike besøkende.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
+        "reference": "Tabell 4, kinobesøk",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2023,
+          "value": 9347715
+        },
+        {
+          "year": 2024,
+          "value": 8152277
+        },
+        {
+          "year": 2025,
+          "value": 8366031
+        }
+      ],
+      "related_candidates": [
+        "kunstatlas:kino-kapasitet-og-besok"
+      ]
+    },
+    {
+      "id": "kultur-kinosaler-2023-2025",
+      "atlas_id": "kunstatlas",
+      "title": "Kinosaler i Norge",
+      "unit": "saler",
+      "coverage": "Nasjonale årsverdier 2023–2025 fra SSBs Kulturtilbod. Måleenheten og populasjonen følger den angitte tabellraden.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
+        "reference": "Tabell 4, kinosaler",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2023,
+          "value": 689
+        },
+        {
+          "year": 2024,
+          "value": 672
+        },
+        {
+          "year": 2025,
+          "value": 680
+        }
+      ],
+      "related_candidates": [
+        "kunstatlas:kino-kapasitet-og-besok"
+      ]
+    },
+    {
+      "id": "kultur-netto-driftsutgifter-2023-2025",
+      "atlas_id": "kunstatlas",
+      "title": "Kommunale netto kulturutgifter per innbygger",
+      "unit": "kr per innbygger",
+      "coverage": "Nasjonale årsverdier 2023–2025 fra SSBs Kulturtilbod. Nominelle kroner, ikke inflasjonsjustert.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
+        "reference": "Tabell 1, kommunenes netto driftsutgifter per innbygger",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2023,
+          "value": 3308
+        },
+        {
+          "year": 2024,
+          "value": 3365
+        },
+        {
+          "year": 2025,
+          "value": 3403
+        }
+      ],
+      "related_candidates": [
+        "kunstatlas:kommunale-kulturutgifter"
+      ]
+    },
+    {
+      "id": "kultur-budsjettandel-2023-2025",
+      "atlas_id": "kunstatlas",
+      "title": "Kulturens andel av kommunale netto driftsutgifter",
+      "unit": "prosent",
+      "coverage": "Nasjonale årsverdier 2023–2025 fra SSBs Kulturtilbod. Måleenheten og populasjonen følger den angitte tabellraden.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
+        "reference": "Tabell 1, kultursektorens andel av totale netto driftsutgifter",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2023,
+          "value": 4.3
+        },
+        {
+          "year": 2024,
+          "value": 4.2
+        },
+        {
+          "year": 2025,
+          "value": 4.1
+        }
+      ],
+      "related_candidates": [
+        "kunstatlas:kommunale-kulturutgifter"
+      ]
     }
   ]
 }
