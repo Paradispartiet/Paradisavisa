@@ -99,3 +99,8 @@ Elleve eldre oppføringer etterkontrollert mot lesbar SSB-tabell og metode/artik
 ## V31 – historiske kildeutgaver og lønnsfordeling (15. desember 2026)
 
 12 nye kandidater, 54 nye statistikkserier og 88 datapunkter fra SSBs arkivtabell 206893 og lesbare tabeller i artiklene om lønnsvekst og vanlig lønn. Tre historiske serier 2008–2013 er merket eldre kildeutgave; 2013 er foreløpig. Ingen sammenkobling med reviderte tall. Tabell 14858 er identifisert via API-metadata (56 år, 3 variabler), men dataendepunktet lot seg ikke lese. Ingen konstruerte verdier eller import av 1970–2025. Yrkesgjennomsnitt for administrerende direktører og gjentatte gjennomsnitt/medianer utelatt som duplikater. V30s tabell 1–3 er kontrollert mot SSBs åpne tabelltekst (82 datapunkter); median 2025 bekreftet i SSBs artikkel. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning.
+
+
+## V32 – boligøkonomi (15. desember 2026)
+
+14 nye kandidater, 83 nye statistikkserier, 90 datapunkter. SSB Boforhold, levekårsundersøkelsen, tabell 1–4, avlest 15. desember 2026. Fire manglende celler i tabell 2 er ikke gjort om til null. Samlede utgifter for alle leiere i tabell 3 er allerede i tabell 1 og er utelatt. Ulike gjennomsnittsgrunnlag må ikke summeres; utgifter med og uten avdrag er separate mål. Eierstatus etter alder gjelder personer. Rente- og boligprisbegreper er kildeundersøkt, men måneds-/kvartalsrenter er ikke presset inn i det årlige serieskjemaet. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning.

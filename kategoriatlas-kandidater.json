@@ -8076,6 +8076,399 @@
         "samfunnsatlas:aarsloenn-historisk-kildesnapshot",
         "samfunnsatlas:realloenn"
       ]
+    },
+    {
+      "id": "samfunnsatlas:boutgifter-husholdning",
+      "atlas_id": "samfunnsatlas",
+      "key": "boutgifter-husholdning",
+      "title": "Samlede boutgifter",
+      "topic": "Boligøkonomi og finansiering",
+      "summary": "SSBs levekårsundersøkelse måler boligrelaterte utbetalinger for husholdninger. Avdrag inngår i totalen for eiere, og beløpet er derfor ikke et rent mål på forbrukskostnad.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+          "supports": "Tabell 1–2",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:bruktbolig-prisindeks"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:boutgifter-uten-avdrag",
+      "atlas_id": "samfunnsatlas",
+      "key": "boutgifter-uten-avdrag",
+      "title": "Boutgifter uten avdrag",
+      "topic": "Boligøkonomi og finansiering",
+      "summary": "SSB publiserer også eierhusholdningenes utgifter uten tilbakebetaling av lånets hovedstol. Dette skiller løpende utgifter fra en del av sparingen gjennom nedbetaling.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+          "supports": "Tabell 2",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:boutgiftsbelastning",
+      "atlas_id": "samfunnsatlas",
+      "key": "boutgiftsbelastning",
+      "title": "Boutgiftsbelastning",
+      "topic": "Boligøkonomi og finansiering",
+      "summary": "Andelen husholdninger der boligrelaterte utgifter når minst 40 prosent av inntekten, brukes her som mål på høy belastning. Andelen var 18,5 prosent i 2025.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+          "supports": "Tabell 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:boutgifter-prisjustering",
+      "atlas_id": "samfunnsatlas",
+      "key": "boutgifter-prisjustering",
+      "title": "Prisjusterte boutgifter",
+      "topic": "Boligøkonomi og finansiering",
+      "summary": "SSBs analyse fra 2026 omregner eldre utgifter til prisnivået i april 2025. Statistikktabellen har derimot beløp i hvert års kroneverdi.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen/artikler/flat-utvikling-i-boutgifter-etter-flere-ar-med-sterk-vekst",
+          "supports": "Avsnitt om prisjustering",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:realloenn",
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:boutgifter-leiemarked-metode",
+      "atlas_id": "samfunnsatlas",
+      "key": "boutgifter-leiemarked-metode",
+      "title": "Husleie per husholdning og per bolig",
+      "topic": "Boligøkonomi og finansiering",
+      "summary": "Levekårsundersøkelsen spør om husholdningens egne utgifter, mens Leiemarkedsundersøkelsen måler leien for hele utleieboligen. Tallene kan derfor avvike, blant annet ved kollektiv.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen/artikler/flat-utvikling-i-boutgifter-etter-flere-ar-med-sterk-vekst",
+          "supports": "Sammenligning av undersøkelsene",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:boliglaan-gjenstaaende",
+      "atlas_id": "samfunnsatlas",
+      "key": "boliglaan-gjenstaaende",
+      "title": "Gjenstående boliglån",
+      "topic": "Boligøkonomi og finansiering",
+      "summary": "SSBs tabell grupperer eiere etter gjeld som gjenstår på boliglånet og viser separate gjennomsnitt for ulike utgiftstyper. Prikkmarkering i tabellen er ikke tallet null.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+          "supports": "Tabell 2",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-rente-ny-utestaaende"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:leie-markedsleie-redusert",
+      "atlas_id": "samfunnsatlas",
+      "key": "leie-markedsleie-redusert",
+      "title": "Markedsleie og redusert leie",
+      "topic": "Boligøkonomi og finansiering",
+      "summary": "Levekårsundersøkelsen skiller ut husholdninger med markedsleie og redusert leie. Samlet boutgift omfatter også energiutgifter.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+          "supports": "Tabell 3",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-leiemarked-metode"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:boligeierskap-alder",
+      "atlas_id": "samfunnsatlas",
+      "key": "boligeierskap-alder",
+      "title": "Boligeierskap etter alder",
+      "topic": "Boligøkonomi og finansiering",
+      "summary": "Undersøkelsen fordeler personer etter selveierstatus, andelseierskap og leie. Aldersgruppene gjelder personer, ikke husholdningstall.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+          "supports": "Tabell 4",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:boutgifter-husholdning"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:boligkjoep-foreldrehjelp",
+      "atlas_id": "samfunnsatlas",
+      "key": "boligkjoep-foreldrehjelp",
+      "title": "Foreldrehjelp ved boligkjøp",
+      "topic": "Boligøkonomi og finansiering",
+      "summary": "I 2023 rapporterte 25,4 prosent av personer som hadde kjøpt bolig de siste fire årene foreldrehjelp. Hjelpen kan ha form av garanti, lån eller pengeoverføring.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen",
+          "supports": "Tabell 5",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-gjenstaaende"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:boligpris-regioner",
+      "atlas_id": "samfunnsatlas",
+      "key": "boligpris-regioner",
+      "title": "Regionale boligprisindekser",
+      "topic": "Boligøkonomi og finansiering",
+      "summary": "Den nasjonale indeksen bygger på elleve geografiske prisområder. Flere opprinnelige regioner ble delt i 2005.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/artikler/hvor-mye-dyrere-har-norske-boliger-blitt-de-siste-10-arene",
+          "supports": "Historisk utvikling og regioninndeling",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:bruktbolig-prisindeks"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:boligpris-boligtyper",
+      "atlas_id": "samfunnsatlas",
+      "key": "boligpris-boligtyper",
+      "title": "Boligpris etter boligtype",
+      "topic": "Boligøkonomi og finansiering",
+      "summary": "Prisstatistikken skiller eneboliger, småhus og leiligheter i blokker. Småhus omfatter blant annet rekkehus og tomannsboliger.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/artikler/hvor-mye-dyrere-har-norske-boliger-blitt-de-siste-10-arene",
+          "supports": "Avsnitt om boligtyper",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:boligpris-regioner"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:boliglaan-rentebinding",
+      "atlas_id": "samfunnsatlas",
+      "key": "boliglaan-rentebinding",
+      "title": "Gjenværende rentebinding",
+      "topic": "Boligøkonomi og finansiering",
+      "summary": "SSBs rentestatistikk skiller flytende og fast rente etter gjenstående bindingstid rundt tremånedersgrensen. Rammelån inngår i flytende rente.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/renter-i-banker-og-kredittforetak",
+          "supports": "Definisjoner og tabell 3",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-rente-ny-utestaaende"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:rentestatistikk-utvalg-totaltelling",
+      "atlas_id": "samfunnsatlas",
+      "key": "rentestatistikk-utvalg-totaltelling",
+      "title": "Månedsutvalg og kvartalstelling av renter",
+      "topic": "Boligøkonomi og finansiering",
+      "summary": "Månedstallene bygger på et utvalg finansforetak. Kvartalstallene bygger på totaltelling og kan ha en annen dekning.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/renter-i-banker-og-kredittforetak",
+          "supports": "Innledning og statistikkens historie",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:boliglaan-rentebinding"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:bank-rentemargin",
+      "atlas_id": "samfunnsatlas",
+      "key": "bank-rentemargin",
+      "title": "Bankenes rentemargin",
+      "topic": "Boligøkonomi og finansiering",
+      "summary": "SSBs bankmål er forskjellen mellom gjennomsnittlig utlånsrente og innskuddsrente. Kredittforetakenes utlån er ikke med i dette bankmålet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/renter-i-banker-og-kredittforetak",
+          "supports": "Definisjoner",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:rentestatistikk-utvalg-totaltelling"
+      ]
     }
   ]
 }
