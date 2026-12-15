@@ -150,3 +150,14 @@ test("fase 100: Fotogalleriets bydelskoblinger og søndagsforbehold",()=>{
  assert.ok(rows.filter(e=>!e.id.startsWith("foto-bordercrossers-")).every(e=>e.price===null&&e.timeNote.includes("ikke individuell adresseverifikasjon")));
  assert.ok(filterEvents(rows,{today:"2026-12-15",period:"all",district:"St. Hanshaugen"}).length===10);
 });
+
+test("fase 104: offentlig integrasjonsfil er identisk med filtrert register",()=>{
+ const {exportPublicCalendar}=require("../scripts/eksporter-kulturkalender.cjs");
+ const expected=exportPublicCalendar(data);
+ const raw=fs.readFileSync("data/kulturkalender-offentlig.json","utf8");
+ assert.equal(raw,JSON.stringify(expected,null,2)+"\n","Regenerer med node scripts/eksporter-kulturkalender.cjs --sync");
+ const snapshot=JSON.parse(raw);
+ const held=new Set(data.events.filter(e=>e.publicationStatus==="review-required").map(e=>e.id));
+ assert.ok(snapshot.events.every(e=>!held.has(e.id)&&!Object.hasOwn(e,"publicationStatus")&&!Object.hasOwn(e,"publicationNote")));
+ assert.equal(new Set(snapshot.events.map(e=>e.id)).size,snapshot.events.length);
+});
