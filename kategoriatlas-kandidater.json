@@ -11188,6 +11188,654 @@
         "samfunnsatlas:dem-framskriving-alternativ",
         "samfunnsatlas:dem-nettoinnvandring"
       ]
+    },
+    {
+      "id": "samfunnsatlas:utd-hoeyeste-fullfoerte",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-hoeyeste-fullfoerte",
+      "title": "Høyeste fullførte utdanning",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Registermål for bosatte 1. oktober som er minst 16 år ved utgangen av rapporteringsåret. Pågående utdanning er ikke det samme som oppnådd nivå.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/utdanningsniva/statistikk/befolkningens-utdanningsniva",
+          "supports": "Innledning og tabell 1",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:dem-folkemengde"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-grunnskolenivaa",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-grunnskolenivaa",
+      "title": "Grunnskolenivå",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Høyeste fullførte utdanning klassifisert på grunnskolenivå. Andelen gjelder hele den aktuelle befolkningsgruppen, ikke en måling av elevenes læringsutbytte.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/utdanningsniva/statistikk/befolkningens-utdanningsniva",
+          "supports": "Tabell 1–2",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-hoeyeste-fullfoerte"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-videregaaende-nivaa",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-videregaaende-nivaa",
+      "title": "Videregående utdanningsnivå",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Personer med videregående som høyeste fullførte utdanning. Fagskolenivå ble skilt ut som eget nivå i 2016, noe som påvirker historisk sammenligning.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/utdanningsniva/statistikk/befolkningens-utdanningsniva",
+          "supports": "Tabell 1, fotnote 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-hoeyeste-fullfoerte"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-fagskolenivaa",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-fagskolenivaa",
+      "title": "Fagskolenivå",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Omfatter utdanning som bygger på videregående, men ikke er godkjent som universitets- eller høgskoleutdanning i denne grupperingen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/utdanningsniva/statistikk/befolkningens-utdanningsniva",
+          "supports": "Tabell 2, fotnote 2",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-videregaaende-nivaa"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-uh-kort",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-uh-kort",
+      "title": "Kort universitets- og høgskoleutdanning",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "SSBs nivågruppe omfatter høyere utdanning til og med fire år; historisk serie har et brudd rundt 1998/99.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/statbank/table/08921",
+          "supports": "Tabell 08921, merknad om tidsseriebrudd",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-hoeyeste-fullfoerte"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-uh-lang",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-uh-lang",
+      "title": "Lang universitets- og høgskoleutdanning",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Nivågruppen omfatter utdanninger på mer enn fire år og forskerutdanning. Det er ikke et mål på antall studenter i utdanning nå.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/utdanningsniva/statistikk/befolkningens-utdanningsniva",
+          "supports": "Tabell 2, fotnote 4",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-uh-kort"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-beregnet-bakgrunn",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-beregnet-bakgrunn",
+      "title": "Beregnet utdanningsnivå ved manglende data",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Fra 2014 inneholder SSBs utdanningsstatistikk beregnede nivåer for innvandrere der registeret mangler utdanningsopplysninger.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/utdanningsniva/statistikk/befolkningens-utdanningsniva",
+          "supports": "Tabell 1 og 3, fotnote 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-hoeyeste-fullfoerte"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-republisering-2025",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-republisering-2025",
+      "title": "Korrigert utdanningsnivå 2025",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "SSB republiserte tall 1. juli 2026 etter at manglende fagprøver hadde ført til for lavt registrert utdanningsnivå for enkelte personer.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/utdanningsniva/statistikk/befolkningens-utdanningsniva",
+          "supports": "Merknad om republisering",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-videregaaende-nivaa"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-alder-kjoenn",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-alder-kjoenn",
+      "title": "Utdanningsnivå etter alder og kjønn",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Tabell 2 viser høyeste fullførte nivå innen alders- og kjønnsgrupper; forskjeller mellom grupper er ikke individuelle utdanningsforløp.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/utdanningsniva/statistikk/befolkningens-utdanningsniva",
+          "supports": "Tabell 2",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-hoeyeste-fullfoerte",
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-vgo-kull",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-vgo-kull",
+      "title": "Gjennomføringskull i videregående opplæring",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Statistikken følger førstegangsregistrerte Vg1-elever fem år ved studieforberedende og seks år ved yrkesfag. Kullbetegnelsen er et intervall, ikke en årsrate.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/videregaende-utdanning/statistikk/gjennomforing-i-videregaende-opplaering",
+          "supports": "Innledning og tabell 1",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-videregaaende-nivaa"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-vgo-normert",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-vgo-normert",
+      "title": "Fullføring på normert tid",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Egen status for fullført studie- eller yrkeskompetanse innen normert tid. Må skilles fra fullføring på lengre tid.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/videregaende-utdanning/statistikk/gjennomforing-i-videregaende-opplaering",
+          "supports": "Tabell 2",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-vgo-kull"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-vgo-senere",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-vgo-senere",
+      "title": "Fullføring på mer enn normert tid",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Elever som oppnår studie- eller yrkeskompetanse etter normert tid, men innen den aktuelle observasjonshorisonten.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/videregaende-utdanning/statistikk/gjennomforing-i-videregaende-opplaering",
+          "supports": "Tabell 2",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-vgo-normert"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-vgo-grunnkompetanse",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-vgo-grunnkompetanse",
+      "title": "Planlagt grunnkompetanse",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "En egen kategori i gjennomføringsstatistikken, adskilt fra oppnådd studie- eller yrkeskompetanse.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/videregaende-utdanning/statistikk/gjennomforing-i-videregaende-opplaering",
+          "supports": "Tabell 2",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-vgo-kull"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-vgo-avbrudd",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-vgo-avbrudd",
+      "title": "Avbrutt videregående opplæring",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Statusen sluttet underveis er adskilt fra fortsatt opplæring og gjennomført Vg3 eller fagprøve uten bestått resultat.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/videregaende-utdanning/statistikk/gjennomforing-i-videregaende-opplaering",
+          "supports": "Tabell 2–3",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-vgo-kull",
+        "samfunnsatlas:neet-definisjon-norge"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-vgo-revidert",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-vgo-revidert",
+      "title": "Revidert gjennomføringsstatistikk",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "SSB har i 2026 endret produksjonsopplegget og publisert nye sammenlignbare serier for startkull 2014–2019. Eldre avsluttede serier skal ikke skjøtes ukritisk med disse.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/videregaende-utdanning/statistikk/gjennomforing-i-videregaende-opplaering/artikler/utvikling-i-gjennomforing-i-videregaende-opplaering",
+          "supports": "Revidert produksjonsopplegg og korrigering",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-vgo-kull"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-vgo-skolefylke",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-vgo-skolefylke",
+      "title": "Gjennomføring etter skolefylke",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Fylkesgrupperingen i tabell 3 gjelder skolefylke for gjennomføringskullet, med historiske fylkesnavn. Den er ikke uten videre sammenlignbar med nåværende bostedsfylke.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/videregaende-utdanning/statistikk/gjennomforing-i-videregaende-opplaering",
+          "supports": "Tabell 3",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-vgo-kull"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-studentbestand",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-studentbestand",
+      "title": "Studentbestand ved universitet og høgskole",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Registrerte studenter per 1. oktober; permisjon og doktorgradsprogram er utelatt fra denne statistikken.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/hoyere-utdanning/statistikk/studenter-i-universitets-og-hogskoleutdanning",
+          "supports": "Innledning, omfang",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-uh-kort"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-student-deduplisering",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-student-deduplisering",
+      "title": "Unike studenter og utdanningsaktivitet",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "SSB teller studenten én gang selv ved flere registrerte aktiviteter. Høyere nivå og heltidsaktivitet er blant prioriteringskriteriene.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/hoyere-utdanning/statistikk/studenter-i-universitets-og-hogskoleutdanning",
+          "supports": "Om statistikken, databehandling",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-studentbestand"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-student-utland",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-student-utland",
+      "title": "Gradsstudenter i utlandet",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Utenlandstall gjelder hele utdanningen i utlandet og er basert på Lånekassens opplysninger. Utvekslingsstudenter registrert ved norsk lærested inngår ikke i denne kategorien.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/hoyere-utdanning/statistikk/studenter-i-universitets-og-hogskoleutdanning",
+          "supports": "Om statistikken, studenter i utlandet",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-studentbestand"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-student-deltakelse",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-student-deltakelse",
+      "title": "Studentandel etter alder",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Andel av aldersgruppen 19–24 eller 25–29 år som studerer i høyere utdanning; adskilt fra antall studenter og høyeste fullførte nivå.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/hoyere-utdanning/statistikk/studenter-i-universitets-og-hogskoleutdanning",
+          "supports": "Tabell 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-studentbestand",
+        "samfunnsatlas:utd-alder-kjoenn"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-student-personvern",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-student-personvern",
+      "title": "Avrunding i studentstatistikken",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Fra 2025 kan små celler med én eller to personer avrundes til null eller tre når identifisering ellers er mulig. Det publiserte tallet bevares og skal ikke brukes til å utlede individuelle opplysninger.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/hoyere-utdanning/statistikk/studenter-i-universitets-og-hogskoleutdanning",
+          "supports": "Om statistikken, konfidensialitet",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-studentbestand"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-student-laerested",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-student-laerested",
+      "title": "Studentbestand etter lærested",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "SSBs institusjonsstatistikk viser studenttall i Norge etter lærested og kjønn. Institusjonsendringer kan påvirke sammenlignbarhet over tid.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/hoyere-utdanning/statistikk/studenter-i-universitets-og-hogskoleutdanning",
+          "supports": "Tabell 2, kildetabell 08585",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-studentbestand"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-student-fagfelt",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-student-fagfelt",
+      "title": "Fagfelt i høyere utdanning",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Studentene grupperes etter fagfelt og studieland i statistikken; fagfelt og lærested er ulike inndelinger av studentbestanden.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/hoyere-utdanning/statistikk/studenter-i-universitets-og-hogskoleutdanning",
+          "supports": "Tabell 3",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-studentbestand",
+        "samfunnsatlas:utd-student-utland"
+      ]
     }
   ]
 }

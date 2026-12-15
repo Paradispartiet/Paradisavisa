@@ -134,3 +134,8 @@ Elleve eldre oppføringer etterkontrollert mot lesbar SSB-tabell og metode/artik
 ## V38 – befolkning og demografi (15. desember 2026)
 
 22 nye kandidater, 100 serier og 442 observasjoner fra SSB Befolkning (tabell 1–4, 20. november 2026) og Fødte (tabell 1–2). Fødsler 1961–2025, 65 hele år. Registrert folkevekst 2025 stemmer med fødselsoverskudd, nettoinnvandring og korreksjonspost. Barn og fødselshendelser adskilt. Aldersgruppenes flerårsendring er merket som samlet periodeendring, ikke årsrate. Statsborgerskap er ikke innvandrerbakgrunn. Framskrivinger fra 12. juni 2026 dokumentert som betingede scenarier i kandidater, ikke historiske observasjoner. Ingen redaksjonell godkjenning eller AHA-produksjonsanalyse.
+
+
+## V39 – utdanningsnivå og kunnskapskapasitet (15. desember 2026)
+
+23 nye kandidater, 439 serier, 555 datapunkter. SSB Befolkningens utdanningsnivå (tabell 1–3, republisering 1. juli 2026), Gjennomføring i videregående (tabell 1–2 korrigert 20. juli) og Studenter i universitets- og høgskoleutdanning (tabell 1–2 korrigert 3. juli). Utdanningsnivå og studentbestand er ulike størrelser. Første tabells oppgitte prosentgrunnlag beholdt; punktmarkeringer er utelatt. Aldersuttrekket for kvinner dekker 16–49 år, øvrige kjønn/alle 16+. Femårsuttrekk 1985–2025; fagskole mangler i eldre år. Gjennomføringskullet har sluttår 2025 som årsnøkkel og eksplisitt startår/observasjonshorisont i dekningen, ikke kalenderårsrate. Personvernavrunding og kildens mindre differanser mellom tabeller beholdes. Ingen redaksjonell godkjenning eller AHA-produksjonsanalyse.
