@@ -114,3 +114,8 @@ Elleve eldre oppføringer etterkontrollert mot lesbar SSB-tabell og metode/artik
 ## V34 – inntekt, formue og ulikhet (15. desember 2026)
 
 16 nye kandidater, 207 serier og 216 observasjoner fra SSBs inntekts- og formuesstatistikk, tabell 1–4, oppdatert 16. januar 2026 og korrigert 12. februar 2026. Kildens årsavgrensning 2024 bevares. Skiller prisjustert medianinntekt fra nominell formue, gjennomsnitt for alle fra gjennomsnitt blant husholdninger med beløp, og personer fra husholdninger. Negative nettoformuer og andeler bevares; manglende nedre grense for desil 1 er utelatt. Vedvarende lavinntekt dokumentert som begrep, ikke tvunget inn som en enkeltårsserie. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning. V33.1 integrasjonstest er pinet til separat AHA-reparasjon; begge må godkjennes før samlet merge.
+
+
+## V35 – arbeidsmarked (15. desember 2026)
+
+16 nye kandidater, 165 serier og 489 punkter fra åpnet SSB AKU tabell 2–5 og registerstatistikk tabell 1. År og kvartal adskilt. Totaler i tabell 4–5 som finnes i tabell 2–3 ikke gjentatt. Nevner for ledighet i AKU er arbeidsstyrken, mens registertabellens andeler bruker bosatte 15+. Registertall 2025 er foreløpige. Avrundede kildeverdier beholdt uten å tvinge summer; søkevarighetsgruppene dekker ikke nødvendigvis totalen. Arbeidstid dokumentert som begreper; produktivitetsserier ikke importert ennå. Ingen redaksjonell godkjenning eller AHA-produksjonsanalyse.

@@ -16165,6 +16165,5170 @@
       "related_candidates": [
         "samfunnsatlas:husholdning-formue-desiler"
       ]
+    },
+    {
+      "id": "aku-arbeidsstyrke-alle-antall-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsstyrken – begge kjønn",
+      "unit": "1 000 personer",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år. Avrundinger kan gi avvik i summer. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 2 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 3009
+        },
+        {
+          "year": 2025,
+          "value": 3039
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsstyrke"
+      ]
+    },
+    {
+      "id": "aku-arbeidsstyrke-alle-antall-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsstyrken – begge kjønn",
+      "unit": "1 000 personer",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år. Avrundinger kan gi avvik i summer. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 2 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 3068
+        },
+        {
+          "period": "2025-Q3",
+          "value": 3058
+        },
+        {
+          "period": "2025-Q4",
+          "value": 3030
+        },
+        {
+          "period": "2026-Q1",
+          "value": 3032
+        },
+        {
+          "period": "2026-Q2",
+          "value": 3083
+        },
+        {
+          "period": "2026-Q3",
+          "value": 3090
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsstyrke"
+      ]
+    },
+    {
+      "id": "aku-arbeidsstyrke-alle-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsstyrken – begge kjønn",
+      "unit": "prosent av befolkningen",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år. Nevner følger oppgitt enhet. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 3 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 72.7
+        },
+        {
+          "year": 2025,
+          "value": 72.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsstyrke"
+      ]
+    },
+    {
+      "id": "aku-arbeidsstyrke-alle-andel-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsstyrken – begge kjønn",
+      "unit": "prosent av befolkningen",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år. Nevner følger oppgitt enhet. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 3 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 73.6
+        },
+        {
+          "period": "2025-Q3",
+          "value": 73.3
+        },
+        {
+          "period": "2025-Q4",
+          "value": 72.5
+        },
+        {
+          "period": "2026-Q1",
+          "value": 72.5
+        },
+        {
+          "period": "2026-Q2",
+          "value": 73.6
+        },
+        {
+          "period": "2026-Q3",
+          "value": 73.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsstyrke"
+      ]
+    },
+    {
+      "id": "aku-arbeidsstyrke-kvinner-antall-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsstyrken – kvinner",
+      "unit": "1 000 personer",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år. Avrundinger kan gi avvik i summer. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 2 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1421
+        },
+        {
+          "year": 2025,
+          "value": 1432
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsstyrke"
+      ]
+    },
+    {
+      "id": "aku-arbeidsstyrke-kvinner-antall-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsstyrken – kvinner",
+      "unit": "1 000 personer",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år. Avrundinger kan gi avvik i summer. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 2 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 1445
+        },
+        {
+          "period": "2025-Q3",
+          "value": 1443
+        },
+        {
+          "period": "2025-Q4",
+          "value": 1416
+        },
+        {
+          "period": "2026-Q1",
+          "value": 1430
+        },
+        {
+          "period": "2026-Q2",
+          "value": 1441
+        },
+        {
+          "period": "2026-Q3",
+          "value": 1462
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsstyrke"
+      ]
+    },
+    {
+      "id": "aku-arbeidsstyrke-kvinner-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsstyrken – kvinner",
+      "unit": "prosent av befolkningen",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år. Nevner følger oppgitt enhet. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 3 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 69.7
+        },
+        {
+          "year": 2025,
+          "value": 69.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsstyrke"
+      ]
+    },
+    {
+      "id": "aku-arbeidsstyrke-kvinner-andel-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsstyrken – kvinner",
+      "unit": "prosent av befolkningen",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år. Nevner følger oppgitt enhet. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 3 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 70.5
+        },
+        {
+          "period": "2025-Q3",
+          "value": 70.3
+        },
+        {
+          "period": "2025-Q4",
+          "value": 68.8
+        },
+        {
+          "period": "2026-Q1",
+          "value": 69.4
+        },
+        {
+          "period": "2026-Q2",
+          "value": 69.9
+        },
+        {
+          "period": "2026-Q3",
+          "value": 70.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsstyrke"
+      ]
+    },
+    {
+      "id": "aku-arbeidsstyrke-menn-antall-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsstyrken – menn",
+      "unit": "1 000 personer",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år. Avrundinger kan gi avvik i summer. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 2 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1588
+        },
+        {
+          "year": 2025,
+          "value": 1607
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsstyrke"
+      ]
+    },
+    {
+      "id": "aku-arbeidsstyrke-menn-antall-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsstyrken – menn",
+      "unit": "1 000 personer",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år. Avrundinger kan gi avvik i summer. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 2 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 1622
+        },
+        {
+          "period": "2025-Q3",
+          "value": 1615
+        },
+        {
+          "period": "2025-Q4",
+          "value": 1613
+        },
+        {
+          "period": "2026-Q1",
+          "value": 1603
+        },
+        {
+          "period": "2026-Q2",
+          "value": 1642
+        },
+        {
+          "period": "2026-Q3",
+          "value": 1628
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsstyrke"
+      ]
+    },
+    {
+      "id": "aku-arbeidsstyrke-menn-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsstyrken – menn",
+      "unit": "prosent av befolkningen",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år. Nevner følger oppgitt enhet. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 3 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 75.5
+        },
+        {
+          "year": 2025,
+          "value": 75.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsstyrke"
+      ]
+    },
+    {
+      "id": "aku-arbeidsstyrke-menn-andel-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsstyrken – menn",
+      "unit": "prosent av befolkningen",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år. Nevner følger oppgitt enhet. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 3 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 76.7
+        },
+        {
+          "period": "2025-Q3",
+          "value": 76.2
+        },
+        {
+          "period": "2025-Q4",
+          "value": 76
+        },
+        {
+          "period": "2026-Q1",
+          "value": 75.4
+        },
+        {
+          "period": "2026-Q2",
+          "value": 77.2
+        },
+        {
+          "period": "2026-Q3",
+          "value": 76.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsstyrke"
+      ]
+    },
+    {
+      "id": "aku-sysselsatte-alle-antall-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sysselsatte – begge kjønn",
+      "unit": "1 000 personer",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år. Avrundinger kan gi avvik i summer. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 2 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 2889
+        },
+        {
+          "year": 2025,
+          "value": 2903
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-sysselsatt"
+      ]
+    },
+    {
+      "id": "aku-sysselsatte-alle-antall-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sysselsatte – begge kjønn",
+      "unit": "1 000 personer",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år. Avrundinger kan gi avvik i summer. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 2 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 2915
+        },
+        {
+          "period": "2025-Q3",
+          "value": 2917
+        },
+        {
+          "period": "2025-Q4",
+          "value": 2902
+        },
+        {
+          "period": "2026-Q1",
+          "value": 2886
+        },
+        {
+          "period": "2026-Q2",
+          "value": 2935
+        },
+        {
+          "period": "2026-Q3",
+          "value": 2952
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-sysselsatt"
+      ]
+    },
+    {
+      "id": "aku-sysselsatte-alle-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sysselsatte – begge kjønn",
+      "unit": "prosent av befolkningen",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år. Nevner følger oppgitt enhet. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 3 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 69.7
+        },
+        {
+          "year": 2025,
+          "value": 69.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-sysselsatt"
+      ]
+    },
+    {
+      "id": "aku-sysselsatte-alle-andel-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sysselsatte – begge kjønn",
+      "unit": "prosent av befolkningen",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år. Nevner følger oppgitt enhet. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 3 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 70
+        },
+        {
+          "period": "2025-Q3",
+          "value": 69.9
+        },
+        {
+          "period": "2025-Q4",
+          "value": 69.4
+        },
+        {
+          "period": "2026-Q1",
+          "value": 69
+        },
+        {
+          "period": "2026-Q2",
+          "value": 70.1
+        },
+        {
+          "period": "2026-Q3",
+          "value": 70.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-sysselsatt"
+      ]
+    },
+    {
+      "id": "aku-sysselsatte-kvinner-antall-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sysselsatte – kvinner",
+      "unit": "1 000 personer",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år. Avrundinger kan gi avvik i summer. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 2 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1367
+        },
+        {
+          "year": 2025,
+          "value": 1374
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-sysselsatt"
+      ]
+    },
+    {
+      "id": "aku-sysselsatte-kvinner-antall-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sysselsatte – kvinner",
+      "unit": "1 000 personer",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år. Avrundinger kan gi avvik i summer. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 2 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 1380
+        },
+        {
+          "period": "2025-Q3",
+          "value": 1379
+        },
+        {
+          "period": "2025-Q4",
+          "value": 1368
+        },
+        {
+          "period": "2026-Q1",
+          "value": 1366
+        },
+        {
+          "period": "2026-Q2",
+          "value": 1382
+        },
+        {
+          "period": "2026-Q3",
+          "value": 1392
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-sysselsatt"
+      ]
+    },
+    {
+      "id": "aku-sysselsatte-kvinner-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sysselsatte – kvinner",
+      "unit": "prosent av befolkningen",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år. Nevner følger oppgitt enhet. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 3 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 67
+        },
+        {
+          "year": 2025,
+          "value": 66.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-sysselsatt"
+      ]
+    },
+    {
+      "id": "aku-sysselsatte-kvinner-andel-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sysselsatte – kvinner",
+      "unit": "prosent av befolkningen",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år. Nevner følger oppgitt enhet. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 3 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 67.3
+        },
+        {
+          "period": "2025-Q3",
+          "value": 67.1
+        },
+        {
+          "period": "2025-Q4",
+          "value": 66.5
+        },
+        {
+          "period": "2026-Q1",
+          "value": 66.3
+        },
+        {
+          "period": "2026-Q2",
+          "value": 67.1
+        },
+        {
+          "period": "2026-Q3",
+          "value": 67.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-sysselsatt"
+      ]
+    },
+    {
+      "id": "aku-sysselsatte-menn-antall-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sysselsatte – menn",
+      "unit": "1 000 personer",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år. Avrundinger kan gi avvik i summer. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 2 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1522
+        },
+        {
+          "year": 2025,
+          "value": 1529
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-sysselsatt"
+      ]
+    },
+    {
+      "id": "aku-sysselsatte-menn-antall-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sysselsatte – menn",
+      "unit": "1 000 personer",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år. Avrundinger kan gi avvik i summer. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 2 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 1534
+        },
+        {
+          "period": "2025-Q3",
+          "value": 1538
+        },
+        {
+          "period": "2025-Q4",
+          "value": 1535
+        },
+        {
+          "period": "2026-Q1",
+          "value": 1520
+        },
+        {
+          "period": "2026-Q2",
+          "value": 1553
+        },
+        {
+          "period": "2026-Q3",
+          "value": 1560
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-sysselsatt"
+      ]
+    },
+    {
+      "id": "aku-sysselsatte-menn-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sysselsatte – menn",
+      "unit": "prosent av befolkningen",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år. Nevner følger oppgitt enhet. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 3 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 72.4
+        },
+        {
+          "year": 2025,
+          "value": 72.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-sysselsatt"
+      ]
+    },
+    {
+      "id": "aku-sysselsatte-menn-andel-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sysselsatte – menn",
+      "unit": "prosent av befolkningen",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år. Nevner følger oppgitt enhet. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 3 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 72.5
+        },
+        {
+          "period": "2025-Q3",
+          "value": 72.6
+        },
+        {
+          "period": "2025-Q4",
+          "value": 72.3
+        },
+        {
+          "period": "2026-Q1",
+          "value": 71.5
+        },
+        {
+          "period": "2026-Q2",
+          "value": 73.1
+        },
+        {
+          "period": "2026-Q3",
+          "value": 73.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-sysselsatt"
+      ]
+    },
+    {
+      "id": "aku-arbeidsledige-alle-antall-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige – begge kjønn",
+      "unit": "1 000 personer",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år. Avrundinger kan gi avvik i summer. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 2 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 121
+        },
+        {
+          "year": 2025,
+          "value": 136
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-arbeidsledige-alle-antall-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige – begge kjønn",
+      "unit": "1 000 personer",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år. Avrundinger kan gi avvik i summer. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 2 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 153
+        },
+        {
+          "period": "2025-Q3",
+          "value": 141
+        },
+        {
+          "period": "2025-Q4",
+          "value": 127
+        },
+        {
+          "period": "2026-Q1",
+          "value": 146
+        },
+        {
+          "period": "2026-Q2",
+          "value": 147
+        },
+        {
+          "period": "2026-Q3",
+          "value": 138
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-arbeidsledige-alle-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige – begge kjønn",
+      "unit": "prosent av arbeidsstyrken",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år. Nevner følger oppgitt enhet. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 3 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 4
+        },
+        {
+          "year": 2025,
+          "value": 4.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-arbeidsledige-alle-andel-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige – begge kjønn",
+      "unit": "prosent av arbeidsstyrken",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år. Nevner følger oppgitt enhet. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 3 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 5
+        },
+        {
+          "period": "2025-Q3",
+          "value": 4.6
+        },
+        {
+          "period": "2025-Q4",
+          "value": 4.2
+        },
+        {
+          "period": "2026-Q1",
+          "value": 4.8
+        },
+        {
+          "period": "2026-Q2",
+          "value": 4.8
+        },
+        {
+          "period": "2026-Q3",
+          "value": 4.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-arbeidsledige-kvinner-antall-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige – kvinner",
+      "unit": "1 000 personer",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år. Avrundinger kan gi avvik i summer. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 2 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 54
+        },
+        {
+          "year": 2025,
+          "value": 58
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-arbeidsledige-kvinner-antall-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige – kvinner",
+      "unit": "1 000 personer",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år. Avrundinger kan gi avvik i summer. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 2 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 65
+        },
+        {
+          "period": "2025-Q3",
+          "value": 65
+        },
+        {
+          "period": "2025-Q4",
+          "value": 49
+        },
+        {
+          "period": "2026-Q1",
+          "value": 64
+        },
+        {
+          "period": "2026-Q2",
+          "value": 59
+        },
+        {
+          "period": "2026-Q3",
+          "value": 71
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-arbeidsledige-kvinner-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige – kvinner",
+      "unit": "prosent av arbeidsstyrken",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år. Nevner følger oppgitt enhet. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 3 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 3.8
+        },
+        {
+          "year": 2025,
+          "value": 4.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-arbeidsledige-kvinner-andel-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige – kvinner",
+      "unit": "prosent av arbeidsstyrken",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år. Nevner følger oppgitt enhet. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 3 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 4.5
+        },
+        {
+          "period": "2025-Q3",
+          "value": 4.5
+        },
+        {
+          "period": "2025-Q4",
+          "value": 3.4
+        },
+        {
+          "period": "2026-Q1",
+          "value": 4.5
+        },
+        {
+          "period": "2026-Q2",
+          "value": 4.1
+        },
+        {
+          "period": "2026-Q3",
+          "value": 4.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-arbeidsledige-menn-antall-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige – menn",
+      "unit": "1 000 personer",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år. Avrundinger kan gi avvik i summer. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 2 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 66
+        },
+        {
+          "year": 2025,
+          "value": 78
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-arbeidsledige-menn-antall-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige – menn",
+      "unit": "1 000 personer",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år. Avrundinger kan gi avvik i summer. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 2 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 88
+        },
+        {
+          "period": "2025-Q3",
+          "value": 77
+        },
+        {
+          "period": "2025-Q4",
+          "value": 79
+        },
+        {
+          "period": "2026-Q1",
+          "value": 83
+        },
+        {
+          "period": "2026-Q2",
+          "value": 89
+        },
+        {
+          "period": "2026-Q3",
+          "value": 68
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-arbeidsledige-menn-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige – menn",
+      "unit": "prosent av arbeidsstyrken",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år. Nevner følger oppgitt enhet. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 3 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 4.2
+        },
+        {
+          "year": 2025,
+          "value": 4.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-arbeidsledige-menn-andel-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige – menn",
+      "unit": "prosent av arbeidsstyrken",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år. Nevner følger oppgitt enhet. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 3 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 5.4
+        },
+        {
+          "period": "2025-Q3",
+          "value": 4.7
+        },
+        {
+          "period": "2025-Q4",
+          "value": 4.9
+        },
+        {
+          "period": "2026-Q1",
+          "value": 5.2
+        },
+        {
+          "period": "2026-Q2",
+          "value": 5.4
+        },
+        {
+          "period": "2026-Q3",
+          "value": 4.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-utenfor-alle-antall-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Utenfor arbeidsstyrken – begge kjønn",
+      "unit": "1 000 personer",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år. Avrundinger kan gi avvik i summer. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 2 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1133
+        },
+        {
+          "year": 2025,
+          "value": 1131
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-utenfor-arbeidsstyrke"
+      ]
+    },
+    {
+      "id": "aku-utenfor-alle-antall-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Utenfor arbeidsstyrken – begge kjønn",
+      "unit": "1 000 personer",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år. Avrundinger kan gi avvik i summer. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 2 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 1098
+        },
+        {
+          "period": "2025-Q3",
+          "value": 1114
+        },
+        {
+          "period": "2025-Q4",
+          "value": 1150
+        },
+        {
+          "period": "2026-Q1",
+          "value": 1152
+        },
+        {
+          "period": "2026-Q2",
+          "value": 1104
+        },
+        {
+          "period": "2026-Q3",
+          "value": 1103
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-utenfor-arbeidsstyrke"
+      ]
+    },
+    {
+      "id": "aku-utenfor-alle-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Utenfor arbeidsstyrken – begge kjønn",
+      "unit": "prosent av befolkningen",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år. Nevner følger oppgitt enhet. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 3 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 27.3
+        },
+        {
+          "year": 2025,
+          "value": 27.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-utenfor-arbeidsstyrke"
+      ]
+    },
+    {
+      "id": "aku-utenfor-alle-andel-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Utenfor arbeidsstyrken – begge kjønn",
+      "unit": "prosent av befolkningen",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år. Nevner følger oppgitt enhet. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 3 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 26.4
+        },
+        {
+          "period": "2025-Q3",
+          "value": 26.7
+        },
+        {
+          "period": "2025-Q4",
+          "value": 27.5
+        },
+        {
+          "period": "2026-Q1",
+          "value": 27.5
+        },
+        {
+          "period": "2026-Q2",
+          "value": 26.4
+        },
+        {
+          "period": "2026-Q3",
+          "value": 26.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-utenfor-arbeidsstyrke"
+      ]
+    },
+    {
+      "id": "aku-utenfor-kvinner-antall-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Utenfor arbeidsstyrken – kvinner",
+      "unit": "1 000 personer",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år. Avrundinger kan gi avvik i summer. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 2 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 618
+        },
+        {
+          "year": 2025,
+          "value": 621
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-utenfor-arbeidsstyrke"
+      ]
+    },
+    {
+      "id": "aku-utenfor-kvinner-antall-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Utenfor arbeidsstyrken – kvinner",
+      "unit": "1 000 personer",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år. Avrundinger kan gi avvik i summer. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 2 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 605
+        },
+        {
+          "period": "2025-Q3",
+          "value": 610
+        },
+        {
+          "period": "2025-Q4",
+          "value": 641
+        },
+        {
+          "period": "2026-Q1",
+          "value": 630
+        },
+        {
+          "period": "2026-Q2",
+          "value": 620
+        },
+        {
+          "period": "2026-Q3",
+          "value": 602
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-utenfor-arbeidsstyrke"
+      ]
+    },
+    {
+      "id": "aku-utenfor-kvinner-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Utenfor arbeidsstyrken – kvinner",
+      "unit": "prosent av befolkningen",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år. Nevner følger oppgitt enhet. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 3 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 30.3
+        },
+        {
+          "year": 2025,
+          "value": 30.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-utenfor-arbeidsstyrke"
+      ]
+    },
+    {
+      "id": "aku-utenfor-kvinner-andel-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Utenfor arbeidsstyrken – kvinner",
+      "unit": "prosent av befolkningen",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år. Nevner følger oppgitt enhet. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 3 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 29.5
+        },
+        {
+          "period": "2025-Q3",
+          "value": 29.7
+        },
+        {
+          "period": "2025-Q4",
+          "value": 31.2
+        },
+        {
+          "period": "2026-Q1",
+          "value": 30.6
+        },
+        {
+          "period": "2026-Q2",
+          "value": 30.1
+        },
+        {
+          "period": "2026-Q3",
+          "value": 29.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-utenfor-arbeidsstyrke"
+      ]
+    },
+    {
+      "id": "aku-utenfor-menn-antall-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Utenfor arbeidsstyrken – menn",
+      "unit": "1 000 personer",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år. Avrundinger kan gi avvik i summer. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 2 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 515
+        },
+        {
+          "year": 2025,
+          "value": 510
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-utenfor-arbeidsstyrke"
+      ]
+    },
+    {
+      "id": "aku-utenfor-menn-antall-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Utenfor arbeidsstyrken – menn",
+      "unit": "1 000 personer",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år. Avrundinger kan gi avvik i summer. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 2 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 493
+        },
+        {
+          "period": "2025-Q3",
+          "value": 504
+        },
+        {
+          "period": "2025-Q4",
+          "value": 509
+        },
+        {
+          "period": "2026-Q1",
+          "value": 522
+        },
+        {
+          "period": "2026-Q2",
+          "value": 484
+        },
+        {
+          "period": "2026-Q3",
+          "value": 501
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-utenfor-arbeidsstyrke"
+      ]
+    },
+    {
+      "id": "aku-utenfor-menn-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Utenfor arbeidsstyrken – menn",
+      "unit": "prosent av befolkningen",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år. Nevner følger oppgitt enhet. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 3 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 24.5
+        },
+        {
+          "year": 2025,
+          "value": 24.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-utenfor-arbeidsstyrke"
+      ]
+    },
+    {
+      "id": "aku-utenfor-menn-andel-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Utenfor arbeidsstyrken – menn",
+      "unit": "prosent av befolkningen",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år. Nevner følger oppgitt enhet. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 3 (05110/05111), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 23.3
+        },
+        {
+          "period": "2025-Q3",
+          "value": 23.8
+        },
+        {
+          "period": "2025-Q4",
+          "value": 24
+        },
+        {
+          "period": "2026-Q1",
+          "value": 24.6
+        },
+        {
+          "period": "2026-Q2",
+          "value": 22.8
+        },
+        {
+          "period": "2026-Q3",
+          "value": 23.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-utenfor-arbeidsstyrke"
+      ]
+    },
+    {
+      "id": "aku-ledige-alle-15-24-antall-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige alle, 15-24 år",
+      "unit": "1 000 personer",
+      "coverage": "Årsgjennomsnitt 2024–2025. Aldersgruppe 15-24 år. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 52
+        },
+        {
+          "year": 2025,
+          "value": 63
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-alle-15-24-antall-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige alle, 15-24 år",
+      "unit": "1 000 personer",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). Aldersgruppe 15-24 år. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 72
+        },
+        {
+          "period": "2025-Q3",
+          "value": 66
+        },
+        {
+          "period": "2025-Q4",
+          "value": 58
+        },
+        {
+          "period": "2026-Q1",
+          "value": 65
+        },
+        {
+          "period": "2026-Q2",
+          "value": 66
+        },
+        {
+          "period": "2026-Q3",
+          "value": 63
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-alle-15-24-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledighetsandel alle, 15-24 år",
+      "unit": "prosent av arbeidsstyrken",
+      "coverage": "Årsgjennomsnitt 2024–2025. Arbeidsstyrken i samme kjønn/aldersgruppe som nevner. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 12.1
+        },
+        {
+          "year": 2025,
+          "value": 14
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-alle-15-24-andel-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledighetsandel alle, 15-24 år",
+      "unit": "prosent av arbeidsstyrken",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). Arbeidsstyrken i samme kjønn/aldersgruppe som nevner. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 15.4
+        },
+        {
+          "period": "2025-Q3",
+          "value": 14.5
+        },
+        {
+          "period": "2025-Q4",
+          "value": 13.3
+        },
+        {
+          "period": "2026-Q1",
+          "value": 14.7
+        },
+        {
+          "period": "2026-Q2",
+          "value": 14.3
+        },
+        {
+          "period": "2026-Q3",
+          "value": 13.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-alle-25-54-antall-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige alle, 25-54 år",
+      "unit": "1 000 personer",
+      "coverage": "Årsgjennomsnitt 2024–2025. Aldersgruppe 25-54 år. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 58
+        },
+        {
+          "year": 2025,
+          "value": 62
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-alle-25-54-antall-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige alle, 25-54 år",
+      "unit": "1 000 personer",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). Aldersgruppe 25-54 år. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 63
+        },
+        {
+          "period": "2025-Q3",
+          "value": 67
+        },
+        {
+          "period": "2025-Q4",
+          "value": 61
+        },
+        {
+          "period": "2026-Q1",
+          "value": 67
+        },
+        {
+          "period": "2026-Q2",
+          "value": 67
+        },
+        {
+          "period": "2026-Q3",
+          "value": 62
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-alle-25-54-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledighetsandel alle, 25-54 år",
+      "unit": "prosent av arbeidsstyrken",
+      "coverage": "Årsgjennomsnitt 2024–2025. Arbeidsstyrken i samme kjønn/aldersgruppe som nevner. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 3
+        },
+        {
+          "year": 2025,
+          "value": 3.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-alle-25-54-andel-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledighetsandel alle, 25-54 år",
+      "unit": "prosent av arbeidsstyrken",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). Arbeidsstyrken i samme kjønn/aldersgruppe som nevner. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 3.2
+        },
+        {
+          "period": "2025-Q3",
+          "value": 3.4
+        },
+        {
+          "period": "2025-Q4",
+          "value": 3.2
+        },
+        {
+          "period": "2026-Q1",
+          "value": 3.5
+        },
+        {
+          "period": "2026-Q2",
+          "value": 3.5
+        },
+        {
+          "period": "2026-Q3",
+          "value": 3.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-alle-55-74-antall-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige alle, 55-74 år",
+      "unit": "1 000 personer",
+      "coverage": "Årsgjennomsnitt 2024–2025. Aldersgruppe 55-74 år. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 10
+        },
+        {
+          "year": 2025,
+          "value": 11
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-alle-55-74-antall-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige alle, 55-74 år",
+      "unit": "1 000 personer",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). Aldersgruppe 55-74 år. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 18
+        },
+        {
+          "period": "2025-Q3",
+          "value": 8
+        },
+        {
+          "period": "2025-Q4",
+          "value": 8
+        },
+        {
+          "period": "2026-Q1",
+          "value": 14
+        },
+        {
+          "period": "2026-Q2",
+          "value": 14
+        },
+        {
+          "period": "2026-Q3",
+          "value": 13
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-alle-55-74-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledighetsandel alle, 55-74 år",
+      "unit": "prosent av arbeidsstyrken",
+      "coverage": "Årsgjennomsnitt 2024–2025. Arbeidsstyrken i samme kjønn/aldersgruppe som nevner. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1.6
+        },
+        {
+          "year": 2025,
+          "value": 1.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-alle-55-74-andel-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledighetsandel alle, 55-74 år",
+      "unit": "prosent av arbeidsstyrken",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). Arbeidsstyrken i samme kjønn/aldersgruppe som nevner. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 2.8
+        },
+        {
+          "period": "2025-Q3",
+          "value": 1.3
+        },
+        {
+          "period": "2025-Q4",
+          "value": 1.2
+        },
+        {
+          "period": "2026-Q1",
+          "value": 2.1
+        },
+        {
+          "period": "2026-Q2",
+          "value": 2
+        },
+        {
+          "period": "2026-Q3",
+          "value": 2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-menn-15-24-antall-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige menn, 15-24 år",
+      "unit": "1 000 personer",
+      "coverage": "Årsgjennomsnitt 2024–2025. Aldersgruppe 15-24 år. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 28
+        },
+        {
+          "year": 2025,
+          "value": 35
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-menn-15-24-antall-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige menn, 15-24 år",
+      "unit": "1 000 personer",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). Aldersgruppe 15-24 år. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 39
+        },
+        {
+          "period": "2025-Q3",
+          "value": 35
+        },
+        {
+          "period": "2025-Q4",
+          "value": 35
+        },
+        {
+          "period": "2026-Q1",
+          "value": 35
+        },
+        {
+          "period": "2026-Q2",
+          "value": 42
+        },
+        {
+          "period": "2026-Q3",
+          "value": 29
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-menn-15-24-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledighetsandel menn, 15-24 år",
+      "unit": "prosent av arbeidsstyrken",
+      "coverage": "Årsgjennomsnitt 2024–2025. Arbeidsstyrken i samme kjønn/aldersgruppe som nevner. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 12.7
+        },
+        {
+          "year": 2025,
+          "value": 15.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-menn-15-24-andel-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledighetsandel menn, 15-24 år",
+      "unit": "prosent av arbeidsstyrken",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). Arbeidsstyrken i samme kjønn/aldersgruppe som nevner. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 16.5
+        },
+        {
+          "period": "2025-Q3",
+          "value": 15.3
+        },
+        {
+          "period": "2025-Q4",
+          "value": 15.6
+        },
+        {
+          "period": "2026-Q1",
+          "value": 15.6
+        },
+        {
+          "period": "2026-Q2",
+          "value": 17.5
+        },
+        {
+          "period": "2026-Q3",
+          "value": 12.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-menn-25-54-antall-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige menn, 25-54 år",
+      "unit": "1 000 personer",
+      "coverage": "Årsgjennomsnitt 2024–2025. Aldersgruppe 25-54 år. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 32
+        },
+        {
+          "year": 2025,
+          "value": 35
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-menn-25-54-antall-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige menn, 25-54 år",
+      "unit": "1 000 personer",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). Aldersgruppe 25-54 år. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 34
+        },
+        {
+          "period": "2025-Q3",
+          "value": 35
+        },
+        {
+          "period": "2025-Q4",
+          "value": 37
+        },
+        {
+          "period": "2026-Q1",
+          "value": 41
+        },
+        {
+          "period": "2026-Q2",
+          "value": 38
+        },
+        {
+          "period": "2026-Q3",
+          "value": 31
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-menn-25-54-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledighetsandel menn, 25-54 år",
+      "unit": "prosent av arbeidsstyrken",
+      "coverage": "Årsgjennomsnitt 2024–2025. Arbeidsstyrken i samme kjønn/aldersgruppe som nevner. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 3.2
+        },
+        {
+          "year": 2025,
+          "value": 3.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-menn-25-54-andel-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledighetsandel menn, 25-54 år",
+      "unit": "prosent av arbeidsstyrken",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). Arbeidsstyrken i samme kjønn/aldersgruppe som nevner. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 3.3
+        },
+        {
+          "period": "2025-Q3",
+          "value": 3.5
+        },
+        {
+          "period": "2025-Q4",
+          "value": 3.7
+        },
+        {
+          "period": "2026-Q1",
+          "value": 4
+        },
+        {
+          "period": "2026-Q2",
+          "value": 3.8
+        },
+        {
+          "period": "2026-Q3",
+          "value": 3.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-menn-55-74-antall-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige menn, 55-74 år",
+      "unit": "1 000 personer",
+      "coverage": "Årsgjennomsnitt 2024–2025. Aldersgruppe 55-74 år. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 6
+        },
+        {
+          "year": 2025,
+          "value": 8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-menn-55-74-antall-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige menn, 55-74 år",
+      "unit": "1 000 personer",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). Aldersgruppe 55-74 år. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 15
+        },
+        {
+          "period": "2025-Q3",
+          "value": 6
+        },
+        {
+          "period": "2025-Q4",
+          "value": 6
+        },
+        {
+          "period": "2026-Q1",
+          "value": 7
+        },
+        {
+          "period": "2026-Q2",
+          "value": 8
+        },
+        {
+          "period": "2026-Q3",
+          "value": 7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-menn-55-74-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledighetsandel menn, 55-74 år",
+      "unit": "prosent av arbeidsstyrken",
+      "coverage": "Årsgjennomsnitt 2024–2025. Arbeidsstyrken i samme kjønn/aldersgruppe som nevner. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1.8
+        },
+        {
+          "year": 2025,
+          "value": 2.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-menn-55-74-andel-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledighetsandel menn, 55-74 år",
+      "unit": "prosent av arbeidsstyrken",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). Arbeidsstyrken i samme kjønn/aldersgruppe som nevner. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 4.1
+        },
+        {
+          "period": "2025-Q3",
+          "value": 1.6
+        },
+        {
+          "period": "2025-Q4",
+          "value": 1.7
+        },
+        {
+          "period": "2026-Q1",
+          "value": 2
+        },
+        {
+          "period": "2026-Q2",
+          "value": 2.1
+        },
+        {
+          "period": "2026-Q3",
+          "value": 2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-kvinner-15-24-antall-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige kvinner, 15-24 år",
+      "unit": "1 000 personer",
+      "coverage": "Årsgjennomsnitt 2024–2025. Aldersgruppe 15-24 år. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 24
+        },
+        {
+          "year": 2025,
+          "value": 28
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-kvinner-15-24-antall-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige kvinner, 15-24 år",
+      "unit": "1 000 personer",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). Aldersgruppe 15-24 år. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 33
+        },
+        {
+          "period": "2025-Q3",
+          "value": 31
+        },
+        {
+          "period": "2025-Q4",
+          "value": 23
+        },
+        {
+          "period": "2026-Q1",
+          "value": 30
+        },
+        {
+          "period": "2026-Q2",
+          "value": 24
+        },
+        {
+          "period": "2026-Q3",
+          "value": 34
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-kvinner-15-24-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledighetsandel kvinner, 15-24 år",
+      "unit": "prosent av arbeidsstyrken",
+      "coverage": "Årsgjennomsnitt 2024–2025. Arbeidsstyrken i samme kjønn/aldersgruppe som nevner. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 11.4
+        },
+        {
+          "year": 2025,
+          "value": 12.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-kvinner-15-24-andel-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledighetsandel kvinner, 15-24 år",
+      "unit": "prosent av arbeidsstyrken",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). Arbeidsstyrken i samme kjønn/aldersgruppe som nevner. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 14.3
+        },
+        {
+          "period": "2025-Q3",
+          "value": 13.7
+        },
+        {
+          "period": "2025-Q4",
+          "value": 10.8
+        },
+        {
+          "period": "2026-Q1",
+          "value": 13.8
+        },
+        {
+          "period": "2026-Q2",
+          "value": 10.8
+        },
+        {
+          "period": "2026-Q3",
+          "value": 14.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-kvinner-25-54-antall-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige kvinner, 25-54 år",
+      "unit": "1 000 personer",
+      "coverage": "Årsgjennomsnitt 2024–2025. Aldersgruppe 25-54 år. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 26
+        },
+        {
+          "year": 2025,
+          "value": 27
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-kvinner-25-54-antall-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige kvinner, 25-54 år",
+      "unit": "1 000 personer",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). Aldersgruppe 25-54 år. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 29
+        },
+        {
+          "period": "2025-Q3",
+          "value": 31
+        },
+        {
+          "period": "2025-Q4",
+          "value": 24
+        },
+        {
+          "period": "2026-Q1",
+          "value": 27
+        },
+        {
+          "period": "2026-Q2",
+          "value": 29
+        },
+        {
+          "period": "2026-Q3",
+          "value": 30
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-kvinner-25-54-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledighetsandel kvinner, 25-54 år",
+      "unit": "prosent av arbeidsstyrken",
+      "coverage": "Årsgjennomsnitt 2024–2025. Arbeidsstyrken i samme kjønn/aldersgruppe som nevner. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 2.8
+        },
+        {
+          "year": 2025,
+          "value": 3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-kvinner-25-54-andel-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledighetsandel kvinner, 25-54 år",
+      "unit": "prosent av arbeidsstyrken",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). Arbeidsstyrken i samme kjønn/aldersgruppe som nevner. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 3.1
+        },
+        {
+          "period": "2025-Q3",
+          "value": 3.4
+        },
+        {
+          "period": "2025-Q4",
+          "value": 2.6
+        },
+        {
+          "period": "2026-Q1",
+          "value": 2.9
+        },
+        {
+          "period": "2026-Q2",
+          "value": 3.2
+        },
+        {
+          "period": "2026-Q3",
+          "value": 3.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-kvinner-55-74-antall-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige kvinner, 55-74 år",
+      "unit": "1 000 personer",
+      "coverage": "Årsgjennomsnitt 2024–2025. Aldersgruppe 55-74 år. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 4
+        },
+        {
+          "year": 2025,
+          "value": 3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-kvinner-55-74-antall-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige kvinner, 55-74 år",
+      "unit": "1 000 personer",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). Aldersgruppe 55-74 år. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 3
+        },
+        {
+          "period": "2025-Q3",
+          "value": 2
+        },
+        {
+          "period": "2025-Q4",
+          "value": 2
+        },
+        {
+          "period": "2026-Q1",
+          "value": 7
+        },
+        {
+          "period": "2026-Q2",
+          "value": 6
+        },
+        {
+          "period": "2026-Q3",
+          "value": 6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-kvinner-55-74-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledighetsandel kvinner, 55-74 år",
+      "unit": "prosent av arbeidsstyrken",
+      "coverage": "Årsgjennomsnitt 2024–2025. Arbeidsstyrken i samme kjønn/aldersgruppe som nevner. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1.3
+        },
+        {
+          "year": 2025,
+          "value": 0.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-ledige-kvinner-55-74-andel-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledighetsandel kvinner, 55-74 år",
+      "unit": "prosent av arbeidsstyrken",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). Arbeidsstyrken i samme kjønn/aldersgruppe som nevner. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 4 (08517/08518), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 1.2
+        },
+        {
+          "period": "2025-Q3",
+          "value": 0.8
+        },
+        {
+          "period": "2025-Q4",
+          "value": 0.7
+        },
+        {
+          "period": "2026-Q1",
+          "value": 2.2
+        },
+        {
+          "period": "2026-Q2",
+          "value": 1.9
+        },
+        {
+          "period": "2026-Q3",
+          "value": 1.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "aku-soekevarighet-1-4-antall-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige etter søkevarighet – 1-4 uker",
+      "unit": "1 000 personer",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år; viste grupper summerer ikke nødvendigvis til totalen. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 5 (04552/04553), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 37
+        },
+        {
+          "year": 2025,
+          "value": 41
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-soekevarighet"
+      ]
+    },
+    {
+      "id": "aku-soekevarighet-1-4-antall-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige etter søkevarighet – 1-4 uker",
+      "unit": "1 000 personer",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år; viste grupper summerer ikke nødvendigvis til totalen. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 5 (04552/04553), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 46
+        },
+        {
+          "period": "2025-Q3",
+          "value": 46
+        },
+        {
+          "period": "2025-Q4",
+          "value": 37
+        },
+        {
+          "period": "2026-Q1",
+          "value": 37
+        },
+        {
+          "period": "2026-Q2",
+          "value": 40
+        },
+        {
+          "period": "2026-Q3",
+          "value": 43
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-soekevarighet"
+      ]
+    },
+    {
+      "id": "aku-soekevarighet-1-4-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige etter søkevarighet – 1-4 uker",
+      "unit": "prosent av arbeidsledige",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år; prosent av alle ledige, viste grupper summerer ikke nødvendigvis til 100. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 5 (04552/04553), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 31
+        },
+        {
+          "year": 2025,
+          "value": 30
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-soekevarighet"
+      ]
+    },
+    {
+      "id": "aku-soekevarighet-1-4-andel-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige etter søkevarighet – 1-4 uker",
+      "unit": "prosent av arbeidsledige",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år; prosent av alle ledige, viste grupper summerer ikke nødvendigvis til 100. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 5 (04552/04553), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 30
+        },
+        {
+          "period": "2025-Q3",
+          "value": 33
+        },
+        {
+          "period": "2025-Q4",
+          "value": 29
+        },
+        {
+          "period": "2026-Q1",
+          "value": 25
+        },
+        {
+          "period": "2026-Q2",
+          "value": 27
+        },
+        {
+          "period": "2026-Q3",
+          "value": 31
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-soekevarighet"
+      ]
+    },
+    {
+      "id": "aku-soekevarighet-5-13-antall-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige etter søkevarighet – 5-13 uker",
+      "unit": "1 000 personer",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år; viste grupper summerer ikke nødvendigvis til totalen. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 5 (04552/04553), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 32
+        },
+        {
+          "year": 2025,
+          "value": 33
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-soekevarighet"
+      ]
+    },
+    {
+      "id": "aku-soekevarighet-5-13-antall-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige etter søkevarighet – 5-13 uker",
+      "unit": "1 000 personer",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år; viste grupper summerer ikke nødvendigvis til totalen. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 5 (04552/04553), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 30
+        },
+        {
+          "period": "2025-Q3",
+          "value": 37
+        },
+        {
+          "period": "2025-Q4",
+          "value": 34
+        },
+        {
+          "period": "2026-Q1",
+          "value": 36
+        },
+        {
+          "period": "2026-Q2",
+          "value": 32
+        },
+        {
+          "period": "2026-Q3",
+          "value": 29
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-soekevarighet"
+      ]
+    },
+    {
+      "id": "aku-soekevarighet-5-13-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige etter søkevarighet – 5-13 uker",
+      "unit": "prosent av arbeidsledige",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år; prosent av alle ledige, viste grupper summerer ikke nødvendigvis til 100. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 5 (04552/04553), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 26
+        },
+        {
+          "year": 2025,
+          "value": 24
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-soekevarighet"
+      ]
+    },
+    {
+      "id": "aku-soekevarighet-5-13-andel-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige etter søkevarighet – 5-13 uker",
+      "unit": "prosent av arbeidsledige",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år; prosent av alle ledige, viste grupper summerer ikke nødvendigvis til 100. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 5 (04552/04553), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 20
+        },
+        {
+          "period": "2025-Q3",
+          "value": 26
+        },
+        {
+          "period": "2025-Q4",
+          "value": 27
+        },
+        {
+          "period": "2026-Q1",
+          "value": 25
+        },
+        {
+          "period": "2026-Q2",
+          "value": 22
+        },
+        {
+          "period": "2026-Q3",
+          "value": 21
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-soekevarighet"
+      ]
+    },
+    {
+      "id": "aku-soekevarighet-14-26-antall-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige etter søkevarighet – 14-26 uker",
+      "unit": "1 000 personer",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år; viste grupper summerer ikke nødvendigvis til totalen. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 5 (04552/04553), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 14
+        },
+        {
+          "year": 2025,
+          "value": 19
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-soekevarighet"
+      ]
+    },
+    {
+      "id": "aku-soekevarighet-14-26-antall-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige etter søkevarighet – 14-26 uker",
+      "unit": "1 000 personer",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år; viste grupper summerer ikke nødvendigvis til totalen. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 5 (04552/04553), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 23
+        },
+        {
+          "period": "2025-Q3",
+          "value": 16
+        },
+        {
+          "period": "2025-Q4",
+          "value": 20
+        },
+        {
+          "period": "2026-Q1",
+          "value": 25
+        },
+        {
+          "period": "2026-Q2",
+          "value": 22
+        },
+        {
+          "period": "2026-Q3",
+          "value": 21
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-soekevarighet"
+      ]
+    },
+    {
+      "id": "aku-soekevarighet-14-26-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige etter søkevarighet – 14-26 uker",
+      "unit": "prosent av arbeidsledige",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år; prosent av alle ledige, viste grupper summerer ikke nødvendigvis til 100. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 5 (04552/04553), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 12
+        },
+        {
+          "year": 2025,
+          "value": 14
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-soekevarighet"
+      ]
+    },
+    {
+      "id": "aku-soekevarighet-14-26-andel-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige etter søkevarighet – 14-26 uker",
+      "unit": "prosent av arbeidsledige",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år; prosent av alle ledige, viste grupper summerer ikke nødvendigvis til 100. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 5 (04552/04553), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 15
+        },
+        {
+          "period": "2025-Q3",
+          "value": 11
+        },
+        {
+          "period": "2025-Q4",
+          "value": 16
+        },
+        {
+          "period": "2026-Q1",
+          "value": 17
+        },
+        {
+          "period": "2026-Q2",
+          "value": 15
+        },
+        {
+          "period": "2026-Q3",
+          "value": 15
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-soekevarighet"
+      ]
+    },
+    {
+      "id": "aku-soekevarighet-27-39-antall-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige etter søkevarighet – 27-39 uker",
+      "unit": "1 000 personer",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år; viste grupper summerer ikke nødvendigvis til totalen. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 5 (04552/04553), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 5
+        },
+        {
+          "year": 2025,
+          "value": 5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-soekevarighet"
+      ]
+    },
+    {
+      "id": "aku-soekevarighet-27-39-antall-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige etter søkevarighet – 27-39 uker",
+      "unit": "1 000 personer",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år; viste grupper summerer ikke nødvendigvis til totalen. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 5 (04552/04553), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 6
+        },
+        {
+          "period": "2025-Q3",
+          "value": 4
+        },
+        {
+          "period": "2025-Q4",
+          "value": 5
+        },
+        {
+          "period": "2026-Q1",
+          "value": 8
+        },
+        {
+          "period": "2026-Q2",
+          "value": 7
+        },
+        {
+          "period": "2026-Q3",
+          "value": 7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-soekevarighet"
+      ]
+    },
+    {
+      "id": "aku-soekevarighet-27-39-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige etter søkevarighet – 27-39 uker",
+      "unit": "prosent av arbeidsledige",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år; prosent av alle ledige, viste grupper summerer ikke nødvendigvis til 100. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 5 (04552/04553), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 4
+        },
+        {
+          "year": 2025,
+          "value": 4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-soekevarighet"
+      ]
+    },
+    {
+      "id": "aku-soekevarighet-27-39-andel-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige etter søkevarighet – 27-39 uker",
+      "unit": "prosent av arbeidsledige",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år; prosent av alle ledige, viste grupper summerer ikke nødvendigvis til 100. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 5 (04552/04553), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 4
+        },
+        {
+          "period": "2025-Q3",
+          "value": 3
+        },
+        {
+          "period": "2025-Q4",
+          "value": 4
+        },
+        {
+          "period": "2026-Q1",
+          "value": 5
+        },
+        {
+          "period": "2026-Q2",
+          "value": 5
+        },
+        {
+          "period": "2026-Q3",
+          "value": 5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-soekevarighet"
+      ]
+    },
+    {
+      "id": "aku-soekevarighet-40-52-antall-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige etter søkevarighet – 40-52 uker",
+      "unit": "1 000 personer",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år; viste grupper summerer ikke nødvendigvis til totalen. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 5 (04552/04553), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 11
+        },
+        {
+          "year": 2025,
+          "value": 10
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-soekevarighet"
+      ]
+    },
+    {
+      "id": "aku-soekevarighet-40-52-antall-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige etter søkevarighet – 40-52 uker",
+      "unit": "1 000 personer",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år; viste grupper summerer ikke nødvendigvis til totalen. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 5 (04552/04553), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 10
+        },
+        {
+          "period": "2025-Q3",
+          "value": 10
+        },
+        {
+          "period": "2025-Q4",
+          "value": 10
+        },
+        {
+          "period": "2026-Q1",
+          "value": 14
+        },
+        {
+          "period": "2026-Q2",
+          "value": 14
+        },
+        {
+          "period": "2026-Q3",
+          "value": 13
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-soekevarighet"
+      ]
+    },
+    {
+      "id": "aku-soekevarighet-40-52-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige etter søkevarighet – 40-52 uker",
+      "unit": "prosent av arbeidsledige",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år; prosent av alle ledige, viste grupper summerer ikke nødvendigvis til 100. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 5 (04552/04553), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 9
+        },
+        {
+          "year": 2025,
+          "value": 7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-soekevarighet"
+      ]
+    },
+    {
+      "id": "aku-soekevarighet-40-52-andel-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige etter søkevarighet – 40-52 uker",
+      "unit": "prosent av arbeidsledige",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år; prosent av alle ledige, viste grupper summerer ikke nødvendigvis til 100. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 5 (04552/04553), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 7
+        },
+        {
+          "period": "2025-Q3",
+          "value": 7
+        },
+        {
+          "period": "2025-Q4",
+          "value": 8
+        },
+        {
+          "period": "2026-Q1",
+          "value": 10
+        },
+        {
+          "period": "2026-Q2",
+          "value": 10
+        },
+        {
+          "period": "2026-Q3",
+          "value": 9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-soekevarighet"
+      ]
+    },
+    {
+      "id": "aku-soekevarighet-53-pluss-antall-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige etter søkevarighet – 53 uker og over",
+      "unit": "1 000 personer",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år; viste grupper summerer ikke nødvendigvis til totalen. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 5 (04552/04553), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 9
+        },
+        {
+          "year": 2025,
+          "value": 9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-soekevarighet"
+      ]
+    },
+    {
+      "id": "aku-soekevarighet-53-pluss-antall-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige etter søkevarighet – 53 uker og over",
+      "unit": "1 000 personer",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år; viste grupper summerer ikke nødvendigvis til totalen. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 5 (04552/04553), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 11
+        },
+        {
+          "period": "2025-Q3",
+          "value": 8
+        },
+        {
+          "period": "2025-Q4",
+          "value": 11
+        },
+        {
+          "period": "2026-Q1",
+          "value": 9
+        },
+        {
+          "period": "2026-Q2",
+          "value": 11
+        },
+        {
+          "period": "2026-Q3",
+          "value": 13
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-soekevarighet"
+      ]
+    },
+    {
+      "id": "aku-soekevarighet-53-pluss-andel-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige etter søkevarighet – 53 uker og over",
+      "unit": "prosent av arbeidsledige",
+      "coverage": "Årsgjennomsnitt 2024–2025. 15–74 år; prosent av alle ledige, viste grupper summerer ikke nødvendigvis til 100. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 5 (04552/04553), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 7
+        },
+        {
+          "year": 2025,
+          "value": 7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-soekevarighet"
+      ]
+    },
+    {
+      "id": "aku-soekevarighet-53-pluss-andel-2025q2-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsledige etter søkevarighet – 53 uker og over",
+      "unit": "prosent av arbeidsledige",
+      "frequency": "quarterly",
+      "coverage": "2. kvartal 2025 – 3. kvartal 2026, ordinære kvartalstall (ikke sesongjusterte trendtall). 15–74 år; prosent av alle ledige, viste grupper summerer ikke nødvendigvis til 100. Publiserte avrundede verdier.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+        "reference": "Tabell 5 (04552/04553), publisert side 25. november 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q2",
+          "value": 7
+        },
+        {
+          "period": "2025-Q3",
+          "value": 6
+        },
+        {
+          "period": "2025-Q4",
+          "value": 9
+        },
+        {
+          "period": "2026-Q1",
+          "value": 6
+        },
+        {
+          "period": "2026-Q2",
+          "value": 7
+        },
+        {
+          "period": "2026-Q3",
+          "value": 9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aku-soekevarighet"
+      ]
+    },
+    {
+      "id": "sfp-alle-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Alle bosatte – antall",
+      "unit": "personer",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 4729289
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-alle-andel-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Alle bosatte – andel",
+      "unit": "prosent av bosatte 15 år og eldre",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 100
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-alle-endring-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Alle bosatte – endring",
+      "unit": "personer, endring fra 2024",
+      "value_domain": "signed",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 42316
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-arbeidsstyrke-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsstyrken – antall",
+      "unit": "personer",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 2953718
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-arbeidsstyrke-andel-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsstyrken – andel",
+      "unit": "prosent av bosatte 15 år og eldre",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 62.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-arbeidsstyrke-endring-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsstyrken – endring",
+      "unit": "personer, endring fra 2024",
+      "value_domain": "signed",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 13698
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-kun-sysselsatte-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Kun sysselsatte – antall",
+      "unit": "personer",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 1979139
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-kun-sysselsatte-andel-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Kun sysselsatte – andel",
+      "unit": "prosent av bosatte 15 år og eldre",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 41.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-kun-sysselsatte-endring-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Kun sysselsatte – endring",
+      "unit": "personer, endring fra 2024",
+      "value_domain": "signed",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": -7136
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-kombinerer-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Kombinerer jobb med andre aktiviteter eller ytelser – antall",
+      "unit": "personer",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 924675
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-kombinerer-andel-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Kombinerer jobb med andre aktiviteter eller ytelser – andel",
+      "unit": "prosent av bosatte 15 år og eldre",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 19.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-kombinerer-endring-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Kombinerer jobb med andre aktiviteter eller ytelser – endring",
+      "unit": "personer, endring fra 2024",
+      "value_domain": "signed",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 17600
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-utdanning-jobb-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sysselsatte under utdanning – antall",
+      "unit": "personer",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 394507
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-utdanning-jobb-andel-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sysselsatte under utdanning – andel",
+      "unit": "prosent av bosatte 15 år og eldre",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 8.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-utdanning-jobb-endring-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sysselsatte under utdanning – endring",
+      "unit": "personer, endring fra 2024",
+      "value_domain": "signed",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 9193
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-aap-jobb-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sysselsatte med AAP – antall",
+      "unit": "personer",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 41927
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-aap-jobb-andel-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sysselsatte med AAP – andel",
+      "unit": "prosent av bosatte 15 år og eldre",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 0.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-aap-jobb-endring-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sysselsatte med AAP – endring",
+      "unit": "personer, endring fra 2024",
+      "value_domain": "signed",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 4032
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-ufoere-jobb-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sysselsatte med uføretrygd – antall",
+      "unit": "personer",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 60009
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-ufoere-jobb-andel-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sysselsatte med uføretrygd – andel",
+      "unit": "prosent av bosatte 15 år og eldre",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 1.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-ufoere-jobb-endring-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sysselsatte med uføretrygd – endring",
+      "unit": "personer, endring fra 2024",
+      "value_domain": "signed",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 400
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-pensjon-jobb-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sysselsatte med AFP/alderspensjon – antall",
+      "unit": "personer",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 183247
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-pensjon-jobb-andel-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sysselsatte med AFP/alderspensjon – andel",
+      "unit": "prosent av bosatte 15 år og eldre",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 3.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-pensjon-jobb-endring-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sysselsatte med AFP/alderspensjon – endring",
+      "unit": "personer, endring fra 2024",
+      "value_domain": "signed",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 9213
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-sysselsatte-ellers-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sysselsatte ellers – antall",
+      "unit": "personer",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 244985
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-sysselsatte-ellers-andel-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sysselsatte ellers – andel",
+      "unit": "prosent av bosatte 15 år og eldre",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 5.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-sysselsatte-ellers-endring-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sysselsatte ellers – endring",
+      "unit": "personer, endring fra 2024",
+      "value_domain": "signed",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": -5238
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-registrerte-ledige-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Registrerte arbeidsledige – antall",
+      "unit": "personer",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 49904
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-registrerte-ledige-andel-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Registrerte arbeidsledige – andel",
+      "unit": "prosent av bosatte 15 år og eldre",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 1.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-registrerte-ledige-endring-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Registrerte arbeidsledige – endring",
+      "unit": "personer, endring fra 2024",
+      "value_domain": "signed",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 3234
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-utenfor-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Utenfor arbeidsstyrken – antall",
+      "unit": "personer",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 1775571
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-utenfor-andel-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Utenfor arbeidsstyrken – andel",
+      "unit": "prosent av bosatte 15 år og eldre",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 37.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-utenfor-endring-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Utenfor arbeidsstyrken – endring",
+      "unit": "personer, endring fra 2024",
+      "value_domain": "signed",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 28618
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-tiltak-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsmarkedstiltak – antall",
+      "unit": "personer",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 47692
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-tiltak-andel-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsmarkedstiltak – andel",
+      "unit": "prosent av bosatte 15 år og eldre",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-tiltak-endring-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Arbeidsmarkedstiltak – endring",
+      "unit": "personer, endring fra 2024",
+      "value_domain": "signed",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": -6443
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-utdanning-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Under ordinær utdanning – antall",
+      "unit": "personer",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 286010
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-utdanning-andel-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Under ordinær utdanning – andel",
+      "unit": "prosent av bosatte 15 år og eldre",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-utdanning-endring-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Under ordinær utdanning – endring",
+      "unit": "personer, endring fra 2024",
+      "value_domain": "signed",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 7053
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-aap-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "AAP – antall",
+      "unit": "personer",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 83824
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-aap-andel-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "AAP – andel",
+      "unit": "prosent av bosatte 15 år og eldre",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 1.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-aap-endring-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "AAP – endring",
+      "unit": "personer, endring fra 2024",
+      "value_domain": "signed",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 6228
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-ufoere-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Uføretrygd – antall",
+      "unit": "personer",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 273310
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-ufoere-andel-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Uføretrygd – andel",
+      "unit": "prosent av bosatte 15 år og eldre",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 5.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-ufoere-endring-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Uføretrygd – endring",
+      "unit": "personer, endring fra 2024",
+      "value_domain": "signed",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 1809
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-afp-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "AFP – antall",
+      "unit": "personer",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 109647
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-afp-andel-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "AFP – andel",
+      "unit": "prosent av bosatte 15 år og eldre",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 2.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-afp-endring-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "AFP – endring",
+      "unit": "personer, endring fra 2024",
+      "value_domain": "signed",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 5713
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-alderspensjon-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Alderspensjon – antall",
+      "unit": "personer",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 746233
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-alderspensjon-andel-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Alderspensjon – andel",
+      "unit": "prosent av bosatte 15 år og eldre",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 15.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-alderspensjon-endring-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Alderspensjon – endring",
+      "unit": "personer, endring fra 2024",
+      "value_domain": "signed",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 5261
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-andre-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Andre ordninger – antall",
+      "unit": "personer",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 55756
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-andre-andel-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Andre ordninger – andel",
+      "unit": "prosent av bosatte 15 år og eldre",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 1.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-andre-endring-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Andre ordninger – endring",
+      "unit": "personer, endring fra 2024",
+      "value_domain": "signed",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 865
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-ukjent-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Ukjent status – antall",
+      "unit": "personer",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 173099
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-ukjent-andel-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Ukjent status – andel",
+      "unit": "prosent av bosatte 15 år og eldre",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 3.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
+    },
+    {
+      "id": "sfp-ukjent-endring-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Ukjent status – endring",
+      "unit": "personer, endring fra 2024",
+      "value_domain": "signed",
+      "coverage": "Foreløpig registertall 2025, bosatte 15 år og eldre. Selvstendig næringsdrivende fra 2024. Hierarkiske kategorier; ikke summer alle rader. Endring er SSBs publiserte 2024–2025-differanse.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+        "reference": "Tabell 1, 12423, 4. september 2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 8132
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:sfp-forelopig-2025"
+      ]
     }
   ]
 }

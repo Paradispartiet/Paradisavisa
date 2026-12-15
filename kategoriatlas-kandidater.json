@@ -9145,6 +9145,459 @@
         "samfunnsatlas:boutgiftsbelastning",
         "samfunnsatlas:husholdning-gjeld"
       ]
+    },
+    {
+      "id": "samfunnsatlas:aku-sysselsatt",
+      "atlas_id": "samfunnsatlas",
+      "key": "aku-sysselsatt",
+      "title": "Sysselsatt i AKU",
+      "topic": "Arbeidsmarked og arbeidstid",
+      "summary": "Betalt arbeid i minst én time i undersøkelsesuken eller midlertidig fravær fra en jobb kvalifiserer som sysselsetting. Andelen beregnes mot befolkningen i aldersgruppen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+          "supports": "Definisjoner – sysselsatte",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:neet-register-aku"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:aku-arbeidsledig",
+      "atlas_id": "samfunnsatlas",
+      "key": "aku-arbeidsledig",
+      "title": "Arbeidsledig i AKU",
+      "topic": "Arbeidsmarked og arbeidstid",
+      "summary": "Personer uten betalt arbeid som har søkt arbeid de siste fire ukene og er tilgjengelige i undersøkelsesuken eller de neste to ukene. Ledighetsandelen har arbeidsstyrken som nevner.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+          "supports": "Definisjoner – arbeidsledige",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:aku-sysselsatt"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:aku-arbeidsstyrke",
+      "atlas_id": "samfunnsatlas",
+      "key": "aku-arbeidsstyrke",
+      "title": "Arbeidsstyrken",
+      "topic": "Arbeidsmarked og arbeidstid",
+      "summary": "Sysselsatte og arbeidsledige utgjør sammen arbeidsstyrken. Yrkesdeltakelsen måler denne gruppen relativt til befolkningen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+          "supports": "Definisjoner – arbeidsstyrken",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:aku-sysselsatt",
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:aku-utenfor-arbeidsstyrke",
+      "atlas_id": "samfunnsatlas",
+      "key": "aku-utenfor-arbeidsstyrke",
+      "title": "Utenfor arbeidsstyrken",
+      "topic": "Arbeidsmarked og arbeidstid",
+      "summary": "Personer som ikke klassifiseres som sysselsatte eller arbeidsledige. Kategorien er bredere enn NEET og omfatter også mange pensjonister og studenter.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+          "supports": "Definisjoner – utenfor arbeidsstyrken",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsstyrke",
+        "samfunnsatlas:neet-definisjon-norge"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:aku-delvis-arbeidsledig",
+      "atlas_id": "samfunnsatlas",
+      "key": "aku-delvis-arbeidsledig",
+      "title": "Delvis arbeidsledig",
+      "topic": "Arbeidsmarked og arbeidstid",
+      "summary": "Deltidssysselsatte som ønsker og har søkt mer arbeid, og kan øke arbeidstiden innen to uker. Før 5. november 2025 brukte SSB betegnelsen undersysselsatte om denne gruppen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+          "supports": "Definisjoner – delvis arbeidsledige",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:aku-undersysselsatt",
+      "atlas_id": "samfunnsatlas",
+      "key": "aku-undersysselsatt",
+      "title": "Undersysselsatt",
+      "topic": "Arbeidsmarked og arbeidstid",
+      "summary": "Deltidssysselsatte som ønsker og kan ta mer arbeid innen to uker, uten nødvendigvis å ha søkt. SSB endret betegnelsen fra ufrivillig deltid 5. november 2025.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+          "supports": "Definisjoner – undersysselsatte",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:aku-delvis-arbeidsledig"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:aku-potensiell-arbeidsstyrke",
+      "atlas_id": "samfunnsatlas",
+      "key": "aku-potensiell-arbeidsstyrke",
+      "title": "Potensiell arbeidsstyrke",
+      "topic": "Arbeidsmarked og arbeidstid",
+      "summary": "Personer uten jobb som oppfyller enten søkekriteriet eller tilgjengelighetskriteriet, men ikke begge.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+          "supports": "Definisjoner – potensiell arbeidsstyrke",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:aku-utvidet-arbeidsstyrke",
+      "atlas_id": "samfunnsatlas",
+      "key": "aku-utvidet-arbeidsstyrke",
+      "title": "Utvidet arbeidsstyrke",
+      "topic": "Arbeidsmarked og arbeidstid",
+      "summary": "Den ordinære arbeidsstyrken pluss den potensielle arbeidsstyrken.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+          "supports": "Definisjoner – utvidet arbeidsstyrke",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:aku-potensiell-arbeidsstyrke",
+        "samfunnsatlas:aku-arbeidsstyrke"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:aku-urealisert-arbeidstilbud",
+      "atlas_id": "samfunnsatlas",
+      "key": "aku-urealisert-arbeidstilbud",
+      "title": "Urealisert arbeidstilbud",
+      "topic": "Arbeidsmarked og arbeidstid",
+      "summary": "Et samlet mål for ledige, undersysselsatte og den potensielle arbeidsstyrken.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+          "supports": "Definisjoner – urealisert arbeidstilbud",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:aku-undersysselsatt",
+        "samfunnsatlas:aku-potensiell-arbeidsstyrke"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:aku-yrkesstatus",
+      "atlas_id": "samfunnsatlas",
+      "key": "aku-yrkesstatus",
+      "title": "Yrkesstatus i AKU",
+      "topic": "Arbeidsmarked og arbeidstid",
+      "summary": "Sysselsatte klassifiseres blant annet som ansatte, selvstendig næringsdrivende eller familiearbeidere uten fast avtalt lønn.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+          "supports": "Definisjoner – yrkesstatus",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:aku-sysselsatt"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:aku-merarbeid",
+      "atlas_id": "samfunnsatlas",
+      "key": "aku-merarbeid",
+      "title": "Merarbeid i AKU",
+      "topic": "Arbeidsmarked og arbeidstid",
+      "summary": "Arbeid i hovedjobben utover kontraktsfestet eller vanlig arbeidstid, inkludert overtid og positiv fleksitid.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+          "supports": "Definisjoner – merarbeid",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:aku-sysselsatt"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:aku-normalarbeidstid",
+      "atlas_id": "samfunnsatlas",
+      "key": "aku-normalarbeidstid",
+      "title": "Normal arbeidstid",
+      "topic": "Arbeidsmarked og arbeidstid",
+      "summary": "For personer uten avtalt arbeidstid bruker SSB den hyppigst forekommende faktiske ukearbeidstiden de siste tre månedene uten fraværsperioder.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+          "supports": "Definisjoner – normal arbeidstid",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:aku-merarbeid"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:aku-arbeidstidsordning",
+      "atlas_id": "samfunnsatlas",
+      "key": "aku-arbeidstidsordning",
+      "title": "Arbeid utenom ordinær dagtid",
+      "topic": "Arbeidsmarked og arbeidstid",
+      "summary": "SSB skiller skift- og turnusarbeid fra øvrig arbeid utenfor ordinær dagtid, blant annet kveld, natt og helg.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+          "supports": "Definisjoner – arbeidstidsordninger",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:aku-normalarbeidstid"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:aku-soekevarighet",
+      "atlas_id": "samfunnsatlas",
+      "key": "aku-soekevarighet",
+      "title": "Arbeidsledighet etter søkevarighet",
+      "topic": "Arbeidsmarked og arbeidstid",
+      "summary": "AKU fordeler arbeidsledige etter hvor lenge de har søkt arbeid. De viste varighetsgruppene summerer ikke nødvendigvis til totalen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+          "supports": "Tabell 5",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:aku-arbeidsledig"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:sfp-prioritert-status",
+      "atlas_id": "samfunnsatlas",
+      "key": "sfp-prioritert-status",
+      "title": "Prioritert arbeidsstyrkestatus",
+      "topic": "Arbeidsmarked og arbeidstid",
+      "summary": "Registerstatistikken gir hver person en prioritert status og skiller blant annet arbeid kombinert med utdanning eller en ytelse fra personer som bare er sysselsatte.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+          "supports": "Definisjoner – prioritering av status",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:neet-register-aku"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:sfp-forelopig-2025",
+      "atlas_id": "samfunnsatlas",
+      "key": "sfp-forelopig-2025",
+      "title": "Foreløpige registertall for arbeidsmarkedet 2025",
+      "topic": "Arbeidsmarked og arbeidstid",
+      "summary": "SSBs foreløpige registerstatistikk for bosatte fra 15 år bruker opplysninger om selvstendig næringsdrivende fra 2024. Den må holdes atskilt fra AKUs utvalgstall.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+          "supports": "Tabell 1, fotnote 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:sfp-prioritert-status",
+        "samfunnsatlas:aku-sysselsatt"
+      ]
     }
   ]
 }
