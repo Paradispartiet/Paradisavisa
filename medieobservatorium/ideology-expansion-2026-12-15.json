@@ -4,7 +4,7 @@
   "method": "ideology-web-block-v1",
   "rubric_blob": "75c20fd134f6b51eed5b567d637dfa254c4e9c87",
   "status": "single_review_provisional",
-  "selection": "Formålsutvalg av to redaksjonelle ledere og to signerte kommentarer. Utvidelse utenfor opprinnelig pilot. Ikke representativt, ingen påstand om lønnsforhold.",
+  "selection": "Formålsutvalg av to redaksjonelle ledere og to signerte kommentarer. Utvidelse utenfor opprinnelig pilot. Ikke representativt, ingen påstand om lønnsforhold. V33: to åpne ledere og ett signert meningsinnlegg fra Dagsavisen; ikke dokumentert fast kommentatortilknytning.",
   "limitations": "Nettuttrekk, ikke verifiserte HTML-avsnitt; avgrensede korte belegg. Ingen uavhengig dobbeltkoding eller faktakontroll. Utdrag gir ingen artikkelomfattende tetthet. Ingen sammenligning av medier.",
   "articles": [
     {
@@ -732,6 +732,334 @@
             }
           ],
           "note": "Forsvarer offentlig deltakelse også for egne lesere."
+        }
+      ]
+    },
+    {
+      "title": "Endelig nei til Netanyahu",
+      "medium": "Dagsavisen",
+      "genre": "Leder",
+      "author": "Dagsavisen mener",
+      "date": "2026-12-07",
+      "url": "https://www.dagsavisen.no/kommentar/endelig-nei-til-netanyahu/10671312",
+      "scope": "Nettuttrekk linje 66–77. Brødtekst; gjentatt uthevet mellomtittel utelatt.",
+      "source_checked": "2026-12-15",
+      "coverage": "body",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 66,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver valgresultatet og skuffelse blant motstanderne."
+        },
+        {
+          "id": 2,
+          "source_line": 67,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver parlamentarisk situasjon."
+        },
+        {
+          "id": 3,
+          "source_line": 70,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir sonderinger og tidsfrist."
+        },
+        {
+          "id": 4,
+          "source_line": 71,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir Eisenkots politiske mål og samarbeidsspørsmål; ikke automatisk lederens egne normer."
+        },
+        {
+          "id": 5,
+          "source_line": 72,
+          "status": "unknown",
+          "labels": [],
+          "note": "Ros av politisk integritet over posisjonsgevinst; institusjonell integritet er ikke egen V1-akse."
+        },
+        {
+          "id": 6,
+          "source_line": 73,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver prosedyren for parlamentarisk støtte."
+        },
+        {
+          "id": 7,
+          "source_line": 75,
+          "status": "none",
+          "labels": [],
+          "note": "Vurderer en mulig framtidig koalisjon."
+        },
+        {
+          "id": 8,
+          "source_line": 77,
+          "status": "unknown",
+          "labels": [],
+          "note": "Foretrekker en politisk kurs bort fra ytre høyre, uten tilstrekkelig spesifikk V1-akse."
+        }
+      ]
+    },
+    {
+      "title": "Klimakatastrofe",
+      "medium": "Dagsavisen",
+      "genre": "Leder",
+      "author": "Dagsavisen mener",
+      "date": "2026-11-23",
+      "url": "https://www.dagsavisen.no/kommentar/klimakatastrofe/10646707",
+      "scope": "Nettuttrekk linje 67–78. Brødtekst uten mellomtittel og relatert lenke.",
+      "source_checked": "2026-12-15",
+      "coverage": "body",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 67,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver klimatoppmøtets manglende avtale."
+        },
+        {
+          "id": 2,
+          "source_line": 68,
+          "status": "value",
+          "evidence": "Løser vi ikke klimakrisen",
+          "labels": [
+            {
+              "axis": "ecology",
+              "stance": "support"
+            }
+          ],
+          "note": "Klimahensynet fremstilles som grunnleggende for øvrige samfunnsutfordringer."
+        },
+        {
+          "id": 3,
+          "source_line": 71,
+          "status": "value",
+          "evidence": "ny, forpliktende avtale",
+          "labels": [
+            {
+              "axis": "ecology",
+              "stance": "support"
+            },
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            }
+          ],
+          "note": "Et bindende internasjonalt samarbeid om klima framstilles som ønskelig."
+        },
+        {
+          "id": 4,
+          "source_line": 72,
+          "status": "unknown",
+          "labels": [],
+          "note": "Kritiserer spriket mellom norske uttalte mål og næringsplaner; omtalen av andres mål er ikke i seg selv egne aksekodinger."
+        },
+        {
+          "id": 5,
+          "source_line": 73,
+          "status": "value",
+          "evidence": "nasjoners egeninteresser trumfer globale, kollektive behov",
+          "labels": [
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            },
+            {
+              "axis": "nation",
+              "stance": "critique"
+            }
+          ],
+          "note": "Beklager prioritering av nasjonale særinteresser over kollektive hensyn; ikke avvisning av nasjonal identitet generelt."
+        },
+        {
+          "id": 6,
+          "source_line": 74,
+          "status": "unknown",
+          "labels": [],
+          "note": "Bekymring for svekkede internasjonale institusjoner og maktbalanse; ikke entydig V1-akse."
+        },
+        {
+          "id": 7,
+          "source_line": 77,
+          "status": "value",
+          "evidence": "igjen tar internasjonalt ansvar",
+          "labels": [
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            }
+          ],
+          "note": "Uttrykker håp om fornyet internasjonalt ansvar."
+        },
+        {
+          "id": 8,
+          "source_line": 78,
+          "status": "unknown",
+          "labels": [],
+          "note": "Positiv vurdering av varslet klimakurs, men avsnittet gjengir i stor grad andre aktørers standpunkter."
+        }
+      ]
+    },
+    {
+      "title": "Tomme trusler mot matkjedene",
+      "medium": "Dagsavisen",
+      "genre": "Kommentar",
+      "author": "Mikael Godø",
+      "date": "2026-12-05",
+      "url": "https://www.dagsavisen.no/kommentar/tomme-trusler-mot-matkjedene/10665222",
+      "scope": "Nettuttrekk linje 64–90. Brødtekst uten mellomtittel og relatert lenke. Signert meningsinnlegg; fast redaksjonell tilknytning ikke dokumentert.",
+      "source_checked": "2026-12-15",
+      "coverage": "body",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 64,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir økonomiske advarsler mot foreslåtte tiltak."
+        },
+        {
+          "id": 2,
+          "source_line": 66,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver markedskonsentrasjon og stiller spørsmål om tiltak."
+        },
+        {
+          "id": 3,
+          "source_line": 67,
+          "status": "none",
+          "labels": [],
+          "note": "Drøfter en mulig konkurransepolitisk løsning."
+        },
+        {
+          "id": 4,
+          "source_line": 70,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir partienes forslag."
+        },
+        {
+          "id": 5,
+          "source_line": 71,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver rettslige hindre og mulige kostnader."
+        },
+        {
+          "id": 6,
+          "source_line": 72,
+          "status": "none",
+          "labels": [],
+          "note": "Spør om virkningen av organisatorisk oppdeling."
+        },
+        {
+          "id": 7,
+          "source_line": 73,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir rapportens konsekvensvurdering."
+        },
+        {
+          "id": 8,
+          "source_line": 74,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir tilsynets vurdering."
+        },
+        {
+          "id": 9,
+          "source_line": 75,
+          "status": "none",
+          "labels": [],
+          "note": "Argumenterer om sannsynlige priseffekter; ikke generell markedsnorm."
+        },
+        {
+          "id": 10,
+          "source_line": 76,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir stortingsmeldingens vurdering."
+        },
+        {
+          "id": 11,
+          "source_line": 79,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver egne merkevarer og mulige konsekvenser for leverandører."
+        },
+        {
+          "id": 12,
+          "source_line": 80,
+          "status": "unknown",
+          "labels": [],
+          "note": "Vurderer konkurranse og prisvirkninger positivt, men empirisk påstand er ikke alene normativ markedstilslutning."
+        },
+        {
+          "id": 13,
+          "source_line": 81,
+          "status": "unknown",
+          "labels": [],
+          "note": "Verdsetter forskningsgrunnlag framfor symbolsk handlekraft; kunnskapsmessig norm uten egen V1-akse."
+        },
+        {
+          "id": 14,
+          "source_line": 83,
+          "status": "unknown",
+          "labels": [],
+          "note": "Gjengir bred politisk enighet om importvern og distriktsdekning; egen tilslutning er ikke entydig."
+        },
+        {
+          "id": 15,
+          "source_line": 84,
+          "status": "none",
+          "labels": [],
+          "note": "Drøfter betingelser for økt priskonkurranse."
+        },
+        {
+          "id": 16,
+          "source_line": 86,
+          "status": "value",
+          "evidence": "du kan handle mer på kjeder",
+          "labels": [
+            {
+              "axis": "individual",
+              "stance": "support"
+            }
+          ],
+          "note": "Foreslår forbrukerens individuelle handlevalg som middel til prispress."
+        },
+        {
+          "id": 17,
+          "source_line": 87,
+          "status": "value",
+          "evidence": "reglene rundt såkalte negative servitutter og avtaler om eksklusivitet håndteres strengt",
+          "labels": [
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Fremmer målrettede regulatoriske tiltak for å bedre konkurransevilkårene."
+        },
+        {
+          "id": 18,
+          "source_line": 89,
+          "status": "unknown",
+          "labels": [],
+          "note": "Foretrekker gjennomførbare tiltak framfor symbolsk politikk; kritikk av konkrete inngrep, ikke generell avvisning av offentlig styring."
+        },
+        {
+          "id": 19,
+          "source_line": 90,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir fagforeningens reaksjon og peker på mulig skade for ansatte."
         }
       ]
     }
