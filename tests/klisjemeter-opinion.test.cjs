@@ -2,14 +2,14 @@
 const test=require("node:test"),assert=require("node:assert/strict");
 const {opinionCampaignProgress}=require("../klisjemeter/measure.js"),data=require("../klisjemeter/opinion-campaign.json");
 const copy=()=>JSON.parse(JSON.stringify(data));
-test("fifty-three discovered, no measurement without snapshot",()=>{const p=opinionCampaignProgress(data);assert.equal(p.discovered,53);assert.equal(p.measured,0);assert.equal(p.paywall,23);assert.equal(p.permission_pending,9);assert.equal(p.groups.length,15);assert.ok(p.groups.every(g=>g.discovered>=1));});
+test("sixty-four discovered, no measurement without snapshot",()=>{const p=opinionCampaignProgress(data);assert.equal(p.discovered,64);assert.equal(p.measured,0);assert.equal(p.paywall,32);assert.equal(p.permission_pending,11);assert.equal(p.groups.length,16);assert.ok(p.groups.every(g=>g.discovered>=1));});
 test("reject mixed news or external genre",()=>{const x=copy();x.articles[0].genre="Nyhet";assert.throws(()=>opinionCampaignProgress(x));});
 test("reject missing author or named institutional leader",()=>{for(const [i,a] of [[0,null],[2,"Person"]]){const x=copy();x.articles[i].author=a;assert.throws(()=>opinionCampaignProgress(x));}});
 test("reject duplicate URL and false measurement",()=>{let x=copy();x.articles[1].url=x.articles[0].url;assert.throws(()=>opinionCampaignProgress(x));x=copy();x.articles[0].status="measured";assert.throws(()=>opinionCampaignProgress(x));});
 test("reject invalid date or unsafe role evidence",()=>{for(const o of [{published:"2026-02-30"},{role_source:"javascript:alert(1)"}]){const x=copy();Object.assign(x.articles[0],o);assert.throws(()=>opinionCampaignProgress(x));}});
 
 const sample=require("../klisjemeter/opinion-sample-2026-12-13.json");
-test("twenty-one open opinion candidate measurements only",()=>{const p=opinionCampaignProgress(data,sample);assert.equal(p.measured,21);assert.equal(p.discovered,53);assert.equal(p.groups.find(g=>g.medium==="Dagsavisen"&&g.genre==="Leder").measured,9);});
+test("twenty-one open opinion candidate measurements only",()=>{const p=opinionCampaignProgress(data,sample);assert.equal(p.measured,21);assert.equal(p.discovered,64);assert.equal(p.groups.find(g=>g.medium==="Dagsavisen"&&g.genre==="Leder").measured,9);});
 test("reject measuring paywalled or duplicated source",()=>{const m=sample.articles[0];assert.throws(()=>opinionCampaignProgress(data,{articles:[m,m]}));assert.throws(()=>opinionCampaignProgress(data,{articles:[{...m,url:data.articles[0].url,genre:data.articles[0].genre,medium:data.articles[0].medium}]}));});
 
 test("one measured named commentary and nine institutional editorials",()=>{const p=opinionCampaignProgress(data,sample);assert.equal(p.groups.find(g=>g.medium==="Dagsavisen"&&g.genre==="Kommentar").measured,1);assert.equal(p.groups.find(g=>g.medium==="Dagsavisen"&&g.genre==="Leder").measured,9);});
@@ -29,10 +29,11 @@ test("forskning.no comments are a separate supplement",()=>{const p=opinionCampa
 const {opinionBalancedProgress}=require("../klisjemeter/measure.js");
 test("main quota excludes supplements and includes undiscovered Dagbladet groups",()=>{
  const p=opinionBalancedProgress(data,sample);
- assert.equal(p.target,100);assert.equal(p.discovered,32);assert.equal(p.measured,10);assert.equal(p.remaining,90);assert.equal(p.undiscovered,68);
+ assert.equal(p.target,100);assert.equal(p.discovered,43);assert.equal(p.measured,10);assert.equal(p.remaining,90);assert.equal(p.undiscovered,57);
  assert.deepEqual(p.supplement,{discovered:21,measured:11});assert.equal(p.groups.length,10);
  assert.equal(p.groups.filter(g=>g.medium==="Dagbladet").length,2);
- assert.ok(p.groups.filter(g=>g.medium==="Dagbladet").every(g=>g.measured===0&&g.undiscovered===10));
+ assert.equal(p.groups.find(g=>g.medium==="Dagbladet"&&g.genre==="Kommentar").undiscovered,8);
+ assert.equal(p.groups.find(g=>g.medium==="Dagbladet"&&g.genre==="Leder").undiscovered,10);
  assert.equal(p.groups.reduce((n,g)=>n+g.paywall+g.permission_pending+g.ready+g.measured+g.undiscovered,0),100);
 });
 test("balanced quota rejects inconsistent targets and duplicate outlets",()=>{
@@ -45,5 +46,7 @@ test("sources beyond a genre quota count only as supplements",()=>{
  const m=s.articles.find(x=>x.url===source.url);
  a.articles.push({...source,rank:11,url:"https://example.org/extra-leader"});
  s.articles.push({...m,url:"https://example.org/extra-leader"});
- const p=opinionBalancedProgress(a,s);assert.equal(p.measured,10);assert.equal(p.discovered,32);assert.equal(p.supplement.measured,12);assert.equal(p.supplement.discovered,22);
+ const p=opinionBalancedProgress(a,s);assert.equal(p.measured,10);assert.equal(p.discovered,43);assert.equal(p.supplement.measured,12);assert.equal(p.supplement.discovered,22);
 });
+
+test("V32 sources are blocked or unverified, not measured",()=>{const rows=data.articles.filter(a=>a.metadata_evidence);assert.equal(rows.length,11);assert.equal(rows.filter(a=>a.metadata_evidence==="indexed_original_only").length,2);assert.ok(rows.every(a=>!sample.articles.some(m=>m.url===a.url)));const p=opinionBalancedProgress(data,sample);assert.equal(p.groups.find(g=>g.medium==="Dagsavisen"&&g.genre==="Kommentar").discovered,10);});
