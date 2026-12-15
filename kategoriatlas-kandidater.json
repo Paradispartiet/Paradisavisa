@@ -9598,6 +9598,460 @@
         "samfunnsatlas:sfp-prioritert-status",
         "samfunnsatlas:aku-sysselsatt"
       ]
+    },
+    {
+      "id": "samfunnsatlas:nr-bnp",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-bnp",
+      "title": "Bruttonasjonalprodukt (BNP)",
+      "topic": "Nasjonalregnskap og produktivitet",
+      "summary": "Måler økonomisk verdiskaping innenfor territoriet. Kan beregnes fra produksjon, utgifter eller inntekter, og uttrykkes i markedsverdi.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/metoder-og-dokumentasjon/begreper-i-nasjonalregnskapet",
+          "supports": "Bruttonasjonalprodukt (BNP)",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:husholdning-inntektsbegrep"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-bruttoprodukt",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-bruttoprodukt",
+      "title": "Bruttoprodukt",
+      "topic": "Nasjonalregnskap og produktivitet",
+      "summary": "Produksjonsverdi minus verdien av innsatsprodukter. Næringstall oppgis normalt i basisverdi.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/metoder-og-dokumentasjon/begreper-i-nasjonalregnskapet",
+          "supports": "Bruttoprodukt",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-bnp"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-bni",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-bni",
+      "title": "Bruttonasjonalinntekt (BNI)",
+      "topic": "Nasjonalregnskap og produktivitet",
+      "summary": "BNP justert for netto lønns- og formuesinntekter overfor utlandet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/metoder-og-dokumentasjon/begreper-i-nasjonalregnskapet",
+          "supports": "Bruttonasjonalinntekt",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-bnp"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-lopende-priser",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-lopende-priser",
+      "title": "Løpende priser",
+      "topic": "Nasjonalregnskap og produktivitet",
+      "summary": "Beløp verdsatt i periodens prisnivå. Endringer omfatter både priser og volum.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/metoder-og-dokumentasjon/begreper-i-nasjonalregnskapet",
+          "supports": "Løpende priser",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-bnp",
+        "samfunnsatlas:konsumprisindeksen"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-volumendring",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-volumendring",
+      "title": "Volumendring",
+      "topic": "Nasjonalregnskap og produktivitet",
+      "summary": "Prisjustert endring i økonomisk aktivitet. Nasjonalregnskapet deflaterer produksjon og produktinnsats separat ved beregning av bruttoprodukt.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/metoder-og-dokumentasjon/begreper-i-nasjonalregnskapet",
+          "supports": "Volumendring og prisendring",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-lopende-priser",
+        "samfunnsatlas:nr-bruttoprodukt"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-arbeidskraftregnskap",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-arbeidskraftregnskap",
+      "title": "Arbeidskraftregnskap",
+      "topic": "Nasjonalregnskap og produktivitet",
+      "summary": "Regnskapsdelen dekker arbeidsinnsats, jobber og lønn. Sysselsatte personer, årsverk og arbeidstimer er forskjellige mål.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/metoder-og-dokumentasjon/begreper-i-nasjonalregnskapet",
+          "supports": "Arbeidskraftregnskap",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:aku-sysselsatt"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-timeverk",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-timeverk",
+      "title": "Utførte timeverk",
+      "topic": "Nasjonalregnskap og produktivitet",
+      "summary": "Faktisk arbeidstid i innenlandsk produksjon, med overtid og uten fravær. Kalenderforhold kan påvirke årsendringen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/metoder-og-dokumentasjon/begreper-i-nasjonalregnskapet",
+          "supports": "Utførte timeverk",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-arbeidskraftregnskap",
+        "samfunnsatlas:aku-normalarbeidstid"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-lonnskostnad",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-lonnskostnad",
+      "title": "Lønnskostnader",
+      "topic": "Nasjonalregnskap og produktivitet",
+      "summary": "Lønn pluss arbeidsgiverens trygde- og pensjonskostnader. Skiller seg fra arbeidstakerens bruttolønn.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/metoder-og-dokumentasjon/begreper-i-nasjonalregnskapet",
+          "supports": "Lønnskostnader",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-arbeidskraftregnskap",
+        "samfunnsatlas:maanedsloenn"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-fastland",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-fastland",
+      "title": "BNP Fastlands-Norge",
+      "topic": "Nasjonalregnskap og produktivitet",
+      "summary": "BNP uten utvinning, rørtransport og utenriks sjøfart; brukes for å avgrense fastlandsøkonomien.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/statistikk/nasjonalregnskap",
+          "supports": "Tabell 4, fotnote 3 og BNP Fastlands-Norge",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-bnp"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-produktivitet",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-produktivitet",
+      "title": "Arbeidskraftproduktivitet",
+      "topic": "Nasjonalregnskap og produktivitet",
+      "summary": "Forhold mellom produksjon og arbeidsinnsats. I næringsanalysene kan produksjonen måles med bruttoprodukt og innsatsen med timeverk.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer",
+          "supports": "Innledning og arbeidskraftproduktivitet",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-bruttoprodukt",
+        "samfunnsatlas:nr-timeverk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-tfp",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-tfp",
+      "title": "Total faktorproduktivitet",
+      "topic": "Nasjonalregnskap og produktivitet",
+      "summary": "Restledd etter beregnede bidrag fra arbeid og kapital; kan også reflektere kapasitetsutnyttelse og målefeil, ikke bare teknologisk fremgang.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer",
+          "supports": "Total faktorproduktivitet",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-produktivitet"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-kapitalintensitet",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-kapitalintensitet",
+      "title": "Kapitalintensitet i produktivitetsanalysen",
+      "topic": "Nasjonalregnskap og produktivitet",
+      "summary": "Kapitaltjenester per arbeidstime. Økning kan bidra til høyere arbeidsproduktivitet uten tilsvarende økning i total faktorproduktivitet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer",
+          "supports": "Total faktorproduktivitet",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-tfp"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-produktivitet-avgrensning",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-produktivitet-avgrensning",
+      "title": "Produktivitetsmålenes næringsavgrensning",
+      "topic": "Nasjonalregnskap og produktivitet",
+      "summary": "SSBs særberegninger dekker markedsrettet fastlandsaktivitet uten boligtjenester. Kostnadsbasert produksjonsmåling i offentlig sektor begrenser direkte sammenligning.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer",
+          "supports": "Avgrensning av beregningene",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-produktivitet",
+        "samfunnsatlas:nr-fastland"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-produktivitet-indeksmetode",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-produktivitet-indeksmetode",
+      "title": "Indeksmetode for produktivitetsvekst",
+      "topic": "Nasjonalregnskap og produktivitet",
+      "summary": "Særberegningene bruker logaritmiske vekstrater og Törnquist-indekser. De kan derfor avvike fra ordinære nasjonalregnskapstall.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer",
+          "supports": "Metodeforskjeller",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-produktivitet"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-offentlig-konsum",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-offentlig-konsum",
+      "title": "Offentlig konsum",
+      "topic": "Nasjonalregnskap og produktivitet",
+      "summary": "Nasjonalregnskapets konsum i offentlig forvaltning er adskilt fra investeringer og fra overføringer. Det publiseres for stat og kommune.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/statistikk/nasjonalregnskap",
+          "supports": "Tabell 4–6",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-bnp"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nr-utenrikshandel",
+      "atlas_id": "samfunnsatlas",
+      "key": "nr-utenrikshandel",
+      "title": "Vare- og tjenestebalansen",
+      "topic": "Nasjonalregnskap og produktivitet",
+      "summary": "Eksport minus import av varer og tjenester; skiller seg fra hele driftsbalansen, som også omfatter inntekter og overføringer.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/metoder-og-dokumentasjon/begreper-i-nasjonalregnskapet",
+          "supports": "Vare- og tjenestebalansen, utenriksregnskap",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Prisene steg 3,3 prosent på ett år",
+        "url": "artikler/2026-12-11-prisveksten-november-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-bni"
+      ]
     }
   ]
 }

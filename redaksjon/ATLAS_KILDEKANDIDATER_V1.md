@@ -119,3 +119,8 @@ Elleve eldre oppføringer etterkontrollert mot lesbar SSB-tabell og metode/artik
 ## V35 – arbeidsmarked (15. desember 2026)
 
 16 nye kandidater, 165 serier og 489 punkter fra åpnet SSB AKU tabell 2–5 og registerstatistikk tabell 1. År og kvartal adskilt. Totaler i tabell 4–5 som finnes i tabell 2–3 ikke gjentatt. Nevner for ledighet i AKU er arbeidsstyrken, mens registertabellens andeler bruker bosatte 15+. Registertall 2025 er foreløpige. Avrundede kildeverdier beholdt uten å tvinge summer; søkevarighetsgruppene dekker ikke nødvendigvis totalen. Arbeidstid dokumentert som begreper; produktivitetsserier ikke importert ennå. Ingen redaksjonell godkjenning eller AHA-produksjonsanalyse.
+
+
+## V36 – nasjonalregnskap og produktivitet (15. desember 2026)
+
+16 nye fagkandidater, 90 serier og 274 punkter. SSB nasjonalregnskap tabell 1, 4 og 6, oppdatert 26. november 2026; kontrollert 15. desember. Nominelle nivåer adskilt fra volumvekst og sesongjustert endring. Tall fra 2025 foreløpige. Overlappende aggregater skal ikke summeres. Månedsdata for arbeidsinnsats mangler i tabell 1 og er ikke konstruert. Produktivitetsmetoden og dens avgrensning dokumentert fra SSBs artikkel oppdatert 29. januar 2026, men CSV-serier ikke importert. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning.
