@@ -76,3 +76,20 @@ for(const [axis,support,none,unresolved] of [["nation",0,69,0],["religion",0,69,
 for(const a of v6.articles){const prev=v5.articles.find(p=>p.path===a.path);assert.deepEqual(a.rows.filter(r=>v5.axes.includes(r.axis)),prev.rows);assert.equal(a.scope,prev.scope);}
 for(const edit of [x=>x.articles[0].rows[0].note+=" endret",x=>x.previous.blob="0".repeat(40),x=>x.articles[1].rows.pop(),x=>x.axes.pop(),x=>x.articles[0].scope+=" endret",x=>x.articles[0].rows.find(r=>r.axis==="maintenance"&&r.state==="support").evidence=["oppdiktet"]]){const b=structuredClone(v6);edit(b);await assert.rejects(run(b));}
 console.log("V44: 2070 vurderinger, alle 30 akser gjennomgått, 50 uavklarte, ingen ikke gjennomgåtte; V39–V43 bevart.");
+
+const {atlasDistribution,STATES}=await import("../medieobservatorium/verdiprofil-atlas-view.mjs");
+const all=atlasDistribution(r6.atlas,r6.profiles);
+assert.equal(all.rows.length,30);assert.equal(all.units,69);assert.equal(all.positions,2070);
+assert.deepEqual(STATES.map(s=>all.totals[s]),[216,31,11,1762,50,0]);assert.equal(all.score,null);
+const families=["political_economic","moral_cultural","epistemic","institutional"].map(f=>atlasDistribution(r6.atlas,r6.profiles,"all",f));
+assert.equal(families.reduce((n,d)=>n+d.positions,0),2070);
+assert.equal(families.reduce((n,d)=>n+d.rows.length,0),30);
+for(const s of STATES)assert.equal(families.reduce((n,d)=>n+d.totals[s],0),all.totals[s]);
+const separate=r6.profiles.map(p=>atlasDistribution(r6.atlas,r6.profiles,p.path));
+assert.deepEqual(separate.map(d=>d.units),[33,36]);
+for(const s of STATES)assert.equal(separate.reduce((n,d)=>n+d.totals[s],0),all.totals[s]);
+for(const row of all.rows)assert.equal(STATES.reduce((n,s)=>n+row[s],0),69);
+const partial=atlasDistribution(r5.atlas,r5.profiles);assert.equal(partial.totals.unreviewed,414);
+assert.throws(()=>atlasDistribution(r6.atlas,r6.profiles,"ukjent"));assert.throws(()=>atlasDistribution(r6.atlas,r6.profiles,"all","ukjent"));
+const broken=structuredClone(r6.profiles);broken[0].summary.axes[0].none++;assert.throws(()=>atlasDistribution(r6.atlas,broken));
+console.log("V45: 30 akser, fire verdifamilier, to artikkelfiltre, full statusfordeling uten totalskår.");
