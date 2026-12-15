@@ -5270,6 +5270,1438 @@
         "samfunnsatlas:medianloenn",
         "samfunnsatlas:maanedsloenn"
       ]
+    },
+    {
+      "id": "historisk-arsloenn-2008-2013-kildeutgave",
+      "atlas_id": "samfunnsatlas",
+      "title": "Påløpt årslønn – eldre kildeutgave",
+      "unit": "1000 kr",
+      "coverage": "Historisk kildeutgave 2008–2013, ikke siste reviderte serie. 2013 er foreløpig i kilden. Ingen videreføring med andre dataversjoner.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/206893/%C3%A5rsl%C3%B8nn-p%C3%A5l%C3%B8pt.nominelt-og-reelt.gjennomsnitt-for-alle-l%C3%B8nnstakere",
+        "reference": "Arkivtabell 206893, kildetabell 09786, fotnote 1",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2008,
+          "value": 403.2
+        },
+        {
+          "year": 2009,
+          "value": 420.2
+        },
+        {
+          "year": 2010,
+          "value": 435.7
+        },
+        {
+          "year": 2011,
+          "value": 453.8
+        },
+        {
+          "year": 2012,
+          "value": 472
+        },
+        {
+          "year": 2013,
+          "value": 490.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aarsloenn-historisk-kildesnapshot",
+        "samfunnsatlas:paaloept-aarsloenn"
+      ]
+    },
+    {
+      "id": "historisk-arsloenn-vekst-2008-2013-kildeutgave",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nominell årslønnsvekst – eldre kildeutgave",
+      "unit": "prosent",
+      "coverage": "Historisk kildeutgave 2008–2013, ikke siste reviderte serie. 2013 er foreløpig i kilden. Ingen videreføring med andre dataversjoner.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/206893/%C3%A5rsl%C3%B8nn-p%C3%A5l%C3%B8pt.nominelt-og-reelt.gjennomsnitt-for-alle-l%C3%B8nnstakere",
+        "reference": "Arkivtabell 206893, kildetabell 09786, fotnote 1",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2008,
+          "value": 6.3
+        },
+        {
+          "year": 2009,
+          "value": 4.2
+        },
+        {
+          "year": 2010,
+          "value": 3.7
+        },
+        {
+          "year": 2011,
+          "value": 4.2
+        },
+        {
+          "year": 2012,
+          "value": 4
+        },
+        {
+          "year": 2013,
+          "value": 3.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aarsloenn-historisk-kildesnapshot",
+        "samfunnsatlas:paaloept-aarsloenn"
+      ]
+    },
+    {
+      "id": "historisk-realloenn-vekst-2008-2013-kildeutgave",
+      "atlas_id": "samfunnsatlas",
+      "title": "Reallønnsvekst – eldre kildeutgave",
+      "unit": "prosent",
+      "coverage": "Historisk kildeutgave 2008–2013, ikke siste reviderte serie. 2013 er foreløpig i kilden. Ingen videreføring med andre dataversjoner.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/206893/%C3%A5rsl%C3%B8nn-p%C3%A5l%C3%B8pt.nominelt-og-reelt.gjennomsnitt-for-alle-l%C3%B8nnstakere",
+        "reference": "Arkivtabell 206893, kildetabell 09786, fotnote 1",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2008,
+          "value": 2.7
+        },
+        {
+          "year": 2009,
+          "value": 1.7
+        },
+        {
+          "year": 2010,
+          "value": 1.5
+        },
+        {
+          "year": 2011,
+          "value": 3
+        },
+        {
+          "year": 2012,
+          "value": 2.9
+        },
+        {
+          "year": 2013,
+          "value": 1.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:aarsloenn-historisk-kildesnapshot",
+        "samfunnsatlas:realloenn"
+      ]
+    },
+    {
+      "id": "maanedsloenn-yrke-5329-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig månedslønn – Andre pleiemedarbeidere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2024 og november 2025. Utvalgte yrker med mer enn 15 000 jobber; ikke et representativt utvalg.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn/artikler/hoyest-lonnsvekst-i-toppen",
+        "reference": "Høyest lønnsvekst i toppen, tabell 1, yrke 5329",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 44930
+        },
+        {
+          "year": 2025,
+          "value": 46080
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-yrke",
+        "samfunnsatlas:maanedsloenn"
+      ]
+    },
+    {
+      "id": "maanedsloenn-yrke-2221-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig månedslønn – Spesialsykepleiere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2024 og november 2025. Utvalgte yrker med mer enn 15 000 jobber; ikke et representativt utvalg.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn/artikler/hoyest-lonnsvekst-i-toppen",
+        "reference": "Høyest lønnsvekst i toppen, tabell 1, yrke 2221",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 63090
+        },
+        {
+          "year": 2025,
+          "value": 64770
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-yrke",
+        "samfunnsatlas:maanedsloenn"
+      ]
+    },
+    {
+      "id": "maanedsloenn-yrke-2223-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig månedslønn – Sykepleiere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2024 og november 2025. Utvalgte yrker med mer enn 15 000 jobber; ikke et representativt utvalg.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn/artikler/hoyest-lonnsvekst-i-toppen",
+        "reference": "Høyest lønnsvekst i toppen, tabell 1, yrke 2223",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 56710
+        },
+        {
+          "year": 2025,
+          "value": 58290
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-yrke",
+        "samfunnsatlas:maanedsloenn"
+      ]
+    },
+    {
+      "id": "maanedsloenn-yrke-5120-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig månedslønn – Kokker",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2024 og november 2025. Utvalgte yrker med mer enn 15 000 jobber; ikke et representativt utvalg.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn/artikler/hoyest-lonnsvekst-i-toppen",
+        "reference": "Høyest lønnsvekst i toppen, tabell 1, yrke 5120",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 41920
+        },
+        {
+          "year": 2025,
+          "value": 43160
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-yrke",
+        "samfunnsatlas:maanedsloenn"
+      ]
+    },
+    {
+      "id": "maanedsloenn-yrke-5321-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig månedslønn – Helsefagarbeidere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2024 og november 2025. Utvalgte yrker med mer enn 15 000 jobber; ikke et representativt utvalg.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn/artikler/hoyest-lonnsvekst-i-toppen",
+        "reference": "Høyest lønnsvekst i toppen, tabell 1, yrke 5321",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 49040
+        },
+        {
+          "year": 2025,
+          "value": 50580
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-yrke",
+        "samfunnsatlas:maanedsloenn"
+      ]
+    },
+    {
+      "id": "maanedsloenn-yrke-5311-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig månedslønn – Barnehage- og skolefritidsassistenter",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2024 og november 2025. Utvalgte yrker med mer enn 15 000 jobber; ikke et representativt utvalg.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn/artikler/hoyest-lonnsvekst-i-toppen",
+        "reference": "Høyest lønnsvekst i toppen, tabell 1, yrke 5311",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 39660
+        },
+        {
+          "year": 2025,
+          "value": 40970
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-yrke",
+        "samfunnsatlas:maanedsloenn"
+      ]
+    },
+    {
+      "id": "maanedsloenn-yrke-2330-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig månedslønn – Lektorer i videregående skole",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2024 og november 2025. Utvalgte yrker med mer enn 15 000 jobber; ikke et representativt utvalg.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn/artikler/hoyest-lonnsvekst-i-toppen",
+        "reference": "Høyest lønnsvekst i toppen, tabell 1, yrke 2330",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 60090
+        },
+        {
+          "year": 2025,
+          "value": 62140
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-yrke",
+        "samfunnsatlas:maanedsloenn"
+      ]
+    },
+    {
+      "id": "maanedsloenn-yrke-2224-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig månedslønn – Vernepleiere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2024 og november 2025. Utvalgte yrker med mer enn 15 000 jobber; ikke et representativt utvalg.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn/artikler/hoyest-lonnsvekst-i-toppen",
+        "reference": "Høyest lønnsvekst i toppen, tabell 1, yrke 2224",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 55440
+        },
+        {
+          "year": 2025,
+          "value": 57350
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-yrke",
+        "samfunnsatlas:maanedsloenn"
+      ]
+    },
+    {
+      "id": "maanedsloenn-yrke-2212-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig månedslønn – Legespesialister",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2024 og november 2025. Utvalgte yrker med mer enn 15 000 jobber; ikke et representativt utvalg.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn/artikler/hoyest-lonnsvekst-i-toppen",
+        "reference": "Høyest lønnsvekst i toppen, tabell 1, yrke 2212",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 106240
+        },
+        {
+          "year": 2025,
+          "value": 109950
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-yrke",
+        "samfunnsatlas:maanedsloenn"
+      ]
+    },
+    {
+      "id": "maanedsloenn-yrke-2341-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig månedslønn – Grunnskolelærere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2024 og november 2025. Utvalgte yrker med mer enn 15 000 jobber; ikke et representativt utvalg.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn/artikler/hoyest-lonnsvekst-i-toppen",
+        "reference": "Høyest lønnsvekst i toppen, tabell 1, yrke 2341",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 56350
+        },
+        {
+          "year": 2025,
+          "value": 58370
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-yrke",
+        "samfunnsatlas:maanedsloenn"
+      ]
+    },
+    {
+      "id": "maanedsloenn-yrke-2413-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig månedslønn – Finansanalytikere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2024 og november 2025. Utvalgte yrker med mer enn 15 000 jobber; ikke et representativt utvalg.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn/artikler/hoyest-lonnsvekst-i-toppen",
+        "reference": "Høyest lønnsvekst i toppen, tabell 2, yrke 2413",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 79060
+        },
+        {
+          "year": 2025,
+          "value": 84480
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-yrke",
+        "samfunnsatlas:maanedsloenn"
+      ]
+    },
+    {
+      "id": "maanedsloenn-yrke-1219-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig månedslønn – Andre administrative ledere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2024 og november 2025. Utvalgte yrker med mer enn 15 000 jobber; ikke et representativt utvalg.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn/artikler/hoyest-lonnsvekst-i-toppen",
+        "reference": "Høyest lønnsvekst i toppen, tabell 2, yrke 1219",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 84230
+        },
+        {
+          "year": 2025,
+          "value": 89170
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-yrke",
+        "samfunnsatlas:maanedsloenn"
+      ]
+    },
+    {
+      "id": "maanedsloenn-yrke-2411-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig månedslønn – Revisorer og regnskapsrådgivere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2024 og november 2025. Utvalgte yrker med mer enn 15 000 jobber; ikke et representativt utvalg.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn/artikler/hoyest-lonnsvekst-i-toppen",
+        "reference": "Høyest lønnsvekst i toppen, tabell 2, yrke 2411",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 73570
+        },
+        {
+          "year": 2025,
+          "value": 77750
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-yrke",
+        "samfunnsatlas:maanedsloenn"
+      ]
+    },
+    {
+      "id": "maanedsloenn-yrke-5246-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig månedslønn – Gatekjøkken- og kafémedarbeidere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2024 og november 2025. Utvalgte yrker med mer enn 15 000 jobber; ikke et representativt utvalg.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn/artikler/hoyest-lonnsvekst-i-toppen",
+        "reference": "Høyest lønnsvekst i toppen, tabell 2, yrke 5246",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 35130
+        },
+        {
+          "year": 2025,
+          "value": 37120
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-yrke",
+        "samfunnsatlas:maanedsloenn"
+      ]
+    },
+    {
+      "id": "maanedsloenn-yrke-1221-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig månedslønn – Salgs- og markedssjefer",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2024 og november 2025. Utvalgte yrker med mer enn 15 000 jobber; ikke et representativt utvalg.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn/artikler/hoyest-lonnsvekst-i-toppen",
+        "reference": "Høyest lønnsvekst i toppen, tabell 2, yrke 1221",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 93200
+        },
+        {
+          "year": 2025,
+          "value": 98290
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-yrke",
+        "samfunnsatlas:maanedsloenn"
+      ]
+    },
+    {
+      "id": "maanedsloenn-yrke-2422-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig månedslønn – Høyere saksbehandlere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2024 og november 2025. Utvalgte yrker med mer enn 15 000 jobber; ikke et representativt utvalg.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn/artikler/hoyest-lonnsvekst-i-toppen",
+        "reference": "Høyest lønnsvekst i toppen, tabell 2, yrke 2422",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 61230
+        },
+        {
+          "year": 2025,
+          "value": 64500
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-yrke",
+        "samfunnsatlas:maanedsloenn"
+      ]
+    },
+    {
+      "id": "maanedsloenn-yrke-2310-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig månedslønn – Universitets- og høyskolelektorer/-lærere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2024 og november 2025. Utvalgte yrker med mer enn 15 000 jobber; ikke et representativt utvalg.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn/artikler/hoyest-lonnsvekst-i-toppen",
+        "reference": "Høyest lønnsvekst i toppen, tabell 2, yrke 2310",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 60920
+        },
+        {
+          "year": 2025,
+          "value": 64140
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-yrke",
+        "samfunnsatlas:maanedsloenn"
+      ]
+    },
+    {
+      "id": "maanedsloenn-yrke-3313-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig månedslønn – Regnskapsførere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2024 og november 2025. Utvalgte yrker med mer enn 15 000 jobber; ikke et representativt utvalg.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn/artikler/hoyest-lonnsvekst-i-toppen",
+        "reference": "Høyest lønnsvekst i toppen, tabell 2, yrke 3313",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 62870
+        },
+        {
+          "year": 2025,
+          "value": 66150
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-yrke",
+        "samfunnsatlas:maanedsloenn"
+      ]
+    },
+    {
+      "id": "maanedsloenn-yrke-3511-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig månedslønn – Driftsteknikere IKT",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2024 og november 2025. Utvalgte yrker med mer enn 15 000 jobber; ikke et representativt utvalg.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn/artikler/hoyest-lonnsvekst-i-toppen",
+        "reference": "Høyest lønnsvekst i toppen, tabell 2, yrke 3511",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 65140
+        },
+        {
+          "year": 2025,
+          "value": 68500
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-yrke",
+        "samfunnsatlas:maanedsloenn"
+      ]
+    },
+    {
+      "id": "medianloenn-yrke-1120-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median månedslønn – Administrerende direktører",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 1, yrke 1120",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 84000
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:medianloenn",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "medianloenn-yrke-2421-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median månedslønn – Organisasjonsrådgivere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 1, yrke 2421",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 70310
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:medianloenn",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "maanedsloenn-yrke-2421-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig månedslønn – Organisasjonsrådgivere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 1, yrke 2421",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 79630
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:gjennomsnittsloenn",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "medianloenn-yrke-2413-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median månedslønn – Finansanalytikere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 1, yrke 2413",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 75360
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:medianloenn",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "medianloenn-yrke-2611-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median månedslønn – Jurister og advokater",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 1, yrke 2611",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 80830
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:medianloenn",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "maanedsloenn-yrke-2611-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig månedslønn – Jurister og advokater",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 1, yrke 2611",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 89920
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:gjennomsnittsloenn",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "medianloenn-yrke-1342-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median månedslønn – Ledere av helsetjenester",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 1, yrke 1342",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 71330
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:medianloenn",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "maanedsloenn-yrke-1342-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig månedslønn – Ledere av helsetjenester",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 1, yrke 1342",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 79480
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:gjennomsnittsloenn",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "medianloenn-yrke-2223-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median månedslønn – Sykepleiere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 2, yrke 2223",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 57830
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:medianloenn",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "medianloenn-yrke-8331-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median månedslønn – Bussjåfører og trikkeførere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 2, yrke 8331",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 47270
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:medianloenn",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "maanedsloenn-yrke-8331-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig månedslønn – Bussjåfører og trikkeførere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 2, yrke 8331",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 47630
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:gjennomsnittsloenn",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "medianloenn-yrke-2330-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median månedslønn – Lektorer i videregående skole",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 2, yrke 2330",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 61930
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:medianloenn",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "medianloenn-yrke-2224-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median månedslønn – Vernepleiere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 2, yrke 2224",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 57190
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:medianloenn",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "medianloenn-yrke-7115-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median månedslønn – Tømrere og snekkere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 2, yrke 7115",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 47900
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:medianloenn",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "maanedsloenn-yrke-7115-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig månedslønn – Tømrere og snekkere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 2, yrke 7115",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 48020
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:gjennomsnittsloenn",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "medianloenn-yrke-2341-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median månedslønn – Grunnskolelærere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 3, yrke 2341",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 58750
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:medianloenn",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "loenn-nedre-kvartil-yrke-2341-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nedre kvartil – Grunnskolelærere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 3, yrke 2341",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 54710
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-nedre-kvartil",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "loenn-oevre-kvartil-yrke-2341-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Øvre kvartil – Grunnskolelærere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 3, yrke 2341",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 62930
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-oevre-kvartil",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "medianloenn-yrke-2642-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median månedslønn – Journalister",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 3, yrke 2642",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 64630
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:medianloenn",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "maanedsloenn-yrke-2642-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig månedslønn – Journalister",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 3, yrke 2642",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 67220
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:gjennomsnittsloenn",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "loenn-nedre-kvartil-yrke-2642-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nedre kvartil – Journalister",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 3, yrke 2642",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 57930
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-nedre-kvartil",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "loenn-oevre-kvartil-yrke-2642-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Øvre kvartil – Journalister",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 3, yrke 2642",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 74110
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-oevre-kvartil",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "medianloenn-yrke-4110-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median månedslønn – Kontormedarbeidere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 3, yrke 4110",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 49430
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:medianloenn",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "maanedsloenn-yrke-4110-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig månedslønn – Kontormedarbeidere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 3, yrke 4110",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 52310
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:gjennomsnittsloenn",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "loenn-nedre-kvartil-yrke-4110-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nedre kvartil – Kontormedarbeidere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 3, yrke 4110",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 44440
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-nedre-kvartil",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "loenn-oevre-kvartil-yrke-4110-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Øvre kvartil – Kontormedarbeidere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 3, yrke 4110",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 57590
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-oevre-kvartil",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "medianloenn-yrke-5223-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Median månedslønn – Butikkmedarbeidere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 3, yrke 5223",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 42020
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:medianloenn",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "maanedsloenn-yrke-5223-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittlig månedslønn – Butikkmedarbeidere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 3, yrke 5223",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 41570
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:gjennomsnittsloenn",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "loenn-nedre-kvartil-yrke-5223-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nedre kvartil – Butikkmedarbeidere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 3, yrke 5223",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 34230
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-nedre-kvartil",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "loenn-oevre-kvartil-yrke-5223-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Øvre kvartil – Butikkmedarbeidere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 3, yrke 5223",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 45240
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-oevre-kvartil",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "loenn-nedre-kvartil-yrke-2223-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nedre kvartil – Sykepleiere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 3, yrke 2223",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 52030
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-nedre-kvartil",
+        "samfunnsatlas:loenn-yrke"
+      ]
+    },
+    {
+      "id": "loenn-oevre-kvartil-yrke-2223-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Øvre kvartil – Sykepleiere",
+      "unit": "kr per heltidsekvivalent",
+      "coverage": "November 2025, enkeltår. Månedslønn per heltidsekvivalent, utvalgte yrker.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge",
+        "reference": "Hva er vanlig lønn i Norge?, tabell 3, yrke 2223",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 63040
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:loenn-oevre-kvartil",
+        "samfunnsatlas:loenn-yrke"
+      ]
     }
   ]
 }
