@@ -1,0 +1,119 @@
+{
+  "checked_date": "2026-12-15",
+  "local_blob": "b28c0db8cce834cb52b4e1fb01b8e2672aa6afaa",
+  "aha_blob": "2cafbba12eaccde53aed9b1dcfef8e4308fcee1b",
+  "summary": {
+    "local_entries": 1005,
+    "aha_entries": 1120,
+    "missing_ids": [],
+    "changed_expressions": [],
+    "lost_variants": [],
+    "lost_source_urls": []
+  },
+  "coverage": [
+    {
+      "form": "slag i lufta",
+      "local_ids": [],
+      "aha_ids": []
+    },
+    {
+      "form": "i forkant av situasjonen",
+      "local_ids": [],
+      "aha_ids": []
+    },
+    {
+      "form": "på tvers av skillelinjer",
+      "local_ids": [],
+      "aha_ids": []
+    },
+    {
+      "form": "tak over hodet",
+      "local_ids": [],
+      "aha_ids": []
+    },
+    {
+      "form": "på høy tid",
+      "local_ids": [],
+      "aha_ids": [
+        "kl-01121"
+      ]
+    },
+    {
+      "form": "tatt fullstendig av",
+      "local_ids": [],
+      "aha_ids": []
+    },
+    {
+      "form": "trekke i nødbremsen",
+      "local_ids": [],
+      "aha_ids": []
+    },
+    {
+      "form": "på bekostning av",
+      "local_ids": [],
+      "aha_ids": []
+    },
+    {
+      "form": "i spill",
+      "local_ids": [],
+      "aha_ids": []
+    },
+    {
+      "form": "trumfkort å trekke opp av ermet",
+      "local_ids": [],
+      "aha_ids": []
+    }
+  ],
+  "parallel_pilot": {
+    "url": "https://www.journalisten.no/selv-om-hans-rustad-blir-kastet-ut-er-det-ikke-han-som-star-igjen-som-den-storste-taperen-1/684244",
+    "local": {
+      "editorial": {
+        "words": 1101,
+        "segments": 37,
+        "candidates": [
+          {
+            "entry_id": "kl-01005",
+            "segment": 30
+          }
+        ]
+      },
+      "quotes": {
+        "words": 154,
+        "segments": 5,
+        "candidates": []
+      },
+      "headline": {
+        "words": 18,
+        "segments": 1,
+        "candidates": []
+      }
+    },
+    "aha": {
+      "editorial": {
+        "words": 1101,
+        "segments": 37,
+        "candidates": [
+          {
+            "entry_id": "kl-01048",
+            "segment": 24
+          },
+          {
+            "entry_id": "kl-01005",
+            "segment": 30
+          }
+        ]
+      },
+      "quotes": {
+        "words": 154,
+        "segments": 5,
+        "candidates": []
+      },
+      "headline": {
+        "words": 18,
+        "segments": 1,
+        "candidates": []
+      }
+    }
+  },
+  "decision": "Ingen registerimport: behold historiske målinger og avvent samordnet godkjenning. Parallellberegning på én manuelt avgrenset kommentar, ikke estimat av generell sensitivitet."
+}
