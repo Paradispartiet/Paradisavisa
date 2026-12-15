@@ -3523,6 +3523,544 @@
       "related_candidates": [
         "kunstatlas:nobelpris-opprinnelige-kategorier"
       ]
+    },
+    {
+      "id": "kunstatlas:norsk-visearkiv",
+      "atlas_id": "kunstatlas",
+      "key": "norsk-visearkiv",
+      "title": "Norsk visearkiv",
+      "topic": "Musikk",
+      "summary": "Norsk visearkiv ble etablert i november 1982 og ble i 2014 innlemmet i Nasjonalbibliotekets musikksamling.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/historier-fra-samlingen/kva-er-ei-vise/",
+          "supports": "Avsnitt om etablering og innlemmelse"
+        }
+      ],
+      "related_article": {
+        "title": "Juleroser – en levende norsk juletradisjon",
+        "url": "artikler/2026-12-08-juleroser-20261203.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "kunstatlas:pliktavlevering-musikk"
+      ]
+    },
+    {
+      "id": "kunstatlas:norsk-jazzarkiv",
+      "atlas_id": "kunstatlas",
+      "key": "norsk-jazzarkiv",
+      "title": "Norsk Jazzarkiv",
+      "topic": "Musikk",
+      "summary": "Arkivet ble opprettet i 1981 og overført til Nasjonalbiblioteket i 2014. Samlingen dokumenterer norsk jazz gjennom blant annet innspillinger, bilder og organisasjonsarkiver fra 1920-årene og senere.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/samlingen/musikk/jazz/",
+          "supports": "Bakgrunn og samling"
+        }
+      ],
+      "related_article": {
+        "title": "Juleroser – en levende norsk juletradisjon",
+        "url": "artikler/2026-12-08-juleroser-20261203.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "kunstatlas:norsk-visearkiv"
+      ]
+    },
+    {
+      "id": "kunstatlas:norsk-folkemusikksamling",
+      "atlas_id": "kunstatlas",
+      "key": "norsk-folkemusikksamling",
+      "title": "Norsk folkemusikksamling",
+      "topic": "Musikk",
+      "summary": "Folkemusikksamlingen ble del av Nasjonalbiblioteket i 2014. Bibliotekets samlingsbeskrivelse oppgir om lag 47 000 lydopptak, hvor feltopptak og intervjuer utgjør viktige kilder.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/samlingen/musikk/folkemusikk/",
+          "supports": "Samlingsbeskrivelse; omtrentlig beholdning, ikke årsstatistikk"
+        }
+      ],
+      "related_article": {
+        "title": "Juleroser – en levende norsk juletradisjon",
+        "url": "artikler/2026-12-08-juleroser-20261203.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "kunstatlas:norsk-visearkiv"
+      ]
+    },
+    {
+      "id": "kunstatlas:klassisk-musikk-notesamling",
+      "atlas_id": "kunstatlas",
+      "key": "klassisk-musikk-notesamling",
+      "title": "Historiske norske notetrykk",
+      "topic": "Musikk",
+      "summary": "Nasjonalbibliotekets samling inneholder norske notetrykk fra 1700-tallet og senere, i tillegg til utenlandsk notemateriale og upubliserte manuskripter.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/samlingen/musikk/klassisk-musikk/",
+          "supports": "Samlingen og trykte noter"
+        }
+      ],
+      "related_article": {
+        "title": "Juleroser – en levende norsk juletradisjon",
+        "url": "artikler/2026-12-08-juleroser-20261203.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "kunstatlas:pliktavlevering-musikk"
+      ]
+    },
+    {
+      "id": "kunstatlas:pliktavlevering-notetrykk",
+      "atlas_id": "kunstatlas",
+      "key": "pliktavlevering-notetrykk",
+      "title": "Pliktavlevering av noter",
+      "topic": "Musikk",
+      "summary": "Bibliotekets veiledning angir tre eksemplarer av noter og sangbøker som spres offentlig. Digitalt trykkegrunnlag erstatter ikke plikten til å levere trykte utgaver.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/notetrykk/",
+          "supports": "Veiledning om eksemplarer og format"
+        }
+      ],
+      "related_article": {
+        "title": "Juleroser – en levende norsk juletradisjon",
+        "url": "artikler/2026-12-08-juleroser-20261203.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "kunstatlas:klassisk-musikk-notesamling",
+        "kunstatlas:pliktavlevering-boeker"
+      ]
+    },
+    {
+      "id": "kunstatlas:folkebibliotek-bokutlaan",
+      "atlas_id": "kunstatlas",
+      "key": "folkebibliotek-bokutlaan",
+      "title": "Bokutlån ved folkebibliotek",
+      "topic": "Litteratur",
+      "summary": "SSBs kulturtilbudsstatistikk deler bokutlån inn etter målgruppe og skjønnlitteratur eller faglitteratur. Utlån er en hendelse og må ikke tolkes som antall lesere.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
+          "supports": "Tabell 3, fire bokkategorier"
+        }
+      ],
+      "related_article": {
+        "title": "Sjelesorg – stillheten som samtale",
+        "url": "artikler/2025-10-24-sjelesorg-stillheten-som-samtale.html",
+        "date": "2025-10-24"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "kunstatlas:folkebibliotek-digitale-medier",
+      "atlas_id": "kunstatlas",
+      "key": "folkebibliotek-digitale-medier",
+      "title": "Medietyper i bibliotekstatistikken",
+      "topic": "Litteratur",
+      "summary": "E-bøker, lydbøker og film er separate rader i SSBs tabell over folkebibliotekenes utlån. Dette gjør det mulig å følge registrerte utlån uten å blande dem med bokutlån eller antall verk.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
+          "supports": "Tabell 3, mediekategorier"
+        }
+      ],
+      "related_article": {
+        "title": "Sjelesorg – stillheten som samtale",
+        "url": "artikler/2025-10-24-sjelesorg-stillheten-som-samtale.html",
+        "date": "2025-10-24"
+      },
+      "related_candidates": [
+        "kunstatlas:folkebibliotek-bokutlaan"
+      ]
+    },
+    {
+      "id": "kunstatlas:kommunale-kulturskoler",
+      "atlas_id": "kunstatlas",
+      "key": "kommunale-kulturskoler",
+      "title": "Deltakelse i kommunal kulturskole",
+      "topic": "Kulturtilbud",
+      "summary": "SSB rapporterer både samlet elevtall, elever i alderen 6–15 år og andelen barn i denne aldersgruppen som går i kulturskole. Målene har forskjellig nevner og skal ikke blandes.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
+          "supports": "Tabell 2, elevtall og andel"
+        }
+      ],
+      "related_article": {
+        "title": "Kulturkirke for hvem?",
+        "url": "artikler/2025-10-16-kulturkirke-for-hvem.html",
+        "date": "2025-10-16"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "kunstatlas:kino-kapasitet-og-besok",
+      "atlas_id": "kunstatlas",
+      "key": "kino-kapasitet-og-besok",
+      "title": "Kinokapasitet og kinobesøk",
+      "topic": "Film",
+      "summary": "Statistikken skiller mellom kinobygg, kinosaler og besøk. Besøk er ikke antall unike personer. I 2025 ble 8 366 031 kinobesøk registrert i tabellen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
+          "supports": "Tabell 4, kinobygg, saler og besøk"
+        }
+      ],
+      "related_article": {
+        "title": "Filmåret 2026 – kritikernes favoritter",
+        "url": "artikler/2026-12-08-filmaaret-2026-20261204.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "kunstatlas:nasjonalbiblioteket-filmsamling"
+      ]
+    },
+    {
+      "id": "kunstatlas:kommunale-kulturutgifter",
+      "atlas_id": "kunstatlas",
+      "key": "kommunale-kulturutgifter",
+      "title": "Kommunenes kulturutgifter",
+      "topic": "Kulturtilbud",
+      "summary": "SSB viser kommunenes netto driftsutgifter til kultur både per innbygger og som andel av alle netto driftsutgifter. Nominelle kroner per innbygger sier ikke alene noe om realvekst eller kvaliteten på kulturtilbudet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
+          "supports": "Tabell 1, kommunenes kulturutgifter"
+        }
+      ],
+      "related_article": {
+        "title": "Kulturkirke for hvem?",
+        "url": "artikler/2025-10-16-kulturkirke-for-hvem.html",
+        "date": "2025-10-16"
+      },
+      "related_candidates": [
+        "kunstatlas:kommunale-kulturskoler"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:nif-idrettstinget",
+      "atlas_id": "sportsstatistikk",
+      "key": "nif-idrettstinget",
+      "title": "Idrettstinget og Idrettsstyret",
+      "topic": "Idrettspolitikk",
+      "summary": "Idrettstinget er NIFs øverste myndighet og samles annethvert år. Idrettsstyret ivaretar den øverste myndigheten mellom tingene og gjennomfører vedtakene.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "NIF",
+          "url": "https://www.idrettsforbundet.no/om-nif/organisering/",
+          "supports": "Organisasjonsbeskrivelse"
+        }
+      ],
+      "related_article": {
+        "title": "Idrettens ledere har i iveren mistet fokus på barna.",
+        "url": "artikler/2025-10-18-nar-systemet-begynner-a-styre-oss.html",
+        "date": "2025-10-18"
+      },
+      "related_candidates": [
+        "sportsstatistikk:barneidrett-definisjon"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:nif-saerforbund",
+      "atlas_id": "sportsstatistikk",
+      "key": "nif-saerforbund",
+      "title": "Særforbundets ansvar",
+      "topic": "Idrettspolitikk",
+      "summary": "Særforbundene leder hver sin idrett eller idrettsgruppe og utvikler konkurranseaktiviteten. De inngår i NIF og tilhørende internasjonale særforbund.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "NIF",
+          "url": "https://www.idrettsforbundet.no/om-nif/organisering/",
+          "supports": "Særforbund"
+        }
+      ],
+      "related_article": {
+        "title": "Idrettens ledere har i iveren mistet fokus på barna.",
+        "url": "artikler/2025-10-18-nar-systemet-begynner-a-styre-oss.html",
+        "date": "2025-10-18"
+      },
+      "related_candidates": [
+        "sportsstatistikk:nif-idrettstinget"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:nif-idrettskretser",
+      "atlas_id": "sportsstatistikk",
+      "key": "nif-idrettskretser",
+      "title": "Idrettskretsenes rolle",
+      "topic": "Idrettspolitikk",
+      "summary": "Idrettskretsene samordner idretten regionalt og gir lagene hjelp med organisasjon, administrasjon og økonomi. De har en annen funksjon enn særforbundene.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "NIF",
+          "url": "https://www.idrettsforbundet.no/om-nif/organisering/",
+          "supports": "Idrettskretser"
+        }
+      ],
+      "related_article": {
+        "title": "Idrettens ledere har i iveren mistet fokus på barna.",
+        "url": "artikler/2025-10-18-nar-systemet-begynner-a-styre-oss.html",
+        "date": "2025-10-18"
+      },
+      "related_candidates": [
+        "sportsstatistikk:nif-saerforbund"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:nif-idrettsraad",
+      "atlas_id": "sportsstatistikk",
+      "key": "nif-idrettsraad",
+      "title": "Kommunale idrettsråd",
+      "topic": "Idrettspolitikk",
+      "summary": "Idrettsråd samler lokale NIF-lag, representerer blant annet deres anleggsbehov overfor kommunen og fordeler lokale tilskuddsmidler. NIF beskriver krav om idrettsråd i kommuner med over tre lag.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "NIF",
+          "url": "https://www.idrettsforbundet.no/om-nif/organisering/",
+          "supports": "Idrettsråd"
+        }
+      ],
+      "related_article": {
+        "title": "Idrettens ledere har i iveren mistet fokus på barna.",
+        "url": "artikler/2025-10-18-nar-systemet-begynner-a-styre-oss.html",
+        "date": "2025-10-18"
+      },
+      "related_candidates": [
+        "sportsstatistikk:nif-idrettskretser"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:nif-medlemskap-2024",
+      "atlas_id": "sportsstatistikk",
+      "key": "nif-medlemskap-2024",
+      "title": "Registrerte medlemskap og rapporteringsdekning 2024",
+      "topic": "Idrettspolitikk",
+      "summary": "NIF oppgir 1 887 644 medlemskap i ordinære lag ved utgangen av 2024. 95,5 prosent av lagene rapporterte medlemsdata. Medlemskap er ikke en opptelling av unike personer.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "NIF",
+          "url": "https://www.idrettsforbundet.no/om-nif/rapporter/aarsrapport-2025/medlemskap--nokkeltall/",
+          "supports": "Årsrapport 2025, del 1.2: 2024-tall"
+        }
+      ],
+      "related_article": {
+        "title": "Idrettens ledere har i iveren mistet fokus på barna.",
+        "url": "artikler/2025-10-18-nar-systemet-begynner-a-styre-oss.html",
+        "date": "2025-10-18"
+      },
+      "related_candidates": [
+        "sportsstatistikk:nif-idrettsraad"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:nif-kjoennsfordeling-2024",
+      "atlas_id": "sportsstatistikk",
+      "key": "nif-kjoennsfordeling-2024",
+      "title": "Kjønnsfordeling i norsk idrett 2024",
+      "topic": "Idrettspolitikk",
+      "summary": "NIF rapporterer kvinneandeler på 40,5 prosent blant registrerte medlemmer og 40,6 prosent blant aktive i 2024. Dette er ulike statistiske populasjoner.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "NIF",
+          "url": "https://www.idrettsforbundet.no/om-nif/rapporter/aarsrapport-2025/medlemskap--nokkeltall/",
+          "supports": "Del 1.3: medlemsmasse og aktive, 2024"
+        }
+      ],
+      "related_article": {
+        "title": "Idrettens ledere har i iveren mistet fokus på barna.",
+        "url": "artikler/2025-10-18-nar-systemet-begynner-a-styre-oss.html",
+        "date": "2025-10-18"
+      },
+      "related_candidates": [
+        "sportsstatistikk:nif-medlemskap-2024"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:fotball-offside-posisjon-2025-26",
+      "atlas_id": "sportsstatistikk",
+      "key": "fotball-offside-posisjon-2025-26",
+      "title": "Offsideposisjon og regelbrudd – 2025/26",
+      "topic": "Fotball",
+      "summary": "IFAB skiller plassering i offsideposisjon fra et straffbart offsidebrudd. Aktiv deltakelse i spillet er avgjørende; en spiller kan stå i offside uten at dommeren stopper spillet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "IFAB",
+          "url": "https://www.theifab.com/laws/2025-26/offside/",
+          "supports": "Regel 11 og offisielle eksempler"
+        }
+      ],
+      "related_article": {
+        "title": "Ronaldo var en gigant. Men hvem tok løpene for ham?",
+        "url": "artikler/2026-11-05-ronaldo-landslagsavskjed.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "sportsstatistikk:fotball-ball-i-spill-2025-26"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:fotball-offside-unntak-2025-26",
+      "atlas_id": "sportsstatistikk",
+      "key": "fotball-offside-unntak-2025-26",
+      "title": "Igangsettinger uten direkte offside – 2025/26",
+      "topic": "Fotball",
+      "summary": "En spiller kan ikke straffes for offside ved direkte mottak av ballen fra målspark, innkast eller hjørnespark. En senere pasning vurderes på vanlig måte.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "IFAB",
+          "url": "https://www.theifab.com/laws/2025-26/offside/",
+          "supports": "Regel 11, unntak og eksempler"
+        }
+      ],
+      "related_article": {
+        "title": "Ronaldo var en gigant. Men hvem tok løpene for ham?",
+        "url": "artikler/2026-11-05-ronaldo-landslagsavskjed.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "sportsstatistikk:fotball-offside-posisjon-2025-26"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:fotball-indirekte-frispark-2025-26",
+      "atlas_id": "sportsstatistikk",
+      "key": "fotball-indirekte-frispark-2025-26",
+      "title": "Indirekte frispark – 2025/26",
+      "topic": "Fotball",
+      "summary": "Et indirekte frispark kan ikke gi mål i motstanderens mål uten berøring av en annen spiller. Går ballen rett inn, blir det målspark. Offsidebrudd straffes med indirekte frispark.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "IFAB",
+          "url": "https://www.theifab.com/laws/2025-26/free-kicks/",
+          "supports": "Regel 13, frisparktyper"
+        }
+      ],
+      "related_article": {
+        "title": "Ronaldo var en gigant. Men hvem tok løpene for ham?",
+        "url": "artikler/2026-11-05-ronaldo-landslagsavskjed.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "sportsstatistikk:fotball-offside-posisjon-2025-26"
+      ]
+    },
+    {
+      "id": "sportsstatistikk:fotball-straffespark-2025-26",
+      "atlas_id": "sportsstatistikk",
+      "key": "fotball-straffespark-2025-26",
+      "title": "Straffespark i kamp – 2025/26",
+      "topic": "Fotball",
+      "summary": "Et regelbrudd som normalt gir direkte frispark, kan gi straffespark når det begås av en spiller i eget straffefelt. Straffespark i kamp må holdes atskilt fra en straffesparkkonkurranse.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "IFAB",
+          "url": "https://www.theifab.com/laws/2025-26/the-penalty-kick/",
+          "supports": "Regel 14; hovedregel"
+        }
+      ],
+      "related_article": {
+        "title": "Ronaldo var en gigant. Men hvem tok løpene for ham?",
+        "url": "artikler/2026-11-05-ronaldo-landslagsavskjed.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "sportsstatistikk:fotball-straffesparkkonkurranse-2025-26",
+        "sportsstatistikk:fotball-indirekte-frispark-2025-26"
+      ]
     }
   ]
 }
