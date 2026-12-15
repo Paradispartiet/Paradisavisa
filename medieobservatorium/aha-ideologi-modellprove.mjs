@@ -1,3 +1,4 @@
+import {validateTrialImport,reviewItems,reviewCandidate,validateReviews} from "./aha-ideologi-etterkontroll.mjs";
 const assert=(v,m)=>{if(!v)throw Error(m);};
 const hex=b=>Array.from(new Uint8Array(b),x=>x.toString(16).padStart(2,"0")).join("");
 async function digest(algorithm,bytes,cryptoImpl){return hex(await cryptoImpl.subtle.digest(algorithm,bytes));}
@@ -48,14 +49,39 @@ export function summarizeTrial(chunks,results){
 }
 if(typeof document!=="undefined")(async()=>{
  const $=id=>document.getElementById(id),el=(tag,text)=>{const n=document.createElement(tag);n.textContent=text;return n;},status=$("mt-status");if(!status)return;
- const run=$("mt-run"),save=$("mt-export"),results=[];let chunks=[],busy=false;
+ const run=$("mt-run"),save=$("mt-export"),results=[],reviews=[];let chunks=[],busy=false;
  try{
   const f=await fetch("medieobservatorium/ideology-pilot-2026-12-14.json",{credentials:"same-origin"});assert(f.ok,"Pilot utilgjengelig");
   chunks=await prepareTrial(await f.json(),async path=>{const r=await fetch(path,{credentials:"same-origin"});assert(r.ok,"Original utilgjengelig");return r.arrayBuffer();});
   const render=()=>{const c=summarizeTrial(chunks,results);status.textContent=c.completed+"/"+c.chunks+" deler analysert · "+c.covered+"/"+c.paragraphs+" avsnitt sendt i fullførte kall. Dette er forslag, ikke faglig godkjente målinger.";const list=$("mt-counts");list.replaceChildren();for(const [n,v] of [["Manuelle verdiavsnitt med kartlagt forslag",c.manual_value_with_candidate],["Manuelt ikke-påvist verdi med kartlagt forslag",c.manual_none_with_candidate],["Uavklarte modellforslag",c.unresolved_suggestions],["Ikke entydig avsnittskartlagt",c.unmapped_suggestions],["Modellens relasjonsforslag",c.relation_candidates]])list.append(el("li",n+": "+(c.completed?v:"Ikke kjørt")));run.disabled=busy||!$("mt-paid").checked||!$("mt-rights").checked||c.completed===c.chunks;save.disabled=!results.length;};
+  const file=$("mt-import"),select=$("mt-review-item"),decision=$("mt-decision"),note=$("mt-note"),voice=$("mt-voice"),commit=$("mt-review-save");
+  function showItem(){
+   const item=reviewItems(results).find(x=>x.key===select.value),prior=reviews.find(x=>x.key===select.value);
+   const pane=$("mt-review-evidence");pane.replaceChildren();
+   if(item){pane.append(el("p",item.kind+": "+item.text));for(const q of item.evidence)pane.append(el("p","Kildebelegg: "+q));if(item.paragraph!==null)pane.append(el("p","Originalavsnitt "+item.paragraph));}
+   decision.value=prior?.decision||"unresolved";note.value=prior?.note||"";voice.checked=prior?.voice_confirmed===true;commit.disabled=!item||busy;
+  }
+  function renderReview(){
+   const previous=select.value,items=reviewItems(results);select.replaceChildren();
+   for(const item of items){const o=el("option",(reviews.some(x=>x.key===item.key)?"Vurdert · ":"Åpen · ")+item.kind+" · "+item.text.slice(0,100));o.value=item.key;select.append(o);}
+   if(items.some(x=>x.key===previous))select.value=previous;
+   $("mt-review-status").textContent=reviews.length+"/"+items.length+" forslag manuelt vurdert. Ingen automatisk skår eller registerendring.";
+   file.disabled=busy;showItem();
+  }
+  select.addEventListener("change",showItem);
+  commit.addEventListener("click",()=>{try{const r=reviewCandidate(reviewItems(results),{key:select.value,decision:decision.value,note:note.value,voice_confirmed:voice.checked});const i=reviews.findIndex(x=>x.key===r.key);if(i<0)reviews.push(r);else reviews[i]=r;$("mt-review-error").textContent="";renderReview();}catch(e){$("mt-review-error").textContent=e.message;}});
+  file.addEventListener("change",async()=>{
+   const selected=file.files[0];file.value="";if(!selected||busy)return;busy=true;run.disabled=true;file.disabled=true;commit.disabled=true;
+   try{
+    assert(selected.size<=2000000,"Prøvefilen overstiger 2 MB");
+    const raw=JSON.parse(await selected.text()),incoming=validateTrialImport(raw,chunks),newReviews=validateReviews(reviewItems(incoming),raw.reviews??[]);
+    assert(incoming.every(r=>!results.some(x=>x.chunk_id===r.chunk_id)),"En eller flere deler er allerede lastet. Ingen resultater overskrevet.");
+    results.push(...incoming);reviews.push(...newReviews);$("mt-error").textContent="Prøvefil importert. Opphav er ikke signaturverifisert; ingen nye modellkall.";
+   }catch(e){$("mt-error").textContent="Import avvist: "+e.message;}finally{busy=false;render();renderReview();}
+  });
   for(const id of ["mt-paid","mt-rights"])$(id).addEventListener("change",render);
-  run.addEventListener("click",async()=>{if(busy)return;busy=true;render();$("mt-error").textContent="";try{const c=chunks.find(x=>!results.some(r=>r.chunk_id===x.id));const r=await runChunk(c,{baseUrl:$("mt-engine").value,paid:$("mt-paid").checked,rights:$("mt-rights").checked,importSuggestions:window.IdeologiAHA.importSuggestions,segment:window.Ideologimeter.segment});results.push(r);}catch(e){$("mt-error").textContent="Kall ikke fullført: "+e.message+". Ingen automatisk gjentakelse.";}finally{busy=false;render();}});
-  save.addEventListener("click",()=>{const data={schema:"paradisavisa.aha-ideology-trial.v1",status:"pending_editorial_review",summary:summarizeTrial(chunks,results),results};const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:"application/json"}));const a=document.createElement("a");a.href=url;a.download="aha-ideologi-modellprove.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});
-  render();
+  run.addEventListener("click",async()=>{if(busy)return;busy=true;render();file.disabled=true;commit.disabled=true;$("mt-error").textContent="";try{const c=chunks.find(x=>!results.some(r=>r.chunk_id===x.id));const r=await runChunk(c,{baseUrl:$("mt-engine").value,paid:$("mt-paid").checked,rights:$("mt-rights").checked,importSuggestions:window.IdeologiAHA.importSuggestions,segment:window.Ideologimeter.segment});results.push(...validateTrialImport({schema:"paradisavisa.aha-ideology-trial.v1",status:"pending_editorial_review",results:[r]},chunks));}catch(e){$("mt-error").textContent="Kall ikke fullført: "+e.message+". Ingen automatisk gjentakelse.";}finally{busy=false;render();renderReview();}});
+  save.addEventListener("click",()=>{const data={schema:"paradisavisa.aha-ideology-trial.v1",status:"pending_editorial_review",summary:summarizeTrial(chunks,results),results,reviews};const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:"application/json"}));const a=document.createElement("a");a.href=url;a.download="aha-ideologi-modellprove.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});
+  render();renderReview();
  }catch(e){status.textContent="Kildekontroll stoppet: "+e.message;run.disabled=true;}
 })();
