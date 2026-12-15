@@ -193,3 +193,16 @@ assert.equal(corpus.rows.find(a=>a.title==="Selvsagt skal vi være stolte").acce
 assert.throws(()=>buildCorpus(corpusSources,[...r6.profiles,r6.profiles[0]]));
 await assert.rejects(loadCorpusSources(async path=>Buffer.concat([fs.readFileSync(path),Buffer.from(" ")]),webcrypto));
 console.log("V50: 62 kilder fra sju låste registre, 13 medier, 609 tidligere tekstblokker og 12 kildeprøver; kun to fullstendige V2-profiler.");
+
+const {summarizeExternal}=await import("../medieobservatorium/verdiprofil-external-review.mjs");
+const ext=JSON.parse(fs.readFileSync("medieobservatorium/verdiprofil-external-v51.json","utf8"));
+const extSummary=summarizeExternal(ext,r6.atlas,corpus);
+assert.equal(extSummary.articles.length,3);assert.equal(extSummary.units,24);assert.equal(extSummary.positions,720);
+assert.deepEqual(extSummary.counts,{support:10,critique:1,mixed:0,none:681,unresolved:28});
+assert.equal(extSummary.source_hash_verified,false);assert.equal(extSummary.score,null);
+for(const a of extSummary.articles)assert.equal(a.positions,240);
+const missingAxis=structuredClone(ext);missingAxis.articles[0].units[0].rows.pop();assert.throws(()=>summarizeExternal(missingAxis,r6.atlas,corpus));
+const wrongEvidence=structuredClone(ext);wrongEvidence.articles[0].units[2].rows.find(x=>x.state==="support").evidence=999;assert.throws(()=>summarizeExternal(wrongEvidence,r6.atlas,corpus));
+const unknownSource=structuredClone(ext);unknownSource.articles[0].url="https://example.com/unknown";assert.throws(()=>summarizeExternal(unknownSource,r6.atlas,corpus));
+assert.equal(corpus.rows.filter(a=>a.v2).length,2);
+console.log("V51: 720 separate eksterne aksevurderinger; strukturell kontroll, ikke automatisk fulltekstkontroll.");
