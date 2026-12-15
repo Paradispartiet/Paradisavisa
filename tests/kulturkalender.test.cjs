@@ -135,3 +135,18 @@ test("fase 97: Revolver er knyttet til St. Hanshaugen via grunnkrets",()=>{
  const other=filterEvents(data.events,{today:"2026-12-15",period:"all",district:"Sentrum"});
  assert.ok(rows.every(e=>!other.includes(e)));
 });
+
+test("fase 100: Fotogalleriets bydelskoblinger og søndagsforbehold",()=>{
+ const rows=data.events.filter(e=>e.venue==="Fotogalleriet");
+ assert.equal(rows.length,10);
+ assert.ok(rows.every(e=>e.district==="St. Hanshaugen"&&e.timeNote.includes("Møllergata 34")));
+ const exhibit=rows.filter(e=>e.id.startsWith("foto-bordercrossers-"));
+ assert.equal(exhibit.length,5);
+ assert.ok(exhibit.every(e=>e.url==="https://fotogalleriet.no/exhibition/bordercrossers/"&&e.price===0));
+ const sunday=exhibit.find(e=>e.date==="2026-12-20");
+ assert.equal(sunday.publicationStatus,"review-required");
+ const {publicEvents}=require("../kulturkalender.js");
+ assert.ok(!publicEvents(rows).some(e=>e.id===sunday.id));
+ assert.ok(rows.filter(e=>!e.id.startsWith("foto-bordercrossers-")).every(e=>e.price===null&&e.timeNote.includes("ikke individuell adresseverifikasjon")));
+ assert.ok(filterEvents(rows,{today:"2026-12-15",period:"all",district:"St. Hanshaugen"}).length===10);
+});
