@@ -1,0 +1,363 @@
+{
+  "schema": 1,
+  "kind": "value-atlas-calibration",
+  "version": "value-atlas-calibration-v1",
+  "status": "single_review_provisional",
+  "atlas": {
+    "path": "medieobservatorium/verdiatlas-v1.json",
+    "blob": "70409398b6fd54294b095191647e8f63e508d7fa"
+  },
+  "pilot": {
+    "path": "medieobservatorium/ideology-pilot-2026-12-14.json",
+    "blob": "218abc85988dae44f8cd4e8bddd8456c5bdc824e"
+  },
+  "policy": {
+    "auto_score": false,
+    "legacy_reclassification": false,
+    "unreviewed_is_absence": false,
+    "independent_review": false
+  },
+  "scope": "Formålsutvalg av avsnitt–akse-par fra to egne originalartikler. Ikke fullstendig kartlegging eller representativ kalibrering. Not_supported betyr at det valgte belegget ikke underbygger akkurat denne aksen, ikke at verdien mangler i artikkelen.",
+  "records": [
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "source_paragraph": 11,
+      "axis": "professional_integrity",
+      "decision": "support",
+      "evidence": "Kontorene må ikke kunne avvise krevende brukere for å fremstå som attraktive.",
+      "reason": "Ansvarlig tjenesteutøvelse prioriteres framfor målstyrt utvelgelse av brukere.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "source_paragraph": 11,
+      "axis": "source_criticism",
+      "decision": "support",
+      "evidence": "Oppfølging, tilgjengelighet, brukererfaringer og sakskompleksitet må vurderes samlet.",
+      "reason": "Norm om flerfaktorbasert kvalitetsvurdering, ikke bare antall brukere.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "source_paragraph": 12,
+      "axis": "rule_of_law",
+      "decision": "support",
+      "evidence": "få en avgjørelse overprøvd",
+      "reason": "Overprøving bevares ved teknologisk endring.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "source_paragraph": 14,
+      "axis": "rule_of_law",
+      "decision": "support",
+      "evidence": "tilgang skal begrenses til det oppgaven krever",
+      "reason": "Norm om avgrenset tilgang til saksinformasjon.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "source_paragraph": 16,
+      "axis": "competence",
+      "decision": "support",
+      "evidence": "Regionen kan koordinere bemanning, kompetanse, økonomi og kvalitetsforbedringer.",
+      "reason": "Foreslått organisering skal understøtte kompetanse og kvalitet.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "source_paragraph": 17,
+      "axis": "maintenance",
+      "decision": "support",
+      "evidence": "Lokal tilstedeværelse og grunnbemanning må sikres",
+      "reason": "Vern av eksisterende tjenestekapasitet uavhengig av popularitet.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "source_paragraph": 17,
+      "axis": "material_capacity",
+      "decision": "support",
+      "evidence": "Lokal tilstedeværelse og grunnbemanning må sikres",
+      "reason": "Faktisk leveranseevne prioriteres over etterspørselsindikator alene.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "source_paragraph": 18,
+      "axis": "rule_of_law",
+      "decision": "support",
+      "evidence": "Fritt kontorvalg må ikke føre til uklare ansvarsforhold eller forsinkede ytelser.",
+      "reason": "Krav om tydelige ansvarslinjer i ny organisering.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "source_paragraph": 20,
+      "axis": "maintenance",
+      "decision": "support",
+      "evidence": "med beredskap også utenfor vanlig kontortid",
+      "reason": "Reservekapasitet for eksisterende tjeneste fremheves.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "source_paragraph": 28,
+      "axis": "rule_of_law",
+      "decision": "support",
+      "evidence": "avgrenset dokumentasjon med en forståelig begrunnelse",
+      "reason": "Dokumentasjonskrav avgrenses og skal begrunnes.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "source_paragraph": 29,
+      "axis": "dignity",
+      "decision": "support",
+      "evidence": "det er en del av verdigheten velferden skal beskytte",
+      "reason": "Personvern begrunnes eksplisitt med verdighet.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "source_paragraph": 31,
+      "axis": "rule_of_law",
+      "decision": "support",
+      "evidence": "skal begrunnelsen registreres og utenforliggende opplysninger kunne sladdes",
+      "reason": "Norm om etterprøvbar begrunnelse og avgrenset saksinnsyn.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "source_paragraph": 33,
+      "axis": "competence",
+      "decision": "support",
+      "evidence": "Regional ledelse må ha ansvar for opplæring og kvalitetskontroll, ikke bare budsjett.",
+      "reason": "Opplæring og faglig kvalitetsarbeid settes som lederansvar.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "source_paragraph": 33,
+      "axis": "rule_of_law",
+      "decision": "support",
+      "evidence": "Folk skal kunne klage over et vedtak og varsle om urettmessige dokumentasjonskrav.",
+      "reason": "Klagerett og ansvarliggjøring fremheves.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "source_paragraph": 35,
+      "axis": "rule_of_law",
+      "decision": "support",
+      "evidence": "må beholde en tydelig ansvars- og finansieringslinje",
+      "reason": "Norm om klar institusjonell myndighet og ansvar.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "source_paragraph": 36,
+      "axis": "material_capacity",
+      "decision": "support",
+      "evidence": "pluss ressurser som følger faktisk arbeidsmengde og hjelpebehov",
+      "reason": "Ressurstildeling skal understøtte faktiske tjenestebehov.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "source_paragraph": 36,
+      "axis": "source_criticism",
+      "decision": "support",
+      "evidence": "konkrete kostnader og endringer må utredes før ordningen innføres",
+      "reason": "Etterlyser utredning før beslutning, ikke bare politisk påstand.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "source_paragraph": 37,
+      "axis": "rule_of_law",
+      "decision": "support",
+      "evidence": "En intern hurtigordning skal aldri erstatte denne uavhengige kontrollen.",
+      "reason": "Uavhengig overprøving beskyttes mot administrativ erstatning.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "source_paragraph": 26,
+      "axis": "historical_memory",
+      "decision": "not_supported",
+      "evidence": "NAVs eget rundskriv til sosialtjenesteloven § 43",
+      "reason": "Henvisning til eksisterende regelverk er ikke en norm om kollektiv hukommelse.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "source_paragraph": 8,
+      "axis": "restitution",
+      "decision": "not_supported",
+      "evidence": "Et godt samarbeid krever tillit.",
+      "reason": "Tillit i framtidig tjenestesamarbeid alene er ikke oppreisning etter dokumentert urett.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "source_paragraph": 16,
+      "axis": "cultural_continuity",
+      "decision": "not_supported",
+      "evidence": "De fysiske kontorene kan bestå",
+      "reason": "Bevaring av tjenestelokaler alene er ikke overføring av kulturell praksis.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "source_paragraph": 33,
+      "axis": "editorial_independence",
+      "decision": "not_supported",
+      "evidence": "offentliggjøre anonymiserte tall",
+      "reason": "Åpenhetsforslag for en etat er ikke i seg selv redaksjonell uavhengighet.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "source_paragraph": 36,
+      "axis": "long_term",
+      "decision": "not_supported",
+      "evidence": "konkrete kostnader og endringer må utredes før ordningen innføres",
+      "reason": "Utredning før innføring er ikke alene en norm om generasjonsansvar eller lang tidshorisont.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "source_paragraph": 17,
+      "axis": "maintenance",
+      "decision": "support",
+      "evidence": "følge med når regelverket endres",
+      "reason": "Vedvarende oppdatering av et tjenestesystem fremheves.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "source_paragraph": 24,
+      "axis": "rule_of_law",
+      "decision": "support",
+      "evidence": "med nødvendige kontroller og etterprøving i etterkant der loven tillater det",
+      "reason": "Rask hjelp betinges av lovlig etterprøving.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "source_paragraph": 25,
+      "axis": "rule_of_law",
+      "decision": "support",
+      "evidence": "borgernes rettigheter skal ikke være prisgitt velvilje eller lokale rutiner",
+      "reason": "Forutsigbar rettighetspraksis prioriteres.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "source_paragraph": 26,
+      "axis": "professional_integrity",
+      "decision": "support",
+      "evidence": "Skjønnet skal brukes til å gi nødvendig hjelp, ikke til å skape tilfeldige forskjeller.",
+      "reason": "Faglig skjønn gis et normativt formål og avgrensning.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "source_paragraph": 27,
+      "axis": "rule_of_law",
+      "decision": "support",
+      "evidence": "Alle skal kunne forstå avgjørelsene, rette feil og kreve en menneskelig vurdering.",
+      "reason": "Krav om forståelig vedtak, feilretting og menneskelig overprøving.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "source_paragraph": 27,
+      "axis": "democracy",
+      "decision": "support",
+      "evidence": "Teknologien må være underlagt demokratisk kontroll",
+      "reason": "Demokratisk styring av teknologien formuleres eksplisitt.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "source_paragraph": 33,
+      "axis": "dignity",
+      "decision": "support",
+      "evidence": "hva mennesker trenger for å leve trygge og verdige liv",
+      "reason": "Verdige liv blir normativt mål for velferden.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "source_paragraph": 34,
+      "axis": "dignity",
+      "decision": "support",
+      "evidence": "rom for det som gjør livet til mer enn overlevelse",
+      "reason": "Menneskelige behov avgrenses ikke til ren overlevelse.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "source_paragraph": 19,
+      "axis": "truth",
+      "decision": "not_supported",
+      "evidence": "Ingen database inneholder hele et menneskeliv.",
+      "reason": "Påstand om databasens begrensning, ikke selvstendig norm om redelig sannhetsframstilling.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "source_paragraph": 27,
+      "axis": "self_correction",
+      "decision": "not_supported",
+      "evidence": "rette feil og kreve en menneskelig vurdering",
+      "reason": "Feilretting i vedtak underbygger rettssikkerhet, ikke uten videre intellektuell åpenhet.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    },
+    {
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "source_paragraph": 16,
+      "axis": "authenticity",
+      "decision": "not_supported",
+      "evidence": "Kunstig intelligens kan gjennomgå opplysningene",
+      "reason": "Omtale av KI er ikke norm om forfatterskap eller åpenhet om opphav.",
+      "voice": "editorial",
+      "status": "single_review_provisional"
+    }
+  ]
+}

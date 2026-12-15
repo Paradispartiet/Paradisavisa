@@ -4,7 +4,7 @@
   "method": "ideology-web-block-v1",
   "rubric_blob": "75c20fd134f6b51eed5b567d637dfa254c4e9c87",
   "status": "single_review_provisional",
-  "selection": "Formålsutvalg av to redaksjonelle ledere og to signerte kommentarer. Utvidelse utenfor opprinnelig pilot. Ikke representativt, ingen påstand om lønnsforhold.",
+  "selection": "Formålsutvalg av to redaksjonelle ledere og to signerte kommentarer. Utvidelse utenfor opprinnelig pilot. Ikke representativt, ingen påstand om lønnsforhold. V33: to åpne ledere og ett signert meningsinnlegg fra Dagsavisen; ikke dokumentert fast kommentatortilknytning. V34: tre faste redaksjonelle kommentarer med eksplisitt rollebelegg fra Journalisten og ABC Nyheter. Lønnsforhold ikke kontrollert.",
   "limitations": "Nettuttrekk, ikke verifiserte HTML-avsnitt; avgrensede korte belegg. Ingen uavhengig dobbeltkoding eller faktakontroll. Utdrag gir ingen artikkelomfattende tetthet. Ingen sammenligning av medier.",
   "articles": [
     {
@@ -732,6 +732,1186 @@
             }
           ],
           "note": "Forsvarer offentlig deltakelse også for egne lesere."
+        }
+      ]
+    },
+    {
+      "title": "Endelig nei til Netanyahu",
+      "medium": "Dagsavisen",
+      "genre": "Leder",
+      "author": "Dagsavisen mener",
+      "date": "2026-12-07",
+      "url": "https://www.dagsavisen.no/kommentar/endelig-nei-til-netanyahu/10671312",
+      "scope": "Nettuttrekk linje 66–77. Brødtekst; gjentatt uthevet mellomtittel utelatt.",
+      "source_checked": "2026-12-15",
+      "coverage": "body",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 66,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver valgresultatet og skuffelse blant motstanderne."
+        },
+        {
+          "id": 2,
+          "source_line": 67,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver parlamentarisk situasjon."
+        },
+        {
+          "id": 3,
+          "source_line": 70,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir sonderinger og tidsfrist."
+        },
+        {
+          "id": 4,
+          "source_line": 71,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir Eisenkots politiske mål og samarbeidsspørsmål; ikke automatisk lederens egne normer."
+        },
+        {
+          "id": 5,
+          "source_line": 72,
+          "status": "unknown",
+          "labels": [],
+          "note": "Ros av politisk integritet over posisjonsgevinst; institusjonell integritet er ikke egen V1-akse."
+        },
+        {
+          "id": 6,
+          "source_line": 73,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver prosedyren for parlamentarisk støtte."
+        },
+        {
+          "id": 7,
+          "source_line": 75,
+          "status": "none",
+          "labels": [],
+          "note": "Vurderer en mulig framtidig koalisjon."
+        },
+        {
+          "id": 8,
+          "source_line": 77,
+          "status": "unknown",
+          "labels": [],
+          "note": "Foretrekker en politisk kurs bort fra ytre høyre, uten tilstrekkelig spesifikk V1-akse."
+        }
+      ]
+    },
+    {
+      "title": "Klimakatastrofe",
+      "medium": "Dagsavisen",
+      "genre": "Leder",
+      "author": "Dagsavisen mener",
+      "date": "2026-11-23",
+      "url": "https://www.dagsavisen.no/kommentar/klimakatastrofe/10646707",
+      "scope": "Nettuttrekk linje 67–78. Brødtekst uten mellomtittel og relatert lenke.",
+      "source_checked": "2026-12-15",
+      "coverage": "body",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 67,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver klimatoppmøtets manglende avtale."
+        },
+        {
+          "id": 2,
+          "source_line": 68,
+          "status": "value",
+          "evidence": "Løser vi ikke klimakrisen",
+          "labels": [
+            {
+              "axis": "ecology",
+              "stance": "support"
+            }
+          ],
+          "note": "Klimahensynet fremstilles som grunnleggende for øvrige samfunnsutfordringer."
+        },
+        {
+          "id": 3,
+          "source_line": 71,
+          "status": "value",
+          "evidence": "ny, forpliktende avtale",
+          "labels": [
+            {
+              "axis": "ecology",
+              "stance": "support"
+            },
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            }
+          ],
+          "note": "Et bindende internasjonalt samarbeid om klima framstilles som ønskelig."
+        },
+        {
+          "id": 4,
+          "source_line": 72,
+          "status": "unknown",
+          "labels": [],
+          "note": "Kritiserer spriket mellom norske uttalte mål og næringsplaner; omtalen av andres mål er ikke i seg selv egne aksekodinger."
+        },
+        {
+          "id": 5,
+          "source_line": 73,
+          "status": "value",
+          "evidence": "nasjoners egeninteresser trumfer globale, kollektive behov",
+          "labels": [
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            },
+            {
+              "axis": "nation",
+              "stance": "critique"
+            }
+          ],
+          "note": "Beklager prioritering av nasjonale særinteresser over kollektive hensyn; ikke avvisning av nasjonal identitet generelt."
+        },
+        {
+          "id": 6,
+          "source_line": 74,
+          "status": "unknown",
+          "labels": [],
+          "note": "Bekymring for svekkede internasjonale institusjoner og maktbalanse; ikke entydig V1-akse."
+        },
+        {
+          "id": 7,
+          "source_line": 77,
+          "status": "value",
+          "evidence": "igjen tar internasjonalt ansvar",
+          "labels": [
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            }
+          ],
+          "note": "Uttrykker håp om fornyet internasjonalt ansvar."
+        },
+        {
+          "id": 8,
+          "source_line": 78,
+          "status": "unknown",
+          "labels": [],
+          "note": "Positiv vurdering av varslet klimakurs, men avsnittet gjengir i stor grad andre aktørers standpunkter."
+        }
+      ]
+    },
+    {
+      "title": "Tomme trusler mot matkjedene",
+      "medium": "Dagsavisen",
+      "genre": "Kommentar",
+      "author": "Mikael Godø",
+      "date": "2026-12-05",
+      "url": "https://www.dagsavisen.no/kommentar/tomme-trusler-mot-matkjedene/10665222",
+      "scope": "Nettuttrekk linje 64–90. Brødtekst uten mellomtittel og relatert lenke. Signert meningsinnlegg; fast redaksjonell tilknytning ikke dokumentert.",
+      "source_checked": "2026-12-15",
+      "coverage": "body",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 64,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir økonomiske advarsler mot foreslåtte tiltak."
+        },
+        {
+          "id": 2,
+          "source_line": 66,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver markedskonsentrasjon og stiller spørsmål om tiltak."
+        },
+        {
+          "id": 3,
+          "source_line": 67,
+          "status": "none",
+          "labels": [],
+          "note": "Drøfter en mulig konkurransepolitisk løsning."
+        },
+        {
+          "id": 4,
+          "source_line": 70,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir partienes forslag."
+        },
+        {
+          "id": 5,
+          "source_line": 71,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver rettslige hindre og mulige kostnader."
+        },
+        {
+          "id": 6,
+          "source_line": 72,
+          "status": "none",
+          "labels": [],
+          "note": "Spør om virkningen av organisatorisk oppdeling."
+        },
+        {
+          "id": 7,
+          "source_line": 73,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir rapportens konsekvensvurdering."
+        },
+        {
+          "id": 8,
+          "source_line": 74,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir tilsynets vurdering."
+        },
+        {
+          "id": 9,
+          "source_line": 75,
+          "status": "none",
+          "labels": [],
+          "note": "Argumenterer om sannsynlige priseffekter; ikke generell markedsnorm."
+        },
+        {
+          "id": 10,
+          "source_line": 76,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir stortingsmeldingens vurdering."
+        },
+        {
+          "id": 11,
+          "source_line": 79,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver egne merkevarer og mulige konsekvenser for leverandører."
+        },
+        {
+          "id": 12,
+          "source_line": 80,
+          "status": "unknown",
+          "labels": [],
+          "note": "Vurderer konkurranse og prisvirkninger positivt, men empirisk påstand er ikke alene normativ markedstilslutning."
+        },
+        {
+          "id": 13,
+          "source_line": 81,
+          "status": "unknown",
+          "labels": [],
+          "note": "Verdsetter forskningsgrunnlag framfor symbolsk handlekraft; kunnskapsmessig norm uten egen V1-akse."
+        },
+        {
+          "id": 14,
+          "source_line": 83,
+          "status": "unknown",
+          "labels": [],
+          "note": "Gjengir bred politisk enighet om importvern og distriktsdekning; egen tilslutning er ikke entydig."
+        },
+        {
+          "id": 15,
+          "source_line": 84,
+          "status": "none",
+          "labels": [],
+          "note": "Drøfter betingelser for økt priskonkurranse."
+        },
+        {
+          "id": 16,
+          "source_line": 86,
+          "status": "value",
+          "evidence": "du kan handle mer på kjeder",
+          "labels": [
+            {
+              "axis": "individual",
+              "stance": "support"
+            }
+          ],
+          "note": "Foreslår forbrukerens individuelle handlevalg som middel til prispress."
+        },
+        {
+          "id": 17,
+          "source_line": 87,
+          "status": "value",
+          "evidence": "reglene rundt såkalte negative servitutter og avtaler om eksklusivitet håndteres strengt",
+          "labels": [
+            {
+              "axis": "public",
+              "stance": "support"
+            }
+          ],
+          "note": "Fremmer målrettede regulatoriske tiltak for å bedre konkurransevilkårene."
+        },
+        {
+          "id": 18,
+          "source_line": 89,
+          "status": "unknown",
+          "labels": [],
+          "note": "Foretrekker gjennomførbare tiltak framfor symbolsk politikk; kritikk av konkrete inngrep, ikke generell avvisning av offentlig styring."
+        },
+        {
+          "id": 19,
+          "source_line": 90,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir fagforeningens reaksjon og peker på mulig skade for ansatte."
+        }
+      ]
+    },
+    {
+      "title": "Kan kommentarfeltet reddes med en gulrot(kake)?",
+      "medium": "Journalisten",
+      "genre": "Kommentar",
+      "author": "Roger Aarli-Grøndalen",
+      "date": "2026-09-24",
+      "url": "https://www.journalisten.no/kan-kommentarfeltet-reddes-med-en-gulrotkake/683505",
+      "scope": "Nettuttrekk 35–123, uten forfatterboks, mellomtitler, bilder, bildetekster og lenker til andre artikler. Fast spalte, ansvarlig redaktør ifølge byline og forfatterboks.",
+      "role": "regular_editorial_column",
+      "role_evidence": "Linje 27, 44 og 125: ansvarlig redaktør og fast Journalisten-spalte.",
+      "coverage": "body",
+      "source_checked": "2026-12-15",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 35,
+          "status": "unknown",
+          "labels": [],
+          "note": "Åpent spørsmål om debattens framtid."
+        },
+        {
+          "id": 2,
+          "source_line": 36,
+          "status": "none",
+          "labels": [],
+          "note": "Referat av annen redaktørs posisjon."
+        },
+        {
+          "id": 3,
+          "source_line": 39,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver modereringsproblemer."
+        },
+        {
+          "id": 4,
+          "source_line": 50,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir Rustads spekulasjon."
+        },
+        {
+          "id": 5,
+          "source_line": 51,
+          "status": "none",
+          "labels": [],
+          "note": "Drøfter praktiske modereringsvansker."
+        },
+        {
+          "id": 6,
+          "source_line": 54,
+          "status": "unknown",
+          "labels": [],
+          "note": "Høflighet som mulig norm uten V1-akse."
+        },
+        {
+          "id": 7,
+          "source_line": 56,
+          "status": "none",
+          "labels": [],
+          "note": "Uttrykker et foreløpig håp."
+        },
+        {
+          "id": 8,
+          "source_line": 57,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver bonusforsøk."
+        },
+        {
+          "id": 9,
+          "source_line": 58,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir medieklassifisering og kritikk."
+        },
+        {
+          "id": 10,
+          "source_line": 59,
+          "status": "unknown",
+          "labels": [],
+          "note": "Faglig kvalitet vurderes, uten egen V1-akse."
+        },
+        {
+          "id": 11,
+          "source_line": 61,
+          "status": "none",
+          "labels": [],
+          "note": "Sammenligner samtaletone."
+        },
+        {
+          "id": 12,
+          "source_line": 64,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir prosjektets mål."
+        },
+        {
+          "id": 13,
+          "source_line": 66,
+          "status": "none",
+          "labels": [],
+          "note": "Forklarer det siterte målet."
+        },
+        {
+          "id": 14,
+          "source_line": 67,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver ny funksjon."
+        },
+        {
+          "id": 15,
+          "source_line": 69,
+          "status": "none",
+          "labels": [],
+          "note": "Forklarer mulig bruk."
+        },
+        {
+          "id": 16,
+          "source_line": 71,
+          "status": "none",
+          "labels": [],
+          "note": "Gir konkret brukseksempel."
+        },
+        {
+          "id": 17,
+          "source_line": 72,
+          "status": "none",
+          "labels": [],
+          "note": "Forklarer symbolvalg."
+        },
+        {
+          "id": 18,
+          "source_line": 75,
+          "status": "none",
+          "labels": [],
+          "note": "Vurderer erfaringer med deltakelse."
+        },
+        {
+          "id": 19,
+          "source_line": 76,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver bonusordning."
+        },
+        {
+          "id": 20,
+          "source_line": 78,
+          "status": "none",
+          "labels": [],
+          "note": "Oppgir tidligere omtale."
+        },
+        {
+          "id": 21,
+          "source_line": 79,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir ordningens navn."
+        },
+        {
+          "id": 22,
+          "source_line": 84,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver bonusvilkår."
+        },
+        {
+          "id": 23,
+          "source_line": 86,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir ledelsens begrunnelse."
+        },
+        {
+          "id": 24,
+          "source_line": 88,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir avgrensning av bonus."
+        },
+        {
+          "id": 25,
+          "source_line": 89,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir kvalitetskrav fra leder."
+        },
+        {
+          "id": 26,
+          "source_line": 92,
+          "status": "none",
+          "labels": [],
+          "note": "Innleder gjengitt intervju."
+        },
+        {
+          "id": 27,
+          "source_line": 94,
+          "status": "none",
+          "labels": [],
+          "note": "Sitat av annen aktør."
+        },
+        {
+          "id": 28,
+          "source_line": 95,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir fordelingsvilkår."
+        },
+        {
+          "id": 29,
+          "source_line": 97,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver tilbakeholdt beløp."
+        },
+        {
+          "id": 30,
+          "source_line": 98,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir anslag i sitat."
+        },
+        {
+          "id": 31,
+          "source_line": 100,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir medieanslag."
+        },
+        {
+          "id": 32,
+          "source_line": 102,
+          "status": "none",
+          "labels": [],
+          "note": "Vurderer økonomisk insentiv."
+        },
+        {
+          "id": 33,
+          "source_line": 104,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir intervjuspørsmål."
+        },
+        {
+          "id": 34,
+          "source_line": 105,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir svar, ikke egen norm."
+        },
+        {
+          "id": 35,
+          "source_line": 108,
+          "status": "none",
+          "labels": [],
+          "note": "Bruker bakemetafor."
+        },
+        {
+          "id": 36,
+          "source_line": 111,
+          "status": "none",
+          "labels": [],
+          "note": "Drøfter nødvendig kombinasjon."
+        },
+        {
+          "id": 37,
+          "source_line": 113,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver egen observasjonsmetode."
+        },
+        {
+          "id": 38,
+          "source_line": 114,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver observert samtaletone."
+        },
+        {
+          "id": 39,
+          "source_line": 116,
+          "status": "none",
+          "labels": [],
+          "note": "Åpent spørsmål om overførbarhet."
+        },
+        {
+          "id": 40,
+          "source_line": 119,
+          "status": "unknown",
+          "labels": [],
+          "note": "Tentativ positiv vurdering av bonus."
+        },
+        {
+          "id": 41,
+          "source_line": 120,
+          "status": "none",
+          "labels": [],
+          "note": "Gir alternativt medieeksempel."
+        },
+        {
+          "id": 42,
+          "source_line": 121,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver felles adgangsvilkår."
+        },
+        {
+          "id": 43,
+          "source_line": 123,
+          "status": "unknown",
+          "labels": [],
+          "note": "Foreslår avgrenset debattarena; frihetsretning uklar."
+        }
+      ]
+    },
+    {
+      "title": "Selv om Hans Rustad blir kastet ut, er det ikke han som står igjen som den største taperen",
+      "medium": "Journalisten",
+      "genre": "Kommentar",
+      "author": "Roger Aarli-Grøndalen",
+      "date": "2026-09-28",
+      "url": "https://www.journalisten.no/selv-om-hans-rustad-blir-kastet-ut-er-det-ikke-han-som-star-igjen-som-den-storste-taperen-1/684244",
+      "scope": "Nettuttrekk 34–114, uten forfatterboks, mellomtitler, lenkebokser og etterfølgende opplysning om medlemskap. Fast spalte; ansvarlig redaktør.",
+      "role": "regular_editorial_column",
+      "role_evidence": "Linje 27, 50 og 117: ansvarlig redaktør og fast spalte.",
+      "coverage": "body",
+      "source_checked": "2026-12-15",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 34,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver egen forventning."
+        },
+        {
+          "id": 2,
+          "source_line": 36,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver tidligere kommunikasjon."
+        },
+        {
+          "id": 3,
+          "source_line": 37,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver ny informasjon."
+        },
+        {
+          "id": 4,
+          "source_line": 42,
+          "status": "none",
+          "labels": [],
+          "note": "Framsetter mulig tidsforklaring."
+        },
+        {
+          "id": 5,
+          "source_line": 44,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir PFU-behandling."
+        },
+        {
+          "id": 6,
+          "source_line": 45,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver klagens bakgrunn."
+        },
+        {
+          "id": 7,
+          "source_line": 56,
+          "status": "none",
+          "labels": [],
+          "note": "Avgrenser egen årsakshypotese."
+        },
+        {
+          "id": 8,
+          "source_line": 58,
+          "status": "none",
+          "labels": [],
+          "note": "Opplyser om klage."
+        },
+        {
+          "id": 9,
+          "source_line": 61,
+          "status": "none",
+          "labels": [],
+          "note": "Vurderer aktualiteten av prosessen."
+        },
+        {
+          "id": 10,
+          "source_line": 63,
+          "status": "unknown",
+          "labels": [],
+          "note": "Tvil om reaksjonen; klageordning viktig."
+        },
+        {
+          "id": 11,
+          "source_line": 64,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir motargument."
+        },
+        {
+          "id": 12,
+          "source_line": 65,
+          "status": "unknown",
+          "labels": [],
+          "note": "Klageadgang som institusjonell norm, uten V1-akse."
+        },
+        {
+          "id": 13,
+          "source_line": 67,
+          "status": "none",
+          "labels": [],
+          "note": "Anerkjenner motargumenter."
+        },
+        {
+          "id": 14,
+          "source_line": 70,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir foreningens brev."
+        },
+        {
+          "id": 15,
+          "source_line": 73,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir tidligere praksis."
+        },
+        {
+          "id": 16,
+          "source_line": 74,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir prosessforklaring."
+        },
+        {
+          "id": 17,
+          "source_line": 77,
+          "status": "none",
+          "labels": [],
+          "note": "Vurderer reaksjonene."
+        },
+        {
+          "id": 18,
+          "source_line": 79,
+          "status": "unknown",
+          "labels": [],
+          "note": "Åpenhet som profesjonell norm."
+        },
+        {
+          "id": 19,
+          "source_line": 80,
+          "status": "unknown",
+          "labels": [],
+          "note": "Institusjonell troverdighet uten egen V1-akse."
+        },
+        {
+          "id": 20,
+          "source_line": 82,
+          "status": "value",
+          "evidence": "ikke moderere dette i ettertid, er svært problematisk",
+          "labels": [
+            {
+              "axis": "security",
+              "stance": "support"
+            }
+          ],
+          "note": "Støtter moderering mot trusler; avgrenset trygghetshensyn."
+        },
+        {
+          "id": 21,
+          "source_line": 83,
+          "status": "unknown",
+          "labels": [],
+          "note": "Foreslår regeljustering for åpenhet."
+        },
+        {
+          "id": 22,
+          "source_line": 85,
+          "status": "unknown",
+          "labels": [],
+          "note": "Anerkjenner normbrudd som mulig positiv utfordring."
+        },
+        {
+          "id": 23,
+          "source_line": 88,
+          "status": "none",
+          "labels": [],
+          "note": "Henviser til forskning."
+        },
+        {
+          "id": 24,
+          "source_line": 89,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir forskernes forklaring."
+        },
+        {
+          "id": 25,
+          "source_line": 91,
+          "status": "none",
+          "labels": [],
+          "note": "Innleder gjengitt intervju."
+        },
+        {
+          "id": 26,
+          "source_line": 93,
+          "status": "none",
+          "labels": [],
+          "note": "Direkte sitat, ikke egen norm."
+        },
+        {
+          "id": 27,
+          "source_line": 95,
+          "status": "none",
+          "labels": [],
+          "note": "Innleder forskningssitat."
+        },
+        {
+          "id": 28,
+          "source_line": 98,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir forskernes konklusjon."
+        },
+        {
+          "id": 29,
+          "source_line": 99,
+          "status": "none",
+          "labels": [],
+          "note": "Viser til tidligere kommentar."
+        },
+        {
+          "id": 30,
+          "source_line": 101,
+          "status": "none",
+          "labels": [],
+          "note": "Uttrykker usikkerhet."
+        },
+        {
+          "id": 31,
+          "source_line": 104,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver pågående behandling."
+        },
+        {
+          "id": 32,
+          "source_line": 106,
+          "status": "unknown",
+          "labels": [],
+          "note": "Foretrekker mulig formell advarsel; prosesshensyn."
+        },
+        {
+          "id": 33,
+          "source_line": 107,
+          "status": "unknown",
+          "labels": [],
+          "note": "Kontradiksjon og anke, uten egen V1-akse."
+        },
+        {
+          "id": 34,
+          "source_line": 109,
+          "status": "none",
+          "labels": [],
+          "note": "Vurderer omdømmevirkning."
+        },
+        {
+          "id": 35,
+          "source_line": 111,
+          "status": "unknown",
+          "labels": [],
+          "note": "Fremmer åpenhet om pågående vurdering."
+        },
+        {
+          "id": 36,
+          "source_line": 112,
+          "status": "none",
+          "labels": [],
+          "note": "Vurderer oppmerksomhetseffekt."
+        },
+        {
+          "id": 37,
+          "source_line": 114,
+          "status": "none",
+          "labels": [],
+          "note": "Vurderer mulig tillitstap."
+        }
+      ]
+    },
+    {
+      "title": "Ja-sidens forkvaklede syn på samarbeid",
+      "medium": "ABC Nyheter",
+      "genre": "Kommentar",
+      "author": "Thomas Vermes",
+      "date": "2026-09-06",
+      "url": "https://www.abcnyheter.no/stemmer/ja-sidens-forkvaklede-syn-pa-samarbeid/1655957",
+      "scope": "Nettuttrekk 151–231, uten bilder, bildetekster, mellomtitler, relaterte lenker og standardforfattertekst. Politisk kommentator med fast søndagsspalte.",
+      "role": "regular_editorial_column",
+      "role_evidence": "Linje 148 og 233: politisk kommentator; kommenterer på søndager.",
+      "coverage": "body",
+      "source_checked": "2026-12-15",
+      "annotations": [
+        {
+          "id": 1,
+          "source_line": 151,
+          "status": "none",
+          "labels": [],
+          "note": "Innledende sitat fra annen skribent."
+        },
+        {
+          "id": 2,
+          "source_line": 153,
+          "status": "value",
+          "evidence": "bevare Island selvstendighet",
+          "labels": [
+            {
+              "axis": "nation",
+              "stance": "support"
+            }
+          ],
+          "note": "Forsvarer selvstyre mot negativ merkelapp."
+        },
+        {
+          "id": 3,
+          "source_line": 155,
+          "status": "unknown",
+          "labels": [],
+          "note": "Demokratisk organisering gis vekt; V1 dekker ikke institusjonell demokratiakse."
+        },
+        {
+          "id": 4,
+          "source_line": 156,
+          "status": "none",
+          "labels": [],
+          "note": "Beskriver folkeavstemning."
+        },
+        {
+          "id": 5,
+          "source_line": 161,
+          "status": "none",
+          "labels": [],
+          "note": "Kritiserer sammenstillingen av politikere."
+        },
+        {
+          "id": 6,
+          "source_line": 162,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir andres reaksjoner."
+        },
+        {
+          "id": 7,
+          "source_line": 164,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir en annen kommentator."
+        },
+        {
+          "id": 8,
+          "source_line": 166,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir en lederartikkel."
+        },
+        {
+          "id": 9,
+          "source_line": 176,
+          "status": "none",
+          "labels": [],
+          "note": "Avgrenser egen drøfting."
+        },
+        {
+          "id": 10,
+          "source_line": 178,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir ja-sidens argument."
+        },
+        {
+          "id": 11,
+          "source_line": 181,
+          "status": "value",
+          "evidence": "mellom likestilte parter",
+          "labels": [
+            {
+              "axis": "equality",
+              "stance": "support"
+            }
+          ],
+          "note": "Framhever likestilt samarbeid mellom land."
+        },
+        {
+          "id": 12,
+          "source_line": 183,
+          "status": "none",
+          "labels": [],
+          "note": "Gir eksempel på samarbeid."
+        },
+        {
+          "id": 13,
+          "source_line": 184,
+          "status": "unknown",
+          "labels": [],
+          "note": "Avviser medlemskap som nødvendig betingelse for samarbeid."
+        },
+        {
+          "id": 14,
+          "source_line": 191,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir tilhengeres forventning."
+        },
+        {
+          "id": 15,
+          "source_line": 193,
+          "status": "none",
+          "labels": [],
+          "note": "Drøfter alternative forklaringer."
+        },
+        {
+          "id": 16,
+          "source_line": 196,
+          "status": "unknown",
+          "labels": [],
+          "note": "Bekymring for europeisk uavhengighet; egen norm ikke entydig isolert."
+        },
+        {
+          "id": 17,
+          "source_line": 198,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir mål og strategisk betingelse."
+        },
+        {
+          "id": 18,
+          "source_line": 200,
+          "status": "value",
+          "evidence": "må sees som partnere",
+          "labels": [
+            {
+              "axis": "solidarity",
+              "stance": "support"
+            }
+          ],
+          "note": "Fremmer samarbeid med selvstendige land."
+        },
+        {
+          "id": 19,
+          "source_line": 201,
+          "status": "none",
+          "labels": [],
+          "note": "Oppsummerer samarbeidsargument."
+        },
+        {
+          "id": 20,
+          "source_line": 207,
+          "status": "none",
+          "labels": [],
+          "note": "Gjengir motpartens hypotese."
+        },
+        {
+          "id": 21,
+          "source_line": 208,
+          "status": "none",
+          "labels": [],
+          "note": "Kritiserer antatt konsekvens."
+        },
+        {
+          "id": 22,
+          "source_line": 210,
+          "status": "none",
+          "labels": [],
+          "note": "Avstår fra konkret standpunkt."
+        },
+        {
+          "id": 23,
+          "source_line": 215,
+          "status": "none",
+          "labels": [],
+          "note": "Drøfter EØS-avtalens begrensninger."
+        },
+        {
+          "id": 24,
+          "source_line": 216,
+          "status": "unknown",
+          "labels": [],
+          "note": "Kritikk av demokratisk underskudd; egen demokratiakse mangler."
+        },
+        {
+          "id": 25,
+          "source_line": 220,
+          "status": "none",
+          "labels": [],
+          "note": "Drøfter framtidsscenario."
+        },
+        {
+          "id": 26,
+          "source_line": 221,
+          "status": "value",
+          "evidence": "forsterke selvstendigheten",
+          "labels": [
+            {
+              "axis": "nation",
+              "stance": "support"
+            }
+          ],
+          "note": "Fremmer selvstyre som alternativ."
+        },
+        {
+          "id": 27,
+          "source_line": 223,
+          "status": "none",
+          "labels": [],
+          "note": "Stiller betinget framtidsspørsmål."
+        },
+        {
+          "id": 28,
+          "source_line": 226,
+          "status": "none",
+          "labels": [],
+          "note": "Innleder økonomisk scenario."
+        },
+        {
+          "id": 29,
+          "source_line": 228,
+          "status": "none",
+          "labels": [],
+          "note": "Drøfter hypotetisk BNP-fall."
+        },
+        {
+          "id": 30,
+          "source_line": 230,
+          "status": "none",
+          "labels": [],
+          "note": "Framsetter vekstscenario."
+        },
+        {
+          "id": 31,
+          "source_line": 231,
+          "status": "unknown",
+          "labels": [],
+          "note": "Prioriterer parlamentarisk demokrati; egen V1-akse mangler."
         }
       ]
     }

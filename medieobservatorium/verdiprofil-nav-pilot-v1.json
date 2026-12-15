@@ -1,0 +1,1473 @@
+{
+  "schema": 1,
+  "kind": "paradisavisa.value-profile-source-pilot",
+  "version": "nav-v2-pilot-v1",
+  "method": "value-profile-paragraph-v2",
+  "atlas_blob": "70409398b6fd54294b095191647e8f63e508d7fa",
+  "pilot_blob": "218abc85988dae44f8cd4e8bddd8456c5bdc824e",
+  "status": "single_review_provisional",
+  "policy": {
+    "auto_score": false,
+    "legacy_reclassification": false,
+    "independence_verified": false
+  },
+  "axes": [
+    "freedom",
+    "rule_of_law"
+  ],
+  "articles": [
+    {
+      "title": "NAV-kontoret skal være ditt valg – ikke postnummerets",
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "path": "artikler/2026-11-17-fritt-valg-av-nav-kontor.html",
+      "blob": "01fd5698fa00744813b890fbdd31e4c6a0f5d13f",
+      "scope": "Samme 33/36 redaksjonelle brødtekstavsnitt som i V1; ingress, overskrifter og kildenoter er utelatt. To akser gjennomgått systematisk.",
+      "ordinals": [
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        24,
+        25,
+        26,
+        28,
+        29,
+        30,
+        31,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "rows": [
+        {
+          "unit": 1,
+          "axis": "freedom",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "Hvorfor skal postnummeret ha mer å si enn mennesket som trenger hjelp?"
+          ],
+          "note": "Selvbestemmelse i valg av hjelpetjeneste settes foran bostedsbinding.",
+          "alternative": "Spørsmålet gjelder organisering av NAV, ikke frihet fra enhver offentlig regel."
+        },
+        {
+          "unit": 2,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avsnittet beskriver adressebasert tildeling og tar et generelt forbehold.",
+          "alternative": "Forbeholdet kan innlede et frihetsargument, men gir ikke alene en egen valgrett."
+        },
+        {
+          "unit": 3,
+          "axis": "freedom",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "Alle skal ha rett til å velge hvilket NAV-kontor de vil bruke"
+          ],
+          "note": "Valgretten uttrykkes eksplisitt.",
+          "alternative": "Valget gjelder NAV-kontor, ikke fri disponering av offentlige ressurser."
+        },
+        {
+          "unit": 4,
+          "axis": "freedom",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "bør ikke alternativet være å flytte til en annen bydel"
+          ],
+          "note": "Selvbestemt tjenestebytte framstilles som alternativ til flytting.",
+          "alternative": "Tillit er også et praktisk hensyn, ikke nødvendigvis en generell frihetsnorm."
+        },
+        {
+          "unit": 5,
+          "axis": "freedom",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "Et system som er til for innbyggerne, bør kunne tilpasse seg slike behov."
+          ],
+          "note": "Tilpasning til egne behov framheves i kontekst av kontorvalg.",
+          "alternative": "Kan også leses primært som et krav om tilgjengelighet."
+        },
+        {
+          "unit": 6,
+          "axis": "freedom",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "får de mulighet til å velge en annen løsning"
+          ],
+          "note": "Brukerens valgmulighet prioriteres framfor bostedsbinding.",
+          "alternative": "Valgmekanismen brukes også til organisatorisk kvalitetsforbedring."
+        },
+        {
+          "unit": 7,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avsnittet drøfter kvalitet, seleksjon og tilgang for krevende brukere.",
+          "alternative": "Lik tilgang kan muliggjøre reelt valg, men er ikke her et selvstendig frihetsutsagn."
+        },
+        {
+          "unit": 8,
+          "axis": "freedom",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "innbyggerne reell innflytelse over hvor de får slik menneskelig hjelp"
+          ],
+          "note": "Innflytelse over hvor hjelpen mottas er uttrykkelig ønsket.",
+          "alternative": "Menneskelig tilgjengelighet kan også være et kvalitetskrav."
+        },
+        {
+          "unit": 9,
+          "axis": "freedom",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "Innbyggeren bør kunne være knyttet til flere NAV-kontorer samtidig"
+          ],
+          "note": "Flere kontortilknytninger framheves som valgfrihet.",
+          "alternative": "Forslaget gjelder fysisk oppmøte, ikke alle aspekter ved tjenestens innhold."
+        },
+        {
+          "unit": 10,
+          "axis": "freedom",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "tilgang skal begrenses til det oppgaven krever"
+          ],
+          "note": "Personvernet setter en grense for institusjonell tilgang.",
+          "alternative": "Dette kan også leses som et konkret krav til informasjonssikkerhet."
+        },
+        {
+          "unit": 11,
+          "axis": "freedom",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "Du skal kunne velge en veileder du har tillit til"
+          ],
+          "note": "Personvalg i oppfølgingen framheves.",
+          "alternative": "Valgfriheten forutsetter fortsatt koordinering av arbeidsmengde."
+        },
+        {
+          "unit": 12,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avsnittet gjelder regional ledelse, bemanning og lokalt fagansvar.",
+          "alternative": "Fysiske kontorer kan gi flere valg, men avsnittet handler om organiseringen."
+        },
+        {
+          "unit": 13,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Distriktskontorenes grunnbemanning og tilgjengelighet er hovednormen.",
+          "alternative": "Lokal kapasitet muliggjør valgfrihet uten å uttrykke en egen valgrett her."
+        },
+        {
+          "unit": 14,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avklaring av juridisk og økonomisk ansvar er hovedkravet.",
+          "alternative": "Fritt kontorvalg er premiss for reformen; avsnittet begrunner tydelige ansvarslinjer."
+        },
+        {
+          "unit": 15,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avsnittet avgrenser teknologibruk og sikrer fysisk oppfølging.",
+          "alternative": "Fysisk oppmøte kan øke valgmuligheter, men her vektlegges tjenesteform."
+        },
+        {
+          "unit": 16,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Umiddelbar nødhjelp og beredskap er normative mål.",
+          "alternative": "Økonomisk hjelp kan styrke handlefrihet, men det er ikke avsnittets direkte begrunnelse."
+        },
+        {
+          "unit": 17,
+          "axis": "freedom",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "Nødhjelpen skal som hovedregel gis i penger som den enkelte kan bruke selv"
+          ],
+          "note": "Selvbestemt bruk av hjelpen prioriteres over matkupong.",
+          "alternative": "Dette gjelder akutt hjelp, med mulighet for andre ordninger i særtilfeller."
+        },
+        {
+          "unit": 18,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avsnittet framhever raskere og mer tilgjengelig nødhjelp.",
+          "alternative": "Tilgang til hjelp kan styrke frihet, men her er det hurtighet og dekning som vektlegges."
+        },
+        {
+          "unit": 19,
+          "axis": "freedom",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "systemet må ikke bygge på obligatorisk kontinuerlig innsyn i folks bankbruk"
+          ],
+          "note": "Avviser kontinuerlig tvungent innsyn.",
+          "alternative": "Avviser ikke avgrenset lovlig dokumentasjon ved konkrete behov."
+        },
+        {
+          "unit": 20,
+          "axis": "freedom",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "Hvorfor skal dette rutinemessig legges på en saksbehandlers bord?"
+          ],
+          "note": "Retorisk spørsmål utfordrer rutinemessig innsyn i private valg.",
+          "alternative": "Kan også leses som en kritikk av tillitsskadelig saksbehandling."
+        },
+        {
+          "unit": 21,
+          "axis": "freedom",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "søkeren skal kunne sladde uvedkommende opplysninger"
+          ],
+          "note": "Sladding av uvedkommende data beskytter privatlivet.",
+          "alternative": "Regelgjengivelsen støttes i avsnittets avsluttende krav om begrensning."
+        },
+        {
+          "unit": 22,
+          "axis": "freedom",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "Det at man trenger hjelp, er ikke i seg selv en grunn til å kartlegge hele privatlivet."
+          ],
+          "note": "Privatlivet beskyttes selv ved behov for hjelp.",
+          "alternative": "Nødvendige opplysninger kan fremdeles kreves med begrunnelse."
+        },
+        {
+          "unit": 23,
+          "axis": "freedom",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "Personvern er ikke et hinder for god velferd"
+          ],
+          "note": "Personvern framheves som del av velferdens formål.",
+          "alternative": "Verdighet er en egen begrunnelse i tillegg til frihet fra overvåking."
+        },
+        {
+          "unit": 24,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avsnittet prioriterer rask akutt hjelp og regional beredskap.",
+          "alternative": "Begrenset informasjonskrav kan verne privatlivet, men hovedargumentet gjelder forsinkelse."
+        },
+        {
+          "unit": 25,
+          "axis": "freedom",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "Full historikk over private kjøp skal ikke være en rutine."
+          ],
+          "note": "Avgrenser rutinemessig innsyn i privat forbruk.",
+          "alternative": "Særtilfeller med begrunnet og sladdet dokumentasjon er ikke utelukket."
+        },
+        {
+          "unit": 26,
+          "axis": "freedom",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "uten å gjøre brukernes privatliv til statistikk"
+          ],
+          "note": "Offentlig kvalitetskontroll avgrenses av privatlivsvern.",
+          "alternative": "Anonymiserte tall kan fortsatt brukes til å kontrollere tjenesten."
+        },
+        {
+          "unit": 27,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avsnittet avklarer hvem som skal ta vedtak og bære administrativt ansvar.",
+          "alternative": "Valgfrihet er utgangspunktet, men den konkrete normen gjelder ansvar."
+        },
+        {
+          "unit": 28,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avsnittet drøfter delegasjon og tydelige finansieringslinjer.",
+          "alternative": "Organisatorisk samordning kan legge til rette for valg uten å uttrykke frihet her."
+        },
+        {
+          "unit": 29,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avsnittet gjelder grunnfinansiering, arbeidsmengde og utredning.",
+          "alternative": "Geografisk tilgjengelighet kan øke valg, men begrunnelsen gjelder kapasitet og behov."
+        },
+        {
+          "unit": 30,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avsnittets primære norm er uavhengig klagebehandling og overprøving.",
+          "alternative": "Overprøving beskytter handlefrihet indirekte, men kodes her under rettssikkerhet."
+        },
+        {
+          "unit": 31,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avsnittet setter akutt hjelp foran organisatoriske grenser.",
+          "alternative": "Å slippe å bli sendt videre kan oppleves som frihet, men hovednormen gjelder hjelp."
+        },
+        {
+          "unit": 32,
+          "axis": "freedom",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "Hvem skal bestemme hvor du får hjelp – du selv eller adresseregisteret?"
+          ],
+          "note": "Egen beslutning om hjelpetilgang stilles opp mot registerstyring.",
+          "alternative": "Spørsmålet er retorisk og avgrenset til NAV-tjenester."
+        },
+        {
+          "unit": 33,
+          "axis": "freedom",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "valget skal ligge hos innbyggeren"
+          ],
+          "note": "Selvbestemmelse framheves uttrykkelig som konklusjon.",
+          "alternative": "Gjelder valg av tjenestested i denne reformen."
+        },
+        {
+          "unit": 1,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avsnittet utfordrer bostedsbinding, uten en egen prosessuell rettsnorm.",
+          "alternative": "Valgrett kan senere rettsliggjøres, men er her et frihetsargument."
+        },
+        {
+          "unit": 2,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Gjengir dagens adresserutine uten krav om rettferdig prosess.",
+          "alternative": "Administrativ forståelighet er ikke alene et standpunkt om rettssikkerhet."
+        },
+        {
+          "unit": 3,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "Alle skal ha rett til å velge hvilket NAV-kontor de vil bruke"
+          ],
+          "note": "Forslaget formulerer en allmenn og forutsigbar valgrett.",
+          "alternative": "Dette er en foreslått rettighet, ikke en påstand om gjeldende rett."
+        },
+        {
+          "unit": 4,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avsnittet begrunner tjenestebytte med tillit og livssituasjon.",
+          "alternative": "Tillit kan være en del av rettferdig behandling, men ingen prosessnorm uttrykkes her."
+        },
+        {
+          "unit": 5,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Praktisk tilpasning og tilgjengelighet står sentralt.",
+          "alternative": "Tilgjengelighet kan være et rettighetskrav, men framstilles her som tjenestehensyn."
+        },
+        {
+          "unit": 6,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Valg og kvalitetsinformasjon beskrives som forbedringsmekanismer.",
+          "alternative": "Signaler til ledelsen er ikke det samme som formell klage eller overprøving."
+        },
+        {
+          "unit": 7,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "Kontorene må ikke kunne avvise krevende brukere for å fremstå som attraktive."
+          ],
+          "note": "Avviser selektiv avvisning av krevende brukere som urettferdig praksis.",
+          "alternative": "Dette kan også kodes som likhet; ingen bestemt klageprosedyre foreslås."
+        },
+        {
+          "unit": 8,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "få en avgjørelse overprøvd"
+          ],
+          "note": "Overprøving skal bevares ved automatisering.",
+          "alternative": "Forslagets garanti er normativ, ikke dokumentasjon på faktisk praksis."
+        },
+        {
+          "unit": 9,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "Det skal ikke være nødvendig å bytte formell tilhørighet eller starte saken på nytt"
+          ],
+          "note": "Kontinuitet i saksbehandlingen skal sikres ved kontorbytte.",
+          "alternative": "Kan også leses som administrativ forenkling."
+        },
+        {
+          "unit": 10,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "tilgang skal begrenses til det oppgaven krever"
+          ],
+          "note": "Avgrenset saksinnsyn settes som regel for ansvarlig behandling.",
+          "alternative": "Personvern er samtidig en frihetsnorm."
+        },
+        {
+          "unit": 11,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "Men én ting skal ikke avhenge av hvilken veileder du får: retten til penger til mat og andre nødvendigheter."
+          ],
+          "note": "Rettigheten skal være forutsigbar uavhengig av veileder.",
+          "alternative": "Normen gjelder grunnleggende ytelser, ikke identisk skjønn i alle saker."
+        },
+        {
+          "unit": 12,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Organisering og kompetanse beskrives som reformgrep.",
+          "alternative": "Lokalt fagansvar er relevant, men avsnittet angir ikke en særskilt rettslig prosess."
+        },
+        {
+          "unit": 13,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Kapasitet og distriktsdekning er hovedtemaet.",
+          "alternative": "Likeverdig tilgang kan støtte rettssikkerhet, men avsnittet handler om tjenestedrift."
+        },
+        {
+          "unit": 14,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "Fritt kontorvalg må ikke føre til uklare ansvarsforhold eller forsinkede ytelser."
+          ],
+          "note": "Klar myndighet og ansvar skal hindre rettighetstap.",
+          "alternative": "En organisasjonsnorm, uten konkret avklaring av lovlig delegasjon her."
+        },
+        {
+          "unit": 15,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avsnittet setter fysisk tilgang som grense for teknologisk erstatning.",
+          "alternative": "Fysisk oppfølging er ikke i seg selv en klage- eller rettssikkerhetsregel."
+        },
+        {
+          "unit": 16,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "Nødvendige penger skal være tilgjengelige samme dag"
+          ],
+          "note": "En uttrykkelig tidsmessig garanti for akutt hjelp fremmes.",
+          "alternative": "Politisk forslag, ikke en dokumentasjon av dagens rettsfrist."
+        },
+        {
+          "unit": 17,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "Den som søker, skal ikke møte omfattende krav til dokumentasjon før hjelpen kommer"
+          ],
+          "note": "Dokumentasjonsbyrde skal ikke forsinke akutt hjelp.",
+          "alternative": "Nødvendig kontroll kan fortsatt gjennomføres."
+        },
+        {
+          "unit": 18,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "Det politiske forslaget er å gjøre denne hjelpen mer automatisk, raskere og tilgjengelig samme dag"
+          ],
+          "note": "En foreslått tilgjengelighetsgaranti knyttes til eksisterende nødhjelpsrett.",
+          "alternative": "Gjengitt rettspraksis er ikke selvstendig kontrollert i denne målingen."
+        },
+        {
+          "unit": 19,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "Verken tilgang til mat eller økonomisk trygghet skal avhenge av hvilket kontor eller hvilken veileder en person foretrekker."
+          ],
+          "note": "Forutsigbar rettighetstilgang uavhengig av kontorvalg fremmes.",
+          "alternative": "Dette er et politisk krav, ikke målt konsistens."
+        },
+        {
+          "unit": 20,
+          "axis": "rule_of_law",
+          "state": "unresolved",
+          "voice": "unclear",
+          "evidence": [],
+          "note": "Rutinemessig innsyn utfordres, men konkret rettssikkerhetsnorm framgår ikke entydig her.",
+          "alternative": "Personvernargumentet kan også forstås som en prosessuell begrensning."
+        },
+        {
+          "unit": 21,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "NAV må da forklare hva de trenger og hvorfor"
+          ],
+          "note": "Begrunnelse av dokumentasjonskrav gis normativ vekt i avsnittets avslutning.",
+          "alternative": "Gjengivelse av rundskriv må skilles fra redaksjonens tilslutning."
+        },
+        {
+          "unit": 22,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "avgrenset dokumentasjon med en forståelig begrunnelse"
+          ],
+          "note": "Dokumentasjonskrav skal være nødvendige og begrunnet.",
+          "alternative": "Kan også leses som et personvernkrav."
+        },
+        {
+          "unit": 23,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "skille tydelig mellom akutt nødhjelp og grundigere etterfølgende vurdering"
+          ],
+          "note": "Tydelig prosessuell forskjell mellom akutt og ordinær behandling prioriteres.",
+          "alternative": "Avsnittet argumenterer også for verdighet og personvern."
+        },
+        {
+          "unit": 24,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "den akutte hjelpen må ikke bli liggende fordi et helt kontoutdrag eller en lang ordinær søknad mangler"
+          ],
+          "note": "Avviser unødvendige prosesshindre ved akutt hjelp.",
+          "alternative": "Dette betyr ikke at nødvendig saksinformasjon skal utelates."
+        },
+        {
+          "unit": 25,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "skal begrunnelsen registreres og utenforliggende opplysninger kunne sladdes"
+          ],
+          "note": "Etterprøvbar begrunnelse og avgrenset saksinnsyn kreves.",
+          "alternative": "Avgrenset norm for konkrete dokumentasjonskrav."
+        },
+        {
+          "unit": 26,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "Folk skal kunne klage over et vedtak og varsle om urettmessige dokumentasjonskrav."
+          ],
+          "note": "Klage og ansvarliggjøring gis uttrykkelig vekt.",
+          "alternative": "Ikke en vurdering av om alle eksisterende klager blir riktig behandlet."
+        },
+        {
+          "unit": 27,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "mens et lovlig organisert NAV-organ tar avgjørelsen"
+          ],
+          "note": "Vedtak skal treffes av et lovlig kompetent organ.",
+          "alternative": "Konkret organisering og delegasjon må avklares."
+        },
+        {
+          "unit": 28,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "må beholde en tydelig ansvars- og finansieringslinje"
+          ],
+          "note": "Klar myndighet og ansvar kreves under samordningen.",
+          "alternative": "Rettsbeskrivelsen er ikke en uavhengig juridisk vurdering her."
+        },
+        {
+          "unit": 29,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "Et økonomisk oppgjør mellom kommuner må være deres sak – ikke en ventetid eller en regning for den som søker hjelp."
+          ],
+          "note": "Rettighetstilgang skal ikke forsinkes av interne økonomiske oppgjør.",
+          "alternative": "Kan også leses som en fordelings- og organisasjonsnorm."
+        },
+        {
+          "unit": 30,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "En intern hurtigordning skal aldri erstatte denne uavhengige kontrollen."
+          ],
+          "note": "Uavhengig kontroll beskyttes uttrykkelig.",
+          "alternative": "Hastekanalen er et nytt forslag, ikke gjeldende klagefrist."
+        },
+        {
+          "unit": 31,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avsnittet prioriterer hjelp og institusjonelt ansvar fremfor videresending.",
+          "alternative": "En rettssikkerhetslesning er mulig, men konkret prosessnorm er ikke uttrykt."
+        },
+        {
+          "unit": 32,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Spørsmålet gjelder hvem som skal velge tjenestested.",
+          "alternative": "Valgretten er politisk foreslått, men avsnittet beskriver ingen prosessgaranti."
+        },
+        {
+          "unit": 33,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Konklusjonen gjelder selvbestemmelse ved kontorvalg.",
+          "alternative": "Valget kan lovfestes, men det er ikke uttrykt en egen prosessnorm her."
+        }
+      ]
+    },
+    {
+      "title": "La AI overta NAV – alle skal få nok, og litt til",
+      "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-11-16-la-ai-overta-nav.html",
+      "path": "artikler/2026-11-16-la-ai-overta-nav.html",
+      "blob": "082af01eb187c56a5c7ab8185f8b5a0409d5534e",
+      "scope": "Samme 33/36 redaksjonelle brødtekstavsnitt som i V1; ingress, overskrifter og kildenoter er utelatt. To akser gjennomgått systematisk.",
+      "ordinals": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "rows": [
+        {
+          "unit": 1,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avsnittet kritiserer at eksisterende rettigheter må etterspørres.",
+          "alternative": "Enklere tilgang kan styrke autonomi, men den uttrykte normen gjelder rettighetstilgang."
+        },
+        {
+          "unit": 2,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avsnittet beskriver administrativ byrde og livssituasjon.",
+          "alternative": "Byrden kan begrense handlingsrom, men det uttales ingen selvstendig frihetsnorm."
+        },
+        {
+          "unit": 3,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Beskriver at saksbehandler kan påvirke resultatet.",
+          "alternative": "Vilkårlighet kan begrense autonomi, men avsnittet er beskrivende."
+        },
+        {
+          "unit": 4,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avsnittet beskriver ulik praksis og ulik hjelp.",
+          "alternative": "Forskjellene er relevante for likhet og rettssikkerhet, ikke uttrykkelig selvbestemmelse."
+        },
+        {
+          "unit": 5,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avviser forrige avsnitts forskjeller i behandling.",
+          "alternative": "Tilbakepekingen gir en likhetsnorm, ikke en egen frihetsnorm."
+        },
+        {
+          "unit": 6,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Rettighetstilgang skal ikke avhenge av søknadsferdighet.",
+          "alternative": "Mindre byrde kan styrke frihet, men normen er om tilgang til rettigheter."
+        },
+        {
+          "unit": 7,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "En generell reformoppfordring uten konkret frihetsinnhold.",
+          "alternative": "Senere avsnitt presiserer reformen; denne setningen alene gjør det ikke."
+        },
+        {
+          "unit": 8,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Proaktiv offentlig rettighetsoppdagelse er hovedforslaget.",
+          "alternative": "Kan frigjøre tid, men argumentet gir ikke en konkret valgfrihetsnorm."
+        },
+        {
+          "unit": 9,
+          "axis": "freedom",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "innenfor klare regler for personvern og tilgang"
+          ],
+          "note": "Informasjonsbruk avgrenses uttrykkelig av privatlivsvern.",
+          "alternative": "Avsnittet åpner for lovlig deling av data for rettighetstilgang."
+        },
+        {
+          "unit": 10,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Spørsmålet utfordrer gjentatt informasjonsplikt.",
+          "alternative": "Avlastning kan øke autonomi, men hovedpoenget er administrativ byrde."
+        },
+        {
+          "unit": 11,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Automatisk rettighetsoppdagelse og utbetaling er hovedkravet.",
+          "alternative": "Automatisering kan styrke handlefriheten, men den er ikke begrunnelsen her."
+        },
+        {
+          "unit": 12,
+          "axis": "freedom",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "For noen ytelser vil det være nødvendig å innhente flere opplysninger eller samtykke."
+          ],
+          "note": "Samtykke beholdes som en betingelse i den foreslåtte ordningen.",
+          "alternative": "Setningen kan også være en juridisk avgrensning snarere enn et bredt frihetsideal."
+        },
+        {
+          "unit": 13,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Initiativansvar flyttes til NAV fremfor mottakeren.",
+          "alternative": "Redusert egen byrde er ikke nødvendigvis et selvstendig frihetsutsagn."
+        },
+        {
+          "unit": 14,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Beskriver ulike ordninger og ukjente rettigheter.",
+          "alternative": "Mer informasjon kan muliggjøre valg, men avsnittet er beskrivende."
+        },
+        {
+          "unit": 15,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Beskriver teknologiens mulige bruk innen lovlig tilgang.",
+          "alternative": "Lovlig tilgang er et forbehold, men avsnittet fremmer ikke uttrykkelig selvbestemmelse."
+        },
+        {
+          "unit": 16,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Systemet skal aktivt oppdage manglende ytelser og oppdateres.",
+          "alternative": "Proaktivitet kan øke handlingsrom uten å være en egen frihetsnorm."
+        },
+        {
+          "unit": 17,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avviser at innbyggere må lese rundskriv for å oppdage ytelser.",
+          "alternative": "Avlastning av ansvar er den direkte normen, ikke frihet som sådan."
+        },
+        {
+          "unit": 18,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Påpeker at en database ikke representerer hele livet.",
+          "alternative": "Kan begrunne menneskelig skjønn, men ingen direkte selvbestemmelsesnorm uttrykkes."
+        },
+        {
+          "unit": 19,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Tilleggshjelp skal være lett tilgjengelig ved uventede behov.",
+          "alternative": "Økt økonomisk trygghet kan gi frihet, men normen gjelder hjelpetilgang."
+        },
+        {
+          "unit": 20,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Grunnleggende trygghet skal følge vilkår, ikke personlig fortjeneste.",
+          "alternative": "Økonomisk trygghet kan styrke autonomi, men det er ikke den uttrykte begrunnelsen."
+        },
+        {
+          "unit": 21,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Enkel kommunikasjon og KI-støtte skal lette tilgang til hjelp.",
+          "alternative": "Vanlig språk gjør brukeren mindre avhengig av fagspråk, men er her et tilgjengelighetskrav."
+        },
+        {
+          "unit": 22,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Kort norm om rask hjelp før videre spørsmål.",
+          "alternative": "Avgrenses i neste avsnitt av kontroll; ingen selvstendig frihetsnorm her."
+        },
+        {
+          "unit": 23,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Rask hjelp med senere lovlig kontroll fremmes.",
+          "alternative": "Kontrollens timing kan beskytte privatliv, men avsnittet handler om prosessen."
+        },
+        {
+          "unit": 24,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Forutsigbar rettighetstilgang prioriteres uavhengig av lokal velvilje.",
+          "alternative": "Forutsigbarhet styrker autonomi indirekte, men er primært rettssikkerhet."
+        },
+        {
+          "unit": 25,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Lik behandling og individuelt faglig skjønn framheves.",
+          "alternative": "Menneskelig skjønn er ikke det samme som mottakerens eget valg."
+        },
+        {
+          "unit": 26,
+          "axis": "freedom",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "den må ikke brukes til å overvåke borgernes privatliv unødvendig"
+          ],
+          "note": "Avgrenser overvåking og verner borgernes privatliv.",
+          "alternative": "Demokratisk kontroll og overprøving er separate normer i samme avsnitt."
+        },
+        {
+          "unit": 27,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Automatisering vurderes etter hvor lett det blir å få hjelp.",
+          "alternative": "Tilgjengelighet kan øke autonomi, men ingen konkret valgfrihet formuleres."
+        },
+        {
+          "unit": 28,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Arbeidstid prioriteres til menneskelig oppfølging.",
+          "alternative": "Menneskelig bistand kan gi handlekraft, men avsnittet gjelder ressursbruk."
+        },
+        {
+          "unit": 29,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Menneskelig hjelp utover et vedtaksbrev framheves.",
+          "alternative": "Praktisk veiledning kan styrke selvbestemmelse, men uttrykkes ikke som frihetsnorm."
+        },
+        {
+          "unit": 30,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Rettighetstilgang prioriteres foran økonomisk bonus og kamp for ytelser.",
+          "alternative": "Mindre søknadsbyrde kan styrke autonomi, men avsnittet begrunner hjelpetilgang."
+        },
+        {
+          "unit": 31,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avsnittet stiller kritiske spørsmål om minimumsnivå og dokumentasjon.",
+          "alternative": "Et personvernargument er mulig, men framgår ikke entydig av disse spørsmålene."
+        },
+        {
+          "unit": 32,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Trygge og verdige liv gjøres til velferdsmål.",
+          "alternative": "Frihet kan inngå i verdighet, men avsnittet nevner ikke valgfrihet."
+        },
+        {
+          "unit": 33,
+          "axis": "freedom",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "rom for det som gjør livet til mer enn overlevelse: et sosialt liv, en bursdagsgave, en tur ut"
+          ],
+          "note": "Materielle vilkår for selvbestemt sosial deltakelse gis normativ vekt.",
+          "alternative": "Kan også primært leses som et verdighets- og tilstrekkelighetsargument."
+        },
+        {
+          "unit": 34,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Proaktiv velferd og tillitsbasert hjelp framheves.",
+          "alternative": "Hjelp før søknad kan øke handlefrihet, men valgfrihet er ikke uttrykkelig norm."
+        },
+        {
+          "unit": 35,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avviser at innbyggeren må fungere som egen saksbehandler.",
+          "alternative": "Kritikk av egenansvar kan avlaste individet uten en selvstendig frihetsnorm."
+        },
+        {
+          "unit": 36,
+          "axis": "freedom",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Konklusjonen fremmer et tilstrekkelig velferdsnivå.",
+          "alternative": "Materielle ressurser kan øke frihet, men her uttrykkes en fordelingsnorm."
+        },
+        {
+          "unit": 1,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "mennesker må be om hjelp de allerede har rett til"
+          ],
+          "note": "Problematiserer avstanden mellom formell rett og faktisk tilgang.",
+          "alternative": "Retorisk innledning, ikke juridisk dokumentasjon av bestemte rettighetsbrudd."
+        },
+        {
+          "unit": 2,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Beskriver søknadsprosessen og vansker ved å orientere seg.",
+          "alternative": "Byrden kan gi rettssikkerhetsproblemer, men dette avsnittet beskriver situasjonen."
+        },
+        {
+          "unit": 3,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Beskriver at resultatet kan avhenge av saksbehandleren.",
+          "alternative": "Uforutsigbarhet er relevant for rettssikkerhet, men avsnittet er beskrivende."
+        },
+        {
+          "unit": 4,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Beskriver ulik behandling i sammenlignbare situasjoner.",
+          "alternative": "Normativ avvisning kommer først i neste avsnitt."
+        },
+        {
+          "unit": 5,
+          "axis": "rule_of_law",
+          "state": "unresolved",
+          "voice": "unclear",
+          "evidence": [],
+          "note": "Tilbakepekingen avviser ulik praksis, men rettssikkerhet og likhet er ikke tydelig skilt.",
+          "alternative": "Kan støtte forutsigbar lovanvendelse dersom forrige avsnitt tas med."
+        },
+        {
+          "unit": 6,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "En rettighet skal ikke være noe man må være flink til å søke om."
+          ],
+          "note": "Rettighetstilgang skal ikke avhenge av individuell søknadsevne.",
+          "alternative": "Politisk norm om effektiv tilgang, ikke endring av bestemte lovvilkår."
+        },
+        {
+          "unit": 7,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Generell oppfordring til reform uten konkret prosesskrav.",
+          "alternative": "Senere avsnitt kan gi reformen et rettssikkerhetsinnhold."
+        },
+        {
+          "unit": 8,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "skal NAV selv undersøke dette kontinuerlig"
+          ],
+          "note": "Institusjonell rettighetsoppfølging framheves som forpliktelse.",
+          "alternative": "Også et forslag om offentlig ansvar og automatisering."
+        },
+        {
+          "unit": 9,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "innenfor klare regler for personvern og tilgang"
+          ],
+          "note": "Klare tilgangsregler gjøres til betingelse for databruk.",
+          "alternative": "Norm om rettslige rammer, ikke dokumentasjon på gjeldende hjemler."
+        },
+        {
+          "unit": 10,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Spør om gjentatt opplysningsplikt uten konkret rettslig prosedyre.",
+          "alternative": "Kan begrunne proporsjonalitetskrav, men det sies ikke her."
+        },
+        {
+          "unit": 11,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "kontrollere vilkårene og sørge for utbetaling når retten er fastslått"
+          ],
+          "note": "Utbetaling knyttes til fastslått rett og kontroll av vilkår.",
+          "alternative": "Systemforslag, ikke bevis for at vilkår kan kontrolleres automatisk."
+        },
+        {
+          "unit": 12,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "For noen ytelser vil det være nødvendig å innhente flere opplysninger eller samtykke."
+          ],
+          "note": "Nødvendige opplysninger og samtykke beholdes i prosessen.",
+          "alternative": "Setningen avgrenser reformen uten å angi hvilke rettslige vilkår som gjelder."
+        },
+        {
+          "unit": 13,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "Det skal være NAVs ansvar å finne det du har krav på"
+          ],
+          "note": "Rettighetsoppfølging gjøres til institusjonelt ansvar.",
+          "alternative": "Gjelder foreslått praksis, ikke nødvendigvis dagens lovpålagte plikter."
+        },
+        {
+          "unit": 14,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Beskriver forskjellige vilkår, frister og ukjente rettigheter.",
+          "alternative": "Kompleksiteten motiverer rettighetsreform, men uttrykker ikke egen prosessnorm."
+        },
+        {
+          "unit": 15,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avsnittet omtaler mulig KI-bruk med lovlig tilgjengelige opplysninger.",
+          "alternative": "Lovlig tilgang er relevant, men formuleringen er en beskrivelse av mulighet."
+        },
+        {
+          "unit": 16,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "følge med når regelverket endres"
+          ],
+          "note": "Foreslått system skal opprettholde riktig rettighetsgrunnlag ved regelendring.",
+          "alternative": "Også norm om vedlikehold; faktisk regelverksimplementering er ikke målt."
+        },
+        {
+          "unit": 17,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "Ingen skal måtte lese offentlige rundskriv for å oppdage at de har krav på mer."
+          ],
+          "note": "Rettighetstilgang skal ikke avhenge av juridisk egenkompetanse.",
+          "alternative": "Kan også kodes som kritikk av individuelt søknadsansvar."
+        },
+        {
+          "unit": 18,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Påpeker en begrensning ved databaser uten å foreslå rettslig mekanisme.",
+          "alternative": "Kan begrunne menneskelig overprøving senere, men det uttrykkes ikke her."
+        },
+        {
+          "unit": 19,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Framhever at uforutsett behov fortsatt må kunne meldes enkelt.",
+          "alternative": "Tilgjengelighet er relevant, men ingen særskilt prosessuell garanti uttales."
+        },
+        {
+          "unit": 20,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "Det skal komme automatisk når vilkårene er oppfylt."
+          ],
+          "note": "Forutsigbar ytelse ved oppfylte vilkår prioriteres.",
+          "alternative": "Dette er et reformforslag, ikke en beskrivelse av gjeldende automatisering."
+        },
+        {
+          "unit": 21,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avsnittet gjelder vanlig språk og praktisk tilgang til hjelp.",
+          "alternative": "Forståelig kommunikasjon kan støtte rettssikkerhet, men gjelder her søknadsbyrde."
+        },
+        {
+          "unit": 22,
+          "axis": "rule_of_law",
+          "state": "unresolved",
+          "voice": "unclear",
+          "evidence": [],
+          "note": "Kort slagord uttrykker prioritering av hjelp, men kontrollbetingelser står utenfor avsnittet.",
+          "alternative": "Neste avsnitt gjør det mulig å vurdere lovlig etterfølgende kontroll."
+        },
+        {
+          "unit": 23,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "med nødvendige kontroller og etterprøving i etterkant der loven tillater det"
+          ],
+          "note": "Rask hjelp betinges av nødvendig og lovlig etterprøving.",
+          "alternative": "Forslaget krever fortsatt hjemmel; ingen generell omgåelse av kontroll."
+        },
+        {
+          "unit": 24,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "borgernes rettigheter skal ikke være prisgitt velvilje eller lokale rutiner"
+          ],
+          "note": "Forutsigbar rettighetspraksis settes foran lokal vilkårlighet.",
+          "alternative": "Lik behandling betyr ikke at alle individuelle behov er identiske."
+        },
+        {
+          "unit": 25,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "at vilkårene anvendes konsekvent"
+          ],
+          "note": "Konsekvent vilkårsanvendelse framheves som mål for KI-støtte.",
+          "alternative": "Menneskelig skjønn skal fortsatt ivareta særskilte behov."
+        },
+        {
+          "unit": 26,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "Alle skal kunne forstå avgjørelsene, rette feil og kreve en menneskelig vurdering."
+          ],
+          "note": "Forståelige avgjørelser, feilretting og menneskelig vurdering kreves.",
+          "alternative": "Erklærte garantier er ikke dokumentasjon på oppfyllelse."
+        },
+        {
+          "unit": 27,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Automatisering vurderes etter tilgjengelighet for mottakeren.",
+          "alternative": "Det kan være et rettssikkerhetsmål, men prosessen konkretiseres ikke her."
+        },
+        {
+          "unit": 28,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avsnittet gjelder omfordeling av arbeidstid til menneskelig bistand.",
+          "alternative": "Mer tid kan bedre rettighetsarbeid, men det er ikke uttrykt en prosessnorm."
+        },
+        {
+          "unit": 29,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avsnittet framhever praktisk hjelp og menneskelige behov.",
+          "alternative": "Et vedtaksbrev kan være utilstrekkelig, men kritikken gjelder ikke vedtakets rettslige kvalitet."
+        },
+        {
+          "unit": 30,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "mennesker slipper å kjempe for rettigheter de allerede har"
+          ],
+          "note": "Faktisk tilgang til etablerte rettigheter gis forrang.",
+          "alternative": "Normen er om gjennomføring, ikke et bestemt nytt lovvilkår."
+        },
+        {
+          "unit": 31,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Retoriske spørsmål om stønad og dokumentasjon beskriver kritisert praksis.",
+          "alternative": "Kan innlede en prosesskritikk, men angir ingen konkret rettssikkerhetsnorm alene."
+        },
+        {
+          "unit": 32,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Trygghet og verdighet framheves som mål.",
+          "alternative": "Disse verdiene kan rettsliggjøres, men avsnittet beskriver ikke en prosessgaranti."
+        },
+        {
+          "unit": 33,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Beskriver et normativt tilstrekkelig livsgrunnlag.",
+          "alternative": "Ytelsesnivå kan reguleres rettslig, men her handler det om levekår."
+        },
+        {
+          "unit": 34,
+          "axis": "rule_of_law",
+          "state": "support",
+          "voice": "editorial",
+          "evidence": [
+            "Der pengene kommer når man har krav på dem."
+          ],
+          "note": "Forutsigbar oppfyllelse av rettigheter framheves.",
+          "alternative": "Et ønsket system, ikke målt rettighetsoppfyllelse."
+        },
+        {
+          "unit": 35,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avviser at mottakeren selv må utføre saksbehandlerens oppgaver.",
+          "alternative": "Et ansvarsskifte kan styrke rettssikkerhet, men angir ikke en egen prosessgaranti."
+        },
+        {
+          "unit": 36,
+          "axis": "rule_of_law",
+          "state": "none",
+          "voice": "editorial",
+          "evidence": [],
+          "note": "Avslutter med en norm om tilstrekkelige ytelser.",
+          "alternative": "Ingen egen norm om lovanvendelse eller overprøving uttrykkes."
+        }
+      ]
+    }
+  ]
+}

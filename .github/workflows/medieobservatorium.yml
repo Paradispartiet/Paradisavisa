@@ -9,10 +9,16 @@ on:
       - 'tests/medieobservatorium-aha-modellprove.test.mjs'
       - 'tests/medieobservatorium-aha-etterkontroll.test.mjs'
       - 'verdiatlas.html'
+      - 'verdiprofil.html'
+      - 'tests/medieobservatorium-verdiprofil-v2.test.mjs'
+      - 'tests/medieobservatorium-verdiprofil-nav-pilot.test.mjs'
       - 'verdikonflikter.html'
       - 'tests/medieobservatorium-verdikonflikter.test.mjs'
       - 'tests/medieobservatorium-verdiprioriteringer.test.mjs'
       - 'tests/medieobservatorium-verdiatlas.test.mjs'
+      - 'tests/medieobservatorium-verdiatlas-calibration.test.mjs'
+      - 'tests/medieobservatorium-verdiatlas-source-sample.test.mjs'
+      - 'tests/medieobservatorium-verdiatlas-external-source-sample.test.mjs'
       - 'tests/medieobservatorium*.test.cjs'
       - '.github/workflows/medieobservatorium.yml'
   workflow_dispatch:
@@ -52,3 +58,14 @@ jobs:
       - run: node tests/medieobservatorium-aha-modellprove.test.mjs
       - run: node --check medieobservatorium/aha-ideologi-etterkontroll.mjs
       - run: node tests/medieobservatorium-aha-etterkontroll.test.mjs
+      - run: node --check medieobservatorium/verdiatlas-calibration.mjs
+      - run: node tests/medieobservatorium-verdiatlas-calibration.test.mjs
+      - run: node --check medieobservatorium/verdiatlas-source-sample.mjs
+      - run: node tests/medieobservatorium-verdiatlas-source-sample.test.mjs
+      - run: node --check medieobservatorium/verdiatlas-external-source-sample.mjs
+      - run: node tests/medieobservatorium-verdiatlas-external-source-sample.test.mjs
+      - run: node --check medieobservatorium/verdiprofil-v2.mjs
+      - run: node --check medieobservatorium/verdiprofil-page.mjs
+      - run: node tests/medieobservatorium-verdiprofil-v2.test.mjs
+      - run: node --check medieobservatorium/verdiprofil-nav-pilot.mjs
+      - run: node tests/medieobservatorium-verdiprofil-nav-pilot.test.mjs
