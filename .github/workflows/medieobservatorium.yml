@@ -13,6 +13,7 @@ on:
       - 'tests/medieobservatorium-verdikonflikter.test.mjs'
       - 'tests/medieobservatorium-verdiprioriteringer.test.mjs'
       - 'tests/medieobservatorium-verdiatlas.test.mjs'
+      - 'tests/medieobservatorium-verdiatlas-calibration.test.mjs'
       - 'tests/medieobservatorium*.test.cjs'
       - '.github/workflows/medieobservatorium.yml'
   workflow_dispatch:
@@ -52,3 +53,5 @@ jobs:
       - run: node tests/medieobservatorium-aha-modellprove.test.mjs
       - run: node --check medieobservatorium/aha-ideologi-etterkontroll.mjs
       - run: node tests/medieobservatorium-aha-etterkontroll.test.mjs
+      - run: node --check medieobservatorium/verdiatlas-calibration.mjs
+      - run: node tests/medieobservatorium-verdiatlas-calibration.test.mjs
