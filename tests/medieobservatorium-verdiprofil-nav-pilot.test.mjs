@@ -63,3 +63,16 @@ for(const [axis,support,none,unresolved] of [["truth",0,65,4],["source_criticism
 for(const a of v5.articles){const prev=v4.articles.find(p=>p.path===a.path);assert.deepEqual(a.rows.filter(r=>v4.axes.includes(r.axis)),prev.rows);assert.equal(a.scope,prev.scope);}
 for(const edit of [x=>x.articles[0].rows[0].note+=" endret",x=>x.previous.blob="0".repeat(40),x=>x.articles[1].rows.pop(),x=>x.axes.pop(),x=>x.articles[0].scope+=" endret",x=>x.articles[0].rows.find(r=>r.axis==="source_criticism"&&r.state==="support").evidence=["oppdiktet"]]){const b=structuredClone(v5);edit(b);await assert.rejects(run(b));}
 console.log("V43: 1656 vurderinger, 24 akser gjennomgått, 414 åpne; V39–V42 bevart.");
+
+const v6=JSON.parse(fs.readFileSync("medieobservatorium/verdiprofil-nav-pilot-v6.json","utf8"));
+const r6=await run(v6),rows6=r6.profiles.flatMap(p=>p.profile.rows);
+assert.equal(rows6.length,2070);
+assert.equal(r6.profiles.reduce((s,p)=>s+p.summary.counts.unreviewed,0),0);
+assert.deepEqual(["support","critique","mixed","none","unresolved"].map(state=>rows6.filter(r=>r.state===state).length),[216,31,11,1762,50]);
+assert.deepEqual(v6.axes,[...v5.axes,"nation","religion","historical_memory","restitution","cultural_continuity","maintenance"]);
+for(const [axis,support,none,unresolved] of [["nation",0,69,0],["religion",0,69,0],["historical_memory",0,69,0],["restitution",0,64,5],["cultural_continuity",0,68,1],["maintenance",23,43,3]]){
+ const rows=rows6.filter(r=>r.axis===axis);assert.equal(rows.length,69);assert.deepEqual(["support","none","unresolved"].map(s=>rows.filter(r=>r.state===s).length),[support,none,unresolved]);
+}
+for(const a of v6.articles){const prev=v5.articles.find(p=>p.path===a.path);assert.deepEqual(a.rows.filter(r=>v5.axes.includes(r.axis)),prev.rows);assert.equal(a.scope,prev.scope);}
+for(const edit of [x=>x.articles[0].rows[0].note+=" endret",x=>x.previous.blob="0".repeat(40),x=>x.articles[1].rows.pop(),x=>x.axes.pop(),x=>x.articles[0].scope+=" endret",x=>x.articles[0].rows.find(r=>r.axis==="maintenance"&&r.state==="support").evidence=["oppdiktet"]]){const b=structuredClone(v6);edit(b);await assert.rejects(run(b));}
+console.log("V44: 2070 vurderinger, alle 30 akser gjennomgått, 50 uavklarte, ingen ikke gjennomgåtte; V39–V43 bevart.");
