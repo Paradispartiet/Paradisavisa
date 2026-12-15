@@ -81,3 +81,7 @@ Fire oppføringer etterkontrollert mot lesbare alternative kilder: RSSSFs komple
 ## Pulje 20 – samlet V25–V27 mot main
 
 V24 er merget. V25 og V26 har hver bestått fire CI-kontroller. Disse pakkene er bevart og samlet mot gjeldende main etter bytekontroll av de tre berørte eksisterende filene mot V24. Seks eldre kandidater er etterkontrollert mot US National Archives' lesbare FN-pakt og får eksplisitt tilgangsmetadata, med tidligere kilder arkivert. Åtte nye institusjonelle kandidater. Artikkel 27 er også kontrollert mot FNs juridiske avdeling (https://legal.un.org/repertory/art27.shtml). RSFs to originalsider lot seg ikke åpne; utdragsstatus beholdes. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning.
+
+## Pulje 21 – V28, fjernvarmens ressursregnskap
+
+Elleve eldre oppføringer etterkontrollert mot lesbar SSB-tabell og metode/artikkel. Ti nye fagkandidater og 15 serier med 150 datapunkter fra tabell 2–5, 2016–2025. Historiske kildeverdier er transkribert uten utfylling; ingen interpolasjon. Nominelle investeringer, tilført energi og nettoproduksjon er adskilt. Kildehistorikk i redaksjon/atlas-kildeetterkontroll-v28.json. Ingen ny AHA-analyse eller redaksjonell godkjenning.

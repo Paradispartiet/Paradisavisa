@@ -1728,13 +1728,14 @@
       "summary": "SSBs fjernvarmebalanse skiller bruttoproduksjon av varmt vann og damp fra nettoproduksjon etter fratrekk for varme levert til elektrisitetsproduksjon. I 2025 var nettoproduksjonen 7 475 GWh.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
-          "supports": "Tabell 2, brutto- og nettoproduksjon"
+          "supports": "Tabell 2, brutto- og nettoproduksjon",
+          "access": "table_text"
         }
       ],
       "related_article": {
@@ -1755,13 +1756,14 @@
       "summary": "SSB registrerer distribusjonstap separat fra nettoproduksjon og levert varme. I 2025 var rapportert nettap 898 GWh. Dette er en nasjonal årsverdi, ikke tap ved et bestemt rørbrudd.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
-          "supports": "Tabell 2, nettap"
+          "supports": "Tabell 2, nettap",
+          "access": "table_text"
         }
       ],
       "related_article": {
@@ -1782,13 +1784,14 @@
       "summary": "I 2025 ble det levert 6 578 GWh fjernvarme til forbrukere i Norge. SSB oppgir at tjenesteytende virksomheter mottok 52,5 prosent og husholdninger 28,3 prosent av leveransene.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
-          "supports": "Tabell 1, total og sektorandeler"
+          "supports": "Tabell 1, total og sektorandeler",
+          "access": "table_text"
         }
       ],
       "related_article": {
@@ -2059,13 +2062,14 @@
       "summary": "SSB oppgir en gjennomsnittspris på 95,8 øre per kWh uten merverdiavgift i 2025. Det nasjonale gjennomsnittet er ikke en bestemt kundes tariff.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
-          "supports": "Tabell 1 og 3, gjennomsnittspris"
+          "supports": "Tabell 1 og 3, gjennomsnittspris",
+          "access": "table_text"
         }
       ],
       "related_article": {
@@ -2086,13 +2090,14 @@
       "summary": "I 2025 var den rapporterte gjennomsnittsprisen 94,9 øre/kWh for husholdninger, 66,2 for industri m.m. og 106,0 for tjenesteyting, alle uten merverdiavgift. Gruppene har ulike forbruksmønstre.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
-          "supports": "Tabell 3, forbruksgruppenes priser"
+          "supports": "Tabell 3, forbruksgruppenes priser",
+          "access": "table_text"
         }
       ],
       "related_article": {
@@ -2113,13 +2118,14 @@
       "summary": "SSBs rapporterte lengde på distribusjonsnettet økte fra 1 897,8 km i 2016 til 2 327,3 km i 2025. Dette er nasjonale statistikkverdier, ikke en kartlegging av enkelte lokale rørnett.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
-          "supports": "Tabell 3, lengde på distribusjonsnett"
+          "supports": "Tabell 3, lengde på distribusjonsnett",
+          "access": "table_text"
         }
       ],
       "related_article": {
@@ -2141,13 +2147,14 @@
       "summary": "SSB avgrenser i utgangspunktet statistikken til rørbasert varme- og kjøleleveranse fra sentraler med dimensjonerende effekt minst 1 MW. Mindre anlegg kan inngå i foretakets samlede rapportering. Dette må skilles fra konsesjonsplikten.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-15",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
-          "supports": "Om statistikken, populasjon"
+          "supports": "Om statistikken, produksjon og omfang",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -2495,7 +2502,8 @@
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
-          "supports": "Om statistikken, definisjon av fjernkjøling"
+          "supports": "Om statistikken, definisjon av fjernkjøling",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -2522,7 +2530,8 @@
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
-          "supports": "Om statistikken, kraftvarmeanlegg og fjernvarmebalansen"
+          "supports": "Om statistikken, kraftvarmeanlegg",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -2549,7 +2558,8 @@
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/artikler/nedgang-i-bruk-av-fjernvarme-i-2025",
-          "supports": "Avsnitt om Norgespris og husholdningspriser"
+          "supports": "Norgespris på fjernvarme",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -2577,7 +2587,8 @@
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/artikler/nedgang-i-bruk-av-fjernvarme-i-2025",
-          "supports": "Oppgitt andel av energiforbruket"
+          "supports": "Innledning, 6578 GWh og om lag 2 prosent",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -6752,6 +6763,286 @@
       },
       "related_candidates": [
         "konfliktatlas:sikkerhetsraad-ansvar-artikkel-24"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:fjernvarme-bruttoproduksjon",
+      "atlas_id": "samfunnsatlas",
+      "key": "fjernvarme-bruttoproduksjon",
+      "title": "Bruttoproduksjon før fratrekk",
+      "topic": "Fjernvarmebalanse",
+      "summary": "I 2025 var bruttoproduksjonen 7 908 GWh; 433 GWh gikk til elektrisitetsproduksjon. Nettoproduksjon og bruttoproduksjon må ikke summeres.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 2",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-nettoproduksjon"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:fjernvarme-avkjoelt-luft",
+      "atlas_id": "samfunnsatlas",
+      "key": "fjernvarme-avkjoelt-luft",
+      "title": "Varme avkjølt mot luft",
+      "topic": "Fjernvarmebalanse",
+      "summary": "Tabell 2 viser 790 GWh avkjølt mot luft i 2025 som egen memopost. SSB har fjernet denne posten fra bruttobegrepet tilbake til 1983.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 2 og definisjon av bruttoproduksjon",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-bruttoproduksjon"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:fjernvarme-salgsinntekter",
+      "atlas_id": "samfunnsatlas",
+      "key": "fjernvarme-salgsinntekter",
+      "title": "Fjernvarmens salgsinntekter",
+      "topic": "Fjernvarmeøkonomi",
+      "summary": "SSB oppgir 6 471 528 tusen kroner i salgsinntekter for 2025. Beløpene i serien er nominelle, ikke prisjusterte.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 3, salgsinntekter",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-gjennomsnittspris"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:fjernvarme-investeringer",
+      "atlas_id": "samfunnsatlas",
+      "key": "fjernvarme-investeringer",
+      "title": "Investeringer i fjernvarmeanlegg",
+      "topic": "Fjernvarmeøkonomi",
+      "summary": "Investeringene i 2025 var 2 571 492 tusen kroner. Tabell 3 skiller produksjonsanlegg, distribusjonsanlegg og andre investeringer.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 3, investeringer",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-salgsinntekter"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:fjernvarme-brenselinnsats",
+      "atlas_id": "samfunnsatlas",
+      "key": "fjernvarme-brenselinnsats",
+      "title": "Tilført energi til fjernvarmeproduksjon",
+      "topic": "Fjernvarmebalanse",
+      "summary": "SSBs tabell 4 viser 8 905,4 GWh i samlet brensels- og energiinnsats i 2025. Dette er et innsatsmål og ikke levert fjernvarme.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 4, forbruk av brensel",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-bruttoproduksjon"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:fjernvarme-avfall-produksjon",
+      "atlas_id": "samfunnsatlas",
+      "key": "fjernvarme-avfall-produksjon",
+      "title": "Varmeproduksjon fra avfallsforbrenning",
+      "topic": "Fjernvarmebalanse",
+      "summary": "Avfallsforbrenningsanlegg leverte 3 027,2 GWh nettoproduksjon i 2025, mot 3 866,0 GWh registrert avfallsinnsats. De to målene kommer fra forskjellige tabeller.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 4 og 5, avfall og avfallsforbrenning",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-brenselinnsats"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:fjernvarme-flis-produksjon",
+      "atlas_id": "samfunnsatlas",
+      "key": "fjernvarme-flis-produksjon",
+      "title": "Flisfyringsanlegg i fjernvarmesystemet",
+      "topic": "Fjernvarmebalanse",
+      "summary": "Nettoproduksjon fra flisfyringsanlegg var 2 203,8 GWh i 2025. Statistikken fører biooljeanlegg separat i perioden 2016–2025.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 5, flisfyringsanlegg og fotnote 2",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-brenselinnsats"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:fjernvarme-varmepumpe-produksjon",
+      "atlas_id": "samfunnsatlas",
+      "key": "fjernvarme-varmepumpe-produksjon",
+      "title": "Fjernvarme fra varmepumpeanlegg",
+      "topic": "Fjernvarmebalanse",
+      "summary": "Varmepumpeanlegg bidro med 739,4 GWh nettoproduksjon i 2025. Denne produksjonskategorien er ikke det samme som registrert elektrisitetsinnsats.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 5, varmepumpeanlegg",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-brenselinnsats"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:fjernvarme-kull-produksjon",
+      "atlas_id": "samfunnsatlas",
+      "key": "fjernvarme-kull-produksjon",
+      "title": "Kullbasert fjernvarme i historisk statistikk",
+      "topic": "Fjernvarmebalanse",
+      "summary": "SSB oppgir null GWh nettoproduksjon fra kullanlegg i 2024 og 2025, mot 49,9 GWh i 2023. Tallene gjelder statistikkens fjernvarmepopulasjon.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 5, kullanlegg",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-brenselinnsats"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:fjernvarme-forbruksgruppe-brudd",
+      "atlas_id": "samfunnsatlas",
+      "key": "fjernvarme-forbruksgruppe-brudd",
+      "title": "Endring i forbruksgruppene 2017",
+      "topic": "Fjernvarmebalanse",
+      "summary": "SSB merker en klassifikasjonsendring mellom 2016 og 2017. Manglende tall for bygg og anlegg og annet i 2016 er ikke nullverdier.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+          "supports": "Tabell 2, fotnote 4 og manglende verdier",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-levert-2025"
       ]
     }
   ]

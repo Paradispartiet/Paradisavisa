@@ -2809,6 +2809,891 @@
       "related_candidates": [
         "sportsstatistikk:idrett-medlemskap-sporreundersokelse"
       ]
+    },
+    {
+      "id": "fjernvarme-brutto-2016-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bruttoproduksjon",
+      "unit": "GWh",
+      "coverage": "SSBs nasjonale årsverdier 2016–2025, publisert 12. mai 2026, side endret 10. november 2026. Publiserte avrundede verdier; Svalbard inkludert og historiske revisjoner i kilden.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+        "reference": "Tabell 2, bruttoproduksjon",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 6409
+        },
+        {
+          "year": 2017,
+          "value": 6689
+        },
+        {
+          "year": 2018,
+          "value": 6949
+        },
+        {
+          "year": 2019,
+          "value": 7149
+        },
+        {
+          "year": 2020,
+          "value": 6637
+        },
+        {
+          "year": 2021,
+          "value": 7899
+        },
+        {
+          "year": 2022,
+          "value": 7572
+        },
+        {
+          "year": 2023,
+          "value": 8370
+        },
+        {
+          "year": 2024,
+          "value": 8130
+        },
+        {
+          "year": 2025,
+          "value": 7908
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-bruttoproduksjon"
+      ]
+    },
+    {
+      "id": "fjernvarme-elektrisitetsproduksjon-2016-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Varme levert til elektrisitetsproduksjon",
+      "unit": "GWh",
+      "coverage": "SSBs nasjonale årsverdier 2016–2025, publisert 12. mai 2026, side endret 10. november 2026. Publiserte avrundede verdier; Svalbard inkludert og historiske revisjoner i kilden.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+        "reference": "Tabell 2, levert til produksjon av elektrisitet",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 436
+        },
+        {
+          "year": 2017,
+          "value": 471
+        },
+        {
+          "year": 2018,
+          "value": 404
+        },
+        {
+          "year": 2019,
+          "value": 480
+        },
+        {
+          "year": 2020,
+          "value": 474
+        },
+        {
+          "year": 2021,
+          "value": 448
+        },
+        {
+          "year": 2022,
+          "value": 472
+        },
+        {
+          "year": 2023,
+          "value": 485
+        },
+        {
+          "year": 2024,
+          "value": 462
+        },
+        {
+          "year": 2025,
+          "value": 433
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-bruttoproduksjon"
+      ]
+    },
+    {
+      "id": "fjernvarme-avkjoelt-2016-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Varme avkjølt mot luft",
+      "unit": "GWh",
+      "coverage": "SSBs nasjonale årsverdier 2016–2025, publisert 12. mai 2026, side endret 10. november 2026. Publiserte avrundede verdier; Svalbard inkludert og historiske revisjoner i kilden.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+        "reference": "Tabell 2, memopost avkjølt mot luft",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 907
+        },
+        {
+          "year": 2017,
+          "value": 981
+        },
+        {
+          "year": 2018,
+          "value": 870
+        },
+        {
+          "year": 2019,
+          "value": 832
+        },
+        {
+          "year": 2020,
+          "value": 945
+        },
+        {
+          "year": 2021,
+          "value": 844
+        },
+        {
+          "year": 2022,
+          "value": 966
+        },
+        {
+          "year": 2023,
+          "value": 831
+        },
+        {
+          "year": 2024,
+          "value": 756
+        },
+        {
+          "year": 2025,
+          "value": 790
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-avkjoelt-luft"
+      ]
+    },
+    {
+      "id": "fjernvarme-levert-tjenesteyting-2016-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fjernvarme til tjenesteyting",
+      "unit": "GWh",
+      "coverage": "SSBs nasjonale årsverdier 2016–2025, publisert 12. mai 2026, side endret 10. november 2026. Forbruksgrupper endret fra 2017.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+        "reference": "Tabell 2, tjenesteyting",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 3221
+        },
+        {
+          "year": 2017,
+          "value": 3181
+        },
+        {
+          "year": 2018,
+          "value": 3397
+        },
+        {
+          "year": 2019,
+          "value": 3393
+        },
+        {
+          "year": 2020,
+          "value": 2951
+        },
+        {
+          "year": 2021,
+          "value": 3633
+        },
+        {
+          "year": 2022,
+          "value": 3427
+        },
+        {
+          "year": 2023,
+          "value": 3806
+        },
+        {
+          "year": 2024,
+          "value": 3675
+        },
+        {
+          "year": 2025,
+          "value": 3452
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-forbruksgruppe-brudd"
+      ]
+    },
+    {
+      "id": "fjernvarme-salgsinntekter-2016-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Salgsinntekter fra fjernvarme",
+      "unit": "1000 kr",
+      "coverage": "SSBs nasjonale årsverdier 2016–2025, publisert 12. mai 2026, side endret 10. november 2026. Nominelle beløp, ikke inflasjonsjustert.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+        "reference": "Tabell 3, salgsinntekter",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 3351282
+        },
+        {
+          "year": 2017,
+          "value": 3677996
+        },
+        {
+          "year": 2018,
+          "value": 4500420
+        },
+        {
+          "year": 2019,
+          "value": 4703537
+        },
+        {
+          "year": 2020,
+          "value": 3149059
+        },
+        {
+          "year": 2021,
+          "value": 6153850
+        },
+        {
+          "year": 2022,
+          "value": 7516128
+        },
+        {
+          "year": 2023,
+          "value": 7072979
+        },
+        {
+          "year": 2024,
+          "value": 6249774
+        },
+        {
+          "year": 2025,
+          "value": 6471528
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-salgsinntekter"
+      ]
+    },
+    {
+      "id": "fjernvarme-investeringer-2016-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Investeringer i alt",
+      "unit": "1000 kr",
+      "coverage": "SSBs nasjonale årsverdier 2016–2025, publisert 12. mai 2026, side endret 10. november 2026. Nominelle beløp, ikke inflasjonsjustert.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+        "reference": "Tabell 3, investeringer i alt",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 1539050
+        },
+        {
+          "year": 2017,
+          "value": 1253375
+        },
+        {
+          "year": 2018,
+          "value": 1206060
+        },
+        {
+          "year": 2019,
+          "value": 1368973
+        },
+        {
+          "year": 2020,
+          "value": 1386568
+        },
+        {
+          "year": 2021,
+          "value": 1474926
+        },
+        {
+          "year": 2022,
+          "value": 1696399
+        },
+        {
+          "year": 2023,
+          "value": 2276047
+        },
+        {
+          "year": 2024,
+          "value": 2059298
+        },
+        {
+          "year": 2025,
+          "value": 2571492
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-investeringer"
+      ]
+    },
+    {
+      "id": "fjernvarme-investeringer-produksjon-2016-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Investeringer i produksjonsanlegg",
+      "unit": "1000 kr",
+      "coverage": "SSBs nasjonale årsverdier 2016–2025, publisert 12. mai 2026, side endret 10. november 2026. Nominelle beløp, ikke inflasjonsjustert.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+        "reference": "Tabell 3, produksjonsanlegg",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 849999
+        },
+        {
+          "year": 2017,
+          "value": 660883
+        },
+        {
+          "year": 2018,
+          "value": 574433
+        },
+        {
+          "year": 2019,
+          "value": 594803
+        },
+        {
+          "year": 2020,
+          "value": 634996
+        },
+        {
+          "year": 2021,
+          "value": 678380
+        },
+        {
+          "year": 2022,
+          "value": 812551
+        },
+        {
+          "year": 2023,
+          "value": 1520865
+        },
+        {
+          "year": 2024,
+          "value": 1329644
+        },
+        {
+          "year": 2025,
+          "value": 1982105
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-investeringer"
+      ]
+    },
+    {
+      "id": "fjernvarme-investeringer-distribusjon-2016-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Investeringer i distribusjonsanlegg",
+      "unit": "1000 kr",
+      "coverage": "SSBs nasjonale årsverdier 2016–2025, publisert 12. mai 2026, side endret 10. november 2026. Nominelle beløp, ikke inflasjonsjustert.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+        "reference": "Tabell 3, distribusjonsanlegg",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 655019
+        },
+        {
+          "year": 2017,
+          "value": 495245
+        },
+        {
+          "year": 2018,
+          "value": 553180
+        },
+        {
+          "year": 2019,
+          "value": 701939
+        },
+        {
+          "year": 2020,
+          "value": 701269
+        },
+        {
+          "year": 2021,
+          "value": 710842
+        },
+        {
+          "year": 2022,
+          "value": 657353
+        },
+        {
+          "year": 2023,
+          "value": 512421
+        },
+        {
+          "year": 2024,
+          "value": 609970
+        },
+        {
+          "year": 2025,
+          "value": 511052
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-investeringer"
+      ]
+    },
+    {
+      "id": "fjernvarme-investeringer-andre-2016-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Andre investeringer",
+      "unit": "1000 kr",
+      "coverage": "SSBs nasjonale årsverdier 2016–2025, publisert 12. mai 2026, side endret 10. november 2026. Nominelle beløp, ikke inflasjonsjustert.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+        "reference": "Tabell 3, andre investeringer",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 34032
+        },
+        {
+          "year": 2017,
+          "value": 97246
+        },
+        {
+          "year": 2018,
+          "value": 78448
+        },
+        {
+          "year": 2019,
+          "value": 72232
+        },
+        {
+          "year": 2020,
+          "value": 50304
+        },
+        {
+          "year": 2021,
+          "value": 85704
+        },
+        {
+          "year": 2022,
+          "value": 226495
+        },
+        {
+          "year": 2023,
+          "value": 242761
+        },
+        {
+          "year": 2024,
+          "value": 119683
+        },
+        {
+          "year": 2025,
+          "value": 78335
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-investeringer"
+      ]
+    },
+    {
+      "id": "fjernvarme-brenselinnsats-2016-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Samlet brensels- og energiinnsats",
+      "unit": "GWh",
+      "coverage": "SSBs nasjonale årsverdier 2016–2025, publisert 12. mai 2026, side endret 10. november 2026. Energiinnsats, ikke nettoproduksjon.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+        "reference": "Tabell 4, i alt",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 7640.3
+        },
+        {
+          "year": 2017,
+          "value": 7737.1
+        },
+        {
+          "year": 2018,
+          "value": 8226.7
+        },
+        {
+          "year": 2019,
+          "value": 8259.1
+        },
+        {
+          "year": 2020,
+          "value": 7767.4
+        },
+        {
+          "year": 2021,
+          "value": 9205.8
+        },
+        {
+          "year": 2022,
+          "value": 8809.8
+        },
+        {
+          "year": 2023,
+          "value": 9661.4
+        },
+        {
+          "year": 2024,
+          "value": 9285.3
+        },
+        {
+          "year": 2025,
+          "value": 8905.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-brenselinnsats"
+      ]
+    },
+    {
+      "id": "fjernvarme-avfallsinnsats-2016-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Avfall som energiinnsats",
+      "unit": "GWh",
+      "coverage": "SSBs nasjonale årsverdier 2016–2025, publisert 12. mai 2026, side endret 10. november 2026. Energiinnsats, ikke nettoproduksjon.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+        "reference": "Tabell 4, avfall",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 3724.6
+        },
+        {
+          "year": 2017,
+          "value": 3831.4
+        },
+        {
+          "year": 2018,
+          "value": 3972.9
+        },
+        {
+          "year": 2019,
+          "value": 3966.3
+        },
+        {
+          "year": 2020,
+          "value": 3904.4
+        },
+        {
+          "year": 2021,
+          "value": 3987.2
+        },
+        {
+          "year": 2022,
+          "value": 3944.7
+        },
+        {
+          "year": 2023,
+          "value": 4045.3
+        },
+        {
+          "year": 2024,
+          "value": 3999.9
+        },
+        {
+          "year": 2025,
+          "value": 3866
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-avfall-produksjon"
+      ]
+    },
+    {
+      "id": "fjernvarme-avfallsproduksjon-2016-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoproduksjon fra avfallsforbrenning",
+      "unit": "GWh",
+      "coverage": "SSBs nasjonale årsverdier 2016–2025, publisert 12. mai 2026, side endret 10. november 2026. Nettoproduksjon etter varmesentral; ikke brenselsinnsats.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+        "reference": "Tabell 5, avfallsforbrenning",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 2755.3
+        },
+        {
+          "year": 2017,
+          "value": 2923.4
+        },
+        {
+          "year": 2018,
+          "value": 2942.6
+        },
+        {
+          "year": 2019,
+          "value": 2998.5
+        },
+        {
+          "year": 2020,
+          "value": 2927.4
+        },
+        {
+          "year": 2021,
+          "value": 3102.8
+        },
+        {
+          "year": 2022,
+          "value": 3036.6
+        },
+        {
+          "year": 2023,
+          "value": 3079.1
+        },
+        {
+          "year": 2024,
+          "value": 2916.7
+        },
+        {
+          "year": 2025,
+          "value": 3027.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-avfall-produksjon"
+      ]
+    },
+    {
+      "id": "fjernvarme-flisproduksjon-2016-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoproduksjon fra flisfyring",
+      "unit": "GWh",
+      "coverage": "SSBs nasjonale årsverdier 2016–2025, publisert 12. mai 2026, side endret 10. november 2026. Nettoproduksjon etter varmesentral; ikke brenselsinnsats.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+        "reference": "Tabell 5, flisfyringsanlegg",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 1236.5
+        },
+        {
+          "year": 2017,
+          "value": 1312.8
+        },
+        {
+          "year": 2018,
+          "value": 1481.8
+        },
+        {
+          "year": 2019,
+          "value": 1613.3
+        },
+        {
+          "year": 2020,
+          "value": 1319.5
+        },
+        {
+          "year": 2021,
+          "value": 1894
+        },
+        {
+          "year": 2022,
+          "value": 1965
+        },
+        {
+          "year": 2023,
+          "value": 2290.1
+        },
+        {
+          "year": 2024,
+          "value": 2190.2
+        },
+        {
+          "year": 2025,
+          "value": 2203.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-flis-produksjon"
+      ]
+    },
+    {
+      "id": "fjernvarme-varmepumpeproduksjon-2016-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoproduksjon fra varmepumpeanlegg",
+      "unit": "GWh",
+      "coverage": "SSBs nasjonale årsverdier 2016–2025, publisert 12. mai 2026, side endret 10. november 2026. Nettoproduksjon etter varmesentral; ikke brenselsinnsats.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+        "reference": "Tabell 5, varmepumpeanlegg",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 574.2
+        },
+        {
+          "year": 2017,
+          "value": 602.3
+        },
+        {
+          "year": 2018,
+          "value": 643.3
+        },
+        {
+          "year": 2019,
+          "value": 694.5
+        },
+        {
+          "year": 2020,
+          "value": 663.5
+        },
+        {
+          "year": 2021,
+          "value": 735.6
+        },
+        {
+          "year": 2022,
+          "value": 699
+        },
+        {
+          "year": 2023,
+          "value": 769.2
+        },
+        {
+          "year": 2024,
+          "value": 823.6
+        },
+        {
+          "year": 2025,
+          "value": 739.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-varmepumpe-produksjon"
+      ]
+    },
+    {
+      "id": "fjernvarme-kullproduksjon-2016-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoproduksjon fra kullanlegg",
+      "unit": "GWh",
+      "coverage": "SSBs nasjonale årsverdier 2016–2025, publisert 12. mai 2026, side endret 10. november 2026. Nettoproduksjon etter varmesentral; ikke brenselsinnsats.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/",
+        "reference": "Tabell 5, kullanlegg",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 63.1
+        },
+        {
+          "year": 2017,
+          "value": 67.9
+        },
+        {
+          "year": 2018,
+          "value": 69.7
+        },
+        {
+          "year": 2019,
+          "value": 74.4
+        },
+        {
+          "year": 2020,
+          "value": 75.6
+        },
+        {
+          "year": 2021,
+          "value": 90.1
+        },
+        {
+          "year": 2022,
+          "value": 76
+        },
+        {
+          "year": 2023,
+          "value": 49.9
+        },
+        {
+          "year": 2024,
+          "value": 0
+        },
+        {
+          "year": 2025,
+          "value": 0
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:fjernvarme-kull-produksjon"
+      ]
     }
   ]
 }
