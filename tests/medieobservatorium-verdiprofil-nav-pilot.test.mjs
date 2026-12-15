@@ -206,3 +206,25 @@ const wrongEvidence=structuredClone(ext);wrongEvidence.articles[0].units[2].rows
 const unknownSource=structuredClone(ext);unknownSource.articles[0].url="https://example.com/unknown";assert.throws(()=>summarizeExternal(unknownSource,r6.atlas,corpus));
 assert.equal(corpus.rows.filter(a=>a.v2).length,2);
 console.log("V51: 720 separate eksterne aksevurderinger; strukturell kontroll, ikke automatisk fulltekstkontroll.");
+
+const ext52=JSON.parse(fs.readFileSync("medieobservatorium/verdiprofil-external-v52.json","utf8"));
+assert.deepEqual(ext52.articles.slice(0,3),ext.articles);
+assert.equal(ext52.previous_blob,"fb7a2ec538393113553d02f167dfa9b2872f0626");
+const ext52Summary=summarizeExternal(ext52,r6.atlas,corpus);
+assert.equal(ext52Summary.articles.length,5);assert.equal(ext52Summary.units,71);assert.equal(ext52Summary.positions,2130);
+assert.deepEqual(ext52Summary.counts,{support:20,critique:1,mixed:0,none:2055,unresolved:54});
+assert.deepEqual(ext52Summary.articles.slice(3).map(a=>a.positions),[690,720]);
+assert.ok(ext52Summary.articles.slice(3).every(a=>a.genre==="Kommentar"&&a.author==="Roger Aarli-Grøndalen"));
+assert.equal(ext52Summary.source_hash_verified,false);
+console.log("V52: 1410 nye vurderinger i to avgrensede signerte kommentarer; V51 bevart.");
+
+const ext53=JSON.parse(fs.readFileSync("medieobservatorium/verdiprofil-external-v53.json","utf8"));
+assert.deepEqual(ext53.articles.slice(0,5),ext52.articles);
+assert.equal(ext53.previous_blob,"1e4fa6f44be08c815e8046c612f0e92d35b4ca61");
+const ext53Summary=summarizeExternal(ext53,r6.atlas,corpus);
+assert.equal(ext53Summary.articles.length,8);assert.equal(ext53Summary.units,168);assert.equal(ext53Summary.positions,5040);
+assert.deepEqual(ext53Summary.counts,{support:28,critique:2,mixed:0,none:4915,unresolved:95});
+assert.deepEqual(ext53Summary.articles.slice(5).map(a=>a.positions),[810,990,1110]);
+assert.ok(ext53Summary.articles.slice(5).every(a=>a.genre==="Kommentar"&&a.author==="Thomas Vermes"&&a.medium==="ABC Nyheter"));
+assert.equal(ext53Summary.source_hash_verified,false);
+console.log("V53: 2910 nye posisjoner i tre signerte kommentarer; tidligere profiler bevart.");
