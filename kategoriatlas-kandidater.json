@@ -2851,16 +2851,23 @@
       "key": "fn-generalsekretaer-valgprosess-2025",
       "title": "Utvelgelse av generalsekretær – prosessvedtak 2025",
       "topic": "Internasjonale institusjoner",
-      "summary": "Generalforsamlingen vedtok resolusjon 79/327 den 5. september 2025. FNs egen prosessbeskrivelse viser til et felles brev fra presidentene i Generalforsamlingen og Sikkerhetsrådet som innledning til utvelgelsen.",
+      "summary": "Generalforsamlingen vedtok resolusjon 79/327 den 5. september 2025. Punkt 42 beskriver en felles invitasjon fra presidentene i Generalforsamlingen og Sikkerhetsrådet; den ble sendt 25. november 2025.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
       "checked_at": "2026-12-15",
       "aha_analysis": "not_run",
       "sources": [
         {
-          "publisher": "FN",
-          "url": "https://www.un.org/en/sg-selection-and-appointment",
-          "supports": "Prosessbeskrivelse og resolusjon 79/327; offisielt søkeutdrag"
+          "publisher": "FN – mandatregister",
+          "url": "https://mandates.un.org/mandate/A/RES/79/327?subject=Voting",
+          "supports": "Resolusjon 79/327, punkt 42 a–b",
+          "access": "full_text"
+        },
+        {
+          "publisher": "FN i Indonesia",
+          "url": "https://indonesia.un.org/en/314094-selection-and-appointment-next-secretary-general-2005-2006",
+          "supports": "Prosessbeskrivelse, vedtaksdato og brev 25. november 2025 (sidetittelen inneholder feil årstall)",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -3259,7 +3266,7 @@
       "key": "eu-produktsikkerhetsforordning",
       "title": "EUs generelle produktsikkerhetsforordning",
       "topic": "Forbrukerpolitikk",
-      "summary": "Forordning (EU) 2023/988 etablerer generelle produktsikkerhetskrav. Den er et eksisterende regelverk og må skilles fra senere forslag til endringer.",
+      "summary": "EU-kommisjonens oversikt beskriver den generelle produktsikkerhetsforordningen som et eksisterende rammeverk for sikre produkter på markedet. Oversikten brukes her, ikke en fulltekstkontroll av forordningens enkelte artikler.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
       "checked_at": "2026-12-15",
@@ -3268,12 +3275,8 @@
         {
           "publisher": "EU-kommisjonen",
           "url": "https://commission.europa.eu/topics/business-and-industry/product-safety_en",
-          "supports": "Oversikt over General Product Safety Regulation; søkeutdrag"
-        },
-        {
-          "publisher": "EUR-Lex",
-          "url": "https://eur-lex.europa.eu/eli/reg/2023/988",
-          "supports": "Forordningens identitet; søkeutdrag"
+          "supports": "General Product Safety Regulation – oversikt",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -3289,7 +3292,7 @@
       "key": "safety-gate",
       "title": "Safety Gate – varsler om farlige produkter",
       "topic": "Forbrukerpolitikk",
-      "summary": "EU-kommisjonen viser til Safety Gate som en inngang til opplysninger om produkter som er forbudt eller tilbakekalt av sikkerhetsgrunner.",
+      "summary": "Safety Gate er EUs hurtigvarslingssystem for farlige produkter utenom matvarer. Kommisjonens oversikt viser også til søk etter produkter som er forbudt eller tilbakekalt.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
       "checked_at": "2026-12-15",
@@ -3298,7 +3301,8 @@
         {
           "publisher": "EU-kommisjonen",
           "url": "https://commission.europa.eu/topics/business-and-industry/product-safety_en",
-          "supports": "Produktvarsler og tilbakekallinger; søkeutdrag"
+          "supports": "Safety Gate, varslingssystem og tilbakekallinger",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -3503,21 +3507,17 @@
       "key": "nobelpris-oekonomipris-1968",
       "title": "Økonomiprisen til minne om Alfred Nobel",
       "topic": "Litteratur og kulturpriser",
-      "summary": "Sveriges riksbank etablerte økonomiprisen til minne om Alfred Nobel i 1968. Den er ikke en av de fem prisene i Nobels opprinnelige testament.",
+      "summary": "Sveriges Riksbank opprettet økonomiprisen til minne om Alfred Nobel ved bankens 300-årsjubileum i 1968. Den har vært utdelt årlig siden 1969.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
       "checked_at": "2026-12-15",
       "aha_analysis": "not_run",
       "sources": [
         {
-          "publisher": "Nobel Prize",
-          "url": "https://careers.nobelprize.org/",
-          "supports": "Historisk oversikt; offisielt søkeutdrag"
-        },
-        {
-          "publisher": "Nobel Prize",
-          "url": "https://data.nobelprize.org/resource/nobelprize/Economic_Sciences/1969",
-          "supports": "Registrert pris i 1969"
+          "publisher": "Sveriges Riksbank",
+          "url": "https://www.riksbank.se/en-gb/about-the-riksbank/the-tasks-of-the-riksbank/research/economics-prize",
+          "supports": "Economics prize – opprettelse og første tildelingsår",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -6049,6 +6049,202 @@
       },
       "related_candidates": [
         "konfliktatlas:sikkerhetsraad-vedtak-artikkel-25"
+      ]
+    },
+    {
+      "id": "konfliktatlas:fn-sg-nominasjon-79-327",
+      "atlas_id": "konfliktatlas",
+      "key": "fn-sg-nominasjon-79-327",
+      "title": "Nominasjon av generalsekretærkandidater",
+      "topic": "Internasjonale institusjoner",
+      "summary": "Resolusjon 79/327 fastsetter at medlemsstater kan nominere én kandidat hver, alene eller sammen med andre stater.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FN – mandatregister",
+          "url": "https://mandates.un.org/mandate/A/RES/79/327?subject=Voting",
+          "supports": "Punkt 42 d",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "FN risikerer å stå uten generalsekretær ved årsskiftet",
+        "url": "artikler/2026-12-08-fn-generalsekretaer-20261208.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:fn-generalsekretaer-valgprosess-2025"
+      ]
+    },
+    {
+      "id": "konfliktatlas:fn-sg-tilbaketrekking-79-327",
+      "atlas_id": "konfliktatlas",
+      "key": "fn-sg-tilbaketrekking-79-327",
+      "title": "Tilbaketrekking av nominasjon",
+      "topic": "Internasjonale institusjoner",
+      "summary": "En nominerende stat kan trekke kandidaten under prosessen og deretter nominere en annen. Presidentene for de to FN-organene skal varsles.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FN – mandatregister",
+          "url": "https://mandates.un.org/mandate/A/RES/79/327?subject=Voting",
+          "supports": "Punkt 42 f",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "FN risikerer å stå uten generalsekretær ved årsskiftet",
+        "url": "artikler/2026-12-08-fn-generalsekretaer-20261208.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:fn-sg-nominasjon-79-327"
+      ]
+    },
+    {
+      "id": "konfliktatlas:fn-sg-kandidatdialog-79-327",
+      "atlas_id": "konfliktatlas",
+      "key": "fn-sg-kandidatdialog-79-327",
+      "title": "Åpne kandidatdialoger",
+      "topic": "Internasjonale institusjoner",
+      "summary": "Resolusjonen legger opp til at kandidater leverer en visjonserklæring ved nominasjon og får anledning til å presentere den gjennom åpne, strømmede dialoger.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FN – mandatregister",
+          "url": "https://mandates.un.org/mandate/A/RES/79/327?subject=Voting",
+          "supports": "Punkt 42 g",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "FN risikerer å stå uten generalsekretær ved årsskiftet",
+        "url": "artikler/2026-12-08-fn-generalsekretaer-20261208.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:fn-sg-nominasjon-79-327"
+      ]
+    },
+    {
+      "id": "konfliktatlas:fn-sg-finansiering-79-327",
+      "atlas_id": "konfliktatlas",
+      "key": "fn-sg-finansiering-79-327",
+      "title": "Åpenhet om kampanjefinansiering",
+      "topic": "Internasjonale institusjoner",
+      "summary": "Kandidater skal opplyse om finansieringskildene ved nominasjon. Resolusjonen legger opp til offentliggjøring sammen med kandidatoversikten.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FN – mandatregister",
+          "url": "https://mandates.un.org/mandate/A/RES/79/327?subject=Voting",
+          "supports": "Punkt 42 h og j",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "FN risikerer å stå uten generalsekretær ved årsskiftet",
+        "url": "artikler/2026-12-08-fn-generalsekretaer-20261208.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:fn-sg-kandidatdialog-79-327"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:safety-gate-markedstilsyn",
+      "atlas_id": "samfunnsatlas",
+      "key": "safety-gate-markedstilsyn",
+      "title": "Informasjonsdeling i markedstilsynet",
+      "topic": "Forbrukerpolitikk",
+      "summary": "Safety Gate gjør det mulig for EU-kommisjonen og nasjonale myndigheter å dele varsler raskt om farlige produkter på markedet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "EU-kommisjonen",
+          "url": "https://commission.europa.eu/topics/business-and-industry/product-safety_en",
+          "supports": "Safety Gate – rapid alert system",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "EU vil skjerpe kontrollen med varer fra netthandel",
+        "url": "artikler/2026-12-11-eu-produktsikkerhet-netthandel-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:safety-gate"
+      ]
+    },
+    {
+      "id": "kunstatlas:oekonomipris-utvelgelse",
+      "atlas_id": "kunstatlas",
+      "key": "oekonomipris-utvelgelse",
+      "title": "Utvelgelse av økonomiprisens mottakere",
+      "topic": "Litteratur og kulturpriser",
+      "summary": "Kungliga Vetenskapsakademien utpeker mottakerne av økonomiprisen etter de samme prinsippene som nobelprisene, ifølge Riksbankens oversikt.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Sveriges Riksbank",
+          "url": "https://www.riksbank.se/en-gb/about-the-riksbank/the-tasks-of-the-riksbank/research/economics-prize",
+          "supports": "Economics prize – utvelgelse",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Hvem vant og hvorfor?",
+        "url": "artikler/2025-10-20-nobelprisene-2025.html",
+        "date": "2025-10-20"
+      },
+      "related_candidates": [
+        "kunstatlas:nobelpris-oekonomipris-1968"
+      ]
+    },
+    {
+      "id": "kunstatlas:oekonomipris-finansiering",
+      "atlas_id": "kunstatlas",
+      "key": "oekonomipris-finansiering",
+      "title": "Finansiering av økonomiprisens prissum",
+      "topic": "Litteratur og kulturpriser",
+      "summary": "Riksbanken finansierer økonomiprisens prissum. Beløpet tilsvarer nobelprisenes prissum og deles dersom flere mottakere tildeles prisen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Sveriges Riksbank",
+          "url": "https://www.riksbank.se/en-gb/about-the-riksbank/the-tasks-of-the-riksbank/research/economics-prize",
+          "supports": "Economics prize – prissum og deling",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Hvem vant og hvorfor?",
+        "url": "artikler/2025-10-20-nobelprisene-2025.html",
+        "date": "2025-10-20"
+      },
+      "related_candidates": [
+        "kunstatlas:nobelpris-oekonomipris-1968"
       ]
     }
   ]

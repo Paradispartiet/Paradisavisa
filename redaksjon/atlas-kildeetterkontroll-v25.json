@@ -1,0 +1,113 @@
+{
+  "schema": "paradisavisa.atlas-source-recheck.v1",
+  "entries": [
+    {
+      "candidate_id": "konfliktatlas:fn-generalsekretaer-valgprosess-2025",
+      "previous_checked_at": "2026-12-15",
+      "previous_summary": "Generalforsamlingen vedtok resolusjon 79/327 den 5. september 2025. FNs egen prosessbeskrivelse viser til et felles brev fra presidentene i Generalforsamlingen og Sikkerhetsrådet som innledning til utvelgelsen.",
+      "previous_sources": [
+        {
+          "publisher": "FN",
+          "url": "https://www.un.org/en/sg-selection-and-appointment",
+          "supports": "Prosessbeskrivelse og resolusjon 79/327; offisielt søkeutdrag"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "FN – mandatregister",
+          "url": "https://mandates.un.org/mandate/A/RES/79/327?subject=Voting",
+          "supports": "Resolusjon 79/327, punkt 42 a–b",
+          "access": "full_text"
+        },
+        {
+          "publisher": "FN i Indonesia",
+          "url": "https://indonesia.un.org/en/314094-selection-and-appointment-next-secretary-general-2005-2006",
+          "supports": "Prosessbeskrivelse, vedtaksdato og brev 25. november 2025 (sidetittelen inneholder feil årstall)",
+          "access": "full_text"
+        }
+      ],
+      "checked_at": "2026-12-15",
+      "outcome": "supports_with_precision",
+      "note": "Fulltekst gjelder de oppførte nettsidene, ikke utilgjengelig rettsakt eller tidligere kildeadresse."
+    },
+    {
+      "candidate_id": "samfunnsatlas:eu-produktsikkerhetsforordning",
+      "previous_checked_at": "2026-12-15",
+      "previous_summary": "Forordning (EU) 2023/988 etablerer generelle produktsikkerhetskrav. Den er et eksisterende regelverk og må skilles fra senere forslag til endringer.",
+      "previous_sources": [
+        {
+          "publisher": "EU-kommisjonen",
+          "url": "https://commission.europa.eu/topics/business-and-industry/product-safety_en",
+          "supports": "Oversikt over General Product Safety Regulation; søkeutdrag"
+        },
+        {
+          "publisher": "EUR-Lex",
+          "url": "https://eur-lex.europa.eu/eli/reg/2023/988",
+          "supports": "Forordningens identitet; søkeutdrag"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "EU-kommisjonen",
+          "url": "https://commission.europa.eu/topics/business-and-industry/product-safety_en",
+          "supports": "General Product Safety Regulation – oversikt",
+          "access": "full_text"
+        }
+      ],
+      "checked_at": "2026-12-15",
+      "outcome": "supports_with_precision",
+      "note": "Fulltekst gjelder de oppførte nettsidene, ikke utilgjengelig rettsakt eller tidligere kildeadresse."
+    },
+    {
+      "candidate_id": "samfunnsatlas:safety-gate",
+      "previous_checked_at": "2026-12-15",
+      "previous_summary": "EU-kommisjonen viser til Safety Gate som en inngang til opplysninger om produkter som er forbudt eller tilbakekalt av sikkerhetsgrunner.",
+      "previous_sources": [
+        {
+          "publisher": "EU-kommisjonen",
+          "url": "https://commission.europa.eu/topics/business-and-industry/product-safety_en",
+          "supports": "Produktvarsler og tilbakekallinger; søkeutdrag"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "EU-kommisjonen",
+          "url": "https://commission.europa.eu/topics/business-and-industry/product-safety_en",
+          "supports": "Safety Gate, varslingssystem og tilbakekallinger",
+          "access": "full_text"
+        }
+      ],
+      "checked_at": "2026-12-15",
+      "outcome": "supports_with_precision",
+      "note": "Fulltekst gjelder de oppførte nettsidene, ikke utilgjengelig rettsakt eller tidligere kildeadresse."
+    },
+    {
+      "candidate_id": "kunstatlas:nobelpris-oekonomipris-1968",
+      "previous_checked_at": "2026-12-15",
+      "previous_summary": "Sveriges riksbank etablerte økonomiprisen til minne om Alfred Nobel i 1968. Den er ikke en av de fem prisene i Nobels opprinnelige testament.",
+      "previous_sources": [
+        {
+          "publisher": "Nobel Prize",
+          "url": "https://careers.nobelprize.org/",
+          "supports": "Historisk oversikt; offisielt søkeutdrag"
+        },
+        {
+          "publisher": "Nobel Prize",
+          "url": "https://data.nobelprize.org/resource/nobelprize/Economic_Sciences/1969",
+          "supports": "Registrert pris i 1969"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Sveriges Riksbank",
+          "url": "https://www.riksbank.se/en-gb/about-the-riksbank/the-tasks-of-the-riksbank/research/economics-prize",
+          "supports": "Economics prize – opprettelse og første tildelingsår",
+          "access": "full_text"
+        }
+      ],
+      "checked_at": "2026-12-15",
+      "outcome": "supports_with_precision",
+      "note": "Fulltekst gjelder de oppførte nettsidene, ikke utilgjengelig rettsakt eller tidligere kildeadresse."
+    }
+  ]
+}
