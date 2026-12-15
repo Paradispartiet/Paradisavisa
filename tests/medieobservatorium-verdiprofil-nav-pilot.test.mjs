@@ -124,3 +124,17 @@ for(const p of r6.profiles){
  assert.equal(JSON.stringify(p.profile),before);
 }
 console.log("V46: 50 prioriterte posisjoner, to ukodede pakker, kildehash, separat import og avviksrapport; ingen autentisert dobbeltkoding.");
+
+const {compareArticles}=await import("../medieobservatorium/verdiprofil-compare-view.mjs");
+const [leftPath,rightPath]=r6.profiles.map(p=>p.path);
+const comparison=compareArticles(r6.atlas,r6.profiles,leftPath,rightPath);
+assert.equal(comparison.rows.length,30);assert.equal(comparison.leftUnits,33);assert.equal(comparison.rightUnits,36);
+assert.equal(comparison.score,null);assert.equal(comparison.representative,false);assert.equal(comparison.independence_verified,false);
+const freedom=comparison.rows.find(r=>r.id==="freedom");assert.equal(freedom.left.counts.support,19);assert.equal(freedom.right.counts.support,4);
+assert.ok(Math.abs(freedom.delta.support-(100*19/33-100*4/36))<1e-10);
+for(const row of comparison.rows){for(const side of [row.left,row.right]){assert.equal(STATES.reduce((n,s)=>n+side.counts[s],0),side.total);assert.ok(Math.abs(STATES.reduce((n,s)=>n+side.rates[s],0)-100)<1e-10);assert.equal(side.unknown,side.counts.unresolved+side.counts.unreviewed);}}
+const reverse=compareArticles(r6.atlas,r6.profiles,rightPath,leftPath);for(const row of comparison.rows)for(const s of STATES)assert.ok(Math.abs(row.delta[s]+reverse.rows.find(r=>r.id===row.id).delta[s])<1e-10);
+const ep=compareArticles(r6.atlas,r6.profiles,leftPath,rightPath,"epistemic");assert.equal(ep.rows.length,5);
+const incomplete=compareArticles(r5.atlas,r5.profiles,leftPath,rightPath);assert.equal(incomplete.rows.find(r=>r.id==="maintenance").left.rates.unreviewed,100);
+assert.throws(()=>compareArticles(r6.atlas,r6.profiles,leftPath,leftPath));assert.throws(()=>compareArticles(r6.atlas,r6.profiles,leftPath,"ukjent"));
+console.log("V47: to artikler, 30 akser, seks separate statusandeler, riktig nevner, differanser og usikkerhet.");
