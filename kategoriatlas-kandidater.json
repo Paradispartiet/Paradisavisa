@@ -4061,6 +4061,491 @@
         "sportsstatistikk:fotball-straffesparkkonkurranse-2025-26",
         "sportsstatistikk:fotball-indirekte-frispark-2025-26"
       ]
+    },
+    {
+      "id": "konfliktatlas:fredsoperasjoner-samtykke",
+      "atlas_id": "konfliktatlas",
+      "key": "fredsoperasjoner-samtykke",
+      "title": "Samtykke i FNs fredsbevarende operasjoner",
+      "topic": "Fredsoperasjoner",
+      "summary": "FNs fredsbevarende virksomhet bygger på samtykke fra de sentrale konfliktpartene. Samtykke kan være begrenset og må ikke forveksles med enighet om alle deler av mandatet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FN",
+          "url": "https://peacekeeping.un.org/en/principles-of-peacekeeping",
+          "supports": "Grunnprinsipp om samtykke; offisielt søkeutdrag"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:fredelig-tvisteloesning"
+      ]
+    },
+    {
+      "id": "konfliktatlas:fredsoperasjoner-upartiskhet",
+      "atlas_id": "konfliktatlas",
+      "key": "fredsoperasjoner-upartiskhet",
+      "title": "Upartiskhet i fredsoperasjoner",
+      "topic": "Fredsoperasjoner",
+      "summary": "FN skiller upartisk gjennomføring av mandatet fra passivitet eller nøytralitet overfor brudd på mandatet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FN",
+          "url": "https://peacekeeping.un.org/en/principles-of-peacekeeping",
+          "supports": "Grunnprinsipp om upartiskhet; offisielt søkeutdrag"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:fredsoperasjoner-samtykke"
+      ]
+    },
+    {
+      "id": "konfliktatlas:fredsoperasjoner-maktbruk",
+      "atlas_id": "konfliktatlas",
+      "key": "fredsoperasjoner-maktbruk",
+      "title": "Begrenset maktbruk i fredsbevaring",
+      "topic": "Fredsoperasjoner",
+      "summary": "FN beskriver begrenset maktbruk til selvforsvar og forsvar av mandatet som ett av fredsbevaringens grunnprinsipper. Fredsbevaring skal ikke likestilles med tvangsgjennomføring.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FN",
+          "url": "https://peacekeeping.un.org/en/principles-of-peacekeeping",
+          "supports": "Grunnprinsipp om maktbruk; offisielt søkeutdrag"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:fredsoperasjoner-upartiskhet",
+        "konfliktatlas:sikkerhetsraad-artikkel-39"
+      ]
+    },
+    {
+      "id": "konfliktatlas:fredsoperasjoner-flerdimensjonal",
+      "atlas_id": "konfliktatlas",
+      "key": "fredsoperasjoner-flerdimensjonal",
+      "title": "Flerdimensjonale fredsoperasjoner",
+      "topic": "Fredsoperasjoner",
+      "summary": "Fredsbevarende oppdrag kan etter mandatet omfatte politisk støtte, beskyttelse av sivile, menneskerettigheter, valgbistand og gjenoppbygging av rettsstatsinstitusjoner.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FN",
+          "url": "https://peacekeeping.un.org/en/what-is-peacekeeping",
+          "supports": "Oppgavene i moderne fredsoperasjoner; offisielt søkeutdrag"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:fredsoperasjoner-samtykke",
+        "konfliktatlas:fredsoperasjoner-maktbruk"
+      ]
+    },
+    {
+      "id": "konfliktatlas:unhcr-flyktningstatistikk",
+      "atlas_id": "konfliktatlas",
+      "key": "unhcr-flyktningstatistikk",
+      "title": "Flyktninger i UNHCRs statistikk",
+      "topic": "Tvangsfordrivelse",
+      "summary": "UNHCRs statistiske kategori omfatter personer anerkjent etter relevante internasjonale, regionale eller nasjonale beskyttelsesordninger. Den må leses med den konkrete tabellens avgrensning.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/definition",
+          "supports": "Definisjon av flyktninger"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "konfliktatlas:unhcr-asylsoekere",
+      "atlas_id": "konfliktatlas",
+      "key": "unhcr-asylsoekere",
+      "title": "Asylsøkere i UNHCRs statistikk",
+      "topic": "Tvangsfordrivelse",
+      "summary": "UNHCR bruker kategorien asylsøkere om personer som har søkt internasjonal beskyttelse og fortsatt venter på avgjørelse om flyktningstatus.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/definition",
+          "supports": "Definisjon av asylsøkere"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:unhcr-flyktningstatistikk"
+      ]
+    },
+    {
+      "id": "konfliktatlas:unhcr-internfordrevne",
+      "atlas_id": "konfliktatlas",
+      "key": "unhcr-internfordrevne",
+      "title": "Internt fordrevne",
+      "topic": "Tvangsfordrivelse",
+      "summary": "Internt fordrevne har måttet forlate bostedet uten å krysse en internasjonalt anerkjent statsgrense. Globale tall over konfliktfordrivelse må skilles fra statistikk over fordrivelse som følge av katastrofer.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/definition",
+          "supports": "Definisjon og statistisk avgrensning"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:unhcr-flyktningstatistikk"
+      ]
+    },
+    {
+      "id": "konfliktatlas:unhcr-annen-internasjonal-beskyttelse",
+      "atlas_id": "konfliktatlas",
+      "key": "unhcr-annen-internasjonal-beskyttelse",
+      "title": "Andre personer med internasjonalt beskyttelsesbehov",
+      "topic": "Tvangsfordrivelse",
+      "summary": "UNHCR innførte i rapporteringen for midten av 2022 en egen kategori for personer utenfor opprinnelseslandet som antas å trenge beskyttelse, men ikke allerede er registrert i de relevante øvrige kategoriene.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/",
+          "supports": "Metodikk: OIP-kategori"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:unhcr-flyktningstatistikk",
+        "konfliktatlas:unhcr-asylsoekere"
+      ]
+    },
+    {
+      "id": "konfliktatlas:unhcr-statsloshet",
+      "atlas_id": "konfliktatlas",
+      "key": "unhcr-statsloshet",
+      "title": "Statsløshet og fordrivelse",
+      "topic": "Tvangsfordrivelse",
+      "summary": "Statsløshet viser til fravær av statsborgerskap etter staters lovgivning. En statsløs person kan også være fordrevet, og kategoriene kan derfor ikke uten videre summeres.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/definition",
+          "supports": "Definisjon av statsløshet"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:unhcr-flyktningstatistikk"
+      ]
+    },
+    {
+      "id": "konfliktatlas:unhcr-beholdning-og-strom",
+      "atlas_id": "konfliktatlas",
+      "key": "unhcr-beholdning-og-strom",
+      "title": "Beholdnings- og strømningstall",
+      "topic": "Konfliktstatistikk",
+      "summary": "UNHCR skiller antall personer med en bestemt status ved årets slutt fra antall personer som gjennom året har fått en løsning, eksempelvis retur eller gjenbosetting. Årsbeholdninger skal ikke summeres som nye tilfeller.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/data-content",
+          "supports": "Data content: end-year population figures og solutions"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:unhcr-asylsoekere",
+        "konfliktatlas:unhcr-internfordrevne"
+      ]
+    },
+    {
+      "id": "konfliktatlas:unhcr-global-fordrivelse-2025",
+      "atlas_id": "konfliktatlas",
+      "key": "unhcr-global-fordrivelse-2025",
+      "title": "Global tvangsfordrivelse ved utgangen av 2025",
+      "topic": "Konfliktstatistikk",
+      "summary": "I UNHCRs tabell publisert med Mid-Year Trends 2026 er det globale totalanslaget ved utgangen av 2025 117,83 millioner. Dette er et revidert beholdningstall, ikke nye fordrivelser i året.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/about-unhcr/overview/figures-glance",
+          "supports": "Tabell: Global forced displacement trend, 2025; kildeversjon 17. november 2026"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:unhcr-beholdning-og-strom"
+      ]
+    },
+    {
+      "id": "konfliktatlas:unhcr-idmc-kilder",
+      "atlas_id": "konfliktatlas",
+      "key": "unhcr-idmc-kilder",
+      "title": "IDMC og UNHCRs globale tall over intern fordrivelse",
+      "topic": "Konfliktstatistikk",
+      "summary": "UNHCR bruker IDMCs globale statistikk for personer internt fordrevet av konflikt og vold. Dette er et annet dekningsgrunnlag enn bare personer som får direkte bistand fra UNHCR.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/data-content",
+          "supports": "Datakilder: IDMC"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:unhcr-internfordrevne",
+        "konfliktatlas:unhcr-beholdning-og-strom"
+      ]
+    },
+    {
+      "id": "konfliktatlas:sipri-militaerutgifter",
+      "atlas_id": "konfliktatlas",
+      "key": "sipri-militaerutgifter",
+      "title": "Militærutgifter som ressursmål",
+      "topic": "Konfliktstatistikk",
+      "summary": "SIPRI behandler militærutgifter som et mål på ressursinnsats, ikke som et direkte mål på militær kapasitet eller oppnådd sikkerhet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SIPRI",
+          "url": "https://www.sipri.org/databases/milex/sources-and-methods",
+          "supports": "Purpose of the data"
+        }
+      ],
+      "related_article": {
+        "title": "Norge har fortsatt en vei til Moskva – mens EU står på sidelinjen",
+        "url": "artikler/2026-11-11-norge-russland-eu-abu-dhabi.html",
+        "date": "2026-11-11"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "konfliktatlas:sipri-faste-priser",
+      "atlas_id": "konfliktatlas",
+      "key": "sipri-faste-priser",
+      "title": "Militærutgifter i faste priser",
+      "topic": "Konfliktstatistikk",
+      "summary": "SIPRI bruker prisjusterte dollarbeløp for å studere ressursbruk over tid. Den aktuelle databaseutgaven bruker 2024 som prisreferanseår.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SIPRI",
+          "url": "https://www.sipri.org/databases/milex/sources-and-methods",
+          "supports": "Methods; base year 2024"
+        }
+      ],
+      "related_article": {
+        "title": "Norge har fortsatt en vei til Moskva – mens EU står på sidelinjen",
+        "url": "artikler/2026-11-11-norge-russland-eu-abu-dhabi.html",
+        "date": "2026-11-11"
+      },
+      "related_candidates": [
+        "konfliktatlas:sipri-militaerutgifter"
+      ]
+    },
+    {
+      "id": "konfliktatlas:sipri-bnp-andel",
+      "atlas_id": "konfliktatlas",
+      "key": "sipri-bnp-andel",
+      "title": "Militærutgiftenes BNP-andel",
+      "topic": "Konfliktstatistikk",
+      "summary": "Militærutgifter som andel av BNP gir en omtrentlig indikator på hvor stor del av samfunnets økonomiske ressurser som brukes på militær virksomhet. Andelen må skilles fra utgiftsnivå i kroner eller dollar.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SIPRI",
+          "url": "https://www.sipri.org/databases/milex/sources-and-methods",
+          "supports": "Purpose of the data"
+        }
+      ],
+      "related_article": {
+        "title": "Norge har fortsatt en vei til Moskva – mens EU står på sidelinjen",
+        "url": "artikler/2026-11-11-norge-russland-eu-abu-dhabi.html",
+        "date": "2026-11-11"
+      },
+      "related_candidates": [
+        "konfliktatlas:sipri-militaerutgifter"
+      ]
+    },
+    {
+      "id": "konfliktatlas:sipri-revisjoner",
+      "atlas_id": "konfliktatlas",
+      "key": "sipri-revisjoner",
+      "title": "Revisjoner i militærutgiftsstatistikken",
+      "topic": "Konfliktstatistikk",
+      "summary": "SIPRI reviderer historiske tall når bedre kilder blir tilgjengelige. Sammenligninger bør derfor bruke én dokumentert databaseutgave i stedet for å kombinere tidligere pressemeldinger ukritisk.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SIPRI",
+          "url": "https://www.sipri.org/databases/milex",
+          "supports": "Databasens revisjonspraksis"
+        }
+      ],
+      "related_article": {
+        "title": "Norge har fortsatt en vei til Moskva – mens EU står på sidelinjen",
+        "url": "artikler/2026-11-11-norge-russland-eu-abu-dhabi.html",
+        "date": "2026-11-11"
+      },
+      "related_candidates": [
+        "konfliktatlas:sipri-faste-priser"
+      ]
+    },
+    {
+      "id": "konfliktatlas:ucdp-voldskategorier",
+      "atlas_id": "konfliktatlas",
+      "key": "ucdp-voldskategorier",
+      "title": "UCDPs kategorier for organisert vold",
+      "topic": "Konfliktstatistikk",
+      "summary": "UCDP publiserer separate datasett for statlig væpnet konflikt, ikke-statlig konflikt og ensidig vold. Kategoriene har egne definisjoner og måleenheter; konfliktantall er ikke det samme som hendelsesantall.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Uppsala Conflict Data Program",
+          "url": "https://ucdp.uu.se/downloads/",
+          "supports": "Dataset Download Center, kategoriene for organisert vold"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "konfliktatlas:ucdp-versjonering",
+      "atlas_id": "konfliktatlas",
+      "key": "ucdp-versjonering",
+      "title": "Versjonerte konfliktdata",
+      "topic": "Konfliktstatistikk",
+      "summary": "UCDP tilbyr nummererte utgaver av sine datasett, blant annet versjon 26.1 for ikke-statlige konflikter og ensidig vold. En statistikkserie må registrere datasettnavn og versjon.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Uppsala Conflict Data Program",
+          "url": "https://ucdp.uu.se/downloads/",
+          "supports": "UCDP Non-State Conflict og One-Sided Violence Dataset version 26.1"
+        }
+      ],
+      "related_article": {
+        "title": "Navi Pillay – et liv i den internasjonale rettens tjeneste",
+        "url": "artikler/2026-12-08-navi-pillay-fredspris-20261207.html",
+        "date": "2026-12-08"
+      },
+      "related_candidates": [
+        "konfliktatlas:ucdp-voldskategorier"
+      ]
     }
   ]
 }

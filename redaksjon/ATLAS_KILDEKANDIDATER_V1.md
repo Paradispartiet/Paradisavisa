@@ -45,3 +45,7 @@ Fire nye artikkelreferanser og 16 fagkandidater. Seks SSB-serier fra tabell 2 og
 ## Pulje 12 – kulturtilbud og idrettens organisering (15. desember 2026)
 
 To artikkelreferanser fra køen, 20 nye fagkandidater og 11 serier med 33 årspunkter fra SSBs Kulturtilbod, tabell 1–4. Nye oppføringer fra NB, NIF og IFABs daterte regelutgave 2025/26. NIFs medlemskapstall gjelder 2024 selv om årsrapporten heter 2025; rapporteringsdekning er dokumentert. Statistikkseriene skiller enheter, aldersgrupper og nominelle utgifter. Ingen AHA-produksjonsanalyse, ingen redaksjonell godkjenning. Statistikk vises i Nyhetsstats; Kunstatlasets egen side får også seriemodulen.
+
+## Pulje 13 – fredsoperasjoner og konfliktstatistikk (15. desember 2026)
+
+18 nye kildekandidater i Konfliktatlaset. FN-fredsbevaring bygger på offisielle søkeutdrag; UNHCRs definisjoner og tabeller og SIPRIs metodebeskrivelse ble kontrollert i tilgjengelig fulltekst; UCDP-datasett identifisert via offisiell nedlastingsside. Fire UNHCR-serier med 40 punkter fra samme publiserte tabellsnapshot (17. november 2026), bare årsavslutninger 2016–2025. Halvår 2026 er utelatt. Kategorier må ikke summeres til en egen global total. Omregning av avrundede persontall til millioner. Konfliktatlaset får egen statistikkvisning. Ingen godkjenning av avisens nyhetspåstander, ingen live AHA-analyse.
