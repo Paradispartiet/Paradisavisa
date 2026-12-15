@@ -239,3 +239,14 @@ assert.deepEqual(ext54Summary.articles.slice(8).map(a=>a.positions),[1530,540,66
 assert.deepEqual(ext54Summary.articles.slice(8).map(a=>a.medium),["Steigan.no","Steigan.no","Dagsavisen"]);
 assert.equal(ext54Summary.source_hash_verified,false);
 console.log("V54: 2730 nye posisjoner i tre signerte kommentarer; V53 bevart.");
+
+const ext55=JSON.parse(fs.readFileSync("medieobservatorium/verdiprofil-external-v55.json","utf8"));
+assert.deepEqual(ext55.articles.slice(0,11),ext54.articles);
+assert.equal(ext55.previous_blob,"ed2620cfc5058ec21c02c5556d58f0a7268361a6");
+const ext55Summary=summarizeExternal(ext55,r6.atlas,corpus);
+assert.equal(ext55Summary.articles.length,13);assert.equal(ext55Summary.units,282);assert.equal(ext55Summary.positions,8460);
+assert.deepEqual(ext55Summary.counts,{support:50,critique:2,mixed:0,none:8201,unresolved:207});
+assert.deepEqual(ext55Summary.articles.slice(11).map(a=>a.positions),[390,300]);
+assert.deepEqual(ext55Summary.articles.slice(11).map(a=>a.medium),["Vårt Land","Document.no"]);
+assert.equal(ext55Summary.source_hash_verified,false);
+console.log("V55: 690 nye posisjoner i to avgrensede kommentarer; V54 bevart.");
