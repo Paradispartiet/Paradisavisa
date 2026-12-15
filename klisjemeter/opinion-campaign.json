@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_date": "2026-12-13",
+  "checked_date": "2026-12-14",
   "target": 100,
-  "selection": "Pilot: de to første lederartiklene og de to første kommentarene med eksplisitt egen redaksjonell rolle på hver av de tilgjengelige meningsoversiktene, i kildeorden. Eksterne skribenter utelatt. Ikke et representativt utvalg. Ingen erstatning av utilgjengelige tekster. V18: første to i hver separat sjangeroversikt for BT; Dagsavisen første to ledere og første to dokumenterte interne kommentatorer. BT-uttrekket er eldre enn øvrige aviser. Ikke sammenlign perioder. V19: Dagsavisens lederoversikt plass 3–7, alle beholdt; fire ytterligere kommentarer med dokumentert redaksjonell rolle fra kommentaroversikten. Kommentarutvalget er ikke dokumentert som uttømmende fortløpende utvalg. V20: en supplerende ABC Nyheter-kommentar identifisert i nettsøk; ikke en fortløpende eller representativ sekvens. V22: fem supplerende signerte kommentarer identifisert ved nettsøk, ikke uttømmende kildeorden; ABC Nyheter, Journalisten og Dagens Perspektiv. Eldre ABC-tekst brukes bare i pilot, ikke samme-periode-sammenligning. V23: fire supplerende kommentarer fra nettsøk, ikke en fortløpende sekvens. Vårt Land er fra oktober; Journalistens flerdelte spalte avventer avgrensning; Subjekts Pluss-tekster ikke målt. V24: ny supplerende ABC Nyheter-kommentar fra oktober og Vårt Land-kommentar fra september (betalingsmur). Journalisten sin registrerte spalte måles nå avgrenset til hovedkommentaren, ikke de etterfølgende separate nyhetsbrevdelene. Ingen sammenligning på tvers av datoer.",
+  "selection": "Pilot: de to første lederartiklene og de to første kommentarene med eksplisitt egen redaksjonell rolle på hver av de tilgjengelige meningsoversiktene, i kildeorden. Eksterne skribenter utelatt. Ikke et representativt utvalg. Ingen erstatning av utilgjengelige tekster. V18: første to i hver separat sjangeroversikt for BT; Dagsavisen første to ledere og første to dokumenterte interne kommentatorer. BT-uttrekket er eldre enn øvrige aviser. Ikke sammenlign perioder. V19: Dagsavisens lederoversikt plass 3–7, alle beholdt; fire ytterligere kommentarer med dokumentert redaksjonell rolle fra kommentaroversikten. Kommentarutvalget er ikke dokumentert som uttømmende fortløpende utvalg. V20: en supplerende ABC Nyheter-kommentar identifisert i nettsøk; ikke en fortløpende eller representativ sekvens. V22: fem supplerende signerte kommentarer identifisert ved nettsøk, ikke uttømmende kildeorden; ABC Nyheter, Journalisten og Dagens Perspektiv. Eldre ABC-tekst brukes bare i pilot, ikke samme-periode-sammenligning. V23: fire supplerende kommentarer fra nettsøk, ikke en fortløpende sekvens. Vårt Land er fra oktober; Journalistens flerdelte spalte avventer avgrensning; Subjekts Pluss-tekster ikke målt. V24: ny supplerende ABC Nyheter-kommentar fra oktober og Vårt Land-kommentar fra september (betalingsmur). Journalisten sin registrerte spalte måles nå avgrenset til hovedkommentaren, ikke de etterfølgende separate nyhetsbrevdelene. Ingen sammenligning på tvers av datoer. V25, 14.12.2026: Dagsavisens lederoversikt plass 8–10 (første sju beholdt), én aktuell signert kommentar og fire DN-kommentarer fra søk (ikke fortløpende DN-utvalg).",
   "method": "Mål leder og kommentar separat. Dokumenter rolle, dato, kilde og fullteksttilgang; avklar rett til systematisk analyse. Lønnsforhold er ikke dokumentert av byline. Ingen måling av betalingsmur-utdrag. Direkte sitater skilles ut; kandidater kontekstkontrolleres. Nyhetskampanjen fra V16 er separat. Åpen enkeltartikkel kan undersøkes manuelt i avgrenset pilot; ingen systematisk innhenting eller rettighetsavtale påstått.",
   "outlets": [
     {
@@ -72,6 +72,13 @@
       "role_source": "https://subjekt.no/profiler/danbychoi/",
       "status": "pilot",
       "note": "Kulturmedium, separat fra riksavisene. Pluss-artikler ikke målt."
+    },
+    {
+      "name": "Dagens Næringsliv",
+      "source": "https://www.dn.no/kommentar",
+      "role_source": "https://www.dn.no/kommentar/helse/tannleger/regjeringen/tannhelsereform-full-av-hull/2-1-2084141",
+      "status": "pilot",
+      "note": "Fire supplerende signerte kommentarer fra søk 14.12. Brødtekst ikke tilgjengelig i oppslaget. Ikke et representativt utvalg."
     }
   ],
   "articles": [
@@ -555,6 +562,123 @@
       "role_source": "https://www.vl.no/meninger/er-denne-gjengen-virkelig-helt-enige-om-alt/10535584",
       "access": "paywall",
       "status": "unmeasured"
+    },
+    {
+      "medium": "Dagsavisen",
+      "genre": "Leder",
+      "rank": 8,
+      "title": "LO vs. Arbeiderpartiet",
+      "url": "https://www.dagsavisen.no/kommentar/lo-vs-arbeiderpartiet/10635750",
+      "published": "2026-11-16",
+      "author": null,
+      "role": "Dagsavisen mener",
+      "role_source": "https://www.dagsavisen.no/kommentar/lo-vs-arbeiderpartiet/10635750",
+      "access": "open_manual",
+      "status": "unmeasured",
+      "checked_date": "2026-12-14"
+    },
+    {
+      "medium": "Dagsavisen",
+      "genre": "Leder",
+      "rank": 9,
+      "title": "Verftsarbeiderne trygler Ap",
+      "url": "https://www.dagsavisen.no/lederartikler/verftsarbeiderne-trygler-ap/10621691",
+      "published": "2026-11-06",
+      "author": null,
+      "role": "Dagsavisen mener",
+      "role_source": "https://www.dagsavisen.no/lederartikler/verftsarbeiderne-trygler-ap/10621691",
+      "access": "open_manual",
+      "status": "unmeasured",
+      "checked_date": "2026-12-14"
+    },
+    {
+      "medium": "Dagsavisen",
+      "genre": "Leder",
+      "rank": 10,
+      "title": "David mot Meta",
+      "url": "https://www.dagsavisen.no/kommentar/david-mot-meta/10611581",
+      "published": "2026-11-02",
+      "author": null,
+      "role": "Dagsavisen mener",
+      "role_source": "https://www.dagsavisen.no/kommentar/david-mot-meta/10611581",
+      "access": "open_manual",
+      "status": "unmeasured",
+      "checked_date": "2026-12-14"
+    },
+    {
+      "medium": "Dagens Næringsliv",
+      "genre": "Kommentar",
+      "rank": 1,
+      "title": "Tannhelsereform full av hull",
+      "url": "https://www.dn.no/kommentar/helse/tannleger/regjeringen/tannhelsereform-full-av-hull/2-1-2084141",
+      "published": "2026-12-10",
+      "author": "Anita Hoemsnes",
+      "role": "Kommentator i Dagens Næringsliv",
+      "role_source": "https://www.dn.no/kommentar/helse/tannleger/regjeringen/tannhelsereform-full-av-hull/2-1-2084141",
+      "access": "permission_pending",
+      "status": "unmeasured",
+      "checked_date": "2026-12-14",
+      "access_note": "Originaloppslaget viser byline, ingress og abonnementslenker, men ikke brødtekst. Ikke dokumentert at betalingsmur er eneste årsak; må avklare tilgang før måling."
+    },
+    {
+      "medium": "Dagens Næringsliv",
+      "genre": "Kommentar",
+      "rank": 2,
+      "title": "Fra stolthet til fordom",
+      "url": "https://www.dn.no/kommentar/nobelprisen/donald-trump/oljefondet/fra-stolthet-til-fordom/2-1-2085856",
+      "published": "2026-12-09",
+      "author": "Sverre Strandhagen",
+      "role": "Kommentator i Dagens Næringsliv",
+      "role_source": "https://www.dn.no/kommentar/nobelprisen/donald-trump/oljefondet/fra-stolthet-til-fordom/2-1-2085856",
+      "access": "permission_pending",
+      "status": "unmeasured",
+      "checked_date": "2026-12-14",
+      "access_note": "Originaloppslaget viser byline, ingress og abonnementslenker, men ikke brødtekst. Ikke dokumentert at betalingsmur er eneste årsak; må avklare tilgang før måling."
+    },
+    {
+      "medium": "Dagens Næringsliv",
+      "genre": "Kommentar",
+      "rank": 3,
+      "title": "Selv de mektigste KI-konger får ikke alltid viljen sin",
+      "url": "https://www.dn.no/kommentar/selv-de-mektigste-ki-konger-far-ikke-alltid-viljen-sin/2-1-2085714",
+      "published": "2026-12-09",
+      "author": "Bård Bjerkholt",
+      "role": "Kommentator i Dagens Næringsliv",
+      "role_source": "https://www.dn.no/kommentar/selv-de-mektigste-ki-konger-far-ikke-alltid-viljen-sin/2-1-2085714",
+      "access": "permission_pending",
+      "status": "unmeasured",
+      "checked_date": "2026-12-14",
+      "access_note": "Originaloppslaget viser byline, ingress og abonnementslenker, men ikke brødtekst. Ikke dokumentert at betalingsmur er eneste årsak; må avklare tilgang før måling."
+    },
+    {
+      "medium": "Dagens Næringsliv",
+      "genre": "Kommentar",
+      "rank": 4,
+      "title": "Jul i høyresvingen",
+      "url": "https://www.dn.no/kommentar/jul-i-hoyresvingen/2-1-2085261",
+      "published": "2026-12-08",
+      "author": "Simen Ekern",
+      "role": "Kommentator i Dagens Næringsliv",
+      "role_source": "https://www.dn.no/kommentar/jul-i-hoyresvingen/2-1-2085261",
+      "access": "permission_pending",
+      "status": "unmeasured",
+      "checked_date": "2026-12-14",
+      "access_note": "Originaloppslaget viser byline, ingress og abonnementslenker, men ikke brødtekst. Ikke dokumentert at betalingsmur er eneste årsak; må avklare tilgang før måling."
+    },
+    {
+      "medium": "Dagsavisen",
+      "genre": "Kommentar",
+      "rank": 7,
+      "title": "Grønn makt",
+      "url": "https://www.dagsavisen.no/kommentar/gronn-makt/10672325",
+      "published": "2026-12-13",
+      "author": "Lars West Johnsen",
+      "role": "Sjefredaktør",
+      "role_source": "https://www.dagsavisen.no/kommentar/gronn-makt/10672325",
+      "access": "paywall",
+      "status": "unmeasured",
+      "checked_date": "2026-12-14",
+      "access_note": "Originalside krever aktivt abonnement."
     }
   ]
 }

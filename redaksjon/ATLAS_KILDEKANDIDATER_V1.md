@@ -21,3 +21,15 @@
 ## Pulje 6 – 14. desember 2026
 
 Åtte nye fagkandidater med kildebelegg fra FN, Finansdepartementet, SSB, Nasjonalbiblioteket og UCI. FN, SSB og UCI er kontrollert mot offisielle søkeutdrag; Finansdepartementets og Nasjonalbibliotekets overordnede sider er også lest i tilgjengelig fulltekst. Nyhetsstats kan eksportere versjonert redaksjonell kontekst per atlas eller samlet, med separat status for kandidater, godkjente poster og historiske data. Eksport er ikke en import i AHA eller et analysekall. Originalkilder må kontrolleres før analyse.
+
+## Pulje 7 – 14. desember 2026
+
+12 nye manuelt kildeundersøkte kandidater fra FN, NVE, SSB, Nasjonalbiblioteket og NIF. Nasjonalbibliotekets avisspesifikke veiledning er brukt, ikke den generelle siden om trykt materiale, som gir avvikende eksemplartall. Tre nye historiske fjernvarmeserier med 30 datapunkter er avlest fra SSBs tabell 2; fotnoter om revisjoner, Svalbard og forbruksgrupper følger med. Egen balansetest tillater maksimalt 1 GWh avrundingsavvik. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning er utført.
+
+## Pulje 8 – fjernvarmepris og kulturbevaring
+
+15 fagkandidater fra FN, SSB, Nasjonalbiblioteket, IFAB og FIFA. FIFA-kvinneturneringen er kontrollert mot offisielle søkeutdrag, øvrige oppføringer mot tilgjengelig kildetekst/utdrag. Kartspesifikk NB-veiledning er brukt fremfor generell oversikt som gir avvikende eksemplartall. Fotballreglene er eksplisitt avgrenset til 2025/26. Fem nye serier, 50 datapunkter, fra SSBs tabell 3. Nominelle priser uten mva, nettets lengde i km; ikke beregn samlede priser som uvektet gjennomsnitt av grupper. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning.
+
+## Pulje 9 – 15. desember 2026
+
+Samordner V11/V12 med gjeldende main, inkludert nettbrettarbeidsrommets CI. 14 nye manuelt undersøkte fagkandidater, totalt 100. FN-kildene er offisielle søkeutdrag, øvrige nye oppføringer er kontrollert i tilgjengelig kildetekst. To nye SSB-forbruksserier, 20 datapunkter. Ingen automatisert AHA-produksjonsanalyse eller redaksjonell godkjenning. Tidligere kandidater og serier er bevart byteidentisk på oppføringsnivå.
