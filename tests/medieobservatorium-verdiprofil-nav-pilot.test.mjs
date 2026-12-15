@@ -138,3 +138,21 @@ const ep=compareArticles(r6.atlas,r6.profiles,leftPath,rightPath,"epistemic");as
 const incomplete=compareArticles(r5.atlas,r5.profiles,leftPath,rightPath);assert.equal(incomplete.rows.find(r=>r.id==="maintenance").left.rates.unreviewed,100);
 assert.throws(()=>compareArticles(r6.atlas,r6.profiles,leftPath,leftPath));assert.throws(()=>compareArticles(r6.atlas,r6.profiles,leftPath,"ukjent"));
 console.log("V47: to artikler, 30 akser, seks separate statusandeler, riktig nevner, differanser og usikkerhet.");
+
+const {publicationDate,timeline}=await import("../medieobservatorium/verdiprofil-timeline.mjs");
+assert.deepEqual(r6.profiles.map(p=>p.published),["2026-11-17","2026-11-16"]);
+assert.equal(publicationDate('<meta property="article:published_time" content="2026-02-30">'),null);
+assert.equal(publicationDate('<meta property="article:modified_time" content="2026-12-01">'),null);
+assert.equal(publicationDate('<meta property="article:published_time" content="2026-11-16"><meta property="article:published_time" content="2026-11-17">'),null);
+const series=timeline(r6.atlas,r6.profiles,"freedom");
+assert.equal(series.points.length,1);assert.equal(series.points[0].period,"2026-11");assert.equal(series.points[0].units,69);assert.equal(series.points[0].articles.length,2);
+assert.equal(series.points[0].counts.support,23);assert.ok(Math.abs(series.points[0].rates.support-100*23/69)<1e-10);
+assert.equal(series.trend_verified,false);assert.equal(series.score,null);assert.equal(series.representative,false);
+assert.equal(timeline(r6.atlas,r6.profiles,"freedom","quarter").points[0].period,"2026-Q4");
+assert.equal(timeline(r6.atlas,r6.profiles,"freedom","year").points[0].period,"2026");
+const artificial=structuredClone(r6.profiles);artificial[1].published="2026-08-16";
+assert.deepEqual(timeline(r6.atlas,artificial,"freedom").points.map(p=>p.period),["2026-08","2026-11"]);
+artificial[1].published=null;assert.equal(timeline(r6.atlas,artificial,"freedom").undated.length,1);
+assert.equal(timeline(r5.atlas,r5.profiles,"maintenance").points[0].counts.unreviewed,69);
+assert.throws(()=>timeline(r6.atlas,r6.profiles,"freedom","week"));assert.throws(()=>timeline(r6.atlas,[...r6.profiles,r6.profiles[0]],"freedom"));
+console.log("V48: publiseringsdatoer fra originaler, måned/kvartal/år, vektede andeler, manglende perioder og usikkerhet; ingen trend påstått.");
