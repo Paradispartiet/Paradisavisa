@@ -228,3 +228,14 @@ assert.deepEqual(ext53Summary.articles.slice(5).map(a=>a.positions),[810,990,111
 assert.ok(ext53Summary.articles.slice(5).every(a=>a.genre==="Kommentar"&&a.author==="Thomas Vermes"&&a.medium==="ABC Nyheter"));
 assert.equal(ext53Summary.source_hash_verified,false);
 console.log("V53: 2910 nye posisjoner i tre signerte kommentarer; tidligere profiler bevart.");
+
+const ext54=JSON.parse(fs.readFileSync("medieobservatorium/verdiprofil-external-v54.json","utf8"));
+assert.deepEqual(ext54.articles.slice(0,8),ext53.articles);
+assert.equal(ext54.previous_blob,"353250efb8fc800d08ca2440e12cb14d513362a6");
+const ext54Summary=summarizeExternal(ext54,r6.atlas,corpus);
+assert.equal(ext54Summary.articles.length,11);assert.equal(ext54Summary.units,259);assert.equal(ext54Summary.positions,7770);
+assert.deepEqual(ext54Summary.counts,{support:38,critique:2,mixed:0,none:7566,unresolved:164});
+assert.deepEqual(ext54Summary.articles.slice(8).map(a=>a.positions),[1530,540,660]);
+assert.deepEqual(ext54Summary.articles.slice(8).map(a=>a.medium),["Steigan.no","Steigan.no","Dagsavisen"]);
+assert.equal(ext54Summary.source_hash_verified,false);
+console.log("V54: 2730 nye posisjoner i tre signerte kommentarer; V53 bevart.");
