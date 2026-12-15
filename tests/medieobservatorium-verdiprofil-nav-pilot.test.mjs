@@ -93,3 +93,34 @@ const partial=atlasDistribution(r5.atlas,r5.profiles);assert.equal(partial.total
 assert.throws(()=>atlasDistribution(r6.atlas,r6.profiles,"ukjent"));assert.throws(()=>atlasDistribution(r6.atlas,r6.profiles,"all","ukjent"));
 const broken=structuredClone(r6.profiles);broken[0].summary.axes[0].none++;assert.throws(()=>atlasDistribution(r6.atlas,broken));
 console.log("V45: 30 akser, fire verdifamilier, to artikkelfiltre, full statusfordeling uten totalskår.");
+
+const {reviewPacket,readReviewPacket,unresolvedQueue,compareReview}=await import("../medieobservatorium/verdiprofil-review.mjs");
+const queue=unresolvedQueue(r6.profiles);assert.equal(queue.length,50);
+assert.equal(new Set(queue.map(q=>q.path+":"+q.unit+":"+q.axis)).size,50);
+for(const p of r6.profiles){
+ const before=JSON.stringify(p.profile);
+ const packet=await reviewPacket(p,webcrypto),parsed=await readReviewPacket(packet,webcrypto);
+ assert.equal(packet.positions,p.profile.source.units*30);
+ assert.equal(parsed.text,p.text);
+ assert.equal(parsed.meta.title,p.profile.source.title);
+ assert.deepEqual(Object.keys(packet).sort(),["schema","method","atlas_blob","source","text","instructions","positions"].sort());
+ assert.equal(Object.hasOwn(packet,"rows"),false);assert.equal(Object.hasOwn(packet,"priority"),false);
+ await assert.rejects(readReviewPacket({...packet,text:packet.text+" endret"},webcrypto));
+ await assert.rejects(readReviewPacket({...packet,positions:1},webcrypto));
+ await assert.rejects(readReviewPacket({...packet,atlas_blob:"0".repeat(40)},webcrypto));
+ const copy=await compareReview(p,p.profile,webcrypto);
+ assert.equal(copy.counts.bothReviewed,p.profile.rows.length);
+ assert.equal(copy.counts.differentResolved,0);
+ assert.equal(copy.independence_verified,false);assert.equal(copy.score,null);
+ const partial=structuredClone(p.profile);partial.rows=partial.rows.slice(0,1);
+ const report=await compareReview(p,partial,webcrypto);
+ assert.equal(report.counts.bothReviewed,1);assert.equal(report.counts.oneReviewed,p.profile.rows.length-1);
+ assert.equal(report.priority.length,p.profile.rows.filter(x=>x.state==="unresolved").length);
+ const different=structuredClone(p.profile);
+ const index=different.rows.findIndex(x=>x.state==="support");assert.ok(index>=0);
+ different.rows[index]={...different.rows[index],state:"none",evidence:[],note:"Konstruert avvik i regresjonstest, ikke en virkelig vurdering.",alternative:"Kun test av at en avvikende vurdering registreres."};
+ const disagreement=await compareReview(p,different,webcrypto);assert.equal(disagreement.counts.differentResolved,1);assert.equal(disagreement.differences.length,1);
+ await assert.rejects(compareReview(p,{...p.profile,source:{...p.profile.source,scope:"En annen avgrensning enn originalen."}},webcrypto));
+ assert.equal(JSON.stringify(p.profile),before);
+}
+console.log("V46: 50 prioriterte posisjoner, to ukodede pakker, kildehash, separat import og avviksrapport; ingen autentisert dobbeltkoding.");
