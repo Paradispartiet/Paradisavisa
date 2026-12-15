@@ -49,3 +49,7 @@ To artikkelreferanser fra køen, 20 nye fagkandidater og 11 serier med 33 årspu
 ## Pulje 13 – fredsoperasjoner og konfliktstatistikk (15. desember 2026)
 
 18 nye kildekandidater i Konfliktatlaset. FN-fredsbevaring bygger på offisielle søkeutdrag; UNHCRs definisjoner og tabeller og SIPRIs metodebeskrivelse ble kontrollert i tilgjengelig fulltekst; UCDP-datasett identifisert via offisiell nedlastingsside. Fire UNHCR-serier med 40 punkter fra samme publiserte tabellsnapshot (17. november 2026), bare årsavslutninger 2016–2025. Halvår 2026 er utelatt. Kategorier må ikke summeres til en egen global total. Omregning av avrundede persontall til millioner. Konfliktatlaset får egen statistikkvisning. Ingen godkjenning av avisens nyhetspåstander, ingen live AHA-analyse.
+
+## Pulje 14 – kulturbruk, museumsressurser og idrettsdeltakelse (15. desember 2026)
+
+18 fagkandidater kontrollert mot SSBs åpne tabelltekst og IFAB-regel 15 i 2025/26-utgaven. 17 nye historiske serier med 103 datapunkter: kulturbarometer, museumsårsverk og besøk før metodebruddet, idrettslag og medlemskap. Kulturbarometerets designendring fra 2021 og museumstabellens metodebrudd i 2025 er eksplisitt merket. Medlemskapstall bevarer SSB-tabellens publiserte årsetikett; ingen sammenslåing med årsrapportenes andre avgrensninger. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning.

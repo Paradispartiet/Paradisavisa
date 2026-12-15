@@ -1579,6 +1579,741 @@
         "konfliktatlas:unhcr-asylsoekere",
         "konfliktatlas:unhcr-beholdning-og-strom"
       ]
+    },
+    {
+      "id": "kulturbarometer-bibliotek-2016-2025",
+      "atlas_id": "kunstatlas",
+      "title": "Bruk av folkebibliotek",
+      "unit": "prosent",
+      "coverage": "Utvalgte undersøkelsesår. Andel personer fra 9 år og oppover med bruk siste 12 måneder. Undersøkelsesdesign endret fra 2021; pandemien påvirket tilgang i 2021. Ikke administrative besøkstall.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+        "reference": "Tabell 1: Bruk av folkebibliotek",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 46
+        },
+        {
+          "year": 2021,
+          "value": 37
+        },
+        {
+          "year": 2023,
+          "value": 44
+        },
+        {
+          "year": 2025,
+          "value": 49
+        }
+      ],
+      "related_candidates": [
+        "kunstatlas:kulturbarometer-bibliotek"
+      ]
+    },
+    {
+      "id": "kulturbarometer-teater-2016-2025",
+      "atlas_id": "kunstatlas",
+      "title": "Teater, musikal eller revy",
+      "unit": "prosent",
+      "coverage": "Utvalgte undersøkelsesår. Andel personer fra 9 år og oppover med bruk siste 12 måneder. Undersøkelsesdesign endret fra 2021; pandemien påvirket tilgang i 2021. Ikke administrative besøkstall.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+        "reference": "Tabell 1: Teater, musikal eller revy",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 50
+        },
+        {
+          "year": 2021,
+          "value": 16
+        },
+        {
+          "year": 2023,
+          "value": 38
+        },
+        {
+          "year": 2025,
+          "value": 37
+        }
+      ],
+      "related_candidates": [
+        "kunstatlas:kulturbarometer-scenekunst"
+      ]
+    },
+    {
+      "id": "kulturbarometer-opera-2016-2025",
+      "atlas_id": "kunstatlas",
+      "title": "Opera",
+      "unit": "prosent",
+      "coverage": "Utvalgte undersøkelsesår. Andel personer fra 9 år og oppover med bruk siste 12 måneder. Undersøkelsesdesign endret fra 2021; pandemien påvirket tilgang i 2021. Ikke administrative besøkstall.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+        "reference": "Tabell 1: Opera",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 8
+        },
+        {
+          "year": 2021,
+          "value": 3
+        },
+        {
+          "year": 2023,
+          "value": 7
+        },
+        {
+          "year": 2025,
+          "value": 8
+        }
+      ],
+      "related_candidates": [
+        "kunstatlas:kulturbarometer-scenekunst"
+      ]
+    },
+    {
+      "id": "kulturbarometer-dans-2016-2025",
+      "atlas_id": "kunstatlas",
+      "title": "Ballett og danseforestilling",
+      "unit": "prosent",
+      "coverage": "Utvalgte undersøkelsesår. Andel personer fra 9 år og oppover med bruk siste 12 måneder. Undersøkelsesdesign endret fra 2021; pandemien påvirket tilgang i 2021. Ikke administrative besøkstall.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+        "reference": "Tabell 1: Ballett og danseforestilling",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 14
+        },
+        {
+          "year": 2021,
+          "value": 5
+        },
+        {
+          "year": 2023,
+          "value": 13
+        },
+        {
+          "year": 2025,
+          "value": 14
+        }
+      ],
+      "related_candidates": [
+        "kunstatlas:kulturbarometer-scenekunst"
+      ]
+    },
+    {
+      "id": "kulturbarometer-museum-2016-2025",
+      "atlas_id": "kunstatlas",
+      "title": "Museumsbruk",
+      "unit": "prosent",
+      "coverage": "Utvalgte undersøkelsesår. Andel personer fra 9 år og oppover med bruk siste 12 måneder. Undersøkelsesdesign endret fra 2021; pandemien påvirket tilgang i 2021. Ikke administrative besøkstall.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+        "reference": "Tabell 1: Museumsbruk",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 44
+        },
+        {
+          "year": 2021,
+          "value": 29
+        },
+        {
+          "year": 2023,
+          "value": 45
+        },
+        {
+          "year": 2025,
+          "value": 46
+        }
+      ],
+      "related_candidates": [
+        "kunstatlas:kulturbarometer-museum-kunst"
+      ]
+    },
+    {
+      "id": "kulturbarometer-kunstutstilling-2016-2025",
+      "atlas_id": "kunstatlas",
+      "title": "Kunstutstilling",
+      "unit": "prosent",
+      "coverage": "Utvalgte undersøkelsesår. Andel personer fra 9 år og oppover med bruk siste 12 måneder. Undersøkelsesdesign endret fra 2021; pandemien påvirket tilgang i 2021. Ikke administrative besøkstall.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+        "reference": "Tabell 1: Kunstutstilling",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 36
+        },
+        {
+          "year": 2021,
+          "value": 18
+        },
+        {
+          "year": 2023,
+          "value": 25
+        },
+        {
+          "year": 2025,
+          "value": 26
+        }
+      ],
+      "related_candidates": [
+        "kunstatlas:kulturbarometer-museum-kunst"
+      ]
+    },
+    {
+      "id": "kulturbarometer-konsert-2016-2025",
+      "atlas_id": "kunstatlas",
+      "title": "Konsertbruk",
+      "unit": "prosent",
+      "coverage": "Utvalgte undersøkelsesår. Andel personer fra 9 år og oppover med bruk siste 12 måneder. Undersøkelsesdesign endret fra 2021; pandemien påvirket tilgang i 2021. Ikke administrative besøkstall.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+        "reference": "Tabell 1: Konsertbruk",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 62
+        },
+        {
+          "year": 2021,
+          "value": 23
+        },
+        {
+          "year": 2023,
+          "value": 58
+        },
+        {
+          "year": 2025,
+          "value": 60
+        }
+      ],
+      "related_candidates": [
+        "kunstatlas:kulturbarometer-konsert-festival"
+      ]
+    },
+    {
+      "id": "kulturbarometer-festival-2016-2025",
+      "atlas_id": "kunstatlas",
+      "title": "Festivalbruk",
+      "unit": "prosent",
+      "coverage": "Utvalgte undersøkelsesår. Andel personer fra 9 år og oppover med bruk siste 12 måneder. Undersøkelsesdesign endret fra 2021; pandemien påvirket tilgang i 2021. Ikke administrative besøkstall.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+        "reference": "Tabell 1: Festivalbruk",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 32
+        },
+        {
+          "year": 2021,
+          "value": 8
+        },
+        {
+          "year": 2023,
+          "value": 29
+        },
+        {
+          "year": 2025,
+          "value": 32
+        }
+      ],
+      "related_candidates": [
+        "kunstatlas:kulturbarometer-konsert-festival"
+      ]
+    },
+    {
+      "id": "kulturbarometer-idrettsarrangement-2016-2025",
+      "atlas_id": "sportsstatistikk",
+      "title": "Besøk på idrettsarrangementer",
+      "unit": "prosent",
+      "coverage": "Utvalgte undersøkelsesår. Andel personer fra 9 år og oppover med bruk siste 12 måneder. Undersøkelsesdesign endret fra 2021; pandemien påvirket tilgang i 2021. Ikke administrative besøkstall.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+        "reference": "Tabell 1, idrettsarrangement",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2016,
+          "value": 55
+        },
+        {
+          "year": 2021,
+          "value": 29
+        },
+        {
+          "year": 2023,
+          "value": 48
+        },
+        {
+          "year": 2025,
+          "value": 49
+        }
+      ],
+      "related_candidates": [
+        "sportsstatistikk:idrett-arrangement-kulturbarometer"
+      ]
+    },
+    {
+      "id": "museum-aarsverk-totalt-2015-2025",
+      "atlas_id": "kunstatlas",
+      "title": "Museer – årsverk i alt",
+      "unit": "årsverk",
+      "coverage": "Rapporterte årsverk 2015–2025. Variasjon i rapporterende museumsenheter påvirker sammenlignbarhet. Årsverk er ikke personer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/museum-og-samlingar",
+        "reference": "Tabell 2: Museer – årsverk i alt",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2015,
+          "value": 4213.1
+        },
+        {
+          "year": 2016,
+          "value": 4150.7
+        },
+        {
+          "year": 2017,
+          "value": 4169
+        },
+        {
+          "year": 2018,
+          "value": 4244
+        },
+        {
+          "year": 2019,
+          "value": 4440
+        },
+        {
+          "year": 2020,
+          "value": 4310
+        },
+        {
+          "year": 2021,
+          "value": 4568
+        },
+        {
+          "year": 2022,
+          "value": 4857
+        },
+        {
+          "year": 2023,
+          "value": 4826.3
+        },
+        {
+          "year": 2024,
+          "value": 4831.3
+        },
+        {
+          "year": 2025,
+          "value": 4799.3
+        }
+      ],
+      "related_candidates": [
+        "kunstatlas:museum-aarsverk"
+      ]
+    },
+    {
+      "id": "museum-aarsverk-lonnet-2015-2025",
+      "atlas_id": "kunstatlas",
+      "title": "Museer – lønnede årsverk",
+      "unit": "årsverk",
+      "coverage": "Rapporterte årsverk 2015–2025. Variasjon i rapporterende museumsenheter påvirker sammenlignbarhet. Årsverk er ikke personer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/museum-og-samlingar",
+        "reference": "Tabell 2: Museer – lønnede årsverk",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2015,
+          "value": 4015.1
+        },
+        {
+          "year": 2016,
+          "value": 3954.8
+        },
+        {
+          "year": 2017,
+          "value": 3966
+        },
+        {
+          "year": 2018,
+          "value": 4056
+        },
+        {
+          "year": 2019,
+          "value": 4213
+        },
+        {
+          "year": 2020,
+          "value": 4173
+        },
+        {
+          "year": 2021,
+          "value": 4404
+        },
+        {
+          "year": 2022,
+          "value": 4645
+        },
+        {
+          "year": 2023,
+          "value": 4626.3
+        },
+        {
+          "year": 2024,
+          "value": 4621.1
+        },
+        {
+          "year": 2025,
+          "value": 4557.5
+        }
+      ],
+      "related_candidates": [
+        "kunstatlas:museum-aarsverk"
+      ]
+    },
+    {
+      "id": "museum-aarsverk-fast-2015-2025",
+      "atlas_id": "kunstatlas",
+      "title": "Museer – årsverk i faste stillinger",
+      "unit": "årsverk",
+      "coverage": "Rapporterte årsverk 2015–2025. Variasjon i rapporterende museumsenheter påvirker sammenlignbarhet. Årsverk er ikke personer.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/museum-og-samlingar",
+        "reference": "Tabell 2: Museer – årsverk i faste stillinger",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2015,
+          "value": 3085.4
+        },
+        {
+          "year": 2016,
+          "value": 3069.2
+        },
+        {
+          "year": 2017,
+          "value": 3109
+        },
+        {
+          "year": 2018,
+          "value": 3169
+        },
+        {
+          "year": 2019,
+          "value": 3307
+        },
+        {
+          "year": 2020,
+          "value": 3359
+        },
+        {
+          "year": 2021,
+          "value": 3516
+        },
+        {
+          "year": 2022,
+          "value": 3683
+        },
+        {
+          "year": 2023,
+          "value": 3710.8
+        },
+        {
+          "year": 2024,
+          "value": 3774.9
+        },
+        {
+          "year": 2025,
+          "value": 3739.8
+        }
+      ],
+      "related_candidates": [
+        "kunstatlas:museum-aarsverk"
+      ]
+    },
+    {
+      "id": "museum-besok-2023-2024",
+      "atlas_id": "kunstatlas",
+      "title": "Museumsbesøk før metodebruddet",
+      "unit": "besøk",
+      "coverage": "Avgrenset til 2023–2024. 2025 utelatt på grunn av dokumentert metodebrudd. Varierende rapporterende enheter.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/museum-og-samlingar",
+        "reference": "Tabell 1, totalt besøk",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2023,
+          "value": 10907108
+        },
+        {
+          "year": 2024,
+          "value": 11527161
+        }
+      ],
+      "related_candidates": [
+        "kunstatlas:museum-besok-metodebrudd-2025"
+      ]
+    },
+    {
+      "id": "idrett-lag-2018-2025",
+      "atlas_id": "sportsstatistikk",
+      "title": "Idrettslag",
+      "unit": "lag",
+      "coverage": "SSBs tabell 1 med NIF som kilde, 2018–2025; behold publisert årsetikett og kildeversjon. Medlemskap er ikke unike personer. Tabellen dokumenterer korrigeringer, blant annet 2019.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/idrett-og-friluftsliv/tabeller/tabell-1-antall-idrettslag-og-medlemskap-etter-idrettskrets",
+        "reference": "Tabell 1: Idrettslag",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2018,
+          "value": 8013
+        },
+        {
+          "year": 2019,
+          "value": 7990
+        },
+        {
+          "year": 2020,
+          "value": 7845
+        },
+        {
+          "year": 2021,
+          "value": 7808
+        },
+        {
+          "year": 2022,
+          "value": 7491
+        },
+        {
+          "year": 2023,
+          "value": 7720
+        },
+        {
+          "year": 2024,
+          "value": 7354
+        },
+        {
+          "year": 2025,
+          "value": 7359
+        }
+      ],
+      "related_candidates": [
+        "sportsstatistikk:idrettslag-ssb-serie"
+      ]
+    },
+    {
+      "id": "idrett-medlemskap-2018-2025",
+      "atlas_id": "sportsstatistikk",
+      "title": "Medlemskap i alt",
+      "unit": "medlemskap",
+      "coverage": "SSBs tabell 1 med NIF som kilde, 2018–2025; behold publisert årsetikett og kildeversjon. Medlemskap er ikke unike personer. Tabellen dokumenterer korrigeringer, blant annet 2019.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/idrett-og-friluftsliv/tabeller/tabell-1-antall-idrettslag-og-medlemskap-etter-idrettskrets",
+        "reference": "Tabell 1: Medlemskap i alt",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2018,
+          "value": 1938518
+        },
+        {
+          "year": 2019,
+          "value": 1930165
+        },
+        {
+          "year": 2020,
+          "value": 1752330
+        },
+        {
+          "year": 2021,
+          "value": 1782406
+        },
+        {
+          "year": 2022,
+          "value": 1830802
+        },
+        {
+          "year": 2023,
+          "value": 1862007
+        },
+        {
+          "year": 2024,
+          "value": 1861951
+        },
+        {
+          "year": 2025,
+          "value": 1887672
+        }
+      ],
+      "related_candidates": [
+        "sportsstatistikk:idrett-medlemskap-ssb-serie"
+      ]
+    },
+    {
+      "id": "idrett-menn-2018-2025",
+      "atlas_id": "sportsstatistikk",
+      "title": "Medlemskap – menn",
+      "unit": "medlemskap",
+      "coverage": "SSBs tabell 1 med NIF som kilde, 2018–2025; behold publisert årsetikett og kildeversjon. Medlemskap er ikke unike personer. Tabellen dokumenterer korrigeringer, blant annet 2019.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/idrett-og-friluftsliv/tabeller/tabell-1-antall-idrettslag-og-medlemskap-etter-idrettskrets",
+        "reference": "Tabell 1: Medlemskap – menn",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2018,
+          "value": 1139836
+        },
+        {
+          "year": 2019,
+          "value": 1136749
+        },
+        {
+          "year": 2020,
+          "value": 1036886
+        },
+        {
+          "year": 2021,
+          "value": 1060426
+        },
+        {
+          "year": 2022,
+          "value": 1086884
+        },
+        {
+          "year": 2023,
+          "value": 1104752
+        },
+        {
+          "year": 2024,
+          "value": 1104570
+        },
+        {
+          "year": 2025,
+          "value": 1123768
+        }
+      ],
+      "related_candidates": [
+        "sportsstatistikk:idrett-medlemskap-alder"
+      ]
+    },
+    {
+      "id": "idrett-kvinner-2018-2025",
+      "atlas_id": "sportsstatistikk",
+      "title": "Medlemskap – kvinner",
+      "unit": "medlemskap",
+      "coverage": "SSBs tabell 1 med NIF som kilde, 2018–2025; behold publisert årsetikett og kildeversjon. Medlemskap er ikke unike personer. Tabellen dokumenterer korrigeringer, blant annet 2019.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/idrett-og-friluftsliv/tabeller/tabell-1-antall-idrettslag-og-medlemskap-etter-idrettskrets",
+        "reference": "Tabell 1: Medlemskap – kvinner",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2018,
+          "value": 798682
+        },
+        {
+          "year": 2019,
+          "value": 793416
+        },
+        {
+          "year": 2020,
+          "value": 715444
+        },
+        {
+          "year": 2021,
+          "value": 721980
+        },
+        {
+          "year": 2022,
+          "value": 743918
+        },
+        {
+          "year": 2023,
+          "value": 757390
+        },
+        {
+          "year": 2024,
+          "value": 757381
+        },
+        {
+          "year": 2025,
+          "value": 763904
+        }
+      ],
+      "related_candidates": [
+        "sportsstatistikk:idrett-medlemskap-alder"
+      ]
     }
   ]
 }
