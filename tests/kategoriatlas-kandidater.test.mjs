@@ -13,3 +13,6 @@ test("access categories partition the live register and support filtering",()=>{
 
 
 test("fulltekstetterkontroll har bevart historikk og gyldige kildehenvisninger",()=>{const audit=read("redaksjon/atlas-kildeetterkontroll-2026-12-15.json");assert.equal(audit.schema,"paradisavisa.atlas-source-recheck.v1");assert.equal(audit.entries.length,9);for(const entry of audit.entries){const c=reg.candidates.find(c=>c.id===entry.candidate_id);assert.ok(c);assert.deepEqual(c.sources,[entry.new_source]);assert.equal(candidateAccess(c),"access_documented");assert.ok(entry.previous_sources.every(s=>sourceAccess(s)==="search_excerpt"));assert.equal(c.aha_analysis,"not_run");}});
+
+
+test("V25 etterkontroll bevarer eldre kilder og dokumenterer nye tilgangsnivåer",()=>{const audit=read("redaksjon/atlas-kildeetterkontroll-v25.json");assert.equal(audit.schema,"paradisavisa.atlas-source-recheck.v1");assert.equal(audit.entries.length,4);for(const e of audit.entries){const c=reg.candidates.find(x=>x.id===e.candidate_id);assert.ok(c);assert.deepEqual(c.sources,e.new_sources);assert.equal(candidateAccess(c),"access_documented");assert.ok(e.previous_sources.some(s=>sourceAccess(s)==="search_excerpt"));assert.equal(c.aha_analysis,"not_run");}});

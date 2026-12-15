@@ -69,3 +69,7 @@ Den første regresjonstesten avdekket at 2023-raden i SSBs publiserte tabell 1 i
 ## Pulje 17 – faktisk fulltekstetterkontroll (15. desember 2026)
 
 Ni tidligere utdragsmerkede kandidater er etterkontrollert mot lesbar traktattekst hos US National Archives og tilgjengelige FN-sider om fredsbevaring. De tidligere formuleringene og kildeadressene er bevart i redaksjon/atlas-kildeetterkontroll-2026-12-15.json; tilgangsnivået gjelder den nye kilden, ikke den tidligere utilgjengelige URL-en. Seks nye kandidater om FN-paktens institusjonelle bestemmelser. Artikkel 27 er avgrenset til ordlyden, ikke all avstemningspraksis. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning.
+
+## Pulje 18 – fulltekstetterkontroll V25
+
+Fire utdragsmerkede kandidater etterkontrollert mot lesbar nettsidetekst fra FNs mandatregister, FN i Indonesia, EU-kommisjonen og Sveriges Riksbank. Syv nye kandidater. Historikken er bevart i redaksjon/atlas-kildeetterkontroll-v25.json. FN-siden i Indonesia har feil årstall i overskriften, men brødteksten og mandatregisteret dokumenterer 2025-prosessen. EU-kommisjonens oversikt er ikke fulltekst av forordningen; den detaljerte artikkel 22-oppføringen forblir utdragsmerket. FIFA, RSF, Nobelprisens opprinnelige kategorier og artikkel 22 er ikke oppgradert. Ingen redaksjonell godkjenning eller AHA-kall.
