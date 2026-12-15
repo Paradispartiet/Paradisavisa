@@ -37,3 +37,7 @@ Samordner V11/V12 med gjeldende main, inkludert nettbrettarbeidsrommets CI. 14 n
 ## Pulje 10 – 15. desember 2026: redaksjonell arbeidskø
 
 Fire artikler fra den nye arbeidskøen er fagplassert etter manuell vurdering. Elleve nye kandidater: generalsekretærens institusjonelle rolle, kritiske råvarer, pressefrihetsindeks og nobelprisenes kategorier. Mineralstrategien og EU-kommisjonens råvareoversikt er kontrollert i tilgjengelig fulltekst; FN, RSF og Nobel Prize bygger på offisielle søkeutdrag, uttrykkelig merket i kildehenvisningene. Artiklenes nyhetspåstander er ikke etterprøvd i denne runden. Tematisk tilknytning er ikke bekreftelse av hele artikkelen. Utenriksstoff om romforskning forblir i kø til riktig fagspor finnes. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning.
+
+## Pulje 11 – demografi, forbrukervern og institusjoner (15. desember 2026)
+
+Fire nye artikkelreferanser og 16 fagkandidater. Seks SSB-serier fra tabell 2 og 4 i Døde, med 44 historiske datapunkter; utvalgte år, ingen interpolasjon eller individuell prognose. Merk at tabell 5 oppgir litt andre avrundede verdier for enkelte år; spedbarnsdødelighetsserien bruker utelukkende tabell 2. Stortinget og Norskpetroleum.no er lest i tilgjengelig fulltekst. EU-kildene og Nobelprisens historikk er kontrollert via offisielle søkeutdrag, med tilgangsnivå merket. Ingen godkjenning av aktuelle nyhetspåstander eller live AHA-analyse. Alle tidligere oppføringer bevares.

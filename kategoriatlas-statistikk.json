@@ -708,6 +708,296 @@
         "samfunnsatlas:fjernvarme-levert-2025",
         "samfunnsatlas:fjernvarme-energibruk-2025"
       ]
+    },
+    {
+      "id": "levealder-menn-1995-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Forventet levealder ved fødselen – menn",
+      "unit": "år",
+      "coverage": "Utvalgte historiske år, ikke sammenhengende årsserie. Hypotetisk periodemål under årets dødelighetsforhold, ikke individuell prognose.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+        "reference": "Tabell 4, menn, 0 år",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 1995,
+          "value": 74.8
+        },
+        {
+          "year": 2005,
+          "value": 77.72
+        },
+        {
+          "year": 2015,
+          "value": 80.36
+        },
+        {
+          "year": 2020,
+          "value": 81.48
+        },
+        {
+          "year": 2023,
+          "value": 81.39
+        },
+        {
+          "year": 2024,
+          "value": 81.59
+        },
+        {
+          "year": 2025,
+          "value": 81.61
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:periodelevealder"
+      ]
+    },
+    {
+      "id": "levealder-kvinner-1995-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Forventet levealder ved fødselen – kvinner",
+      "unit": "år",
+      "coverage": "Utvalgte historiske år, ikke sammenhengende årsserie. Hypotetisk periodemål under årets dødelighetsforhold, ikke individuell prognose.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+        "reference": "Tabell 4, kvinner, 0 år",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 1995,
+          "value": 80.82
+        },
+        {
+          "year": 2005,
+          "value": 82.52
+        },
+        {
+          "year": 2015,
+          "value": 84.15
+        },
+        {
+          "year": 2020,
+          "value": 84.89
+        },
+        {
+          "year": 2023,
+          "value": 84.63
+        },
+        {
+          "year": 2024,
+          "value": 84.8
+        },
+        {
+          "year": 2025,
+          "value": 84.85
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:periodelevealder"
+      ]
+    },
+    {
+      "id": "gjenstaaende-70-menn-1995-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Forventet gjenstående levetid ved 70 år – menn",
+      "unit": "år",
+      "coverage": "Utvalgte historiske år, ikke sammenhengende årsserie. Hypotetisk periodemål under årets dødelighetsforhold, ikke individuell prognose.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+        "reference": "Tabell 4, menn, 70 år",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 1995,
+          "value": 11.8
+        },
+        {
+          "year": 2005,
+          "value": 13.42
+        },
+        {
+          "year": 2015,
+          "value": 14.89
+        },
+        {
+          "year": 2020,
+          "value": 15.7
+        },
+        {
+          "year": 2023,
+          "value": 15.71
+        },
+        {
+          "year": 2024,
+          "value": 15.81
+        },
+        {
+          "year": 2025,
+          "value": 15.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:gjenstaaende-levetid"
+      ]
+    },
+    {
+      "id": "gjenstaaende-70-kvinner-1995-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Forventet gjenstående levetid ved 70 år – kvinner",
+      "unit": "år",
+      "coverage": "Utvalgte historiske år, ikke sammenhengende årsserie. Hypotetisk periodemål under årets dødelighetsforhold, ikke individuell prognose.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+        "reference": "Tabell 4, kvinner, 70 år",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 1995,
+          "value": 15.19
+        },
+        {
+          "year": 2005,
+          "value": 16.54
+        },
+        {
+          "year": 2015,
+          "value": 17.32
+        },
+        {
+          "year": 2020,
+          "value": 17.81
+        },
+        {
+          "year": 2023,
+          "value": 17.67
+        },
+        {
+          "year": 2024,
+          "value": 17.71
+        },
+        {
+          "year": 2025,
+          "value": 17.65
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:gjenstaaende-levetid"
+      ]
+    },
+    {
+      "id": "spedbarnsdoedelighet-1985-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Spedbarnsdødelighet – begge kjønn",
+      "unit": "per 1 000 levendefødte",
+      "coverage": "Utvalgte historiske år, ikke sammenhengende årsserie. Definisjon og verdier fra tabell 2; ikke bland med tabell 5.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+        "reference": "Tabell 2, døde under 1 år per 1 000 levendefødte",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 1985,
+          "value": 8.5
+        },
+        {
+          "year": 1995,
+          "value": 4
+        },
+        {
+          "year": 2005,
+          "value": 3.1
+        },
+        {
+          "year": 2015,
+          "value": 2.4
+        },
+        {
+          "year": 2020,
+          "value": 1.7
+        },
+        {
+          "year": 2023,
+          "value": 2
+        },
+        {
+          "year": 2024,
+          "value": 2
+        },
+        {
+          "year": 2025,
+          "value": 1.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:spedbarnsdoedelighet"
+      ]
+    },
+    {
+      "id": "raa-doedsrate-1985-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Dødsfall per 1 000 middelfolkemengde",
+      "unit": "per 1 000 innbyggere",
+      "coverage": "Utvalgte historiske år, ikke sammenhengende årsserie. Rå rate, ikke aldersstandardisert. SSB endret omfanget av dødsfall i 1999.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+        "reference": "Tabell 2, døde per 1 000 middelfolkemengde",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 1985,
+          "value": 10.7
+        },
+        {
+          "year": 1995,
+          "value": 10.4
+        },
+        {
+          "year": 2005,
+          "value": 8.9
+        },
+        {
+          "year": 2015,
+          "value": 7.8
+        },
+        {
+          "year": 2020,
+          "value": 7.5
+        },
+        {
+          "year": 2023,
+          "value": 7.9
+        },
+        {
+          "year": 2024,
+          "value": 7.9
+        },
+        {
+          "year": 2025,
+          "value": 8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:raa-doedsrate"
+      ]
     }
   ]
 }

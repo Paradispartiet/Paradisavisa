@@ -3082,6 +3082,447 @@
         "date": "2025-10-20"
       },
       "related_candidates": []
+    },
+    {
+      "id": "samfunnsatlas:periodelevealder",
+      "atlas_id": "samfunnsatlas",
+      "key": "periodelevealder",
+      "title": "Forventet levealder som periodemål",
+      "topic": "Demografi",
+      "summary": "Forventet levealder ved fødselen bygger på dødeligheten ved ulike alderstrinn i en bestemt periode. Den er en hypotetisk gjennomsnittsverdi, ikke en prognose for levetiden til en bestemt nyfødt.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+          "supports": "Definisjoner: levealder og gjenstående levetid"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "samfunnsatlas:kohortlevealder",
+      "atlas_id": "samfunnsatlas",
+      "key": "kohortlevealder",
+      "title": "Kohortlevealder",
+      "topic": "Demografi",
+      "summary": "Den faktisk oppnådde gjennomsnittlige levealderen for et fødselskull kan først beregnes endelig når hele kullet er dødt. Periodetall beregnes derimot med dødelighetsforhold fra en bestemt periode.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/artikler-og-publikasjoner/fortsatt-store-forskjeller-i-levealder-i-oslo",
+          "supports": "Tekstboks om periode- og kohortlevealder"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:periodelevealder"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:gjenstaaende-levetid",
+      "atlas_id": "samfunnsatlas",
+      "key": "gjenstaaende-levetid",
+      "title": "Forventet gjenstående levetid",
+      "topic": "Demografi",
+      "summary": "Forventet gjenstående levetid ved en bestemt alder er beregnet antall år som gjenstår gitt periodens dødelighetsforhold. I 2025 oppgir SSB 15,70 år for menn på 70 år og 17,65 år for kvinner på samme alder.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+          "supports": "Tabell 4, alder 70 år og 2025"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:periodelevealder"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:doedssannsynlighet",
+      "atlas_id": "samfunnsatlas",
+      "key": "doedssannsynlighet",
+      "title": "Aldersspesifikk dødssannsynlighet",
+      "topic": "Demografi",
+      "summary": "SSBs dødssannsynlighet ved alder x beskriver risikoen for å dø før neste fødselsdag. Den er ikke identisk med den aldersspesifikke dødsfallsraten, som har folkemengden som nevner.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+          "supports": "Definisjon av dødssannsynlighet"
+        },
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/artikler-og-publikasjoner/fortsatt-store-forskjeller-i-levealder-i-oslo",
+          "supports": "Dødsfallsrater i levealdersberegningen"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:periodelevealder"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:spedbarnsdoedelighet",
+      "atlas_id": "samfunnsatlas",
+      "key": "spedbarnsdoedelighet",
+      "title": "Spedbarnsdødelighet",
+      "topic": "Demografi",
+      "summary": "SSBs tabell 2 uttrykker spedbarnsdødelighet som dødsfall før ettårsdagen per 1 000 levendefødte. For begge kjønn var tallet 8,5 i 1985 og 1,8 i 2025.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+          "supports": "Tabell 2, begge kjønn, døde under 1 år per 1 000 levendefødte"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:doedssannsynlighet"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:raa-doedsrate",
+      "atlas_id": "samfunnsatlas",
+      "key": "raa-doedsrate",
+      "title": "Rå dødsrate",
+      "topic": "Demografi",
+      "summary": "Antall døde per 1 000 middelfolkemengde er et samlet forholdstall som ikke aldersstandardiserer befolkningen. Det må ikke leses som den individuelle risikoen for en person i en bestemt aldersgruppe.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+          "supports": "Tabell 2, døde per 1 000 middelfolkemengde, sammenholdt med tabell 3"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:doedssannsynlighet"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:eu-produktsikkerhetsforordning",
+      "atlas_id": "samfunnsatlas",
+      "key": "eu-produktsikkerhetsforordning",
+      "title": "EUs generelle produktsikkerhetsforordning",
+      "topic": "Forbrukerpolitikk",
+      "summary": "Forordning (EU) 2023/988 etablerer generelle produktsikkerhetskrav. Den er et eksisterende regelverk og må skilles fra senere forslag til endringer.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "EU-kommisjonen",
+          "url": "https://commission.europa.eu/topics/business-and-industry/product-safety_en",
+          "supports": "Oversikt over General Product Safety Regulation; søkeutdrag"
+        },
+        {
+          "publisher": "EUR-Lex",
+          "url": "https://eur-lex.europa.eu/eli/reg/2023/988",
+          "supports": "Forordningens identitet; søkeutdrag"
+        }
+      ],
+      "related_article": {
+        "title": "EU vil skjerpe kontrollen med varer fra netthandel",
+        "url": "artikler/2026-12-11-eu-produktsikkerhet-netthandel-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "samfunnsatlas:safety-gate",
+      "atlas_id": "samfunnsatlas",
+      "key": "safety-gate",
+      "title": "Safety Gate – varsler om farlige produkter",
+      "topic": "Forbrukerpolitikk",
+      "summary": "EU-kommisjonen viser til Safety Gate som en inngang til opplysninger om produkter som er forbudt eller tilbakekalt av sikkerhetsgrunner.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "EU-kommisjonen",
+          "url": "https://commission.europa.eu/topics/business-and-industry/product-safety_en",
+          "supports": "Produktvarsler og tilbakekallinger; søkeutdrag"
+        }
+      ],
+      "related_article": {
+        "title": "EU vil skjerpe kontrollen med varer fra netthandel",
+        "url": "artikler/2026-12-11-eu-produktsikkerhet-netthandel-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:eu-produktsikkerhetsforordning"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:nettmarkedsplass-kontaktpunkt",
+      "atlas_id": "samfunnsatlas",
+      "key": "nettmarkedsplass-kontaktpunkt",
+      "title": "Produktsikkerhetskontakt for nettmarkedsplasser",
+      "topic": "Forbrukerpolitikk",
+      "summary": "Artikkel 22 i forordning 2023/988 pålegger tilbydere av nettmarkedsplasser å ha et kontaktpunkt for elektronisk kommunikasjon med markedstilsynsmyndighetene og å registrere kontaktopplysninger i Safety Gate-portalen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "EUR-Lex",
+          "url": "https://eur-lex.europa.eu/eli/reg/2023/988",
+          "supports": "Artikkel 22 nr. 1; konsolidert rettsakt, søkeutdrag"
+        }
+      ],
+      "related_article": {
+        "title": "EU vil skjerpe kontrollen med varer fra netthandel",
+        "url": "artikler/2026-12-11-eu-produktsikkerhet-netthandel-20261210.html",
+        "date": "2026-12-11"
+      },
+      "related_candidates": [
+        "samfunnsatlas:safety-gate"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:negativ-parlamentarisme",
+      "atlas_id": "samfunnsatlas",
+      "key": "negativ-parlamentarisme",
+      "title": "Negativ parlamentarisme",
+      "topic": "Parlamentarisme",
+      "summary": "I Norge trenger en regjering ikke et formelt innsettingsvedtak fra et stortingsflertall. Den kan bli sittende så lenge Stortinget ikke feller den, men kan også velge å gå av.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Stortinget",
+          "url": "https://www.stortinget.no/no/Stortinget-og-demokratiet/Storting-og-regjering/Parlamentarismen-i-dag/",
+          "supports": "Negativ parlamentarisme"
+        }
+      ],
+      "related_article": {
+        "title": "Klima, kompromisser og kampen om regjeringsmakten",
+        "url": "artikler/2026-12-04-klima-regjeringsmakt-20261203.html",
+        "date": "2026-12-04"
+      },
+      "related_candidates": []
+    },
+    {
+      "id": "samfunnsatlas:mistillitsvotum",
+      "atlas_id": "samfunnsatlas",
+      "key": "mistillitsvotum",
+      "title": "Mistillitsvotum",
+      "topic": "Parlamentarisme",
+      "summary": "Dersom Stortinget vedtar mistillit til regjeringen eller en statsråd, må den mistilliten gjelder, fratre. Regjeringen kan velge å stille seg solidarisk med en statsråd.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Stortinget",
+          "url": "https://www.stortinget.no/no/Stortinget-og-demokratiet/Storting-og-regjering/Parlamentarismen-i-dag/",
+          "supports": "Mistillitsforslag og kabinettsspørsmål"
+        }
+      ],
+      "related_article": {
+        "title": "Klima, kompromisser og kampen om regjeringsmakten",
+        "url": "artikler/2026-12-04-klima-regjeringsmakt-20261203.html",
+        "date": "2026-12-04"
+      },
+      "related_candidates": [
+        "samfunnsatlas:negativ-parlamentarisme"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:kabinettssporsmaal",
+      "atlas_id": "samfunnsatlas",
+      "key": "kabinettssporsmaal",
+      "title": "Kabinettsspørsmål",
+      "topic": "Parlamentarisme",
+      "summary": "Et kabinettsspørsmål innebærer at regjeringen knytter sin fortsatte eksistens til utfallet av en sak i Stortinget. Bondevik I-regjeringen gikk av etter å ha tapt et slikt spørsmål om gasskraft i 2000.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Stortinget",
+          "url": "https://www.stortinget.no/no/Stortinget-og-demokratiet/Storting-og-regjering/Parlamentarismen-i-dag/",
+          "supports": "Kabinettsspørsmål og eksempel fra 2000"
+        }
+      ],
+      "related_article": {
+        "title": "Klima, kompromisser og kampen om regjeringsmakten",
+        "url": "artikler/2026-12-04-klima-regjeringsmakt-20261203.html",
+        "date": "2026-12-04"
+      },
+      "related_candidates": [
+        "samfunnsatlas:mistillitsvotum"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:sdoe",
+      "atlas_id": "samfunnsatlas",
+      "key": "sdoe",
+      "title": "Statens direkte økonomiske engasjement (SDØE)",
+      "topic": "Petroleumsøkonomi",
+      "summary": "Gjennom SDØE eier staten direkte andeler i petroleumsfelt og tilknyttede anlegg. Staten bærer sin andel av kostnadene og mottar sin del av inntektene. Ordningen ble etablert i 1985.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Norskpetroleum.no",
+          "url": "https://www.norskpetroleum.no/okonomi/statens-inntekter/",
+          "supports": "Avsnitt om SDØE"
+        }
+      ],
+      "related_article": {
+        "title": "Oljeprisen falt. Hva står på spill for Norge?",
+        "url": "artikler/2026-11-05-oljeprisfall-usa-valg-norge.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:spu-budsjettmekanisme"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:petroleumsskatt-2026",
+      "atlas_id": "samfunnsatlas",
+      "key": "petroleumsskatt-2026",
+      "title": "Petroleumsskattesatsen i 2026",
+      "topic": "Petroleumsøkonomi",
+      "summary": "Norskpetroleum.no oppgir per 4. desember 2026 en ordinær skattesats på 22 prosent, særskattesats på 71,8 prosent og samlet sats på 78 prosent etter fradrag for ordinær skatt i særskattegrunnlaget. Satsene kan ikke summeres direkte.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Norskpetroleum.no",
+          "url": "https://www.norskpetroleum.no/okonomi/statens-inntekter/",
+          "supports": "Skatteinntekter, skattesatser og fradrag"
+        }
+      ],
+      "related_article": {
+        "title": "Oljeprisen falt. Hva står på spill for Norge?",
+        "url": "artikler/2026-11-05-oljeprisfall-usa-valg-norge.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:sdoe"
+      ]
+    },
+    {
+      "id": "kunstatlas:nobelpris-delingsmodell",
+      "atlas_id": "kunstatlas",
+      "key": "nobelpris-delingsmodell",
+      "title": "Nobelprisen – deling og mottakerregistrering",
+      "topic": "Litteratur og kulturpriser",
+      "summary": "Nobelprisens offisielle datamodell skiller en pris fra den enkelte tildelingen til en mottaker. En pris kan ha flere mottakere, og en mottaker kan få flere priser. Dette er viktig når man teller priser og prisvinnere.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nobel Prize Outreach",
+          "url": "https://data.nobelprize.org/specification/",
+          "supports": "RDF-spesifikasjonen 2021: NobelPrize, LaureateAward og Laureate"
+        }
+      ],
+      "related_article": {
+        "title": "Hvem vant og hvorfor?",
+        "url": "artikler/2025-10-20-nobelprisene-2025.html",
+        "date": "2025-10-20"
+      },
+      "related_candidates": [
+        "kunstatlas:nobelpris-opprinnelige-kategorier"
+      ]
+    },
+    {
+      "id": "kunstatlas:nobelpris-oekonomipris-1968",
+      "atlas_id": "kunstatlas",
+      "key": "nobelpris-oekonomipris-1968",
+      "title": "Økonomiprisen til minne om Alfred Nobel",
+      "topic": "Litteratur og kulturpriser",
+      "summary": "Sveriges riksbank etablerte økonomiprisen til minne om Alfred Nobel i 1968. Den er ikke en av de fem prisene i Nobels opprinnelige testament.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "Nobel Prize",
+          "url": "https://careers.nobelprize.org/",
+          "supports": "Historisk oversikt; offisielt søkeutdrag"
+        },
+        {
+          "publisher": "Nobel Prize",
+          "url": "https://data.nobelprize.org/resource/nobelprize/Economic_Sciences/1969",
+          "supports": "Registrert pris i 1969"
+        }
+      ],
+      "related_article": {
+        "title": "Hvem vant og hvorfor?",
+        "url": "artikler/2025-10-20-nobelprisene-2025.html",
+        "date": "2025-10-20"
+      },
+      "related_candidates": [
+        "kunstatlas:nobelpris-opprinnelige-kategorier"
+      ]
     }
   ]
 }
