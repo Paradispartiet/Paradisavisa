@@ -11,6 +11,7 @@ on:
       - 'verdiatlas.html'
       - 'verdiprofil.html'
       - 'tests/medieobservatorium-verdiprofil-v2.test.mjs'
+      - 'tests/medieobservatorium-verdiprofil-nav-pilot.test.mjs'
       - 'verdikonflikter.html'
       - 'tests/medieobservatorium-verdikonflikter.test.mjs'
       - 'tests/medieobservatorium-verdiprioriteringer.test.mjs'
@@ -66,3 +67,5 @@ jobs:
       - run: node --check medieobservatorium/verdiprofil-v2.mjs
       - run: node --check medieobservatorium/verdiprofil-page.mjs
       - run: node tests/medieobservatorium-verdiprofil-v2.test.mjs
+      - run: node --check medieobservatorium/verdiprofil-nav-pilot.mjs
+      - run: node tests/medieobservatorium-verdiprofil-nav-pilot.test.mjs
