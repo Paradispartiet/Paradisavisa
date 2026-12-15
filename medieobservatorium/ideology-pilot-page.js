@@ -23,7 +23,7 @@ async function renderIdeologyPilot(external=false){
    for(const [id,name] of axes)for(const [stance,label] of Object.entries(labels)){const n=counts.get(id+":"+stance);if(n)ul.append(el("li",name+" – "+label+": "+n+" "+unit));}
    article.append(ul);
    const detail=el("details");detail.append(el("summary",external?"Alle tekstblokkvurderinger":"Alle avsnittsvurderinger"));
-   for(const row of a.annotations){const item=el("section");item.append(el("h4",external?"Tekstblokk "+row.id+" (linje "+row.source_line+" i kontrollert nettuttrekk)":"Avsnitt "+row.id+" (kildeavsnitt "+row.source_paragraph+")"),el("p",row.status==="value"?"Påvist verdipremiss":row.status==="none"?"Ingen påvist verdipremiss":"Uavklart"),el("p",row.note));if(row.evidence)item.append(el("p","Belegg: "+row.evidence));if(row.labels.length)item.append(el("p",row.labels.map(l=>axes.get(l.axis)+" – "+labels[l.stance]).join(" · ")));detail.append(item);}
+   for(const row of a.annotations){const item=el("section");item.append(el("h4",external?"Tekstblokk "+row.id+" (linje "+row.source_line+" i tidligere registrert nettuttrekk)":"Avsnitt "+row.id+" (kildeavsnitt "+row.source_paragraph+")"),el("p",row.status==="value"?"Påvist verdipremiss":row.status==="none"?"Ingen påvist verdipremiss":"Uavklart"),el("p",row.note));if(row.evidence)item.append(el("p","Belegg: "+row.evidence));if(row.labels.length)item.append(el("p",row.labels.map(l=>axes.get(l.axis)+" – "+labels[l.stance]).join(" · ")));detail.append(item);}
    article.append(detail);frag.append(article);
   }
   root.replaceChildren(frag);
