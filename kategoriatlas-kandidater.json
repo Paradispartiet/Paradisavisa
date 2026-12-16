@@ -11836,6 +11836,763 @@
         "samfunnsatlas:utd-studentbestand",
         "samfunnsatlas:utd-student-utland"
       ]
+    },
+    {
+      "id": "samfunnsatlas:helse-omsorgsstatistikk",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-omsorgsstatistikk",
+      "title": "Kommunale omsorgstjenester",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Statistikken omfatter kommunalt ansvar for omsorg, også oppdrag utført av private virksomheter. Brukere, kapasitet, personell og regnskap er ulike måleområder.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Innledning",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-avtalte-aarsverk",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-avtalte-aarsverk",
+      "title": "Avtalte årsverk i omsorgstjenestene",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Avtalt arbeidstid omregnes til heltidsstillinger. Dette er ikke det samme som faktisk utførte arbeidstimer eller antall ansatte.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Definisjoner: årsverk",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-timeverk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-brukerrettede-aarsverk",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-brukerrettede-aarsverk",
+      "title": "Brukerrettede årsverk med helsefaglig utdanning",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Skiller personell med helsefaglig bakgrunn i brukerrettet tjeneste fra alle årsverk i omsorgstjenestene.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Tabell 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-avtalte-aarsverk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-sykehjemsplasser",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-sykehjemsplasser",
+      "title": "Sykehjemsplasser",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Registrert plasskapasitet ved utgangen av året, adskilt fra antall beboere og opphold gjennom året.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Tabell 2",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-omsorgsstatistikk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-institusjonsbeboere",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-institusjonsbeboere",
+      "title": "Beboere i omsorgsinstitusjoner",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Bestandsmål 31. desember, inkluderer blant annet sykehjem og aldershjem samt barne- og avlastningsboliger. Omsorgsboliger er skilt ut.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Tabell 1 og 3",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-sykehjemsplasser"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-omsorgsboliger",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-omsorgsboliger",
+      "title": "Beboere i omsorgsboliger",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Egen bestand etter alder ved utgangen av året, ikke lik institusjonsbeboere.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Tabell 4",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-institusjonsbeboere"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-hjemmetjenester",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-hjemmetjenester",
+      "title": "Hjemmetjenester og praktisk bistand",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Tabell 5 grupperer mottakere av praktisk hjelp og helsetjenester i hjemmet etter alder. Dette er en bestand 31. desember.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Tabell 5",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-omsorgsboliger"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-bistandsbehov",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-bistandsbehov",
+      "title": "Bistandsbehov i omsorgstjenestene",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Tjenestemottakere grupperes etter registrert omfang av bistandsbehov. Uoppgitt behov er en egen status, ikke null behov.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Tabell 6",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-hjemmetjenester"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-langtid-korttid",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-langtid-korttid",
+      "title": "Langtidsopphold og tidsavgrenset opphold",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "To særskilte kategorier for institusjonstjenester ved årets slutt.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Tabell 6",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-institusjonsbeboere"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-bpa",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-bpa",
+      "title": "Brukerstyrt personlig assistanse",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Egen tjenestekategori i omsorgsstatistikken. Flere aldersspesifikke celler er skjermet eller mangler, og skal ikke rekonstrueres fra summer.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Tabell 8",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-hjemmetjenester"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-avlastning",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-avlastning",
+      "title": "Avlastning",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Egen registrert omsorgstjeneste med mottakertall etter alder, adskilt fra støttekontakt og omsorgsstønad.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Tabell 8",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-omsorgsstatistikk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-omsorgsstonad",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-omsorgsstonad",
+      "title": "Omsorgsstønad",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Egen tjenestekategori i kommunal omsorgsstatistikk, med mottakerbestand ved årsslutt.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Tabell 8",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-avlastning"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-stottekontakt",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-stottekontakt",
+      "title": "Støttekontakt",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Registreres som særskilt omsorgstjeneste, ikke som årsverk eller antall timer.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Tabell 8",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-avlastning"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-kostra-254-brudd",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-kostra-254-brudd",
+      "title": "Endret KOSTRA-inndeling av hjemmetjenester",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Fra 2024 erstattes funksjon 254 av funksjonene 257 og 258. De nye undergruppene har derfor ikke sammenhengende verdier tilbake til 2021 i tabellen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Tabell 9, fotnote 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-hjemmetjenester"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-kommunelege-aarsverk",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-kommunelege-aarsverk",
+      "title": "Kommunale legeårsverk",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Avtalt legearbeid i kommunal helse og omsorg omfatter både kommunalt ansatte, næringsdrivende fastleger og andre kommune-finansierte leger.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+          "supports": "Tabell 1, fotnote 2",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-avtalte-aarsverk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-fysioterapi-aarsverk",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-fysioterapi-aarsverk",
+      "title": "Kommunale fysioterapeutårsverk",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Årsverk fordelt etter oppgaver, med særskilt tetthetsmål per 10 000 innbyggere.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+          "supports": "Tabell 3",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-avtalte-aarsverk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-skolehelse",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-skolehelse",
+      "title": "Helsestasjons- og skolehelsetjenesten",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Kommunehelsetjenestens kapasitet måles blant annet med årsverk, mens aktivitet måles med gjennomførte undersøkelser og hjemmebesøk.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+          "supports": "Tabell 4–5",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-spesialist-omfang",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-spesialist-omfang",
+      "title": "Offentlig finansiert spesialisthelsetjeneste",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "SSBs virksomhetsstatistikk dekker blant annet somatikk, psykisk helsevern, rusbehandling og ambulanse, inkludert avtalebaserte private tilbydere.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/spesialisthelsetjenesten",
+          "supports": "Om statistikken: omfang",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-omsorgsstatistikk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-spesialist-kapasitet",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-spesialist-kapasitet",
+      "title": "Senger og døgnplasser i spesialisthelsetjenesten",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Kapasitetstall er forskjellige fra aktivitetsmål som utskrivninger og liggedager.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/spesialisthelsetjenesten",
+          "supports": "Tabell 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-spesialist-omfang"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-spesialist-aarsverk",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-spesialist-aarsverk",
+      "title": "Årsverk i spesialisthelsetjenesten",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Registerbasert årsverksstatistikk har tidsseriebrudd i 2008. Administrasjon og service inngår i virksomhetens arbeidsinnsats.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/spesialisthelsetjenesten",
+          "supports": "Om statistikken: årsverk og administrasjon",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-avtalte-aarsverk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-pasient-antall",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-pasient-antall",
+      "title": "Pasienter og behandlingsaktivitet",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "En person kan forekomme på flere behandlingsnivåer. Antall pasienter må ikke summeres ukritisk med kontakter, opphold eller utskrivninger.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/pasienter-pa-sykehus",
+          "supports": "Tabell 1, fotnote",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-spesialist-kapasitet"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-dognopphold",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-dognopphold",
+      "title": "Døgnopphold i pasientstatistikken",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Somatikken teller avsluttede døgnopphold, mens voksenpsykiatrien også omfatter uavsluttede opphold i statistikkåret.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/pasienter-pa-sykehus",
+          "supports": "Definisjoner: døgnopphold",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-pasient-antall"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-poliklinisk",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-poliklinisk",
+      "title": "Poliklinisk kontakt og dagbehandling",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Poliklinisk kontakt og dagbehandling er forskjellige registrerte omsorgsnivåer uten overnatting.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/pasienter-pa-sykehus",
+          "supports": "Definisjoner: dagbehandling og poliklinisk kontakt",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-pasient-antall"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-psykisk-vern-voksne",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-psykisk-vern-voksne",
+      "title": "Psykisk helsevern for voksne",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Statistikken omfatter registrert behandling i voksenpsykiatrien. Tallene må ikke tolkes som forekomsten av psykiske lidelser i befolkningen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/pasienter-pa-sykehus",
+          "supports": "Tabell 1 og definisjoner",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-pasient-antall"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-helseregnskap",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-helseregnskap",
+      "title": "Helseregnskapet",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Satellittregnskap til nasjonalregnskapet med OECDs klassifisering etter tjenestetype, produsent og finansiering.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/statistikk/helseregnskap",
+          "supports": "Om statistikken: omfang",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-bnp"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-finansiering-produksjon",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-finansiering-produksjon",
+      "title": "Finansiering og produksjon av helsetjenester",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Offentlig finansiering omfatter også kjøp fra private tilbydere. Finansieringsandel kan derfor ikke brukes som mål på offentlig produksjonsandel.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/statistikk/helseregnskap/artikler/85845-kroner-til-helse-per-innbygger-i-2023",
+          "supports": "Finansiering av helseutgiftene",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-helseregnskap"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-bnp-andel",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-bnp-andel",
+      "title": "Helseutgifter som andel av BNP",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Andelen av samlet BNP påvirkes av olje- og gassvirksomheten; fastlands-BNP gir et annet sammenligningsgrunnlag. Utgiftsandelen måler ikke kvaliteten på helsetjenestene.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/statistikk/helseregnskap/artikler/85845-kroner-til-helse-per-innbygger-i-2023",
+          "supports": "Sammenligning med andre land",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-helseregnskap",
+        "samfunnsatlas:nr-fastland"
+      ]
     }
   ]
 }

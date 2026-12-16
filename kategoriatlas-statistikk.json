@@ -44045,6 +44045,5045 @@
       "related_candidates": [
         "samfunnsatlas:utd-student-laerested"
       ]
+    },
+    {
+      "id": "helse-institusjon-institusjoner-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sykehjem og aldershjem, institusjoner",
+      "unit": "institusjoner",
+      "coverage": "Registrert 31. desember, 2021–2025; kildens nevner og avrunding.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 2, 09929/11875/09928/11933",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 922
+        },
+        {
+          "year": 2022,
+          "value": 923
+        },
+        {
+          "year": 2023,
+          "value": 914
+        },
+        {
+          "year": 2024,
+          "value": 905
+        },
+        {
+          "year": 2025,
+          "value": 907
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-sykehjemsplasser"
+      ]
+    },
+    {
+      "id": "helse-institusjon-plasser-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Plasser i sykehjem og aldershjem",
+      "unit": "plasser",
+      "coverage": "Registrert 31. desember, 2021–2025; kildens nevner og avrunding.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 2, 09929/11875/09928/11933",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 39305
+        },
+        {
+          "year": 2022,
+          "value": 39337
+        },
+        {
+          "year": 2023,
+          "value": 39976
+        },
+        {
+          "year": 2024,
+          "value": 40002
+        },
+        {
+          "year": 2025,
+          "value": 39915
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-sykehjemsplasser"
+      ]
+    },
+    {
+      "id": "helse-institusjon-sykehjem-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sykehjemsavdeling",
+      "unit": "plasser",
+      "coverage": "Registrert 31. desember, 2021–2025; kildens nevner og avrunding.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 2, 09929/11875/09928/11933",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 39054
+        },
+        {
+          "year": 2022,
+          "value": 39114
+        },
+        {
+          "year": 2023,
+          "value": 39754
+        },
+        {
+          "year": 2024,
+          "value": 39816
+        },
+        {
+          "year": 2025,
+          "value": 39727
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-sykehjemsplasser"
+      ]
+    },
+    {
+      "id": "helse-institusjon-aldershjem-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Aldershjemsavdeling",
+      "unit": "plasser",
+      "coverage": "Registrert 31. desember, 2021–2025; kildens nevner og avrunding.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 2, 09929/11875/09928/11933",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 251
+        },
+        {
+          "year": 2022,
+          "value": 223
+        },
+        {
+          "year": 2023,
+          "value": 222
+        },
+        {
+          "year": 2024,
+          "value": 186
+        },
+        {
+          "year": 2025,
+          "value": 188
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-sykehjemsplasser"
+      ]
+    },
+    {
+      "id": "helse-institusjon-privat-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Private plasser",
+      "unit": "prosent",
+      "coverage": "Registrert 31. desember, 2021–2025; kildens nevner og avrunding.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 2, 09929/11875/09928/11933",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 8.7
+        },
+        {
+          "year": 2022,
+          "value": 8.5
+        },
+        {
+          "year": 2023,
+          "value": 8
+        },
+        {
+          "year": 2024,
+          "value": 8.2
+        },
+        {
+          "year": 2025,
+          "value": 8.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-sykehjemsplasser"
+      ]
+    },
+    {
+      "id": "helse-institusjon-ideell-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Privat ideell",
+      "unit": "prosent",
+      "coverage": "Registrert 31. desember, 2021–2025; kildens nevner og avrunding.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 2, 09929/11875/09928/11933",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 6.8
+        },
+        {
+          "year": 2022,
+          "value": 7
+        },
+        {
+          "year": 2023,
+          "value": 6.4
+        },
+        {
+          "year": 2024,
+          "value": 6.6
+        },
+        {
+          "year": 2025,
+          "value": 6.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-sykehjemsplasser"
+      ]
+    },
+    {
+      "id": "helse-institusjon-kommersiell-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Privat kommersiell",
+      "unit": "prosent",
+      "coverage": "Registrert 31. desember, 2021–2025; kildens nevner og avrunding.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 2, 09929/11875/09928/11933",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 1.9
+        },
+        {
+          "year": 2022,
+          "value": 1.5
+        },
+        {
+          "year": 2023,
+          "value": 1.6
+        },
+        {
+          "year": 2024,
+          "value": 1.5
+        },
+        {
+          "year": 2025,
+          "value": 2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-sykehjemsplasser"
+      ]
+    },
+    {
+      "id": "helse-institusjon-enerom-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Rom for én beboer",
+      "unit": "prosent",
+      "coverage": "Registrert 31. desember, 2021–2025; kildens nevner og avrunding.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 2, 09929/11875/09928/11933",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 98.8
+        },
+        {
+          "year": 2022,
+          "value": 98.7
+        },
+        {
+          "year": 2023,
+          "value": 98.4
+        },
+        {
+          "year": 2024,
+          "value": 99
+        },
+        {
+          "year": 2025,
+          "value": 99
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-sykehjemsplasser"
+      ]
+    },
+    {
+      "id": "helse-institusjon-tilpasset-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Tilpassede enerom med eget WC og bad",
+      "unit": "prosent",
+      "coverage": "Registrert 31. desember, 2021–2025; kildens nevner og avrunding.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 2, 09929/11875/09928/11933",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 91.6
+        },
+        {
+          "year": 2022,
+          "value": 92.1
+        },
+        {
+          "year": 2023,
+          "value": 94
+        },
+        {
+          "year": 2024,
+          "value": 94.7
+        },
+        {
+          "year": 2025,
+          "value": 94.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-sykehjemsplasser"
+      ]
+    },
+    {
+      "id": "helse-institusjon-alle-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Institusjonsbeboere – Alle",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember; ikke antall unike mottakere gjennom året.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 3, 06969",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 41188
+        },
+        {
+          "year": 2022,
+          "value": 41259
+        },
+        {
+          "year": 2023,
+          "value": 41419
+        },
+        {
+          "year": 2024,
+          "value": 41159
+        },
+        {
+          "year": 2025,
+          "value": 40929
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-institusjonsbeboere"
+      ]
+    },
+    {
+      "id": "helse-institusjon-under67-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Institusjonsbeboere – Under 67 år",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember; ikke antall unike mottakere gjennom året.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 3, 06969",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 5564
+        },
+        {
+          "year": 2022,
+          "value": 5680
+        },
+        {
+          "year": 2023,
+          "value": 5947
+        },
+        {
+          "year": 2024,
+          "value": 5916
+        },
+        {
+          "year": 2025,
+          "value": 5916
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-institusjonsbeboere"
+      ]
+    },
+    {
+      "id": "helse-institusjon-67-79-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Institusjonsbeboere – 67–79 år",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember; ikke antall unike mottakere gjennom året.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 3, 06969",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 9133
+        },
+        {
+          "year": 2022,
+          "value": 9550
+        },
+        {
+          "year": 2023,
+          "value": 9668
+        },
+        {
+          "year": 2024,
+          "value": 9719
+        },
+        {
+          "year": 2025,
+          "value": 9636
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-institusjonsbeboere"
+      ]
+    },
+    {
+      "id": "helse-institusjon-80-89-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Institusjonsbeboere – 80–89 år",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember; ikke antall unike mottakere gjennom året.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 3, 06969",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 15006
+        },
+        {
+          "year": 2022,
+          "value": 14932
+        },
+        {
+          "year": 2023,
+          "value": 15056
+        },
+        {
+          "year": 2024,
+          "value": 15144
+        },
+        {
+          "year": 2025,
+          "value": 15530
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-institusjonsbeboere"
+      ]
+    },
+    {
+      "id": "helse-institusjon-90-pluss-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Institusjonsbeboere – 90 år og eldre",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember; ikke antall unike mottakere gjennom året.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 3, 06969",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 11485
+        },
+        {
+          "year": 2022,
+          "value": 11097
+        },
+        {
+          "year": 2023,
+          "value": 10748
+        },
+        {
+          "year": 2024,
+          "value": 10380
+        },
+        {
+          "year": 2025,
+          "value": 9990
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-institusjonsbeboere"
+      ]
+    },
+    {
+      "id": "helse-omsorgsbolig-alle-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Beboere i omsorgsboliger – Alle",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember; ikke antall unike mottakere gjennom året.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 4, 04469",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 42597
+        },
+        {
+          "year": 2022,
+          "value": 42191
+        },
+        {
+          "year": 2023,
+          "value": 41634
+        },
+        {
+          "year": 2024,
+          "value": 40814
+        },
+        {
+          "year": 2025,
+          "value": 40531
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-omsorgsboliger"
+      ]
+    },
+    {
+      "id": "helse-omsorgsbolig-under67-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Beboere i omsorgsboliger – Under 67 år",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember; ikke antall unike mottakere gjennom året.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 4, 04469",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 19751
+        },
+        {
+          "year": 2022,
+          "value": 19680
+        },
+        {
+          "year": 2023,
+          "value": 19383
+        },
+        {
+          "year": 2024,
+          "value": 18562
+        },
+        {
+          "year": 2025,
+          "value": 18317
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-omsorgsboliger"
+      ]
+    },
+    {
+      "id": "helse-omsorgsbolig-67-79-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Beboere i omsorgsboliger – 67–79 år",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember; ikke antall unike mottakere gjennom året.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 4, 04469",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 8041
+        },
+        {
+          "year": 2022,
+          "value": 8141
+        },
+        {
+          "year": 2023,
+          "value": 8313
+        },
+        {
+          "year": 2024,
+          "value": 8305
+        },
+        {
+          "year": 2025,
+          "value": 8333
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-omsorgsboliger"
+      ]
+    },
+    {
+      "id": "helse-omsorgsbolig-80-89-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Beboere i omsorgsboliger – 80–89 år",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember; ikke antall unike mottakere gjennom året.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 4, 04469",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 8665
+        },
+        {
+          "year": 2022,
+          "value": 8439
+        },
+        {
+          "year": 2023,
+          "value": 8215
+        },
+        {
+          "year": 2024,
+          "value": 8445
+        },
+        {
+          "year": 2025,
+          "value": 8539
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-omsorgsboliger"
+      ]
+    },
+    {
+      "id": "helse-omsorgsbolig-90-pluss-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Beboere i omsorgsboliger – 90 år og eldre",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember; ikke antall unike mottakere gjennom året.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 4, 04469",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 6140
+        },
+        {
+          "year": 2022,
+          "value": 5931
+        },
+        {
+          "year": 2023,
+          "value": 5723
+        },
+        {
+          "year": 2024,
+          "value": 5502
+        },
+        {
+          "year": 2025,
+          "value": 5342
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-omsorgsboliger"
+      ]
+    },
+    {
+      "id": "helse-hjemme-alle-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Mottakere av helsetjenester i hjemmet og praktisk bistand – Alle",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember; ikke antall unike mottakere gjennom året.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 5, 06969",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 203169
+        },
+        {
+          "year": 2022,
+          "value": 204261
+        },
+        {
+          "year": 2023,
+          "value": 207820
+        },
+        {
+          "year": 2024,
+          "value": 205566
+        },
+        {
+          "year": 2025,
+          "value": 200357
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-hjemmetjenester"
+      ]
+    },
+    {
+      "id": "helse-hjemme-under67-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Mottakere av helsetjenester i hjemmet og praktisk bistand – Under 67 år",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember; ikke antall unike mottakere gjennom året.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 5, 06969",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 93316
+        },
+        {
+          "year": 2022,
+          "value": 94112
+        },
+        {
+          "year": 2023,
+          "value": 95587
+        },
+        {
+          "year": 2024,
+          "value": 92884
+        },
+        {
+          "year": 2025,
+          "value": 87802
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-hjemmetjenester"
+      ]
+    },
+    {
+      "id": "helse-hjemme-67-79-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Mottakere av helsetjenester i hjemmet og praktisk bistand – 67–79 år",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember; ikke antall unike mottakere gjennom året.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 5, 06969",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 41478
+        },
+        {
+          "year": 2022,
+          "value": 42082
+        },
+        {
+          "year": 2023,
+          "value": 43398
+        },
+        {
+          "year": 2024,
+          "value": 42825
+        },
+        {
+          "year": 2025,
+          "value": 42170
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-hjemmetjenester"
+      ]
+    },
+    {
+      "id": "helse-hjemme-80-89-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Mottakere av helsetjenester i hjemmet og praktisk bistand – 80–89 år",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember; ikke antall unike mottakere gjennom året.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 5, 06969",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 46289
+        },
+        {
+          "year": 2022,
+          "value": 46424
+        },
+        {
+          "year": 2023,
+          "value": 47394
+        },
+        {
+          "year": 2024,
+          "value": 48683
+        },
+        {
+          "year": 2025,
+          "value": 49594
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-hjemmetjenester"
+      ]
+    },
+    {
+      "id": "helse-hjemme-90-pluss-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Mottakere av helsetjenester i hjemmet og praktisk bistand – 90 år og eldre",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember; ikke antall unike mottakere gjennom året.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 5, 06969",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 22086
+        },
+        {
+          "year": 2022,
+          "value": 21643
+        },
+        {
+          "year": 2023,
+          "value": 21441
+        },
+        {
+          "year": 2024,
+          "value": 21174
+        },
+        {
+          "year": 2025,
+          "value": 20791
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-hjemmetjenester"
+      ]
+    },
+    {
+      "id": "helse-bistand-alle-antall-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Alle tjenester",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember. Fordeling etter tjenestetype.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 295856
+        },
+        {
+          "year": 2022,
+          "value": 299712
+        },
+        {
+          "year": 2023,
+          "value": 306034
+        },
+        {
+          "year": 2024,
+          "value": 305748
+        },
+        {
+          "year": 2025,
+          "value": 302676
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-alle-avgrenset-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Alle tjenester – Noe/avgrenset behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 35.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-alle-middels-stort-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Alle tjenester – Middels til stort behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 29.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-alle-omfattende-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Alle tjenester – Omfattende behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 24.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-alle-uoppgitt-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Alle tjenester – Uoppgitt behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 10.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-praktisk-antall-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bare praktisk hjelp",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember. Fordeling etter tjenestetype.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 31926
+        },
+        {
+          "year": 2022,
+          "value": 31934
+        },
+        {
+          "year": 2023,
+          "value": 32467
+        },
+        {
+          "year": 2024,
+          "value": 32417
+        },
+        {
+          "year": 2025,
+          "value": 31775
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-praktisk-avgrenset-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bare praktisk hjelp – Noe/avgrenset behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 46.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-praktisk-middels-stort-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bare praktisk hjelp – Middels til stort behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 29.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-praktisk-omfattende-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bare praktisk hjelp – Omfattende behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 15.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-praktisk-uoppgitt-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bare praktisk hjelp – Uoppgitt behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 8.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-helse-antall-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bare helsetjenester i hjemmet",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember. Fordeling etter tjenestetype.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 107951
+        },
+        {
+          "year": 2022,
+          "value": 109373
+        },
+        {
+          "year": 2023,
+          "value": 111097
+        },
+        {
+          "year": 2024,
+          "value": 109447
+        },
+        {
+          "year": 2025,
+          "value": 106033
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-helse-avgrenset-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bare helsetjenester i hjemmet – Noe/avgrenset behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 46.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-helse-middels-stort-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bare helsetjenester i hjemmet – Middels til stort behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 30.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-helse-omfattende-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bare helsetjenester i hjemmet – Omfattende behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 9.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-helse-uoppgitt-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bare helsetjenester i hjemmet – Uoppgitt behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 13.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-begge-antall-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Både praktisk hjelp og helsetjenester",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember. Fordeling etter tjenestetype.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 63292
+        },
+        {
+          "year": 2022,
+          "value": 62954
+        },
+        {
+          "year": 2023,
+          "value": 64256
+        },
+        {
+          "year": 2024,
+          "value": 63702
+        },
+        {
+          "year": 2025,
+          "value": 62549
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-begge-avgrenset-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Både praktisk hjelp og helsetjenester – Noe/avgrenset behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 20.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-begge-middels-stort-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Både praktisk hjelp og helsetjenester – Middels til stort behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 42.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-begge-omfattende-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Både praktisk hjelp og helsetjenester – Omfattende behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 35.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-begge-uoppgitt-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Både praktisk hjelp og helsetjenester – Uoppgitt behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 1.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-andre-antall-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Andre tjenester til hjemmeboende",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember. Fordeling etter tjenestetype.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 51499
+        },
+        {
+          "year": 2022,
+          "value": 54192
+        },
+        {
+          "year": 2023,
+          "value": 56795
+        },
+        {
+          "year": 2024,
+          "value": 59023
+        },
+        {
+          "year": 2025,
+          "value": 61390
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-andre-avgrenset-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Andre tjenester til hjemmeboende – Noe/avgrenset behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 46.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-andre-middels-stort-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Andre tjenester til hjemmeboende – Middels til stort behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 26.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-andre-omfattende-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Andre tjenester til hjemmeboende – Omfattende behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 8.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-andre-uoppgitt-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Andre tjenester til hjemmeboende – Uoppgitt behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 18.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-korttid-antall-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Tidsavgrenset institusjonsopphold",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember. Fordeling etter tjenestetype.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 9581
+        },
+        {
+          "year": 2022,
+          "value": 10061
+        },
+        {
+          "year": 2023,
+          "value": 10014
+        },
+        {
+          "year": 2024,
+          "value": 10030
+        },
+        {
+          "year": 2025,
+          "value": 10288
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-korttid-avgrenset-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Tidsavgrenset institusjonsopphold – Noe/avgrenset behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 10.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-korttid-middels-stort-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Tidsavgrenset institusjonsopphold – Middels til stort behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 30.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-korttid-omfattende-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Tidsavgrenset institusjonsopphold – Omfattende behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 52.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-korttid-uoppgitt-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Tidsavgrenset institusjonsopphold – Uoppgitt behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 6.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-langtid-antall-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Langtidsopphold i institusjon",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember. Fordeling etter tjenestetype.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 31607
+        },
+        {
+          "year": 2022,
+          "value": 31198
+        },
+        {
+          "year": 2023,
+          "value": 31405
+        },
+        {
+          "year": 2024,
+          "value": 31129
+        },
+        {
+          "year": 2025,
+          "value": 30641
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-langtid-avgrenset-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Langtidsopphold i institusjon – Noe/avgrenset behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 0.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-langtid-middels-stort-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Langtidsopphold i institusjon – Middels til stort behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 9.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-langtid-omfattende-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Langtidsopphold i institusjon – Omfattende behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 88.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-bistand-langtid-uoppgitt-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Langtidsopphold i institusjon – Uoppgitt behov",
+      "unit": "prosent",
+      "coverage": "Fordeling innen tjenestetype per 31. desember 2025. Avrundede verdier, uoppgitt egen kategori.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 6, 06971",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bistandsbehov"
+      ]
+    },
+    {
+      "id": "helse-avlastning-alle-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Avlastning – alle",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember. Ikke publiserte celler utelatt; 2021 BPA korrigert i kilden.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 8, 09939/11645",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 7798
+        },
+        {
+          "year": 2022,
+          "value": 8146
+        },
+        {
+          "year": 2023,
+          "value": 8419
+        },
+        {
+          "year": 2024,
+          "value": 8428
+        },
+        {
+          "year": 2025,
+          "value": 8571
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-avlastning"
+      ]
+    },
+    {
+      "id": "helse-avlastning-0-66-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Avlastning – 0–66 år",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember. Ikke publiserte celler utelatt; 2021 BPA korrigert i kilden.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 8, 09939/11645",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 7548
+        },
+        {
+          "year": 2022,
+          "value": 7872
+        },
+        {
+          "year": 2023,
+          "value": 8108
+        },
+        {
+          "year": 2024,
+          "value": 8110
+        },
+        {
+          "year": 2025,
+          "value": 8251
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-avlastning"
+      ]
+    },
+    {
+      "id": "helse-avlastning-67-pluss-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Avlastning – 67 år og eldre",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember. Ikke publiserte celler utelatt; 2021 BPA korrigert i kilden.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 8, 09939/11645",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 250
+        },
+        {
+          "year": 2022,
+          "value": 274
+        },
+        {
+          "year": 2023,
+          "value": 311
+        },
+        {
+          "year": 2024,
+          "value": 318
+        },
+        {
+          "year": 2025,
+          "value": 320
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-avlastning"
+      ]
+    },
+    {
+      "id": "helse-stottekontakt-alle-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Støttekontakt – alle",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember. Ikke publiserte celler utelatt; 2021 BPA korrigert i kilden.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 8, 09939/11645",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 32636
+        },
+        {
+          "year": 2022,
+          "value": 32542
+        },
+        {
+          "year": 2023,
+          "value": 32147
+        },
+        {
+          "year": 2024,
+          "value": 31871
+        },
+        {
+          "year": 2025,
+          "value": 31223
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-stottekontakt"
+      ]
+    },
+    {
+      "id": "helse-stottekontakt-0-66-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Støttekontakt – 0–66 år",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember. Ikke publiserte celler utelatt; 2021 BPA korrigert i kilden.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 8, 09939/11645",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 25472
+        },
+        {
+          "year": 2022,
+          "value": 25518
+        },
+        {
+          "year": 2023,
+          "value": 25081
+        },
+        {
+          "year": 2024,
+          "value": 24984
+        },
+        {
+          "year": 2025,
+          "value": 24503
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-stottekontakt"
+      ]
+    },
+    {
+      "id": "helse-stottekontakt-67-pluss-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Støttekontakt – 67 år og eldre",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember. Ikke publiserte celler utelatt; 2021 BPA korrigert i kilden.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 8, 09939/11645",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 7164
+        },
+        {
+          "year": 2022,
+          "value": 7024
+        },
+        {
+          "year": 2023,
+          "value": 7066
+        },
+        {
+          "year": 2024,
+          "value": 6887
+        },
+        {
+          "year": 2025,
+          "value": 6720
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-stottekontakt"
+      ]
+    },
+    {
+      "id": "helse-omsorgsstonad-alle-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Omsorgsstønad – alle",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember. Ikke publiserte celler utelatt; 2021 BPA korrigert i kilden.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 8, 09939/11645",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 10357
+        },
+        {
+          "year": 2022,
+          "value": 10399
+        },
+        {
+          "year": 2023,
+          "value": 10786
+        },
+        {
+          "year": 2024,
+          "value": 10696
+        },
+        {
+          "year": 2025,
+          "value": 10438
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-omsorgsstonad"
+      ]
+    },
+    {
+      "id": "helse-omsorgsstonad-0-66-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Omsorgsstønad – 0–66 år",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember. Ikke publiserte celler utelatt; 2021 BPA korrigert i kilden.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 8, 09939/11645",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 8806
+        },
+        {
+          "year": 2022,
+          "value": 8887
+        },
+        {
+          "year": 2023,
+          "value": 9215
+        },
+        {
+          "year": 2024,
+          "value": 9155
+        },
+        {
+          "year": 2025,
+          "value": 8947
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-omsorgsstonad"
+      ]
+    },
+    {
+      "id": "helse-omsorgsstonad-67-pluss-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Omsorgsstønad – 67 år og eldre",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember. Ikke publiserte celler utelatt; 2021 BPA korrigert i kilden.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 8, 09939/11645",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 1551
+        },
+        {
+          "year": 2022,
+          "value": 1512
+        },
+        {
+          "year": 2023,
+          "value": 1571
+        },
+        {
+          "year": 2024,
+          "value": 1541
+        },
+        {
+          "year": 2025,
+          "value": 1491
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-omsorgsstonad"
+      ]
+    },
+    {
+      "id": "helse-bpa-alle-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Brukerstyrt personlig assistanse – alle",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember. Ikke publiserte celler utelatt; 2021 BPA korrigert i kilden.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 8, 09939/11645",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 3879
+        },
+        {
+          "year": 2022,
+          "value": 4056
+        },
+        {
+          "year": 2023,
+          "value": 4226
+        },
+        {
+          "year": 2024,
+          "value": 4353
+        },
+        {
+          "year": 2025,
+          "value": 4343
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bpa"
+      ]
+    },
+    {
+      "id": "helse-bpa-0-66-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Brukerstyrt personlig assistanse – 0–66 år",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember. Ikke publiserte celler utelatt; 2021 BPA korrigert i kilden.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 8, 09939/11645",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 3451
+        },
+        {
+          "year": 2022,
+          "value": 3637
+        },
+        {
+          "year": 2023,
+          "value": 3784
+        },
+        {
+          "year": 2024,
+          "value": 3894
+        },
+        {
+          "year": 2025,
+          "value": 3888
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bpa"
+      ]
+    },
+    {
+      "id": "helse-bpa-67-pluss-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Brukerstyrt personlig assistanse – 67 år og eldre",
+      "unit": "personer",
+      "coverage": "Bestand 31. desember. Ikke publiserte celler utelatt; 2021 BPA korrigert i kilden.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 8, 09939/11645",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 428
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-bpa"
+      ]
+    },
+    {
+      "id": "helse-omsorg-utgift-total-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Omsorgstjenester i alt",
+      "unit": "1 000 kr, løpende priser",
+      "coverage": "Brutto driftsutgifter, ikke prisjustert. Funksjon 254 erstattes av 257 og 258 fra 2024; manglende celler utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 9, 05065/12362",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 143750494
+        },
+        {
+          "year": 2022,
+          "value": 154848970
+        },
+        {
+          "year": 2023,
+          "value": 171918210
+        },
+        {
+          "year": 2024,
+          "value": 174901686
+        },
+        {
+          "year": 2025,
+          "value": 184722752
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kostra-254-brudd"
+      ]
+    },
+    {
+      "id": "helse-omsorg-utgift-234-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Aktivisering og service",
+      "unit": "1 000 kr, løpende priser",
+      "coverage": "Brutto driftsutgifter, ikke prisjustert. Funksjon 254 erstattes av 257 og 258 fra 2024; manglende celler utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 9, 05065/12362",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 7208545
+        },
+        {
+          "year": 2022,
+          "value": 7846276
+        },
+        {
+          "year": 2023,
+          "value": 8494638
+        },
+        {
+          "year": 2024,
+          "value": 8892219
+        },
+        {
+          "year": 2025,
+          "value": 9409564
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kostra-254-brudd"
+      ]
+    },
+    {
+      "id": "helse-omsorg-utgift-253-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Institusjonstjenester",
+      "unit": "1 000 kr, løpende priser",
+      "coverage": "Brutto driftsutgifter, ikke prisjustert. Funksjon 254 erstattes av 257 og 258 fra 2024; manglende celler utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 9, 05065/12362",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 53320667
+        },
+        {
+          "year": 2022,
+          "value": 56636048
+        },
+        {
+          "year": 2023,
+          "value": 62537037
+        },
+        {
+          "year": 2024,
+          "value": 63124102
+        },
+        {
+          "year": 2025,
+          "value": 66406443
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kostra-254-brudd"
+      ]
+    },
+    {
+      "id": "helse-omsorg-utgift-254-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Helse- og omsorgstjenester til hjemmeboende",
+      "unit": "1 000 kr, løpende priser",
+      "coverage": "Brutto driftsutgifter, ikke prisjustert. Funksjon 254 erstattes av 257 og 258 fra 2024; manglende celler utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 9, 05065/12362",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 75617864
+        },
+        {
+          "year": 2022,
+          "value": 82066779
+        },
+        {
+          "year": 2023,
+          "value": 92130180
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kostra-254-brudd"
+      ]
+    },
+    {
+      "id": "helse-omsorg-utgift-256-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Kommunal akutthjelp",
+      "unit": "1 000 kr, løpende priser",
+      "coverage": "Brutto driftsutgifter, ikke prisjustert. Funksjon 254 erstattes av 257 og 258 fra 2024; manglende celler utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 9, 05065/12362",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 1020584
+        },
+        {
+          "year": 2022,
+          "value": 1007196
+        },
+        {
+          "year": 2023,
+          "value": 1087404
+        },
+        {
+          "year": 2024,
+          "value": 1063260
+        },
+        {
+          "year": 2025,
+          "value": 1080912
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kostra-254-brudd"
+      ]
+    },
+    {
+      "id": "helse-omsorg-utgift-257-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Hjemmetjenester med personellbase",
+      "unit": "1 000 kr, løpende priser",
+      "coverage": "Brutto driftsutgifter, ikke prisjustert. Funksjon 254 erstattes av 257 og 258 fra 2024; manglende celler utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 9, 05065/12362",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 50140135
+        },
+        {
+          "year": 2025,
+          "value": 53085746
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kostra-254-brudd"
+      ]
+    },
+    {
+      "id": "helse-omsorg-utgift-258-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Ambulerende hjemmetjenester med mer",
+      "unit": "1 000 kr, løpende priser",
+      "coverage": "Brutto driftsutgifter, ikke prisjustert. Funksjon 254 erstattes av 257 og 258 fra 2024; manglende celler utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 9, 05065/12362",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 43850931
+        },
+        {
+          "year": 2025,
+          "value": 46591533
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kostra-254-brudd"
+      ]
+    },
+    {
+      "id": "helse-omsorg-utgift-261-2021-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Institusjonslokaler",
+      "unit": "1 000 kr, løpende priser",
+      "coverage": "Brutto driftsutgifter, ikke prisjustert. Funksjon 254 erstattes av 257 og 258 fra 2024; manglende celler utelatt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 9, 05065/12362",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2021,
+          "value": 6582834
+        },
+        {
+          "year": 2022,
+          "value": 7292671
+        },
+        {
+          "year": 2023,
+          "value": 7668951
+        },
+        {
+          "year": 2024,
+          "value": 7831039
+        },
+        {
+          "year": 2025,
+          "value": 8148554
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kostra-254-brudd"
+      ]
+    },
+    {
+      "id": "helse-omsorg-aarsverk-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Årsverk i omsorgstjenester",
+      "unit": "årsverk",
+      "coverage": "2025; brukere per 31. desember, avtalte årsverk referanseuke i november.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 1",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 163755
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-avtalte-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-omsorg-aarsverk-fag-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Brukerrettede årsverk med helsefaglig utdanning",
+      "unit": "årsverk",
+      "coverage": "2025; brukere per 31. desember, avtalte årsverk referanseuke i november.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 1",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 107554
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-brukerrettede-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-omsorg-fagandel-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Andel brukerrettede årsverk med helsefaglig utdanning",
+      "unit": "prosent",
+      "coverage": "2025; brukere per 31. desember, avtalte årsverk referanseuke i november.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 1",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 72.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-brukerrettede-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-omsorg-hjemme-80-andel-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Innbyggere 80 år og eldre med hjemmetjenester",
+      "unit": "prosent",
+      "coverage": "2025; brukere per 31. desember, avtalte årsverk referanseuke i november.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 1",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 24.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-hjemmetjenester"
+      ]
+    },
+    {
+      "id": "helse-omsorg-heimehjelp-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Hjelp til daglige gjøremål",
+      "unit": "personer",
+      "coverage": "2025; brukere per 31. desember, avtalte årsverk referanseuke i november.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 1",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 75075
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-hjemmetjenester"
+      ]
+    },
+    {
+      "id": "helse-omsorg-hjemmesykepleie-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Helsetjenester i hjemmet",
+      "unit": "personer",
+      "coverage": "2025; brukere per 31. desember, avtalte årsverk referanseuke i november.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+        "reference": "Tabell 1",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 168587
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-hjemmetjenester"
+      ]
+    },
+    {
+      "id": "helse-spesialist-kostnad-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Driftskostnader",
+      "unit": "mill. kr, løpende priser",
+      "coverage": "Virksomhetsstatistikk for offentlig finansiert spesialisthelsetjeneste. Kostnader 2025 korrigert 23. juni 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/spesialisthelsetjenesten",
+        "reference": "Tabell 1, 13942/13954/14022",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 201473
+        },
+        {
+          "year": 2025,
+          "value": 226165
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-spesialist-omfang"
+      ]
+    },
+    {
+      "id": "helse-spesialist-plasser-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Senger/døgnplasser",
+      "unit": "plasser",
+      "coverage": "Virksomhetsstatistikk for offentlig finansiert spesialisthelsetjeneste. Kostnader 2025 korrigert 23. juni 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/spesialisthelsetjenesten",
+        "reference": "Tabell 1, 13942/13954/14022",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 17779
+        },
+        {
+          "year": 2025,
+          "value": 17581
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-spesialist-kapasitet"
+      ]
+    },
+    {
+      "id": "helse-spesialist-utskrivninger-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Utskrivninger",
+      "unit": "utskrivninger",
+      "coverage": "Virksomhetsstatistikk for offentlig finansiert spesialisthelsetjeneste. Kostnader 2025 korrigert 23. juni 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/spesialisthelsetjenesten",
+        "reference": "Tabell 1, 13942/13954/14022",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 832983
+        },
+        {
+          "year": 2025,
+          "value": 919796
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-spesialist-kapasitet"
+      ]
+    },
+    {
+      "id": "helse-spesialist-dogn-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Liggedager/oppholdsdøgn",
+      "unit": "døgn",
+      "coverage": "Virksomhetsstatistikk for offentlig finansiert spesialisthelsetjeneste. Kostnader 2025 korrigert 23. juni 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/spesialisthelsetjenesten",
+        "reference": "Tabell 1, 13942/13954/14022",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 5209755
+        },
+        {
+          "year": 2025,
+          "value": 5059914
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-spesialist-kapasitet"
+      ]
+    },
+    {
+      "id": "helse-spesialist-aarsverk-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Årsverk",
+      "unit": "årsverk",
+      "coverage": "Virksomhetsstatistikk for offentlig finansiert spesialisthelsetjeneste. Kostnader 2025 korrigert 23. juni 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/spesialisthelsetjenesten",
+        "reference": "Tabell 1, 13942/13954/14022",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 140664
+        },
+        {
+          "year": 2025,
+          "value": 142826
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-spesialist-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-pasient-somatikk-alle-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Somatikk, pasienter i alt – alle",
+      "unit": "personer",
+      "coverage": "Registrerte pasienter i året. Gyldig fødsels- eller D-nummer. Samme person kan opptre på flere behandlingsnivåer; kildens avrunding beholdt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/pasienter-pa-sykehus",
+        "reference": "Tabell 1, 14820/14824",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 2656857
+        },
+        {
+          "year": 2025,
+          "value": 2716218
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-pasient-antall"
+      ]
+    },
+    {
+      "id": "helse-pasient-somatikk-kvinner-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Somatikk, pasienter i alt – kvinner",
+      "unit": "personer",
+      "coverage": "Registrerte pasienter i året. Gyldig fødsels- eller D-nummer. Samme person kan opptre på flere behandlingsnivåer; kildens avrunding beholdt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/pasienter-pa-sykehus",
+        "reference": "Tabell 1, 14820/14824",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1450461
+        },
+        {
+          "year": 2025,
+          "value": 1484946
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-pasient-antall"
+      ]
+    },
+    {
+      "id": "helse-pasient-somatikk-menn-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Somatikk, pasienter i alt – menn",
+      "unit": "personer",
+      "coverage": "Registrerte pasienter i året. Gyldig fødsels- eller D-nummer. Samme person kan opptre på flere behandlingsnivåer; kildens avrunding beholdt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/pasienter-pa-sykehus",
+        "reference": "Tabell 1, 14820/14824",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1206396
+        },
+        {
+          "year": 2025,
+          "value": 1231272
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-pasient-antall"
+      ]
+    },
+    {
+      "id": "helse-pasient-poliklinikk-alle-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Somatikk, poliklinisk konsultasjon – alle",
+      "unit": "personer",
+      "coverage": "Registrerte pasienter i året. Gyldig fødsels- eller D-nummer. Samme person kan opptre på flere behandlingsnivåer; kildens avrunding beholdt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/pasienter-pa-sykehus",
+        "reference": "Tabell 1, 14820/14824",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 2530260
+        },
+        {
+          "year": 2025,
+          "value": 2592768
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-poliklinisk"
+      ]
+    },
+    {
+      "id": "helse-pasient-poliklinikk-kvinner-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Somatikk, poliklinisk konsultasjon – kvinner",
+      "unit": "personer",
+      "coverage": "Registrerte pasienter i året. Gyldig fødsels- eller D-nummer. Samme person kan opptre på flere behandlingsnivåer; kildens avrunding beholdt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/pasienter-pa-sykehus",
+        "reference": "Tabell 1, 14820/14824",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1386297
+        },
+        {
+          "year": 2025,
+          "value": 1422735
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-poliklinisk"
+      ]
+    },
+    {
+      "id": "helse-pasient-poliklinikk-menn-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Somatikk, poliklinisk konsultasjon – menn",
+      "unit": "personer",
+      "coverage": "Registrerte pasienter i året. Gyldig fødsels- eller D-nummer. Samme person kan opptre på flere behandlingsnivåer; kildens avrunding beholdt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/pasienter-pa-sykehus",
+        "reference": "Tabell 1, 14820/14824",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 1143963
+        },
+        {
+          "year": 2025,
+          "value": 1170033
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-poliklinisk"
+      ]
+    },
+    {
+      "id": "helse-pasient-dogn-alle-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Somatikk, døgnopphold – alle",
+      "unit": "personer",
+      "coverage": "Registrerte pasienter i året. Gyldig fødsels- eller D-nummer. Samme person kan opptre på flere behandlingsnivåer; kildens avrunding beholdt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/pasienter-pa-sykehus",
+        "reference": "Tabell 1, 14820/14824",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 575964
+        },
+        {
+          "year": 2025,
+          "value": 580713
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-dognopphold"
+      ]
+    },
+    {
+      "id": "helse-pasient-dogn-kvinner-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Somatikk, døgnopphold – kvinner",
+      "unit": "personer",
+      "coverage": "Registrerte pasienter i året. Gyldig fødsels- eller D-nummer. Samme person kan opptre på flere behandlingsnivåer; kildens avrunding beholdt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/pasienter-pa-sykehus",
+        "reference": "Tabell 1, 14820/14824",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 316626
+        },
+        {
+          "year": 2025,
+          "value": 319836
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-dognopphold"
+      ]
+    },
+    {
+      "id": "helse-pasient-dogn-menn-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Somatikk, døgnopphold – menn",
+      "unit": "personer",
+      "coverage": "Registrerte pasienter i året. Gyldig fødsels- eller D-nummer. Samme person kan opptre på flere behandlingsnivåer; kildens avrunding beholdt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/pasienter-pa-sykehus",
+        "reference": "Tabell 1, 14820/14824",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 259338
+        },
+        {
+          "year": 2025,
+          "value": 260880
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-dognopphold"
+      ]
+    },
+    {
+      "id": "helse-pasient-psykisk-alle-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Psykisk helsevern for voksne, pasienter i alt – alle",
+      "unit": "personer",
+      "coverage": "Registrerte pasienter i året. Gyldig fødsels- eller D-nummer. Samme person kan opptre på flere behandlingsnivåer; kildens avrunding beholdt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/pasienter-pa-sykehus",
+        "reference": "Tabell 1, 14820/14824",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 201540
+        },
+        {
+          "year": 2025,
+          "value": 199161
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-psykisk-vern-voksne"
+      ]
+    },
+    {
+      "id": "helse-pasient-psykisk-kvinner-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Psykisk helsevern for voksne, pasienter i alt – kvinner",
+      "unit": "personer",
+      "coverage": "Registrerte pasienter i året. Gyldig fødsels- eller D-nummer. Samme person kan opptre på flere behandlingsnivåer; kildens avrunding beholdt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/pasienter-pa-sykehus",
+        "reference": "Tabell 1, 14820/14824",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 123627
+        },
+        {
+          "year": 2025,
+          "value": 122457
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-psykisk-vern-voksne"
+      ]
+    },
+    {
+      "id": "helse-pasient-psykisk-menn-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Psykisk helsevern for voksne, pasienter i alt – menn",
+      "unit": "personer",
+      "coverage": "Registrerte pasienter i året. Gyldig fødsels- eller D-nummer. Samme person kan opptre på flere behandlingsnivåer; kildens avrunding beholdt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/pasienter-pa-sykehus",
+        "reference": "Tabell 1, 14820/14824",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 77913
+        },
+        {
+          "year": 2025,
+          "value": 76704
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-psykisk-vern-voksne"
+      ]
+    },
+    {
+      "id": "helse-pasient-psykisk-dogn-alle-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Psykisk helsevern for voksne, døgnopphold – alle",
+      "unit": "personer",
+      "coverage": "Registrerte pasienter i året. Gyldig fødsels- eller D-nummer. Samme person kan opptre på flere behandlingsnivåer; kildens avrunding beholdt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/pasienter-pa-sykehus",
+        "reference": "Tabell 1, 14820/14824",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 26910
+        },
+        {
+          "year": 2025,
+          "value": 26376
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-dognopphold"
+      ]
+    },
+    {
+      "id": "helse-pasient-psykisk-dogn-kvinner-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Psykisk helsevern for voksne, døgnopphold – kvinner",
+      "unit": "personer",
+      "coverage": "Registrerte pasienter i året. Gyldig fødsels- eller D-nummer. Samme person kan opptre på flere behandlingsnivåer; kildens avrunding beholdt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/pasienter-pa-sykehus",
+        "reference": "Tabell 1, 14820/14824",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 13680
+        },
+        {
+          "year": 2025,
+          "value": 13527
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-dognopphold"
+      ]
+    },
+    {
+      "id": "helse-pasient-psykisk-dogn-menn-2024-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Psykisk helsevern for voksne, døgnopphold – menn",
+      "unit": "personer",
+      "coverage": "Registrerte pasienter i året. Gyldig fødsels- eller D-nummer. Samme person kan opptre på flere behandlingsnivåer; kildens avrunding beholdt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/pasienter-pa-sykehus",
+        "reference": "Tabell 1, 14820/14824",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2024,
+          "value": 13227
+        },
+        {
+          "year": 2025,
+          "value": 12849
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-dognopphold"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-alle-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Alle, antall",
+      "unit": "årsverk",
+      "coverage": "Nivå 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 7299.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-alle-tetthet-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Alle, tetthet",
+      "unit": "årsverk per 10 000 innbyggere",
+      "coverage": "Tetthet 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 13
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-alle-endring4-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Alle, endring4",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2021–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 13.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-alle-endring1-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Alle, endring1",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2024–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 1.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-behandling-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Diagnose, behandling og rehabilitering, antall",
+      "unit": "årsverk",
+      "coverage": "Nivå 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 5962.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-behandling-tetthet-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Diagnose, behandling og rehabilitering, tetthet",
+      "unit": "årsverk per 10 000 innbyggere",
+      "coverage": "Tetthet 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 10.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-behandling-endring4-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Diagnose, behandling og rehabilitering, endring4",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2021–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 14.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-behandling-endring1-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Diagnose, behandling og rehabilitering, endring1",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2024–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 1.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-skole-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Skole/helsestasjon, antall",
+      "unit": "årsverk",
+      "coverage": "Nivå 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 240.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-skole-tetthet-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Skole/helsestasjon, tetthet",
+      "unit": "årsverk per 10 000 innbyggere",
+      "coverage": "Tetthet 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 0.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-skole-endring4-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Skole/helsestasjon, endring4",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2021–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 5.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-skole-endring1-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Skole/helsestasjon, endring1",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2024–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-forebygging-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Annet forebyggende arbeid, antall",
+      "unit": "årsverk",
+      "coverage": "Nivå 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 143.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-forebygging-tetthet-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Annet forebyggende arbeid, tetthet",
+      "unit": "årsverk per 10 000 innbyggere",
+      "coverage": "Tetthet 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 0.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-forebygging-endring4-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Annet forebyggende arbeid, endring4",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2021–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": -29.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-forebygging-endring1-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Annet forebyggende arbeid, endring1",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2024–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": -6.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-institusjon-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Institusjon, antall",
+      "unit": "årsverk",
+      "coverage": "Nivå 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 691.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-institusjon-tetthet-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Institusjon, tetthet",
+      "unit": "årsverk per 10 000 innbyggere",
+      "coverage": "Tetthet 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 1.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-institusjon-endring4-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Institusjon, endring4",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2021–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 10.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-institusjon-endring1-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Institusjon, endring1",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2024–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 1.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-akutt-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Kommunal øyeblikkelig hjelp, antall",
+      "unit": "årsverk",
+      "coverage": "Nivå 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 114.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-akutt-tetthet-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Kommunal øyeblikkelig hjelp, tetthet",
+      "unit": "årsverk per 10 000 innbyggere",
+      "coverage": "Tetthet 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 0.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-akutt-endring4-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Kommunal øyeblikkelig hjelp, endring4",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2021–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-akutt-endring1-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Kommunal øyeblikkelig hjelp, endring1",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2024–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": -6.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-administrasjon-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Administrasjon, antall",
+      "unit": "årsverk",
+      "coverage": "Nivå 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 147.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-administrasjon-tetthet-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Administrasjon, tetthet",
+      "unit": "årsverk per 10 000 innbyggere",
+      "coverage": "Tetthet 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 0.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-administrasjon-endring4-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Administrasjon, endring4",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2021–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 2.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-lege-administrasjon-endring1-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Legeårsverk – Administrasjon, endring1",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2024–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 2, 11996/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": -1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-alle-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Alle, antall",
+      "unit": "årsverk",
+      "coverage": "Nivå 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 5353.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-alle-tetthet-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Alle, tetthet",
+      "unit": "årsverk per 10 000 innbyggere",
+      "coverage": "Tetthet 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 9.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-alle-endring4-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Alle, endring4",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2021–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 3.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-alle-endring1-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Alle, endring1",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2024–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 0.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-behandling-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Diagnose, behandling og rehabilitering, antall",
+      "unit": "årsverk",
+      "coverage": "Nivå 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 4307.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-behandling-tetthet-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Diagnose, behandling og rehabilitering, tetthet",
+      "unit": "årsverk per 10 000 innbyggere",
+      "coverage": "Tetthet 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 7.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-behandling-endring4-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Diagnose, behandling og rehabilitering, endring4",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2021–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 4.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-behandling-endring1-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Diagnose, behandling og rehabilitering, endring1",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2024–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 0.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-skole-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Skole/helsestasjon, antall",
+      "unit": "årsverk",
+      "coverage": "Nivå 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 286.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-skole-tetthet-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Skole/helsestasjon, tetthet",
+      "unit": "årsverk per 10 000 innbyggere",
+      "coverage": "Tetthet 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 0.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-skole-endring4-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Skole/helsestasjon, endring4",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2021–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 4.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-skole-endring1-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Skole/helsestasjon, endring1",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2024–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-forebygging-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Annet forebyggende arbeid, antall",
+      "unit": "årsverk",
+      "coverage": "Nivå 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 228.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-forebygging-tetthet-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Annet forebyggende arbeid, tetthet",
+      "unit": "årsverk per 10 000 innbyggere",
+      "coverage": "Tetthet 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 0.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-forebygging-endring4-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Annet forebyggende arbeid, endring4",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2021–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 4.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-forebygging-endring1-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Annet forebyggende arbeid, endring1",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2024–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": -4.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-institusjon-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Institusjon, antall",
+      "unit": "årsverk",
+      "coverage": "Nivå 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 456.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-institusjon-tetthet-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Institusjon, tetthet",
+      "unit": "årsverk per 10 000 innbyggere",
+      "coverage": "Tetthet 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 0.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-institusjon-endring4-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Institusjon, endring4",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2021–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": -3.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-institusjon-endring1-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Institusjon, endring1",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2024–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": -0.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-akutt-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Kommunal øyeblikkelig hjelp, antall",
+      "unit": "årsverk",
+      "coverage": "Nivå 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 12.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-akutt-tetthet-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Kommunal øyeblikkelig hjelp, tetthet",
+      "unit": "årsverk per 10 000 innbyggere",
+      "coverage": "Tetthet 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 0
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-akutt-endring4-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Kommunal øyeblikkelig hjelp, endring4",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2021–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": -23
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-akutt-endring1-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Kommunal øyeblikkelig hjelp, endring1",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2024–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": -13.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-administrasjon-antall-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Administrasjon, antall",
+      "unit": "årsverk",
+      "coverage": "Nivå 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 63.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-administrasjon-tetthet-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Administrasjon, tetthet",
+      "unit": "årsverk per 10 000 innbyggere",
+      "coverage": "Tetthet 2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 0.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-administrasjon-endring4-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Administrasjon, endring4",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2021–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": -27
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-fysio-administrasjon-endring1-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeutårsverk – Administrasjon, endring1",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring 2024–2025. Publisert avrundet verdi, ikke beregnet på nytt.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 3, 11995/09750",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": -3.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-fysioterapi-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-skolehelse-alle-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Alle personellgrupper",
+      "unit": "årsverk",
+      "coverage": "Avtalte årsverk i KOSTRA-funksjon 232, 2025. Kan overlappe kommunale yrkesgrupper.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 5",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 7139.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-skolehelse"
+      ]
+    },
+    {
+      "id": "helse-skolehelse-jordmor-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Jordmødre",
+      "unit": "årsverk",
+      "coverage": "Avtalte årsverk i KOSTRA-funksjon 232, 2025. Kan overlappe kommunale yrkesgrupper.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 5",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 647.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-skolehelse"
+      ]
+    },
+    {
+      "id": "helse-skolehelse-helsesykepleier-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Helsesykepleiere",
+      "unit": "årsverk",
+      "coverage": "Avtalte årsverk i KOSTRA-funksjon 232, 2025. Kan overlappe kommunale yrkesgrupper.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 5",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 3157
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-skolehelse"
+      ]
+    },
+    {
+      "id": "helse-skolehelse-sykepleier-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Andre sykepleiere",
+      "unit": "årsverk",
+      "coverage": "Avtalte årsverk i KOSTRA-funksjon 232, 2025. Kan overlappe kommunale yrkesgrupper.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 5",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 1575.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-skolehelse"
+      ]
+    },
+    {
+      "id": "helse-skolehelse-uten-fag-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Uten fagutdanning",
+      "unit": "årsverk",
+      "coverage": "Avtalte årsverk i KOSTRA-funksjon 232, 2025. Kan overlappe kommunale yrkesgrupper.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 5",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 339.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-skolehelse"
+      ]
+    },
+    {
+      "id": "helse-skolehelse-annen-fag-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Annen fagutdanning",
+      "unit": "årsverk",
+      "coverage": "Avtalte årsverk i KOSTRA-funksjon 232, 2025. Kan overlappe kommunale yrkesgrupper.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 5",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 894.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-skolehelse"
+      ]
+    },
+    {
+      "id": "helse-skolehelse-lege-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Leger",
+      "unit": "årsverk",
+      "coverage": "Avtalte årsverk i KOSTRA-funksjon 232, 2025. Kan overlappe kommunale yrkesgrupper.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 5",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 240.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-skolehelse"
+      ]
+    },
+    {
+      "id": "helse-skolehelse-fysio-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fysioterapeuter",
+      "unit": "årsverk",
+      "coverage": "Avtalte årsverk i KOSTRA-funksjon 232, 2025. Kan overlappe kommunale yrkesgrupper.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 5",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 286.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-skolehelse"
+      ]
+    },
+    {
+      "id": "helse-skolehelse-aktivitet-gravide-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nyinnskrevne gravide til svangerskapskonsultasjon",
+      "unit": "personer",
+      "coverage": "2025; prosenter med tjenestens egen målgruppe som nevner.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 4, 13533/11993",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 58282
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-skolehelse"
+      ]
+    },
+    {
+      "id": "helse-skolehelse-aktivitet-jordmor-besok-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Hjemmebesøk av jordmor innen tre døgn",
+      "unit": "prosent",
+      "coverage": "2025; prosenter med tjenestens egen målgruppe som nevner.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 4, 13533/11993",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 60.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-skolehelse"
+      ]
+    },
+    {
+      "id": "helse-skolehelse-aktivitet-helsesykepleier-besok-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Hjemmebesøk av helsesykepleier innen to uker",
+      "unit": "prosent",
+      "coverage": "2025; prosenter med tjenestens egen målgruppe som nevner.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 4, 13533/11993",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 88.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-skolehelse"
+      ]
+    },
+    {
+      "id": "helse-skolehelse-aktivitet-8uker-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Helseundersøkelse innen åttende leveuke",
+      "unit": "prosent",
+      "coverage": "2025; prosenter med tjenestens egen målgruppe som nevner.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 4, 13533/11993",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 96.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-skolehelse"
+      ]
+    },
+    {
+      "id": "helse-skolehelse-aktivitet-2aar-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Helseundersøkelse ved to års alder",
+      "unit": "prosent",
+      "coverage": "2025; prosenter med tjenestens egen målgruppe som nevner.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 4, 13533/11993",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 93.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-skolehelse"
+      ]
+    },
+    {
+      "id": "helse-skolehelse-aktivitet-4aar-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Helseundersøkelse ved fire års alder",
+      "unit": "prosent",
+      "coverage": "2025; prosenter med tjenestens egen målgruppe som nevner.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 4, 13533/11993",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 95.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-skolehelse"
+      ]
+    },
+    {
+      "id": "helse-skolehelse-aktivitet-1trinn-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Helseundersøkelse i første skoletrinn",
+      "unit": "prosent",
+      "coverage": "2025; prosenter med tjenestens egen målgruppe som nevner.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 4, 13533/11993",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 88.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-skolehelse"
+      ]
+    },
+    {
+      "id": "helse-skolehelse-aktivitet-ungdom-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Kommuner med helsestasjon for ungdom",
+      "unit": "prosent",
+      "coverage": "2025; prosenter med tjenestens egen målgruppe som nevner.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 4, 13533/11993",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 90
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-skolehelse"
+      ]
+    },
+    {
+      "id": "helse-kommune-utgift-total-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Kommunehelsetjenesten totalt",
+      "unit": "1 000 kr, løpende priser",
+      "coverage": "Brutto driftsutgifter, kommunekonsern 2025; nominelle beløp.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 1, 12362",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 36166823
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-utgift-skole-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Forebygging, helsestasjon og skolehelsetjeneste",
+      "unit": "1 000 kr, løpende priser",
+      "coverage": "Brutto driftsutgifter, kommunekonsern 2025; nominelle beløp.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 1, 12362",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 6882720
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-utgift-forebygging-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Annet forebyggende helsearbeid",
+      "unit": "1 000 kr, løpende priser",
+      "coverage": "Brutto driftsutgifter, kommunekonsern 2025; nominelle beløp.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 1, 12362",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 3717661
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "helse-kommune-utgift-behandling-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Diagnose, behandling og rehabilitering",
+      "unit": "1 000 kr, løpende priser",
+      "coverage": "Brutto driftsutgifter, kommunekonsern 2025; nominelle beløp.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+        "reference": "Tabell 1, 12362",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 25566442
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
     }
   ]
 }
