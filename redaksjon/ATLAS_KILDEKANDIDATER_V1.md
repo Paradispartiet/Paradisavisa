@@ -149,3 +149,8 @@ Elleve eldre oppføringer etterkontrollert mot lesbar SSB-tabell og metode/artik
 ## V41 – folkehelse og sykdomsbyrde (16. desember 2026)
 
 31 kandidater, 69 serier og 149 datapunkter fra SSBs helse- og rusundersøkelser og FHIs publiserte kreftnøkkeltall. Helseundersøkelsen 2025 med publiserte endringer i prosentpoeng, ikke tilbakeberegnede årstall. Sesjonsmål skilt ved metodebrudd 2011; cannabis 16–64, øvrige rusindikatorer 16–79. FHI-dødsårsaksrapportens hovedbudskap dokumentert som kandidater; detaljtabellen i statistikkbanken kunne ikke åpnes, derfor ingen avleste eller anslåtte dødsårsaksserier. GBD-mål dokumentert uten å importere illustrerende eksempelberegninger som observerte tall. Flerårs overlevelsesmål beholdt som fagbegrep, ikke enkeltårsverdi. Ingen redaksjonell godkjenning eller AHA-produksjonsanalyse.
+
+
+## V42 – energi og naturressurser (16. desember 2026)
+
+24 kandidater, 314 serier og 476 datapunkter. SSB Elektrisitet tabell 2 (15.12.2026), 7–8, Energibalanse tabell 2–3 og NVE nøkkeltall for 31.12.2024. År/måned og normalårsproduksjon kontra observert produksjon holdes adskilt. Manglende og skjermede celler utelatt. Publiserte avrundinger og fortegn beholdt. V39–V42 samlet mot main; radio-QA tester 0/1/flere saker med lokalt testdatasett, uten endring av produksjonsmotor eller notisregister. Ingen redaksjonell godkjenning, AHA-produksjonsanalyse eller offentlig verifisering.

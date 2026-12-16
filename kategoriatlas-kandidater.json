@@ -13465,6 +13465,682 @@
       "related_candidates": [
         "samfunnsatlas:folkehelse-kreft-prevalens"
       ]
+    },
+    {
+      "id": "samfunnsatlas:energi-primaer",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-primaer",
+      "title": "Primære energiprodukter",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Energi utvunnet fra naturressurser, for eksempel råolje, naturgass, kull og vannkraft.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap",
+          "supports": "Definisjoner, energiprodukter",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-bnp"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-sekundaer",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-sekundaer",
+      "title": "Sekundære energiprodukter",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Energivarer framstilt ved omforming av andre energivarer, for eksempel bensin og fjernvarme. Summen av primær og sekundær produksjon er ikke et mål på ny energi fra naturen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap",
+          "supports": "Definisjoner, energiprodukter",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-primaer",
+        "samfunnsatlas:fjernvarme-energibruk-2025"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-netto-tilgang",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-netto-tilgang",
+      "title": "Netto innenlands energitilgang",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Primærproduksjon og import fratrukket eksport og internasjonal bunkers, justert for lagerendringer.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap",
+          "supports": "Tabell 2, post 6",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-primaer"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-bunkers",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-bunkers",
+      "title": "Internasjonal bunkers",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Drivstoff levert til internasjonal sjø- og luftfart, uavhengig av nasjonalitet, trekkes fra i energibalansens innenlandske tilgang.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap",
+          "supports": "Definisjoner, bunkers",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-netto-tilgang"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-lagerendring",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-lagerendring",
+      "title": "Lagerendring i energibalansen",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Reduksjon av lager gir positiv post, økning negativ. En lagerendring er ikke ny produksjon.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap",
+          "supports": "Definisjoner, lagerendringer",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-netto-tilgang"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-transformasjon",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-transformasjon",
+      "title": "Transformasjon av energiprodukter",
+      "topic": "Energi og materielle ressurser",
+      "summary": "I energibalansen har innsats til transformasjon negativt fortegn og framstilte sekundærprodukter positivt. Energivarebalansen bruker en annen presentasjon.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap",
+          "supports": "Definisjoner, transformasjon og omvandling",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-sekundaer"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-eget-forbruk",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-eget-forbruk",
+      "title": "Eget forbruk i energiproduserende sektor",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Energi som brukes av energiprodusentene til drift og støtteformål, utenom selve transformasjonsprosessen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap",
+          "supports": "Definisjoner, eget forbruk",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-transformasjon"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-raastoff",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-raastoff",
+      "title": "Energiprodukter som råstoff",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Energivarer brukt som råstoff, for eksempel i kjemisk produksjon, skilles fra sluttforbruk til energiformål. Reduksjonsmidler har en egen metodisk avgrensning.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap",
+          "supports": "Definisjoner, energiformål og reduksjonsmiddel",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-primaer"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-sluttforbruk",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-sluttforbruk",
+      "title": "Netto innenlands energiforbruk",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Energibalansen skiller mellom forbruk inkludert og ekskludert råstoff, utenom energiproduserende sektors eget forbruk.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap",
+          "supports": "Tabell 2, post 10–12",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-raastoff",
+        "samfunnsatlas:energi-eget-forbruk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-svinn",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-svinn",
+      "title": "Svinn og statistisk differanse i energibalansen",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Svinn og statistiske feil vises særskilt i energibalansen. Avrundede tabellceller skal ikke tvinges til å balansere ved å endre publiserte tall.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap",
+          "supports": "Tabell 2–3, post 9 og 13",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-netto-tilgang"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-territorium",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-territorium",
+      "title": "Territoriell energibalanse",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Energibalansens import og eksport avgrenses etter varer som passerer norsk territorium; energiregnskapet har en annen avgrensning.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap",
+          "supports": "Definisjoner, import og eksport",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-netto-tilgang"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-kraft-nettoproduksjon",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-kraft-nettoproduksjon",
+      "title": "Nettoproduksjon av elektrisitet",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Kraftproduksjon etter fradrag for forbruk til hjelpeutstyr. Pumpekraftforbruk inngår som separat post i kraftbalansen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet",
+          "supports": "Definisjoner, total produksjon",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-sekundaer"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-kraft-bruttoforbruk",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-kraft-bruttoforbruk",
+      "title": "Bruttoforbruk av elektrisitet",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Produksjon pluss import minus eksport. Ikke identisk med sluttbrukernes målte elektrisitetsforbruk.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet",
+          "supports": "Definisjoner, bruttoforbruk",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-kraft-nettoproduksjon"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-pumpekraft",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-pumpekraft",
+      "title": "Pumpekraftforbruk",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Elektrisitet som brukes til å løfte vann for senere kraftproduksjon. Kan ikke regnes som ny primærenergi.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet",
+          "supports": "Definisjoner, pumpekraftforbruk",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-kraft-bruttoforbruk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-nettap",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-nettap",
+      "title": "Nettap og statistisk differanse for strøm",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Differansen etter fradrag for pumpekraft og målt nettoforbruk fra bruttoforbruket. Omfatter også statistisk differanse.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet",
+          "supports": "Definisjoner, nettap",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-kraft-bruttoforbruk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-kraft-nettoforbruk",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-kraft-nettoforbruk",
+      "title": "Nettoforbruk av elektrisitet",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Summen av målt forbruk i primær-, sekundær- og tertiærnæringene og husholdningene.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet",
+          "supports": "Definisjoner, nettoforbruk",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-nettap"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-sol-nettmaalt",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-sol-nettmaalt",
+      "title": "Nettmålt solkraft",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Månedlig Elhub-basert statistikk registrerer innmating på nettet, ikke solproduksjon brukt direkte av produsenten. Målet underestimerer derfor total solproduksjon.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet",
+          "supports": "Definisjoner, solkraftproduksjon",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-kraft-nettoproduksjon"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-kraftintensiv-industri",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-kraftintensiv-industri",
+      "title": "Kraftintensiv industri",
+      "topic": "Energi og materielle ressurser",
+      "summary": "SSBs gruppering omfatter blant annet metallproduksjon, kjemiske råvarer og papirmasse. Ikke all industri inngår i denne gruppen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet",
+          "supports": "Definisjoner, kraftintensiv industri",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-kraft-nettoforbruk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-kraftutveksling",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-kraftutveksling",
+      "title": "Import og eksport av elektrisitet",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Målt grensekryssende elektrisitet i hver retning. Nettoeksporten er differansen, ikke summen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet",
+          "supports": "Definisjoner, import og eksport",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-kraft-bruttoforbruk",
+        "samfunnsatlas:nr-utenrikshandel"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-effekt",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-effekt",
+      "title": "Installert elektrisk effekt",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Momentan produksjonskapasitet uttrykt i MW. Et års energiproduksjon avhenger også av driftstid og tilgjengelige ressurser.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "NVE",
+          "url": "https://www.nve.no/energi/energisystem/vannkraft/oversikt-over-vannkraft/",
+          "supports": "Forklaring av effekt og produksjon",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-kraft-nettoproduksjon"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-normalaar",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-normalaar",
+      "title": "Midlere årsproduksjon",
+      "topic": "Energi og materielle ressurser",
+      "summary": "NVE beregner forventet produksjon i et gjennomsnittsår. Dette er et beregnet kapasitetsmål og ikke observert produksjon i et bestemt år.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "NVE",
+          "url": "https://www.nve.no/energi/energisystem/kraftproduksjon",
+          "supports": "Nøkkeltall per 31.12.2024",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-effekt"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-regulerbar-vannkraft",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-regulerbar-vannkraft",
+      "title": "Regulerbar vannkraft",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Mange vannkraftverk kan tilpasse produksjonen til endringer i forbruk og uregulerbar produksjon. Regulerbarhet er en annen egenskap enn energimengden i et normalår.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "NVE",
+          "url": "https://www.nve.no/energi/energisystem/vannkraft/",
+          "supports": "Vannkraftens rolle i kraftsystemet",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-effekt",
+        "samfunnsatlas:energi-normalaar"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-kraft-geografi",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-kraft-geografi",
+      "title": "Kraftproduksjon etter fylke",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Årlig elektrisitetsstatistikk har fylkestall, med skjermede celler i enkelte produksjonsarter. Skjermede verdier er ikke null.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet",
+          "supports": "Tabell 8, 08308",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-kraft-nettoproduksjon"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-kraft-aar-maaned",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-kraft-aar-maaned",
+      "title": "Årlig og månedlig elektrisitetsstatistikk",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Årsstatistikken er mer detaljert og inkluderer Svalbard; månedstabellen er aktuell raskere. Seriene har ulik dekning.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet",
+          "supports": "Innledning og om statistikken",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-kraft-geografi"
+      ]
     }
   ]
 }
