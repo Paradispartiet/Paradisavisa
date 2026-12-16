@@ -24,6 +24,14 @@ vm.runInContext(fs.readFileSync(path.join(root,"script.js"),"utf8"),notisKonteks
 const isNotisAktuell=vm.runInContext("isNotisAktuell",notisKontekst);
 const aktuelleNotiser=JSON.parse(fs.readFileSync(path.join(root,"notiser.json"),"utf8")).filter(n=>isNotisAktuell(n));
 const harAktuelleNotiser=aktuelleNotiser.length>0;
+// Egen, tidsstabil testkø. Faktiske notiser kontrolleres fortsatt i øvrige tester.
+// Denne JSON-strømmen finnes bare i Playwrights lokale testkontekst.
+const qaDato=(()=>{const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-");})();
+const qaRadioNotiser=["Vitenskap","Kultur","Samfunn","Sport"].map((category,i)=>({
+  id:"qa-radio-"+i,category,title:"Lokal nettlesertest av nyhetsradio "+(i+1),
+  text:"Denne syntetiske nyheten nummer "+(i+1)+" brukes utelukkende i den lokale nettlesertesten av radioens funksjoner.",
+  date:qaDato,expires:qaDato,geografi:i%2?"innenriks":"utenriks"
+}));
 const mime={".html":"text/html; charset=utf-8",".css":"text/css; charset=utf-8",
   ".js":"text/javascript; charset=utf-8",".json":"application/json; charset=utf-8",
   ".png":"image/png",".jpg":"image/jpeg",".jpeg":"image/jpeg",".webp":"image/webp",
@@ -482,7 +490,31 @@ async function run(){
       await page.keyboard.press("Escape");
       check(await toggle.getAttribute("aria-expanded")==="false",label+": Escape lukker ikke");
       check(!(await page.locator("#avis-hovedmeny").isVisible()),label+": meny forblir synlig");
-      if (harAktuelleNotiser) {
+      // Den faktiske forsiden er allerede kontrollert. Test deretter 0, 1 og flere
+      // nyheter uavhengig av den redaksjonelle køens størrelse.
+      const radioFixtureUrl=base+"/notiser.json";
+      const singleRadio=route=>route.fulfill({json:qaRadioNotiser.slice(0,1)});
+      const multiRadio=route=>route.fulfill({json:qaRadioNotiser});
+      const emptyRadio=route=>route.fulfill({json:[]});
+      await page.route(radioFixtureUrl,emptyRadio);
+      await page.reload({waitUntil:"domcontentloaded"});
+      await page.locator(".notisbånd").waitFor({state:"hidden"});
+      check(await page.locator(".notisbånd").isHidden(),label+": tom notiskø skal skjules");
+      await page.unroute(radioFixtureUrl,emptyRadio);
+      await page.route(radioFixtureUrl,singleRadio);
+      await page.reload({waitUntil:"domcontentloaded"});
+      await page.locator(".notis-valgknapp").click();
+      await page.locator(".notis-radio").click();
+      check((await page.evaluate(()=>window.__notisRadioTest.spoken.length))===1,
+        label+": enkeltnotis starter ikke");
+      await page.evaluate(()=>window.__notisRadioTest.utterances[0].onend?.());
+      await page.waitForFunction(()=>document.querySelector(".notis-radio")?.getAttribute("aria-pressed")==="false",{},{timeout:5000});
+      check((await page.evaluate(()=>window.__notisRadioTest.spoken.length))===1,
+        label+": enkeltnotis skal ikke gjentas i løkke");
+      await page.unroute(radioFixtureUrl,singleRadio);
+      await page.route(radioFixtureUrl,multiRadio);
+      await page.reload({waitUntil:"domcontentloaded"});
+      {
         const valg=page.locator(".notis-valgknapp");
         await valg.waitFor({timeout:10000});
         check(!(await page.locator(".notis-valgpanel").isVisible()),
@@ -595,10 +627,10 @@ async function run(){
         check((await page.evaluate(()=>window.__notisRadioTest.spoken[0].rate))===1.1,
           label+": endret talehastighet skal ikke avbryte pågående notis");
         await page.evaluate(()=>window.__notisRadioTest.utterances[0].onend?.());
-        await page.waitForTimeout(800);
+        await page.waitForFunction(()=>window.__notisRadioTest.spoken.length>=2,{},{timeout:5000});
         check((await page.evaluate(()=>window.__notisRadioTest.spoken.length))>=2,
           label+": nyhetsradioen går ikke videre til neste notis");
-        check((await page.evaluate(()=>window.__notisRadioTest.spoken[1].rate))===0.9,
+        check((await page.evaluate(()=>window.__notisRadioTest.spoken[1]?.rate))===0.9,
           label+": ny talehastighet gjelder ikke fra neste notis");
         await radiopause.click();
         const resumeForStopp=await page.evaluate(()=>window.__notisRadioTest.resumes);
@@ -625,12 +657,11 @@ async function run(){
         await valg.click();
         check(!(await page.locator(".notis-valgpanel").isVisible()),
           label+": kontrollpanelet lukkes ikke ved nytt trykk");
-      } else {
-        check(await page.locator(".notisbånd").isHidden(),
-          label+": nyhetsbåndet skal skjules når alle notisene er utløpt");
       }
+      await page.unroute(radioFixtureUrl,multiRadio);
 
       for(const name of files.filter(x=>x!=="index.html")){
+        if(name==="paradisradio.html") await page.route(radioFixtureUrl,multiRadio);
         await page.goto(base+"/"+name,{waitUntil:"domcontentloaded"});
         await page.locator(".avisa-shared-header .nav-toggle:not([hidden])").waitFor({timeout:10000});
         if(name==="sport.html" || name==="notiser.html"){
@@ -700,7 +731,7 @@ async function run(){
             label+": radiosiden mangler overskrift");
           check(await page.locator("#paradisradio-player").count()===1,
             label+": radioplayer mangler");
-          if(harAktuelleNotiser) {
+          {
             await page.locator("#paradisradio-player[data-ready='true']").waitFor({timeout:12000});
             check(await page.locator("[data-radio='playlist'] li").count()>0,
               label+": radiosiden mangler oppdatert spilleliste");
@@ -790,7 +821,7 @@ async function run(){
               label+": neste nyhet starter uten naturlig pause");
             check((await page.locator("[data-radio='status']").textContent()).includes("Kort pause"),
               label+": pause mellom nyheter mangler status");
-            await page.waitForTimeout(850);
+            await page.waitForFunction(n=>window.__notisRadioTest.spoken.length===n,foerOvergang+1,{timeout:5000});
             check((await page.evaluate(()=>window.__notisRadioTest.spoken.length))===foerOvergang+1,
               label+": neste nyhet starter ikke etter pausen");
 
@@ -876,11 +907,14 @@ async function run(){
               label+": ukjent eller utløpt nyhet skal ikke kunne gjenopptas");
             check((await page.evaluate(()=>window.__notisRadioTest.spoken.length))===0,
               label+": ugyldig gjenopptakelse utløser automatisk tale");
-          } else {
-            await page.locator("[data-radio='status']").waitFor();
-            check(await page.locator("[data-radio='play']").isDisabled(),
-              label+": ingen ferske notiser må ikke kunne spilles");
           }
+          await page.unroute(radioFixtureUrl,multiRadio);
+          await page.route(radioFixtureUrl,emptyRadio);
+          await page.reload({waitUntil:"domcontentloaded"});
+          await page.locator("[data-radio='status']").waitFor();
+          check(await page.locator("[data-radio='play']").isDisabled(),
+            label+": ingen ferske notiser må ikke kunne spilles");
+          await page.unroute(radioFixtureUrl,emptyRadio);
         }
         if(name==="notiser.html"){
           check((await page.locator(".notis-arkiv-hoved h1").textContent())==="Notiser",

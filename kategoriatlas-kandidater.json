@@ -11188,6 +11188,2959 @@
         "samfunnsatlas:dem-framskriving-alternativ",
         "samfunnsatlas:dem-nettoinnvandring"
       ]
+    },
+    {
+      "id": "samfunnsatlas:utd-hoeyeste-fullfoerte",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-hoeyeste-fullfoerte",
+      "title": "Høyeste fullførte utdanning",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Registermål for bosatte 1. oktober som er minst 16 år ved utgangen av rapporteringsåret. Pågående utdanning er ikke det samme som oppnådd nivå.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/utdanningsniva/statistikk/befolkningens-utdanningsniva",
+          "supports": "Innledning og tabell 1",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:dem-folkemengde"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-grunnskolenivaa",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-grunnskolenivaa",
+      "title": "Grunnskolenivå",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Høyeste fullførte utdanning klassifisert på grunnskolenivå. Andelen gjelder hele den aktuelle befolkningsgruppen, ikke en måling av elevenes læringsutbytte.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/utdanningsniva/statistikk/befolkningens-utdanningsniva",
+          "supports": "Tabell 1–2",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-hoeyeste-fullfoerte"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-videregaaende-nivaa",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-videregaaende-nivaa",
+      "title": "Videregående utdanningsnivå",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Personer med videregående som høyeste fullførte utdanning. Fagskolenivå ble skilt ut som eget nivå i 2016, noe som påvirker historisk sammenligning.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/utdanningsniva/statistikk/befolkningens-utdanningsniva",
+          "supports": "Tabell 1, fotnote 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-hoeyeste-fullfoerte"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-fagskolenivaa",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-fagskolenivaa",
+      "title": "Fagskolenivå",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Omfatter utdanning som bygger på videregående, men ikke er godkjent som universitets- eller høgskoleutdanning i denne grupperingen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/utdanningsniva/statistikk/befolkningens-utdanningsniva",
+          "supports": "Tabell 2, fotnote 2",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-videregaaende-nivaa"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-uh-kort",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-uh-kort",
+      "title": "Kort universitets- og høgskoleutdanning",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "SSBs nivågruppe omfatter høyere utdanning til og med fire år; historisk serie har et brudd rundt 1998/99.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/statbank/table/08921",
+          "supports": "Tabell 08921, merknad om tidsseriebrudd",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-hoeyeste-fullfoerte"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-uh-lang",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-uh-lang",
+      "title": "Lang universitets- og høgskoleutdanning",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Nivågruppen omfatter utdanninger på mer enn fire år og forskerutdanning. Det er ikke et mål på antall studenter i utdanning nå.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/utdanningsniva/statistikk/befolkningens-utdanningsniva",
+          "supports": "Tabell 2, fotnote 4",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-uh-kort"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-beregnet-bakgrunn",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-beregnet-bakgrunn",
+      "title": "Beregnet utdanningsnivå ved manglende data",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Fra 2014 inneholder SSBs utdanningsstatistikk beregnede nivåer for innvandrere der registeret mangler utdanningsopplysninger.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/utdanningsniva/statistikk/befolkningens-utdanningsniva",
+          "supports": "Tabell 1 og 3, fotnote 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-hoeyeste-fullfoerte"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-republisering-2025",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-republisering-2025",
+      "title": "Korrigert utdanningsnivå 2025",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "SSB republiserte tall 1. juli 2026 etter at manglende fagprøver hadde ført til for lavt registrert utdanningsnivå for enkelte personer.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/utdanningsniva/statistikk/befolkningens-utdanningsniva",
+          "supports": "Merknad om republisering",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-videregaaende-nivaa"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-alder-kjoenn",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-alder-kjoenn",
+      "title": "Utdanningsnivå etter alder og kjønn",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Tabell 2 viser høyeste fullførte nivå innen alders- og kjønnsgrupper; forskjeller mellom grupper er ikke individuelle utdanningsforløp.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/utdanningsniva/statistikk/befolkningens-utdanningsniva",
+          "supports": "Tabell 2",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-hoeyeste-fullfoerte",
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-vgo-kull",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-vgo-kull",
+      "title": "Gjennomføringskull i videregående opplæring",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Statistikken følger førstegangsregistrerte Vg1-elever fem år ved studieforberedende og seks år ved yrkesfag. Kullbetegnelsen er et intervall, ikke en årsrate.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/videregaende-utdanning/statistikk/gjennomforing-i-videregaende-opplaering",
+          "supports": "Innledning og tabell 1",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-videregaaende-nivaa"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-vgo-normert",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-vgo-normert",
+      "title": "Fullføring på normert tid",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Egen status for fullført studie- eller yrkeskompetanse innen normert tid. Må skilles fra fullføring på lengre tid.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/videregaende-utdanning/statistikk/gjennomforing-i-videregaende-opplaering",
+          "supports": "Tabell 2",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-vgo-kull"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-vgo-senere",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-vgo-senere",
+      "title": "Fullføring på mer enn normert tid",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Elever som oppnår studie- eller yrkeskompetanse etter normert tid, men innen den aktuelle observasjonshorisonten.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/videregaende-utdanning/statistikk/gjennomforing-i-videregaende-opplaering",
+          "supports": "Tabell 2",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-vgo-normert"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-vgo-grunnkompetanse",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-vgo-grunnkompetanse",
+      "title": "Planlagt grunnkompetanse",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "En egen kategori i gjennomføringsstatistikken, adskilt fra oppnådd studie- eller yrkeskompetanse.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/videregaende-utdanning/statistikk/gjennomforing-i-videregaende-opplaering",
+          "supports": "Tabell 2",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-vgo-kull"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-vgo-avbrudd",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-vgo-avbrudd",
+      "title": "Avbrutt videregående opplæring",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Statusen sluttet underveis er adskilt fra fortsatt opplæring og gjennomført Vg3 eller fagprøve uten bestått resultat.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/videregaende-utdanning/statistikk/gjennomforing-i-videregaende-opplaering",
+          "supports": "Tabell 2–3",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-vgo-kull",
+        "samfunnsatlas:neet-definisjon-norge"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-vgo-revidert",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-vgo-revidert",
+      "title": "Revidert gjennomføringsstatistikk",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "SSB har i 2026 endret produksjonsopplegget og publisert nye sammenlignbare serier for startkull 2014–2019. Eldre avsluttede serier skal ikke skjøtes ukritisk med disse.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/videregaende-utdanning/statistikk/gjennomforing-i-videregaende-opplaering/artikler/utvikling-i-gjennomforing-i-videregaende-opplaering",
+          "supports": "Revidert produksjonsopplegg og korrigering",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-vgo-kull"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-vgo-skolefylke",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-vgo-skolefylke",
+      "title": "Gjennomføring etter skolefylke",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Fylkesgrupperingen i tabell 3 gjelder skolefylke for gjennomføringskullet, med historiske fylkesnavn. Den er ikke uten videre sammenlignbar med nåværende bostedsfylke.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/videregaende-utdanning/statistikk/gjennomforing-i-videregaende-opplaering",
+          "supports": "Tabell 3",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-vgo-kull"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-studentbestand",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-studentbestand",
+      "title": "Studentbestand ved universitet og høgskole",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Registrerte studenter per 1. oktober; permisjon og doktorgradsprogram er utelatt fra denne statistikken.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/hoyere-utdanning/statistikk/studenter-i-universitets-og-hogskoleutdanning",
+          "supports": "Innledning, omfang",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-uh-kort"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-student-deduplisering",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-student-deduplisering",
+      "title": "Unike studenter og utdanningsaktivitet",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "SSB teller studenten én gang selv ved flere registrerte aktiviteter. Høyere nivå og heltidsaktivitet er blant prioriteringskriteriene.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/hoyere-utdanning/statistikk/studenter-i-universitets-og-hogskoleutdanning",
+          "supports": "Om statistikken, databehandling",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-studentbestand"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-student-utland",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-student-utland",
+      "title": "Gradsstudenter i utlandet",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Utenlandstall gjelder hele utdanningen i utlandet og er basert på Lånekassens opplysninger. Utvekslingsstudenter registrert ved norsk lærested inngår ikke i denne kategorien.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/hoyere-utdanning/statistikk/studenter-i-universitets-og-hogskoleutdanning",
+          "supports": "Om statistikken, studenter i utlandet",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-studentbestand"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-student-deltakelse",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-student-deltakelse",
+      "title": "Studentandel etter alder",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Andel av aldersgruppen 19–24 eller 25–29 år som studerer i høyere utdanning; adskilt fra antall studenter og høyeste fullførte nivå.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/hoyere-utdanning/statistikk/studenter-i-universitets-og-hogskoleutdanning",
+          "supports": "Tabell 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-studentbestand",
+        "samfunnsatlas:utd-alder-kjoenn"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-student-personvern",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-student-personvern",
+      "title": "Avrunding i studentstatistikken",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Fra 2025 kan små celler med én eller to personer avrundes til null eller tre når identifisering ellers er mulig. Det publiserte tallet bevares og skal ikke brukes til å utlede individuelle opplysninger.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/hoyere-utdanning/statistikk/studenter-i-universitets-og-hogskoleutdanning",
+          "supports": "Om statistikken, konfidensialitet",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-studentbestand"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-student-laerested",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-student-laerested",
+      "title": "Studentbestand etter lærested",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "SSBs institusjonsstatistikk viser studenttall i Norge etter lærested og kjønn. Institusjonsendringer kan påvirke sammenlignbarhet over tid.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/hoyere-utdanning/statistikk/studenter-i-universitets-og-hogskoleutdanning",
+          "supports": "Tabell 2, kildetabell 08585",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-studentbestand"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:utd-student-fagfelt",
+      "atlas_id": "samfunnsatlas",
+      "key": "utd-student-fagfelt",
+      "title": "Fagfelt i høyere utdanning",
+      "topic": "Utdanning og kunnskapskapasitet",
+      "summary": "Studentene grupperes etter fagfelt og studieland i statistikken; fagfelt og lærested er ulike inndelinger av studentbestanden.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-15",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/utdanning/hoyere-utdanning/statistikk/studenter-i-universitets-og-hogskoleutdanning",
+          "supports": "Tabell 3",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Fra klimastreik til dyrtid – hva driver ungdomsopprørene?",
+        "url": "artikler/2026-12-12-ungdomsoppror-dyrtid-20261212.html",
+        "date": "2026-12-12"
+      },
+      "related_candidates": [
+        "samfunnsatlas:utd-studentbestand",
+        "samfunnsatlas:utd-student-utland"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-omsorgsstatistikk",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-omsorgsstatistikk",
+      "title": "Kommunale omsorgstjenester",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Statistikken omfatter kommunalt ansvar for omsorg, også oppdrag utført av private virksomheter. Brukere, kapasitet, personell og regnskap er ulike måleområder.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Innledning",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-avtalte-aarsverk",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-avtalte-aarsverk",
+      "title": "Avtalte årsverk i omsorgstjenestene",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Avtalt arbeidstid omregnes til heltidsstillinger. Dette er ikke det samme som faktisk utførte arbeidstimer eller antall ansatte.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Definisjoner: årsverk",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-timeverk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-brukerrettede-aarsverk",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-brukerrettede-aarsverk",
+      "title": "Brukerrettede årsverk med helsefaglig utdanning",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Skiller personell med helsefaglig bakgrunn i brukerrettet tjeneste fra alle årsverk i omsorgstjenestene.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Tabell 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-avtalte-aarsverk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-sykehjemsplasser",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-sykehjemsplasser",
+      "title": "Sykehjemsplasser",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Registrert plasskapasitet ved utgangen av året, adskilt fra antall beboere og opphold gjennom året.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Tabell 2",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-omsorgsstatistikk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-institusjonsbeboere",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-institusjonsbeboere",
+      "title": "Beboere i omsorgsinstitusjoner",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Bestandsmål 31. desember, inkluderer blant annet sykehjem og aldershjem samt barne- og avlastningsboliger. Omsorgsboliger er skilt ut.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Tabell 1 og 3",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-sykehjemsplasser"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-omsorgsboliger",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-omsorgsboliger",
+      "title": "Beboere i omsorgsboliger",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Egen bestand etter alder ved utgangen av året, ikke lik institusjonsbeboere.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Tabell 4",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-institusjonsbeboere"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-hjemmetjenester",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-hjemmetjenester",
+      "title": "Hjemmetjenester og praktisk bistand",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Tabell 5 grupperer mottakere av praktisk hjelp og helsetjenester i hjemmet etter alder. Dette er en bestand 31. desember.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Tabell 5",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-omsorgsboliger"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-bistandsbehov",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-bistandsbehov",
+      "title": "Bistandsbehov i omsorgstjenestene",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Tjenestemottakere grupperes etter registrert omfang av bistandsbehov. Uoppgitt behov er en egen status, ikke null behov.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Tabell 6",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-hjemmetjenester"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-langtid-korttid",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-langtid-korttid",
+      "title": "Langtidsopphold og tidsavgrenset opphold",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "To særskilte kategorier for institusjonstjenester ved årets slutt.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Tabell 6",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-institusjonsbeboere"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-bpa",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-bpa",
+      "title": "Brukerstyrt personlig assistanse",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Egen tjenestekategori i omsorgsstatistikken. Flere aldersspesifikke celler er skjermet eller mangler, og skal ikke rekonstrueres fra summer.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Tabell 8",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-hjemmetjenester"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-avlastning",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-avlastning",
+      "title": "Avlastning",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Egen registrert omsorgstjeneste med mottakertall etter alder, adskilt fra støttekontakt og omsorgsstønad.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Tabell 8",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-omsorgsstatistikk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-omsorgsstonad",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-omsorgsstonad",
+      "title": "Omsorgsstønad",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Egen tjenestekategori i kommunal omsorgsstatistikk, med mottakerbestand ved årsslutt.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Tabell 8",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-avlastning"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-stottekontakt",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-stottekontakt",
+      "title": "Støttekontakt",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Registreres som særskilt omsorgstjeneste, ikke som årsverk eller antall timer.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Tabell 8",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-avlastning"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-kostra-254-brudd",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-kostra-254-brudd",
+      "title": "Endret KOSTRA-inndeling av hjemmetjenester",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Fra 2024 erstattes funksjon 254 av funksjonene 257 og 258. De nye undergruppene har derfor ikke sammenhengende verdier tilbake til 2021 i tabellen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester",
+          "supports": "Tabell 9, fotnote 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-hjemmetjenester"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-kommunelege-aarsverk",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-kommunelege-aarsverk",
+      "title": "Kommunale legeårsverk",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Avtalt legearbeid i kommunal helse og omsorg omfatter både kommunalt ansatte, næringsdrivende fastleger og andre kommune-finansierte leger.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+          "supports": "Tabell 1, fotnote 2",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-avtalte-aarsverk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-fysioterapi-aarsverk",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-fysioterapi-aarsverk",
+      "title": "Kommunale fysioterapeutårsverk",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Årsverk fordelt etter oppgaver, med særskilt tetthetsmål per 10 000 innbyggere.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+          "supports": "Tabell 3",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-avtalte-aarsverk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-skolehelse",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-skolehelse",
+      "title": "Helsestasjons- og skolehelsetjenesten",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Kommunehelsetjenestens kapasitet måles blant annet med årsverk, mens aktivitet måles med gjennomførte undersøkelser og hjemmebesøk.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/kommunehelsetenesta",
+          "supports": "Tabell 4–5",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-kommunelege-aarsverk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-spesialist-omfang",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-spesialist-omfang",
+      "title": "Offentlig finansiert spesialisthelsetjeneste",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "SSBs virksomhetsstatistikk dekker blant annet somatikk, psykisk helsevern, rusbehandling og ambulanse, inkludert avtalebaserte private tilbydere.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/spesialisthelsetjenesten",
+          "supports": "Om statistikken: omfang",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-omsorgsstatistikk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-spesialist-kapasitet",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-spesialist-kapasitet",
+      "title": "Senger og døgnplasser i spesialisthelsetjenesten",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Kapasitetstall er forskjellige fra aktivitetsmål som utskrivninger og liggedager.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/spesialisthelsetjenesten",
+          "supports": "Tabell 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-spesialist-omfang"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-spesialist-aarsverk",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-spesialist-aarsverk",
+      "title": "Årsverk i spesialisthelsetjenesten",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Registerbasert årsverksstatistikk har tidsseriebrudd i 2008. Administrasjon og service inngår i virksomhetens arbeidsinnsats.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/spesialisthelsetjenesten",
+          "supports": "Om statistikken: årsverk og administrasjon",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-avtalte-aarsverk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-pasient-antall",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-pasient-antall",
+      "title": "Pasienter og behandlingsaktivitet",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "En person kan forekomme på flere behandlingsnivåer. Antall pasienter må ikke summeres ukritisk med kontakter, opphold eller utskrivninger.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/pasienter-pa-sykehus",
+          "supports": "Tabell 1, fotnote",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-spesialist-kapasitet"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-dognopphold",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-dognopphold",
+      "title": "Døgnopphold i pasientstatistikken",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Somatikken teller avsluttede døgnopphold, mens voksenpsykiatrien også omfatter uavsluttede opphold i statistikkåret.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/pasienter-pa-sykehus",
+          "supports": "Definisjoner: døgnopphold",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-pasient-antall"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-poliklinisk",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-poliklinisk",
+      "title": "Poliklinisk kontakt og dagbehandling",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Poliklinisk kontakt og dagbehandling er forskjellige registrerte omsorgsnivåer uten overnatting.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/pasienter-pa-sykehus",
+          "supports": "Definisjoner: dagbehandling og poliklinisk kontakt",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-pasient-antall"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-psykisk-vern-voksne",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-psykisk-vern-voksne",
+      "title": "Psykisk helsevern for voksne",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Statistikken omfatter registrert behandling i voksenpsykiatrien. Tallene må ikke tolkes som forekomsten av psykiske lidelser i befolkningen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helsetjenester/statistikk/pasienter-pa-sykehus",
+          "supports": "Tabell 1 og definisjoner",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-pasient-antall"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-helseregnskap",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-helseregnskap",
+      "title": "Helseregnskapet",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Satellittregnskap til nasjonalregnskapet med OECDs klassifisering etter tjenestetype, produsent og finansiering.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/statistikk/helseregnskap",
+          "supports": "Om statistikken: omfang",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-bnp"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-finansiering-produksjon",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-finansiering-produksjon",
+      "title": "Finansiering og produksjon av helsetjenester",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Offentlig finansiering omfatter også kjøp fra private tilbydere. Finansieringsandel kan derfor ikke brukes som mål på offentlig produksjonsandel.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/statistikk/helseregnskap/artikler/85845-kroner-til-helse-per-innbygger-i-2023",
+          "supports": "Finansiering av helseutgiftene",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-helseregnskap"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:helse-bnp-andel",
+      "atlas_id": "samfunnsatlas",
+      "key": "helse-bnp-andel",
+      "title": "Helseutgifter som andel av BNP",
+      "topic": "Helse, omsorg og tjenestekapasitet",
+      "summary": "Andelen av samlet BNP påvirkes av olje- og gassvirksomheten; fastlands-BNP gir et annet sammenligningsgrunnlag. Utgiftsandelen måler ikke kvaliteten på helsetjenestene.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/statistikk/helseregnskap/artikler/85845-kroner-til-helse-per-innbygger-i-2023",
+          "supports": "Sammenligning med andre land",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-helseregnskap",
+        "samfunnsatlas:nr-fastland"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-egenvurdert",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-egenvurdert",
+      "title": "Egenvurdert helse",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Respondentenes vurdering av egen helse er et selvrapportert befolkningsmål, ikke en klinisk diagnose.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+          "supports": "Tabell 1, 2025",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-pasient-antall"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-tannhelse",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-tannhelse",
+      "title": "Egenvurdert tannhelse",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Andel som selv oppgir god eller svært god tannhelse. Måles separat fra generell helse.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+          "supports": "Tabell 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-egenvurdert"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-varig-sykdom",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-varig-sykdom",
+      "title": "Varig sykdom",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "SSB bruker varighet på minst seks måneder eller forventet lang varighet som kriterium i helseundersøkelsen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+          "supports": "Definisjoner",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-egenvurdert"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-phq8",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-phq8",
+      "title": "Depressive symptomer målt med PHQ8",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "I 2015 og 2019 benyttet SSB åtte spørsmål om symptomer de siste 14 dagene. Dette er et symptommål, ikke en registrert diagnose.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+          "supports": "Definisjoner, psykisk helse",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-psykisk-vern-voksne"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-hscl",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-hscl",
+      "title": "Psykiske plager målt med HSCL",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Spørsmål og terskler er endret mellom undersøkelsesår; den korte og lange symptomskalaen må ikke behandles som identiske.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+          "supports": "Definisjoner, HSCL",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-phq8"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-bmi",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-bmi",
+      "title": "Kroppsmasseindeks i levekårsundersøkelsen",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Beregnes fra selvrapportert vekt og høyde. SSBs publiserte fedmeindikator bruker BMI på minst 30; målet sier ikke alene hvordan enkeltpersoners helse er.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+          "supports": "Definisjoner og tabell 1",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-egenvurdert"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-mosjon",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-mosjon",
+      "title": "Selvrapportert mosjon",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Andelen som oppgir aldri å mosjonere er en egen levevaneindikator og må ikke likestilles med samlet fysisk aktivitet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+          "supports": "Tabell 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-egenvurdert"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-sukkerdrikk",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-sukkerdrikk",
+      "title": "Daglig inntak av sukkerholdig drikke",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Selvrapportert hyppighet, ikke målt sukkermengde eller samlet kosthold.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+          "supports": "Tabell 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-egenvurdert"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-sesjonsmaal",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-sesjonsmaal",
+      "title": "Sesjonspliktiges høyde og vekt",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Fra 2011 er tallene basert på egenrapportering rundt 17-årsalderen; tidligere år bygger på fysiske sesjonsmålinger. Kildebruddet beholdes.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+          "supports": "Tabell 2, fotnote 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-bmi"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-ehis",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-ehis",
+      "title": "Europeisk helseintervjuundersøkelse",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Samordningen med EHIS fra 2015 endret en del spørsmål og tidsserier. Helseundersøkelsen er et tverrsnitt, ikke en individuell oppfølging.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+          "supports": "Bakgrunn og omfang",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-egenvurdert"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-royking",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-royking",
+      "title": "Daglig røyking i rusundersøkelsen",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Andel av hjemmeboende 16–79 år som oppgir daglig røyking. Tall fra 2024 og senere kommer fra en endret innsamlingsmetode.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+          "supports": "Utvalgte tall, omfang",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-egenvurdert"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-snus",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-snus",
+      "title": "Daglig snusbruk",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Egen selvrapportert indikator for hjemmeboende 16–79 år. Kan ikke uten videre summeres med røykeandelen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+          "supports": "Utvalgte tall",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-royking"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-alkohol",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-alkohol",
+      "title": "Ukentlig alkoholbruk",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Andel som oppgir ukentlig alkoholbruk, adskilt fra mengde og risikofylt drikkemønster.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+          "supports": "Utvalgte tall",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-egenvurdert"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-alkohol-seks",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-alkohol-seks",
+      "title": "Hyppig inntak av minst seks alkoholenheter",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Undersøkelsen måler ukentlig forekomst av minst seks enheter ved samme anledning; ikke en klinisk diagnose.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+          "supports": "Utvalgte tall",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-alkohol"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-cannabis",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-cannabis",
+      "title": "Cannabisbruk siste tolv måneder",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Rusundersøkelsens cannabisindikator gjelder hjemmeboende 16–64 år, en annen aldersavgrensning enn tobakksindikatorene.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+          "supports": "Utvalgte tall og omfang",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-alkohol"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-mixed-mode",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-mixed-mode",
+      "title": "Endret innsamlingsmetode for rusundersøkelsen",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Fra 2024 kombineres nett- og telefonintervju, og tobakksdata samles inn om våren. Sammenligning over metodebruddet krever varsomhet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+          "supports": "Fotnote 1 og produksjon",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-royking"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-frafallsvekter",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-frafallsvekter",
+      "title": "Frafallsvekting i levevanestatistikken",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Fra 2014 vektes røyke- og snustall etter alder, kjønn, utdanning og landsdel. Små utvalgsgrupper gir større tilfeldig usikkerhet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+          "supports": "Sammenlignbarhet og usikkerhet",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-mixed-mode"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-daar-revisjon",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-daar-revisjon",
+      "title": "Kvalitetssikring av dødsårsaker",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "FHI publiserte oppdatert 2025-årgang 29. oktober 2026; tidligere publisering i april var foreløpig. Særlig ytre dødsårsaker kan kreve lengre avklaring.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/publ/2026/dodsarsaker-i-norge-2025/",
+          "supports": "Publiseringsdato og hovedbudskap",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:raa-doedsrate"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-standardisert-dodelighet",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-standardisert-dodelighet",
+      "title": "Aldersstandardisert dødelighet",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Justering for alderssammensetning gjør det mulig å skille endringer i dødelighetsrisiko fra endringer i befolkningens størrelse og alder.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/nyheter/2026/dette-dode-vi-av-i-2025/",
+          "supports": "Avsnitt om totaldødelighet",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:raa-doedsrate",
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-dodsarsak-kreft",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-dodsarsak-kreft",
+      "title": "Kreft som dødsårsak",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Kreft var største dødsårsaksgruppe i 2025, samtidig som dødelighetsraten var nær de foregående års nivå. Antall og rate må holdes fra hverandre.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/publ/2026/dodsarsaker-i-norge-2025/",
+          "supports": "Hovedbudskap",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-standardisert-dodelighet"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-dodsarsak-hjerte",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-dodsarsak-hjerte",
+      "title": "Hjerte- og karsykdom som dødsårsak",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "FHI beskriver 2025-raten som historisk lav, men nedgangen har avtatt. Dette er et dødelighetsmål, ikke antall personer med sykdom.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/publ/2026/dodsarsaker-i-norge-2025/",
+          "supports": "Hovedbudskap",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-standardisert-dodelighet"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-dodsarsak-demens",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-dodsarsak-demens",
+      "title": "Demens som dødsårsak",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Demens er blitt den tredje største dødsårsaksgruppen; utviklingen må tolkes i lys av en eldre befolkning.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/publ/2026/dodsarsaker-i-norge-2025/",
+          "supports": "Hovedbudskap",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-daar-revisjon",
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-yll",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-yll",
+      "title": "Tapte leveår (YLL)",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Dødsfall vektes med forventet gjenstående levetid etter en felles global referanse i GBD.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/helsestatistikk/sykdomsbyrde/hva-er-sykdomsbyrde",
+          "supports": "Tabell 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:periodelevealder"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-yld",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-yld",
+      "title": "År levd med helsetap (YLD)",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Sykdomsforekomst vektes etter alvorlighet for å anslå helsetap i befolkningen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/helsestatistikk/sykdomsbyrde/hva-er-sykdomsbyrde",
+          "supports": "Tabell 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-varig-sykdom"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-daly",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-daly",
+      "title": "Helsetapsjusterte leveår (DALY)",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Samlemål for tapte friske leveår: YLL pluss YLD. Ikke et økonomisk produktivitetsmål.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/helsestatistikk/sykdomsbyrde/hva-er-sykdomsbyrde",
+          "supports": "Tabell 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-yll",
+        "samfunnsatlas:folkehelse-yld"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-hale",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-hale",
+      "title": "Forventede friske leveår (HALE)",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Forventet levetid justeres for helsetap i aldersgruppene; målet er ikke identisk med ordinær forventet levealder.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/helsestatistikk/sykdomsbyrde/hva-er-sykdomsbyrde",
+          "supports": "Tabell 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-yld",
+        "samfunnsatlas:periodelevealder"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-helsetapsvekt",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-helsetapsvekt",
+      "title": "Helsetapsvekter",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "GBD benytter vekter mellom null og én for helsetilstander. Vektene beskriver helsetap, ikke verdien av personer eller økonomisk verdi.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/helsestatistikk/sykdomsbyrde/hva-er-sykdomsbyrde",
+          "supports": "Faktaboks om helsetapsvekter",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-yld"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-kreft-insidens",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-kreft-insidens",
+      "title": "Kreftinsidens",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Antall nye diagnostiserte krefttilfeller i en periode, eventuelt som rate. Kreftregisteret rapporterte 40 364 nye tilfeller i 2025.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/nyheter/2026/40364-nye-krefttilfeller-i-2025/",
+          "supports": "Publisert 6. mai 2026",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-dodsarsak-kreft"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-kreft-standardisert",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-kreft-standardisert",
+      "title": "Aldersstandardisert kreftinsidens",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Aldersspesifikke insidensrater vektes mot en felles standardbefolkning, slik at alderssammensetning ikke alene driver sammenligningen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/is/ncd/dodelighet-sykelighet/kreft/",
+          "supports": "Definisjon av aldersstandardisering",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-kreft-insidens"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-kreft-prevalens",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-kreft-prevalens",
+      "title": "Kreftprevalens",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Personer som fortsatt lever etter tidligere kreftdiagnose på en referansedato; ikke nødvendigvis personer med aktiv sykdom.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+          "supports": "Overlevere etter nyrekreft",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-kreft-insidens"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-kreft-overlevelse",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-kreft-overlevelse",
+      "title": "Femårig relativ kreftoverlevelse",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Et særskilt overlevelsesmål, publisert for flereårsperioder. Det er ikke det samme som antall personer som har overlevd fem år.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+          "supports": "Fem-års relativ overlevelse 2021–2025",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-kreft-prevalens"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-primaer",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-primaer",
+      "title": "Primære energiprodukter",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Energi utvunnet fra naturressurser, for eksempel råolje, naturgass, kull og vannkraft.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap",
+          "supports": "Definisjoner, energiprodukter",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:nr-bnp"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-sekundaer",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-sekundaer",
+      "title": "Sekundære energiprodukter",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Energivarer framstilt ved omforming av andre energivarer, for eksempel bensin og fjernvarme. Summen av primær og sekundær produksjon er ikke et mål på ny energi fra naturen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap",
+          "supports": "Definisjoner, energiprodukter",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-primaer",
+        "samfunnsatlas:fjernvarme-energibruk-2025"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-netto-tilgang",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-netto-tilgang",
+      "title": "Netto innenlands energitilgang",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Primærproduksjon og import fratrukket eksport og internasjonal bunkers, justert for lagerendringer.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap",
+          "supports": "Tabell 2, post 6",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-primaer"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-bunkers",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-bunkers",
+      "title": "Internasjonal bunkers",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Drivstoff levert til internasjonal sjø- og luftfart, uavhengig av nasjonalitet, trekkes fra i energibalansens innenlandske tilgang.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap",
+          "supports": "Definisjoner, bunkers",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-netto-tilgang"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-lagerendring",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-lagerendring",
+      "title": "Lagerendring i energibalansen",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Reduksjon av lager gir positiv post, økning negativ. En lagerendring er ikke ny produksjon.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap",
+          "supports": "Definisjoner, lagerendringer",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-netto-tilgang"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-transformasjon",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-transformasjon",
+      "title": "Transformasjon av energiprodukter",
+      "topic": "Energi og materielle ressurser",
+      "summary": "I energibalansen har innsats til transformasjon negativt fortegn og framstilte sekundærprodukter positivt. Energivarebalansen bruker en annen presentasjon.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap",
+          "supports": "Definisjoner, transformasjon og omvandling",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-sekundaer"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-eget-forbruk",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-eget-forbruk",
+      "title": "Eget forbruk i energiproduserende sektor",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Energi som brukes av energiprodusentene til drift og støtteformål, utenom selve transformasjonsprosessen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap",
+          "supports": "Definisjoner, eget forbruk",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-transformasjon"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-raastoff",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-raastoff",
+      "title": "Energiprodukter som råstoff",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Energivarer brukt som råstoff, for eksempel i kjemisk produksjon, skilles fra sluttforbruk til energiformål. Reduksjonsmidler har en egen metodisk avgrensning.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap",
+          "supports": "Definisjoner, energiformål og reduksjonsmiddel",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-primaer"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-sluttforbruk",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-sluttforbruk",
+      "title": "Netto innenlands energiforbruk",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Energibalansen skiller mellom forbruk inkludert og ekskludert råstoff, utenom energiproduserende sektors eget forbruk.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap",
+          "supports": "Tabell 2, post 10–12",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-raastoff",
+        "samfunnsatlas:energi-eget-forbruk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-svinn",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-svinn",
+      "title": "Svinn og statistisk differanse i energibalansen",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Svinn og statistiske feil vises særskilt i energibalansen. Avrundede tabellceller skal ikke tvinges til å balansere ved å endre publiserte tall.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap",
+          "supports": "Tabell 2–3, post 9 og 13",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-netto-tilgang"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-territorium",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-territorium",
+      "title": "Territoriell energibalanse",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Energibalansens import og eksport avgrenses etter varer som passerer norsk territorium; energiregnskapet har en annen avgrensning.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap",
+          "supports": "Definisjoner, import og eksport",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-netto-tilgang"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-kraft-nettoproduksjon",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-kraft-nettoproduksjon",
+      "title": "Nettoproduksjon av elektrisitet",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Kraftproduksjon etter fradrag for forbruk til hjelpeutstyr. Pumpekraftforbruk inngår som separat post i kraftbalansen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet",
+          "supports": "Definisjoner, total produksjon",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-sekundaer"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-kraft-bruttoforbruk",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-kraft-bruttoforbruk",
+      "title": "Bruttoforbruk av elektrisitet",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Produksjon pluss import minus eksport. Ikke identisk med sluttbrukernes målte elektrisitetsforbruk.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet",
+          "supports": "Definisjoner, bruttoforbruk",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-kraft-nettoproduksjon"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-pumpekraft",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-pumpekraft",
+      "title": "Pumpekraftforbruk",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Elektrisitet som brukes til å løfte vann for senere kraftproduksjon. Kan ikke regnes som ny primærenergi.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet",
+          "supports": "Definisjoner, pumpekraftforbruk",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-kraft-bruttoforbruk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-nettap",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-nettap",
+      "title": "Nettap og statistisk differanse for strøm",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Differansen etter fradrag for pumpekraft og målt nettoforbruk fra bruttoforbruket. Omfatter også statistisk differanse.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet",
+          "supports": "Definisjoner, nettap",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-kraft-bruttoforbruk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-kraft-nettoforbruk",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-kraft-nettoforbruk",
+      "title": "Nettoforbruk av elektrisitet",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Summen av målt forbruk i primær-, sekundær- og tertiærnæringene og husholdningene.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet",
+          "supports": "Definisjoner, nettoforbruk",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-nettap"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-sol-nettmaalt",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-sol-nettmaalt",
+      "title": "Nettmålt solkraft",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Månedlig Elhub-basert statistikk registrerer innmating på nettet, ikke solproduksjon brukt direkte av produsenten. Målet underestimerer derfor total solproduksjon.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet",
+          "supports": "Definisjoner, solkraftproduksjon",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-kraft-nettoproduksjon"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-kraftintensiv-industri",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-kraftintensiv-industri",
+      "title": "Kraftintensiv industri",
+      "topic": "Energi og materielle ressurser",
+      "summary": "SSBs gruppering omfatter blant annet metallproduksjon, kjemiske råvarer og papirmasse. Ikke all industri inngår i denne gruppen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet",
+          "supports": "Definisjoner, kraftintensiv industri",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-kraft-nettoforbruk"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-kraftutveksling",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-kraftutveksling",
+      "title": "Import og eksport av elektrisitet",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Målt grensekryssende elektrisitet i hver retning. Nettoeksporten er differansen, ikke summen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet",
+          "supports": "Definisjoner, import og eksport",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-kraft-bruttoforbruk",
+        "samfunnsatlas:nr-utenrikshandel"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-effekt",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-effekt",
+      "title": "Installert elektrisk effekt",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Momentan produksjonskapasitet uttrykt i MW. Et års energiproduksjon avhenger også av driftstid og tilgjengelige ressurser.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "NVE",
+          "url": "https://www.nve.no/energi/energisystem/vannkraft/oversikt-over-vannkraft/",
+          "supports": "Forklaring av effekt og produksjon",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-kraft-nettoproduksjon"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-normalaar",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-normalaar",
+      "title": "Midlere årsproduksjon",
+      "topic": "Energi og materielle ressurser",
+      "summary": "NVE beregner forventet produksjon i et gjennomsnittsår. Dette er et beregnet kapasitetsmål og ikke observert produksjon i et bestemt år.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "NVE",
+          "url": "https://www.nve.no/energi/energisystem/kraftproduksjon",
+          "supports": "Nøkkeltall per 31.12.2024",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-effekt"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-regulerbar-vannkraft",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-regulerbar-vannkraft",
+      "title": "Regulerbar vannkraft",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Mange vannkraftverk kan tilpasse produksjonen til endringer i forbruk og uregulerbar produksjon. Regulerbarhet er en annen egenskap enn energimengden i et normalår.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "NVE",
+          "url": "https://www.nve.no/energi/energisystem/vannkraft/",
+          "supports": "Vannkraftens rolle i kraftsystemet",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-effekt",
+        "samfunnsatlas:energi-normalaar"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-kraft-geografi",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-kraft-geografi",
+      "title": "Kraftproduksjon etter fylke",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Årlig elektrisitetsstatistikk har fylkestall, med skjermede celler i enkelte produksjonsarter. Skjermede verdier er ikke null.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet",
+          "supports": "Tabell 8, 08308",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-kraft-nettoproduksjon"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:energi-kraft-aar-maaned",
+      "atlas_id": "samfunnsatlas",
+      "key": "energi-kraft-aar-maaned",
+      "title": "Årlig og månedlig elektrisitetsstatistikk",
+      "topic": "Energi og materielle ressurser",
+      "summary": "Årsstatistikken er mer detaljert og inkluderer Svalbard; månedstabellen er aktuell raskere. Seriene har ulik dekning.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet",
+          "supports": "Innledning og om statistikken",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Rørbrudd på Grønland: 1500 boenheter uten fjernvarme gjennom natten",
+        "url": "artikler/2026-11-05-fjernvarmelekkasje-gronland-oslo.html",
+        "date": "2026-11-05"
+      },
+      "related_candidates": [
+        "samfunnsatlas:energi-kraft-geografi"
+      ]
     }
   ]
 }

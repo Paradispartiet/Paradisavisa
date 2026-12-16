@@ -134,3 +134,23 @@ Elleve eldre oppføringer etterkontrollert mot lesbar SSB-tabell og metode/artik
 ## V38 – befolkning og demografi (15. desember 2026)
 
 22 nye kandidater, 100 serier og 442 observasjoner fra SSB Befolkning (tabell 1–4, 20. november 2026) og Fødte (tabell 1–2). Fødsler 1961–2025, 65 hele år. Registrert folkevekst 2025 stemmer med fødselsoverskudd, nettoinnvandring og korreksjonspost. Barn og fødselshendelser adskilt. Aldersgruppenes flerårsendring er merket som samlet periodeendring, ikke årsrate. Statsborgerskap er ikke innvandrerbakgrunn. Framskrivinger fra 12. juni 2026 dokumentert som betingede scenarier i kandidater, ikke historiske observasjoner. Ingen redaksjonell godkjenning eller AHA-produksjonsanalyse.
+
+
+## V39 – utdanningsnivå og kunnskapskapasitet (15. desember 2026)
+
+23 nye kandidater, 439 serier, 555 datapunkter. SSB Befolkningens utdanningsnivå (tabell 1–3, republisering 1. juli 2026), Gjennomføring i videregående (tabell 1–2 korrigert 20. juli) og Studenter i universitets- og høgskoleutdanning (tabell 1–2 korrigert 3. juli). Utdanningsnivå og studentbestand er ulike størrelser. Første tabells oppgitte prosentgrunnlag beholdt; punktmarkeringer er utelatt. Aldersuttrekket for kvinner dekker 16–49 år, øvrige kjønn/alle 16+. Femårsuttrekk 1985–2025; fagskole mangler i eldre år. Gjennomføringskullet har sluttår 2025 som årsnøkkel og eksplisitt startår/observasjonshorisont i dekningen, ikke kalenderårsrate. Personvernavrunding og kildens mindre differanser mellom tabeller beholdes. Ingen redaksjonell godkjenning eller AHA-produksjonsanalyse.
+
+
+## V40 – helse og omsorg (16. desember 2026)
+
+27 kandidater, 181 serier og 393 datapunkter fra SSBs omsorgsstatistikk (tabell 1–6, 8–9, 15. juni 2026), kommunehelsetjeneste (tabell 1–5), spesialisthelsetjeneste (tabell 1, korrigert 23. juni) og pasientstatistikk (tabell 1). Femårige omsorgsserier 2021–2025, separate pasient- og aktivitetsmål. KOSTRA-funksjon 254 erstattes av 257/258 i 2024; manglende celler og skjermet BPA utelatt, publisert nullverdi i avrundet årsverkstetthet beholdt. Helseregnskapets metodikk dokumentert som kandidater, ikke lagt sammen med driftsutgiftene. Sykdomsforekomst og øvrig folkehelse ikke importert i denne pakken. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning.
+
+
+## V41 – folkehelse og sykdomsbyrde (16. desember 2026)
+
+31 kandidater, 69 serier og 149 datapunkter fra SSBs helse- og rusundersøkelser og FHIs publiserte kreftnøkkeltall. Helseundersøkelsen 2025 med publiserte endringer i prosentpoeng, ikke tilbakeberegnede årstall. Sesjonsmål skilt ved metodebrudd 2011; cannabis 16–64, øvrige rusindikatorer 16–79. FHI-dødsårsaksrapportens hovedbudskap dokumentert som kandidater; detaljtabellen i statistikkbanken kunne ikke åpnes, derfor ingen avleste eller anslåtte dødsårsaksserier. GBD-mål dokumentert uten å importere illustrerende eksempelberegninger som observerte tall. Flerårs overlevelsesmål beholdt som fagbegrep, ikke enkeltårsverdi. Ingen redaksjonell godkjenning eller AHA-produksjonsanalyse.
+
+
+## V42 – energi og naturressurser (16. desember 2026)
+
+24 kandidater, 314 serier og 476 datapunkter. SSB Elektrisitet tabell 2 (15.12.2026), 7–8, Energibalanse tabell 2–3 og NVE nøkkeltall for 31.12.2024. År/måned og normalårsproduksjon kontra observert produksjon holdes adskilt. Manglende og skjermede celler utelatt. Publiserte avrundinger og fortegn beholdt. V39–V42 samlet mot main; radio-QA tester 0/1/flere saker med lokalt testdatasett, uten endring av produksjonsmotor eller notisregister. Ingen redaksjonell godkjenning, AHA-produksjonsanalyse eller offentlig verifisering.
