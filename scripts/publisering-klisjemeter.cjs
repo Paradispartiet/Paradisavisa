@@ -21,7 +21,18 @@ const mandatory=Object.freeze([
   "klisjemeter/opinion-sample-2026-12-13.json",
   "klisjemeter/opinion-context-2026-12-13.json"
 ]);
-function selectCandidates(required, changed, fileSystem=fs){
+const mandatoryAtlas=Object.freeze([
+  "samfunnsatlas.html","konfliktatlas.html","kunstatlas.html","sportsstatistikk.html",
+  "kategoriatlas-data.json","kategoriatlas-kandidater.json","kategoriatlas-kunnskap.json","kategoriatlas-statistikk.json",
+  "kategoriatlas.mjs","kategoriatlas-kandidater.mjs","kategoriatlas-kunnskap.mjs","kategoriatlas-statistikk.mjs","kategoriatlas.css",
+  "nyhetsstats.html","nyhetsstats.mjs","nyhetsstats.css","nyhetsstats-atlas.mjs","nyhetsstats-atlas-inntak.mjs","nyhetsstats-aha-kontekst.mjs"
+]);
+function selectCandidates(required, changed, fileSystem=fs, extraMandatory=[]){
+  for(const path of extraMandatory){
+    if(!fileSystem.existsSync(path)||!fileSystem.statSync(path).isFile()){
+      throw Error("Obligatorisk atlasfil mangler: "+path);
+    }
+  }
   // Disse filene må finnes og kontrolleres ved enhver publisering.
   // Endringslisten kan være tom, og størrelsesgrensen kan ikke hoppe over dem.
   for(const path of mandatory){
@@ -29,8 +40,8 @@ function selectCandidates(required, changed, fileSystem=fs){
       throw Error("Obligatorisk Klisjemeter-fil mangler: "+path);
     }
   }
-  return [...new Set([...mandatory,...required,...changed])].filter(file=>{
-    if(mandatory.includes(file))return true;
+  return [...new Set([...mandatory,...extraMandatory,...required,...changed])].filter(file=>{
+    if(mandatory.includes(file)||extraMandatory.includes(file))return true;
     if(!/\.(?:html|css|js|json|xml|txt|svg|png|jpe?g|webp|webmanifest)$/i.test(file))return false;
     if(file.split("/").some(part=>part.startsWith(".")))return false;
     if(file.startsWith("scripts/")||file.startsWith("node_modules/"))return false;
@@ -38,4 +49,4 @@ function selectCandidates(required, changed, fileSystem=fs){
     return fileSystem.statSync(file).size<=2_000_000;
   });
 }
-module.exports={mandatory,selectCandidates};
+module.exports={mandatory,mandatoryAtlas,selectCandidates};
