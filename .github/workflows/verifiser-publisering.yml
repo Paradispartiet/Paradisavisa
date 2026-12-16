@@ -1,6 +1,13 @@
 name: Bekreft at Paradisavisa er publisert
 
 on:
+  pull_request:
+    paths:
+      - 'scripts/publisering-klisjemeter.cjs'
+      - 'scripts/verifiser-publisering.cjs'
+      - 'scripts/publisering-redaksjon.test.cjs'
+      - 'tests/publisering-klisjemeter.test.cjs'
+      - '.github/workflows/verifiser-publisering.yml'
   push:
     branches: [main]
   workflow_dispatch:
@@ -14,7 +21,17 @@ permissions:
   actions: read
 
 jobs:
+  publiseringsport-pr:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/vent-pa-pages.test.cjs tests/publisering-klisjemeter.test.cjs scripts/publisering-redaksjon.test.cjs
   offentlig-side:
+    if: github.event_name != 'pull_request'
     name: Sammenlign GitHub Pages med siste main
     runs-on: ubuntu-24.04
     timeout-minutes: 90
