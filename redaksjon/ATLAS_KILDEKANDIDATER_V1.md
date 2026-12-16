@@ -164,3 +164,8 @@ To RSF-kandidater og tolv FHI-serier kontrollert mot lesbar originaltekst. Tidli
 ## V46 – kulturarv og pliktavlevering (16. desember 2026)
 
 12 eksisterende Kunstatlas-kandidater etterkontrollert mot Nasjonalbibliotekets åpne originaltekst. Tidsskrift presisert: normalt to eksemplarer, inntil tre etter veiledningen. Tidligere kildestatus, dato og sammendrag bevart i atlas-kildeetterkontroll-v46.json. Ingen nye kandidater, endrede ID-er eller tall. Ingen AHA-analyse eller redaksjonell godkjenning. Pakken bygger på V44-kandidaten og må samordnes før merge.
+
+
+## V47 – musikk-, privat- og fotoarkiver (16. desember 2026)
+
+Ni eksisterende kandidater etterkontrollert mot sju lesbare NB-sider: privatarkiv, innsyn, bildesamling, jazz, folkemusikk, klassiske noter og visearkiv. Kildestatus og tidligere dato bevart i atlas-kildeetterkontroll-v47.json. Ingen endring i kandidatpåstander, ID-er, forbindelser eller statistikk. AHA-integrasjonen testes mot den samordnede V47-kandidaten #1656. Ingen redaksjonell godkjenning eller betalt AHA-analyse.

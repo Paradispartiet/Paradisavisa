@@ -21,7 +21,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: EchoNetAHA/AHA-EchoNet
-          ref: 997e6e98ff75e51a14c7c97d6d122f810a4f1044
+          ref: 556764587135027eeb00ad5119671859678d6aef
           path: _aha-integration
           persist-credentials: false
           sparse-checkout: |
