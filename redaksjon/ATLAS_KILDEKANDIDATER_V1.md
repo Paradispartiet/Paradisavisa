@@ -154,3 +154,8 @@ Elleve eldre oppføringer etterkontrollert mot lesbar SSB-tabell og metode/artik
 ## V42 – energi og naturressurser (16. desember 2026)
 
 24 kandidater, 314 serier og 476 datapunkter. SSB Elektrisitet tabell 2 (15.12.2026), 7–8, Energibalanse tabell 2–3 og NVE nøkkeltall for 31.12.2024. År/måned og normalårsproduksjon kontra observert produksjon holdes adskilt. Manglende og skjermede celler utelatt. Publiserte avrundinger og fortegn beholdt. V39–V42 samlet mot main; radio-QA tester 0/1/flere saker med lokalt testdatasett, uten endring av produksjonsmotor eller notisregister. Ingen redaksjonell godkjenning, AHA-produksjonsanalyse eller offentlig verifisering.
+
+
+## V44 – kildeetterkontroll (16. desember 2026)
+
+To RSF-kandidater og tolv FHI-serier kontrollert mot lesbar originaltekst. Tidligere kildestatus bevart i atlas-kildeetterkontroll-v44.json. Ingen observasjoner, kandidat-ID-er eller forbindelser endret. FHI-tekst klassifiseres som fulltekst, ikke tabell. SSB 09174 og FIFA-milepæler fortsatt utilgjengelige som lesbar fulltekst. Ingen AHA-analyse eller redaksjonell godkjenning.
