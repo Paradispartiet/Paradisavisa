@@ -22,8 +22,22 @@ const notisKontekst={document:{addEventListener(){}},Date};
 vm.createContext(notisKontekst);
 vm.runInContext(fs.readFileSync(path.join(root,"script.js"),"utf8"),notisKontekst);
 const isNotisAktuell=vm.runInContext("isNotisAktuell",notisKontekst);
-const aktuelleNotiser=JSON.parse(fs.readFileSync(path.join(root,"notiser.json"),"utf8")).filter(n=>isNotisAktuell(n));
+const redaksjonelleNotiser=JSON.parse(fs.readFileSync(path.join(root,"notiser.json"),"utf8"));
+const redaksjonelleAktuelle=redaksjonelleNotiser.filter(n=>isNotisAktuell(n));
+// Radiotestene trenger minst tre saker for å teste neste/forrige og overgang.
+// Testdata lever bare i denne lokale HTTP-serveren; notiser.json endres aldri.
+const qaDato=new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Oslo",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+const qaTillegg=redaksjonelleAktuelle.length<3?Array.from({length:3},(_,i)=>({
+  id:"qa-radio-"+(i+1),category:["QA Norge","QA Kultur","QA Verden"][i],
+  title:"QA-testnotis "+(i+1),text:"Dette er en syntetisk testnotis for lokal kontroll av radiokø, pause og avspilling. Ikke en publisert nyhet.",
+  date:qaDato,expires:qaDato,url:"https://example.invalid/qa-radio-"+(i+1),
+  geografi:i===2?"utenriks":"innenriks"
+})):[];
+const testNotiser=[...redaksjonelleNotiser,...qaTillegg];
+const aktuelleNotiser=testNotiser.filter(n=>isNotisAktuell(n));
 const harAktuelleNotiser=aktuelleNotiser.length>0;
+assert.ok(aktuelleNotiser.length>=3,"Radiotesten krever tre aktuelle notiser");
+console.log("Radio-QA: "+redaksjonelleAktuelle.length+" redaksjonelle, "+qaTillegg.length+" lokale testnotiser.");
 const mime={".html":"text/html; charset=utf-8",".css":"text/css; charset=utf-8",
   ".js":"text/javascript; charset=utf-8",".json":"application/json; charset=utf-8",
   ".png":"image/png",".jpg":"image/jpeg",".jpeg":"image/jpeg",".webp":"image/webp",
@@ -33,6 +47,10 @@ const files=["index.html","nyheter.html","kultur.html","notiser.html","sport.htm
   "kontakt.html","skriv-innlegg.html","paradisradio.html"];
 const server=http.createServer((req,res)=>{
   const requested=decodeURIComponent(new URL(req.url,"http://localhost").pathname);
+  if(requested==="/notiser.json"&&qaTillegg.length){
+    res.writeHead(200,{"Content-Type":"application/json; charset=utf-8","Cache-Control":"no-store"});
+    res.end(JSON.stringify(testNotiser));return;
+  }
   const destination=path.resolve(root,"."+requested);
   if(destination!==root&&!destination.startsWith(root+path.sep)){
     res.writeHead(403);res.end("Forbudt");return;
@@ -595,10 +613,10 @@ async function run(){
         check((await page.evaluate(()=>window.__notisRadioTest.spoken[0].rate))===1.1,
           label+": endret talehastighet skal ikke avbryte pågående notis");
         await page.evaluate(()=>window.__notisRadioTest.utterances[0].onend?.());
-        await page.waitForTimeout(800);
+        await page.waitForFunction(()=>window.__notisRadioTest.spoken.length>=2,{},{timeout:4000}).catch(()=>{});
         check((await page.evaluate(()=>window.__notisRadioTest.spoken.length))>=2,
           label+": nyhetsradioen går ikke videre til neste notis");
-        check((await page.evaluate(()=>window.__notisRadioTest.spoken[1].rate))===0.9,
+        check((await page.evaluate(()=>window.__notisRadioTest.spoken[1]?.rate))===0.9,
           label+": ny talehastighet gjelder ikke fra neste notis");
         await radiopause.click();
         const resumeForStopp=await page.evaluate(()=>window.__notisRadioTest.resumes);
