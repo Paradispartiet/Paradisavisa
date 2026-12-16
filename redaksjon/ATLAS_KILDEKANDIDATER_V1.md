@@ -174,3 +174,8 @@ Ni eksisterende kandidater etterkontrollert mot sju lesbare NB-sider: privatarki
 ## V48 – kulturstatistikk (16. desember 2026)
 
 14 eldre Kunstatlas-kandidater etterkontrollert mot tre lesbare SSB-statistikker: Kulturtilbod (15. juni), Norsk kulturbarometer (5. mars) og Museum og samlingar (9. juli). 12 kildetabeller og to metodeavsnitt; presisert at fire intervjumåneder gjelder til og med 2016. Metodebrudd for museumsbesøk 2024–2025 beholdt. Ingen nye statistiske observasjoner eller endrede ID-er. Tidligere metadata i atlas-kildeetterkontroll-v48.json. Ingen AHA-analyse eller redaksjonell godkjenning.
+
+
+## V49 – kulturhistorie, arkitektur og bevaring (16. desember 2026)
+
+15 eksisterende Kunstatlas-kandidater etterkontrollert mot åpne kilder fra Nationaltheatret, Oslo byleksikon, Sceneweb, UNESCO, Nasjonalbiblioteket, Nobel Prize Outreach og Guggenheim Museum Bilbao. Bilbao får to lesbare museumskilder i stedet for JavaScript-siden; tidligere kilder bevart i atlas-kildeetterkontroll-v49.json. Abu Dhabi fortsatt uspesifisert tilgang; offisielt søkeutdrag alene er ikke fulltekst. Ingen endrede kandidatpåstander, ID-er, forbindelser eller statistikk. AHA-testen festes til integrert commit d07cc020cc30989b98b60ccc30063b0f34cc38da.

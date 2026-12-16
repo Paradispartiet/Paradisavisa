@@ -1,0 +1,374 @@
+{
+  "schema": "paradisavisa.atlas-source-recheck.v1",
+  "checked_at": "2026-12-16",
+  "entries": [
+    {
+      "candidate_id": "kunstatlas:nationaltheatret",
+      "previous_sources": [
+        {
+          "publisher": "Nationaltheatret",
+          "url": "https://www.nationaltheatret.no/om-oss/organisasjon/historie/",
+          "supports": "Åpningsdato og institusjonshistorie"
+        },
+        {
+          "publisher": "Oslo byleksikon",
+          "url": "https://oslobyleksikon.no/side/Nationaltheatret",
+          "supports": "Historisk hovedscene"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Nationaltheatret",
+          "url": "https://www.nationaltheatret.no/om-oss/organisasjon/historie/",
+          "supports": "Åpningsdato og institusjonshistorie",
+          "access": "full_text"
+        },
+        {
+          "publisher": "Oslo byleksikon",
+          "url": "https://oslobyleksikon.no/side/Nationaltheatret",
+          "supports": "Historisk hovedscene",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "Nationaltheatrets historie: åpning 1. september 1899; Oslo byleksikon: overtok hovedscenerollen."
+    },
+    {
+      "candidate_id": "kunstatlas:nationaltheatret-forestillingsarkiv",
+      "previous_sources": [
+        {
+          "publisher": "Nationaltheatret",
+          "url": "https://www.nationaltheatret.no/om-oss/forestillingsarkiv",
+          "supports": "Arkivets tidsdekning og opplysninger"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Nationaltheatret",
+          "url": "https://www.nationaltheatret.no/om-oss/forestillingsarkiv",
+          "supports": "Arkivets tidsdekning og opplysninger",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "Forestillingsarkivet: premieredatoer, deltakere og roller fra 1899."
+    },
+    {
+      "candidate_id": "kunstatlas:christiania-theater",
+      "previous_sources": [
+        {
+          "publisher": "Nationaltheatret",
+          "url": "https://www.nationaltheatret.no/om-oss/organisasjon/historie/historien-bak-nationaltheatret",
+          "supports": "Institusjonenes historiske forbindelse"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Nationaltheatret",
+          "url": "https://www.nationaltheatret.no/om-oss/organisasjon/historie/historien-bak-nationaltheatret",
+          "supports": "Institusjonenes historiske forbindelse",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "Historien bak Nationaltheatret: stenging 14. juni 1899, videreføring av virksomheten."
+    },
+    {
+      "candidate_id": "kunstatlas:guggenheim-bilbao",
+      "previous_sources": [
+        {
+          "publisher": "Guggenheim Foundation",
+          "url": "https://www.guggenheim.org/about-us/architecture",
+          "supports": "Arkitekt, åpningsår og materialbruk"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Guggenheim Museum Bilbao",
+          "url": "https://www.guggenheim-bilbao.eus/en/the-building/the-construction",
+          "supports": "Gehrys design, titan og materialvalg",
+          "access": "full_text"
+        },
+        {
+          "publisher": "Guggenheim Museum Bilbao",
+          "url": "https://www.guggenheim-bilbao.eus/en/exhibitions/architecture-effects",
+          "supports": "Åpningen i 1997 og Frank Gehrys arkitektur",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "Museets The construction, avsnitt om titan, kalkstein og glass; Architecture Effects, åpning 1997 og Gehry."
+    },
+    {
+      "candidate_id": "kunstatlas:kulturverdier-i-krig",
+      "previous_sources": [
+        {
+          "publisher": "UNESCO",
+          "url": "https://www.unesco.org/en/heritage-armed-conflicts/faq",
+          "supports": "Definisjonen av kulturverdier og verneverdige institusjoner"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "UNESCO",
+          "url": "https://www.unesco.org/en/heritage-armed-conflicts/faq",
+          "supports": "Definisjonen av kulturverdier og verneverdige institusjoner",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "UNESCO FAQ spørsmål 2: konvensjonens artikkel 1 og kategorier kulturverdier."
+    },
+    {
+      "candidate_id": "kunstatlas:henrik-bull-nationaltheatret",
+      "previous_sources": [
+        {
+          "publisher": "Sceneweb",
+          "url": "https://sceneweb.no/nb/organisation/2667/Nationaltheatret",
+          "supports": "Arkitekt, konkurranse og hovedscene"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Sceneweb",
+          "url": "https://sceneweb.no/nb/organisation/2667/Nationaltheatret",
+          "supports": "Arkitekt, konkurranse og hovedscene",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "Sceneweb: historikk, arkitektkonkurransen i 1891 og nyrokokko."
+    },
+    {
+      "candidate_id": "kunstatlas:nationaltheatret-aapningsforestillinger",
+      "previous_sources": [
+        {
+          "publisher": "Sceneweb",
+          "url": "https://sceneweb.no/nb/organisation/2667/Nationaltheatret",
+          "supports": "Programmet 1.–3. september"
+        },
+        {
+          "publisher": "Nationaltheatret",
+          "url": "https://www.nationaltheatret.no/om-oss/organisasjon/historie/historien-bak-nationaltheatret/",
+          "supports": "Institusjonens åpningshistorie"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Sceneweb",
+          "url": "https://sceneweb.no/nb/organisation/2667/Nationaltheatret",
+          "supports": "Programmet 1.–3. september",
+          "access": "full_text"
+        },
+        {
+          "publisher": "Nationaltheatret",
+          "url": "https://www.nationaltheatret.no/om-oss/organisasjon/historie/historien-bak-nationaltheatret/",
+          "supports": "Institusjonens åpningshistorie",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "Sceneweb historikk og Nationaltheatrets historie, åpningsforestillinger 1.–3. september."
+    },
+    {
+      "candidate_id": "kunstatlas:nationaltheatret-brann-og-gjenaapning",
+      "previous_sources": [
+        {
+          "publisher": "Sceneweb",
+          "url": "https://sceneweb.no/nb/organisation/2667/Nationaltheatret",
+          "supports": "Brann og gjenåpning"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Sceneweb",
+          "url": "https://sceneweb.no/nb/organisation/2667/Nationaltheatret",
+          "supports": "Brann og gjenåpning",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "Sceneweb historikk: brann 1980 og Peer Gynt 1985."
+    },
+    {
+      "candidate_id": "kunstatlas:nettarkivet",
+      "previous_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/nettsider/",
+          "supports": "Avlevering av nettpublisering"
+        },
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/samlingen/nettarkivet/tilgang-til-nettarkivet/",
+          "supports": "Tilgangsvilkår"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/nettsider/",
+          "supports": "Avlevering av nettpublisering",
+          "access": "full_text"
+        },
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/samlingen/nettarkivet/tilgang-til-nettarkivet/",
+          "supports": "Tilgangsvilkår",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-14",
+      "source_section": "NB Nettsider: pliktavlevering; Tilgang til nettarkivet: fire tilgangsnivåer."
+    },
+    {
+      "candidate_id": "kunstatlas:arkivtilgang-og-rettigheter",
+      "previous_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tilgang/rettigheter/",
+          "supports": "Tilgangsvilkår for aviser"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tilgang/rettigheter/",
+          "supports": "Tilgangsvilkår for aviser",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-14",
+      "source_section": "NB Hvem har tilgang til hva: aviser, ulike avtaler og bibliotektilgang."
+    },
+    {
+      "candidate_id": "kunstatlas:pliktavlevering-plakater",
+      "previous_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/plakater-og-postkort/",
+          "supports": "Avlevering av plakater og postkort"
+        },
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/samlingen/plakater/",
+          "supports": "Samlingens tematiske bredde"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/plakater-og-postkort/",
+          "supports": "Avlevering av plakater og postkort",
+          "access": "full_text"
+        },
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/samlingen/plakater/",
+          "supports": "Samlingens tematiske bredde",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-14",
+      "source_section": "NB Plakater og postkort: to eksemplarer; Plakater i Nettbiblioteket: reklamemateriell, arrangementer og visuell kultur."
+    },
+    {
+      "candidate_id": "kunstatlas:pliktavlevering-teatermateriale",
+      "previous_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/teatermateriale/",
+          "supports": "Eksemplartall og ansvar"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/teatermateriale/",
+          "supports": "Eksemplartall og ansvar",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-14",
+      "source_section": "NB Teatermateriale: manus og programmer 3, plakater 2, ansvar hos teatret."
+    },
+    {
+      "candidate_id": "kunstatlas:kringkastingsarkivet",
+      "previous_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/samlingen/kringkasting/",
+          "supports": "Historisk samlingsdekning"
+        },
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/kringkasting/",
+          "supports": "Frist og avleveringsomfang"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/samlingen/kringkasting/",
+          "supports": "Historisk samlingsdekning",
+          "access": "full_text"
+        },
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/kringkasting/",
+          "supports": "Frist og avleveringsomfang",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-14",
+      "source_section": "NB Kringkasting: NRK etter 1990 og kommersielle kanaler; Pliktavlevering: syv virkedager."
+    },
+    {
+      "candidate_id": "kunstatlas:nobelpris-delingsmodell",
+      "previous_sources": [
+        {
+          "publisher": "Nobel Prize Outreach",
+          "url": "https://data.nobelprize.org/specification/",
+          "supports": "RDF-spesifikasjonen 2021: NobelPrize, LaureateAward og Laureate"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Nobel Prize Outreach",
+          "url": "https://data.nobelprize.org/specification/",
+          "supports": "RDF-spesifikasjonen 2021: NobelPrize, LaureateAward og Laureate",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "RDF Vocabulary 29 June 2021: NobelPrize, LaureateAward, Laureate, deling og flere priser."
+    },
+    {
+      "candidate_id": "kunstatlas:pliktavlevering-notetrykk",
+      "previous_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/notetrykk/",
+          "supports": "Veiledning om eksemplarer og format"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/notetrykk/",
+          "supports": "Veiledning om eksemplarer og format",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "NB Notetrykk: tre eksemplarer av offentlig spredte noter og sangbøker; trykte noter fortsatt pliktige."
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "kunstatlas:guggenheim-abu-dhabi",
+      "reason": "Guggenheim Foundations side krever JavaScript; alternativ offisiell Abu Dhabi Culture-side gir bare søkeutdrag, åpning feiler. Ingen oppgradering av kildestatus."
+    }
+  ],
+  "policy": "Lesbar originaltekst kontrollert. Ingen redaksjonell godkjenning eller AHA-analyse."
+}
