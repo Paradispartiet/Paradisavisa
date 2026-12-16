@@ -1,0 +1,271 @@
+{
+  "schema": "paradisavisa.atlas-source-recheck.v1",
+  "checked_at": "2026-12-16",
+  "entries": [
+    {
+      "candidate_id": "kunstatlas:pliktavlevering-boeker",
+      "previous_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/boker/",
+          "supports": "Antall eksemplarer og forholdet til digitalt grunnlag"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/boker/",
+          "supports": "Antall eksemplarer og forholdet til digitalt grunnlag",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "previous_summary": "Nasjonalbiblioteket opplyser at trykte bøker beregnet på allmennheten skal avleveres i tre eksemplarer. Digital avlevering av trykkgrunnlaget erstatter ikke plikten til å avlevere den trykte utgaven.",
+      "new_summary": "Nasjonalbiblioteket opplyser at trykte bøker beregnet på allmennheten skal avleveres i tre eksemplarer. Digital avlevering av trykkgrunnlaget erstatter ikke plikten til å avlevere den trykte utgaven.",
+      "source_section": "Tre trykte eksemplarer og digitalt trykkgrunnlag."
+    },
+    {
+      "candidate_id": "kunstatlas:pliktavlevering-musikk",
+      "previous_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/musikk/",
+          "supports": "Avleveringskrav for musikkutgivelser"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/musikk/",
+          "supports": "Avleveringskrav for musikkutgivelser",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "previous_summary": "Nasjonalbiblioteket oppgir at fysiske musikkutgivelser avleveres i to eksemplarer og digitale lydutgivelser i ett eksemplar. Også privat utgitt musikk omfattes dersom den gjøres tilgjengelig for allmennheten.",
+      "new_summary": "Nasjonalbiblioteket oppgir at fysiske musikkutgivelser avleveres i to eksemplarer og digitale lydutgivelser i ett eksemplar. Også privat utgitt musikk omfattes dersom den gjøres tilgjengelig for allmennheten.",
+      "source_section": "Fysiske og digitale utgivelser, også offentlige privatutgivelser."
+    },
+    {
+      "candidate_id": "kunstatlas:norsk-nasjonaldiskografi",
+      "previous_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/musikk/",
+          "supports": "Katalogens omfang og dekning"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/musikk/",
+          "supports": "Katalogens omfang og dekning",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "previous_summary": "Nordisko katalogiserer musikk utgitt i Norge og utenlandske utgivelser av norske utøvere eller komponister. Nasjonalbiblioteket opplyser at katalogen foreløpig i hovedsak dekker utgivelser etter 1990.",
+      "new_summary": "Nordisko katalogiserer musikk utgitt i Norge og utenlandske utgivelser av norske utøvere eller komponister. Nasjonalbiblioteket opplyser at katalogen foreløpig i hovedsak dekker utgivelser etter 1990.",
+      "source_section": "Nordisko: geografisk omfang og hovedsakelig utgivelser etter 1990."
+    },
+    {
+      "candidate_id": "kunstatlas:nasjonalbiblioteket-filmsamling",
+      "previous_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/samlingen/film/",
+          "supports": "Historisk dekning og tilvekst"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/samlingen/film/",
+          "supports": "Historisk dekning og tilvekst",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "previous_summary": "Samlingen dekker norskprodusert og norskrelatert film fra 1903 og fremover, på tvers av sjangre og formater. Den omfatter også utenlandsk film. Tilveksten skjer hovedsakelig gjennom pliktavlevering.",
+      "new_summary": "Samlingen dekker norskprodusert og norskrelatert film fra 1903 og fremover, på tvers av sjangre og formater. Den omfatter også utenlandsk film. Tilveksten skjer hovedsakelig gjennom pliktavlevering.",
+      "source_section": "1903, norsk og utenlandsk film, pliktavlevering."
+    },
+    {
+      "candidate_id": "kunstatlas:filmbevaring-masterkopi",
+      "previous_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/film/",
+          "supports": "Formålet med masterkopi og digitalt sikringsmagasin"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/film/",
+          "supports": "Formålet med masterkopi og digitalt sikringsmagasin",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "previous_summary": "Ved pliktavlevering benyttes masterkopier av høy kvalitet til langtidsbevaring. Bevaringsarbeidet må også ta hensyn til fremtidige endringer i teknologi og filformater.",
+      "new_summary": "Ved pliktavlevering benyttes masterkopier av høy kvalitet til langtidsbevaring. Bevaringsarbeidet må også ta hensyn til fremtidige endringer i teknologi og filformater.",
+      "source_section": "Masterkopi, sikringsmagasin og teknologisk migrering."
+    },
+    {
+      "candidate_id": "kunstatlas:pliktavlevering-prinsipp",
+      "previous_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/",
+          "supports": "Avleveringspliktens omfang"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/",
+          "supports": "Avleveringspliktens omfang",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-14",
+      "previous_summary": "Nasjonalbiblioteket opplyser at allment tilgjengelig dokumentmateriale i Norge omfattes av pliktavlevering uavhengig av medium. Ordningen omfatter også digitalt publisert materiale og digitale grunnlagsdokumenter.",
+      "new_summary": "Nasjonalbiblioteket opplyser at allment tilgjengelig dokumentmateriale i Norge omfattes av pliktavlevering uavhengig av medium. Ordningen omfatter også digitalt publisert materiale og digitale grunnlagsdokumenter.",
+      "source_section": "Medieuavhengig avlevering og digitale grunnlagsdokumenter."
+    },
+    {
+      "candidate_id": "kunstatlas:pliktavlevering-aviser",
+      "previous_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/aviser/",
+          "supports": "Avisenes avleveringsordning"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/aviser/",
+          "supports": "Avisenes avleveringsordning",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-14",
+      "previous_summary": "Nasjonalbibliotekets avisspesifikke veiledning oppgir at aviser normalt leveres i ett fysisk eksemplar sammen med den digitale filen som brukes som trykkegrunnlag.",
+      "new_summary": "Nasjonalbibliotekets avisspesifikke veiledning oppgir at aviser normalt leveres i ett fysisk eksemplar sammen med den digitale filen som brukes som trykkegrunnlag.",
+      "source_section": "Normalt ett fysisk eksemplar og digitalt trykkgrunnlag."
+    },
+    {
+      "candidate_id": "kunstatlas:pliktavlevering-tidsskrift",
+      "previous_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/tidsskrift/",
+          "supports": "Avlevering av tidsskrifter"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/tidsskrift/",
+          "supports": "Avlevering av tidsskrifter",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-14",
+      "previous_summary": "Trykte tidsskrifter beregnet for offentlig spredning skal ifølge Nasjonalbibliotekets veiledning avleveres i opptil tre trykte eksemplarer, i tillegg til digital trykkefil.",
+      "new_summary": "Nasjonalbibliotekets veiledning angir inntil tre trykte eksemplarer i tillegg til digital trykkefil. For trykte periodika ber biblioteket normalt om to eksemplarer, med mindre annet antall er avtalt.",
+      "source_section": "Inntil tre; normalt to trykte periodika dersom ikke annet er avtalt."
+    },
+    {
+      "candidate_id": "kunstatlas:pliktavlevering-kart",
+      "previous_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/kart/",
+          "supports": "Kartspesifikk avleveringsveiledning"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/kart/",
+          "supports": "Kartspesifikk avleveringsveiledning",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-14",
+      "previous_summary": "Nasjonalbibliotekets kartspesifikke veiledning oppgir tre trykte eksemplarer av kart og atlas og ett eksemplar av digitale kart. Trykte kart omfattes også når grunnlagsfilen avleveres.",
+      "new_summary": "Nasjonalbibliotekets kartspesifikke veiledning oppgir tre trykte eksemplarer av kart og atlas og ett eksemplar av digitale kart. Trykte kart omfattes også når grunnlagsfilen avleveres.",
+      "source_section": "Tre trykte eksemplarer, ett digitalt; trykte formater fortsatt påkrevd."
+    },
+    {
+      "candidate_id": "kunstatlas:pliktavlevering-eboker",
+      "previous_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/digitale-dokument/",
+          "supports": "Avsnitt om e-bøker"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/digitale-dokument/",
+          "supports": "Avsnitt om e-bøker",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "previous_summary": "Allment tilgjengelige e-bøker omfattes av avleveringsplikten uavhengig av e-bokformat. Utgiveren har ansvar for avlevering, eventuelt gjennom avtale med distributør.",
+      "new_summary": "Allment tilgjengelige e-bøker omfattes av avleveringsplikten uavhengig av e-bokformat. Utgiveren har ansvar for avlevering, eventuelt gjennom avtale med distributør.",
+      "source_section": "E-bøker: alle formater, ansvar hos utgiver eller avtalt distributør."
+    },
+    {
+      "candidate_id": "kunstatlas:digital-langtidbevaring",
+      "previous_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/digitale-dokument/",
+          "supports": "Foretrukne formater"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/digitale-dokument/",
+          "supports": "Foretrukne formater",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "previous_summary": "Nasjonalbiblioteket foretrekker åpne formater uten tekniske kopisperrer og den endelige utgitte versjonen i best mulig kvalitet.",
+      "new_summary": "Nasjonalbiblioteket foretrekker åpne formater uten tekniske kopisperrer og den endelige utgitte versjonen i best mulig kvalitet.",
+      "source_section": "Åpne formater, uten kopisperre og endelig utgitt versjon."
+    },
+    {
+      "candidate_id": "kunstatlas:pliktavlevering-smatrykk",
+      "previous_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/smatrykk/",
+          "supports": "Definisjon, antall og oppbevaring"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Nasjonalbiblioteket",
+          "url": "https://www.nb.no/tjenester/pliktavlevering/smatrykk/",
+          "supports": "Definisjon, antall og oppbevaring",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "previous_summary": "Småtrykk omfatter blant annet brosjyrer, kataloger og programmer. Nasjonalbiblioteket ber om to eksemplarer: ett til sikringsmagasinet og ett til bruk på lesesal.",
+      "new_summary": "Småtrykk omfatter blant annet brosjyrer, kataloger og programmer. Nasjonalbiblioteket ber om to eksemplarer: ett til sikringsmagasinet og ett til bruk på lesesal.",
+      "source_section": "To eksemplarer, definisjon og fordeling mellom sikringsmagasin og lesesal."
+    }
+  ],
+  "policy": "Originaltekst lest. Tilgangsmetadata, ikke redaksjonell godkjenning eller AHA-analyse."
+}

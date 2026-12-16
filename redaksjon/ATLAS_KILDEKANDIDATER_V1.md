@@ -159,3 +159,8 @@ Elleve eldre oppføringer etterkontrollert mot lesbar SSB-tabell og metode/artik
 ## V44 – kildeetterkontroll (16. desember 2026)
 
 To RSF-kandidater og tolv FHI-serier kontrollert mot lesbar originaltekst. Tidligere kildestatus bevart i atlas-kildeetterkontroll-v44.json. Ingen observasjoner, kandidat-ID-er eller forbindelser endret. FHI-tekst klassifiseres som fulltekst, ikke tabell. SSB 09174 og FIFA-milepæler fortsatt utilgjengelige som lesbar fulltekst. Ingen AHA-analyse eller redaksjonell godkjenning.
+
+
+## V46 – kulturarv og pliktavlevering (16. desember 2026)
+
+12 eksisterende Kunstatlas-kandidater etterkontrollert mot Nasjonalbibliotekets åpne originaltekst. Tidsskrift presisert: normalt to eksemplarer, inntil tre etter veiledningen. Tidligere kildestatus, dato og sammendrag bevart i atlas-kildeetterkontroll-v46.json. Ingen nye kandidater, endrede ID-er eller tall. Ingen AHA-analyse eller redaksjonell godkjenning. Pakken bygger på V44-kandidaten og må samordnes før merge.
