@@ -139,3 +139,8 @@ Elleve eldre oppføringer etterkontrollert mot lesbar SSB-tabell og metode/artik
 ## V39 – utdanningsnivå og kunnskapskapasitet (15. desember 2026)
 
 23 nye kandidater, 439 serier, 555 datapunkter. SSB Befolkningens utdanningsnivå (tabell 1–3, republisering 1. juli 2026), Gjennomføring i videregående (tabell 1–2 korrigert 20. juli) og Studenter i universitets- og høgskoleutdanning (tabell 1–2 korrigert 3. juli). Utdanningsnivå og studentbestand er ulike størrelser. Første tabells oppgitte prosentgrunnlag beholdt; punktmarkeringer er utelatt. Aldersuttrekket for kvinner dekker 16–49 år, øvrige kjønn/alle 16+. Femårsuttrekk 1985–2025; fagskole mangler i eldre år. Gjennomføringskullet har sluttår 2025 som årsnøkkel og eksplisitt startår/observasjonshorisont i dekningen, ikke kalenderårsrate. Personvernavrunding og kildens mindre differanser mellom tabeller beholdes. Ingen redaksjonell godkjenning eller AHA-produksjonsanalyse.
+
+
+## V40 – helse og omsorg (16. desember 2026)
+
+27 kandidater, 181 serier og 393 datapunkter fra SSBs omsorgsstatistikk (tabell 1–6, 8–9, 15. juni 2026), kommunehelsetjeneste (tabell 1–5), spesialisthelsetjeneste (tabell 1, korrigert 23. juni) og pasientstatistikk (tabell 1). Femårige omsorgsserier 2021–2025, separate pasient- og aktivitetsmål. KOSTRA-funksjon 254 erstattes av 257/258 i 2024; manglende celler og skjermet BPA utelatt, publisert nullverdi i avrundet årsverkstetthet beholdt. Helseregnskapets metodikk dokumentert som kandidater, ikke lagt sammen med driftsutgiftene. Sykdomsforekomst og øvrig folkehelse ikke importert i denne pakken. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning.
