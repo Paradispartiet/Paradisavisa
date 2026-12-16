@@ -169,3 +169,8 @@ To RSF-kandidater og tolv FHI-serier kontrollert mot lesbar originaltekst. Tidli
 ## V47 – musikk-, privat- og fotoarkiver (16. desember 2026)
 
 Ni eksisterende kandidater etterkontrollert mot sju lesbare NB-sider: privatarkiv, innsyn, bildesamling, jazz, folkemusikk, klassiske noter og visearkiv. Kildestatus og tidligere dato bevart i atlas-kildeetterkontroll-v47.json. Ingen endring i kandidatpåstander, ID-er, forbindelser eller statistikk. AHA-integrasjonen testes mot den samordnede V47-kandidaten #1656. Ingen redaksjonell godkjenning eller betalt AHA-analyse.
+
+
+## V48 – kulturstatistikk (16. desember 2026)
+
+14 eldre Kunstatlas-kandidater etterkontrollert mot tre lesbare SSB-statistikker: Kulturtilbod (15. juni), Norsk kulturbarometer (5. mars) og Museum og samlingar (9. juli). 12 kildetabeller og to metodeavsnitt; presisert at fire intervjumåneder gjelder til og med 2016. Metodebrudd for museumsbesøk 2024–2025 beholdt. Ingen nye statistiske observasjoner eller endrede ID-er. Tidligere metadata i atlas-kildeetterkontroll-v48.json. Ingen AHA-analyse eller redaksjonell godkjenning.

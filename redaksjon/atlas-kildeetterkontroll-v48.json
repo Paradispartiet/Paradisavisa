@@ -1,0 +1,329 @@
+{
+  "schema": "paradisavisa.atlas-source-recheck.v1",
+  "checked_at": "2026-12-16",
+  "entries": [
+    {
+      "candidate_id": "kunstatlas:folkebibliotek-bokutlaan",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
+          "supports": "Tabell 3, fire bokkategorier"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
+          "supports": "Tabell 3, fire bokkategorier",
+          "access": "table_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "previous_summary": "SSBs kulturtilbudsstatistikk deler bokutlån inn etter målgruppe og skjønnlitteratur eller faglitteratur. Utlån er en hendelse og må ikke tolkes som antall lesere.",
+      "new_summary": "SSBs kulturtilbudsstatistikk deler bokutlån inn etter målgruppe og skjønnlitteratur eller faglitteratur. Utlån er en hendelse og må ikke tolkes som antall lesere.",
+      "source_updated_at": "2026-06-15",
+      "source_section": "Tabell 3: fire bokkategorier; utlån er hendelser."
+    },
+    {
+      "candidate_id": "kunstatlas:folkebibliotek-digitale-medier",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
+          "supports": "Tabell 3, mediekategorier"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
+          "supports": "Tabell 3, mediekategorier",
+          "access": "table_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "previous_summary": "E-bøker, lydbøker og film er separate rader i SSBs tabell over folkebibliotekenes utlån. Dette gjør det mulig å følge registrerte utlån uten å blande dem med bokutlån eller antall verk.",
+      "new_summary": "E-bøker, lydbøker og film er separate rader i SSBs tabell over folkebibliotekenes utlån. Dette gjør det mulig å følge registrerte utlån uten å blande dem med bokutlån eller antall verk.",
+      "source_updated_at": "2026-06-15",
+      "source_section": "Tabell 3: egne rader for lydbøker, film og e-bøker."
+    },
+    {
+      "candidate_id": "kunstatlas:kommunale-kulturskoler",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
+          "supports": "Tabell 2, elevtall og andel"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
+          "supports": "Tabell 2, elevtall og andel",
+          "access": "table_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "previous_summary": "SSB rapporterer både samlet elevtall, elever i alderen 6–15 år og andelen barn i denne aldersgruppen som går i kulturskole. Målene har forskjellig nevner og skal ikke blandes.",
+      "new_summary": "SSB rapporterer både samlet elevtall, elever i alderen 6–15 år og andelen barn i denne aldersgruppen som går i kulturskole. Målene har forskjellig nevner og skal ikke blandes.",
+      "source_updated_at": "2026-06-15",
+      "source_section": "Tabell 2: alle elever, barn 6–15 år og andel av aldersgruppen."
+    },
+    {
+      "candidate_id": "kunstatlas:kino-kapasitet-og-besok",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
+          "supports": "Tabell 4, kinobygg, saler og besøk"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
+          "supports": "Tabell 4, kinobygg, saler og besøk",
+          "access": "table_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "previous_summary": "Statistikken skiller mellom kinobygg, kinosaler og besøk. Besøk er ikke antall unike personer. I 2025 ble 8 366 031 kinobesøk registrert i tabellen.",
+      "new_summary": "Statistikken skiller mellom kinobygg, kinosaler og besøk. Besøk er ikke antall unike personer. I 2025 ble 8 366 031 kinobesøk registrert i tabellen.",
+      "source_updated_at": "2026-06-15",
+      "source_section": "Tabell 4: separate kapasitets- og besøkstall, 8 366 031 besøk i 2025."
+    },
+    {
+      "candidate_id": "kunstatlas:kommunale-kulturutgifter",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
+          "supports": "Tabell 1, kommunenes kulturutgifter"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
+          "supports": "Tabell 1, kommunenes kulturutgifter",
+          "access": "table_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "previous_summary": "SSB viser kommunenes netto driftsutgifter til kultur både per innbygger og som andel av alle netto driftsutgifter. Nominelle kroner per innbygger sier ikke alene noe om realvekst eller kvaliteten på kulturtilbudet.",
+      "new_summary": "SSB viser kommunenes netto driftsutgifter til kultur både per innbygger og som andel av alle netto driftsutgifter. Nominelle kroner per innbygger sier ikke alene noe om realvekst eller kvaliteten på kulturtilbudet.",
+      "source_updated_at": "2026-06-15",
+      "source_section": "Tabell 1: kroner per innbygger og prosent av netto driftsutgifter."
+    },
+    {
+      "candidate_id": "kunstatlas:kulturbarometer-utvalg",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+          "supports": "Om statistikken: populasjon og utvalg"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+          "supports": "Om statistikken: populasjon og utvalg",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "previous_summary": "Kulturbarometeret er en spørreundersøkelse om kulturbruk, fra 2021 med et hovedutvalg på 6 000 personer fra ni år og oppover. Utvalgsestimater må skilles fra institusjonenes registrerte besøkstall.",
+      "new_summary": "Kulturbarometeret er en spørreundersøkelse om kulturbruk, fra 2021 med et hovedutvalg på 6 000 personer fra ni år og oppover. Utvalgsestimater må skilles fra institusjonenes registrerte besøkstall.",
+      "source_updated_at": "2026-03-05",
+      "source_section": "Om statistikken, Datakilder og utvalg: 6000 personer fra ni år, fra 2021."
+    },
+    {
+      "candidate_id": "kunstatlas:kulturbarometer-metodeskifte",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+          "supports": "Datainnsamling og hyppighet"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+          "supports": "Datainnsamling og hyppighet",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "previous_summary": "Fra 2021 er kulturbruksundersøkelsen separat fra mediebruksundersøkelsen og gjennomføres annethvert år med telefon eller web. Tidligere ble telefonintervjuer fordelt på fire måneder i undersøkelsesåret.",
+      "new_summary": "Fra 2021 er kulturbruksundersøkelsen selvstendig og gjennomføres annethvert år med telefon eller web. Til og med 2016 ble telefonintervjuene fordelt på fire måneder i undersøkelsesåret.",
+      "source_updated_at": "2026-03-05",
+      "source_section": "Om statistikken, Datainnsamling og hyppighet: selvstendig undersøkelse fra 2021, telefon/web i mars og september annethvert år; fire intervjumåneder til og med 2016."
+    },
+    {
+      "candidate_id": "kunstatlas:kulturbarometer-bibliotek",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+          "supports": "Tabell 1: folkebibliotek"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+          "supports": "Tabell 1: folkebibliotek",
+          "access": "table_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "previous_summary": "I 2025 oppga 49 prosent av personer fra ni år og oppover at de hadde brukt folkebiblioteket i løpet av de foregående tolv månedene. Dette er en andel personer, ikke antall utlån.",
+      "new_summary": "I 2025 oppga 49 prosent av personer fra ni år og oppover at de hadde brukt folkebiblioteket i løpet av de foregående tolv månedene. Dette er en andel personer, ikke antall utlån.",
+      "source_updated_at": "2026-03-05",
+      "source_section": "Tabell 1: 49 prosent i 2025."
+    },
+    {
+      "candidate_id": "kunstatlas:kulturbarometer-scenekunst",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+          "supports": "Tabell 1: scenekunstkategorier"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+          "supports": "Tabell 1: scenekunstkategorier",
+          "access": "table_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "previous_summary": "Kulturbarometeret skiller teater, musikal eller revy fra opera og ballett eller danseforestillinger. En person kan ha brukt flere av tilbudene; prosentandelene skal ikke summeres.",
+      "new_summary": "Kulturbarometeret skiller teater, musikal eller revy fra opera og ballett eller danseforestillinger. En person kan ha brukt flere av tilbudene; prosentandelene skal ikke summeres.",
+      "source_updated_at": "2026-03-05",
+      "source_section": "Tabell 1: egne andeler for teater/musikal/revy, opera, ballett/dans."
+    },
+    {
+      "candidate_id": "kunstatlas:kulturbarometer-konsert-festival",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+          "supports": "Tabell 1: konsert og festival"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+          "supports": "Tabell 1: konsert og festival",
+          "access": "table_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "previous_summary": "I Kulturbarometeret 2025 oppga henholdsvis 60 og 32 prosent at de hadde brukt konsert- og festivaltilbud i løpet av de siste tolv månedene.",
+      "new_summary": "I Kulturbarometeret 2025 oppga henholdsvis 60 og 32 prosent at de hadde brukt konsert- og festivaltilbud i løpet av de siste tolv månedene.",
+      "source_updated_at": "2026-03-05",
+      "source_section": "Tabell 1: konsert 60 prosent og festival 32 prosent i 2025."
+    },
+    {
+      "candidate_id": "kunstatlas:kulturbarometer-museum-kunst",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+          "supports": "Tabell 1: museum og kunstutstilling"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+          "supports": "Tabell 1: museum og kunstutstilling",
+          "access": "table_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "previous_summary": "I 2025 oppga 46 prosent museumsbruk og 26 prosent bruk av kunstutstillinger. Undersøkelsen rapporterer separate tilbudskategorier, ikke nødvendigvis gjensidig utelukkende grupper.",
+      "new_summary": "I 2025 oppga 46 prosent museumsbruk og 26 prosent bruk av kunstutstillinger. Undersøkelsen rapporterer separate tilbudskategorier, ikke nødvendigvis gjensidig utelukkende grupper.",
+      "source_updated_at": "2026-03-05",
+      "source_section": "Tabell 1: museum 46 prosent og kunstutstilling 26 prosent i 2025."
+    },
+    {
+      "candidate_id": "kunstatlas:museum-statistikk-populasjon",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/museum-og-samlingar",
+          "supports": "Tabell 1 og fotnote 1"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/museum-og-samlingar",
+          "supports": "Tabell 1 og fotnote 1",
+          "access": "table_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "previous_summary": "SSBs museumstabell omfatter 102 museer i 2023 og 98 i 2025. Endringer i antall rapporterende enheter kan påvirke sammenligninger.",
+      "new_summary": "SSBs museumstabell omfatter 102 museer i 2023 og 98 i 2025. Endringer i antall rapporterende enheter kan påvirke sammenligninger.",
+      "source_updated_at": "2026-07-09",
+      "source_section": "Tabell 1, fotnote 1: 102 museer i 2023 og 98 i 2025; skiftende rapporteringspopulasjon."
+    },
+    {
+      "candidate_id": "kunstatlas:museum-besok-metodebrudd-2025",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/museum-og-samlingar",
+          "supports": "Tabell 1, fotnote 2"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/museum-og-samlingar",
+          "supports": "Tabell 1, fotnote 2",
+          "access": "table_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "previous_summary": "I 2025 ble skillet mellom enkelt- og gruppebesøk erstattet av besøk fra voksne og barn eller unge. SSB advarer mot direkte sammenligning av totalt besøk mellom 2024 og 2025.",
+      "new_summary": "I 2025 ble skillet mellom enkelt- og gruppebesøk erstattet av besøk fra voksne og barn eller unge. SSB advarer mot direkte sammenligning av totalt besøk mellom 2024 og 2025.",
+      "source_updated_at": "2026-07-09",
+      "source_section": "Tabell 1, fotnote 2: nytt spørreskjema; totalbesøk ikke direkte sammenlignbare 2024–2025."
+    },
+    {
+      "candidate_id": "kunstatlas:museum-aarsverk",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/museum-og-samlingar",
+          "supports": "Tabell 2, årsverk"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/museum-og-samlingar",
+          "supports": "Tabell 2, årsverk",
+          "access": "table_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "previous_summary": "Museumsstatistikken skiller alle årsverk fra lønnede årsverk og årsverk i faste stillinger. Årsverk må ikke leses som antall ansatte personer.",
+      "new_summary": "Museumsstatistikken skiller alle årsverk fra lønnede årsverk og årsverk i faste stillinger. Årsverk må ikke leses som antall ansatte personer.",
+      "source_updated_at": "2026-07-09",
+      "source_section": "Tabell 2: alle, lønnede og faste årsverk."
+    }
+  ],
+  "policy": "Lesbare SSB-tabeller og metodeavsnitt kontrollert. Kildetilgang er ikke redaksjonell godkjenning."
+}
