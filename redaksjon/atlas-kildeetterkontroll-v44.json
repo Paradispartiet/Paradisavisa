@@ -1,0 +1,331 @@
+{
+  "schema": "paradisavisa.atlas-source-recheck.v1",
+  "checked_at": "2026-12-16",
+  "candidate_entries": [
+    {
+      "candidate_id": "samfunnsatlas:rsf-pressefrihetsindeks",
+      "previous_sources": [
+        {
+          "publisher": "Reportere uten grenser",
+          "url": "https://rsf.org/en/world-press-freedom-index",
+          "supports": "Indeksens publiseringshistorikk og formål; offisielt søkeutdrag"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Reportere uten grenser",
+          "url": "https://rsf.org/en/world-press-freedom-index",
+          "supports": "Publiseringshistorikk siden 2002 og indeksens sammenlignings- og påvirkningsformål",
+          "access": "full_text"
+        }
+      ]
+    },
+    {
+      "candidate_id": "samfunnsatlas:rsf-pressefrihet-indikatorer",
+      "previous_sources": [
+        {
+          "publisher": "Reportere uten grenser",
+          "url": "https://rsf.org/en/methodology-used-compiling-world-press-freedom-index-2026",
+          "supports": "Metodebeskrivelse 2026, fem indikatorer; offisielt søkeutdrag"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Reportere uten grenser",
+          "url": "https://rsf.org/en/methodology-used-compiling-world-press-freedom-index-2026",
+          "supports": "Metodebeskrivelsen 2026, fem dimensjoner og avgrensning",
+          "access": "full_text"
+        }
+      ]
+    }
+  ],
+  "series_entries": [
+    {
+      "series_id": "folkehelse-kreft-tilfeller-2025",
+      "previous_source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/nyheter/2026/40364-nye-krefttilfeller-i-2025/",
+        "reference": "FHI, 6. mai 2026, publisert nøkkeltall",
+        "checked_at": "2026-12-16",
+        "access": "official_search_excerpt"
+      },
+      "new_source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/nyheter/2026/40364-nye-krefttilfeller-i-2025/",
+        "reference": "FHI, 6. mai 2026, publisert nøkkeltall",
+        "checked_at": "2026-12-16",
+        "access": "full_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 40364
+        }
+      ]
+    },
+    {
+      "series_id": "folkehelse-kreft-livmorhals-2025",
+      "previous_source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/nyheter/2026/40364-nye-krefttilfeller-i-2025/",
+        "reference": "FHI, 6. mai 2026, publisert nøkkeltall",
+        "checked_at": "2026-12-16",
+        "access": "official_search_excerpt"
+      },
+      "new_source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/nyheter/2026/40364-nye-krefttilfeller-i-2025/",
+        "reference": "FHI, 6. mai 2026, publisert nøkkeltall",
+        "checked_at": "2026-12-16",
+        "access": "full_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 259
+        }
+      ]
+    },
+    {
+      "series_id": "folkehelse-kreft-hud-menn-2025",
+      "previous_source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/nyheter/2026/40364-nye-krefttilfeller-i-2025/",
+        "reference": "FHI, 6. mai 2026, publisert nøkkeltall",
+        "checked_at": "2026-12-16",
+        "access": "official_search_excerpt"
+      },
+      "new_source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/nyheter/2026/40364-nye-krefttilfeller-i-2025/",
+        "reference": "FHI, 6. mai 2026, publisert nøkkeltall",
+        "checked_at": "2026-12-16",
+        "access": "full_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 1931
+        }
+      ]
+    },
+    {
+      "series_id": "folkehelse-kreft-melanom-menn-2025",
+      "previous_source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/nyheter/2026/40364-nye-krefttilfeller-i-2025/",
+        "reference": "FHI, 6. mai 2026, publisert nøkkeltall",
+        "checked_at": "2026-12-16",
+        "access": "official_search_excerpt"
+      },
+      "new_source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/nyheter/2026/40364-nye-krefttilfeller-i-2025/",
+        "reference": "FHI, 6. mai 2026, publisert nøkkeltall",
+        "checked_at": "2026-12-16",
+        "access": "full_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 1537
+        }
+      ]
+    },
+    {
+      "series_id": "folkehelse-nyre-nye-alle-2025",
+      "previous_source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+        "reference": "Nøkkeltall nyrekreft 2025, endret 26. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "official_search_excerpt"
+      },
+      "new_source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+        "reference": "Nøkkeltall nyrekreft 2025, endret 26. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "full_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 913
+        }
+      ]
+    },
+    {
+      "series_id": "folkehelse-nyre-nye-menn-2025",
+      "previous_source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+        "reference": "Nøkkeltall nyrekreft 2025, endret 26. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "official_search_excerpt"
+      },
+      "new_source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+        "reference": "Nøkkeltall nyrekreft 2025, endret 26. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "full_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 654
+        }
+      ]
+    },
+    {
+      "series_id": "folkehelse-nyre-nye-kvinner-2025",
+      "previous_source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+        "reference": "Nøkkeltall nyrekreft 2025, endret 26. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "official_search_excerpt"
+      },
+      "new_source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+        "reference": "Nøkkeltall nyrekreft 2025, endret 26. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "full_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 259
+        }
+      ]
+    },
+    {
+      "series_id": "folkehelse-nyre-rate-menn-2025",
+      "previous_source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+        "reference": "Nøkkeltall nyrekreft 2025, endret 26. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "official_search_excerpt"
+      },
+      "new_source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+        "reference": "Nøkkeltall nyrekreft 2025, endret 26. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "full_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 23.8
+        }
+      ]
+    },
+    {
+      "series_id": "folkehelse-nyre-rate-kvinner-2025",
+      "previous_source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+        "reference": "Nøkkeltall nyrekreft 2025, endret 26. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "official_search_excerpt"
+      },
+      "new_source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+        "reference": "Nøkkeltall nyrekreft 2025, endret 26. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "full_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 9
+        }
+      ]
+    },
+    {
+      "series_id": "folkehelse-nyre-prevalens-2025",
+      "previous_source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+        "reference": "Nøkkeltall nyrekreft 2025, endret 26. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "official_search_excerpt"
+      },
+      "new_source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+        "reference": "Nøkkeltall nyrekreft 2025, endret 26. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "full_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 10286
+        }
+      ]
+    },
+    {
+      "series_id": "folkehelse-nyre-dode-menn-2025",
+      "previous_source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+        "reference": "Nøkkeltall nyrekreft 2025, endret 26. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "official_search_excerpt"
+      },
+      "new_source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+        "reference": "Nøkkeltall nyrekreft 2025, endret 26. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "full_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 181
+        }
+      ]
+    },
+    {
+      "series_id": "folkehelse-nyre-dode-kvinner-2025",
+      "previous_source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+        "reference": "Nøkkeltall nyrekreft 2025, endret 26. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "official_search_excerpt"
+      },
+      "new_source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+        "reference": "Nøkkeltall nyrekreft 2025, endret 26. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "full_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 70
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "samfunnsatlas:nr-09174-omfang",
+      "reason": "SSBs interaktive tabell returnerte ingen lesbar tekst; ingen uttrekk importert."
+    },
+    {
+      "id": "vm-lag-milepaeler",
+      "reason": "Begge FIFA-kildene returnerte ingen lesbar tekst."
+    }
+  ],
+  "policy": "Fulltekstkontroll av registrerte påstander, ikke AHA-analyse eller redaksjonell godkjenning."
+}

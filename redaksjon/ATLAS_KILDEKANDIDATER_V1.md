@@ -154,3 +154,23 @@ Elleve eldre oppføringer etterkontrollert mot lesbar SSB-tabell og metode/artik
 ## V42 – energi og naturressurser (16. desember 2026)
 
 24 kandidater, 314 serier og 476 datapunkter. SSB Elektrisitet tabell 2 (15.12.2026), 7–8, Energibalanse tabell 2–3 og NVE nøkkeltall for 31.12.2024. År/måned og normalårsproduksjon kontra observert produksjon holdes adskilt. Manglende og skjermede celler utelatt. Publiserte avrundinger og fortegn beholdt. V39–V42 samlet mot main; radio-QA tester 0/1/flere saker med lokalt testdatasett, uten endring av produksjonsmotor eller notisregister. Ingen redaksjonell godkjenning, AHA-produksjonsanalyse eller offentlig verifisering.
+
+
+## V44 – kildeetterkontroll (16. desember 2026)
+
+To RSF-kandidater og tolv FHI-serier kontrollert mot lesbar originaltekst. Tidligere kildestatus bevart i atlas-kildeetterkontroll-v44.json. Ingen observasjoner, kandidat-ID-er eller forbindelser endret. FHI-tekst klassifiseres som fulltekst, ikke tabell. SSB 09174 og FIFA-milepæler fortsatt utilgjengelige som lesbar fulltekst. Ingen AHA-analyse eller redaksjonell godkjenning.
+
+
+## V46 – kulturarv og pliktavlevering (16. desember 2026)
+
+12 eksisterende Kunstatlas-kandidater etterkontrollert mot Nasjonalbibliotekets åpne originaltekst. Tidsskrift presisert: normalt to eksemplarer, inntil tre etter veiledningen. Tidligere kildestatus, dato og sammendrag bevart i atlas-kildeetterkontroll-v46.json. Ingen nye kandidater, endrede ID-er eller tall. Ingen AHA-analyse eller redaksjonell godkjenning. Pakken bygger på V44-kandidaten og må samordnes før merge.
+
+
+## V47 – musikk-, privat- og fotoarkiver (16. desember 2026)
+
+Ni eksisterende kandidater etterkontrollert mot sju lesbare NB-sider: privatarkiv, innsyn, bildesamling, jazz, folkemusikk, klassiske noter og visearkiv. Kildestatus og tidligere dato bevart i atlas-kildeetterkontroll-v47.json. Ingen endring i kandidatpåstander, ID-er, forbindelser eller statistikk. AHA-integrasjonen testes mot den samordnede V47-kandidaten #1656. Ingen redaksjonell godkjenning eller betalt AHA-analyse.
+
+
+## V48 – kulturstatistikk (16. desember 2026)
+
+14 eldre Kunstatlas-kandidater etterkontrollert mot tre lesbare SSB-statistikker: Kulturtilbod (15. juni), Norsk kulturbarometer (5. mars) og Museum og samlingar (9. juli). 12 kildetabeller og to metodeavsnitt; presisert at fire intervjumåneder gjelder til og med 2016. Metodebrudd for museumsbesøk 2024–2025 beholdt. Ingen nye statistiske observasjoner eller endrede ID-er. Tidligere metadata i atlas-kildeetterkontroll-v48.json. Ingen AHA-analyse eller redaksjonell godkjenning.

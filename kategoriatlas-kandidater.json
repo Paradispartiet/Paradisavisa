@@ -1074,13 +1074,14 @@
       "summary": "Nasjonalbiblioteket opplyser at trykte bøker beregnet på allmennheten skal avleveres i tre eksemplarer. Digital avlevering av trykkgrunnlaget erstatter ikke plikten til å avlevere den trykte utgaven.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "Nasjonalbiblioteket",
           "url": "https://www.nb.no/tjenester/pliktavlevering/boker/",
-          "supports": "Antall eksemplarer og forholdet til digitalt grunnlag"
+          "supports": "Antall eksemplarer og forholdet til digitalt grunnlag",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -1099,13 +1100,14 @@
       "summary": "Samlingen dekker norskprodusert og norskrelatert film fra 1903 og fremover, på tvers av sjangre og formater. Den omfatter også utenlandsk film. Tilveksten skjer hovedsakelig gjennom pliktavlevering.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "Nasjonalbiblioteket",
           "url": "https://www.nb.no/samlingen/film/",
-          "supports": "Historisk dekning og tilvekst"
+          "supports": "Historisk dekning og tilvekst",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -1126,13 +1128,14 @@
       "summary": "Ved pliktavlevering benyttes masterkopier av høy kvalitet til langtidsbevaring. Bevaringsarbeidet må også ta hensyn til fremtidige endringer i teknologi og filformater.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "Nasjonalbiblioteket",
           "url": "https://www.nb.no/tjenester/pliktavlevering/film/",
-          "supports": "Formålet med masterkopi og digitalt sikringsmagasin"
+          "supports": "Formålet med masterkopi og digitalt sikringsmagasin",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -1320,13 +1323,14 @@
       "summary": "Nasjonalbiblioteket oppgir at fysiske musikkutgivelser avleveres i to eksemplarer og digitale lydutgivelser i ett eksemplar. Også privat utgitt musikk omfattes dersom den gjøres tilgjengelig for allmennheten.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "Nasjonalbiblioteket",
           "url": "https://www.nb.no/tjenester/pliktavlevering/musikk/",
-          "supports": "Avleveringskrav for musikkutgivelser"
+          "supports": "Avleveringskrav for musikkutgivelser",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -1347,13 +1351,14 @@
       "summary": "Nordisko katalogiserer musikk utgitt i Norge og utenlandske utgivelser av norske utøvere eller komponister. Nasjonalbiblioteket opplyser at katalogen foreløpig i hovedsak dekker utgivelser etter 1990.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "Nasjonalbiblioteket",
           "url": "https://www.nb.no/tjenester/pliktavlevering/musikk/",
-          "supports": "Katalogens omfang og dekning"
+          "supports": "Katalogens omfang og dekning",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -1575,13 +1580,14 @@
       "summary": "Nasjonalbiblioteket opplyser at allment tilgjengelig dokumentmateriale i Norge omfattes av pliktavlevering uavhengig av medium. Ordningen omfatter også digitalt publisert materiale og digitale grunnlagsdokumenter.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "Nasjonalbiblioteket",
           "url": "https://www.nb.no/tjenester/pliktavlevering/",
-          "supports": "Avleveringspliktens omfang"
+          "supports": "Avleveringspliktens omfang",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -1833,13 +1839,14 @@
       "summary": "Nasjonalbibliotekets avisspesifikke veiledning oppgir at aviser normalt leveres i ett fysisk eksemplar sammen med den digitale filen som brukes som trykkegrunnlag.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "Nasjonalbiblioteket",
           "url": "https://www.nb.no/tjenester/pliktavlevering/aviser/",
-          "supports": "Avisenes avleveringsordning"
+          "supports": "Avisenes avleveringsordning",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -1858,16 +1865,17 @@
       "key": "pliktavlevering-tidsskrift",
       "title": "Pliktavlevering av tidsskrifter",
       "topic": "Kulturarv",
-      "summary": "Trykte tidsskrifter beregnet for offentlig spredning skal ifølge Nasjonalbibliotekets veiledning avleveres i opptil tre trykte eksemplarer, i tillegg til digital trykkefil.",
+      "summary": "Nasjonalbibliotekets veiledning angir inntil tre trykte eksemplarer i tillegg til digital trykkefil. For trykte periodika ber biblioteket normalt om to eksemplarer, med mindre annet antall er avtalt.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "Nasjonalbiblioteket",
           "url": "https://www.nb.no/tjenester/pliktavlevering/tidsskrift/",
-          "supports": "Avlevering av tidsskrifter"
+          "supports": "Avlevering av tidsskrifter",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -2196,13 +2204,14 @@
       "summary": "Nasjonalbibliotekets kartspesifikke veiledning oppgir tre trykte eksemplarer av kart og atlas og ett eksemplar av digitale kart. Trykte kart omfattes også når grunnlagsfilen avleveres.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-14",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "Nasjonalbiblioteket",
           "url": "https://www.nb.no/tjenester/pliktavlevering/kart/",
-          "supports": "Kartspesifikk avleveringsveiledning"
+          "supports": "Kartspesifikk avleveringsveiledning",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -2629,13 +2638,14 @@
       "summary": "Allment tilgjengelige e-bøker omfattes av avleveringsplikten uavhengig av e-bokformat. Utgiveren har ansvar for avlevering, eventuelt gjennom avtale med distributør.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "Nasjonalbiblioteket",
           "url": "https://www.nb.no/tjenester/pliktavlevering/digitale-dokument/",
-          "supports": "Avsnitt om e-bøker"
+          "supports": "Avsnitt om e-bøker",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -2656,13 +2666,14 @@
       "summary": "Nasjonalbiblioteket foretrekker åpne formater uten tekniske kopisperrer og den endelige utgitte versjonen i best mulig kvalitet.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "Nasjonalbiblioteket",
           "url": "https://www.nb.no/tjenester/pliktavlevering/digitale-dokument/",
-          "supports": "Foretrukne formater"
+          "supports": "Foretrukne formater",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -2684,13 +2695,14 @@
       "summary": "Småtrykk omfatter blant annet brosjyrer, kataloger og programmer. Nasjonalbiblioteket ber om to eksemplarer: ett til sikringsmagasinet og ett til bruk på lesesal.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "Nasjonalbiblioteket",
           "url": "https://www.nb.no/tjenester/pliktavlevering/smatrykk/",
-          "supports": "Definisjon, antall og oppbevaring"
+          "supports": "Definisjon, antall og oppbevaring",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -3047,13 +3059,14 @@
       "summary": "Reportere uten grenser oppgir at organisasjonens pressefrihetsindeks har vært publisert årlig siden 2002. Indeksen er et sammenlignings- og påvirkningsverktøy, ikke en direkte opptelling av alle krenkelser av pressefriheten.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "Reportere uten grenser",
           "url": "https://rsf.org/en/world-press-freedom-index",
-          "supports": "Indeksens publiseringshistorikk og formål; offisielt søkeutdrag"
+          "supports": "Publiseringshistorikk siden 2002 og indeksens sammenlignings- og påvirkningsformål",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -3072,13 +3085,14 @@
       "summary": "RSFs metodebeskrivelse for 2026 skiller mellom politiske forhold, juridiske rammer, økonomiske forhold, sosiokulturelle forhold og sikkerhet. Indikatorene er forskjellige dimensjoner og må ikke forveksles med separate tellinger av drepte journalister.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "Reportere uten grenser",
           "url": "https://rsf.org/en/methodology-used-compiling-world-press-freedom-index-2026",
-          "supports": "Metodebeskrivelse 2026, fem indikatorer; offisielt søkeutdrag"
+          "supports": "Metodebeskrivelsen 2026, fem dimensjoner og avgrensning",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -3572,13 +3586,14 @@
       "summary": "Norsk visearkiv ble etablert i november 1982 og ble i 2014 innlemmet i Nasjonalbibliotekets musikksamling.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "Nasjonalbiblioteket",
           "url": "https://www.nb.no/historier-fra-samlingen/kva-er-ei-vise/",
-          "supports": "Avsnitt om etablering og innlemmelse"
+          "supports": "Avsnitt om etablering og innlemmelse",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -3599,13 +3614,14 @@
       "summary": "Arkivet ble opprettet i 1981 og overført til Nasjonalbiblioteket i 2014. Samlingen dokumenterer norsk jazz gjennom blant annet innspillinger, bilder og organisasjonsarkiver fra 1920-årene og senere.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "Nasjonalbiblioteket",
           "url": "https://www.nb.no/samlingen/musikk/jazz/",
-          "supports": "Bakgrunn og samling"
+          "supports": "Bakgrunn og samling",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -3626,13 +3642,14 @@
       "summary": "Folkemusikksamlingen ble del av Nasjonalbiblioteket i 2014. Bibliotekets samlingsbeskrivelse oppgir om lag 47 000 lydopptak, hvor feltopptak og intervjuer utgjør viktige kilder.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "Nasjonalbiblioteket",
           "url": "https://www.nb.no/samlingen/musikk/folkemusikk/",
-          "supports": "Samlingsbeskrivelse; omtrentlig beholdning, ikke årsstatistikk"
+          "supports": "Samlingsbeskrivelse; omtrentlig beholdning, ikke årsstatistikk",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -3653,13 +3670,14 @@
       "summary": "Nasjonalbibliotekets samling inneholder norske notetrykk fra 1700-tallet og senere, i tillegg til utenlandsk notemateriale og upubliserte manuskripter.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "Nasjonalbiblioteket",
           "url": "https://www.nb.no/samlingen/musikk/klassisk-musikk/",
-          "supports": "Samlingen og trykte noter"
+          "supports": "Samlingen og trykte noter",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -3708,13 +3726,14 @@
       "summary": "SSBs kulturtilbudsstatistikk deler bokutlån inn etter målgruppe og skjønnlitteratur eller faglitteratur. Utlån er en hendelse og må ikke tolkes som antall lesere.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
-          "supports": "Tabell 3, fire bokkategorier"
+          "supports": "Tabell 3, fire bokkategorier",
+          "access": "table_text"
         }
       ],
       "related_article": {
@@ -3733,13 +3752,14 @@
       "summary": "E-bøker, lydbøker og film er separate rader i SSBs tabell over folkebibliotekenes utlån. Dette gjør det mulig å følge registrerte utlån uten å blande dem med bokutlån eller antall verk.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
-          "supports": "Tabell 3, mediekategorier"
+          "supports": "Tabell 3, mediekategorier",
+          "access": "table_text"
         }
       ],
       "related_article": {
@@ -3760,13 +3780,14 @@
       "summary": "SSB rapporterer både samlet elevtall, elever i alderen 6–15 år og andelen barn i denne aldersgruppen som går i kulturskole. Målene har forskjellig nevner og skal ikke blandes.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
-          "supports": "Tabell 2, elevtall og andel"
+          "supports": "Tabell 2, elevtall og andel",
+          "access": "table_text"
         }
       ],
       "related_article": {
@@ -3785,13 +3806,14 @@
       "summary": "Statistikken skiller mellom kinobygg, kinosaler og besøk. Besøk er ikke antall unike personer. I 2025 ble 8 366 031 kinobesøk registrert i tabellen.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
-          "supports": "Tabell 4, kinobygg, saler og besøk"
+          "supports": "Tabell 4, kinobygg, saler og besøk",
+          "access": "table_text"
         }
       ],
       "related_article": {
@@ -3812,13 +3834,14 @@
       "summary": "SSB viser kommunenes netto driftsutgifter til kultur både per innbygger og som andel av alle netto driftsutgifter. Nominelle kroner per innbygger sier ikke alene noe om realvekst eller kvaliteten på kulturtilbudet.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod",
-          "supports": "Tabell 1, kommunenes kulturutgifter"
+          "supports": "Tabell 1, kommunenes kulturutgifter",
+          "access": "table_text"
         }
       ],
       "related_article": {
@@ -4599,13 +4622,14 @@
       "summary": "Kulturbarometeret er en spørreundersøkelse om kulturbruk, fra 2021 med et hovedutvalg på 6 000 personer fra ni år og oppover. Utvalgsestimater må skilles fra institusjonenes registrerte besøkstall.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
-          "supports": "Om statistikken: populasjon og utvalg"
+          "supports": "Om statistikken: populasjon og utvalg",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -4623,16 +4647,17 @@
       "key": "kulturbarometer-metodeskifte",
       "title": "Metodeskifte i kulturbruksundersøkelsen",
       "topic": "Kulturtilbud",
-      "summary": "Fra 2021 er kulturbruksundersøkelsen separat fra mediebruksundersøkelsen og gjennomføres annethvert år med telefon eller web. Tidligere ble telefonintervjuer fordelt på fire måneder i undersøkelsesåret.",
+      "summary": "Fra 2021 er kulturbruksundersøkelsen selvstendig og gjennomføres annethvert år med telefon eller web. Til og med 2016 ble telefonintervjuene fordelt på fire måneder i undersøkelsesåret.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
-          "supports": "Datainnsamling og hyppighet"
+          "supports": "Datainnsamling og hyppighet",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -4653,13 +4678,14 @@
       "summary": "I 2025 oppga 49 prosent av personer fra ni år og oppover at de hadde brukt folkebiblioteket i løpet av de foregående tolv månedene. Dette er en andel personer, ikke antall utlån.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
-          "supports": "Tabell 1: folkebibliotek"
+          "supports": "Tabell 1: folkebibliotek",
+          "access": "table_text"
         }
       ],
       "related_article": {
@@ -4681,13 +4707,14 @@
       "summary": "Kulturbarometeret skiller teater, musikal eller revy fra opera og ballett eller danseforestillinger. En person kan ha brukt flere av tilbudene; prosentandelene skal ikke summeres.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
-          "supports": "Tabell 1: scenekunstkategorier"
+          "supports": "Tabell 1: scenekunstkategorier",
+          "access": "table_text"
         }
       ],
       "related_article": {
@@ -4708,13 +4735,14 @@
       "summary": "I Kulturbarometeret 2025 oppga henholdsvis 60 og 32 prosent at de hadde brukt konsert- og festivaltilbud i løpet av de siste tolv månedene.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
-          "supports": "Tabell 1: konsert og festival"
+          "supports": "Tabell 1: konsert og festival",
+          "access": "table_text"
         }
       ],
       "related_article": {
@@ -4735,13 +4763,14 @@
       "summary": "I 2025 oppga 46 prosent museumsbruk og 26 prosent bruk av kunstutstillinger. Undersøkelsen rapporterer separate tilbudskategorier, ikke nødvendigvis gjensidig utelukkende grupper.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
-          "supports": "Tabell 1: museum og kunstutstilling"
+          "supports": "Tabell 1: museum og kunstutstilling",
+          "access": "table_text"
         }
       ],
       "related_article": {
@@ -4762,13 +4791,14 @@
       "summary": "SSBs museumstabell omfatter 102 museer i 2023 og 98 i 2025. Endringer i antall rapporterende enheter kan påvirke sammenligninger.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/museum-og-samlingar",
-          "supports": "Tabell 1 og fotnote 1"
+          "supports": "Tabell 1 og fotnote 1",
+          "access": "table_text"
         }
       ],
       "related_article": {
@@ -4789,13 +4819,14 @@
       "summary": "I 2025 ble skillet mellom enkelt- og gruppebesøk erstattet av besøk fra voksne og barn eller unge. SSB advarer mot direkte sammenligning av totalt besøk mellom 2024 og 2025.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/museum-og-samlingar",
-          "supports": "Tabell 1, fotnote 2"
+          "supports": "Tabell 1, fotnote 2",
+          "access": "table_text"
         }
       ],
       "related_article": {
@@ -4816,13 +4847,14 @@
       "summary": "Museumsstatistikken skiller alle årsverk fra lønnede årsverk og årsverk i faste stillinger. Årsverk må ikke leses som antall ansatte personer.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "SSB",
           "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/museum-og-samlingar",
-          "supports": "Tabell 2, årsverk"
+          "supports": "Tabell 2, årsverk",
+          "access": "table_text"
         }
       ],
       "related_article": {
@@ -5197,13 +5229,14 @@
       "summary": "Nasjonalbiblioteket bevarer arkiver etter blant andre forfattere, kunstnere og forskere. Arkivene kan inneholde både manuskripter, korrespondanse og audiovisuelle kilder.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "Nasjonalbiblioteket",
           "url": "https://www.nb.no/samlingen/privatarkiv/",
-          "supports": "Samlingsbeskrivelse"
+          "supports": "Samlingsbeskrivelse",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -5224,13 +5257,14 @@
       "summary": "Nasjonalbibliotekets privatarkiver omfatter også foretak, institusjoner og foreninger innen norsk kultur og akademia. De kan belyse institusjonell historie utover det enkelte verket.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "Nasjonalbiblioteket",
           "url": "https://www.nb.no/samlingen/privatarkiv/",
-          "supports": "Samlingsbeskrivelse, institusjoner"
+          "supports": "Samlingsbeskrivelse, institusjoner",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -5251,13 +5285,14 @@
       "summary": "Privatarkivene er i hovedsak tilgjengelige for bruk, men avtalte klausuler og sensitive personopplysninger kan begrense innsyn. I slike tilfeller kreves tillatelse.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "Nasjonalbiblioteket",
           "url": "https://www.nb.no/bruk-av-privatarkivmateriale/",
-          "supports": "Regler for tilgang"
+          "supports": "Regler for tilgang",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -5279,13 +5314,14 @@
       "summary": "Samlingen omfatter fotografier, illustrasjoner, grafiske trykk og postkort med tilknytning til Norge. Både publiserte bilder og enkelte upubliserte originaler bevares.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "Nasjonalbiblioteket",
           "url": "https://www.nb.no/samlingen/bilder/om-samlingen/",
-          "supports": "Om samlingen"
+          "supports": "Om samlingen",
+          "access": "full_text"
         }
       ],
       "related_article": {
@@ -5306,13 +5342,14 @@
       "summary": "Nasjonalbiblioteket har en nasjonal fotobevaringsfunksjon og bistår også andre institusjoner med bevaring av bildesamlinger.",
       "status": "source_checked_pending_editorial_review",
       "origin": "manual_public_source_research",
-      "checked_at": "2026-12-15",
+      "checked_at": "2026-12-16",
       "aha_analysis": "not_run",
       "sources": [
         {
           "publisher": "Nasjonalbiblioteket",
           "url": "https://www.nb.no/samlingen/bilder/om-samlingen/",
-          "supports": "Institusjonens bevaringsrolle"
+          "supports": "Institusjonens bevaringsrolle",
+          "access": "full_text"
         }
       ],
       "related_article": {
