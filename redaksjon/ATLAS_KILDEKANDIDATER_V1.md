@@ -144,3 +144,8 @@ Elleve eldre oppføringer etterkontrollert mot lesbar SSB-tabell og metode/artik
 ## V40 – helse og omsorg (16. desember 2026)
 
 27 kandidater, 181 serier og 393 datapunkter fra SSBs omsorgsstatistikk (tabell 1–6, 8–9, 15. juni 2026), kommunehelsetjeneste (tabell 1–5), spesialisthelsetjeneste (tabell 1, korrigert 23. juni) og pasientstatistikk (tabell 1). Femårige omsorgsserier 2021–2025, separate pasient- og aktivitetsmål. KOSTRA-funksjon 254 erstattes av 257/258 i 2024; manglende celler og skjermet BPA utelatt, publisert nullverdi i avrundet årsverkstetthet beholdt. Helseregnskapets metodikk dokumentert som kandidater, ikke lagt sammen med driftsutgiftene. Sykdomsforekomst og øvrig folkehelse ikke importert i denne pakken. Ingen AHA-produksjonsanalyse eller redaksjonell godkjenning.
+
+
+## V41 – folkehelse og sykdomsbyrde (16. desember 2026)
+
+31 kandidater, 69 serier og 149 datapunkter fra SSBs helse- og rusundersøkelser og FHIs publiserte kreftnøkkeltall. Helseundersøkelsen 2025 med publiserte endringer i prosentpoeng, ikke tilbakeberegnede årstall. Sesjonsmål skilt ved metodebrudd 2011; cannabis 16–64, øvrige rusindikatorer 16–79. FHI-dødsårsaksrapportens hovedbudskap dokumentert som kandidater; detaljtabellen i statistikkbanken kunne ikke åpnes, derfor ingen avleste eller anslåtte dødsårsaksserier. GBD-mål dokumentert uten å importere illustrerende eksempelberegninger som observerte tall. Flerårs overlevelsesmål beholdt som fagbegrep, ikke enkeltårsverdi. Ingen redaksjonell godkjenning eller AHA-produksjonsanalyse.

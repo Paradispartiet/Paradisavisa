@@ -12593,6 +12593,878 @@
         "samfunnsatlas:helse-helseregnskap",
         "samfunnsatlas:nr-fastland"
       ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-egenvurdert",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-egenvurdert",
+      "title": "Egenvurdert helse",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Respondentenes vurdering av egen helse er et selvrapportert befolkningsmål, ikke en klinisk diagnose.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+          "supports": "Tabell 1, 2025",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-pasient-antall"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-tannhelse",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-tannhelse",
+      "title": "Egenvurdert tannhelse",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Andel som selv oppgir god eller svært god tannhelse. Måles separat fra generell helse.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+          "supports": "Tabell 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-egenvurdert"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-varig-sykdom",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-varig-sykdom",
+      "title": "Varig sykdom",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "SSB bruker varighet på minst seks måneder eller forventet lang varighet som kriterium i helseundersøkelsen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+          "supports": "Definisjoner",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-egenvurdert"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-phq8",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-phq8",
+      "title": "Depressive symptomer målt med PHQ8",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "I 2015 og 2019 benyttet SSB åtte spørsmål om symptomer de siste 14 dagene. Dette er et symptommål, ikke en registrert diagnose.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+          "supports": "Definisjoner, psykisk helse",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:helse-psykisk-vern-voksne"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-hscl",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-hscl",
+      "title": "Psykiske plager målt med HSCL",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Spørsmål og terskler er endret mellom undersøkelsesår; den korte og lange symptomskalaen må ikke behandles som identiske.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+          "supports": "Definisjoner, HSCL",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-phq8"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-bmi",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-bmi",
+      "title": "Kroppsmasseindeks i levekårsundersøkelsen",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Beregnes fra selvrapportert vekt og høyde. SSBs publiserte fedmeindikator bruker BMI på minst 30; målet sier ikke alene hvordan enkeltpersoners helse er.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+          "supports": "Definisjoner og tabell 1",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-egenvurdert"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-mosjon",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-mosjon",
+      "title": "Selvrapportert mosjon",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Andelen som oppgir aldri å mosjonere er en egen levevaneindikator og må ikke likestilles med samlet fysisk aktivitet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+          "supports": "Tabell 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-egenvurdert"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-sukkerdrikk",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-sukkerdrikk",
+      "title": "Daglig inntak av sukkerholdig drikke",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Selvrapportert hyppighet, ikke målt sukkermengde eller samlet kosthold.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+          "supports": "Tabell 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-egenvurdert"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-sesjonsmaal",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-sesjonsmaal",
+      "title": "Sesjonspliktiges høyde og vekt",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Fra 2011 er tallene basert på egenrapportering rundt 17-årsalderen; tidligere år bygger på fysiske sesjonsmålinger. Kildebruddet beholdes.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+          "supports": "Tabell 2, fotnote 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-bmi"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-ehis",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-ehis",
+      "title": "Europeisk helseintervjuundersøkelse",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Samordningen med EHIS fra 2015 endret en del spørsmål og tidsserier. Helseundersøkelsen er et tverrsnitt, ikke en individuell oppfølging.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+          "supports": "Bakgrunn og omfang",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-egenvurdert"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-royking",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-royking",
+      "title": "Daglig røyking i rusundersøkelsen",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Andel av hjemmeboende 16–79 år som oppgir daglig røyking. Tall fra 2024 og senere kommer fra en endret innsamlingsmetode.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+          "supports": "Utvalgte tall, omfang",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-egenvurdert"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-snus",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-snus",
+      "title": "Daglig snusbruk",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Egen selvrapportert indikator for hjemmeboende 16–79 år. Kan ikke uten videre summeres med røykeandelen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+          "supports": "Utvalgte tall",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-royking"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-alkohol",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-alkohol",
+      "title": "Ukentlig alkoholbruk",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Andel som oppgir ukentlig alkoholbruk, adskilt fra mengde og risikofylt drikkemønster.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+          "supports": "Utvalgte tall",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-egenvurdert"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-alkohol-seks",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-alkohol-seks",
+      "title": "Hyppig inntak av minst seks alkoholenheter",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Undersøkelsen måler ukentlig forekomst av minst seks enheter ved samme anledning; ikke en klinisk diagnose.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+          "supports": "Utvalgte tall",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-alkohol"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-cannabis",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-cannabis",
+      "title": "Cannabisbruk siste tolv måneder",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Rusundersøkelsens cannabisindikator gjelder hjemmeboende 16–64 år, en annen aldersavgrensning enn tobakksindikatorene.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+          "supports": "Utvalgte tall og omfang",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-alkohol"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-mixed-mode",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-mixed-mode",
+      "title": "Endret innsamlingsmetode for rusundersøkelsen",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Fra 2024 kombineres nett- og telefonintervju, og tobakksdata samles inn om våren. Sammenligning over metodebruddet krever varsomhet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+          "supports": "Fotnote 1 og produksjon",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-royking"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-frafallsvekter",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-frafallsvekter",
+      "title": "Frafallsvekting i levevanestatistikken",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Fra 2014 vektes røyke- og snustall etter alder, kjønn, utdanning og landsdel. Små utvalgsgrupper gir større tilfeldig usikkerhet.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+          "supports": "Sammenlignbarhet og usikkerhet",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-mixed-mode"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-daar-revisjon",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-daar-revisjon",
+      "title": "Kvalitetssikring av dødsårsaker",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "FHI publiserte oppdatert 2025-årgang 29. oktober 2026; tidligere publisering i april var foreløpig. Særlig ytre dødsårsaker kan kreve lengre avklaring.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/publ/2026/dodsarsaker-i-norge-2025/",
+          "supports": "Publiseringsdato og hovedbudskap",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:raa-doedsrate"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-standardisert-dodelighet",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-standardisert-dodelighet",
+      "title": "Aldersstandardisert dødelighet",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Justering for alderssammensetning gjør det mulig å skille endringer i dødelighetsrisiko fra endringer i befolkningens størrelse og alder.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/nyheter/2026/dette-dode-vi-av-i-2025/",
+          "supports": "Avsnitt om totaldødelighet",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:raa-doedsrate",
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-dodsarsak-kreft",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-dodsarsak-kreft",
+      "title": "Kreft som dødsårsak",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Kreft var største dødsårsaksgruppe i 2025, samtidig som dødelighetsraten var nær de foregående års nivå. Antall og rate må holdes fra hverandre.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/publ/2026/dodsarsaker-i-norge-2025/",
+          "supports": "Hovedbudskap",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-standardisert-dodelighet"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-dodsarsak-hjerte",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-dodsarsak-hjerte",
+      "title": "Hjerte- og karsykdom som dødsårsak",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "FHI beskriver 2025-raten som historisk lav, men nedgangen har avtatt. Dette er et dødelighetsmål, ikke antall personer med sykdom.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/publ/2026/dodsarsaker-i-norge-2025/",
+          "supports": "Hovedbudskap",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-standardisert-dodelighet"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-dodsarsak-demens",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-dodsarsak-demens",
+      "title": "Demens som dødsårsak",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Demens er blitt den tredje største dødsårsaksgruppen; utviklingen må tolkes i lys av en eldre befolkning.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/publ/2026/dodsarsaker-i-norge-2025/",
+          "supports": "Hovedbudskap",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-daar-revisjon",
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-yll",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-yll",
+      "title": "Tapte leveår (YLL)",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Dødsfall vektes med forventet gjenstående levetid etter en felles global referanse i GBD.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/helsestatistikk/sykdomsbyrde/hva-er-sykdomsbyrde",
+          "supports": "Tabell 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:periodelevealder"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-yld",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-yld",
+      "title": "År levd med helsetap (YLD)",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Sykdomsforekomst vektes etter alvorlighet for å anslå helsetap i befolkningen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/helsestatistikk/sykdomsbyrde/hva-er-sykdomsbyrde",
+          "supports": "Tabell 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-varig-sykdom"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-daly",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-daly",
+      "title": "Helsetapsjusterte leveår (DALY)",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Samlemål for tapte friske leveår: YLL pluss YLD. Ikke et økonomisk produktivitetsmål.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/helsestatistikk/sykdomsbyrde/hva-er-sykdomsbyrde",
+          "supports": "Tabell 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-yll",
+        "samfunnsatlas:folkehelse-yld"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-hale",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-hale",
+      "title": "Forventede friske leveår (HALE)",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Forventet levetid justeres for helsetap i aldersgruppene; målet er ikke identisk med ordinær forventet levealder.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/helsestatistikk/sykdomsbyrde/hva-er-sykdomsbyrde",
+          "supports": "Tabell 1",
+          "access": "table_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-yld",
+        "samfunnsatlas:periodelevealder"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-helsetapsvekt",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-helsetapsvekt",
+      "title": "Helsetapsvekter",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "GBD benytter vekter mellom null og én for helsetilstander. Vektene beskriver helsetap, ikke verdien av personer eller økonomisk verdi.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/helsestatistikk/sykdomsbyrde/hva-er-sykdomsbyrde",
+          "supports": "Faktaboks om helsetapsvekter",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-yld"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-kreft-insidens",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-kreft-insidens",
+      "title": "Kreftinsidens",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Antall nye diagnostiserte krefttilfeller i en periode, eventuelt som rate. Kreftregisteret rapporterte 40 364 nye tilfeller i 2025.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/nyheter/2026/40364-nye-krefttilfeller-i-2025/",
+          "supports": "Publisert 6. mai 2026",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-dodsarsak-kreft"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-kreft-standardisert",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-kreft-standardisert",
+      "title": "Aldersstandardisert kreftinsidens",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Aldersspesifikke insidensrater vektes mot en felles standardbefolkning, slik at alderssammensetning ikke alene driver sammenligningen.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/is/ncd/dodelighet-sykelighet/kreft/",
+          "supports": "Definisjon av aldersstandardisering",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-kreft-insidens"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-kreft-prevalens",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-kreft-prevalens",
+      "title": "Kreftprevalens",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Personer som fortsatt lever etter tidligere kreftdiagnose på en referansedato; ikke nødvendigvis personer med aktiv sykdom.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+          "supports": "Overlevere etter nyrekreft",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-kreft-insidens"
+      ]
+    },
+    {
+      "id": "samfunnsatlas:folkehelse-kreft-overlevelse",
+      "atlas_id": "samfunnsatlas",
+      "key": "folkehelse-kreft-overlevelse",
+      "title": "Femårig relativ kreftoverlevelse",
+      "topic": "Folkehelse og sykdomsbyrde",
+      "summary": "Et særskilt overlevelsesmål, publisert for flereårsperioder. Det er ikke det samme som antall personer som har overlevd fem år.",
+      "status": "source_checked_pending_editorial_review",
+      "origin": "manual_public_source_research",
+      "checked_at": "2026-12-16",
+      "aha_analysis": "not_run",
+      "sources": [
+        {
+          "publisher": "FHI",
+          "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+          "supports": "Fem-års relativ overlevelse 2021–2025",
+          "access": "full_text"
+        }
+      ],
+      "related_article": {
+        "title": "Ethel Caterham – et liv gjennom 117 år",
+        "url": "artikler/2026-12-13-ethel-caterham-117-aar-20261212.html",
+        "date": "2026-12-13"
+      },
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-kreft-prevalens"
+      ]
     }
   ]
 }
