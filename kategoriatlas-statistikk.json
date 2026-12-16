@@ -29719,6 +29719,3762 @@
       "related_candidates": [
         "samfunnsatlas:nr-produktivitet-arkiv-2011-2016"
       ]
+    },
+    {
+      "id": "dem-start-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde ved periodens begynnelse",
+      "unit": "personer",
+      "coverage": "Hele kalenderåret 2025; beholdning ved referansedato for start/slutt, ellers hendelser eller nettoendring.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 1, 01222/06913, 20.11.2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 5594340
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-folkemengde"
+      ]
+    },
+    {
+      "id": "dem-start-q3-2025-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde ved periodens begynnelse",
+      "unit": "personer",
+      "frequency": "quarterly",
+      "coverage": "Tredje kvartal i hvert år; ikke helårstall.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 2, 01222, 20.11.2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q3",
+          "value": 5606944
+        },
+        {
+          "period": "2026-Q3",
+          "value": 5636904
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-folkemengde"
+      ]
+    },
+    {
+      "id": "dem-slutt-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde ved periodens slutt",
+      "unit": "personer",
+      "coverage": "Hele kalenderåret 2025; beholdning ved referansedato for start/slutt, ellers hendelser eller nettoendring.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 1, 01222/06913, 20.11.2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 5627400
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-folkemengde"
+      ]
+    },
+    {
+      "id": "dem-slutt-q3-2025-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde ved periodens slutt",
+      "unit": "personer",
+      "frequency": "quarterly",
+      "coverage": "Tredje kvartal i hvert år; ikke helårstall.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 2, 01222, 20.11.2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q3",
+          "value": 5618354
+        },
+        {
+          "period": "2026-Q3",
+          "value": 5646598
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-folkemengde"
+      ]
+    },
+    {
+      "id": "dem-vekst-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkevekst",
+      "unit": "personer",
+      "value_domain": "signed",
+      "coverage": "Hele kalenderåret 2025; beholdning ved referansedato for start/slutt, ellers hendelser eller nettoendring.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 1, 01222/06913, 20.11.2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 33060
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-folkevekst"
+      ]
+    },
+    {
+      "id": "dem-vekst-q3-2025-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkevekst",
+      "unit": "personer",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Tredje kvartal i hvert år; ikke helårstall.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 2, 01222, 20.11.2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q3",
+          "value": 11410
+        },
+        {
+          "period": "2026-Q3",
+          "value": 9694
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-folkevekst"
+      ]
+    },
+    {
+      "id": "dem-overskudd-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fødselsoverskudd",
+      "unit": "personer",
+      "value_domain": "signed",
+      "coverage": "Hele kalenderåret 2025; beholdning ved referansedato for start/slutt, ellers hendelser eller nettoendring.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 1, 01222/06913, 20.11.2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 10361
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-fodselsoverskudd"
+      ]
+    },
+    {
+      "id": "dem-overskudd-q3-2025-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fødselsoverskudd",
+      "unit": "personer",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Tredje kvartal i hvert år; ikke helårstall.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 2, 01222, 20.11.2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q3",
+          "value": 4559
+        },
+        {
+          "period": "2026-Q3",
+          "value": 5043
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-fodselsoverskudd"
+      ]
+    },
+    {
+      "id": "dem-fodte-q3-2025-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Levendefødte",
+      "unit": "personer",
+      "frequency": "quarterly",
+      "coverage": "Tredje kvartal i hvert år; ikke helårstall.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 2, 01222, 20.11.2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q3",
+          "value": 15419
+        },
+        {
+          "period": "2026-Q3",
+          "value": 15780
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-levendefodt"
+      ]
+    },
+    {
+      "id": "dem-dode-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Døde",
+      "unit": "personer",
+      "coverage": "Hele kalenderåret 2025; beholdning ved referansedato for start/slutt, ellers hendelser eller nettoendring.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 1, 01222/06913, 20.11.2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 45040
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-fodselsoverskudd"
+      ]
+    },
+    {
+      "id": "dem-dode-q3-2025-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Døde",
+      "unit": "personer",
+      "frequency": "quarterly",
+      "coverage": "Tredje kvartal i hvert år; ikke helårstall.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 2, 01222, 20.11.2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q3",
+          "value": 10860
+        },
+        {
+          "period": "2026-Q3",
+          "value": 10737
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-fodselsoverskudd"
+      ]
+    },
+    {
+      "id": "dem-nettoinnvandring-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoinnvandring",
+      "unit": "personer",
+      "value_domain": "signed",
+      "coverage": "Hele kalenderåret 2025; beholdning ved referansedato for start/slutt, ellers hendelser eller nettoendring.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 1, 01222/06913, 20.11.2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 22324
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-nettoinnvandring"
+      ]
+    },
+    {
+      "id": "dem-nettoinnvandring-q3-2025-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nettoinnvandring",
+      "unit": "personer",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Tredje kvartal i hvert år; ikke helårstall.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 2, 01222, 20.11.2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q3",
+          "value": 6851
+        },
+        {
+          "period": "2026-Q3",
+          "value": 4651
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-nettoinnvandring"
+      ]
+    },
+    {
+      "id": "dem-innvandring-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Innvandringer",
+      "unit": "personer",
+      "coverage": "Hele kalenderåret 2025; beholdning ved referansedato for start/slutt, ellers hendelser eller nettoendring.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 1, 01222/06913, 20.11.2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 55243
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-nettoinnvandring"
+      ]
+    },
+    {
+      "id": "dem-innvandring-q3-2025-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Innvandringer",
+      "unit": "personer",
+      "frequency": "quarterly",
+      "coverage": "Tredje kvartal i hvert år; ikke helårstall.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 2, 01222, 20.11.2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q3",
+          "value": 16492
+        },
+        {
+          "period": "2026-Q3",
+          "value": 14581
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-nettoinnvandring"
+      ]
+    },
+    {
+      "id": "dem-utvandring-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Utvandringer",
+      "unit": "personer",
+      "coverage": "Hele kalenderåret 2025; beholdning ved referansedato for start/slutt, ellers hendelser eller nettoendring.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 1, 01222/06913, 20.11.2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 32919
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-nettoinnvandring"
+      ]
+    },
+    {
+      "id": "dem-utvandring-q3-2025-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Utvandringer",
+      "unit": "personer",
+      "frequency": "quarterly",
+      "coverage": "Tredje kvartal i hvert år; ikke helårstall.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 2, 01222, 20.11.2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q3",
+          "value": 9641
+        },
+        {
+          "period": "2026-Q3",
+          "value": 9930
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-nettoinnvandring"
+      ]
+    },
+    {
+      "id": "dem-korreksjon-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Korreksjonspost",
+      "unit": "personer",
+      "value_domain": "signed",
+      "coverage": "Hele kalenderåret 2025; beholdning ved referansedato for start/slutt, ellers hendelser eller nettoendring.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 1, 01222/06913, 20.11.2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 375
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-korreksjonspost"
+      ]
+    },
+    {
+      "id": "dem-korreksjon-q3-2025-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Korreksjonspost",
+      "unit": "personer",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "Tredje kvartal i hvert år; ikke helårstall.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 2, 01222, 20.11.2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2025-Q3",
+          "value": 0
+        },
+        {
+          "period": "2026-Q3",
+          "value": 0
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-korreksjonspost"
+      ]
+    },
+    {
+      "id": "dem-alder-0-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 0 år",
+      "unit": "personer",
+      "coverage": "Registrert per 1. januar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 55578
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-0-endring-1aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 0 år – endring over 1 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2025 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 2.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-0-endring-5aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 0 år – endring over 5 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2021 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 4.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-0-endring-10aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 0 år – endring over 10 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2016 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": -6.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-1-5-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 1–5 år",
+      "unit": "personer",
+      "coverage": "Registrert per 1. januar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 276475
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-1-5-endring-1aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 1–5 år – endring over 1 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2025 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": -0.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-1-5-endring-5aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 1–5 år – endring over 5 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2021 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": -4.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-1-5-endring-10aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 1–5 år – endring over 10 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2016 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": -11
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-6-12-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 6–12 år",
+      "unit": "personer",
+      "coverage": "Registrert per 1. januar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 429001
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-6-12-endring-1aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 6–12 år – endring over 1 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2025 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": -1.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-6-12-endring-5aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 6–12 år – endring over 5 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2021 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": -4.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-6-12-endring-10aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 6–12 år – endring over 10 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2016 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": -2.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-13-15-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 13–15 år",
+      "unit": "personer",
+      "coverage": "Registrert per 1. januar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 200930
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-13-15-endring-1aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 13–15 år – endring over 1 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2025 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": -1.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-13-15-endring-5aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 13–15 år – endring over 5 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2021 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 4.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-13-15-endring-10aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 13–15 år – endring over 10 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2016 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 7.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-16-19-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 16–19 år",
+      "unit": "personer",
+      "coverage": "Registrert per 1. januar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 276650
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-16-19-endring-1aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 16–19 år – endring over 1 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2025 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 2.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-16-19-endring-5aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 16–19 år – endring over 5 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2021 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 9.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-16-19-endring-10aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 16–19 år – endring over 10 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2016 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 5.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-20-44-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 20–44 år",
+      "unit": "personer",
+      "coverage": "Registrert per 1. januar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 1865473
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-20-44-endring-1aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 20–44 år – endring over 1 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2025 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 0.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-20-44-endring-5aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 20–44 år – endring over 5 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2021 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 4.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-20-44-endring-10aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 20–44 år – endring over 10 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2016 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 5.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-45-66-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 45–66 år",
+      "unit": "personer",
+      "coverage": "Registrert per 1. januar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 1563660
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-45-66-endring-1aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 45–66 år – endring over 1 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2025 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 0.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-45-66-endring-5aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 45–66 år – endring over 5 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2021 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 3.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-45-66-endring-10aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 45–66 år – endring over 10 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2016 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 8.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-67-79-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 67–79 år",
+      "unit": "personer",
+      "coverage": "Registrert per 1. januar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 674694
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-67-79-endring-1aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 67–79 år – endring over 1 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2025 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 1.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-67-79-endring-5aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 67–79 år – endring over 5 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2021 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 10
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-67-79-endring-10aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 67–79 år – endring over 10 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2016 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 28.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-80-89-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 80–89 år",
+      "unit": "personer",
+      "coverage": "Registrert per 1. januar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 239357
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-80-89-endring-1aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 80–89 år – endring over 1 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2025 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 6.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-80-89-endring-5aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 80–89 år – endring over 5 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2021 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 25.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-80-89-endring-10aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 80–89 år – endring over 10 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2016 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 35.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-90-pluss-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 90 år eller eldre",
+      "unit": "personer",
+      "coverage": "Registrert per 1. januar 2026.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 45582
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-90-pluss-endring-1aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 90 år eller eldre – endring over 1 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2025 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 0
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-90-pluss-endring-5aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 90 år eller eldre – endring over 5 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2021 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": -1.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-alder-90-pluss-endring-10aar-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Folkemengde 90 år eller eldre – endring over 10 år",
+      "unit": "prosent",
+      "value_domain": "signed",
+      "coverage": "Endring fra 1. januar 2016 til 1. januar 2026; samlet endring, ikke årlig vekstrate.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 4, 07459",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2026,
+          "value": 3.7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-alder"
+      ]
+    },
+    {
+      "id": "dem-innvandring-statsborgerskap-sverige-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sverige – innvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 835
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-utvandring-statsborgerskap-sverige-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sverige – utvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 395
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-nettoinnvandring-statsborgerskap-sverige-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sverige – nettoinnvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 440
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-innvandring-statsborgerskap-ukraina-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Ukraina – innvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 1684
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-utvandring-statsborgerskap-ukraina-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Ukraina – utvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 1292
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-nettoinnvandring-statsborgerskap-ukraina-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Ukraina – nettoinnvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 392
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-innvandring-statsborgerskap-tyskland-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Tyskland – innvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 605
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-utvandring-statsborgerskap-tyskland-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Tyskland – utvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 232
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-nettoinnvandring-statsborgerskap-tyskland-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Tyskland – nettoinnvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 373
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-innvandring-statsborgerskap-romania-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Romania – innvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 363
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-utvandring-statsborgerskap-romania-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Romania – utvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 71
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-nettoinnvandring-statsborgerskap-romania-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Romania – nettoinnvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 292
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-innvandring-statsborgerskap-spania-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Spania – innvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 437
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-utvandring-statsborgerskap-spania-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Spania – utvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 145
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-nettoinnvandring-statsborgerskap-spania-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Spania – nettoinnvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 292
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-innvandring-statsborgerskap-syria-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Syria – innvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 270
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-utvandring-statsborgerskap-syria-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Syria – utvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 38
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-nettoinnvandring-statsborgerskap-syria-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Syria – nettoinnvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 232
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-innvandring-statsborgerskap-bangladesh-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bangladesh – innvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 258
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-utvandring-statsborgerskap-bangladesh-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bangladesh – utvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 40
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-nettoinnvandring-statsborgerskap-bangladesh-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Bangladesh – nettoinnvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 218
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-innvandring-statsborgerskap-storbritannia-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Storbritannia – innvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 311
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-utvandring-statsborgerskap-storbritannia-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Storbritannia – utvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 105
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-nettoinnvandring-statsborgerskap-storbritannia-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Storbritannia – nettoinnvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 206
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-innvandring-statsborgerskap-italia-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Italia – innvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 310
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-utvandring-statsborgerskap-italia-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Italia – utvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 106
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-nettoinnvandring-statsborgerskap-italia-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Italia – nettoinnvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 204
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-innvandring-statsborgerskap-nederland-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nederland – innvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 291
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-utvandring-statsborgerskap-nederland-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nederland – utvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 93
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-nettoinnvandring-statsborgerskap-nederland-2026q3",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nederland – nettoinnvandring",
+      "unit": "registrerte flyttinger",
+      "frequency": "quarterly",
+      "value_domain": "signed",
+      "coverage": "3. kvartal 2026, statsborgerskap; kun de ti viste landene, ikke en fullstendig fordeling.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/folketall/statistikk/befolkning",
+        "reference": "Tabell 3, 11327",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 198
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-statsborgerskap"
+      ]
+    },
+    {
+      "id": "dem-levendefodte-2015-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Levendefødte",
+      "unit": "barn",
+      "coverage": "Utvalgte år 2015, 2024 og 2025, ikke full årlig serie.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/fodte",
+        "reference": "Tabell 1, oppdatert 12.03.2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2015,
+          "value": 59058
+        },
+        {
+          "year": 2024,
+          "value": 54013
+        },
+        {
+          "year": 2025,
+          "value": 55401
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-levendefodt"
+      ]
+    },
+    {
+      "id": "dem-gutter-2015-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Levendefødte gutter",
+      "unit": "barn",
+      "coverage": "Utvalgte år 2015, 2024 og 2025, ikke full årlig serie.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/fodte",
+        "reference": "Tabell 1, oppdatert 12.03.2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2015,
+          "value": 30369
+        },
+        {
+          "year": 2024,
+          "value": 27884
+        },
+        {
+          "year": 2025,
+          "value": 28388
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-levendefodt"
+      ]
+    },
+    {
+      "id": "dem-jenter-2015-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Levendefødte jenter",
+      "unit": "barn",
+      "coverage": "Utvalgte år 2015, 2024 og 2025, ikke full årlig serie.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/fodte",
+        "reference": "Tabell 1, oppdatert 12.03.2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2015,
+          "value": 28689
+        },
+        {
+          "year": 2024,
+          "value": 26129
+        },
+        {
+          "year": 2025,
+          "value": 27013
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-levendefodt"
+      ]
+    },
+    {
+      "id": "dem-sft-2015-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Samlet fruktbarhetstall, kvinner",
+      "unit": "barn per kvinne",
+      "coverage": "Utvalgte år 2015, 2024 og 2025, ikke full årlig serie.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/fodte",
+        "reference": "Tabell 1, oppdatert 12.03.2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2015,
+          "value": 1.73
+        },
+        {
+          "year": 2024,
+          "value": 1.44
+        },
+        {
+          "year": 2025,
+          "value": 1.48
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-fruktbarhet"
+      ]
+    },
+    {
+      "id": "dem-mor-forste-2015-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Mors alder ved første barn",
+      "unit": "år",
+      "coverage": "Utvalgte år 2015, 2024 og 2025, ikke full årlig serie.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/fodte",
+        "reference": "Tabell 1, oppdatert 12.03.2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2015,
+          "value": 28.9
+        },
+        {
+          "year": 2024,
+          "value": 30.4
+        },
+        {
+          "year": 2025,
+          "value": 30.4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-fodealder"
+      ]
+    },
+    {
+      "id": "dem-far-forste-2015-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fars alder ved første barn",
+      "unit": "år",
+      "coverage": "Utvalgte år 2015, 2024 og 2025, ikke full årlig serie.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/fodte",
+        "reference": "Tabell 1, oppdatert 12.03.2026",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2015,
+          "value": 31.4
+        },
+        {
+          "year": 2024,
+          "value": 32.3
+        },
+        {
+          "year": 2025,
+          "value": 32.3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-fodealder"
+      ]
+    },
+    {
+      "id": "dem-flerfodsel-alle-1961-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Fødsler i alt",
+      "unit": "fødsler",
+      "coverage": "1961–2025; 65 sammenhengende år. Teller fødselshendelser, ikke antall levendefødte barn.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/fodte",
+        "reference": "Tabell 2, 05532",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 1961,
+          "value": 62632
+        },
+        {
+          "year": 1962,
+          "value": 62418
+        },
+        {
+          "year": 1963,
+          "value": 63409
+        },
+        {
+          "year": 1964,
+          "value": 65624
+        },
+        {
+          "year": 1965,
+          "value": 66296
+        },
+        {
+          "year": 1966,
+          "value": 67184
+        },
+        {
+          "year": 1967,
+          "value": 66853
+        },
+        {
+          "year": 1968,
+          "value": 67441
+        },
+        {
+          "year": 1969,
+          "value": 67777
+        },
+        {
+          "year": 1970,
+          "value": 64604
+        },
+        {
+          "year": 1971,
+          "value": 65540
+        },
+        {
+          "year": 1972,
+          "value": 64310
+        },
+        {
+          "year": 1973,
+          "value": 61188
+        },
+        {
+          "year": 1974,
+          "value": 59583
+        },
+        {
+          "year": 1975,
+          "value": 56259
+        },
+        {
+          "year": 1976,
+          "value": 53351
+        },
+        {
+          "year": 1977,
+          "value": 50787
+        },
+        {
+          "year": 1978,
+          "value": 51542
+        },
+        {
+          "year": 1979,
+          "value": 51487
+        },
+        {
+          "year": 1980,
+          "value": 50921
+        },
+        {
+          "year": 1981,
+          "value": 50523
+        },
+        {
+          "year": 1982,
+          "value": 51044
+        },
+        {
+          "year": 1983,
+          "value": 49766
+        },
+        {
+          "year": 1984,
+          "value": 50041
+        },
+        {
+          "year": 1985,
+          "value": 50835
+        },
+        {
+          "year": 1986,
+          "value": 52241
+        },
+        {
+          "year": 1987,
+          "value": 53650
+        },
+        {
+          "year": 1988,
+          "value": 57133
+        },
+        {
+          "year": 1989,
+          "value": 58866
+        },
+        {
+          "year": 1990,
+          "value": 60425
+        },
+        {
+          "year": 1991,
+          "value": 60290
+        },
+        {
+          "year": 1992,
+          "value": 59541
+        },
+        {
+          "year": 1993,
+          "value": 59075
+        },
+        {
+          "year": 1994,
+          "value": 59454
+        },
+        {
+          "year": 1995,
+          "value": 59585
+        },
+        {
+          "year": 1996,
+          "value": 60263
+        },
+        {
+          "year": 1997,
+          "value": 59041
+        },
+        {
+          "year": 1998,
+          "value": 57644
+        },
+        {
+          "year": 1999,
+          "value": 58463
+        },
+        {
+          "year": 2000,
+          "value": 58393
+        },
+        {
+          "year": 2001,
+          "value": 55882
+        },
+        {
+          "year": 2002,
+          "value": 54557
+        },
+        {
+          "year": 2003,
+          "value": 55587
+        },
+        {
+          "year": 2004,
+          "value": 56087
+        },
+        {
+          "year": 2005,
+          "value": 55875
+        },
+        {
+          "year": 2006,
+          "value": 57713
+        },
+        {
+          "year": 2007,
+          "value": 57655
+        },
+        {
+          "year": 2008,
+          "value": 59655
+        },
+        {
+          "year": 2009,
+          "value": 60931
+        },
+        {
+          "year": 2010,
+          "value": 60608
+        },
+        {
+          "year": 2011,
+          "value": 59417
+        },
+        {
+          "year": 2012,
+          "value": 59403
+        },
+        {
+          "year": 2013,
+          "value": 58174
+        },
+        {
+          "year": 2014,
+          "value": 58344
+        },
+        {
+          "year": 2015,
+          "value": 58240
+        },
+        {
+          "year": 2016,
+          "value": 58147
+        },
+        {
+          "year": 2017,
+          "value": 55868
+        },
+        {
+          "year": 2018,
+          "value": 54432
+        },
+        {
+          "year": 2019,
+          "value": 53788
+        },
+        {
+          "year": 2020,
+          "value": 52397
+        },
+        {
+          "year": 2021,
+          "value": 55402
+        },
+        {
+          "year": 2022,
+          "value": 50858
+        },
+        {
+          "year": 2023,
+          "value": 51392
+        },
+        {
+          "year": 2024,
+          "value": 53369
+        },
+        {
+          "year": 2025,
+          "value": 54810
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-flerfodsel"
+      ]
+    },
+    {
+      "id": "dem-flerfodsel-enkelt-1961-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Enkeltfødsler",
+      "unit": "fødsler",
+      "coverage": "1961–2025; 65 sammenhengende år. Teller fødselshendelser, ikke antall levendefødte barn.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/fodte",
+        "reference": "Tabell 2, 05532",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 1961,
+          "value": 61891
+        },
+        {
+          "year": 1962,
+          "value": 61730
+        },
+        {
+          "year": 1963,
+          "value": 62733
+        },
+        {
+          "year": 1964,
+          "value": 64887
+        },
+        {
+          "year": 1965,
+          "value": 65597
+        },
+        {
+          "year": 1966,
+          "value": 66502
+        },
+        {
+          "year": 1967,
+          "value": 66195
+        },
+        {
+          "year": 1968,
+          "value": 66786
+        },
+        {
+          "year": 1969,
+          "value": 67059
+        },
+        {
+          "year": 1970,
+          "value": 63968
+        },
+        {
+          "year": 1971,
+          "value": 64913
+        },
+        {
+          "year": 1972,
+          "value": 63745
+        },
+        {
+          "year": 1973,
+          "value": 60597
+        },
+        {
+          "year": 1974,
+          "value": 59044
+        },
+        {
+          "year": 1975,
+          "value": 55718
+        },
+        {
+          "year": 1976,
+          "value": 52832
+        },
+        {
+          "year": 1977,
+          "value": 50312
+        },
+        {
+          "year": 1978,
+          "value": 50990
+        },
+        {
+          "year": 1979,
+          "value": 51017
+        },
+        {
+          "year": 1980,
+          "value": 50444
+        },
+        {
+          "year": 1981,
+          "value": 50047
+        },
+        {
+          "year": 1982,
+          "value": 50528
+        },
+        {
+          "year": 1983,
+          "value": 49295
+        },
+        {
+          "year": 1984,
+          "value": 49559
+        },
+        {
+          "year": 1985,
+          "value": 50267
+        },
+        {
+          "year": 1986,
+          "value": 51709
+        },
+        {
+          "year": 1987,
+          "value": 53051
+        },
+        {
+          "year": 1988,
+          "value": 56489
+        },
+        {
+          "year": 1989,
+          "value": 58157
+        },
+        {
+          "year": 1990,
+          "value": 59655
+        },
+        {
+          "year": 1991,
+          "value": 59510
+        },
+        {
+          "year": 1992,
+          "value": 58734
+        },
+        {
+          "year": 1993,
+          "value": 58246
+        },
+        {
+          "year": 1994,
+          "value": 58575
+        },
+        {
+          "year": 1995,
+          "value": 58659
+        },
+        {
+          "year": 1996,
+          "value": 59350
+        },
+        {
+          "year": 1997,
+          "value": 58081
+        },
+        {
+          "year": 1998,
+          "value": 56716
+        },
+        {
+          "year": 1999,
+          "value": 57410
+        },
+        {
+          "year": 2000,
+          "value": 57344
+        },
+        {
+          "year": 2001,
+          "value": 54847
+        },
+        {
+          "year": 2002,
+          "value": 53498
+        },
+        {
+          "year": 2003,
+          "value": 54521
+        },
+        {
+          "year": 2004,
+          "value": 55030
+        },
+        {
+          "year": 2005,
+          "value": 54833
+        },
+        {
+          "year": 2006,
+          "value": 56690
+        },
+        {
+          "year": 2007,
+          "value": 56621
+        },
+        {
+          "year": 2008,
+          "value": 58608
+        },
+        {
+          "year": 2009,
+          "value": 59857
+        },
+        {
+          "year": 2010,
+          "value": 59606
+        },
+        {
+          "year": 2011,
+          "value": 58430
+        },
+        {
+          "year": 2012,
+          "value": 58385
+        },
+        {
+          "year": 2013,
+          "value": 57203
+        },
+        {
+          "year": 2014,
+          "value": 57411
+        },
+        {
+          "year": 2015,
+          "value": 57272
+        },
+        {
+          "year": 2016,
+          "value": 57225
+        },
+        {
+          "year": 2017,
+          "value": 54977
+        },
+        {
+          "year": 2018,
+          "value": 53612
+        },
+        {
+          "year": 2019,
+          "value": 52969
+        },
+        {
+          "year": 2020,
+          "value": 51692
+        },
+        {
+          "year": 2021,
+          "value": 54628
+        },
+        {
+          "year": 2022,
+          "value": 50142
+        },
+        {
+          "year": 2023,
+          "value": 50683
+        },
+        {
+          "year": 2024,
+          "value": 52619
+        },
+        {
+          "year": 2025,
+          "value": 54088
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-flerfodsel"
+      ]
+    },
+    {
+      "id": "dem-flerfodsel-tvilling-1961-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Tvillingfødsler",
+      "unit": "fødsler",
+      "coverage": "1961–2025; 65 sammenhengende år. Teller fødselshendelser, ikke antall levendefødte barn.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/fodte",
+        "reference": "Tabell 2, 05532",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 1961,
+          "value": 734
+        },
+        {
+          "year": 1962,
+          "value": 682
+        },
+        {
+          "year": 1963,
+          "value": 666
+        },
+        {
+          "year": 1964,
+          "value": 730
+        },
+        {
+          "year": 1965,
+          "value": 689
+        },
+        {
+          "year": 1966,
+          "value": 675
+        },
+        {
+          "year": 1967,
+          "value": 655
+        },
+        {
+          "year": 1968,
+          "value": 645
+        },
+        {
+          "year": 1969,
+          "value": 710
+        },
+        {
+          "year": 1970,
+          "value": 630
+        },
+        {
+          "year": 1971,
+          "value": 621
+        },
+        {
+          "year": 1972,
+          "value": 560
+        },
+        {
+          "year": 1973,
+          "value": 587
+        },
+        {
+          "year": 1974,
+          "value": 534
+        },
+        {
+          "year": 1975,
+          "value": 538
+        },
+        {
+          "year": 1976,
+          "value": 515
+        },
+        {
+          "year": 1977,
+          "value": 468
+        },
+        {
+          "year": 1978,
+          "value": 551
+        },
+        {
+          "year": 1979,
+          "value": 465
+        },
+        {
+          "year": 1980,
+          "value": 473
+        },
+        {
+          "year": 1981,
+          "value": 468
+        },
+        {
+          "year": 1982,
+          "value": 507
+        },
+        {
+          "year": 1983,
+          "value": 468
+        },
+        {
+          "year": 1984,
+          "value": 472
+        },
+        {
+          "year": 1985,
+          "value": 559
+        },
+        {
+          "year": 1986,
+          "value": 524
+        },
+        {
+          "year": 1987,
+          "value": 586
+        },
+        {
+          "year": 1988,
+          "value": 625
+        },
+        {
+          "year": 1989,
+          "value": 690
+        },
+        {
+          "year": 1990,
+          "value": 747
+        },
+        {
+          "year": 1991,
+          "value": 748
+        },
+        {
+          "year": 1992,
+          "value": 790
+        },
+        {
+          "year": 1993,
+          "value": 808
+        },
+        {
+          "year": 1994,
+          "value": 847
+        },
+        {
+          "year": 1995,
+          "value": 910
+        },
+        {
+          "year": 1996,
+          "value": 886
+        },
+        {
+          "year": 1997,
+          "value": 931
+        },
+        {
+          "year": 1998,
+          "value": 903
+        },
+        {
+          "year": 1999,
+          "value": 1031
+        },
+        {
+          "year": 2000,
+          "value": 1033
+        },
+        {
+          "year": 2001,
+          "value": 1016
+        },
+        {
+          "year": 2002,
+          "value": 1044
+        },
+        {
+          "year": 2003,
+          "value": 1048
+        },
+        {
+          "year": 2004,
+          "value": 1042
+        },
+        {
+          "year": 2005,
+          "value": 1022
+        },
+        {
+          "year": 2006,
+          "value": 1013
+        },
+        {
+          "year": 2007,
+          "value": 1023
+        },
+        {
+          "year": 2008,
+          "value": 1032
+        },
+        {
+          "year": 2009,
+          "value": 1057
+        },
+        {
+          "year": 2010,
+          "value": 980
+        },
+        {
+          "year": 2011,
+          "value": 973
+        },
+        {
+          "year": 2012,
+          "value": 1000
+        },
+        {
+          "year": 2013,
+          "value": 954
+        },
+        {
+          "year": 2014,
+          "value": 919
+        },
+        {
+          "year": 2015,
+          "value": 956
+        },
+        {
+          "year": 2016,
+          "value": 918
+        },
+        {
+          "year": 2017,
+          "value": 878
+        },
+        {
+          "year": 2018,
+          "value": 804
+        },
+        {
+          "year": 2019,
+          "value": 808
+        },
+        {
+          "year": 2020,
+          "value": 696
+        },
+        {
+          "year": 2021,
+          "value": 770
+        },
+        {
+          "year": 2022,
+          "value": 708
+        },
+        {
+          "year": 2023,
+          "value": 704
+        },
+        {
+          "year": 2024,
+          "value": 741
+        },
+        {
+          "year": 2025,
+          "value": 717
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-flerfodsel"
+      ]
+    },
+    {
+      "id": "dem-flerfodsel-trilling-pluss-1961-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Trillingfødsel og over",
+      "unit": "fødsler",
+      "coverage": "1961–2025; 65 sammenhengende år. Teller fødselshendelser, ikke antall levendefødte barn.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/fodte",
+        "reference": "Tabell 2, 05532",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 1961,
+          "value": 7
+        },
+        {
+          "year": 1962,
+          "value": 6
+        },
+        {
+          "year": 1963,
+          "value": 10
+        },
+        {
+          "year": 1964,
+          "value": 7
+        },
+        {
+          "year": 1965,
+          "value": 10
+        },
+        {
+          "year": 1966,
+          "value": 7
+        },
+        {
+          "year": 1967,
+          "value": 3
+        },
+        {
+          "year": 1968,
+          "value": 10
+        },
+        {
+          "year": 1969,
+          "value": 8
+        },
+        {
+          "year": 1970,
+          "value": 6
+        },
+        {
+          "year": 1971,
+          "value": 6
+        },
+        {
+          "year": 1972,
+          "value": 5
+        },
+        {
+          "year": 1973,
+          "value": 4
+        },
+        {
+          "year": 1974,
+          "value": 5
+        },
+        {
+          "year": 1975,
+          "value": 3
+        },
+        {
+          "year": 1976,
+          "value": 4
+        },
+        {
+          "year": 1977,
+          "value": 7
+        },
+        {
+          "year": 1978,
+          "value": 1
+        },
+        {
+          "year": 1979,
+          "value": 5
+        },
+        {
+          "year": 1980,
+          "value": 4
+        },
+        {
+          "year": 1981,
+          "value": 8
+        },
+        {
+          "year": 1982,
+          "value": 9
+        },
+        {
+          "year": 1983,
+          "value": 3
+        },
+        {
+          "year": 1984,
+          "value": 10
+        },
+        {
+          "year": 1985,
+          "value": 9
+        },
+        {
+          "year": 1986,
+          "value": 8
+        },
+        {
+          "year": 1987,
+          "value": 13
+        },
+        {
+          "year": 1988,
+          "value": 19
+        },
+        {
+          "year": 1989,
+          "value": 19
+        },
+        {
+          "year": 1990,
+          "value": 23
+        },
+        {
+          "year": 1991,
+          "value": 32
+        },
+        {
+          "year": 1992,
+          "value": 17
+        },
+        {
+          "year": 1993,
+          "value": 21
+        },
+        {
+          "year": 1994,
+          "value": 32
+        },
+        {
+          "year": 1995,
+          "value": 16
+        },
+        {
+          "year": 1996,
+          "value": 27
+        },
+        {
+          "year": 1997,
+          "value": 29
+        },
+        {
+          "year": 1998,
+          "value": 25
+        },
+        {
+          "year": 1999,
+          "value": 22
+        },
+        {
+          "year": 2000,
+          "value": 16
+        },
+        {
+          "year": 2001,
+          "value": 19
+        },
+        {
+          "year": 2002,
+          "value": 15
+        },
+        {
+          "year": 2003,
+          "value": 18
+        },
+        {
+          "year": 2004,
+          "value": 15
+        },
+        {
+          "year": 2005,
+          "value": 20
+        },
+        {
+          "year": 2006,
+          "value": 10
+        },
+        {
+          "year": 2007,
+          "value": 11
+        },
+        {
+          "year": 2008,
+          "value": 15
+        },
+        {
+          "year": 2009,
+          "value": 17
+        },
+        {
+          "year": 2010,
+          "value": 22
+        },
+        {
+          "year": 2011,
+          "value": 14
+        },
+        {
+          "year": 2012,
+          "value": 18
+        },
+        {
+          "year": 2013,
+          "value": 17
+        },
+        {
+          "year": 2014,
+          "value": 14
+        },
+        {
+          "year": 2015,
+          "value": 12
+        },
+        {
+          "year": 2016,
+          "value": 4
+        },
+        {
+          "year": 2017,
+          "value": 13
+        },
+        {
+          "year": 2018,
+          "value": 16
+        },
+        {
+          "year": 2019,
+          "value": 11
+        },
+        {
+          "year": 2020,
+          "value": 9
+        },
+        {
+          "year": 2021,
+          "value": 4
+        },
+        {
+          "year": 2022,
+          "value": 8
+        },
+        {
+          "year": 2023,
+          "value": 5
+        },
+        {
+          "year": 2024,
+          "value": 9
+        },
+        {
+          "year": 2025,
+          "value": 5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-flerfodsel"
+      ]
+    },
+    {
+      "id": "dem-flerfodsel-rate-1961-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Flerfødsler per 1 000 fødsler",
+      "unit": "per 1 000 fødsler",
+      "coverage": "1961–2025; 65 sammenhengende år. Teller fødselshendelser, ikke antall levendefødte barn.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/fodte",
+        "reference": "Tabell 2, 05532",
+        "checked_at": "2026-12-15",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 1961,
+          "value": 11.8
+        },
+        {
+          "year": 1962,
+          "value": 11
+        },
+        {
+          "year": 1963,
+          "value": 10.7
+        },
+        {
+          "year": 1964,
+          "value": 11.2
+        },
+        {
+          "year": 1965,
+          "value": 10.5
+        },
+        {
+          "year": 1966,
+          "value": 10.2
+        },
+        {
+          "year": 1967,
+          "value": 9.8
+        },
+        {
+          "year": 1968,
+          "value": 9.7
+        },
+        {
+          "year": 1969,
+          "value": 10.6
+        },
+        {
+          "year": 1970,
+          "value": 9.8
+        },
+        {
+          "year": 1971,
+          "value": 9.6
+        },
+        {
+          "year": 1972,
+          "value": 8.8
+        },
+        {
+          "year": 1973,
+          "value": 9.7
+        },
+        {
+          "year": 1974,
+          "value": 9
+        },
+        {
+          "year": 1975,
+          "value": 9.6
+        },
+        {
+          "year": 1976,
+          "value": 9.7
+        },
+        {
+          "year": 1977,
+          "value": 9.4
+        },
+        {
+          "year": 1978,
+          "value": 10.7
+        },
+        {
+          "year": 1979,
+          "value": 9.1
+        },
+        {
+          "year": 1980,
+          "value": 9.4
+        },
+        {
+          "year": 1981,
+          "value": 9.4
+        },
+        {
+          "year": 1982,
+          "value": 10.1
+        },
+        {
+          "year": 1983,
+          "value": 9.5
+        },
+        {
+          "year": 1984,
+          "value": 9.6
+        },
+        {
+          "year": 1985,
+          "value": 11.2
+        },
+        {
+          "year": 1986,
+          "value": 10.2
+        },
+        {
+          "year": 1987,
+          "value": 11.2
+        },
+        {
+          "year": 1988,
+          "value": 11.3
+        },
+        {
+          "year": 1989,
+          "value": 12
+        },
+        {
+          "year": 1990,
+          "value": 12.7
+        },
+        {
+          "year": 1991,
+          "value": 12.9
+        },
+        {
+          "year": 1992,
+          "value": 13.6
+        },
+        {
+          "year": 1993,
+          "value": 14
+        },
+        {
+          "year": 1994,
+          "value": 14.8
+        },
+        {
+          "year": 1995,
+          "value": 15.5
+        },
+        {
+          "year": 1996,
+          "value": 15.2
+        },
+        {
+          "year": 1997,
+          "value": 16.3
+        },
+        {
+          "year": 1998,
+          "value": 16.1
+        },
+        {
+          "year": 1999,
+          "value": 18
+        },
+        {
+          "year": 2000,
+          "value": 18
+        },
+        {
+          "year": 2001,
+          "value": 18.5
+        },
+        {
+          "year": 2002,
+          "value": 19.4
+        },
+        {
+          "year": 2003,
+          "value": 19.2
+        },
+        {
+          "year": 2004,
+          "value": 18.8
+        },
+        {
+          "year": 2005,
+          "value": 18.6
+        },
+        {
+          "year": 2006,
+          "value": 17.7
+        },
+        {
+          "year": 2007,
+          "value": 17.9
+        },
+        {
+          "year": 2008,
+          "value": 17.6
+        },
+        {
+          "year": 2009,
+          "value": 18
+        },
+        {
+          "year": 2010,
+          "value": 16.5
+        },
+        {
+          "year": 2011,
+          "value": 16.6
+        },
+        {
+          "year": 2012,
+          "value": 17.1
+        },
+        {
+          "year": 2013,
+          "value": 16.7
+        },
+        {
+          "year": 2014,
+          "value": 16
+        },
+        {
+          "year": 2015,
+          "value": 16.6
+        },
+        {
+          "year": 2016,
+          "value": 15.9
+        },
+        {
+          "year": 2017,
+          "value": 15.9
+        },
+        {
+          "year": 2018,
+          "value": 15.1
+        },
+        {
+          "year": 2019,
+          "value": 15.2
+        },
+        {
+          "year": 2020,
+          "value": 13.5
+        },
+        {
+          "year": 2021,
+          "value": 14
+        },
+        {
+          "year": 2022,
+          "value": 14.1
+        },
+        {
+          "year": 2023,
+          "value": 13.8
+        },
+        {
+          "year": 2024,
+          "value": 14.1
+        },
+        {
+          "year": 2025,
+          "value": 13.2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:dem-flerfodsel"
+      ]
     }
   ]
 }
