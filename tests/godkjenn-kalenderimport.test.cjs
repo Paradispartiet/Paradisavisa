@@ -15,3 +15,12 @@ test("invalid candidate price or past date rejected",()=>{for(const patch of [{p
 test("approval cannot be reused after candidate changes",()=>{for(const patch of [{time:"19:00"},{priceFrom:250},{status:"avlyst"},{title:"Endret"}])assert.throws(()=>propose(r,{events:[{...e,...patch}]},[a],opt),/Candidate changed/);assert.throws(()=>propose(r,b,[{...a,candidateHash:undefined}],opt),/Candidate changed/)});
 test("canonical hash stable across key order",()=>assert.equal(fingerprint(e),fingerprint(Object.fromEntries(Object.entries(e).reverse()))));
 test("template is unapproved and bound to exact candidate",()=>{const q=reviewTemplate(b);assert.equal(q[0].candidateHash,fingerprint(e));assert.equal(q[0].approved,false);assert.throws(()=>reviewTemplate({events:[e,e]}));assert.throws(()=>propose(r,b,q,opt))});
+
+
+test("fase 86: duplicate checks include candidates hidden by editorial publication holds",()=>{
+ const held={...e,id:"manual:held",source:"Arrangør",publicationStatus:"review-required",publicationNote:"Kontroll gjenstår"};
+ const register={categories:["Musikk"],events:[held]},before=JSON.stringify(register);
+ assert.equal(require("../kulturkalender.js").publicEvents(register.events).length,0);
+ assert.throws(()=>propose(register,b,[a],opt),/conflicts/);
+ assert.equal(JSON.stringify(register),before);
+});

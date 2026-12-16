@@ -7,8 +7,12 @@ on:
       - 'kulturkalender.js'
       - 'lokalavis.css'
       - 'data/kulturkalender.json'
+      - 'data/kulturkalender-offentlig.json'
+      - 'redaksjon/kulturkalender-integrasjon.md'
       - 'tests/kulturkalender.test.cjs'
       - 'scripts/visuell-kulturkalender.cjs'
+      - 'scripts/eksporter-kulturkalender.cjs'
+      - 'scripts/kulturkalender-publiseringskontroll.cjs'
       - 'scripts/visuell-kalenderredaksjon.cjs'
       - 'redaksjon/kalender-redaksjon*'
       - 'scripts/godkjenn-kalenderimport.cjs'
@@ -32,8 +36,24 @@ jobs:
           node-version: '22'
       - run: node --check kulturkalender.js
       - run: node --check paradisoslo.js
+      - run: node scripts/eksporter-kulturkalender.cjs --check
       - run: node --test tests/kulturkalender.test.cjs tests/paradisoslo.test.cjs
       - run: npm install --no-save --package-lock=false playwright
       - run: npx playwright install --with-deps chromium
       - run: node scripts/visuell-kulturkalender.cjs
       - run: node scripts/visuell-kalenderredaksjon.cjs
+      - name: Validate and generate filtered integration export
+        run: |
+          mkdir -p tmp-kulturkalender
+          node scripts/kulturkalender-publiseringskontroll.cjs > tmp-kulturkalender/redaksjonell-kontroll.json
+          node scripts/eksporter-kulturkalender.cjs > tmp-kulturkalender/kulturkalender-offentlig.json
+          cmp data/kulturkalender-offentlig.json tmp-kulturkalender/kulturkalender-offentlig.json
+          node -e 'const assert=require("node:assert/strict");const a=require("./tmp-kulturkalender/redaksjonell-kontroll.json"),b=require("./tmp-kulturkalender/kulturkalender-offentlig.json"),r=require("./data/kulturkalender.json");assert.equal(b.events.length,a.visible);assert.equal(r.events.length,a.total);const held=new Set(a.queue.map(e=>e.id));assert.ok(b.events.every(e=>!held.has(e.id)&&!Object.hasOwn(e,"publicationStatus")&&!Object.hasOwn(e,"publicationNote")));console.log(JSON.stringify({total:a.total,visible:a.visible,held:a.held,approved:a.explicitlyApproved}));'
+      - name: Keep filtered integration export
+        uses: actions/upload-artifact@v4
+        with:
+          name: kulturkalender-offentlig
+          path: tmp-kulturkalender/kulturkalender-offentlig.json
+          if-no-files-found: error
+          retention-days: 7
+
