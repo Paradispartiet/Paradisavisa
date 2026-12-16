@@ -25,7 +25,7 @@ export function summarizeExternal(d,atlas,corpus){
 export async function renderExternal(root,atlas,corpus,loadBytes){
  const doc=root.ownerDocument,el=(t,s)=>{const n=doc.createElement(t);if(s!==undefined)n.textContent=s;return n;};
  const panel=el("section");panel.className="vn-atlas";panel.append(el("h3","Ekstern 30-akseanalyse – separat metode"),el("p","Nettkilder lest manuelt 15. desember 2026. Linjer refererer til nettuttrekket ved kontroll. Fulltekst lagres ikke, og kildenes hash er ikke verifisert. Disse vurderingene blandes ikke inn i NAV-pilotens V2-statistikk."));root.append(panel);
- try{const d=summarizeExternal(JSON.parse(new TextDecoder().decode(await loadBytes("medieobservatorium/verdiprofil-external-v53.json"))),atlas,corpus);
+ try{const d=summarizeExternal(JSON.parse(new TextDecoder().decode(await loadBytes("medieobservatorium/verdiprofil-external-v57.json"))),atlas,corpus);
   panel.append(el("p",d.articles.length+" artikler · "+d.units+" avsnitt · "+d.positions+" vurderinger · "+d.counts.unresolved+" uavklart"));
   const names=new Map(atlas.axes.map(a=>[a.id,a.name]));
   for(const a of d.articles){const card=el("details"),link=el("a","Originalartikkel");link.href=a.url;link.target="_blank";link.rel="noopener noreferrer";card.append(el("summary",a.title+" · "+a.positions+" vurderinger"),link,el("p",a.date+" · "+a.scope),el("p",a.counts.support+" støtte · "+a.counts.critique+" kritikk · "+a.counts.none+" ingen påvist · "+a.counts.unresolved+" uavklart"));
