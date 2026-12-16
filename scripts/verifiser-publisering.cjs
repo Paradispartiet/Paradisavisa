@@ -1,6 +1,6 @@
 "use strict";
 const fs = require("node:fs");
-const {selectCandidates}=require("./publisering-klisjemeter.cjs");
+const {selectCandidates,mandatoryAtlas}=require("./publisering-klisjemeter.cjs");
 
 const origin = "https://paradispartiet.github.io/Paradisavisa/";
 const sha = process.env.GITHUB_SHA || "manual";
@@ -46,7 +46,7 @@ if (eventPath && fs.existsSync(eventPath)) {
 
 let candidates;
 try {
-  candidates=selectCandidates(required,changed);
+  candidates=selectCandidates(required,changed,fs,mandatoryAtlas);
   for (const file of mandatoryEditorial) {
     if (!fs.existsSync(file) || !fs.statSync(file).isFile() || !candidates.includes(file)) {
       throw Error("Obligatorisk redaksjonell fil mangler eller er utelatt fra publiseringskontrollen: " + file);
