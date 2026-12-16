@@ -228,3 +228,36 @@ assert.deepEqual(ext53Summary.articles.slice(5).map(a=>a.positions),[810,990,111
 assert.ok(ext53Summary.articles.slice(5).every(a=>a.genre==="Kommentar"&&a.author==="Thomas Vermes"&&a.medium==="ABC Nyheter"));
 assert.equal(ext53Summary.source_hash_verified,false);
 console.log("V53: 2910 nye posisjoner i tre signerte kommentarer; tidligere profiler bevart.");
+
+const ext54=JSON.parse(fs.readFileSync("medieobservatorium/verdiprofil-external-v54.json","utf8"));
+assert.deepEqual(ext54.articles.slice(0,8),ext53.articles);
+assert.equal(ext54.previous_blob,"353250efb8fc800d08ca2440e12cb14d513362a6");
+const ext54Summary=summarizeExternal(ext54,r6.atlas,corpus);
+assert.equal(ext54Summary.articles.length,11);assert.equal(ext54Summary.units,259);assert.equal(ext54Summary.positions,7770);
+assert.deepEqual(ext54Summary.counts,{support:38,critique:2,mixed:0,none:7566,unresolved:164});
+assert.deepEqual(ext54Summary.articles.slice(8).map(a=>a.positions),[1530,540,660]);
+assert.deepEqual(ext54Summary.articles.slice(8).map(a=>a.medium),["Steigan.no","Steigan.no","Dagsavisen"]);
+assert.equal(ext54Summary.source_hash_verified,false);
+console.log("V54: 2730 nye posisjoner i tre signerte kommentarer; V53 bevart.");
+
+const ext55=JSON.parse(fs.readFileSync("medieobservatorium/verdiprofil-external-v55.json","utf8"));
+assert.deepEqual(ext55.articles.slice(0,11),ext54.articles);
+assert.equal(ext55.previous_blob,"ed2620cfc5058ec21c02c5556d58f0a7268361a6");
+const ext55Summary=summarizeExternal(ext55,r6.atlas,corpus);
+assert.equal(ext55Summary.articles.length,13);assert.equal(ext55Summary.units,282);assert.equal(ext55Summary.positions,8460);
+assert.deepEqual(ext55Summary.counts,{support:50,critique:2,mixed:0,none:8201,unresolved:207});
+assert.deepEqual(ext55Summary.articles.slice(11).map(a=>a.positions),[390,300]);
+assert.deepEqual(ext55Summary.articles.slice(11).map(a=>a.medium),["Vårt Land","Document.no"]);
+assert.equal(ext55Summary.source_hash_verified,false);
+console.log("V55: 690 nye posisjoner i to avgrensede kommentarer; V54 bevart.");
+
+const ext56=JSON.parse(fs.readFileSync("medieobservatorium/verdiprofil-external-v56.json","utf8"));
+assert.deepEqual(ext56.articles.slice(0,13),ext55.articles);
+assert.equal(ext56.previous_blob,"8fa6bd1af2701ee9f6ee160a881597764fdf831d");
+const ext56Summary=summarizeExternal(ext56,r6.atlas,corpus);
+assert.equal(ext56Summary.articles.length,17);assert.equal(ext56Summary.units,318);assert.equal(ext56Summary.positions,9540);
+assert.deepEqual(ext56Summary.counts,{support:69,critique:3,mixed:0,none:9225,unresolved:243});
+assert.deepEqual(ext56Summary.articles.slice(13).map(a=>a.positions),[240,360,240,240]);
+assert.ok(ext56Summary.articles.slice(13).every(a=>a.medium==="Dagsavisen"&&a.genre==="Leder"));
+assert.equal(ext56Summary.source_hash_verified,false);
+console.log("V56: 1080 nye posisjoner i fire lederartikler; V55 bevart.");
