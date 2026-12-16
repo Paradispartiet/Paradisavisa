@@ -49084,6 +49084,1931 @@
       "related_candidates": [
         "samfunnsatlas:helse-kommunelege-aarsverk"
       ]
+    },
+    {
+      "id": "folkehelse-lk-egenvurdert-alle-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "God eller svært god helse – alle",
+      "unit": "prosent",
+      "coverage": "Levekårsundersøkelsen, 2025. Selvrapportering; hjemmeboende 16 år og eldre.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190, 23. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 76
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-egenvurdert"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-egenvurdert-alle-endring-2015-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "God eller svært god helse – alle, endring",
+      "unit": "prosentpoeng",
+      "value_domain": "signed",
+      "coverage": "Publisert forskjell mellom undersøkelsene 2015 og 2025, ikke årlig vekst. Ingen tilbakeberegning av utgangsnivå.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": -4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-egenvurdert"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-egenvurdert-menn-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "God eller svært god helse – menn",
+      "unit": "prosent",
+      "coverage": "Levekårsundersøkelsen, 2025. Selvrapportering; hjemmeboende 16 år og eldre.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190, 23. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 78
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-egenvurdert"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-egenvurdert-menn-endring-2015-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "God eller svært god helse – menn, endring",
+      "unit": "prosentpoeng",
+      "value_domain": "signed",
+      "coverage": "Publisert forskjell mellom undersøkelsene 2015 og 2025, ikke årlig vekst. Ingen tilbakeberegning av utgangsnivå.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": -3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-egenvurdert"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-egenvurdert-kvinner-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "God eller svært god helse – kvinner",
+      "unit": "prosent",
+      "coverage": "Levekårsundersøkelsen, 2025. Selvrapportering; hjemmeboende 16 år og eldre.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190, 23. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 74
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-egenvurdert"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-egenvurdert-kvinner-endring-2015-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "God eller svært god helse – kvinner, endring",
+      "unit": "prosentpoeng",
+      "value_domain": "signed",
+      "coverage": "Publisert forskjell mellom undersøkelsene 2015 og 2025, ikke årlig vekst. Ingen tilbakeberegning av utgangsnivå.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": -4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-egenvurdert"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-tann-alle-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "God eller svært god tannhelse – alle",
+      "unit": "prosent",
+      "coverage": "Levekårsundersøkelsen, 2025. Selvrapportering; hjemmeboende 16 år og eldre.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190, 23. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 77
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-tannhelse"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-tann-alle-endring-2015-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "God eller svært god tannhelse – alle, endring",
+      "unit": "prosentpoeng",
+      "value_domain": "signed",
+      "coverage": "Publisert forskjell mellom undersøkelsene 2015 og 2025, ikke årlig vekst. Ingen tilbakeberegning av utgangsnivå.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 0
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-tannhelse"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-tann-menn-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "God eller svært god tannhelse – menn",
+      "unit": "prosent",
+      "coverage": "Levekårsundersøkelsen, 2025. Selvrapportering; hjemmeboende 16 år og eldre.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190, 23. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 75
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-tannhelse"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-tann-menn-endring-2015-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "God eller svært god tannhelse – menn, endring",
+      "unit": "prosentpoeng",
+      "value_domain": "signed",
+      "coverage": "Publisert forskjell mellom undersøkelsene 2015 og 2025, ikke årlig vekst. Ingen tilbakeberegning av utgangsnivå.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-tannhelse"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-tann-kvinner-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "God eller svært god tannhelse – kvinner",
+      "unit": "prosent",
+      "coverage": "Levekårsundersøkelsen, 2025. Selvrapportering; hjemmeboende 16 år og eldre.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190, 23. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 80
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-tannhelse"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-tann-kvinner-endring-2015-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "God eller svært god tannhelse – kvinner, endring",
+      "unit": "prosentpoeng",
+      "value_domain": "signed",
+      "coverage": "Publisert forskjell mellom undersøkelsene 2015 og 2025, ikke årlig vekst. Ingen tilbakeberegning av utgangsnivå.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-tannhelse"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-royk-alle-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Daglig røyking – alle",
+      "unit": "prosent",
+      "coverage": "Levekårsundersøkelsen, 2025. Selvrapportering; hjemmeboende 16 år og eldre.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190, 23. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-royking"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-royk-alle-endring-2015-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Daglig røyking – alle, endring",
+      "unit": "prosentpoeng",
+      "value_domain": "signed",
+      "coverage": "Publisert forskjell mellom undersøkelsene 2015 og 2025, ikke årlig vekst. Ingen tilbakeberegning av utgangsnivå.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": -6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-royking"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-royk-menn-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Daglig røyking – menn",
+      "unit": "prosent",
+      "coverage": "Levekårsundersøkelsen, 2025. Selvrapportering; hjemmeboende 16 år og eldre.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190, 23. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-royking"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-royk-menn-endring-2015-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Daglig røyking – menn, endring",
+      "unit": "prosentpoeng",
+      "value_domain": "signed",
+      "coverage": "Publisert forskjell mellom undersøkelsene 2015 og 2025, ikke årlig vekst. Ingen tilbakeberegning av utgangsnivå.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": -6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-royking"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-royk-kvinner-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Daglig røyking – kvinner",
+      "unit": "prosent",
+      "coverage": "Levekårsundersøkelsen, 2025. Selvrapportering; hjemmeboende 16 år og eldre.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190, 23. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-royking"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-royk-kvinner-endring-2015-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Daglig røyking – kvinner, endring",
+      "unit": "prosentpoeng",
+      "value_domain": "signed",
+      "coverage": "Publisert forskjell mellom undersøkelsene 2015 og 2025, ikke årlig vekst. Ingen tilbakeberegning av utgangsnivå.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": -5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-royking"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-bmi30-alle-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "BMI minst 30 – alle",
+      "unit": "prosent",
+      "coverage": "Levekårsundersøkelsen, 2025. Selvrapportering; hjemmeboende 16 år og eldre.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190, 23. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 15
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-bmi"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-bmi30-alle-endring-2015-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "BMI minst 30 – alle, endring",
+      "unit": "prosentpoeng",
+      "value_domain": "signed",
+      "coverage": "Publisert forskjell mellom undersøkelsene 2015 og 2025, ikke årlig vekst. Ingen tilbakeberegning av utgangsnivå.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-bmi"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-bmi30-menn-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "BMI minst 30 – menn",
+      "unit": "prosent",
+      "coverage": "Levekårsundersøkelsen, 2025. Selvrapportering; hjemmeboende 16 år og eldre.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190, 23. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 17
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-bmi"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-bmi30-menn-endring-2015-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "BMI minst 30 – menn, endring",
+      "unit": "prosentpoeng",
+      "value_domain": "signed",
+      "coverage": "Publisert forskjell mellom undersøkelsene 2015 og 2025, ikke årlig vekst. Ingen tilbakeberegning av utgangsnivå.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-bmi"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-bmi30-kvinner-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "BMI minst 30 – kvinner",
+      "unit": "prosent",
+      "coverage": "Levekårsundersøkelsen, 2025. Selvrapportering; hjemmeboende 16 år og eldre.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190, 23. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 13
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-bmi"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-bmi30-kvinner-endring-2015-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "BMI minst 30 – kvinner, endring",
+      "unit": "prosentpoeng",
+      "value_domain": "signed",
+      "coverage": "Publisert forskjell mellom undersøkelsene 2015 og 2025, ikke årlig vekst. Ingen tilbakeberegning av utgangsnivå.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-bmi"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-mosjon-alle-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Mosjonerer aldri – alle",
+      "unit": "prosent",
+      "coverage": "Levekårsundersøkelsen, 2025. Selvrapportering; hjemmeboende 16 år og eldre.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190, 23. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 12
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-mosjon"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-mosjon-alle-endring-2015-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Mosjonerer aldri – alle, endring",
+      "unit": "prosentpoeng",
+      "value_domain": "signed",
+      "coverage": "Publisert forskjell mellom undersøkelsene 2015 og 2025, ikke årlig vekst. Ingen tilbakeberegning av utgangsnivå.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": -3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-mosjon"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-mosjon-menn-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Mosjonerer aldri – menn",
+      "unit": "prosent",
+      "coverage": "Levekårsundersøkelsen, 2025. Selvrapportering; hjemmeboende 16 år og eldre.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190, 23. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 12
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-mosjon"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-mosjon-menn-endring-2015-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Mosjonerer aldri – menn, endring",
+      "unit": "prosentpoeng",
+      "value_domain": "signed",
+      "coverage": "Publisert forskjell mellom undersøkelsene 2015 og 2025, ikke årlig vekst. Ingen tilbakeberegning av utgangsnivå.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": -4
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-mosjon"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-mosjon-kvinner-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Mosjonerer aldri – kvinner",
+      "unit": "prosent",
+      "coverage": "Levekårsundersøkelsen, 2025. Selvrapportering; hjemmeboende 16 år og eldre.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190, 23. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 11
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-mosjon"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-mosjon-kvinner-endring-2015-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Mosjonerer aldri – kvinner, endring",
+      "unit": "prosentpoeng",
+      "value_domain": "signed",
+      "coverage": "Publisert forskjell mellom undersøkelsene 2015 og 2025, ikke årlig vekst. Ingen tilbakeberegning av utgangsnivå.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": -3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-mosjon"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-sukkerdrikk-alle-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sukkerholdig drikke daglig – alle",
+      "unit": "prosent",
+      "coverage": "Levekårsundersøkelsen, 2025. Selvrapportering; hjemmeboende 16 år og eldre.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190, 23. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-sukkerdrikk"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-sukkerdrikk-alle-endring-2015-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sukkerholdig drikke daglig – alle, endring",
+      "unit": "prosentpoeng",
+      "value_domain": "signed",
+      "coverage": "Publisert forskjell mellom undersøkelsene 2015 og 2025, ikke årlig vekst. Ingen tilbakeberegning av utgangsnivå.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": -8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-sukkerdrikk"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-sukkerdrikk-menn-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sukkerholdig drikke daglig – menn",
+      "unit": "prosent",
+      "coverage": "Levekårsundersøkelsen, 2025. Selvrapportering; hjemmeboende 16 år og eldre.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190, 23. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-sukkerdrikk"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-sukkerdrikk-menn-endring-2015-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sukkerholdig drikke daglig – menn, endring",
+      "unit": "prosentpoeng",
+      "value_domain": "signed",
+      "coverage": "Publisert forskjell mellom undersøkelsene 2015 og 2025, ikke årlig vekst. Ingen tilbakeberegning av utgangsnivå.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": -12
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-sukkerdrikk"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-sukkerdrikk-kvinner-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sukkerholdig drikke daglig – kvinner",
+      "unit": "prosent",
+      "coverage": "Levekårsundersøkelsen, 2025. Selvrapportering; hjemmeboende 16 år og eldre.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190, 23. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-sukkerdrikk"
+      ]
+    },
+    {
+      "id": "folkehelse-lk-sukkerdrikk-kvinner-endring-2015-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Sukkerholdig drikke daglig – kvinner, endring",
+      "unit": "prosentpoeng",
+      "value_domain": "signed",
+      "coverage": "Publisert forskjell mellom undersøkelsene 2015 og 2025, ikke årlig vekst. Ingen tilbakeberegning av utgangsnivå.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 1, 06181/11190",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": -5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-sukkerdrikk"
+      ]
+    },
+    {
+      "id": "folkehelse-rus-alkohol-alle-2025-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Drikker alkohol ukentlig – alle",
+      "unit": "prosent",
+      "coverage": "Rusundersøkelsen våren 2025 og 2026. Hjemmeboende 16–79 år. Nett- og telefonintervju.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+        "reference": "Utvalgte tall, 14448/05307/07692, endret 20. november 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 32
+        },
+        {
+          "year": 2026,
+          "value": 30
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-alkohol"
+      ]
+    },
+    {
+      "id": "folkehelse-rus-alkohol-menn-2025-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Drikker alkohol ukentlig – menn",
+      "unit": "prosent",
+      "coverage": "Rusundersøkelsen våren 2025 og 2026. Hjemmeboende 16–79 år. Nett- og telefonintervju.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+        "reference": "Utvalgte tall, 14448/05307/07692, endret 20. november 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 37
+        },
+        {
+          "year": 2026,
+          "value": 35
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-alkohol"
+      ]
+    },
+    {
+      "id": "folkehelse-rus-alkohol-kvinner-2025-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Drikker alkohol ukentlig – kvinner",
+      "unit": "prosent",
+      "coverage": "Rusundersøkelsen våren 2025 og 2026. Hjemmeboende 16–79 år. Nett- og telefonintervju.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+        "reference": "Utvalgte tall, 14448/05307/07692, endret 20. november 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 27
+        },
+        {
+          "year": 2026,
+          "value": 25
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-alkohol"
+      ]
+    },
+    {
+      "id": "folkehelse-rus-seks-alle-2025-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Ukentlig minst seks alkoholenheter ved samme anledning – alle",
+      "unit": "prosent",
+      "coverage": "Rusundersøkelsen våren 2025 og 2026. Hjemmeboende 16–79 år. Nett- og telefonintervju.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+        "reference": "Utvalgte tall, 14448/05307/07692, endret 20. november 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 5
+        },
+        {
+          "year": 2026,
+          "value": 5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-alkohol-seks"
+      ]
+    },
+    {
+      "id": "folkehelse-rus-seks-menn-2025-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Ukentlig minst seks alkoholenheter ved samme anledning – menn",
+      "unit": "prosent",
+      "coverage": "Rusundersøkelsen våren 2025 og 2026. Hjemmeboende 16–79 år. Nett- og telefonintervju.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+        "reference": "Utvalgte tall, 14448/05307/07692, endret 20. november 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 7
+        },
+        {
+          "year": 2026,
+          "value": 7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-alkohol-seks"
+      ]
+    },
+    {
+      "id": "folkehelse-rus-seks-kvinner-2025-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Ukentlig minst seks alkoholenheter ved samme anledning – kvinner",
+      "unit": "prosent",
+      "coverage": "Rusundersøkelsen våren 2025 og 2026. Hjemmeboende 16–79 år. Nett- og telefonintervju.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+        "reference": "Utvalgte tall, 14448/05307/07692, endret 20. november 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 3
+        },
+        {
+          "year": 2026,
+          "value": 2
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-alkohol-seks"
+      ]
+    },
+    {
+      "id": "folkehelse-rus-cannabis-alle-2025-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Cannabis siste tolv måneder – alle",
+      "unit": "prosent",
+      "coverage": "Rusundersøkelsen våren 2025 og 2026. Hjemmeboende 16–64 år. Nett- og telefonintervju.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+        "reference": "Utvalgte tall, 14448/05307/07692, endret 20. november 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 6
+        },
+        {
+          "year": 2026,
+          "value": 5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-cannabis"
+      ]
+    },
+    {
+      "id": "folkehelse-rus-cannabis-menn-2025-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Cannabis siste tolv måneder – menn",
+      "unit": "prosent",
+      "coverage": "Rusundersøkelsen våren 2025 og 2026. Hjemmeboende 16–64 år. Nett- og telefonintervju.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+        "reference": "Utvalgte tall, 14448/05307/07692, endret 20. november 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 7
+        },
+        {
+          "year": 2026,
+          "value": 7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-cannabis"
+      ]
+    },
+    {
+      "id": "folkehelse-rus-cannabis-kvinner-2025-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Cannabis siste tolv måneder – kvinner",
+      "unit": "prosent",
+      "coverage": "Rusundersøkelsen våren 2025 og 2026. Hjemmeboende 16–64 år. Nett- og telefonintervju.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+        "reference": "Utvalgte tall, 14448/05307/07692, endret 20. november 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 4
+        },
+        {
+          "year": 2026,
+          "value": 3
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-cannabis"
+      ]
+    },
+    {
+      "id": "folkehelse-rus-royk-alle-2025-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Daglig røyking – alle",
+      "unit": "prosent",
+      "coverage": "Rusundersøkelsen våren 2025 og 2026. Hjemmeboende 16–79 år. Nett- og telefonintervju.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+        "reference": "Utvalgte tall, 14448/05307/07692, endret 20. november 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 7
+        },
+        {
+          "year": 2026,
+          "value": 6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-royking"
+      ]
+    },
+    {
+      "id": "folkehelse-rus-royk-menn-2025-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Daglig røyking – menn",
+      "unit": "prosent",
+      "coverage": "Rusundersøkelsen våren 2025 og 2026. Hjemmeboende 16–79 år. Nett- og telefonintervju.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+        "reference": "Utvalgte tall, 14448/05307/07692, endret 20. november 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 7
+        },
+        {
+          "year": 2026,
+          "value": 7
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-royking"
+      ]
+    },
+    {
+      "id": "folkehelse-rus-royk-kvinner-2025-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Daglig røyking – kvinner",
+      "unit": "prosent",
+      "coverage": "Rusundersøkelsen våren 2025 og 2026. Hjemmeboende 16–79 år. Nett- og telefonintervju.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+        "reference": "Utvalgte tall, 14448/05307/07692, endret 20. november 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 7
+        },
+        {
+          "year": 2026,
+          "value": 6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-royking"
+      ]
+    },
+    {
+      "id": "folkehelse-rus-snus-alle-2025-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Daglig snusbruk – alle",
+      "unit": "prosent",
+      "coverage": "Rusundersøkelsen våren 2025 og 2026. Hjemmeboende 16–79 år. Nett- og telefonintervju.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+        "reference": "Utvalgte tall, 14448/05307/07692, endret 20. november 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 16
+        },
+        {
+          "year": 2026,
+          "value": 15
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-snus"
+      ]
+    },
+    {
+      "id": "folkehelse-rus-snus-menn-2025-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Daglig snusbruk – menn",
+      "unit": "prosent",
+      "coverage": "Rusundersøkelsen våren 2025 og 2026. Hjemmeboende 16–79 år. Nett- og telefonintervju.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+        "reference": "Utvalgte tall, 14448/05307/07692, endret 20. november 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 21
+        },
+        {
+          "year": 2026,
+          "value": 22
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-snus"
+      ]
+    },
+    {
+      "id": "folkehelse-rus-snus-kvinner-2025-2026",
+      "atlas_id": "samfunnsatlas",
+      "title": "Daglig snusbruk – kvinner",
+      "unit": "prosent",
+      "coverage": "Rusundersøkelsen våren 2025 og 2026. Hjemmeboende 16–79 år. Nett- og telefonintervju.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler",
+        "reference": "Utvalgte tall, 14448/05307/07692, endret 20. november 2026",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 11
+        },
+        {
+          "year": 2026,
+          "value": 9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-snus"
+      ]
+    },
+    {
+      "id": "folkehelse-sesjon-hoyde-gutter-1910-2010",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittshøyde, gutter",
+      "unit": "cm",
+      "coverage": "Fysiske sesjonsmålinger. Kun publiserte år og celler; metodebrudd 2011.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 2 (SÅ 108), fotnote 1",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 1910,
+          "value": 171
+        },
+        {
+          "year": 1920,
+          "value": 171.4
+        },
+        {
+          "year": 1930,
+          "value": 172.8
+        },
+        {
+          "year": 1937,
+          "value": 173.8
+        },
+        {
+          "year": 1952,
+          "value": 176.2
+        },
+        {
+          "year": 1960,
+          "value": 177.1
+        },
+        {
+          "year": 1970,
+          "value": 178.7
+        },
+        {
+          "year": 1980,
+          "value": 179.4
+        },
+        {
+          "year": 1990,
+          "value": 179.7
+        },
+        {
+          "year": 2000,
+          "value": 179.9
+        },
+        {
+          "year": 2005,
+          "value": 179.8
+        },
+        {
+          "year": 2010,
+          "value": 179.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-sesjonsmaal"
+      ]
+    },
+    {
+      "id": "folkehelse-sesjon-hoyde-gutter-2011-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittshøyde, gutter",
+      "unit": "cm",
+      "coverage": "Egenrapportert nettskjema, normalt 17-åringer. Kun publiserte år og celler; metodebrudd 2011.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 2 (SÅ 108), fotnote 1",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2011,
+          "value": 179.9
+        },
+        {
+          "year": 2012,
+          "value": 179.9
+        },
+        {
+          "year": 2013,
+          "value": 180.1
+        },
+        {
+          "year": 2014,
+          "value": 180.3
+        },
+        {
+          "year": 2015,
+          "value": 180
+        },
+        {
+          "year": 2016,
+          "value": 180.3
+        },
+        {
+          "year": 2017,
+          "value": 180.3
+        },
+        {
+          "year": 2018,
+          "value": 180.5
+        },
+        {
+          "year": 2019,
+          "value": 180.6
+        },
+        {
+          "year": 2020,
+          "value": 180.6
+        },
+        {
+          "year": 2021,
+          "value": 180.6
+        },
+        {
+          "year": 2022,
+          "value": 180.9
+        },
+        {
+          "year": 2023,
+          "value": 180.8
+        },
+        {
+          "year": 2024,
+          "value": 180.9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-sesjonsmaal"
+      ]
+    },
+    {
+      "id": "folkehelse-sesjon-hoyde-jenter-2011-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittshøyde, jenter",
+      "unit": "cm",
+      "coverage": "Egenrapportert nettskjema, normalt 17-åringer. Kun publiserte år og celler; metodebrudd 2011.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 2 (SÅ 108), fotnote 1",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2011,
+          "value": 167.1
+        },
+        {
+          "year": 2012,
+          "value": 167.1
+        },
+        {
+          "year": 2013,
+          "value": 167.1
+        },
+        {
+          "year": 2014,
+          "value": 167.1
+        },
+        {
+          "year": 2015,
+          "value": 167
+        },
+        {
+          "year": 2016,
+          "value": 167.2
+        },
+        {
+          "year": 2017,
+          "value": 167.1
+        },
+        {
+          "year": 2018,
+          "value": 167.1
+        },
+        {
+          "year": 2019,
+          "value": 167.1
+        },
+        {
+          "year": 2020,
+          "value": 167
+        },
+        {
+          "year": 2021,
+          "value": 166.8
+        },
+        {
+          "year": 2022,
+          "value": 167
+        },
+        {
+          "year": 2023,
+          "value": 167
+        },
+        {
+          "year": 2024,
+          "value": 166.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-sesjonsmaal"
+      ]
+    },
+    {
+      "id": "folkehelse-sesjon-vekt-gutter-1910-2010",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittsvekt, gutter",
+      "unit": "kg",
+      "coverage": "Fysiske sesjonsmålinger. Kun publiserte år og celler; metodebrudd 2011.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 2 (SÅ 108), fotnote 1",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2000,
+          "value": 72.8
+        },
+        {
+          "year": 2005,
+          "value": 74.7
+        },
+        {
+          "year": 2010,
+          "value": 75.5
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-sesjonsmaal"
+      ]
+    },
+    {
+      "id": "folkehelse-sesjon-vekt-gutter-2011-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittsvekt, gutter",
+      "unit": "kg",
+      "coverage": "Egenrapportert nettskjema, normalt 17-åringer. Kun publiserte år og celler; metodebrudd 2011.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 2 (SÅ 108), fotnote 1",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2011,
+          "value": 73.7
+        },
+        {
+          "year": 2012,
+          "value": 73.9
+        },
+        {
+          "year": 2013,
+          "value": 74.4
+        },
+        {
+          "year": 2014,
+          "value": 75.4
+        },
+        {
+          "year": 2015,
+          "value": 74.6
+        },
+        {
+          "year": 2016,
+          "value": 74.8
+        },
+        {
+          "year": 2017,
+          "value": 74.7
+        },
+        {
+          "year": 2018,
+          "value": 74.4
+        },
+        {
+          "year": 2019,
+          "value": 74.5
+        },
+        {
+          "year": 2020,
+          "value": 74.7
+        },
+        {
+          "year": 2021,
+          "value": 75.2
+        },
+        {
+          "year": 2022,
+          "value": 75.7
+        },
+        {
+          "year": 2023,
+          "value": 75
+        },
+        {
+          "year": 2024,
+          "value": 75.1
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-sesjonsmaal"
+      ]
+    },
+    {
+      "id": "folkehelse-sesjon-vekt-jenter-2011-2024",
+      "atlas_id": "samfunnsatlas",
+      "title": "Gjennomsnittsvekt, jenter",
+      "unit": "kg",
+      "coverage": "Egenrapportert nettskjema, normalt 17-åringer. Kun publiserte år og celler; metodebrudd 2011.",
+      "source": {
+        "publisher": "SSB",
+        "url": "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen",
+        "reference": "Tabell 2 (SÅ 108), fotnote 1",
+        "checked_at": "2026-12-16",
+        "access": "table_text"
+      },
+      "points": [
+        {
+          "year": 2011,
+          "value": 62.1
+        },
+        {
+          "year": 2012,
+          "value": 62.5
+        },
+        {
+          "year": 2013,
+          "value": 62.7
+        },
+        {
+          "year": 2014,
+          "value": 63.2
+        },
+        {
+          "year": 2015,
+          "value": 63.3
+        },
+        {
+          "year": 2016,
+          "value": 63.6
+        },
+        {
+          "year": 2017,
+          "value": 63.7
+        },
+        {
+          "year": 2018,
+          "value": 63.5
+        },
+        {
+          "year": 2019,
+          "value": 63.9
+        },
+        {
+          "year": 2020,
+          "value": 63.5
+        },
+        {
+          "year": 2021,
+          "value": 63.4
+        },
+        {
+          "year": 2022,
+          "value": 63.5
+        },
+        {
+          "year": 2023,
+          "value": 63.2
+        },
+        {
+          "year": 2024,
+          "value": 62.6
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-sesjonsmaal"
+      ]
+    },
+    {
+      "id": "folkehelse-kreft-tilfeller-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nye krefttilfeller",
+      "unit": "tilfeller",
+      "coverage": "Rapporterte nye tilfeller 2025; ikke antall unike personer på tvers av kreftformer.",
+      "source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/nyheter/2026/40364-nye-krefttilfeller-i-2025/",
+        "reference": "FHI, 6. mai 2026, publisert nøkkeltall",
+        "checked_at": "2026-12-16",
+        "access": "official_search_excerpt"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 40364
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-kreft-insidens"
+      ]
+    },
+    {
+      "id": "folkehelse-kreft-livmorhals-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nye tilfeller av livmorhalskreft",
+      "unit": "tilfeller",
+      "coverage": "Rapporterte nye tilfeller 2025; ikke antall unike personer på tvers av kreftformer.",
+      "source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/nyheter/2026/40364-nye-krefttilfeller-i-2025/",
+        "reference": "FHI, 6. mai 2026, publisert nøkkeltall",
+        "checked_at": "2026-12-16",
+        "access": "official_search_excerpt"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 259
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-kreft-insidens"
+      ]
+    },
+    {
+      "id": "folkehelse-kreft-hud-menn-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Ikke-melanom hudkreft hos menn",
+      "unit": "tilfeller",
+      "coverage": "Rapporterte nye tilfeller 2025; ikke antall unike personer på tvers av kreftformer.",
+      "source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/nyheter/2026/40364-nye-krefttilfeller-i-2025/",
+        "reference": "FHI, 6. mai 2026, publisert nøkkeltall",
+        "checked_at": "2026-12-16",
+        "access": "official_search_excerpt"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 1931
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-kreft-insidens"
+      ]
+    },
+    {
+      "id": "folkehelse-kreft-melanom-menn-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Melanom hos menn",
+      "unit": "tilfeller",
+      "coverage": "Rapporterte nye tilfeller 2025; ikke antall unike personer på tvers av kreftformer.",
+      "source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/nyheter/2026/40364-nye-krefttilfeller-i-2025/",
+        "reference": "FHI, 6. mai 2026, publisert nøkkeltall",
+        "checked_at": "2026-12-16",
+        "access": "official_search_excerpt"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 1537
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-kreft-insidens"
+      ]
+    },
+    {
+      "id": "folkehelse-nyre-nye-alle-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nyrekreft, nye tilfeller i alt",
+      "unit": "tilfeller",
+      "coverage": "2025, FHI Cancer in Norway. Prevalens per 31. desember.",
+      "source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+        "reference": "Nøkkeltall nyrekreft 2025, endret 26. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "official_search_excerpt"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 913
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-kreft-insidens"
+      ]
+    },
+    {
+      "id": "folkehelse-nyre-nye-menn-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nyrekreft, nye tilfeller menn",
+      "unit": "tilfeller",
+      "coverage": "2025, FHI Cancer in Norway. Prevalens per 31. desember.",
+      "source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+        "reference": "Nøkkeltall nyrekreft 2025, endret 26. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "official_search_excerpt"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 654
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-kreft-insidens"
+      ]
+    },
+    {
+      "id": "folkehelse-nyre-nye-kvinner-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nyrekreft, nye tilfeller kvinner",
+      "unit": "tilfeller",
+      "coverage": "2025, FHI Cancer in Norway. Prevalens per 31. desember.",
+      "source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+        "reference": "Nøkkeltall nyrekreft 2025, endret 26. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "official_search_excerpt"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 259
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-kreft-insidens"
+      ]
+    },
+    {
+      "id": "folkehelse-nyre-rate-menn-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nyrekreft, insidensrate menn",
+      "unit": "per 100 000 personår",
+      "coverage": "2025, FHI Cancer in Norway. Prevalens per 31. desember.",
+      "source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+        "reference": "Nøkkeltall nyrekreft 2025, endret 26. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "official_search_excerpt"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 23.8
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-kreft-insidens"
+      ]
+    },
+    {
+      "id": "folkehelse-nyre-rate-kvinner-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Nyrekreft, insidensrate kvinner",
+      "unit": "per 100 000 personår",
+      "coverage": "2025, FHI Cancer in Norway. Prevalens per 31. desember.",
+      "source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+        "reference": "Nøkkeltall nyrekreft 2025, endret 26. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "official_search_excerpt"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 9
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-kreft-insidens"
+      ]
+    },
+    {
+      "id": "folkehelse-nyre-prevalens-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Levende etter nyrekreftdiagnose",
+      "unit": "personer",
+      "coverage": "2025, FHI Cancer in Norway. Prevalens per 31. desember.",
+      "source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+        "reference": "Nøkkeltall nyrekreft 2025, endret 26. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "official_search_excerpt"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 10286
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-kreft-prevalens"
+      ]
+    },
+    {
+      "id": "folkehelse-nyre-dode-menn-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Dødsfall av nyrekreft, menn",
+      "unit": "personer",
+      "coverage": "2025, FHI Cancer in Norway. Prevalens per 31. desember.",
+      "source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+        "reference": "Nøkkeltall nyrekreft 2025, endret 26. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "official_search_excerpt"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 181
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-dodsarsak-kreft"
+      ]
+    },
+    {
+      "id": "folkehelse-nyre-dode-kvinner-2025",
+      "atlas_id": "samfunnsatlas",
+      "title": "Dødsfall av nyrekreft, kvinner",
+      "unit": "personer",
+      "coverage": "2025, FHI Cancer in Norway. Prevalens per 31. desember.",
+      "source": {
+        "publisher": "FHI",
+        "url": "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/",
+        "reference": "Nøkkeltall nyrekreft 2025, endret 26. juni 2026",
+        "checked_at": "2026-12-16",
+        "access": "official_search_excerpt"
+      },
+      "points": [
+        {
+          "year": 2025,
+          "value": 70
+        }
+      ],
+      "related_candidates": [
+        "samfunnsatlas:folkehelse-dodsarsak-kreft"
+      ]
     }
   ]
 }
