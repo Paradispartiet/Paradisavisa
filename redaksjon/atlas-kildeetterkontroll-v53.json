@@ -1,0 +1,349 @@
+{
+  "schema": "paradisavisa.atlas-source-recheck.v1",
+  "checked_at": "2026-12-17",
+  "entries": [
+    {
+      "candidate_id": "samfunnsatlas:stroemprisomraader",
+      "previous_sources": [
+        {
+          "publisher": "NVE",
+          "url": "https://www.nve.no/reguleringsmyndigheten/kunde/stroem/dette-er-norgespris/forklaring-av-begreper/",
+          "supports": "Prisområder og geografiske navn"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "NVE",
+          "url": "https://www.nve.no/reguleringsmyndigheten/kunde/stroem/dette-er-norgespris/forklaring-av-begreper/",
+          "supports": "Prisområder og geografiske navn",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "NVE Forklaring av begreper, prisområde, linje 253: fem norske budområder."
+    },
+    {
+      "candidate_id": "samfunnsatlas:spotpris-stroem",
+      "previous_sources": [
+        {
+          "publisher": "NVE",
+          "url": "https://www.nve.no/energi/analyser-og-statistikk/kraftpriser-og-kraftsystemdata/",
+          "supports": "Prisområdedefinisjon"
+        },
+        {
+          "publisher": "NVE",
+          "url": "https://www.nve.no/reguleringsmyndigheten/kunde/stroem/dette-er-norgespris/forklaring-av-begreper/",
+          "supports": "Tilbud og etterspørsel"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "NVE",
+          "url": "https://www.nve.no/energi/analyser-og-statistikk/kraftpriser-og-kraftsystemdata/",
+          "supports": "Prisområdedefinisjon",
+          "access": "full_text"
+        },
+        {
+          "publisher": "NVE",
+          "url": "https://www.nve.no/reguleringsmyndigheten/kunde/stroem/dette-er-norgespris/forklaring-av-begreper/",
+          "supports": "Tilbud og etterspørsel",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "NVE Forklaring av begreper, spotpris; Kraftpriser og kraftsystemdata, Forklaring prisområder: samme børspris innen området."
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-konsesjonsplikt",
+      "previous_sources": [
+        {
+          "publisher": "NVE",
+          "url": "https://www.nve.no/konsesjon/konsesjonsbehandling-av-fjernvarme/",
+          "supports": "Vilkårene for konsesjonsplikt"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "NVE",
+          "url": "https://www.nve.no/konsesjon/konsesjonsbehandling-av-fjernvarme/",
+          "supports": "Vilkårene for konsesjonsplikt",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-14",
+      "source_section": "NVE Konsesjonsplikt for fjernvarmeanlegg: ekstern forsyning og ytelse over 10 MW."
+    },
+    {
+      "candidate_id": "samfunnsatlas:handlingsregelen",
+      "previous_sources": [
+        {
+          "publisher": "Finansdepartementet",
+          "url": "https://www.regjeringen.no/no/dokumenter/meld.-st.-1-20252026/id3123808/?ch=3",
+          "supports": "Boks 3.2 om forventet realavkastning og tilpasning i enkeltår"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Finansdepartementet",
+          "url": "https://www.regjeringen.no/no/dokumenter/meld.-st.-1-20252026/id3123808/?ch=3",
+          "supports": "Boks 3.2 om forventet realavkastning og tilpasning i enkeltår",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "Nasjonalbudsjettet 2026, boks 3.2: langsiktig forventet realavkastning 3 prosent og avvik i enkeltår."
+    },
+    {
+      "candidate_id": "samfunnsatlas:strukturelt-oljekorrigert-underskudd",
+      "previous_sources": [
+        {
+          "publisher": "Finansdepartementet",
+          "url": "https://www.regjeringen.no/no/tema/okonomi-og-budsjett/statsbudsjett/ord-og-begreper-i-statsbudsjettet/strukturelt-oljekorrigert-budsjettunderskudd/id2860071/",
+          "supports": "Skillet mellom faktisk og strukturelt underskudd"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Finansdepartementet",
+          "url": "https://www.regjeringen.no/no/tema/okonomi-og-budsjett/statsbudsjett/ord-og-begreper-i-statsbudsjettet/strukturelt-oljekorrigert-budsjettunderskudd/id2860071/",
+          "supports": "Skillet mellom faktisk og strukturelt underskudd",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "Finansdepartementets begrepsside: aktivitetskorrigering og forskjell fra faktisk uttak."
+    },
+    {
+      "candidate_id": "samfunnsatlas:spu-etablering",
+      "previous_sources": [
+        {
+          "publisher": "Finansdepartementet",
+          "url": "https://www.regjeringen.no/no/tema/okonomi-og-budsjett/norsk_okonomi/bruk-av-oljepenger-/id449281/",
+          "supports": "Etablering og historikk"
+        },
+        {
+          "publisher": "Finansdepartementet",
+          "url": "https://www.regjeringen.no/no/tema/okonomi-og-budsjett/norsk_okonomi/hvor-mye-av-olje--og-gassinntektene-bruker-vi/id450461/",
+          "supports": "Første avsetning"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Finansdepartementet",
+          "url": "https://www.regjeringen.no/no/tema/okonomi-og-budsjett/norsk_okonomi/bruk-av-oljepenger-/id449281/",
+          "supports": "Etablering og historikk",
+          "access": "full_text"
+        },
+        {
+          "publisher": "Finansdepartementet",
+          "url": "https://www.regjeringen.no/no/tema/okonomi-og-budsjett/norsk_okonomi/hvor-mye-av-olje--og-gassinntektene-bruker-vi/id450461/",
+          "supports": "Første avsetning",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-14",
+      "source_section": "Finansdepartementet, Oljeinntektene og bruken av dem samt Hvor mye av olje- og gassinntektene bruker vi: 1990, første avsetning 1996, navneendring."
+    },
+    {
+      "candidate_id": "samfunnsatlas:spu-budsjettmekanisme",
+      "previous_sources": [
+        {
+          "publisher": "Finansdepartementet",
+          "url": "https://www.regjeringen.no/no/tema/okonomi-og-budsjett/norsk_okonomi/bruk-av-oljepenger-/id449281/",
+          "supports": "Fondsmidlenes plass i budsjettprosessen"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Finansdepartementet",
+          "url": "https://www.regjeringen.no/no/tema/okonomi-og-budsjett/norsk_okonomi/bruk-av-oljepenger-/id449281/",
+          "supports": "Fondsmidlenes plass i budsjettprosessen",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-14",
+      "source_section": "Finansdepartementet, Oljeinntektene og bruken av dem: statlige petroleumsinntekter til fondet og stortingsvedtak for uttak."
+    },
+    {
+      "candidate_id": "samfunnsatlas:kritiske-raavarer-definisjon",
+      "previous_sources": [
+        {
+          "publisher": "Nærings- og fiskeridepartementet",
+          "url": "https://www.regjeringen.no/no/dokumenter/norges-mineralstrategi/id2986278/?ch=4",
+          "supports": "Kapittel 3, definisjon og nasjonale forskjeller"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Nærings- og fiskeridepartementet",
+          "url": "https://www.regjeringen.no/no/dokumenter/norges-mineralstrategi/id2986278/?ch=4",
+          "supports": "Kapittel 3, definisjon og nasjonale forskjeller",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "Mineralstrategien 2023, kapittel 3, avsnitt Kritiske råvarer er råvarer som: substitutter, risiko, følger og forskjeller mellom land."
+    },
+    {
+      "candidate_id": "samfunnsatlas:kritiske-raavarer-verdikjede",
+      "previous_sources": [
+        {
+          "publisher": "Nærings- og fiskeridepartementet",
+          "url": "https://www.regjeringen.no/no/dokumenter/norges-mineralstrategi/id2986278/?ch=4",
+          "supports": "Kapittel 3, konsentrasjon i verdikjeden"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Nærings- og fiskeridepartementet",
+          "url": "https://www.regjeringen.no/no/dokumenter/norges-mineralstrategi/id2986278/?ch=4",
+          "supports": "Kapittel 3, konsentrasjon i verdikjeden",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "Mineralstrategien 2023, kapittel 3: konsentrasjon i utvinning, prosessering og bearbeiding."
+    },
+    {
+      "candidate_id": "samfunnsatlas:eu-kritiske-raavarer-2023-liste",
+      "previous_sources": [
+        {
+          "publisher": "Nærings- og fiskeridepartementet",
+          "url": "https://www.regjeringen.no/no/dokumenter/norges-mineralstrategi/id2986278/?ch=4",
+          "supports": "Liste publisert i mars 2023"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Nærings- og fiskeridepartementet",
+          "url": "https://www.regjeringen.no/no/dokumenter/norges-mineralstrategi/id2986278/?ch=4",
+          "supports": "Liste publisert i mars 2023",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "Mineralstrategien 2023, kapittel 3: mars 2023, 34 på datert liste."
+    },
+    {
+      "candidate_id": "samfunnsatlas:negativ-parlamentarisme",
+      "previous_sources": [
+        {
+          "publisher": "Stortinget",
+          "url": "https://www.stortinget.no/no/Stortinget-og-demokratiet/Storting-og-regjering/Parlamentarismen-i-dag/",
+          "supports": "Negativ parlamentarisme"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Stortinget",
+          "url": "https://www.stortinget.no/no/Stortinget-og-demokratiet/Storting-og-regjering/Parlamentarismen-i-dag/",
+          "supports": "Negativ parlamentarisme",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "Stortinget, Negativ parlamentarisme: ingen investitur, regjeringen sitter til den felles eller går av."
+    },
+    {
+      "candidate_id": "samfunnsatlas:mistillitsvotum",
+      "previous_sources": [
+        {
+          "publisher": "Stortinget",
+          "url": "https://www.stortinget.no/no/Stortinget-og-demokratiet/Storting-og-regjering/Parlamentarismen-i-dag/",
+          "supports": "Mistillitsforslag og kabinettsspørsmål"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Stortinget",
+          "url": "https://www.stortinget.no/no/Stortinget-og-demokratiet/Storting-og-regjering/Parlamentarismen-i-dag/",
+          "supports": "Mistillitsforslag og kabinettsspørsmål",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "Stortinget, Mistillitsforslag og kabinettsspørsmål: regjering eller statsråd må gå av; solidaritet mulig."
+    },
+    {
+      "candidate_id": "samfunnsatlas:kabinettssporsmaal",
+      "previous_sources": [
+        {
+          "publisher": "Stortinget",
+          "url": "https://www.stortinget.no/no/Stortinget-og-demokratiet/Storting-og-regjering/Parlamentarismen-i-dag/",
+          "supports": "Kabinettsspørsmål og eksempel fra 2000"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Stortinget",
+          "url": "https://www.stortinget.no/no/Stortinget-og-demokratiet/Storting-og-regjering/Parlamentarismen-i-dag/",
+          "supports": "Kabinettsspørsmål og eksempel fra 2000",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "Stortinget, Mistillitsforslag og kabinettsspørsmål: Bondevik I, gasskraft 2000."
+    },
+    {
+      "candidate_id": "samfunnsatlas:barnekonvensjon-norsk-lov",
+      "previous_sources": [
+        {
+          "publisher": "Barne- og familiedepartementet",
+          "url": "https://www.regjeringen.no/no/tema/familie-og-barn/innsiktsartikler/fns-barnekonvensjon/fns-konvensjon-om-barnets-rettigheter/id2511390/",
+          "supports": "Konvensjonens status i Norge"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Barne- og familiedepartementet",
+          "url": "https://www.regjeringen.no/no/tema/familie-og-barn/innsiktsartikler/fns-barnekonvensjon/fns-konvensjon-om-barnets-rettigheter/id2511390/",
+          "supports": "Konvensjonens status i Norge",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "Regjeringen, FNs konvensjon om barnets rettigheter, oppdatert 18.08.2026: 1991, norsk lov fra 2003 og forrang."
+    },
+    {
+      "candidate_id": "samfunnsatlas:barnekonvensjon-grunnprinsipper",
+      "previous_sources": [
+        {
+          "publisher": "Barne- og familiedepartementet",
+          "url": "https://www.regjeringen.no/no/tema/familie-og-barn/innsiktsartikler/fns-barnekonvensjon/fns-konvensjon-om-barnets-rettigheter/id2511390/",
+          "supports": "Fire generelle prinsipper"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Barne- og familiedepartementet",
+          "url": "https://www.regjeringen.no/no/tema/familie-og-barn/innsiktsartikler/fns-barnekonvensjon/fns-konvensjon-om-barnets-rettigheter/id2511390/",
+          "supports": "Fire generelle prinsipper",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "Samme kilde: fire generelle prinsipper."
+    },
+    {
+      "candidate_id": "samfunnsatlas:barnekonvensjon-barnets-beste",
+      "previous_sources": [
+        {
+          "publisher": "Barne- og familiedepartementet",
+          "url": "https://www.regjeringen.no/no/tema/familie-og-barn/innsiktsartikler/fns-barnekonvensjon/fns-konvensjon-om-barnets-rettigheter/id2511390/",
+          "supports": "Barnets beste"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Barne- og familiedepartementet",
+          "url": "https://www.regjeringen.no/no/tema/familie-og-barn/innsiktsartikler/fns-barnekonvensjon/fns-konvensjon-om-barnets-rettigheter/id2511390/",
+          "supports": "Barnets beste",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "Samme kilde, Barnets beste: særskilt vurdering og barns mening."
+    }
+  ],
+  "policy": "Lesbar originaltekst kontrollert. Ingen redaksjonell godkjenning eller AHA-analyse."
+}
