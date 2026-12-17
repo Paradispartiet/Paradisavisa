@@ -204,3 +204,8 @@ Ni eksisterende kandidater etterkontrollert mot sju lesbare NB-sider: privatarki
 ## V54 – levealder, utenforskap og petroleumsøkonomi (17. desember 2026)
 
 19 eksisterende kandidater kontrollert mot sju lesbare originalkilder fra SSB, ILOSTAT og Norskpetroleum.no. Seks demografikandidater (tre tabellbaserte), elleve NEET-kandidater og to petroleumskandidater. Foreløpige 2024/2025-tall fra SSB 4. september beholdes som datert publiseringsversjon; ikke erstattet med senere reviderte tall. Aldersavgrensning, ulike nevnere og novembermåling beholdt. Ingen endring i kandidatpåstander, ID-er, forbindelser eller statistikkverdier. Tidligere kildemetadata i atlas-kildeetterkontroll-v54.json. Ingen redaksjonell godkjenning eller AHA-analyse.
+
+
+## V55 – avsluttende kildeetterkontroll (17. desember 2026)
+
+Elleve tidligere uspesifiserte kandidater kontrollert mot lesbare originalkilder. Fem samfunnskandidater (Norges Bank, NVE, historisk iskant og EUs råvaremål), fem FIFA-kandidater og Guggenheim Abu Dhabi. FIFA og museet får direkte tilgjengelige originalkilder; gamle URL-er bevart i atlas-kildeetterkontroll-v55.json. SSB 09174 beholdes med søkeutdragsstatus; verken tabell eller API ga lesbare observasjoner. Ingen endring i kandidatpåstander, ID-er, forbindelser eller statistikk. Ingen AHA-analyse eller godkjenning.
