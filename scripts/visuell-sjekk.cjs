@@ -946,6 +946,14 @@ async function run(){
           check(!(await page.locator("#eldre-notiser").evaluate(el=>el.open)),
             label+": historiske notiser skal være lukket");
           // Long source and license URLs in photo credits must wrap, not widen the archive.
+          const archiveDetails=page.locator("#eldre-notiser");
+          const visibleCredits=page.locator(".notis-rute .notis-bilde figcaption:visible");
+          const useArchive=(await visibleCredits.count())===0;
+          if(useArchive){
+            await archiveDetails.locator("summary").click();
+            check(await archiveDetails.evaluate(el=>el.open),label+": eldre notiser kan ikke åpnes");
+            await visibleCredits.first().waitFor({state:"visible",timeout:10000});
+          }
           const overflowingCaptions=await page.locator(".notis-rute .notis-bilde figcaption").evaluateAll(captions=>
             captions.filter(el=>el.getClientRects().length && el.scrollWidth>el.clientWidth+2)
               .map(el=>el.textContent.slice(0,100)));
@@ -960,6 +968,10 @@ async function run(){
           });
           check(creditStress.scroll<=creditStress.width+2 && creditStress.document<=creditStress.viewport+4,
             label+": lange kildelenker i bildekrediteringen må kunne brytes");
+          if(useArchive){
+            await archiveDetails.locator("summary").click();
+            check(!(await archiveDetails.evaluate(el=>el.open)),label+": eldre notiser kan ikke lukkes igjen");
+          }
         }
         if(name==="nyheter.html"||name==="kultur.html"){
           await page.locator("[data-artikkelkategori] a.hjul-card").first().waitFor({timeout:10000});

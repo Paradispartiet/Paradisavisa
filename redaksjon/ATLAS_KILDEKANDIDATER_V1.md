@@ -194,3 +194,8 @@ Ni eksisterende kandidater etterkontrollert mot sju lesbare NB-sider: privatarki
 ## V52 – konflikt, folkerett og statistikkmetodikk (17. desember 2026)
 
 32 eksisterende konfliktkandidater etterkontrollert mot åpne sider fra ICRC, UNESCO, FN, ICAO, UNHCR, SIPRI og UCDP. Én tabellkontroll og 31 tekstbaserte kandidatkontroller. Tre supplerende kilder for felles artikkel 3, lokal integrasjon og SIPRIs prisreferanseår. Tidligere kildemetadata bevart i atlas-kildeetterkontroll-v52.json. UNHCRs beholdninger og strømmer holdes atskilt; SIPRI-utgifter er innsatsmål, UCDP-versjoner holdes eksplisitte. Ingen kandidatpåstander, ID-er, relasjoner eller statistikkverdier endret. Ingen AHA-analyse eller redaksjonell godkjenning.
+
+
+## V53 – økonomi, energi og samfunnsinstitusjoner (17. desember 2026)
+
+16 eksisterende kandidater kontrollert mot lesbar originaltekst fra NVE, Finansdepartementet, mineralstrategien 2023, Stortinget og Barne- og familiedepartementet. Tidligere kildemetadata bevart i atlas-kildeetterkontroll-v53.json. Ingen observasjoner eller kandidatpåstander endret. Nettleserkontroll av notisbildetekst håndterer nå utløpte notiser ved å åpne arkivet når synlig bildetekst mangler. Produksjonskode og notiser uendret. Ingen redaksjonell godkjenning eller AHA-analyse.
