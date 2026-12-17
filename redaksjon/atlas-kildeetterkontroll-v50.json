@@ -1,0 +1,392 @@
+{
+  "schema": "paradisavisa.atlas-source-recheck.v1",
+  "checked_at": "2026-12-16",
+  "entries": [
+    {
+      "candidate_id": "sportsstatistikk:nif-idrettstinget",
+      "previous_sources": [
+        {
+          "publisher": "NIF",
+          "url": "https://www.idrettsforbundet.no/om-nif/organisering/",
+          "supports": "Organisasjonsbeskrivelse"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "NIF",
+          "url": "https://www.idrettsforbundet.no/om-nif/organisering/",
+          "supports": "Organisasjonsbeskrivelse",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "Idrettstinget og Idrettsstyret, myndighet og toårsintervall."
+    },
+    {
+      "candidate_id": "sportsstatistikk:nif-saerforbund",
+      "previous_sources": [
+        {
+          "publisher": "NIF",
+          "url": "https://www.idrettsforbundet.no/om-nif/organisering/",
+          "supports": "Særforbund"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "NIF",
+          "url": "https://www.idrettsforbundet.no/om-nif/organisering/",
+          "supports": "Særforbund",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "Særforbund: organisering, konkurranser og internasjonal tilknytning."
+    },
+    {
+      "candidate_id": "sportsstatistikk:nif-idrettskretser",
+      "previous_sources": [
+        {
+          "publisher": "NIF",
+          "url": "https://www.idrettsforbundet.no/om-nif/organisering/",
+          "supports": "Idrettskretser"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "NIF",
+          "url": "https://www.idrettsforbundet.no/om-nif/organisering/",
+          "supports": "Idrettskretser",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "Idrettskretser: samordning og veiledning."
+    },
+    {
+      "candidate_id": "sportsstatistikk:nif-idrettsraad",
+      "previous_sources": [
+        {
+          "publisher": "NIF",
+          "url": "https://www.idrettsforbundet.no/om-nif/organisering/",
+          "supports": "Idrettsråd"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "NIF",
+          "url": "https://www.idrettsforbundet.no/om-nif/organisering/",
+          "supports": "Idrettsråd",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "Idrettsråd: lokale lag, anlegg, tilskudd og grense over tre lag."
+    },
+    {
+      "candidate_id": "sportsstatistikk:barneidrett-definisjon",
+      "previous_sources": [
+        {
+          "publisher": "NIF",
+          "url": "https://www.idrettsforbundet.no/en/tema/barneidrett/bestemmelser-om-barneidrett/",
+          "supports": "Punkt 1 og 2"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "NIF",
+          "url": "https://www.idrettsforbundet.no/en/tema/barneidrett/bestemmelser-om-barneidrett/",
+          "supports": "Punkt 1 og 2",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-14",
+      "source_section": "Punkt 1–2: til og med året barnet fyller 12."
+    },
+    {
+      "candidate_id": "sportsstatistikk:barneidrett-konkurransealder",
+      "previous_sources": [
+        {
+          "publisher": "NIF",
+          "url": "https://www.idrettsforbundet.no/en/tema/barneidrett/bestemmelser-om-barneidrett/",
+          "supports": "Punkt 3 a–c og punkt 5"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "NIF",
+          "url": "https://www.idrettsforbundet.no/en/tema/barneidrett/bestemmelser-om-barneidrett/",
+          "supports": "Punkt 3 a–c og punkt 5",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-14",
+      "source_section": "Punkt 3 a–c og 5: aldersgrenser 6, 9, 11 og godkjente tilpasninger."
+    },
+    {
+      "candidate_id": "sportsstatistikk:barneidrett-resultatlister",
+      "previous_sources": [
+        {
+          "publisher": "NIF",
+          "url": "https://www.idrettsforbundet.no/en/tema/barneidrett/bestemmelser-om-barneidrett/",
+          "supports": "Punkt 3 e–g"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "NIF",
+          "url": "https://www.idrettsforbundet.no/en/tema/barneidrett/bestemmelser-om-barneidrett/",
+          "supports": "Punkt 3 e–g",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-14",
+      "source_section": "Punkt 3 e–g: resultatlister, mesterskap og premiering."
+    },
+    {
+      "candidate_id": "sportsstatistikk:nif-medlemskap-2024",
+      "previous_sources": [
+        {
+          "publisher": "NIF",
+          "url": "https://www.idrettsforbundet.no/om-nif/rapporter/aarsrapport-2025/medlemskap--nokkeltall/",
+          "supports": "Årsrapport 2025, del 1.2: 2024-tall"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "NIF",
+          "url": "https://www.idrettsforbundet.no/om-nif/rapporter/aarsrapport-2025/medlemskap--nokkeltall/",
+          "supports": "Årsrapport 2025, del 1.2: 2024-tall",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "Del 1.2: 1 887 644 medlemskap og 95,5 prosent rapportering; tall per 31.12.2024."
+    },
+    {
+      "candidate_id": "sportsstatistikk:nif-kjoennsfordeling-2024",
+      "previous_sources": [
+        {
+          "publisher": "NIF",
+          "url": "https://www.idrettsforbundet.no/om-nif/rapporter/aarsrapport-2025/medlemskap--nokkeltall/",
+          "supports": "Del 1.3: medlemsmasse og aktive, 2024"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "NIF",
+          "url": "https://www.idrettsforbundet.no/om-nif/rapporter/aarsrapport-2025/medlemskap--nokkeltall/",
+          "supports": "Del 1.3: medlemsmasse og aktive, 2024",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "Del 1.3: 40,5 prosent blant medlemmer, 40,6 blant aktive."
+    },
+    {
+      "candidate_id": "sportsstatistikk:idrettslag-ssb-serie",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/idrett-og-friluftsliv/tabeller/tabell-1-antall-idrettslag-og-medlemskap-etter-idrettskrets",
+          "supports": "Tabell 1 og fotnote 2"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/idrett-og-friluftsliv/tabeller/tabell-1-antall-idrettslag-og-medlemskap-etter-idrettskrets",
+          "supports": "Tabell 1 og fotnote 2",
+          "access": "table_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "2025: 7 359 lag; fotnote 2 korrigerte historiske tall."
+    },
+    {
+      "candidate_id": "sportsstatistikk:idrett-medlemskap-ssb-serie",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/idrett-og-friluftsliv/tabeller/tabell-1-antall-idrettslag-og-medlemskap-etter-idrettskrets",
+          "supports": "Tabell 1, fotnote 1"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/idrett-og-friluftsliv/tabeller/tabell-1-antall-idrettslag-og-medlemskap-etter-idrettskrets",
+          "supports": "Tabell 1, fotnote 1",
+          "access": "table_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "Fotnote 1: sum klubbmedlemskap, ikke personer."
+    },
+    {
+      "candidate_id": "sportsstatistikk:idrett-medlemskap-alder",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/idrett-og-friluftsliv/tabeller/tabell-1-antall-idrettslag-og-medlemskap-etter-idrettskrets",
+          "supports": "Tabell 1, kolonneoverskrifter"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/idrett-og-friluftsliv/tabeller/tabell-1-antall-idrettslag-og-medlemskap-etter-idrettskrets",
+          "supports": "Tabell 1, kolonneoverskrifter",
+          "access": "table_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "Kolonner: 0–12, 13–19 og 20+ etter kjønn."
+    },
+    {
+      "candidate_id": "sportsstatistikk:idrett-medlemskap-barn-2025",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/idrett-og-friluftsliv/tabeller/tabell-1-antall-idrettslag-og-medlemskap-etter-idrettskrets",
+          "supports": "Tabell 1, 2025, 0–12 år"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/idrett-og-friluftsliv/tabeller/tabell-1-antall-idrettslag-og-medlemskap-etter-idrettskrets",
+          "supports": "Tabell 1, 2025, 0–12 år",
+          "access": "table_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "2025: 290 484 gutter og 259 910 jenter, 0–12."
+    },
+    {
+      "candidate_id": "sportsstatistikk:idrett-medlemskap-ungdom-2025",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/idrett-og-friluftsliv/tabeller/tabell-1-antall-idrettslag-og-medlemskap-etter-idrettskrets",
+          "supports": "Tabell 1, 2025, 13–19 år"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/idrett-og-friluftsliv/tabeller/tabell-1-antall-idrettslag-og-medlemskap-etter-idrettskrets",
+          "supports": "Tabell 1, 2025, 13–19 år",
+          "access": "table_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "2025: 186 012 gutter og 134 656 jenter, 13–19."
+    },
+    {
+      "candidate_id": "sportsstatistikk:idrett-arrangement-kulturbarometer",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+          "supports": "Tabell 1, idrettsarrangement"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/",
+          "supports": "Tabell 1, idrettsarrangement",
+          "access": "table_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "Tabell 1: personer 9+, siste 12 måneder."
+    },
+    {
+      "candidate_id": "sportsstatistikk:idrett-egenaktivitet-2024",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/idrett-og-friluftsliv/statistikk/idrett-og-friluftsliv-levekarsundersokelsen",
+          "supports": "Tabell: organisert og uorganisert trening, 16 år og over"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/idrett-og-friluftsliv/statistikk/idrett-og-friluftsliv-levekarsundersokelsen",
+          "supports": "Tabell: organisert og uorganisert trening, 16 år og over",
+          "access": "table_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "Tabell 6: ulike treningsarenaer, personer 16+."
+    },
+    {
+      "candidate_id": "sportsstatistikk:idrett-trening-alene-2024",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/idrett-og-friluftsliv/statistikk/idrett-og-friluftsliv-levekarsundersokelsen",
+          "supports": "Organisert og uorganisert trening, 2024"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/idrett-og-friluftsliv/statistikk/idrett-og-friluftsliv-levekarsundersokelsen",
+          "supports": "Organisert og uorganisert trening, 2024",
+          "access": "table_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "Tabell 6: 80,0 prosent alene og 11,4 prosent med idrettslag."
+    },
+    {
+      "candidate_id": "sportsstatistikk:idrett-trening-konkurranse-2024",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/idrett-og-friluftsliv/statistikk/idrett-og-friluftsliv-levekarsundersokelsen",
+          "supports": "Organisert og uorganisert trening, konkurransedeltakelse"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/idrett-og-friluftsliv/statistikk/idrett-og-friluftsliv-levekarsundersokelsen",
+          "supports": "Organisert og uorganisert trening, konkurransedeltakelse",
+          "access": "table_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "Tabell 6: 9,9 prosent konkurransedeltakelse."
+    },
+    {
+      "candidate_id": "sportsstatistikk:idrett-medlemskap-sporreundersokelse",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/frivillig-og-betalt-innsats-i-kulturen/tabeller/tabell-2-andel-av-befolkningen-som-er-medlem-i-teatergruppe-kunstforening-eller-idrettslag-pa-fritiden-etter-ulike-befolkningsgrupper.2021.prosent",
+          "supports": "Tabell 2, 2025 og fotnote 1"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/frivillig-og-betalt-innsats-i-kulturen/tabeller/tabell-2-andel-av-befolkningen-som-er-medlem-i-teatergruppe-kunstforening-eller-idrettslag-pa-fritiden-etter-ulike-befolkningsgrupper.2021.prosent",
+          "supports": "Tabell 2, 2025 og fotnote 1",
+          "access": "table_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "Tabell 2: 28 prosent i 2025; fotnote 1 siste 12 måneder."
+    }
+  ],
+  "notes": [
+    "SSBs levekårsundersøkelse 2024 opplyser at en fylkeskodefeil ble rettet 1. oktober 2026; avleste tall er fra rettet tabell.",
+    "NIFs årsrapport 2025 og SSBs årsetiketter er ikke harmonisert; NIF oppgir uttrykkelig 31.12.2024 for medlemsdata.",
+    "NIF beskriver overgang til løpende medlemsregistrering for 2025. Ingen automatisk sammenkobling av serier."
+  ],
+  "policy": "Kildetilgang dokumentert; ingen redaksjonell godkjenning eller AHA-analyse."
+}

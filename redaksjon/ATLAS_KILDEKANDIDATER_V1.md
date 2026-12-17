@@ -179,3 +179,13 @@ Ni eksisterende kandidater etterkontrollert mot sju lesbare NB-sider: privatarki
 ## V49 – kulturhistorie, arkitektur og bevaring (16. desember 2026)
 
 15 eksisterende Kunstatlas-kandidater etterkontrollert mot åpne kilder fra Nationaltheatret, Oslo byleksikon, Sceneweb, UNESCO, Nasjonalbiblioteket, Nobel Prize Outreach og Guggenheim Museum Bilbao. Bilbao får to lesbare museumskilder i stedet for JavaScript-siden; tidligere kilder bevart i atlas-kildeetterkontroll-v49.json. Abu Dhabi fortsatt uspesifisert tilgang; offisielt søkeutdrag alene er ikke fulltekst. Ingen endrede kandidatpåstander, ID-er, forbindelser eller statistikk. AHA-testen festes til integrert commit d07cc020cc30989b98b60ccc30063b0f34cc38da.
+
+
+## V50 – norsk idrettsorganisering og deltakelse (16. desember 2026)
+
+19 eksisterende Sportsstatistikk-kandidater etterkontrollert mot sju lesbare NIF/SSB-kilder. Ni fulltekst, ti tabelltekst. NIFs medlemsdata i årsrapport 2025 gjelder 31.12.2024; overgang til løpende medlemsregistrering for 2025 er dokumentert. SSBs levekårsundersøkelse 2024 har korrigerte tabeller fra 1. oktober 2026. Medlemskap, unike personer, egenaktivitet og publikumsbesøk holdes adskilt. Ingen nye observasjoner, endrede kandidatpåstander, ID-er eller forbindelser. Tidligere metadata bevart i atlas-kildeetterkontroll-v50.json. Ingen AHA-analyse eller redaksjonell godkjenning.
+
+
+## V51 – internasjonale idrettskilder (16. desember 2026)
+
+23 eksisterende kandidater etterkontrollert: 17 IFAB-regeloppføringer i den historiske 2025/26-utgaven, fire UCI-lisens-/registreringsoppføringer, én FIS-nasjonscup og én FIFA-avanseringsoppføring. FIFA 2022-siden var ikke lesbar; øvrige fem FIFA-kandidater og VM-milepælserien ikke oppgradert i denne pakken. Ingen endring i kandidatpåstander, ID-er, forbindelser eller statistiske observasjoner. Tidligere metadata bevart i atlas-kildeetterkontroll-v51.json. Ingen AHA-analyse eller redaksjonell godkjenning.
