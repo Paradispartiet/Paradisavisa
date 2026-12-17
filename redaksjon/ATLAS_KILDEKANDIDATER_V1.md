@@ -199,3 +199,8 @@ Ni eksisterende kandidater etterkontrollert mot sju lesbare NB-sider: privatarki
 ## V53 – økonomi, energi og samfunnsinstitusjoner (17. desember 2026)
 
 16 eksisterende kandidater kontrollert mot lesbar originaltekst fra NVE, Finansdepartementet, mineralstrategien 2023, Stortinget og Barne- og familiedepartementet. Tidligere kildemetadata bevart i atlas-kildeetterkontroll-v53.json. Ingen observasjoner eller kandidatpåstander endret. Nettleserkontroll av notisbildetekst håndterer nå utløpte notiser ved å åpne arkivet når synlig bildetekst mangler. Produksjonskode og notiser uendret. Ingen redaksjonell godkjenning eller AHA-analyse.
+
+
+## V54 – levealder, utenforskap og petroleumsøkonomi (17. desember 2026)
+
+19 eksisterende kandidater kontrollert mot sju lesbare originalkilder fra SSB, ILOSTAT og Norskpetroleum.no. Seks demografikandidater (tre tabellbaserte), elleve NEET-kandidater og to petroleumskandidater. Foreløpige 2024/2025-tall fra SSB 4. september beholdes som datert publiseringsversjon; ikke erstattet med senere reviderte tall. Aldersavgrensning, ulike nevnere og novembermåling beholdt. Ingen endring i kandidatpåstander, ID-er, forbindelser eller statistikkverdier. Tidligere kildemetadata i atlas-kildeetterkontroll-v54.json. Ingen redaksjonell godkjenning eller AHA-analyse.

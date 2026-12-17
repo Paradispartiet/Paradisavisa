@@ -1,0 +1,398 @@
+{
+  "schema": "paradisavisa.atlas-source-recheck.v1",
+  "checked_at": "2026-12-17",
+  "entries": [
+    {
+      "candidate_id": "samfunnsatlas:periodelevealder",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+          "supports": "Definisjoner: levealder og gjenstående levetid"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+          "supports": "Definisjoner: levealder og gjenstående levetid",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "SSB Døde, definisjoner: periodedødelighet og hypotetisk forventet levetid, avsnitt Levealder - gjenstående levetid."
+    },
+    {
+      "candidate_id": "samfunnsatlas:kohortlevealder",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/artikler-og-publikasjoner/fortsatt-store-forskjeller-i-levealder-i-oslo",
+          "supports": "Tekstboks om periode- og kohortlevealder"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/artikler-og-publikasjoner/fortsatt-store-forskjeller-i-levealder-i-oslo",
+          "supports": "Tekstboks om periode- og kohortlevealder",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "SSB 8.10.2013, Levealder er ikke alltid et godt mål: endelig levealder når fødselskullet er dødt."
+    },
+    {
+      "candidate_id": "samfunnsatlas:gjenstaaende-levetid",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+          "supports": "Tabell 4, alder 70 år og 2025"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+          "supports": "Tabell 4, alder 70 år og 2025",
+          "access": "table_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "SSB Døde, tabell 4, 2025 og 70 år: 15,70 menn, 17,65 kvinner."
+    },
+    {
+      "candidate_id": "samfunnsatlas:doedssannsynlighet",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+          "supports": "Definisjon av dødssannsynlighet"
+        },
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/artikler-og-publikasjoner/fortsatt-store-forskjeller-i-levealder-i-oslo",
+          "supports": "Dødsfallsrater i levealdersberegningen"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+          "supports": "Definisjon av dødssannsynlighet",
+          "access": "full_text"
+        },
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/artikler-og-publikasjoner/fortsatt-store-forskjeller-i-levealder-i-oslo",
+          "supports": "Dødsfallsrater i levealdersberegningen",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "SSB Døde, definisjon av dødssannsynlighet; SSB 2013 om dødelighetsrater i levealdersberegning."
+    },
+    {
+      "candidate_id": "samfunnsatlas:spedbarnsdoedelighet",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+          "supports": "Tabell 2, begge kjønn, døde under 1 år per 1 000 levendefødte"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+          "supports": "Tabell 2, begge kjønn, døde under 1 år per 1 000 levendefødte",
+          "access": "table_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "SSB Døde, tabell 2: 8,5 i 1985, 1,8 i 2025 per 1000 levendefødte."
+    },
+    {
+      "candidate_id": "samfunnsatlas:raa-doedsrate",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+          "supports": "Tabell 2, døde per 1 000 middelfolkemengde, sammenholdt med tabell 3"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+          "supports": "Tabell 2, døde per 1 000 middelfolkemengde, sammenholdt med tabell 3",
+          "access": "table_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "SSB Døde, tabell 2 og 3: samlet middelfolkemengde versus aldersspesifikk nevner."
+    },
+    {
+      "candidate_id": "samfunnsatlas:sdoe",
+      "previous_sources": [
+        {
+          "publisher": "Norskpetroleum.no",
+          "url": "https://www.norskpetroleum.no/okonomi/statens-inntekter/",
+          "supports": "Avsnitt om SDØE"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Norskpetroleum.no",
+          "url": "https://www.norskpetroleum.no/okonomi/statens-inntekter/",
+          "supports": "Avsnitt om SDØE",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "Norskpetroleum.no, Statens direkte økonomiske engasjement, etablering 1.1.1985, eierandel, kostnader og inntekter."
+    },
+    {
+      "candidate_id": "samfunnsatlas:petroleumsskatt-2026",
+      "previous_sources": [
+        {
+          "publisher": "Norskpetroleum.no",
+          "url": "https://www.norskpetroleum.no/okonomi/statens-inntekter/",
+          "supports": "Skatteinntekter, skattesatser og fradrag"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Norskpetroleum.no",
+          "url": "https://www.norskpetroleum.no/okonomi/statens-inntekter/",
+          "supports": "Skatteinntekter, skattesatser og fradrag",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "Norskpetroleum.no, Skatteinntekter: 22 prosent, 71,8 prosent, fradrag og samlet 78 prosent."
+    },
+    {
+      "candidate_id": "samfunnsatlas:neet-definisjon-norge",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/faktaside/hva-er-neet",
+          "supports": "Definisjon og aldersgruppe"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/faktaside/hva-er-neet",
+          "supports": "Definisjon og aldersgruppe",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "SSB Hva er NEET?, registertall 15–29 og bosatt i folkeregisteret."
+    },
+    {
+      "candidate_id": "samfunnsatlas:neet-register-aku",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/faktaside/hva-er-neet",
+          "supports": "Ulike tall om NEET"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/faktaside/hva-er-neet",
+          "supports": "Ulike tall om NEET",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "SSB Hva er NEET?, Ulike tall om NEET, og Hva mer vet vi om unge utenfor? Registerdekning og AKU."
+    },
+    {
+      "candidate_id": "samfunnsatlas:neet-kvartal-oyeblikksbilde",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/faktaside/hva-er-neet",
+          "supports": "Måletidspunkt"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/faktaside/hva-er-neet",
+          "supports": "Måletidspunkt",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "SSB Hva er NEET?, Ulike tall om NEET: øyeblikksbilde per 4. kvartal."
+    },
+    {
+      "candidate_id": "samfunnsatlas:neet-ukjent-status",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/faktaside/hva-er-neet",
+          "supports": "Hva mer vet vi om unge utenfor?"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/faktaside/hva-er-neet",
+          "supports": "Hva mer vet vi om unge utenfor?",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "SSB Hva er NEET?, Hva mer vet vi om unge utenfor? Bosatt uten treff i øvrige registre."
+    },
+    {
+      "candidate_id": "samfunnsatlas:neet-internasjonal-aldersgrense",
+      "previous_sources": [
+        {
+          "publisher": "ILO",
+          "url": "https://ilostat.ilo.org/databases/lfs/description/",
+          "supports": "SDG indicator 8.6.1"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "ILO",
+          "url": "https://ilostat.ilo.org/databases/lfs/description/",
+          "supports": "SDG indicator 8.6.1",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "ILOSTAT LFS, Youth NEET rate: SDG 8.6.1, 15–24 år."
+    },
+    {
+      "candidate_id": "samfunnsatlas:neet-arbeidsledighet-forskjell",
+      "previous_sources": [
+        {
+          "publisher": "ILO",
+          "url": "https://ilostat.ilo.org/databases/lfs/description/",
+          "supports": "Youth NEET rate, interpretation and uses"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "ILO",
+          "url": "https://ilostat.ilo.org/databases/lfs/description/",
+          "supports": "Youth NEET rate, interpretation and uses",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "ILOSTAT LFS, Method of computation og Interpretation and uses: NEET inkluderer personer utenfor arbeidsstyrken; nevner hele aldersgruppen."
+    },
+    {
+      "candidate_id": "samfunnsatlas:neet-register-forelopige-2024-2025",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/artikler/svaert-fa-eldre-som-bare-jobber-uten-a-ta-ut-pensjon",
+          "supports": "Knapp økning i andel unge utenfor"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/artikler/svaert-fa-eldre-som-bare-jobber-uten-a-ta-ut-pensjon",
+          "supports": "Knapp økning i andel unge utenfor",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "SSB 4.9.2026, Knapp økning i andel unge utenfor: foreløpige tall 104400/10,0 og 105300/10,1."
+    },
+    {
+      "candidate_id": "samfunnsatlas:neet-nye-utenfor",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/mange-unge-er-utenfor-arbeid-og-utdanning-men-de-fleste-i-bare-en-kort-periode",
+          "supports": "Rundt halvparten av NEET-gruppen er nye"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/mange-unge-er-utenfor-arbeid-og-utdanning-men-de-fleste-i-bare-en-kort-periode",
+          "supports": "Rundt halvparten av NEET-gruppen er nye",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "SSB 8.12.2026, Rundt halvparten av NEET-gruppen er nye: omfatter også personer utenfor tidligere statistikkgrunnlag."
+    },
+    {
+      "candidate_id": "samfunnsatlas:neet-varighet-observasjon",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/mange-unge-er-utenfor-arbeid-og-utdanning-men-de-fleste-i-bare-en-kort-periode",
+          "supports": "Hvordan måler vi lengde på utenforskapet?"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/mange-unge-er-utenfor-arbeid-og-utdanning-men-de-fleste-i-bare-en-kort-periode",
+          "supports": "Hvordan måler vi lengde på utenforskapet?",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "SSB 8.12.2026, Hvordan måler vi lengde på utenforskapet?: årlige målinger hovedsakelig november, ikke kontinuerlig aktivitet."
+    },
+    {
+      "candidate_id": "samfunnsatlas:neet-varighet-ett-aar",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/mange-unge-er-utenfor-arbeid-og-utdanning-men-de-fleste-i-bare-en-kort-periode",
+          "supports": "6 av 10 er bare utenfor i ett år"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/mange-unge-er-utenfor-arbeid-og-utdanning-men-de-fleste-i-bare-en-kort-periode",
+          "supports": "6 av 10 er bare utenfor i ett år",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "SSB 8.12.2026, 6 av 10 er bare utenfor i ett år: 61 prosent, 2016–2023."
+    },
+    {
+      "candidate_id": "samfunnsatlas:neet-varighet-fem-aar",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/mange-unge-er-utenfor-arbeid-og-utdanning-men-de-fleste-i-bare-en-kort-periode",
+          "supports": "6 av 10 er bare utenfor i ett år; femårsavgrensning"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/mange-unge-er-utenfor-arbeid-og-utdanning-men-de-fleste-i-bare-en-kort-periode",
+          "supports": "6 av 10 er bare utenfor i ett år; femårsavgrensning",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "SSB 8.12.2026, samme avsnitt: 12 prosent, kohorter 2016–2020, minst fem år."
+    }
+  ],
+  "policy": "Kildebelegg kontrollert mot lesbar tekst/tabell; ikke redaksjonell godkjenning eller AHA-analyse. Foreløpige NEET-tall beholdes som historisk publiseringsversjon, ikke siste reviderte årstall."
+}
