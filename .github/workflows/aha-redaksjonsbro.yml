@@ -37,4 +37,4 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test tests/kategoriatlas.test.mjs tests/aha-redaksjonsbro.test.mjs tests/atlas-kunnskapsregister.test.mjs tests/kategoriatlas-kandidater.test.mjs tests/nyhetsstats-atlas.test.mjs tests/kategoriatlas-statistikk.test.mjs tests/nyhetsstats-aha-kontekst.test.mjs tests/aha-redaksjonsretur.test.mjs tests/atlas-redaksjon.test.mjs tests/fjernvarmebalanse.test.mjs
+      - run: node --test tests/kategoriatlas.test.mjs tests/aha-redaksjonsbro.test.mjs tests/atlas-kunnskapsregister.test.mjs tests/kategoriatlas-kandidater.test.mjs tests/nyhetsstats-atlas.test.mjs tests/kategoriatlas-statistikk.test.mjs tests/nyhetsstats-aha-kontekst.test.mjs tests/aha-redaksjonsretur.test.mjs tests/atlas-redaksjon.test.mjs tests/fjernvarmebalanse.test.mjs tests/publisering-klisjemeter.test.cjs scripts/publisering-redaksjon.test.cjs
