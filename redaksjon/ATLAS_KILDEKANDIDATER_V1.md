@@ -189,3 +189,8 @@ Ni eksisterende kandidater etterkontrollert mot sju lesbare NB-sider: privatarki
 ## V51 – internasjonale idrettskilder (16. desember 2026)
 
 23 eksisterende kandidater etterkontrollert: 17 IFAB-regeloppføringer i den historiske 2025/26-utgaven, fire UCI-lisens-/registreringsoppføringer, én FIS-nasjonscup og én FIFA-avanseringsoppføring. FIFA 2022-siden var ikke lesbar; øvrige fem FIFA-kandidater og VM-milepælserien ikke oppgradert i denne pakken. Ingen endring i kandidatpåstander, ID-er, forbindelser eller statistiske observasjoner. Tidligere metadata bevart i atlas-kildeetterkontroll-v51.json. Ingen AHA-analyse eller redaksjonell godkjenning.
+
+
+## V52 – konflikt, folkerett og statistikkmetodikk (17. desember 2026)
+
+32 eksisterende konfliktkandidater etterkontrollert mot åpne sider fra ICRC, UNESCO, FN, ICAO, UNHCR, SIPRI og UCDP. Én tabellkontroll og 31 tekstbaserte kandidatkontroller. Tre supplerende kilder for felles artikkel 3, lokal integrasjon og SIPRIs prisreferanseår. Tidligere kildemetadata bevart i atlas-kildeetterkontroll-v52.json. UNHCRs beholdninger og strømmer holdes atskilt; SIPRI-utgifter er innsatsmål, UCDP-versjoner holdes eksplisitte. Ingen kandidatpåstander, ID-er, relasjoner eller statistikkverdier endret. Ingen AHA-analyse eller redaksjonell godkjenning.

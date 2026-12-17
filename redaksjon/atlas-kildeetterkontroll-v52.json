@@ -1,0 +1,698 @@
+{
+  "schema": "paradisavisa.atlas-source-recheck.v1",
+  "checked_at": "2026-12-17",
+  "entries": [
+    {
+      "candidate_id": "konfliktatlas:genevekonvensjonene",
+      "previous_sources": [
+        {
+          "publisher": "ICRC",
+          "url": "https://www.icrc.org/en/publication/0173-geneva-conventions-august-12-1949",
+          "supports": "Fire konvensjoner, dato og beskyttede grupper"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "ICRC",
+          "url": "https://www.icrc.org/en/publication/0173-geneva-conventions-august-12-1949",
+          "supports": "Fire konvensjoner, dato og beskyttede grupper",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "ICRC, publikasjonsbeskrivelsen: dato og fire konvensjoner med beskyttede grupper."
+    },
+    {
+      "candidate_id": "konfliktatlas:felles-artikkel-3",
+      "previous_sources": [
+        {
+          "publisher": "ICRC",
+          "url": "https://www.icrc.org/en/publication/0173-geneva-conventions-august-12-1949",
+          "supports": "Felles minimumsvern"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "ICRC",
+          "url": "https://www.icrc.org/en/publication/0173-geneva-conventions-august-12-1949",
+          "supports": "Felles minimumsvern",
+          "access": "full_text"
+        },
+        {
+          "publisher": "ICRC",
+          "url": "https://www.icrc.org/en/document/FAQ-rules-of-war-ihl?language=en",
+          "supports": "Henvisning til felles artikkel 3",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "ICRC, publikasjonsbeskrivelsen og FAQ: felles artikkel og minimumsvern."
+    },
+    {
+      "candidate_id": "konfliktatlas:distinksjonsprinsippet",
+      "previous_sources": [
+        {
+          "publisher": "ICRC",
+          "url": "https://www.icrc.org/en/document/FAQ-rules-of-war-ihl?language=en",
+          "supports": "Beskyttelse av sivile og forbud mot vilkårlige angrep"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "ICRC",
+          "url": "https://www.icrc.org/en/document/FAQ-rules-of-war-ihl?language=en",
+          "supports": "Beskyttelse av sivile og forbud mot vilkårlige angrep",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "ICRC FAQ, prinsippene for sivilbeskyttelse."
+    },
+    {
+      "candidate_id": "konfliktatlas:proporsjonalitetsprinsippet",
+      "previous_sources": [
+        {
+          "publisher": "ICRC",
+          "url": "https://www.icrc.org/en/document/FAQ-rules-of-war-ihl?language=en",
+          "supports": "Prinsippet og vern av sivile"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "ICRC",
+          "url": "https://www.icrc.org/en/document/FAQ-rules-of-war-ihl?language=en",
+          "supports": "Prinsippet og vern av sivile",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "ICRC FAQ, proporsjonalitet og utilsiktet sivil skade."
+    },
+    {
+      "candidate_id": "konfliktatlas:forholdsregler-for-sivilbeskyttelse",
+      "previous_sources": [
+        {
+          "publisher": "ICRC",
+          "url": "https://www.icrc.org/en/document/FAQ-rules-of-war-ihl?language=en",
+          "supports": "Plikt til forholdsregler"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "ICRC",
+          "url": "https://www.icrc.org/en/document/FAQ-rules-of-war-ihl?language=en",
+          "supports": "Plikt til forholdsregler",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "ICRC FAQ, gjennomførbare forholdsregler."
+    },
+    {
+      "candidate_id": "konfliktatlas:haagkonvensjonen-1954",
+      "previous_sources": [
+        {
+          "publisher": "ICRC",
+          "url": "https://www.icrc.org/en/law-and-policy/cultural-property",
+          "supports": "Særskilt vern og tilleggsprotokoller"
+        },
+        {
+          "publisher": "UNESCO",
+          "url": "https://www.unesco.org/en/heritage-armed-conflicts/1954-convention",
+          "supports": "Konvensjonens formål"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "ICRC",
+          "url": "https://www.icrc.org/en/law-and-policy/cultural-property",
+          "supports": "Særskilt vern og tilleggsprotokoller",
+          "access": "full_text"
+        },
+        {
+          "publisher": "UNESCO",
+          "url": "https://www.unesco.org/en/heritage-armed-conflicts/1954-convention",
+          "supports": "Konvensjonens formål",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "ICRC Cultural property; UNESCO 1954 Convention, særskilt kulturvern."
+    },
+    {
+      "candidate_id": "konfliktatlas:haag-forste-protokoll",
+      "previous_sources": [
+        {
+          "publisher": "UNESCO",
+          "url": "https://www.unesco.org/en/heritage-armed-conflicts/about",
+          "supports": "Første protokoll og okkupasjon"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "UNESCO",
+          "url": "https://www.unesco.org/en/heritage-armed-conflicts/about",
+          "supports": "Første protokoll og okkupasjon",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "UNESCO General Information, første protokoll og okkupasjon."
+    },
+    {
+      "candidate_id": "konfliktatlas:haag-andre-protokoll",
+      "previous_sources": [
+        {
+          "publisher": "UNESCO",
+          "url": "https://www.unesco.org/en/heritage-armed-conflicts/about",
+          "supports": "Forsterket vern og komité"
+        },
+        {
+          "publisher": "UNESCO",
+          "url": "https://www.unesco.org/en/legal-affairs/second-protocol-hague-convention-1954-protection-cultural-property-event-armed-conflict?hub=180145",
+          "supports": "Traktattekst og dato"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "UNESCO",
+          "url": "https://www.unesco.org/en/heritage-armed-conflicts/about",
+          "supports": "Forsterket vern og komité",
+          "access": "full_text"
+        },
+        {
+          "publisher": "UNESCO",
+          "url": "https://www.unesco.org/en/legal-affairs/second-protocol-hague-convention-1954-protection-cultural-property-event-armed-conflict?hub=180145",
+          "supports": "Traktattekst og dato",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "UNESCO General Information og traktattekst, artikkel 10–11, 15 og 24."
+    },
+    {
+      "candidate_id": "konfliktatlas:wienkonvensjonen-1961",
+      "previous_sources": [
+        {
+          "publisher": "FN",
+          "url": "https://legal.un.org/diplconf_records/1961_dipl_intercourse/",
+          "supports": "Dato og konvensjonens emne"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "FN",
+          "url": "https://legal.un.org/diplconf_records/1961_dipl_intercourse/",
+          "supports": "Dato og konvensjonens emne",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "FN konferansehistorikk, vedtak 18. april 1961."
+    },
+    {
+      "candidate_id": "konfliktatlas:diplomatiske-oppgaver",
+      "previous_sources": [
+        {
+          "publisher": "FN",
+          "url": "https://legal.un.org/diplconf_records/1961_dipl_intercourse/",
+          "supports": "Diplomatiske funksjoner i artikkel 3"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "FN",
+          "url": "https://legal.un.org/diplconf_records/1961_dipl_intercourse/",
+          "supports": "Diplomatiske funksjoner i artikkel 3",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "FN konferansehistorikk, representasjon, forhandling og lovlig rapportering."
+    },
+    {
+      "candidate_id": "konfliktatlas:luftromsuverenitet",
+      "previous_sources": [
+        {
+          "publisher": "ICAO",
+          "url": "https://www.icao.int/news/icao-statement-state-sovereignty-over-airspace-and-safety-assessments",
+          "supports": "Artikkel 1"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "ICAO",
+          "url": "https://www.icao.int/news/icao-statement-state-sovereignty-over-airspace-and-safety-assessments",
+          "supports": "Artikkel 1",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "ICAO erklæring 1. desember 2025, Chicago-konvensjonen artikkel 1."
+    },
+    {
+      "candidate_id": "konfliktatlas:vetoretten",
+      "previous_sources": [
+        {
+          "publisher": "FN",
+          "url": "https://main.un.org/securitycouncil/content/voting-system",
+          "supports": "Stemmesystem og vetorett"
+        },
+        {
+          "publisher": "FN",
+          "url": "https://ask.un.org/faq/269232",
+          "supports": "Artikkel 27 og ikke-prosedurale saker"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "FN",
+          "url": "https://main.un.org/securitycouncil/content/voting-system",
+          "supports": "Stemmesystem og vetorett",
+          "access": "full_text"
+        },
+        {
+          "publisher": "FN",
+          "url": "https://ask.un.org/faq/269232",
+          "supports": "Artikkel 27 og ikke-prosedurale saker",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "Sikkerhetsrådets Voting System, artikkel 27 og vetorett; FN-bibliotekets oversikt over faste medlemmer."
+    },
+    {
+      "candidate_id": "konfliktatlas:sikkerhetsraad-artikkel-39",
+      "previous_sources": [
+        {
+          "publisher": "FN",
+          "url": "https://main.un.org/securitycouncil/content/repertoire/actions",
+          "supports": "Artikkel 39 og kapittel VII"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "FN",
+          "url": "https://main.un.org/securitycouncil/content/repertoire/actions",
+          "supports": "Artikkel 39 og kapittel VII",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-14",
+      "source_section": "FN Sikkerhetsrådets Repertoire, kapittel VII."
+    },
+    {
+      "candidate_id": "konfliktatlas:ikke-militaere-tiltak-artikkel-41",
+      "previous_sources": [
+        {
+          "publisher": "FN",
+          "url": "https://legal.un.org/repertory/art41.shtml",
+          "supports": "Artikkel 41"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "FN",
+          "url": "https://legal.un.org/repertory/art41.shtml",
+          "supports": "Artikkel 41",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-14",
+      "source_section": "FN Repertory, artikkel 41."
+    },
+    {
+      "candidate_id": "konfliktatlas:unhcr-flyktningstatistikk",
+      "previous_sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/definition",
+          "supports": "Definisjon av flyktninger"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/definition",
+          "supports": "Definisjon av flyktninger",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "UNHCR Definition, flyktninger og beskyttelsesordninger."
+    },
+    {
+      "candidate_id": "konfliktatlas:unhcr-asylsoekere",
+      "previous_sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/definition",
+          "supports": "Definisjon av asylsøkere"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/definition",
+          "supports": "Definisjon av asylsøkere",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "UNHCR Definition, uavklarte asylsøknader."
+    },
+    {
+      "candidate_id": "konfliktatlas:unhcr-internfordrevne",
+      "previous_sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/definition",
+          "supports": "Definisjon og statistisk avgrensning"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/definition",
+          "supports": "Definisjon og statistisk avgrensning",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "UNHCR Definition, intern fordrivelse og avgrensning av UNHCRs statistikk."
+    },
+    {
+      "candidate_id": "konfliktatlas:unhcr-statsloshet",
+      "previous_sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/definition",
+          "supports": "Definisjon av statsløshet"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/definition",
+          "supports": "Definisjon av statsløshet",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "UNHCR Definition, personer under statsløshetsmandatet."
+    },
+    {
+      "candidate_id": "konfliktatlas:unhcr-lokal-integrasjon",
+      "previous_sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/definition",
+          "supports": "Naturalized refugees"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/definition",
+          "supports": "Naturalized refugees",
+          "access": "full_text"
+        },
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/insights/explainers/forcibly-displaced-faq.html",
+          "supports": "Begrenset dekning og naturalisering som ufullstendig indikator",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "UNHCR Definition, naturalized refugees; FAQ om begrenset datadekning."
+    },
+    {
+      "candidate_id": "konfliktatlas:unhcr-retur-aarsstrom",
+      "previous_sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/definition",
+          "supports": "Returned refugees"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/definition",
+          "supports": "Returned refugees",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "UNHCR Definition, returned refugees i kalenderåret."
+    },
+    {
+      "candidate_id": "konfliktatlas:unhcr-annen-internasjonal-beskyttelse",
+      "previous_sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/",
+          "supports": "Metodikk: OIP-kategori"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/",
+          "supports": "Metodikk: OIP-kategori",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "UNHCR Methodology, innføring av OIP midt i 2022."
+    },
+    {
+      "candidate_id": "konfliktatlas:unhcr-beholdning-og-strom",
+      "previous_sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/data-content",
+          "supports": "Data content: end-year population figures og solutions"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/data-content",
+          "supports": "Data content: end-year population figures og solutions",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "UNHCR Data content, stock og flow."
+    },
+    {
+      "candidate_id": "konfliktatlas:unhcr-idmc-kilder",
+      "previous_sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/data-content",
+          "supports": "Datakilder: IDMC"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/methodology/data-content",
+          "supports": "Datakilder: IDMC",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "UNHCR Data content, separat IDMC-datasett for konflikt og vold."
+    },
+    {
+      "candidate_id": "konfliktatlas:unhcr-global-fordrivelse-2025",
+      "previous_sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/about-unhcr/overview/figures-glance",
+          "supports": "Tabell: Global forced displacement trend, 2025; kildeversjon 17. november 2026"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/about-unhcr/overview/figures-glance",
+          "supports": "Tabell: Global forced displacement trend, 2025; kildeversjon 17. november 2026",
+          "access": "table_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "UNHCR Figures at a glance, tabell 117,83 millioner for 2025, kilde 17. november 2026."
+    },
+    {
+      "candidate_id": "konfliktatlas:sipri-militaerutgifter",
+      "previous_sources": [
+        {
+          "publisher": "SIPRI",
+          "url": "https://www.sipri.org/databases/milex/sources-and-methods",
+          "supports": "Purpose of the data"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SIPRI",
+          "url": "https://www.sipri.org/databases/milex/sources-and-methods",
+          "supports": "Purpose of the data",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "SIPRI Sources and methods, Purpose of the data: innsats ikke utfall."
+    },
+    {
+      "candidate_id": "konfliktatlas:sipri-faste-priser",
+      "previous_sources": [
+        {
+          "publisher": "SIPRI",
+          "url": "https://www.sipri.org/databases/milex/sources-and-methods",
+          "supports": "Methods; base year 2024"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SIPRI",
+          "url": "https://www.sipri.org/databases/milex/sources-and-methods",
+          "supports": "Methods; base year 2024",
+          "access": "full_text"
+        },
+        {
+          "publisher": "SIPRI",
+          "url": "https://www.sipri.org/databases/milex",
+          "supports": "Databaseoversikt bekrefter 2024 som referanseår",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "SIPRI Sources and methods, fastprisindikator; databaseoversikt bekrefter 2024-priser."
+    },
+    {
+      "candidate_id": "konfliktatlas:sipri-bnp-andel",
+      "previous_sources": [
+        {
+          "publisher": "SIPRI",
+          "url": "https://www.sipri.org/databases/milex/sources-and-methods",
+          "supports": "Purpose of the data"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SIPRI",
+          "url": "https://www.sipri.org/databases/milex/sources-and-methods",
+          "supports": "Purpose of the data",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "SIPRI Sources and methods, Purpose of the data: BNP-andel som omtrentlig ressursbyrde."
+    },
+    {
+      "candidate_id": "konfliktatlas:sipri-revisjoner",
+      "previous_sources": [
+        {
+          "publisher": "SIPRI",
+          "url": "https://www.sipri.org/databases/milex",
+          "supports": "Databasens revisjonspraksis"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "SIPRI",
+          "url": "https://www.sipri.org/databases/milex",
+          "supports": "Databasens revisjonspraksis",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "SIPRI databaseoversikt, årlig oppdatering og revisjon 27. april 2026."
+    },
+    {
+      "candidate_id": "konfliktatlas:ucdp-voldskategorier",
+      "previous_sources": [
+        {
+          "publisher": "Uppsala Conflict Data Program",
+          "url": "https://ucdp.uu.se/downloads/",
+          "supports": "Dataset Download Center, kategoriene for organisert vold"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Uppsala Conflict Data Program",
+          "url": "https://ucdp.uu.se/downloads/",
+          "supports": "Dataset Download Center, kategoriene for organisert vold",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "UCDP Download Center, separate datasett og måleenheter."
+    },
+    {
+      "candidate_id": "konfliktatlas:ucdp-versjonering",
+      "previous_sources": [
+        {
+          "publisher": "Uppsala Conflict Data Program",
+          "url": "https://ucdp.uu.se/downloads/",
+          "supports": "UCDP Non-State Conflict og One-Sided Violence Dataset version 26.1"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Uppsala Conflict Data Program",
+          "url": "https://ucdp.uu.se/downloads/",
+          "supports": "UCDP Non-State Conflict og One-Sided Violence Dataset version 26.1",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "UCDP Download Center, versjon 26.1 for non-state og one-sided."
+    },
+    {
+      "candidate_id": "konfliktatlas:unhcr-frivillig-retur",
+      "previous_sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/insights/explainers/forcibly-displaced-faq.html",
+          "supports": "Avsnitt e, voluntary repatriation"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/insights/explainers/forcibly-displaced-faq.html",
+          "supports": "Avsnitt e, voluntary repatriation",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "UNHCR FAQ, durable solutions: frivillig og trygg retur."
+    },
+    {
+      "candidate_id": "konfliktatlas:unhcr-gjenbosetting",
+      "previous_sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/insights/explainers/forcibly-displaced-faq.html",
+          "supports": "Avsnitt e, resettlement"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "UNHCR",
+          "url": "https://www.unhcr.org/refugee-statistics/insights/explainers/forcibly-displaced-faq.html",
+          "supports": "Avsnitt e, resettlement",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "UNHCR FAQ, durable solutions: gjenbosetting til tredjeland."
+    }
+  ],
+  "policy": "Tilgang til original kildetekst eller tabell dokumentert. Ingen redaksjonell godkjenning eller AHA-analyse."
+}
