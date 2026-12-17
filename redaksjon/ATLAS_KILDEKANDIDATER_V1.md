@@ -204,3 +204,13 @@ Ni eksisterende kandidater etterkontrollert mot sju lesbare NB-sider: privatarki
 ## V54 – levealder, utenforskap og petroleumsøkonomi (17. desember 2026)
 
 19 eksisterende kandidater kontrollert mot sju lesbare originalkilder fra SSB, ILOSTAT og Norskpetroleum.no. Seks demografikandidater (tre tabellbaserte), elleve NEET-kandidater og to petroleumskandidater. Foreløpige 2024/2025-tall fra SSB 4. september beholdes som datert publiseringsversjon; ikke erstattet med senere reviderte tall. Aldersavgrensning, ulike nevnere og novembermåling beholdt. Ingen endring i kandidatpåstander, ID-er, forbindelser eller statistikkverdier. Tidligere kildemetadata i atlas-kildeetterkontroll-v54.json. Ingen redaksjonell godkjenning eller AHA-analyse.
+
+
+## V55 – avsluttende kildeetterkontroll (17. desember 2026)
+
+Elleve tidligere uspesifiserte kandidater kontrollert mot lesbare originalkilder. Fem samfunnskandidater (Norges Bank, NVE, historisk iskant og EUs råvaremål), fem FIFA-kandidater og Guggenheim Abu Dhabi. FIFA og museet får direkte tilgjengelige originalkilder; gamle URL-er bevart i atlas-kildeetterkontroll-v55.json. SSB 09174 beholdes med søkeutdragsstatus; verken tabell eller API ga lesbare observasjoner. Ingen endring i kandidatpåstander, ID-er, forbindelser eller statistikk. Ingen AHA-analyse eller godkjenning.
+
+
+## V56 – permanent produksjonsport og VM-milepæler (17. desember 2026)
+
+FIFAs lesbare originalkilder bekrefter alle fem eksisterende VM-milepæler; verdier og ID-er uendret. Kildestatus full_text, tidligere URL-er og observasjoner bevart i atlas-kildeetterkontroll-v56.json. SSB 09174 fortsatt søkeutdrag, uten nye data. Publiseringsporten inkluderer 27 eksplisitt offentlige atlasfiler, også .mjs og nettleserens fire redaksjonsmoduler under scripts/, uansett endringsliste og filstørrelse. Alle eksisterende Klisjemeter- og redaksjonelle krav beholdes. Test av obligatoriske filer, størrelse, deduplisering og manglende filer kjøres før integrering og ved produksjon. Ingen AHA-analyse eller godkjenning.

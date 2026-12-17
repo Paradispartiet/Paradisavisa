@@ -1,0 +1,79 @@
+{
+  "schema": "paradisavisa.atlas-source-recheck.v1",
+  "checked_at": "2026-12-17",
+  "series_entries": [
+    {
+      "series_id": "vm-lag-milepaeler",
+      "previous_source": {
+        "publisher": "FIFA",
+        "url": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-format-evolution-change-history-1930-2026",
+        "reference": "World Cup format evolution; supplert med FIFAs oversikt over lag per utgave",
+        "checked_at": "2026-12-13",
+        "access": "official_search_excerpt",
+        "additional_url": "https://www.fifa.com/es/tournaments/mens/worldcup/articles/numero-selecciones-por-edicion"
+      },
+      "new_source": {
+        "publisher": "FIFA",
+        "url": "https://inside.fifa.com/en/tournaments/mens/worldcup/2018russia/news/32-days-to-go-france-1998-opens-its-arms-wide",
+        "reference": "Inside FIFA 13. mai 2018: 13 lag i 1930, 24 fra 1982 og 32 fra 1998; FIFA 14. juni 2022 bekrefter 32 kvalifiserte nasjoner; Goal 9, oppdatert 23. november 2026, bekrefter formatet med 48 lag.",
+        "checked_at": "2026-12-17",
+        "access": "full_text",
+        "additional_url": "https://inside.fifa.com/organisation/president/news/fifa-president-congratulates-32-participating-nations-for-qatar-2022"
+      },
+      "points": [
+        {
+          "year": 1930,
+          "value": 13
+        },
+        {
+          "year": 1982,
+          "value": 24
+        },
+        {
+          "year": 1998,
+          "value": 32
+        },
+        {
+          "year": 2022,
+          "value": 32
+        },
+        {
+          "year": 2026,
+          "value": 48
+        }
+      ],
+      "source_checks": [
+        {
+          "url": "https://inside.fifa.com/en/tournaments/mens/worldcup/2018russia/news/32-days-to-go-france-1998-opens-its-arms-wide",
+          "years": [
+            1930,
+            1982,
+            1998
+          ],
+          "section": "Avsnitt om turneringsutvidelser, 13. mai 2018"
+        },
+        {
+          "url": "https://inside.fifa.com/organisation/president/news/fifa-president-congratulates-32-participating-nations-for-qatar-2022",
+          "years": [
+            2022
+          ],
+          "section": "Kvalifiserte nasjoner, 14. juni 2022"
+        },
+        {
+          "url": "https://inside.fifa.com/strategic-objectives-2023-2027/goal-9",
+          "years": [
+            2026
+          ],
+          "section": "2026 update, 48 lag"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "candidate_id": "samfunnsatlas:nr-09174-omfang",
+      "url": "https://www.ssb.no/statbank/table/09174",
+      "reason": "Tabellside uten lesbare linjer og API-endepunkt ikke tilgjengelig i kildeverktøyet. Ingen data importert."
+    }
+  ]
+}
