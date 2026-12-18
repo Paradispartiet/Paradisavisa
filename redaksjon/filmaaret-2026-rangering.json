@@ -1,0 +1,748 @@
+{
+  "version": 1,
+  "asOf": "2026-12-18",
+  "status": "pilot",
+  "method": {
+    "topN": 10,
+    "points": "11-rank",
+    "tieBreak": [
+      "mentions",
+      "firsts",
+      "title"
+    ],
+    "notes": "En vekt per liste, ikke per underliggende stemme. Guardian UK holdes utenfor på grunn av samme kritikergruppe. Kollektive og personlige lister blandes kun i denne pilotberegningen; eventuell personoverlapp mellom avstemninger er ikke kontrollert. Tittelbasert midlertidig identitet; regissør og utgivelsesår må verifiseres."
+  },
+  "ballots": [
+    {
+      "id": "ap-coyle",
+      "name": "Jake Coyle (AP)",
+      "type": "personlig",
+      "url": "https://www.ctinsider.com/entertainment/article/you-can-see-everything-the-odyssey-top-ap-22564093.php",
+      "date": "2026-12-04",
+      "length": 10,
+      "entries": [
+        {
+          "title": "You Can See Everything",
+          "rank": 1
+        },
+        {
+          "title": "Fatherland",
+          "rank": 2
+        },
+        {
+          "title": "Once Upon a Time in Harlem",
+          "rank": 3
+        },
+        {
+          "title": "Mouse",
+          "rank": 4
+        },
+        {
+          "title": "La Gradiva",
+          "rank": 5
+        },
+        {
+          "title": "Clarissa",
+          "rank": 6
+        },
+        {
+          "title": "The History of Concrete",
+          "rank": 7
+        },
+        {
+          "title": "Miroirs No. 3",
+          "rank": 8
+        },
+        {
+          "title": "Behemoth!",
+          "rank": 9
+        },
+        {
+          "title": "Rose of Nevada",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "id": "ap-bahr",
+      "name": "Lindsey Bahr (AP)",
+      "type": "personlig",
+      "url": "https://www.ctinsider.com/entertainment/article/you-can-see-everything-the-odyssey-top-ap-22564093.php",
+      "date": "2026-12-04",
+      "length": 10,
+      "entries": [
+        {
+          "title": "The Odyssey",
+          "rank": 1
+        },
+        {
+          "title": "La Gradiva",
+          "rank": 2
+        },
+        {
+          "title": "Once Upon a Time in Harlem",
+          "rank": 3
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 4
+        },
+        {
+          "title": "NAZA",
+          "rank": 5
+        },
+        {
+          "title": "Blue Heron",
+          "rank": 6
+        },
+        {
+          "title": "Wild Horse Nine",
+          "rank": 7
+        },
+        {
+          "title": "Is God Is",
+          "rank": 8
+        },
+        {
+          "title": "Making Marie Antoinette",
+          "rank": 9
+        },
+        {
+          "title": "Elsinore",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "id": "bfi",
+      "name": "Sight and Sound",
+      "type": "kollektiv",
+      "url": "https://www.bfi.org.uk/sight-and-sound/polls/50-best-films-2026",
+      "date": "2026-12-02",
+      "length": 50,
+      "entries": [
+        {
+          "title": "Fatherland",
+          "rank": 1
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 2
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 3
+        },
+        {
+          "title": "La Gradiva",
+          "rank": 4
+        },
+        {
+          "title": "Possible Love",
+          "rank": 5
+        },
+        {
+          "title": "NAZA",
+          "rank": 6
+        },
+        {
+          "title": "Tender Loving Care",
+          "rank": 7
+        },
+        {
+          "title": "Teenage Sex and Death at Camp Miasma",
+          "rank": 8
+        },
+        {
+          "title": "The Invite",
+          "rank": 9
+        },
+        {
+          "title": "La bola negra",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "id": "film-comment",
+      "name": "Film Comment",
+      "type": "kollektiv",
+      "url": "https://www.filmlinc.org/daily/film-comment-announces-the-best-films-of-2026/",
+      "date": "2026-12-11",
+      "length": 20,
+      "entries": [
+        {
+          "title": "All of a Sudden",
+          "rank": 1
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 2
+        },
+        {
+          "title": "Possible Love",
+          "rank": 3
+        },
+        {
+          "title": "NAZA",
+          "rank": 4
+        },
+        {
+          "title": "Once Upon a Time in Harlem",
+          "rank": 5
+        },
+        {
+          "title": "Everytime",
+          "rank": 6
+        },
+        {
+          "title": "Dry Leaf",
+          "rank": 7
+        },
+        {
+          "title": "Tender Loving Care",
+          "rank": 8
+        },
+        {
+          "title": "Paper Tiger",
+          "rank": 9
+        },
+        {
+          "title": "The Dreamed Adventure",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "id": "guardian-us",
+      "name": "The Guardian (USA)",
+      "type": "kollektiv",
+      "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/07/50-best-movies-of-2026-in-the-us",
+      "date": "2026-12-18",
+      "length": 50,
+      "entries": [
+        {
+          "title": "Minotaur",
+          "rank": 1
+        },
+        {
+          "title": "Artificial",
+          "rank": 2
+        },
+        {
+          "title": "The Invite",
+          "rank": 3
+        },
+        {
+          "title": "Tender Loving Care",
+          "rank": 4
+        },
+        {
+          "title": "Two Prosecutors",
+          "rank": 5
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 6
+        },
+        {
+          "title": "Possible Love",
+          "rank": 7
+        },
+        {
+          "title": "Eagles of the Republic",
+          "rank": 8
+        },
+        {
+          "title": "Paper Tiger",
+          "rank": 9
+        },
+        {
+          "title": "NAZA",
+          "rank": 10
+        }
+      ]
+    }
+  ],
+  "ranking": [
+    {
+      "title": "You Can See Everything",
+      "points": 39,
+      "mentions": 5,
+      "firsts": 1,
+      "placements": [
+        {
+          "ballot": "ap-coyle",
+          "rank": 1
+        },
+        {
+          "ballot": "ap-bahr",
+          "rank": 4
+        },
+        {
+          "ballot": "bfi",
+          "rank": 3
+        },
+        {
+          "ballot": "film-comment",
+          "rank": 2
+        },
+        {
+          "ballot": "guardian-us",
+          "rank": 6
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "title": "La Gradiva",
+      "points": 22,
+      "mentions": 3,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "ap-coyle",
+          "rank": 5
+        },
+        {
+          "ballot": "ap-bahr",
+          "rank": 2
+        },
+        {
+          "ballot": "bfi",
+          "rank": 4
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Once Upon a Time in Harlem",
+      "points": 22,
+      "mentions": 3,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "ap-coyle",
+          "rank": 3
+        },
+        {
+          "ballot": "ap-bahr",
+          "rank": 3
+        },
+        {
+          "ballot": "film-comment",
+          "rank": 5
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "title": "NAZA",
+      "points": 19,
+      "mentions": 4,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "ap-bahr",
+          "rank": 5
+        },
+        {
+          "ballot": "bfi",
+          "rank": 6
+        },
+        {
+          "ballot": "film-comment",
+          "rank": 4
+        },
+        {
+          "ballot": "guardian-us",
+          "rank": 10
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "title": "All of a Sudden",
+      "points": 19,
+      "mentions": 2,
+      "firsts": 1,
+      "placements": [
+        {
+          "ballot": "bfi",
+          "rank": 2
+        },
+        {
+          "ballot": "film-comment",
+          "rank": 1
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "title": "Fatherland",
+      "points": 19,
+      "mentions": 2,
+      "firsts": 1,
+      "placements": [
+        {
+          "ballot": "ap-coyle",
+          "rank": 2
+        },
+        {
+          "ballot": "bfi",
+          "rank": 1
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "title": "Possible Love",
+      "points": 18,
+      "mentions": 3,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "bfi",
+          "rank": 5
+        },
+        {
+          "ballot": "film-comment",
+          "rank": 3
+        },
+        {
+          "ballot": "guardian-us",
+          "rank": 7
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "title": "Tender Loving Care",
+      "points": 14,
+      "mentions": 3,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "bfi",
+          "rank": 7
+        },
+        {
+          "ballot": "film-comment",
+          "rank": 8
+        },
+        {
+          "ballot": "guardian-us",
+          "rank": 4
+        }
+      ],
+      "rank": 8
+    },
+    {
+      "title": "The Invite",
+      "points": 10,
+      "mentions": 2,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "bfi",
+          "rank": 9
+        },
+        {
+          "ballot": "guardian-us",
+          "rank": 3
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "title": "Minotaur",
+      "points": 10,
+      "mentions": 1,
+      "firsts": 1,
+      "placements": [
+        {
+          "ballot": "guardian-us",
+          "rank": 1
+        }
+      ],
+      "rank": 10
+    },
+    {
+      "title": "The Odyssey",
+      "points": 10,
+      "mentions": 1,
+      "firsts": 1,
+      "placements": [
+        {
+          "ballot": "ap-bahr",
+          "rank": 1
+        }
+      ],
+      "rank": 11
+    },
+    {
+      "title": "Artificial",
+      "points": 9,
+      "mentions": 1,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "guardian-us",
+          "rank": 2
+        }
+      ],
+      "rank": 12
+    },
+    {
+      "title": "Mouse",
+      "points": 7,
+      "mentions": 1,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "ap-coyle",
+          "rank": 4
+        }
+      ],
+      "rank": 13
+    },
+    {
+      "title": "Two Prosecutors",
+      "points": 6,
+      "mentions": 1,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "guardian-us",
+          "rank": 5
+        }
+      ],
+      "rank": 14
+    },
+    {
+      "title": "Blue Heron",
+      "points": 5,
+      "mentions": 1,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "ap-bahr",
+          "rank": 6
+        }
+      ],
+      "rank": 15
+    },
+    {
+      "title": "Clarissa",
+      "points": 5,
+      "mentions": 1,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "ap-coyle",
+          "rank": 6
+        }
+      ],
+      "rank": 16
+    },
+    {
+      "title": "Everytime",
+      "points": 5,
+      "mentions": 1,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "film-comment",
+          "rank": 6
+        }
+      ],
+      "rank": 17
+    },
+    {
+      "title": "Paper Tiger",
+      "points": 4,
+      "mentions": 2,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "film-comment",
+          "rank": 9
+        },
+        {
+          "ballot": "guardian-us",
+          "rank": 9
+        }
+      ],
+      "rank": 18
+    },
+    {
+      "title": "Dry Leaf",
+      "points": 4,
+      "mentions": 1,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "film-comment",
+          "rank": 7
+        }
+      ],
+      "rank": 19
+    },
+    {
+      "title": "The History of Concrete",
+      "points": 4,
+      "mentions": 1,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "ap-coyle",
+          "rank": 7
+        }
+      ],
+      "rank": 20
+    },
+    {
+      "title": "Wild Horse Nine",
+      "points": 4,
+      "mentions": 1,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "ap-bahr",
+          "rank": 7
+        }
+      ],
+      "rank": 21
+    },
+    {
+      "title": "Eagles of the Republic",
+      "points": 3,
+      "mentions": 1,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "guardian-us",
+          "rank": 8
+        }
+      ],
+      "rank": 22
+    },
+    {
+      "title": "Is God Is",
+      "points": 3,
+      "mentions": 1,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "ap-bahr",
+          "rank": 8
+        }
+      ],
+      "rank": 23
+    },
+    {
+      "title": "Miroirs No. 3",
+      "points": 3,
+      "mentions": 1,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "ap-coyle",
+          "rank": 8
+        }
+      ],
+      "rank": 24
+    },
+    {
+      "title": "Teenage Sex and Death at Camp Miasma",
+      "points": 3,
+      "mentions": 1,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "bfi",
+          "rank": 8
+        }
+      ],
+      "rank": 25
+    },
+    {
+      "title": "Behemoth!",
+      "points": 2,
+      "mentions": 1,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "ap-coyle",
+          "rank": 9
+        }
+      ],
+      "rank": 26
+    },
+    {
+      "title": "Making Marie Antoinette",
+      "points": 2,
+      "mentions": 1,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "ap-bahr",
+          "rank": 9
+        }
+      ],
+      "rank": 27
+    },
+    {
+      "title": "Elsinore",
+      "points": 1,
+      "mentions": 1,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "ap-bahr",
+          "rank": 10
+        }
+      ],
+      "rank": 28
+    },
+    {
+      "title": "La bola negra",
+      "points": 1,
+      "mentions": 1,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "bfi",
+          "rank": 10
+        }
+      ],
+      "rank": 29
+    },
+    {
+      "title": "Rose of Nevada",
+      "points": 1,
+      "mentions": 1,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "ap-coyle",
+          "rank": 10
+        }
+      ],
+      "rank": 30
+    },
+    {
+      "title": "The Dreamed Adventure",
+      "points": 1,
+      "mentions": 1,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "film-comment",
+          "rank": 10
+        }
+      ],
+      "rank": 31
+    }
+  ]
+}
