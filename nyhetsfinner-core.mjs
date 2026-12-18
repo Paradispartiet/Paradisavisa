@@ -46,3 +46,31 @@ export function appendRound(current,round,incoming){
  }
  return validateRegister({...current,rounds:[...current.rounds,round],candidates:[...byId.values()]});
 }
+
+export const workSchema="paradisavisa.nyhetsfinner.arbeidsko.v1";
+function workSnapshot(r){
+ return {id:r.id,title:r.title,category:r.category,format:r.format,kind:r.kind,found:r.found,round:r.round,verification:r.verification,next:r.next,sources:[...r.sources],eventDate:r.eventDate??null,sourceDate:r.sourceDate??null,facts:r.facts??null,relevance:r.relevance??null};
+}
+export function buildWorkQueue(register,raw,createdAt){
+ validateRegister(register);
+ if(typeof createdAt!=="string"||!Number.isFinite(Date.parse(createdAt)))throw Error("Ugyldig opprettelsesdato");
+ const decisions=normalizeDecisions(register.candidates,raw);
+ const tasks=register.candidates.filter(r=>decisions[r.id]==="selected").map(r=>({candidate:workSnapshot(r),route:r.kind==="mulig oppdatering"?"kontroller eksisterende dekning":r.format==="notis"?"notisarbeid":"artikkelarbeid",status:"avventer redaksjonell behandling",faktasjekk:"kreves",godkjent:false,publisert:false}));
+ return {schema:workSchema,createdAt,tasks};
+}
+export function inspectWorkQueue(register,packet){
+ validateRegister(register);
+ if(packet?.schema!==workSchema||!Array.isArray(packet.tasks)||!Number.isFinite(Date.parse(packet.createdAt)))throw Error("Ugyldig arbeidskø");
+ const ids=new Set(),current=new Map(register.candidates.map(r=>[r.id,r])),ready=[],changed=[],missing=[];
+ for(const t of packet.tasks){
+  const id=t?.candidate?.id;
+  if(typeof id!=="string"||ids.has(id)||t.godkjent!==false||t.publisert!==false||t.faktasjekk!=="kreves"||t.status!=="avventer redaksjonell behandling")throw Error("Ugyldig eller duplisert oppgave");
+  ids.add(id);
+  const r=current.get(id);
+  if(!r){missing.push(id);continue;}
+  const expected=workSnapshot(r);
+  if(Object.keys(expected).some(k=>JSON.stringify(expected[k])!==JSON.stringify(t.candidate[k]))){changed.push(id);continue;}
+  ready.push(buildWorkQueue(register,{[id]:"selected"},packet.createdAt).tasks[0]);
+ }
+ return {ready,changed,missing,publicationChanges:0};
+}
