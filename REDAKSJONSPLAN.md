@@ -27,6 +27,10 @@ Språk er en fast redaksjonell underseksjon av Kultur, med egen inngang fra fors
 
 Bruk konkrete, dokumenterte eksempler i samtidssaker. Gjengi utsagn i kontekst, skill fakta fra tolkning og undersøk når et uttrykk er treffende, ikke bare når det svikter. Samarbeid med Skrivekunstakademiet om språkets virkemidler. Alle artikler følger samme artikkelstandard og individuelle godkjenningsløp som resten av avisen. Planlagte emner skal ikke presenteres som publiserte artikler.
 
+## Daglig nyhetsjakt
+
+[Nyhetsfinner 1.0](redaksjon/NYHETSFINDER.md) er den faste kildeløypen og sjekklisten for nyhetskandidater morgen og ettermiddag. Nyhetsjakten supplerer notisstatusen og endrer ikke kravet om individuell redaksjonell godkjenning eller fortløpende publisering.
+
 ## Daglige notiser og Paradisradioen
 
 For kortnyheter bruker vi samme redaksjonelle prinsipp: hver notis blir kontrollert og kan publiseres individuelt. Arbeidsbeskrivelse, kildesjekk, utløpsregler og den daglige **lese- og statusrapporten** ligger i [`redaksjon/NOTISRUTINE.md`](redaksjon/NOTISRUTINE.md). Rapporten henter ikke nyheter og publiserer ingenting automatisk.
