@@ -33,3 +33,17 @@ test("Felles nav-kilde og fallback har samme destinations- og menydekning",()=>{
  assert.match(css,/\.avisa-artikkel-injisert/);
  assert.match(js,/fallback\.replaceWith\(header\)/);
 });
+
+test("Lokale seksjoner og aktiv Nyhetsfinner bruker nøyaktig samme meny",()=>{
+ const nav=header.match(/<nav id="avis-hovedmeny"[^>]*>([\s\S]*?)<\/nav>/)?.[1];
+ assert.ok(nav);
+ for(const file of ["paradisoslo.html","kulturkalender.html"]){
+  const html=fs.readFileSync(path.join(root,file),"utf8");
+  const local=html.match(/<div class="lokal-menyboks" role="navigation" aria-label="Hovedmeny">([\s\S]*?)<\/div><\/details>/)?.[1];
+  assert.equal(local,nav,file+": avvik i felles meny");
+ }
+ const nf=fs.readFileSync(path.join(root,"nyhetsfinner.html"),"utf8");
+ assert.equal(nf.match(/<nav aria-label="Hovedmeny">([\s\S]*?)<\/nav>/)?.[1],nav);
+ assert.match(nf,/src="nyhetsfinner\.mjs"/);assert.match(nf,/id="items"/);
+ assert.ok(nav.includes('href="medieobservatorium.html"'));assert.ok(nav.includes('href="nyhetsfinner.html"'));
+});
