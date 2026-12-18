@@ -1,0 +1,21 @@
+name: Nyhetsfinner – kandidatregister og redaksjonelt utvalg
+on:
+  pull_request:
+    paths:
+      - 'nyhetsfinner*'
+      - 'redaksjon/nyhetsfinner-kandidater.json'
+      - 'tests/nyhetsfinner.test.mjs'
+      - '.github/workflows/nyhetsfinner.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check nyhetsfinner.mjs
+      - run: node --test tests/nyhetsfinner.test.mjs
