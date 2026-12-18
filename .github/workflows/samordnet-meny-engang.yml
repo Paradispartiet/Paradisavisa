@@ -1,0 +1,33 @@
+name: Engangs samordning av meny og kildehash
+on:
+  push:
+    branches: [samordnet-menyboks-20261218]
+    paths: ['.github/workflows/samordnet-meny-engang.yml']
+permissions:
+  contents: write
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/samordnet-menyboks-20261218'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/samordnet-meny-engang.mjs
+      - run: node scripts/valider-artikler.cjs
+      - run: node --test scripts/alle-artikler-header.test.cjs
+      - run: node tests/medieobservatorium-verdiatlas-calibration.test.mjs
+      - run: node tests/medieobservatorium-verdiatlas-source-sample.test.mjs
+      - run: node tests/medieobservatorium-verdiprofil-nav-pilot.test.mjs
+      - run: node --test tests/nyhetsfinner.test.mjs
+      - name: Overfør kun kontrollert endring til arbeidsgrenen
+        run: |
+          git diff --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add artikler header.html index.html paradisoslo.html kulturkalender.html nyhetsfinner.html nyhetsfinner.css scripts/valider-artikler.cjs medieobservatorium
+          git commit -m "Samordne alle menyer og oppdater verifiserte kildeavhengigheter"
+          git push origin HEAD:refs/heads/samordnet-menyboks-20261218
