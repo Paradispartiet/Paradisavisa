@@ -49,6 +49,12 @@ const server=http.createServer((req,res)=>{
         const expected=filterEvents(data.events,{today:"2026-12-13",period:"all",district:"Gamle Oslo",category:"Fotball og idrett"});
         assert.ok(expected.length>0);
         assert.deepEqual(await cards.locator("h3").allTextContents(),expected.map(e=>e.title),label+" "+file+" filter");
+        assert.deepEqual(await mount.locator(".kalender-dag time").evaluateAll(nodes=>nodes.map(n=>n.dateTime)),[...new Set(expected.map(e=>e.date))],label+" "+file+" dagsinndeling");
+        assert.equal(await cards.locator(".kalender-dato time").count(),expected.length);
+        const populated=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth}));
+        assert.ok(populated.width<=populated.viewport+4,label+" "+file+" overløp med arrangementer");
+        await page.evaluate(()=>scrollTo(0,0));
+        await page.screenshot({path:"/tmp/paradisoslo-v2-populated-"+label+"-"+file+".png",fullPage:false});
         await mount.locator('select[name="district"]').selectOption("");
         await mount.locator('select[name="category"]').selectOption("");
         await mount.locator('input[name="query"]').fill("Museumsmandag");
