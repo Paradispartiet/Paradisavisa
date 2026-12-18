@@ -31,6 +31,18 @@ const server=http.createServer((req,res)=>{
         const mount=page.locator("[data-kalender]");
         await mount.locator('select[name="district"] option[value="Gamle Oslo"]').waitFor({state:"attached"});
         const cards=mount.locator("[data-events] article");
+        const today=mount.locator('button[data-period="1"]');
+        await today.click();
+        assert.equal(await today.getAttribute("aria-pressed"),"true");
+        assert.equal(await mount.locator('select[name="period"]').inputValue(),"1");
+        const free=mount.locator('button[data-free]');
+        await free.click();
+        assert.equal(await mount.locator('select[name="priceFilter"]').inputValue(),"free");
+        await free.click();
+        assert.equal(await mount.locator('select[name="priceFilter"]').inputValue(),"");
+        assert.equal(await page.locator(".lokal-nav [aria-current=page]").count(),1);
+        await page.screenshot({path:"/tmp/paradisoslo-v2-"+label+"-"+file+".png",fullPage:false});
+        
         await mount.locator('select[name="period"]').selectOption("all");
         await mount.locator('select[name="district"]').selectOption("Gamle Oslo");
         await mount.locator('select[name="category"]').selectOption("Fotball og idrett");
