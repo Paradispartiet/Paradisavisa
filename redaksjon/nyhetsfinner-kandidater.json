@@ -1,0 +1,477 @@
+{
+  "schema": "paradisavisa.nyhetsfinner.v1",
+  "rounds": [
+    {
+      "id": "2026-12-18-etterarbeid",
+      "date": "2026-12-18",
+      "note": "Import av to tidligere rapporter og oppfølgingsspor. Kildelenker er videreført som tips, ikke kontrollert i denne importen."
+    }
+  ],
+  "candidates": [
+    {
+      "id": "sosiale-medier-20261218",
+      "title": "Aldersgrense for sosiale medier",
+      "category": "Teknologi",
+      "format": "nyhet",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "mulig oppdatering",
+      "verification": "uavklart",
+      "next": "Undersøk lovforslag, alderskontroll og tidligere dekning.",
+      "sources": [
+        "https://www.regjeringen.no/no/dokumenter/prop.-40-l-20262027/id3197528/"
+      ],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "fjernvarme-20261218",
+      "title": "Sikkerheten i Oslos fjernvarmenett",
+      "category": "ParadisOslo",
+      "format": "nyhet",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "kandidat",
+      "verification": "uavklart",
+      "next": "Undersøk lekkasjer, korrosjon og granskning.",
+      "sources": [
+        "https://www.hafslund.no/no/om-oss/presse/korrosjon-i-ror-kan-ligge-bak-begge-lekkasjene"
+      ],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "barnevern-20261218",
+      "title": "Barnevern og psykisk helse",
+      "category": "Arbeidsliv/velferd",
+      "format": "nyhet",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "kandidat",
+      "verification": "uavklart",
+      "next": "Kontroller SSB-tall og hva kontakt med tjenestene innebærer.",
+      "sources": [
+        "https://www.ssb.no/sosiale-forhold-og-kriminalitet/barne-og-familievern/statistikk/barnevern/artikler/eitt-av-tre-barn-i-barnevernet-far-ogsa-hjelp-fra-psykisk-helsevern"
+      ],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "rente-20261218",
+      "title": "Norges Banks rentebeslutning",
+      "category": "Økonomi",
+      "format": "nyhet",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "mulig oppdatering",
+      "verification": "uavklart",
+      "next": "Kontroller rentebeslutning og renteutsikter; vurder oppdatering av inflasjonsartikkel.",
+      "sources": [
+        "https://www.norges-bank.no/tema/pengepolitikk/Rentemoter/2026/desember-2026/"
+      ],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "ukraina-eu-20261218",
+      "title": "Ukrainas EU-forhandlinger",
+      "category": "Utenriks",
+      "format": "nyhet",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "kandidat",
+      "verification": "uavklart",
+      "next": "Kontroller forhandlingsstatus og ukrainske reaksjoner.",
+      "sources": [
+        "https://www.consilium.europa.eu/el/press/press-releases/2026/12/18/enlargement-eu-opens-accession-negotiations-with-ukraine-on-the-remaining-two-clusters/"
+      ],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "kollektiv-beskyttelse-20261218",
+      "title": "Varighet av kollektiv beskyttelse",
+      "category": "Innenriks",
+      "format": "nyhet",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "kandidat",
+      "verification": "uavklart",
+      "next": "Skille lovforslag fra vedtak og individuelt opphold.",
+      "sources": [
+        "https://www.regjeringen.no/no/aktuelt/videreforing-av-midlertidig-kollektiv-beskyttelse-for-fordrevne-fra-ukraina/id3197756/"
+      ],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "russland-sanksjoner-20261218",
+      "title": "EUs sanksjoner mot Russland",
+      "category": "Utenriks",
+      "format": "nyhet",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "kandidat",
+      "verification": "uavklart",
+      "next": "Kontroller vedtak og norsk gjennomføring.",
+      "sources": [
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
+      ],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "strandsone-20261218",
+      "title": "Tilgangen til strandsonen i Oslo og Norge",
+      "category": "Klima/natur",
+      "format": "nyhet",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "kandidat",
+      "verification": "uavklart",
+      "next": "Kontroller definisjoner, arealtall og lokale konsekvenser.",
+      "sources": [
+        "https://www.ssb.no/natur-og-miljo/areal/statistikk/byggeaktivitet-i-strandsonen/artikler/69-prosent-av-strandsonen-er-tilgjengelig"
+      ],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "arbeidsledighet-20261218",
+      "title": "Arbeidsledighet i desember",
+      "category": "Arbeidsliv/velferd",
+      "format": "notis",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "kandidat",
+      "verification": "uavklart",
+      "next": "Kontroller NAV-tall, sesongjustering og unge.",
+      "sources": [
+        "https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/nyheter/stabil-arbeidsledighet-i-desember"
+      ],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "forbruk-20261218",
+      "title": "Norsk forbruk i europeisk perspektiv",
+      "category": "Økonomi",
+      "format": "nyhet",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "kandidat",
+      "verification": "uavklart",
+      "next": "Kontroller faktisk konsum, prisnivå og fordelingsforskjeller.",
+      "sources": [
+        "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/sammenlikning-av-prisniva-i-europa/artikler/norske-husholdninger-pa-topp-tre-i-forbruk-i-europa"
+      ],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "trandum-20261218",
+      "title": "Driftsansvar for Trandum",
+      "category": "Innenriks",
+      "format": "nyhet",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "kandidat",
+      "verification": "uavklart",
+      "next": "Kontroller dato, ansvar og rettssikkerhet.",
+      "sources": [
+        "https://www.regjeringen.no/no/aktuelt/kriminalomsorgen-overtar-driften-av-utlendingsinternatet/id3198023/"
+      ],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "frivillighet-20261218",
+      "title": "Lovforslag om Frivillighetsregisteret",
+      "category": "Kultur",
+      "format": "nyhet",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "kandidat",
+      "verification": "uavklart",
+      "next": "Kontroller høring, frister og organisasjonenes reaksjoner.",
+      "sources": [
+        "https://www.regjeringen.no/no/aktuelt/forslag-til-ny-lov-vil-gjore-det-enklere-for-frivilligheten/id3197599/"
+      ],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "lifewood-20261218",
+      "title": "Forskning på boligblokker i tre",
+      "category": "Teknologi",
+      "format": "nyhet",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "kandidat",
+      "verification": "uavklart",
+      "next": "Kontroller tilsagn, prosjektmål og klimaregnskap.",
+      "sources": [
+        "https://www.regjeringen.no/no/aktuelt/lifewood-far-rundt-60-millioner-kroner-til-apen-plattform-for-boligblokker-i-tre/id3197946/"
+      ],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "taiz-20261218",
+      "title": "Humanitær tilgang i Taiz",
+      "category": "Utenriks",
+      "format": "nyhet",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "kandidat",
+      "verification": "uavklart",
+      "next": "Innhent direkte FN-kilde før faktapåstander brukes.",
+      "sources": [],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "valerenga-20261218",
+      "title": "Vålerenga–Lillehammer",
+      "category": "Sport",
+      "format": "notis",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "kandidat",
+      "verification": "uavklart",
+      "next": "Kontroller offisielt kampresultat og dato.",
+      "sources": [],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "selvkjorende-20261218",
+      "title": "Selvkjørende kollektivtransport i Oslo",
+      "category": "ParadisOslo",
+      "format": "nyhet",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "kandidat",
+      "verification": "uavklart",
+      "next": "Kontroller kommunal saksstatus.",
+      "sources": [
+        "https://aktuelt.oslo.kommune.no/saker-i-byrad-17-desember"
+      ],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "pip-20261218",
+      "title": "Piknik i Parken – framtidige rammer",
+      "category": "ParadisOslo",
+      "format": "nyhet",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "kandidat",
+      "verification": "uavklart",
+      "next": "Innhent bydelsvedtak og arrangørens svar.",
+      "sources": [],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "juleferie-20261218",
+      "title": "Juleferietilbud i Oslo",
+      "category": "ParadisOslo",
+      "format": "feature",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "mulig oppdatering",
+      "verification": "uavklart",
+      "next": "Vurder oppdatering av eksisterende juleferiedekning.",
+      "sources": [
+        "https://aktuelt.oslo.kommune.no/juleferietips-for-barn-og-unge-i-oslo-2026"
+      ],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "meta-ofcom-20261218",
+      "title": "Meta og britisk medietilsyn",
+      "category": "Teknologi",
+      "format": "nyhet",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "mulig oppdatering",
+      "verification": "uavklart",
+      "next": "Finn rettsavgjørelse og Ofcoms uttalelse; vurder eksisterende plattformartikkel.",
+      "sources": [],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "lampedusa-20261218",
+      "title": "Meldinger om forlis ved Lampedusa",
+      "category": "Utenriks",
+      "format": "nyhet",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "kandidat",
+      "verification": "uavklart",
+      "next": "Kontroller kystvaktens oppdaterte tall; ikke bruk foreløpige dødstall som endelige.",
+      "sources": [
+        "https://apnews.com/article/4b4b13eebd07c77adb22ecf8a559739d"
+      ],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "russland-rekruttering-20261218",
+      "title": "Sørøstasiatiske arbeidssøkere og russisk militærrekruttering",
+      "category": "Utenriks",
+      "format": "feature",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "kandidat",
+      "verification": "uavklart",
+      "next": "Finn original reportasje og dokumentasjon; innhent motpartens svar.",
+      "sources": [],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "afd-20261218",
+      "title": "Tysk juridisk prosess rundt AfD",
+      "category": "Utenriks",
+      "format": "nyhet",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "mulig oppdatering",
+      "verification": "uavklart",
+      "next": "Finn forbundsrådets vedtak; skille utredning fra forbud. Oppdater eksisterende artikkel.",
+      "sources": [
+        "https://www.deutschlandfunk.de/entscheidung-ueber-pruefung-der-chancen-eines-afd-verbotsverfahrens-110.html"
+      ],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "fransk-budsjett-20261218",
+      "title": "Fransk finansråd og budsjettrisiko",
+      "category": "Økonomi",
+      "format": "notis",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "kandidat",
+      "verification": "uavklart",
+      "next": "Finn finansrådets originaluttalelse og aktuell budsjettstatus.",
+      "sources": [],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "filippinene-20261218",
+      "title": "Rettssak og politisk utvikling på Filippinene",
+      "category": "Utenriks",
+      "format": "nyhet",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "kandidat",
+      "verification": "uavklart",
+      "next": "Kontroller dom, hvem den gjelder og gjeldende embetsstatus.",
+      "sources": [],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "rom-brygging-20261218",
+      "title": "Japansk bryggeforsøk i verdensrommet",
+      "category": "Teknologi",
+      "format": "notis",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "kandidat",
+      "verification": "uavklart",
+      "next": "Finn forskningsinstitusjon og forsøkets status.",
+      "sources": [],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "kultur-resept-20261218",
+      "title": "Kultur på resept i norske kommuner",
+      "category": "Kultur",
+      "format": "feature",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "kandidat",
+      "verification": "uavklart",
+      "next": "Kontroller forsøkskommuner og uavhengig effektevaluering.",
+      "sources": [
+        "https://kulturoghelse.no/artikkel/2026/12/kultur-pa-resept-er-testet-ut-i-norge/"
+      ],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "makrell-20261218",
+      "title": "Foreløpig makrellkvote for 2027",
+      "category": "Klima/natur",
+      "format": "nyhet",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "kandidat",
+      "verification": "uavklart",
+      "next": "Finn direkte kvotevedtak og bestandsråd.",
+      "sources": [],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "lyd-bilde-20261218",
+      "title": "Styreoppnevning i Fond for lyd og bilde",
+      "category": "Kultur",
+      "format": "notis",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "kandidat",
+      "verification": "uavklart",
+      "next": "Finn direkte oppnevningsmelding.",
+      "sources": [],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "justisbudsjett-20261218",
+      "title": "Justisbudsjettet 2027",
+      "category": "Innenriks",
+      "format": "nyhet",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "oppfølgingsspor",
+      "verification": "uavklart",
+      "next": "Kontroller Stortingets behandling og faktiske vedtak.",
+      "sources": [],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "svalbardbudsjett-20261218",
+      "title": "Svalbardbudsjettet 2027",
+      "category": "Innenriks",
+      "format": "nyhet",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "oppfølgingsspor",
+      "verification": "uavklart",
+      "next": "Kontroller behandling og budsjettvedtak.",
+      "sources": [],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "petroleumsforskning-20261218",
+      "title": "Effektstudie om petroleumsforskning",
+      "category": "Teknologi",
+      "format": "nyhet",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "oppfølgingsspor",
+      "verification": "uavklart",
+      "next": "Finn studien og uavhengig metodevurdering.",
+      "sources": [],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "ensomhet-20261218",
+      "title": "Røde Kors og ensomhet i Oslo",
+      "category": "ParadisOslo",
+      "format": "feature",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "oppfølgingsspor",
+      "verification": "uavklart",
+      "next": "Kontroller markering og innhent berørte stemmer.",
+      "sources": [],
+      "publication": "ikke publisert"
+    },
+    {
+      "id": "skeiv-ungdom-20261218",
+      "title": "Kulturdepartementet og Skeiv Ungdom",
+      "category": "Innenriks",
+      "format": "nyhet",
+      "found": "2026-12-18",
+      "round": "2026-12-18-etterarbeid",
+      "kind": "oppfølgingsspor",
+      "verification": "uavklart",
+      "next": "Kontroller møte og eventuelle konkrete tiltak.",
+      "sources": [],
+      "publication": "ikke publisert"
+    }
+  ]
+}
