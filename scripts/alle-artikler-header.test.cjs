@@ -16,6 +16,9 @@ test("Alle publiserte HTML-artikler har fungerende felles toppmeny eller statisk
    assert.equal((html.match(/class="avisa-article-fallback"/g)||[]).length,1,name+": manglende eller duplisert fallback");
    assert.match(html,/<details class="pa-menu">/,name+": meny må virke uten JS");
    assert.match(html,/<nav aria-label="Hovedmeny">/);
+   const menu=html.match(/<nav aria-label="Hovedmeny">([\s\S]*?)<\/nav>/)?.[1];
+   const source=header.match(/<nav id="avis-hovedmeny"[^>]*>([\s\S]*?)<\/nav>/)?.[1];
+   assert.equal(menu,source.replace(/href="/g,'href="../'),name+": reservemenyen avviker fra felles meny");
    for(const href of canonical)assert.ok(html.includes('href="../'+href+'"'),name+": mangler navigasjonslenken "+href);
   }
  }

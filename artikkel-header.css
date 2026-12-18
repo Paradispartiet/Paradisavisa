@@ -114,3 +114,25 @@ body:has(> #header-placeholder > .avisa-article-fallback)>header:not(.avisa-arti
  .avisa-artikkel-injisert .avisa-menu:not([hidden]):has(.avis-menygruppe){gap:.5rem!important}
  .avisa-artikkel-injisert .avis-menygruppe>a{min-height:44px}
 }
+
+/* Statisk reservemeny har samme grupper som den felles menyen. */
+.avisa-article-fallback .pa-menu>nav:has(.avis-menygruppe){
+ gap:.85rem 1rem!important;align-items:start;max-height:min(75vh,calc(100dvh - 6rem));
+ overflow-y:auto;overscroll-behavior:contain;
+}
+.avisa-article-fallback .avis-menygruppe{min-width:0;padding:.3rem 0 .45rem;border-bottom:1px solid #393529}
+.avisa-article-fallback .avis-menygruppe-tittel{
+ margin:0 0 .3rem!important;padding:.2rem .5rem!important;color:#ffda58!important;
+ font:600 .7rem/1.35 system-ui,sans-serif!important;letter-spacing:.075em;text-transform:uppercase;
+}
+.avisa-article-fallback .avis-menygruppe>a{
+ display:block!important;color:#eeeae2!important;background:transparent!important;
+ font:600 .88rem/1.35 system-ui,sans-serif!important;text-decoration:none!important;
+ margin:0!important;padding:.44rem .5rem!important;min-height:2.1rem;border:0!important;
+ overflow-wrap:anywhere;white-space:normal!important;
+}
+.avisa-article-fallback .avis-menygruppe>a:hover{background:#27251d!important;color:#ffe48a!important}
+@media(max-width:700px){
+ .avisa-article-fallback .pa-menu>nav:has(.avis-menygruppe){gap:.5rem!important}
+ .avisa-article-fallback .avis-menygruppe>a{min-height:44px}
+}
