@@ -54,6 +54,37 @@ const server=http.createServer((req,res)=>{
   });
 });
 const check=(ok,what)=>{if(!ok){errors.push(what);console.error("AVVIK: "+what);}};
+// Atlaslenker er sekundær navigasjon, ikke innholdsbokser.
+async function checkAtlasNavigation(page,base,label){
+  await page.goto(base+"/index.html",{waitUntil:"domcontentloaded"});
+  const pairs=[["nyhetshjul","nyheter.html#innenriks","samfunnsatlas.html"],["utenrikshjul","nyheter.html#utenriks","konfliktatlas.html"],["kulturhjul","kultur.html","kunstatlas.html"],["sportshjul","sport.html","sportsstatistikk.html"]];
+  check(await page.locator(".avis-atlaslenke").count()===pairs.length,label+": fire atlaslenker");
+  check(await page.locator(".atlas-link").count()===0,label+": gamle atlasbokser finnes");
+  for(const [id,archive,destination] of pairs){
+    const header=page.locator("#"+id+" > .avis-seksjonshode");
+    const primary=header.locator(".avis-seksjonslenke");
+    const secondary=header.locator(".avis-atlaslenke");
+    check(await primary.count()===1&&await secondary.count()===1,label+": lenkegruppe "+id);
+    if(await primary.count()!==1||await secondary.count()!==1)continue;
+    check(await primary.isVisible()&&await secondary.isVisible(),label+": synlighet "+id);
+    check(await primary.getAttribute("href")===archive&&await secondary.getAttribute("href")===destination,label+": riktige mål "+id);
+    const g=await header.evaluate(h=>{
+      const a=h.querySelector(".avis-seksjonslenke"),b=h.querySelector(".avis-atlaslenke"),t=h.querySelector(".avis-seksjonsidentitet");
+      const x=a.getBoundingClientRect(),y=b.getBoundingClientRect(),z=t.getBoundingClientRect(),style=getComputedStyle(b);
+      return {above:x.bottom<=y.top+1,aligned:Math.abs(x.right-y.right)<=2,within:y.right<=innerWidth+1&&y.left>=0,noOverlap:z.right<=Math.min(x.left,y.left)+1,smaller:parseFloat(style.fontSize)<parseFloat(getComputedStyle(a).fontSize),unboxed:["Top","Right","Bottom","Left"].every(k=>parseFloat(style["border"+k+"Width"])===0)&&style.backgroundColor==="rgba(0, 0, 0, 0)"};
+    });
+    for(const [key,value] of Object.entries(g))check(value,label+": atlasplassering "+id+" / "+key);
+    await header.screenshot({path:path.join(output,"atlas-"+label+"-"+id+".png")});
+    check((await page.request.get(base+"/"+destination)).ok(),label+": atlasets målside "+destination);
+  }
+  for(const archive of ["nyheter.html","kultur.html","sport.html"]){
+    await page.goto(base+"/"+archive,{waitUntil:"domcontentloaded"});
+    check(await page.locator("main .atlas-link,main .avis-atlaslenke").count()===0,label+": ingen atlasbokser i "+archive);
+    for(const [, ,destination] of pairs)check(await page.locator('main a[href="'+destination+'"]').count()===0,label+": ingen atlaslenke i "+archive+" til "+destination);
+  }
+  console.log(label+": atlasnavigasjon kontrollert i fire seksjoner og tre arkivfiler.");
+}
+
 // Språk er en offentlig underseksjon, men utkast skal ikke lekke inn i den.
 async function checkSprak(page,base,label){
   const culture=JSON.parse(fs.readFileSync(path.join(root,"Kulturhjul.json"),"utf8"));
@@ -214,6 +245,7 @@ async function run(){
         }});
       });
       page.on("pageerror",err=>errors.push(label+": JavaScript-feil: "+err.message));
+      await checkAtlasNavigation(page,base,label);
       await page.goto(base+"/index.html",{waitUntil:"domcontentloaded"});
       await page.locator(".nav-toggle:not([hidden])").waitFor({timeout:12000});
       const title=page.locator(".avis-identitet h1");
@@ -1203,6 +1235,7 @@ async function run(){
     ipadPage.on("pageerror",err=>errors.push("ipad: JavaScript-feil: "+err.message));
     await ipad.route("https://fonts.googleapis.com/**",route=>route.abort());
     await ipad.route("https://fonts.gstatic.com/**",route=>route.abort());
+    await checkAtlasNavigation(ipadPage,base,"ipad");
     await checkSprak(ipadPage,base,"ipad");
     await ipad.close();
 
