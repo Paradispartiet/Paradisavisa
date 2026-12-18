@@ -25,6 +25,24 @@ expect(home.includes('class="tittellinje avis-topp avis-masthead"'),"Klassisk av
 expect(home.includes('aria-controls="avis-hovedmeny"'),"Menyknappen mangler");
 expect(/href="avisdesign\.css\?v=\d+"/.test(home),"Forsiden mangler redaksjonelt designsystem");
 expect(home.includes('class="avis-ledergrid"'),"Forsiden mangler definert hovedsak");
+
+/* Menyboksene må ha samme lenker og gruppeinndeling. */
+const menuMarkup=html=>html.match(/<nav id="avis-hovedmeny"[\s\S]*?<\/nav>/)?.[0]||"";
+const homeMenu=menuMarkup(home);
+expect(!!homeMenu&&homeMenu===menuMarkup(read("header.html")),"Forside og felles header har ulikt menyinnhold");
+const groups=[...homeMenu.matchAll(/class="avis-menygruppe-tittel">([^<]+)</g)].map(m=>m[1]);
+expect(groups.length===6,"Menyboks mangler tematiske grupper");
+const menuLinks=[...homeMenu.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g)].map(m=>m[1]);
+expect(menuLinks.length===new Set(menuLinks).size,"Menyboks har dupliserte lenker");
+for(const required of ["nyhetsfinner.html","nyhetsstats.html","konfliktatlas.html","samfunnsatlas.html","kunstatlas.html","verdiatlas.html","sportsstatistikk.html","ideologimeter.html","verdiprofil.html","verdikonflikter.html","paradisoslo.html","kulturkalender.html","nyheter.html","kultur.html","sport.html","notiser.html","paradisradio.html","skriv-innlegg.html","kontakt.html","sprak.html","index.html#nyhetshjul","index.html#utenrikshjul","index.html#nyhetshjul2","index.html#sportshjul","index.html#kulturhjul","index.html#kommentarer","index.html#debatt"]){
+  expect(menuLinks.includes(required),"Menyboks mangler "+required);
+}
+for(const target of menuLinks){
+  const [file,fragment]=target.split("#");
+  const markup=read(file);
+  if(fragment)expect(markup.includes('id="'+fragment+'"'),"Menylenke mangler anker: "+target);
+}
+
 const design=read("avisdesign.css");
 expect(design.includes("grid-row:1/span 2"),"Hovedsaken mangler stor layout på PC");
 expect(design.includes("grid-template-columns:minmax(0,1fr)"),"Mobiloppsettet mangler enkeltkolonne");
