@@ -1,4 +1,4 @@
-# Paradisavisa – Nyhetsfinner 1.0
+# Paradisavisa – Nyhetsfinner 2.0
 
 Vedtaksgrunnlag: redaksjonens bestilling 18. desember 2026. Supplerer [redaksjonsplanen](../REDAKSJONSPLAN.md) og [notisrutinen](NOTISRUTINE.md). Nyhetsfinner finner og prioriterer saker; den godkjenner eller publiserer ikke automatisk.
 
@@ -31,10 +31,18 @@ Kildelisten er et startpunkt, ikke en uttømmende liste. Loggfør utilgjengelige
 - [ ] Spør hvem som berøres, hva som endres, hva som mangler og hvilke stemmer som bør høres.
 - [ ] Klassifiser: notis (kort faktanyhet), nyhet (ny dokumentert hendelse), feature (fordypende journalistikk), kommentar (redaksjonell vurdering), debatt (meningsinnlegg).
 - [ ] Lever 8–15 kandidater dersom grunnlaget finnes; ingen kunstig kvote. Marker hvilke som er nye, oppfølging eller ubekreftet.
-- [ ] Velg de viktigste til videre research og ordinær individuell godkjenningsflyt. Ikke endre offentlig feed eller status automatisk.
+- [ ] Registrer alle reelle kandidater og oppfølgingsspor i kandidatregisteret, også når de ikke er blant de 8–15 prioriterte. Behold stabil ID ved oppdatering.
+- [ ] Redaktøren velger hvilke saker som skal videre til hovedavisa. Utvalg er ikke godkjenning. Ikke endre offentlig feed eller publiseringsstatus automatisk.
 
 ## Rapportformat
 For hver kandidat: stabil hendelsesnøkkel, foreslått tittel, kategori, sjanger, hendelsesdato, kildedato, fakta, hvorfor saken angår leseren, direkte kildelenker, status (bekreftet / delvis / uavklart), prioritet og neste journalistiske steg. Rapporter dessuten hvilke kildeområder som ble sjekket, hva som ikke kunne kontrolleres, og hva som følges opp neste gang.
 
 ## Redaksjonelle sperrer
 Ingen oppdiktede fakta, intervjuer, sitater, resultater eller bilder. Skill forslag fra vedtak og gjennomføring, nyhetsdato fra rapportdato, og fakta fra tolkning. Ved alvorlige beskyldninger: vurder samtidig imøtegåelse. Følg [artikkelstandarden](ARTIKKELSTANDARD.md) og [bildehåndboken](BILDEHANDBOK.md). Ingen automatisk publisering av uverifiserte kandidater. Teknisk CI er ikke faktasjekk.
+
+## Redaksjonell innboks og utvalg
+
+- [Nyhetsfinner](../nyhetsfinner.html) viser det separate [kandidatregisteret](nyhetsfinner-kandidater.json). Nye runder skal utvide dette, ikke erstatte tidligere kandidater. Kildehull må fremgå; gamle rapporter importeres som uavklarte inntil originalkontroll er dokumentert.
+- Redaktøren kan velge, avvente eller nullstille. Valg lagres lokalt og kan eksporteres/importeres som JSON. Eksporten inneholder stabile ID-er og beslutninger; den gir aldri publiseringsgodkjenning.
+- Utvalgte saker overføres etter individuell kildekontroll og redaksjonell godkjenning via den eksisterende artikkel- eller notisrutinen. Ikke opprett et parallelt offentlig register.
+- En statisk side med noindex er ikke tilgangsbeskyttet. Ingen konfidensielle opplysninger, private kildenavn eller upubliserte alvorlige beskyldninger i kandidatregisteret. Permanent delt utvalg krever autorisert lagring.
