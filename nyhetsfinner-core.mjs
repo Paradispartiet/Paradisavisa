@@ -30,3 +30,19 @@ export function importDecisions(rows,packet){
  const ignored=Object.keys(packet.decisions).length-Object.keys(decisions).length;
  return {decisions,ignored};
 }
+
+/* A new round appends events; revisiting an event updates the same stable ID. */
+export function appendRound(current,round,incoming){
+ validateRegister(current);
+ if(!Array.isArray(incoming)||!round?.id||current.rounds.some(x=>x.id===round.id))throw Error("Ugyldig eller allerede registrert runde");
+ const byId=new Map(current.candidates.map(r=>[r.id,r]));
+ const seen=new Set();
+ for(const candidate of incoming){
+  if(!candidate?.id||seen.has(candidate.id)||candidate.publication!=="ikke publisert")throw Error("Ugyldig kandidat i ny runde");
+  seen.add(candidate.id);
+  const previous=byId.get(candidate.id);
+  if(previous&&candidate.found!==previous.found)throw Error("Første funndato kan ikke endres: "+candidate.id);
+  byId.set(candidate.id,{...previous,...candidate,round:round.id,roundHistory:[...new Set([...(previous?.roundHistory||[previous?.round].filter(Boolean)),round.id])],publication:"ikke publisert"});
+ }
+ return validateRegister({...current,rounds:[...current.rounds,round],candidates:[...byId.values()]});
+}
