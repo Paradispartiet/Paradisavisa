@@ -5,6 +5,7 @@ on:
       - 'nyhetsfinner*'
       - 'redaksjon/nyhetsfinner-kandidater.json'
       - 'tests/nyhetsfinner.test.mjs'
+      - 'scripts/nyhetsfinner-browser.cjs'
       - '.github/workflows/nyhetsfinner.yml'
   workflow_dispatch:
 permissions:
@@ -19,3 +20,12 @@ jobs:
           node-version: '22'
       - run: node --check nyhetsfinner.mjs
       - run: node --test tests/nyhetsfinner.test.mjs
+      - run: npm install --no-save playwright@1.56.1
+      - run: npx playwright install --with-deps --only-shell chromium
+      - run: node scripts/nyhetsfinner-browser.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nyhetsfinner-browser
+          path: qa-screenshots/nyhetsfinner-*.png
+          if-no-files-found: ignore
