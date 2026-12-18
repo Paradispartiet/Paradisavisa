@@ -46,3 +46,7 @@ Ingen oppdiktede fakta, intervjuer, sitater, resultater eller bilder. Skill fors
 - Redaktøren kan velge, avvente eller nullstille. Valg lagres lokalt og kan eksporteres/importeres som JSON. Eksporten inneholder stabile ID-er og beslutninger; den gir aldri publiseringsgodkjenning.
 - Utvalgte saker overføres etter individuell kildekontroll og redaksjonell godkjenning via den eksisterende artikkel- eller notisrutinen. Ikke opprett et parallelt offentlig register.
 - En statisk side med noindex er ikke tilgangsbeskyttet. Ingen konfidensielle opplysninger, private kildenavn eller upubliserte alvorlige beskyldninger i kandidatregisteret. Permanent delt utvalg krever autorisert lagring.
+
+### Import av nye runder
+
+En rundefil inneholder `round` (id, date, note) og `candidates` med kandidatfeltene fra registeret. Kjør `node scripts/importer-nyhetsrunde.mjs rundefil.json` for tørrkjøring og legg til `--write` for å oppdatere registeret i arbeidsgrenen. Behold eksisterende ID og første funndato for oppfølginger. Importen avviser duplikat-ID, gjentatt runde og publiseringsstatus. Den endrer aldri hovedavisas artikkel- eller notisregister. Dette er en teknisk import, ikke en faktasjekk. Ikke legg private redaksjonelle valg i det offentlige repoet.
