@@ -75,6 +75,8 @@ const server=http.createServer((req,res)=>{
         const bounds=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth}));
         assert.ok(bounds.width<=bounds.viewport+4,label+" "+file+" horisontalt overløp");
         if(file==="paradisoslo.html"){
+          const districtGrid=page.locator("[data-bydel-grid]");await districtGrid.locator("button").first().waitFor();assert.equal(await districtGrid.locator("button").count(),16);const bjerke=districtGrid.locator('button[data-district-name="Bjerke"]');await bjerke.click();const districtProfile=page.locator("[data-bydel-profile]");assert.ok(await districtProfile.isVisible());assert.equal(await districtProfile.locator("h3").textContent(),"Bjerke");await districtProfile.getByRole("button",{name:"Se kulturprogram"}).click();assert.equal(await mount.locator('select[name="district"]').inputValue(),"Bjerke");assert.deepEqual(await cards.locator("h3").allTextContents(),filterEvents(data.events,{today:"2026-12-13",period:"7",district:"Bjerke",city:"Oslo"}).map(e=>e.title));await districtProfile.getByRole("button",{name:"Se lokale nyhetstips"}).click();assert.equal(await page.locator("[data-news-district]").inputValue(),"Bjerke");await districtProfile.locator(".bydel-lukk").click();assert.equal(await districtProfile.isVisible(),false);
+
           const n=page.locator("[data-oslo-nyheter]");
           await n.locator('[data-news-district] option[value="Søndre Nordstrand"]').waitFor({state:"attached"});
           await n.locator("[data-news-district]").selectOption("Søndre Nordstrand");
