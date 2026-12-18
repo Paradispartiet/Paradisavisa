@@ -18,7 +18,7 @@ export async function verifyNavPilot(d,loadBytes,cryptoImpl=globalThis.crypto){
  const prior=JSON.parse(await verified("medieobservatorium/ideology-pilot-2026-12-14.json",d.pilot_blob));
  let earlier=null;
  if(expanded){
-  const priorBlobs={2:"0798e0b0f0df9324d901911f1b7249b651315a9e",3:"1616a6c9cec009e1bccc8ad392b321eb7e466be7",4:"5e8d669706bad787c97931218dbe816005fb869a",5:"9fbf52988dcac5899a22853536b302698af46ba3",6:"3593cbfea12221f66441381bdc188dd8f804c31b"};
+  const priorBlobs={2:"2f770f6c413419576717f5e75795340b2372248b",3:"a21ca56bf7f66d0b8b3335c36f7de7adabb0f4eb",4:"08529ac3cb7b15baf4dec353b87727031158d73c",5:"b94fa80f6b2370b033a9ce37b71e78b1d609b217",6:"ba2689ee1960a6e7911666c00d95dc7c5f79ebfe"};
   ok(d.previous?.path==="medieobservatorium/verdiprofil-nav-pilot-v"+(version-1)+".json"&&d.previous.blob===priorBlobs[version],"Ukjent tidligere pilotversjon");
   earlier=JSON.parse(await verified(d.previous.path,d.previous.blob));
   ok(earlier.articles.length===d.articles.length&&earlier.pilot_blob===d.pilot_blob,"Tidligere pilotgrunnlag avviker");

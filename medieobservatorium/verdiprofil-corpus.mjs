@@ -1,8 +1,8 @@
 // V50: kilderegister og produksjonskø, ikke automatisk omkoding.
 const SOURCES={
  pilot:["pilot-2026-12-14","a9977da949c23d64723c26b76c55f6c787a5c858"],
- supplement:["pilot-supplement-2026-12-14","3e1d359043dc3a2b3c2566c0ee6411922a009022"],
- calibration:["calibration-2026-12-14","06aa227a302fb702af26e2f4271581174a537db7"],
+ supplement:["pilot-supplement-2026-12-14","359116ddc9df0ac77caec958187c83bd86fcf889"],
+ calibration:["calibration-2026-12-14","7bc44b5b6c1007bbfd104a875f552cdc3635ac2c"],
  legacy:["ideology-external-pilot-2026-12-14","a4384fe95af0bb07b986ba0f0c1e25ffa897894b"],
  expansion:["ideology-expansion-2026-12-15","293b9c1514d283fdd3a8d170a2fe25917e6e3bcb"],
  access:["ideology-expansion-access-2026-12-15","0522c05c179a9bdcdc34e47859e82fe69d28a33f"],
