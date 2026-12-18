@@ -48,6 +48,15 @@ write(css,read(css)+'\n.nf-menu{position:relative}.nf-menu summary{cursor:pointe
 const validator="scripts/valider-artikler.cjs",val=read(validator);
 assert.ok(val.includes('"nyhetsfinner.html","nyhetsstats.html",'));
 write(validator,val.replace('"nyhetsfinner.html","nyhetsstats.html",','"nyhetsfinner.html","nyhetsstats.html","medieobservatorium.html",'));changed.add(validator);
+// Earlier editorial recategorization is independent of the current menu update.
+const recat="artikler/2026-12-05-sannheten-ligger-ikke-i-midten-20261204.html";
+const legacy="3cb815d9887dd7441ad8d2803e7b97b41f392463";
+const historical=git("cat-file","blob",legacy);
+const recategorized=historical.replace('KULTUR / SPRÅK / KLISJEANALYSE','KOMMENTAR / SPRÅK / KLISJEANALYSE').replace('Paradisavisa · Klisjeanalyse ·','Paradisavisa · Kommentar · Klisjeanalyse ·').replace('<a href="../sprak.html">Til språkseksjonen</a>','<a href="../index.html#kommentarer">Til kommentarene</a>');
+assert.equal(recategorized,original(recat),"Historisk kilde avviker utover dokumentert sjanger og footer");
+register(legacy,hash(read(recat)));
+console.log("Historisk kilde: eksakt kontroll av tidligere sjangerendring og footer, uendret ingress og brødtekst.");
+
 const jsonPaths=git("ls-files","medieobservatorium/*.json").trim().split("\n");
 const sourceChanges=new Set(),baseline=new Map();
 for(const p of jsonPaths){const current=read(p);let old;try{old=original(p)}catch{old=null}baseline.set(p,{current,old});}
