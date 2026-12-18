@@ -1,14 +1,15 @@
+import {validateRegister,normalizeDecisions,exportDecisions,importDecisions} from "./nyhetsfinner-core.mjs";
 const $=id=>document.getElementById(id);
 const key="paradisavisa.nyhetsfinner.selection.v1";
 const el=(tag,text,cls)=>{const n=document.createElement(tag);n.textContent=text;if(cls)n.className=cls;return n;};
-let rows=[],decisions={},persistent=true;
+let rows=[],decisions={},persistent=true,loaded=false;
 try{const saved=JSON.parse(localStorage.getItem(key)||"{}");if(saved&&typeof saved==="object"&&!Array.isArray(saved))decisions=saved;}catch{persistent=false;}
 function save(){try{localStorage.setItem(key,JSON.stringify(decisions));}catch{persistent=false;}}
 function decision(id){return ["selected","deferred"].includes(decisions[id])?decisions[id]:"undecided";}
 function render(){
  const q=$("search").value.trim().toLocaleLowerCase("nb"),cat=$("category").value,f=$("filter").value;
  const chosen=rows.filter(r=>decision(r.id)==="selected");
- $("total").textContent=rows.length;$("chosen").textContent=chosen.length;$("pending").textContent=rows.filter(r=>r.verification!=="bekreftet").length;$("export").disabled=!chosen.length;
+ $("total").textContent=rows.length;$("chosen").textContent=chosen.length;$("pending").textContent=rows.filter(r=>r.verification!=="bekreftet").length;$("export").disabled=!Object.keys(decisions).length;
  const visible=rows.filter(r=>(!cat||cat===r.category)&&(!f||f===decision(r.id))&&(!q||[r.title,r.next,r.category].join(" ").toLocaleLowerCase("nb").includes(q)));
  $("items").replaceChildren();$("status").textContent=visible.length+" av "+rows.length+" saker"+(persistent?"":" · Lokal lagring utilgjengelig; eksporter før du lukker siden.");
  for(const r of visible){
@@ -22,5 +23,6 @@ function render(){
  if(!visible.length)$("items").append(el("p","Ingen saker samsvarer med filteret."));
 }
 for(const id of ["search","category","filter"])$(id).addEventListener("input",render);
-$("export").addEventListener("click",()=>{const selected=rows.filter(r=>decision(r.id)==="selected").map(r=>({...r,editorialDecision:"valgt til behandling",publication:"ikke publisert"}));if(!selected.length)return;const blob=new Blob([JSON.stringify({schema:"paradisavisa.nyhetsfinner.utvalg.v1",exportedAt:new Date().toISOString(),selected},null,2)],{type:"application/json"});const url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="nyhetsfinner-utvalg.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});
-try{const response=await fetch("redaksjon/nyhetsfinner-kandidater.json",{cache:"no-store"});if(!response.ok)throw Error("Registeret kan ikke lastes");const data=await response.json();if(data.schema!=="paradisavisa.nyhetsfinner.v1"||!Array.isArray(data.candidates)||new Set(data.candidates.map(r=>r.id)).size!==data.candidates.length)throw Error("Ugyldig kandidatregister");rows=data.candidates.sort((a,b)=>b.found.localeCompare(a.found));for(const c of [...new Set(rows.map(r=>r.category))].sort()){$("category").append(new Option(c,c));}for(const round of data.rounds||[])$("rounds").append(el("p",round.date+" · "+round.note));render();}catch(e){$("status").textContent="Kunne ikke åpne Nyhetsfinner: "+e.message;}
+$("export").addEventListener("click",()=>{if(!loaded)return;const packet=exportDecisions(rows,decisions,new Date().toISOString());const blob=new Blob([JSON.stringify(packet,null,2)],{type:"application/json"});const url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="nyhetsfinner-utvalg.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});
+$("import").addEventListener("change",async()=>{const f=$("import").files[0];if(!loaded||!f)return;try{if(f.size>1000000)throw Error("Filen er for stor");const incoming=importDecisions(rows,JSON.parse(await f.text()));if(!window.confirm("Importer utvalg? Dette erstatter lokale valg for kjente saker."))return;decisions=incoming.decisions;save();render();$("status").textContent+=" · Utvalg importert"+(incoming.ignored?" · "+incoming.ignored+" ukjente/ugyldige valg ignorert":"");}catch(e){$("status").textContent="Import avvist: "+e.message;}finally{$("import").value="";}});
+try{const response=await fetch("redaksjon/nyhetsfinner-kandidater.json",{cache:"no-store"});if(!response.ok)throw Error("Registeret kan ikke lastes");const data=validateRegister(await response.json());rows=data.candidates.sort((a,b)=>b.found.localeCompare(a.found));decisions=normalizeDecisions(rows,decisions);loaded=true;$("import").disabled=false;for(const c of [...new Set(rows.map(r=>r.category))].sort()){$("category").append(new Option(c,c));}for(const round of data.rounds||[])$("rounds").append(el("p",round.date+" · "+round.note));render();}catch(e){$("status").textContent="Kunne ikke åpne Nyhetsfinner: "+e.message;}
