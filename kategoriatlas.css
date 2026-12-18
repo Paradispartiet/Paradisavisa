@@ -1,1 +1,8 @@
 .atlas-link{border:1px solid currentColor;padding:.8rem;margin:1rem 0}.atlas-link a,.atlas-side a{color:inherit}.atlas-link a{font-weight:bold}.atlas-side .atlas-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem}.atlas-side .atlas-grid section{border:1px solid currentColor;padding:1rem;min-width:0}.atlas-side input,.atlas-side select{box-sizing:border-box;max-width:100%;font:inherit;padding:.6rem;color:inherit;background:transparent;border:1px solid currentColor}.atlas-side select option{color:#111;background:white}.atlas-side li{margin:.7rem 0;overflow-wrap:anywhere}
+
+/* Atlas er sekundær navigasjon under arkivlenken, ikke en egen innholdsboks. */
+.avis-forside .avis-seksjonslenker{display:flex;flex:0 1 auto;min-width:0;flex-direction:column;align-items:flex-end;gap:.18rem;text-align:right}
+.avis-forside #hovedinnhold .avis-seksjon .avis-seksjonslenker .avis-seksjonslenke{margin:0}
+.avis-forside .avis-seksjonslenker .avis-atlaslenke{color:#c8c8c8;font:500 .72rem/1.4 'Inter',system-ui,sans-serif;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+.avis-forside .avis-seksjonslenker .avis-atlaslenke:hover,.avis-forside .avis-seksjonslenker .avis-atlaslenke:focus-visible{color:var(--yellow,#ffd600);text-decoration:underline}
+@media(max-width:600px){.avis-forside .avis-seksjonslenker .avis-atlaslenke{font-size:.68rem}}
