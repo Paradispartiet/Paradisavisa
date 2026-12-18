@@ -6,13 +6,15 @@ on:
       - 'redaksjon/nyhetsfinner-kandidater.json'
       - 'tests/nyhetsfinner.test.mjs'
       - 'scripts/nyhetsfinner-browser.cjs'
+      - 'scripts/importer-nyhetsrunde.mjs'
+      - 'redaksjon/NYHETSFINDER.md'
       - '.github/workflows/nyhetsfinner.yml'
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
