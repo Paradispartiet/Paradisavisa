@@ -83,4 +83,13 @@ for(let i=0;i<40;i++){
  assert.ok(i<39,"Avhengigheter konvergerte ikke");
 }
 for(const p of sourceChanges)assert.equal(cleanSha(read(p)),cleanSha(baseline.get(p).current),p);
+// Only exact pin values are changed, never verifier logic. The JSON records
+// and original article content have already been compared above.
+const codePaths=git("ls-files","medieobservatorium/*.mjs","medieobservatorium/*.js").trim().split("\n");
+for(const p of codePaths){
+ const old=read(p),next=old.replace(/"([a-f0-9]{40})"/g,(match,h)=>'"'+resolve(h)+'"');
+ if(next===old)continue;
+ assert.equal(cleanSha(old),cleanSha(next),p);
+ write(p,next);changed.add(p);console.log("Oppdatert eksisterende kontrollsum i "+p);
+}
 console.log(JSON.stringify({articlesUnchangedOutsideMenu:paths.length,menuPages:paths.length+5,sourceRegistersUpdated:sourceChanges.size,sourceRegisters:[...sourceChanges],changed:[...changed]},null,2));
