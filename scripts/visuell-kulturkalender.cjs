@@ -31,6 +31,8 @@ const server=http.createServer((req,res)=>{
         const mount=page.locator("[data-kalender]");
         await mount.locator('select[name="district"] option[value="Gamle Oslo"]').waitFor({state:"attached"});
         const cards=mount.locator("[data-events] article");
+        const categoryButton=mount.locator("[data-discovery-categories] button").first();await categoryButton.waitFor();const selectedCategory=await categoryButton.getAttribute("data-discovery-value");await categoryButton.click();assert.equal(await mount.locator('select[name="category"]').inputValue(),selectedCategory);assert.deepEqual(await cards.locator("h3").allTextContents(),filterEvents(data.events,{today:"2026-12-13",period:"7",category:selectedCategory,city:file==="paradisoslo.html"?"Oslo":""}).map(e=>e.title));
+        await mount.locator(".kalender-arenaer summary").click();const venueButton=mount.locator("[data-discovery-venues] button").first();const selectedVenue=await venueButton.getAttribute("data-discovery-value");await venueButton.click();assert.equal(await mount.locator('select[name="venue"]').inputValue(),selectedVenue);assert.deepEqual(await cards.locator("h3").allTextContents(),filterEvents(data.events,{today:"2026-12-13",period:"7",venue:selectedVenue,city:file==="paradisoslo.html"?"Oslo":""}).map(e=>e.title));await mount.locator('select[name="venue"]').selectOption("");
         const today=mount.locator('button[data-period="1"]');
         await today.click();
         assert.equal(await today.getAttribute("aria-pressed"),"true");
