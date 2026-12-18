@@ -34,7 +34,7 @@ const groups=[...homeMenu.matchAll(/class="avis-menygruppe-tittel">([^<]+)</g)].
 expect(groups.length===6,"Menyboks mangler tematiske grupper");
 const menuLinks=[...homeMenu.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g)].map(m=>m[1]);
 expect(menuLinks.length===new Set(menuLinks).size,"Menyboks har dupliserte lenker");
-for(const required of ["nyhetsfinner.html","nyhetsstats.html","konfliktatlas.html","samfunnsatlas.html","kunstatlas.html","verdiatlas.html","sportsstatistikk.html","ideologimeter.html","verdiprofil.html","verdikonflikter.html","paradisoslo.html","kulturkalender.html","nyheter.html","kultur.html","sport.html","notiser.html","paradisradio.html","skriv-innlegg.html","kontakt.html","sprak.html","index.html#nyhetshjul","index.html#utenrikshjul","index.html#nyhetshjul2","index.html#sportshjul","index.html#kulturhjul","index.html#kommentarer","index.html#debatt"]){
+for(const required of ["nyhetsfinner.html","nyhetsstats.html","medieobservatorium.html","konfliktatlas.html","samfunnsatlas.html","kunstatlas.html","verdiatlas.html","sportsstatistikk.html","ideologimeter.html","verdiprofil.html","verdikonflikter.html","paradisoslo.html","kulturkalender.html","nyheter.html","kultur.html","sport.html","notiser.html","paradisradio.html","skriv-innlegg.html","kontakt.html","sprak.html","index.html#nyhetshjul","index.html#utenrikshjul","index.html#nyhetshjul2","index.html#sportshjul","index.html#kulturhjul","index.html#kommentarer","index.html#debatt"]){
   expect(menuLinks.includes(required),"Menyboks mangler "+required);
 }
 for(const target of menuLinks){
