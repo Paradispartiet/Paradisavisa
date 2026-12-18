@@ -1,0 +1,15 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {validateRegister,normalizeDecisions,exportDecisions,importDecisions} from "../nyhetsfinner-core.mjs";
+const data=JSON.parse(readFileSync(new URL("../redaksjon/nyhetsfinner-kandidater.json",import.meta.url)));
+const rows=data.candidates,id=rows[0].id,other=rows[1].id;
+test("alle kandidater har unik nøkkel, kategori, gyldig dato og kildestatus",()=>assert.equal(validateRegister(data),data));
+test("duplikat avvises",()=>assert.throws(()=>validateRegister({...data,candidates:[...rows,rows[0]]})));
+test("publisert kandidat avvises",()=>assert.throws(()=>validateRegister({...data,candidates:[{...rows[0],publication:"publisert"}]})));
+test("usikker URL avvises",()=>assert.throws(()=>validateRegister({...data,candidates:[{...rows[0],sources:["javascript:alert(1)"]}]})));
+test("ukjent runde avvises",()=>assert.throws(()=>validateRegister({...data,candidates:[{...rows[0],round:"ukjent"}]})));
+test("utvalg kan ikke gi publiseringsstatus eller godkjenning",()=>{const p=exportDecisions(rows,{[id]:"selected",[other]:"published",unknown:"selected"},"2026-12-18");assert.equal(p.selected.length,1);assert.equal(p.selected[0].publication,"ikke publisert");assert.equal(p.selected[0].verification,rows[0].verification);assert.equal(p.selected[0].godkjent,undefined);});
+test("utvalg og avvent overføres til ny enhet",()=>{const p=exportDecisions(rows,{[id]:"selected",[other]:"deferred"},"2026-12-18");assert.deepEqual(importDecisions(rows,p).decisions,normalizeDecisions(rows,p.decisions));});
+test("import ignorerer ukjente ID-er og manipulerte statuser",()=>{const p=exportDecisions(rows,{[id]:"selected"},"2026-12-18");p.decisions.unknown="selected";p.decisions[other]="published";const a=importDecisions(rows,p);assert.equal(a.ignored,2);assert.equal(a.decisions[id],"selected");assert.equal(a.decisions[other],undefined);});
+test("feil skjema avvises",()=>assert.throws(()=>importDecisions(rows,{schema:"fake",decisions:{}})));
