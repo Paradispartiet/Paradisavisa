@@ -13,6 +13,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if (document.getElementById("nyhetshjul2-grid")) loadNyhetshjul2();
   if (document.getElementById("sportshjul-grid")) loadSportshjul();
   if (document.getElementById("kulturhjul-grid")) loadKulturhjul();
+  if (document.getElementById("forskningshjul-grid")) loadForskningshjul();
   if (document.getElementById("sprakartikler-grid")) loadSprakartikler();
   if (document.getElementById("kommentarhjul-grid")) loadKommentarer();
   if (document.querySelector(".debatt-innlegg")) loadDebatt();
@@ -131,11 +132,11 @@ function loadCategoryArchive() {
   const containers = Array.from(document.querySelectorAll("[data-artikkelkategori]"));
   if (!containers.length) return;
   const type = containers[0].dataset.artikkelkategori;
-  if (!["nyheter", "kultur"].includes(type)) return;
+  if (!["nyheter", "kultur", "forskning"].includes(type)) return;
 
   const sources = type === "kultur"
     ? ["Kulturhjul.json"]
-    : ["Nyhetshjul.json", "Nyhetshjul2.json"];
+    : type === "forskning" ? ["Forskningshjul.json"] : ["Nyhetshjul.json", "Nyhetshjul2.json"];
 
   Promise.all(sources.map(path =>
     fetch(path, { cache: "no-store" }).then(response => {
@@ -146,6 +147,7 @@ function loadCategoryArchive() {
     const seen = new Set();
     const items = groups.flat()
       .filter(x => x && x.url && x.title)
+      .filter(x => type !== "forskning" || isResearchArticle(x))
       .filter(x => {
         if (seen.has(x.url)) return false;
         seen.add(x.url);
@@ -162,7 +164,7 @@ function loadCategoryArchive() {
       container.replaceChildren();
       if (!relevante.length) {
         const empty = document.createElement("p");
-        empty.textContent = "Ingen arkiverte saker i denne kategorien ennå.";
+        empty.textContent = type === "forskning" ? "Ingen publiserte forskningsartikler ennå." : "Ingen arkiverte saker i denne kategorien ennå.";
         container.appendChild(empty);
         continue;
       }
@@ -180,6 +182,7 @@ function loadCategoryArchive() {
         const heading = document.createElement("h3");
         heading.textContent = item.title;
         card.appendChild(heading);
+        if (type === "forskning") appendResearchLabel(card,item);
         if (item.date) {
           const time = document.createElement("time");
           time.className = "arkiv-dato";
@@ -1324,6 +1327,28 @@ function daysSincePublished(date) {
   return Math.floor((today-published)/86400000);
 }
 
+const researchLabels = Object.freeze({
+  forskningsformidling:"Forskningsformidling",
+  analyse:"Forskningsanalyse",
+  hypotese:"Hypotese",
+  "egen-undersokelse":"Egen undersøkelse"
+});
+function isResearchArticle(item) {
+  return !!item && typeof item.title==="string" && item.title.trim() &&
+    typeof item.excerpt==="string" && item.excerpt.trim() &&
+    /^artikler\/[a-z0-9-]+\.html$/.test(item.url || "") &&
+    /^Bilder\/Artikler\/[a-zA-Z0-9_-]+\.(?:webp|png|jpe?g|svg|avif)$/.test(item.image || "") &&
+    !!formatArticleDate(item.date) &&
+    Object.hasOwn(researchLabels,item.forskningstype) &&
+    /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(item.forskningsid || "");
+}
+function appendResearchLabel(card,item) {
+  const label=document.createElement("p");
+  label.className="forskningsmerke";
+  label.textContent=researchLabels[item.forskningstype];
+  card.appendChild(label);
+}
+
 function buildArticleCard(item) {
   const card = document.createElement("a");
   card.className = "hjul-card";
@@ -1355,6 +1380,7 @@ function buildArticleCard(item) {
   const title = document.createElement("h3");
   title.textContent = String(item.title||"");
   card.appendChild(title);
+  if (isResearchArticle(item)) appendResearchLabel(card,item);
 
   const dateText = formatArticleDate(item.date);
   if (dateText) {
@@ -1474,6 +1500,7 @@ function loadArticleFeed(filename, gridId, geografi = null, section = null) {
       if (!Array.isArray(raw)) throw new Error("Uventet format i "+filename);
       const items=raw
         .filter(item=>item && item.url && item.title)
+        .filter(item => filename !== "Forskningshjul.json" || isResearchArticle(item))
         .filter(item => !geografi || item.geografi === geografi)
         .filter(item => !section || (item.seksjon === section && /^artikler\/[a-z0-9-]+\.html$/.test(item.url)))
         .sort((a,b)=>String(b.date||"").localeCompare(String(a.date||"")));
@@ -1489,7 +1516,10 @@ function loadArticleFeed(filename, gridId, geografi = null, section = null) {
         notice.textContent="Ingen publiserte saker i denne kategorien ennå.";
         grid.appendChild(notice);
       }
-      displayFreshness(items,gridId);
+      if (filename === "Forskningshjul.json" && !cards.length) {
+        const status = grid.closest("section")?.querySelector("[data-nyhetsstatus]");
+        if (status) status.textContent = "";
+      } else displayFreshness(items,gridId);
     })
     .catch(err=>{
       console.error(filename+" feilet:",err);
@@ -1497,6 +1527,10 @@ function loadArticleFeed(filename, gridId, geografi = null, section = null) {
       notice.className="seksjonsinfo";
       notice.textContent="Sakene kunne ikke lastes akkurat nå.";
       grid.replaceChildren(notice);
+      if (filename === "Forskningshjul.json") {
+        const status = grid.closest("section")?.querySelector("[data-nyhetsstatus]");
+        if (status) status.textContent = "";
+      }
     });
 }
 
@@ -1509,6 +1543,7 @@ function loadNyhetshjul() {
 function loadNyhetshjul2() { return loadArticleFeed("Nyhetshjul2.json","nyhetshjul2-grid"); }
 function loadSportshjul() { return loadArticleFeed("Sportshjul.json","sportshjul-grid"); }
 function loadKulturhjul() { return loadArticleFeed("Kulturhjul.json","kulturhjul-grid"); }
+function loadForskningshjul() { return loadArticleFeed("Forskningshjul.json","forskningshjul-grid"); }
 function loadSprakartikler() { return loadArticleFeed("Kulturhjul.json","sprakartikler-grid",null,"sprak"); }
 function loadKommentarer() { return loadArticleFeed("kommentarer.json","kommentarhjul-grid"); }
 

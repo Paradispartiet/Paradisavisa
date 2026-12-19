@@ -145,7 +145,8 @@
 .avis-forside :is(#nyhetshjul-grid,#utenrikshjul-grid),
 .avis-forside #nyhetshjul2-grid,
 .avis-forside #sportshjul-grid,
-.avis-forside #kulturhjul-grid,
+.avis-forside #forskningshjul-grid,
+  .avis-forside #kulturhjul-grid,
 .avis-forside #kommentarhjul-grid {
   display:grid;
   grid-template-columns:repeat(3,minmax(0,1fr));
@@ -286,6 +287,7 @@
 @media (min-width:701px) and (max-width:999px) {
   .avis-forside :is(#nyhetshjul-grid,#utenrikshjul-grid),
   .avis-forside #sportshjul-grid,
+  .avis-forside #forskningshjul-grid,
   .avis-forside #kulturhjul-grid,
   .avis-forside #kommentarhjul-grid {
     grid-template-columns:repeat(2,minmax(0,1fr));
@@ -312,6 +314,7 @@
   .avis-forside :is(#nyhetshjul-grid,#utenrikshjul-grid),
   .avis-forside #nyhetshjul2-grid,
   .avis-forside #sportshjul-grid,
+  .avis-forside #forskningshjul-grid,
   .avis-forside #kulturhjul-grid,
   .avis-forside #kommentarhjul-grid {
     grid-template-columns:minmax(0,1fr);
@@ -778,6 +781,7 @@ body.sport-side,body.notiser-side {padding-top:0}
     grid-column: 2;
   }
   .avis-forside #sportshjul-grid,
+  .avis-forside #forskningshjul-grid,
   .avis-forside #kulturhjul-grid,
   .avis-forside #kommentarhjul-grid {
     grid-template-columns: repeat(4,minmax(0,1fr));
@@ -927,3 +931,9 @@ body.sport-side,body.notiser-side {padding-top:0}
 /* Budsjettforliket: behold hele pressefotografiet. */
 .avis-forside #hovedinnhold .hjul-card img[src$="/2026-12-08-statsbudsjettet-2027-20261207-pressekonferanse.webp"],
 .arkiv-side .hjul-card img[src$="/2026-12-08-statsbudsjettet-2027-20261207-pressekonferanse.webp"] {object-fit:contain;object-position:center}
+
+/* Forskning: samme redaksjonelle grid, nøktern sjangermerking. */
+.forskningsmerke{font:600 .85rem/1.4 Inter,system-ui,sans-serif;color:#ffd600;margin:.35rem 0}
+.forskning-side .forskning-program{border-block:1px solid #403d34;padding:1.25rem 0;margin:1.8rem 0 2rem;max-width:65ch}
+.forskning-side .forskning-program p{margin-top:.75rem}
+#forskningshjul-grid > .seksjonsinfo{grid-column:1/-1}

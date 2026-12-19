@@ -34,7 +34,7 @@ const groups=[...homeMenu.matchAll(/class="avis-menygruppe-tittel">([^<]+)</g)].
 expect(groups.length===6,"Menyboks mangler tematiske grupper");
 const menuLinks=[...homeMenu.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g)].map(m=>m[1]);
 expect(menuLinks.length===new Set(menuLinks).size,"Menyboks har dupliserte lenker");
-for(const required of ["nyhetsfinner.html","nyhetsstats.html","medieobservatorium.html","konfliktatlas.html","samfunnsatlas.html","kunstatlas.html","verdiatlas.html","sportsstatistikk.html","ideologimeter.html","verdiprofil.html","verdikonflikter.html","paradisoslo.html","kulturkalender.html","nyheter.html","kultur.html","sport.html","notiser.html","paradisradio.html","skriv-innlegg.html","kontakt.html","sprak.html","index.html#nyhetshjul","index.html#utenrikshjul","index.html#nyhetshjul2","index.html#sportshjul","index.html#kulturhjul","index.html#kommentarer","index.html#debatt"]){
+for(const required of ["nyhetsfinner.html","nyhetsstats.html","medieobservatorium.html","konfliktatlas.html","samfunnsatlas.html","kunstatlas.html","verdiatlas.html","sportsstatistikk.html","ideologimeter.html","verdiprofil.html","verdikonflikter.html","paradisoslo.html","kulturkalender.html","nyheter.html","kultur.html","sport.html","notiser.html","paradisradio.html","skriv-innlegg.html","kontakt.html","sprak.html","forskning.html","index.html#forskningshjul","index.html#nyhetshjul","index.html#utenrikshjul","index.html#nyhetshjul2","index.html#sportshjul","index.html#kulturhjul","index.html#kommentarer","index.html#debatt"]){
   expect(menuLinks.includes(required),"Menyboks mangler "+required);
 }
 for(const target of menuLinks){
@@ -203,12 +203,30 @@ if(fs.existsSync(path.join(root,batchDir,"index.html"))){
 }
 expect(read("kultur.html").includes('href="sprak.html"'),"Kultur mangler inngang til Språk");
 expect(read("sprak.html").includes('id="sprakartikler-grid"'),"Språk mangler offentlig artikkelgrid");
-for(const name of ["Nyhetshjul.json","Nyhetshjul2.json","Kulturhjul.json","Sportshjul.json","kommentarer.json"]){
+expect(home.includes('id="forskningshjul-grid"'),"Forskning mangler forsidegrid");
+expect(read("forskning.html").includes('data-artikkelkategori="forskning"'),"Forskningsarkivet mangler grid");
+for(const name of ["Nyhetshjul.json","Nyhetshjul2.json","Kulturhjul.json","Sportshjul.json","kommentarer.json","Forskningshjul.json"]){
   const src=read(name);
   let feed=[];
   try{feed=JSON.parse(src)}catch(e){errors.push("Ugyldig JSON i "+name)}
   if(!Array.isArray(feed))errors.push("Nyhetsstrøm må være en liste: "+name);
   for(const item of Array.isArray(feed)?feed:[]){
+    if(name==="Forskningshjul.json"){
+      const valid=typeof item.title==="string"&&item.title.trim()&&typeof item.excerpt==="string"&&item.excerpt.trim()&&
+        /^artikler\/[a-z0-9-]+\.html$/.test(item.url||"")&&/^Bilder\/Artikler\/[a-zA-Z0-9_-]+\.(?:webp|png|jpe?g|svg|avif)$/.test(item.image||"")&&
+        /^\d{4}-\d{2}-\d{2}$/.test(item.date||"")&&Number.isFinite(Date.parse(item.date))&&new Date(item.date).toISOString().slice(0,10)===item.date&&
+        ["forskningsformidling","analyse","hypotese","egen-undersokelse"].includes(item.forskningstype)&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(item.forskningsid||"");
+      expect(valid,"Ugyldige forskningsmetadata: "+(item.url||item.title));
+      if(valid){
+        const exists=fs.existsSync(path.join(root,item.url))&&fs.existsSync(path.join(root,item.image));
+        expect(exists,"Forskningsartikkel eller bilde mangler: "+item.url);
+        if(exists){
+          const published=read(item.url);
+          expect(!/REDAKSJONELT UTKAST|<meta[^>]*name="robots"[^>]*noindex/i.test(published),"Utkast i forskning: "+item.url);
+          expect(new Set([...published.matchAll(/<img\b[^>]*?\s+src="([^"]+)"/gi)].map(m=>m[1])).size>=2,"Forskningsartikkel mangler to ulike bilder: "+item.url);
+        }
+      }
+    }
     if(typeof item.url==="string"&&item.url.includes("utkast/"))
       errors.push("Utkast lekket til offentlig nyhetsstrøm: "+name+" "+item.url);
     if(["Nyhetshjul.json","Nyhetshjul2.json"].includes(name) &&
