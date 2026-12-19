@@ -1,6 +1,6 @@
 {
-  "version": 5,
-  "asOf": "2026-12-18",
+  "version": 6,
+  "asOf": "2026-12-19",
   "status": "pilot",
   "method": {
     "topN": 10,
@@ -10,7 +10,7 @@
       "firsts",
       "title"
     ],
-    "notes": "En vekt per liste, ikke per underliggende stemme. Guardian UK holdes utenfor på grunn av samme kritikergruppe. Kollektive og personlige lister blandes kun i denne pilotberegningen; eventuell personoverlapp mellom avstemninger er ikke kontrollert. Tittelbasert midlertidig identitet; regissør og utgivelsesår må verifiseres. Jesse Hassenger er utelatt som separat A.V. Club-stemme fordi han også er oppført som Guardian-velger. A.V. Clubs samleavstemning telles ikke i tillegg til individlistene. Øvrig personoverlapp ikke ferdig kontrollert. Normaliserer store/små bokstaver og apostrofer. Spansk internasjonal liste har avgrenset utvalg; nasjonal liste registreres separat og får ikke ekstra vekt. The Skinny telles som ett kollektiv, ikke i tillegg til sine 22 individlister. Kildenes ulike nasjonale premierevinduer kan inkludere filmer fra tidligere produksjonsår. Filmskaper, videoredaksjon og andre kulturmedier inngår som egne listebidrag med lik vekt i pilotberegningen. Letterboxd-publikumsrangering er separat. Full liste der tilgjengelig oppbevares i additionalEntries uten poeng. RogerEbert-individlister holdes utenfor inntil komplett avstemming. Caroline Siede er lagt til etter ny gjennomgang av A.V. Club; Jesse Hassengers fullstendige liste vises separat. Screen Slate telles som ett kollektiv og ikke i tillegg til individlistene. Korte rangerte lister, nasjonale/spesialavgrensede utvalg og uordnede utmerkelser vises separat. Foreløpige rangerte lister merkes eksplisitt. Tilknytning til andre avstemninger er ikke fullstendig kartlagt."
+    "notes": "En vekt per liste, ikke per underliggende stemme. Guardian UK holdes utenfor på grunn av samme kritikergruppe. Kollektive og personlige lister blandes kun i denne pilotberegningen; eventuell personoverlapp mellom avstemninger er ikke kontrollert. Tittelbasert midlertidig identitet; regissør og utgivelsesår må verifiseres. Jesse Hassenger er utelatt som separat A.V. Club-stemme fordi han også er oppført som Guardian-velger. A.V. Clubs samleavstemning telles ikke i tillegg til individlistene. Øvrig personoverlapp ikke ferdig kontrollert. Normaliserer store/små bokstaver og apostrofer. Spansk internasjonal liste har avgrenset utvalg; nasjonal liste registreres separat og får ikke ekstra vekt. The Skinny telles som ett kollektiv, ikke i tillegg til sine 22 individlister. Kildenes ulike nasjonale premierevinduer kan inkludere filmer fra tidligere produksjonsår. Filmskaper, videoredaksjon og andre kulturmedier inngår som egne listebidrag med lik vekt i pilotberegningen. Letterboxd-publikumsrangering er separat. Full liste der tilgjengelig oppbevares i additionalEntries uten poeng. RogerEbert-individlister holdes utenfor inntil komplett avstemming. Caroline Siede er lagt til etter ny gjennomgang av A.V. Club; Jesse Hassengers fullstendige liste vises separat. Screen Slate telles som ett kollektiv og ikke i tillegg til individlistene. Korte rangerte lister, nasjonale/spesialavgrensede utvalg og uordnede utmerkelser vises separat. Foreløpige rangerte lister merkes eksplisitt. Tilknytning til andre avstemninger er ikke fullstendig kartlagt. Fase 7: primærpublikasjoner med verifiserte rangeringer gir rangpoeng; sekundært dokumenterte rangeringer vises med tydelig proveniens uten poeng, og Slant- og Film Comment-individlister holdes separat. Norske kilder i oppfølgingsliste; ikke funnet er ikke bevis på at listen ikke finnes."
   },
   "ballots": [
     {
@@ -2764,14 +2764,577 @@
           "rank": 15
         }
       ]
+    },
+    {
+      "id": "dazed-chen",
+      "name": "Nick Chen (Dazed)",
+      "type": "personlig",
+      "url": "https://editors.dazeddigital.com/film-tv/article/71452/1/20-best-films-2026-ranked-you-can-see-everything-possible-love-backrooms-drama",
+      "date": "2026-12-02",
+      "length": 20,
+      "scope": "Verdenspremierer i 2026",
+      "entries": [
+        {
+          "title": "Possible Love",
+          "rank": 1
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 2
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 3
+        },
+        {
+          "title": "La Gradiva",
+          "rank": 4
+        },
+        {
+          "title": "The Drama",
+          "rank": 5
+        },
+        {
+          "title": "L’Inconnue",
+          "rank": 6,
+          "sourceTitle": "The Unknown"
+        },
+        {
+          "title": "NAZA",
+          "rank": 7
+        },
+        {
+          "title": "Resident Evil",
+          "rank": 8
+        },
+        {
+          "title": "The Debut",
+          "rank": 9
+        },
+        {
+          "title": "The Invite",
+          "rank": 10
+        }
+      ],
+      "additionalEntries": [
+        {
+          "title": "Hope",
+          "rank": 11
+        },
+        {
+          "title": "Chronovisor",
+          "rank": 12
+        },
+        {
+          "title": "28 Years Later: The Bone Temple",
+          "rank": 13
+        },
+        {
+          "title": "Teenage Sex and Death at Camp Miasma",
+          "rank": 14
+        },
+        {
+          "title": "The History of Concrete",
+          "rank": 15
+        },
+        {
+          "title": "I See Buildings Fall Like Lightning",
+          "rank": 16
+        },
+        {
+          "title": "Backrooms",
+          "rank": 17
+        },
+        {
+          "title": "La bola negra",
+          "rank": 18
+        },
+        {
+          "title": "Digger",
+          "rank": 19
+        },
+        {
+          "title": "Club Kid",
+          "rank": 20
+        }
+      ]
+    },
+    {
+      "id": "playlist",
+      "name": "The Playlist",
+      "type": "kollektiv",
+      "url": "https://theplaylist.net/best-films-2026-21-movies-20261216/",
+      "date": "2026-12-16",
+      "length": 21,
+      "scope": "Redaksjonens årsfavoritter",
+      "entries": [
+        {
+          "title": "You Can See Everything",
+          "rank": 1
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 2
+        },
+        {
+          "title": "Possible Love",
+          "rank": 3
+        },
+        {
+          "title": "Tender Loving Care",
+          "rank": 4
+        },
+        {
+          "title": "Paper Tiger",
+          "rank": 5
+        },
+        {
+          "title": "Primetime",
+          "rank": 6
+        },
+        {
+          "title": "The Debut",
+          "rank": 7
+        },
+        {
+          "title": "Josephine",
+          "rank": 8
+        },
+        {
+          "title": "The Odyssey",
+          "rank": 9
+        },
+        {
+          "title": "The Invite",
+          "rank": 10
+        }
+      ],
+      "additionalEntries": [
+        {
+          "title": "Wild Horse Nine",
+          "rank": 11
+        },
+        {
+          "title": "Behemoth!",
+          "rank": 12
+        },
+        {
+          "title": "NAZA",
+          "rank": 13
+        },
+        {
+          "title": "The Drama",
+          "rank": 14
+        },
+        {
+          "title": "Your Mother Your Mother Your Mother",
+          "rank": 15
+        },
+        {
+          "title": "Clarissa",
+          "rank": 16
+        },
+        {
+          "title": "Backrooms",
+          "rank": 17
+        },
+        {
+          "title": "Fjord",
+          "rank": 18
+        },
+        {
+          "title": "The Only Living Pickpocket in New York",
+          "rank": 19
+        },
+        {
+          "title": "Project Hail Mary",
+          "rank": 20
+        },
+        {
+          "title": "Club Kid",
+          "rank": 21
+        }
+      ]
+    },
+    {
+      "id": "little-white-lies",
+      "name": "Little White Lies",
+      "type": "kollektiv",
+      "url": "https://www.lwlies.com/top-ranking/the-30-best-films-of-2026",
+      "date": "2026-12-04",
+      "length": 30,
+      "scope": "Britisk kinovindu 1. februar 2026–31. januar 2027",
+      "entries": [
+        {
+          "title": "You Can See Everything",
+          "rank": 1
+        },
+        {
+          "title": "Possible Love",
+          "rank": 2
+        },
+        {
+          "title": "Remake",
+          "rank": 3
+        },
+        {
+          "title": "Teenage Sex and Death at Camp Miasma",
+          "rank": 4
+        },
+        {
+          "title": "NAZA",
+          "rank": 5
+        },
+        {
+          "title": "Rose of Nevada",
+          "rank": 6
+        },
+        {
+          "title": "The Secret Agent",
+          "rank": 7
+        },
+        {
+          "title": "The Testament of Ann Lee",
+          "rank": 8
+        },
+        {
+          "title": "Your Mother Your Mother Your Mother",
+          "rank": 9
+        },
+        {
+          "title": "Blue Heron",
+          "rank": 10
+        }
+      ],
+      "additionalEntries": [
+        {
+          "title": "Club Kid",
+          "rank": 11
+        },
+        {
+          "title": "Coyote vs. Acme",
+          "rank": 12
+        },
+        {
+          "title": "Wild Horse Nine",
+          "rank": 13
+        },
+        {
+          "title": "Wildwood",
+          "rank": 14
+        },
+        {
+          "title": "Queen at Sea",
+          "rank": 15
+        },
+        {
+          "title": "Sirat",
+          "rank": 16,
+          "sourceTitle": "Sirāt"
+        },
+        {
+          "title": "Blue Film",
+          "rank": 17
+        },
+        {
+          "title": "I See Buildings Fall Like Lightning",
+          "rank": 18
+        },
+        {
+          "title": "Ray Gunn",
+          "rank": 19
+        },
+        {
+          "title": "Artificial",
+          "rank": 20
+        },
+        {
+          "title": "Paper Tiger",
+          "rank": 21
+        },
+        {
+          "title": "The Odyssey",
+          "rank": 22
+        },
+        {
+          "title": "La bola negra",
+          "rank": 23
+        },
+        {
+          "title": "A Long Winter",
+          "rank": 24
+        },
+        {
+          "title": "Resident Evil",
+          "rank": 25
+        },
+        {
+          "title": "Lady",
+          "rank": 26
+        },
+        {
+          "title": "By Design",
+          "rank": 27
+        },
+        {
+          "title": "Everybody Digs Bill Evans",
+          "rank": 28
+        },
+        {
+          "title": "Backrooms",
+          "rank": 29
+        },
+        {
+          "title": "Her Private Hell",
+          "rank": 30
+        }
+      ]
+    },
+    {
+      "id": "esquire-cea",
+      "name": "Max Cea (Esquire)",
+      "type": "personlig",
+      "url": "https://www.esquire.com/entertainment/movies/a74696117/2026-best-new-movies/",
+      "date": "2026-12-14",
+      "length": 10,
+      "scope": "Personlig årsoversikt",
+      "entries": [
+        {
+          "title": "You Can See Everything",
+          "rank": 1
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 2
+        },
+        {
+          "title": "The Debut",
+          "rank": 3
+        },
+        {
+          "title": "Tender Loving Care",
+          "rank": 4
+        },
+        {
+          "title": "NAZA",
+          "rank": 5
+        },
+        {
+          "title": "Blue Heron",
+          "rank": 6
+        },
+        {
+          "title": "Wild Horse Nine",
+          "rank": 7
+        },
+        {
+          "title": "The Love That Remains",
+          "rank": 8
+        },
+        {
+          "title": "Pillion",
+          "rank": 9
+        },
+        {
+          "title": "Chronovisor",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "id": "otros-kovacsics",
+      "name": "Violeta Kovacsics (Otros Cines)",
+      "type": "personlig",
+      "url": "https://www.otroscines.com/post/balance-2026-las-peliculas-favoritas-y-los-mejores-eventos-cinefilos-segun-violeta-kovacsics",
+      "date": "2026-12-11",
+      "length": 20,
+      "scope": "Personlig festival- og premiereutvalg fra Barcelona",
+      "entries": [
+        {
+          "title": "My Wife Cries",
+          "rank": 1
+        },
+        {
+          "title": "Paper Tiger",
+          "rank": 2
+        },
+        {
+          "title": "Le journal d'une femme de chambre",
+          "rank": 3
+        },
+        {
+          "title": "The Dreamed Adventure",
+          "rank": 4
+        },
+        {
+          "title": "Les roches rouges",
+          "rank": 5
+        },
+        {
+          "title": "A veces me entra tristeza, otras veces rebelión",
+          "rank": 6
+        },
+        {
+          "title": "Bucking Fastard",
+          "rank": 7
+        },
+        {
+          "title": "Lo demás es ruido",
+          "rank": 8
+        },
+        {
+          "title": "La libertad doble",
+          "rank": 9
+        },
+        {
+          "title": "La noche está marchándose ya",
+          "rank": 10
+        }
+      ],
+      "additionalEntries": [
+        {
+          "title": "All of a Sudden",
+          "rank": 11,
+          "sourceTitle": "Soudain"
+        },
+        {
+          "title": "Notre Salut",
+          "rank": 12
+        },
+        {
+          "title": "The Day She Returns",
+          "rank": 13
+        },
+        {
+          "title": "Miroirs No. 3",
+          "rank": 14
+        },
+        {
+          "title": "Forêt ivre",
+          "rank": 15
+        },
+        {
+          "title": "Se eu fosse vivo... vivía",
+          "rank": 16
+        },
+        {
+          "title": "El tren fluvial",
+          "rank": 17
+        },
+        {
+          "title": "Succederà questa notte",
+          "rank": 18
+        },
+        {
+          "title": "Fatherland",
+          "rank": 19
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 20
+        }
+      ]
+    },
+    {
+      "id": "nme",
+      "name": "NME",
+      "type": "kollektiv",
+      "url": "https://www.nme.com/lists/end-of-year/best-films-2026-3978856",
+      "date": "2026-12-17",
+      "length": 20,
+      "scope": "Redaksjonell årsoversikt, bekreftet fra originalens indekserte rangering",
+      "entries": [
+        {
+          "title": "Obsession",
+          "rank": 1
+        },
+        {
+          "title": "The Odyssey",
+          "rank": 2
+        },
+        {
+          "title": "Backrooms",
+          "rank": 3
+        },
+        {
+          "title": "Oasis: Don’t Look Back in Anger",
+          "rank": 4
+        },
+        {
+          "title": "Project Hail Mary",
+          "rank": 5
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 6
+        },
+        {
+          "title": "La bola negra",
+          "rank": 7
+        },
+        {
+          "title": "Possible Love",
+          "rank": 8
+        },
+        {
+          "title": "The Invite",
+          "rank": 9
+        },
+        {
+          "title": "Hamnet",
+          "rank": 10
+        }
+      ],
+      "additionalEntries": [
+        {
+          "title": "The Drama",
+          "rank": 11
+        },
+        {
+          "title": "No Other Choice",
+          "rank": 12
+        },
+        {
+          "title": "Teenage Sex and Death at Camp Miasma",
+          "rank": 13
+        },
+        {
+          "title": "Primetime",
+          "rank": 14
+        },
+        {
+          "title": "Nirvanna the Band the Show the Movie",
+          "rank": 15
+        },
+        {
+          "title": "28 Years Later: The Bone Temple",
+          "rank": 16
+        },
+        {
+          "title": "Wild Horse Nine",
+          "rank": 17
+        },
+        {
+          "title": "I See Buildings Fall Like Lightning",
+          "rank": 18
+        },
+        {
+          "title": "Paul McCartney: Man on the Run",
+          "rank": 19
+        },
+        {
+          "title": "Pulp: What Do You Do for an Encore?",
+          "rank": 20
+        }
+      ]
     }
   ],
   "ranking": [
     {
       "title": "You Can See Everything",
-      "points": 211,
-      "mentions": 27,
-      "firsts": 8,
+      "points": 255,
+      "mentions": 32,
+      "firsts": 11,
       "placements": [
         {
           "ballot": "ap-coyle",
@@ -2881,14 +3444,34 @@
         {
           "ballot": "latimes-nicholson",
           "rank": 7
+        },
+        {
+          "ballot": "dazed-chen",
+          "rank": 2
+        },
+        {
+          "ballot": "playlist",
+          "rank": 1
+        },
+        {
+          "ballot": "little-white-lies",
+          "rank": 1
+        },
+        {
+          "ballot": "esquire-cea",
+          "rank": 1
+        },
+        {
+          "ballot": "nme",
+          "rank": 6
         }
       ],
       "rank": 1
     },
     {
       "title": "The Odyssey",
-      "points": 103,
-      "mentions": 14,
+      "points": 114,
+      "mentions": 16,
       "firsts": 5,
       "placements": [
         {
@@ -2946,15 +3529,23 @@
         {
           "ballot": "av-siede",
           "rank": 1
+        },
+        {
+          "ballot": "playlist",
+          "rank": 9
+        },
+        {
+          "ballot": "nme",
+          "rank": 2
         }
       ],
       "rank": 2
     },
     {
       "title": "Possible Love",
-      "points": 74,
-      "mentions": 13,
-      "firsts": 0,
+      "points": 104,
+      "mentions": 17,
+      "firsts": 1,
       "placements": [
         {
           "ballot": "bfi",
@@ -3007,14 +3598,30 @@
         {
           "ballot": "screen-slate",
           "rank": 4
+        },
+        {
+          "ballot": "dazed-chen",
+          "rank": 1
+        },
+        {
+          "ballot": "playlist",
+          "rank": 3
+        },
+        {
+          "ballot": "little-white-lies",
+          "rank": 2
+        },
+        {
+          "ballot": "nme",
+          "rank": 8
         }
       ],
       "rank": 3
     },
     {
       "title": "All of a Sudden",
-      "points": 72,
-      "mentions": 9,
+      "points": 98,
+      "mentions": 12,
       "firsts": 3,
       "placements": [
         {
@@ -3053,14 +3660,26 @@
         {
           "ballot": "av-siede",
           "rank": 5
+        },
+        {
+          "ballot": "dazed-chen",
+          "rank": 3
+        },
+        {
+          "ballot": "playlist",
+          "rank": 2
+        },
+        {
+          "ballot": "esquire-cea",
+          "rank": 2
         }
       ],
       "rank": 4
     },
     {
       "title": "Paper Tiger",
-      "points": 63,
-      "mentions": 10,
+      "points": 78,
+      "mentions": 12,
       "firsts": 2,
       "placements": [
         {
@@ -3102,9 +3721,74 @@
         {
           "ballot": "av-siede",
           "rank": 6
+        },
+        {
+          "ballot": "playlist",
+          "rank": 5
+        },
+        {
+          "ballot": "otros-kovacsics",
+          "rank": 2
         }
       ],
       "rank": 5
+    },
+    {
+      "title": "Blue Heron",
+      "points": 65,
+      "mentions": 12,
+      "firsts": 1,
+      "placements": [
+        {
+          "ballot": "ap-bahr",
+          "rank": 6
+        },
+        {
+          "ballot": "av-oller",
+          "rank": 3
+        },
+        {
+          "ballot": "av-castillo",
+          "rank": 3
+        },
+        {
+          "ballot": "av-schimkowitz",
+          "rank": 5
+        },
+        {
+          "ballot": "film-stage",
+          "rank": 8
+        },
+        {
+          "ballot": "skinny",
+          "rank": 1
+        },
+        {
+          "ballot": "atlantic-sims",
+          "rank": 9
+        },
+        {
+          "ballot": "ny-brody",
+          "rank": 4
+        },
+        {
+          "ballot": "screen-slate",
+          "rank": 6
+        },
+        {
+          "ballot": "pylcrow",
+          "rank": 6
+        },
+        {
+          "ballot": "little-white-lies",
+          "rank": 10
+        },
+        {
+          "ballot": "esquire-cea",
+          "rank": 6
+        }
+      ],
+      "rank": 6
     },
     {
       "title": "Once Upon a Time in Harlem",
@@ -3149,61 +3833,12 @@
           "rank": 2
         }
       ],
-      "rank": 6
-    },
-    {
-      "title": "Blue Heron",
-      "points": 59,
-      "mentions": 10,
-      "firsts": 1,
-      "placements": [
-        {
-          "ballot": "ap-bahr",
-          "rank": 6
-        },
-        {
-          "ballot": "av-oller",
-          "rank": 3
-        },
-        {
-          "ballot": "av-castillo",
-          "rank": 3
-        },
-        {
-          "ballot": "av-schimkowitz",
-          "rank": 5
-        },
-        {
-          "ballot": "film-stage",
-          "rank": 8
-        },
-        {
-          "ballot": "skinny",
-          "rank": 1
-        },
-        {
-          "ballot": "atlantic-sims",
-          "rank": 9
-        },
-        {
-          "ballot": "ny-brody",
-          "rank": 4
-        },
-        {
-          "ballot": "screen-slate",
-          "rank": 6
-        },
-        {
-          "ballot": "pylcrow",
-          "rank": 6
-        }
-      ],
       "rank": 7
     },
     {
       "title": "Tender Loving Care",
-      "points": 44,
-      "mentions": 8,
+      "points": 58,
+      "mentions": 10,
       "firsts": 0,
       "placements": [
         {
@@ -3237,113 +3872,22 @@
         {
           "ballot": "time-zacharek",
           "rank": 4
+        },
+        {
+          "ballot": "playlist",
+          "rank": 4
+        },
+        {
+          "ballot": "esquire-cea",
+          "rank": 4
         }
       ],
       "rank": 8
     },
     {
-      "title": "The Invite",
-      "points": 43,
-      "mentions": 7,
-      "firsts": 0,
-      "placements": [
-        {
-          "ballot": "bfi",
-          "rank": 9
-        },
-        {
-          "ballot": "guardian-us",
-          "rank": 3
-        },
-        {
-          "ballot": "av-gajjar",
-          "rank": 5
-        },
-        {
-          "ballot": "slashfilm",
-          "rank": 5
-        },
-        {
-          "ballot": "soundvenue",
-          "rank": 4
-        },
-        {
-          "ballot": "ew-hall",
-          "rank": 6
-        },
-        {
-          "ballot": "latimes-nicholson",
-          "rank": 2
-        }
-      ],
-      "rank": 9
-    },
-    {
-      "title": "Fatherland",
-      "points": 42,
-      "mentions": 5,
-      "firsts": 1,
-      "placements": [
-        {
-          "ballot": "ap-coyle",
-          "rank": 2
-        },
-        {
-          "ballot": "bfi",
-          "rank": 1
-        },
-        {
-          "ballot": "el-cultural-international",
-          "rank": 2
-        },
-        {
-          "ballot": "waters",
-          "rank": 5
-        },
-        {
-          "ballot": "time-zacharek",
-          "rank": 3
-        }
-      ],
-      "rank": 10
-    },
-    {
-      "title": "La Gradiva",
-      "points": 41,
-      "mentions": 6,
-      "firsts": 0,
-      "placements": [
-        {
-          "ballot": "ap-coyle",
-          "rank": 5
-        },
-        {
-          "ballot": "ap-bahr",
-          "rank": 2
-        },
-        {
-          "ballot": "bfi",
-          "rank": 4
-        },
-        {
-          "ballot": "chaos-reign",
-          "rank": 3
-        },
-        {
-          "ballot": "ny-chang",
-          "rank": 5
-        },
-        {
-          "ballot": "cineclub-caen",
-          "rank": 6
-        }
-      ],
-      "rank": 11
-    },
-    {
       "title": "NAZA",
-      "points": 38,
-      "mentions": 10,
+      "points": 54,
+      "mentions": 13,
       "firsts": 0,
       "placements": [
         {
@@ -3385,9 +3929,261 @@
         {
           "ballot": "screen-slate",
           "rank": 10
+        },
+        {
+          "ballot": "dazed-chen",
+          "rank": 7
+        },
+        {
+          "ballot": "little-white-lies",
+          "rank": 5
+        },
+        {
+          "ballot": "esquire-cea",
+          "rank": 5
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "title": "La Gradiva",
+      "points": 48,
+      "mentions": 7,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "ap-coyle",
+          "rank": 5
+        },
+        {
+          "ballot": "ap-bahr",
+          "rank": 2
+        },
+        {
+          "ballot": "bfi",
+          "rank": 4
+        },
+        {
+          "ballot": "chaos-reign",
+          "rank": 3
+        },
+        {
+          "ballot": "ny-chang",
+          "rank": 5
+        },
+        {
+          "ballot": "cineclub-caen",
+          "rank": 6
+        },
+        {
+          "ballot": "dazed-chen",
+          "rank": 4
+        }
+      ],
+      "rank": 10
+    },
+    {
+      "title": "The Invite",
+      "points": 47,
+      "mentions": 10,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "bfi",
+          "rank": 9
+        },
+        {
+          "ballot": "guardian-us",
+          "rank": 3
+        },
+        {
+          "ballot": "av-gajjar",
+          "rank": 5
+        },
+        {
+          "ballot": "slashfilm",
+          "rank": 5
+        },
+        {
+          "ballot": "soundvenue",
+          "rank": 4
+        },
+        {
+          "ballot": "ew-hall",
+          "rank": 6
+        },
+        {
+          "ballot": "latimes-nicholson",
+          "rank": 2
+        },
+        {
+          "ballot": "dazed-chen",
+          "rank": 10
+        },
+        {
+          "ballot": "playlist",
+          "rank": 10
+        },
+        {
+          "ballot": "nme",
+          "rank": 9
+        }
+      ],
+      "rank": 11
+    },
+    {
+      "title": "Teenage Sex and Death at Camp Miasma",
+      "points": 42,
+      "mentions": 10,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "bfi",
+          "rank": 8
+        },
+        {
+          "ballot": "av-oller",
+          "rank": 10
+        },
+        {
+          "ballot": "deep-focus-eggert",
+          "rank": 3
+        },
+        {
+          "ballot": "skinny",
+          "rank": 7
+        },
+        {
+          "ballot": "chaos-reign",
+          "rank": 9
+        },
+        {
+          "ballot": "nfs-hellerman",
+          "rank": 9
+        },
+        {
+          "ballot": "timeout",
+          "rank": 9
+        },
+        {
+          "ballot": "ny-brody",
+          "rank": 3
+        },
+        {
+          "ballot": "latimes-nicholson",
+          "rank": 6
+        },
+        {
+          "ballot": "little-white-lies",
+          "rank": 4
         }
       ],
       "rank": 12
+    },
+    {
+      "title": "Fatherland",
+      "points": 42,
+      "mentions": 5,
+      "firsts": 1,
+      "placements": [
+        {
+          "ballot": "ap-coyle",
+          "rank": 2
+        },
+        {
+          "ballot": "bfi",
+          "rank": 1
+        },
+        {
+          "ballot": "el-cultural-international",
+          "rank": 2
+        },
+        {
+          "ballot": "waters",
+          "rank": 5
+        },
+        {
+          "ballot": "time-zacharek",
+          "rank": 3
+        }
+      ],
+      "rank": 13
+    },
+    {
+      "title": "Project Hail Mary",
+      "points": 40,
+      "mentions": 7,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "av-gajjar",
+          "rank": 7
+        },
+        {
+          "ballot": "slashfilm",
+          "rank": 3
+        },
+        {
+          "ballot": "nfs-hellerman",
+          "rank": 7
+        },
+        {
+          "ballot": "episodi",
+          "rank": 4,
+          "sourceTitle": "Operaatio Ave Maria"
+        },
+        {
+          "ballot": "pylcrow",
+          "rank": 4
+        },
+        {
+          "ballot": "ew-hall",
+          "rank": 7
+        },
+        {
+          "ballot": "nme",
+          "rank": 5
+        }
+      ],
+      "rank": 14
+    },
+    {
+      "title": "Obsession",
+      "points": 36.5,
+      "mentions": 7,
+      "firsts": 1,
+      "placements": [
+        {
+          "ballot": "irish-times",
+          "rank": 9
+        },
+        {
+          "ballot": "chaos-reign",
+          "rank": 7,
+          "tie": true
+        },
+        {
+          "ballot": "waters",
+          "rank": 3
+        },
+        {
+          "ballot": "slashfilm",
+          "rank": 10
+        },
+        {
+          "ballot": "complex",
+          "rank": 2
+        },
+        {
+          "ballot": "nfs-hellerman",
+          "rank": 8
+        },
+        {
+          "ballot": "nme",
+          "rank": 1
+        }
+      ],
+      "rank": 15
     },
     {
       "title": "Wildwood",
@@ -3425,91 +4221,12 @@
           "rank": 8
         }
       ],
-      "rank": 13
-    },
-    {
-      "title": "Teenage Sex and Death at Camp Miasma",
-      "points": 35,
-      "mentions": 9,
-      "firsts": 0,
-      "placements": [
-        {
-          "ballot": "bfi",
-          "rank": 8
-        },
-        {
-          "ballot": "av-oller",
-          "rank": 10
-        },
-        {
-          "ballot": "deep-focus-eggert",
-          "rank": 3
-        },
-        {
-          "ballot": "skinny",
-          "rank": 7
-        },
-        {
-          "ballot": "chaos-reign",
-          "rank": 9
-        },
-        {
-          "ballot": "nfs-hellerman",
-          "rank": 9
-        },
-        {
-          "ballot": "timeout",
-          "rank": 9
-        },
-        {
-          "ballot": "ny-brody",
-          "rank": 3
-        },
-        {
-          "ballot": "latimes-nicholson",
-          "rank": 6
-        }
-      ],
-      "rank": 14
-    },
-    {
-      "title": "Project Hail Mary",
-      "points": 34,
-      "mentions": 6,
-      "firsts": 0,
-      "placements": [
-        {
-          "ballot": "av-gajjar",
-          "rank": 7
-        },
-        {
-          "ballot": "slashfilm",
-          "rank": 3
-        },
-        {
-          "ballot": "nfs-hellerman",
-          "rank": 7
-        },
-        {
-          "ballot": "episodi",
-          "rank": 4,
-          "sourceTitle": "Operaatio Ave Maria"
-        },
-        {
-          "ballot": "pylcrow",
-          "rank": 4
-        },
-        {
-          "ballot": "ew-hall",
-          "rank": 7
-        }
-      ],
-      "rank": 15
+      "rank": 16
     },
     {
       "title": "Wild Horse Nine",
-      "points": 30,
-      "mentions": 5,
+      "points": 34,
+      "mentions": 6,
       "firsts": 0,
       "placements": [
         {
@@ -3531,9 +4248,68 @@
         {
           "ballot": "av-siede",
           "rank": 3
+        },
+        {
+          "ballot": "esquire-cea",
+          "rank": 7
         }
       ],
-      "rank": 16
+      "rank": 17
+    },
+    {
+      "title": "The Secret Agent",
+      "points": 32,
+      "mentions": 4,
+      "firsts": 1,
+      "placements": [
+        {
+          "ballot": "skinny",
+          "rank": 2
+        },
+        {
+          "ballot": "el-cultural-international",
+          "rank": 1,
+          "sourceTitle": "El agente secreto"
+        },
+        {
+          "ballot": "soundvenue",
+          "rank": 2
+        },
+        {
+          "ballot": "little-white-lies",
+          "rank": 7
+        }
+      ],
+      "rank": 18
+    },
+    {
+      "title": "Backrooms",
+      "points": 29,
+      "mentions": 5,
+      "firsts": 1,
+      "placements": [
+        {
+          "ballot": "waters",
+          "rank": 2
+        },
+        {
+          "ballot": "timeout",
+          "rank": 10
+        },
+        {
+          "ballot": "pylcrow",
+          "rank": 10
+        },
+        {
+          "ballot": "latimes-nicholson",
+          "rank": 1
+        },
+        {
+          "ballot": "nme",
+          "rank": 3
+        }
+      ],
+      "rank": 19
     },
     {
       "title": "Minotaur",
@@ -3559,7 +4335,7 @@
           "rank": 3
         }
       ],
-      "rank": 17
+      "rank": 20
     },
     {
       "title": "Everytime",
@@ -3584,64 +4360,36 @@
           "rank": 2
         }
       ],
-      "rank": 18
+      "rank": 21
     },
     {
-      "title": "The Secret Agent",
-      "points": 28,
-      "mentions": 3,
+      "title": "The Debut",
+      "points": 27,
+      "mentions": 5,
       "firsts": 1,
       "placements": [
         {
-          "ballot": "skinny",
-          "rank": 2
+          "ballot": "ew-hall",
+          "rank": 1
         },
         {
-          "ballot": "el-cultural-international",
-          "rank": 1,
-          "sourceTitle": "El agente secreto"
+          "ballot": "latimes-nicholson",
+          "rank": 8
         },
         {
-          "ballot": "soundvenue",
-          "rank": 2
-        }
-      ],
-      "rank": 19
-    },
-    {
-      "title": "Obsession",
-      "points": 26.5,
-      "mentions": 6,
-      "firsts": 0,
-      "placements": [
-        {
-          "ballot": "irish-times",
+          "ballot": "dazed-chen",
           "rank": 9
         },
         {
-          "ballot": "chaos-reign",
-          "rank": 7,
-          "tie": true,
-          "points": 3.5
+          "ballot": "playlist",
+          "rank": 7
         },
         {
-          "ballot": "waters",
+          "ballot": "esquire-cea",
           "rank": 3
-        },
-        {
-          "ballot": "slashfilm",
-          "rank": 10
-        },
-        {
-          "ballot": "complex",
-          "rank": 2
-        },
-        {
-          "ballot": "nfs-hellerman",
-          "rank": 8
         }
       ],
-      "rank": 20
+      "rank": 22
     },
     {
       "title": "28 Years Later: The Bone Temple",
@@ -3675,12 +4423,12 @@
           "rank": 10
         }
       ],
-      "rank": 21
+      "rank": 23
     },
     {
       "title": "Chronovisor",
-      "points": 22,
-      "mentions": 4,
+      "points": 23,
+      "mentions": 5,
       "firsts": 0,
       "placements": [
         {
@@ -3698,34 +4446,71 @@
         {
           "ballot": "screen-slate",
           "rank": 2
+        },
+        {
+          "ballot": "esquire-cea",
+          "rank": 10
         }
       ],
-      "rank": 22
+      "rank": 24
     },
     {
-      "title": "Backrooms",
-      "points": 21,
-      "mentions": 4,
-      "firsts": 1,
+      "title": "The Drama",
+      "points": 23,
+      "mentions": 5,
+      "firsts": 0,
       "placements": [
         {
-          "ballot": "waters",
-          "rank": 2
+          "ballot": "av-gajjar",
+          "rank": 6
         },
         {
-          "ballot": "timeout",
-          "rank": 10
+          "ballot": "slashfilm",
+          "rank": 4
         },
         {
-          "ballot": "pylcrow",
-          "rank": 10
+          "ballot": "soundvenue",
+          "rank": 8
         },
         {
-          "ballot": "latimes-nicholson",
-          "rank": 1
+          "ballot": "ew-hall",
+          "rank": 9
+        },
+        {
+          "ballot": "dazed-chen",
+          "rank": 5
         }
       ],
-      "rank": 23
+      "rank": 25
+    },
+    {
+      "title": "Primetime",
+      "points": 22,
+      "mentions": 5,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "av-schimkowitz",
+          "rank": 8
+        },
+        {
+          "ballot": "av-gajjar",
+          "rank": 8
+        },
+        {
+          "ballot": "slashfilm",
+          "rank": 6
+        },
+        {
+          "ballot": "complex",
+          "rank": 5
+        },
+        {
+          "ballot": "playlist",
+          "rank": 6
+        }
+      ],
+      "rank": 26
     },
     {
       "title": "Sound of Falling",
@@ -3753,57 +4538,28 @@
           "sourceTitle": "Les échos du passé"
         }
       ],
-      "rank": 24
+      "rank": 27
     },
     {
-      "title": "Primetime",
-      "points": 17,
-      "mentions": 4,
+      "title": "Josephine",
+      "points": 19,
+      "mentions": 3,
       "firsts": 0,
       "placements": [
         {
-          "ballot": "av-schimkowitz",
-          "rank": 8
-        },
-        {
-          "ballot": "av-gajjar",
-          "rank": 8
-        },
-        {
-          "ballot": "slashfilm",
-          "rank": 6
-        },
-        {
-          "ballot": "complex",
-          "rank": 5
-        }
-      ],
-      "rank": 25
-    },
-    {
-      "title": "The Drama",
-      "points": 17,
-      "mentions": 4,
-      "firsts": 0,
-      "placements": [
-        {
-          "ballot": "av-gajjar",
-          "rank": 6
-        },
-        {
-          "ballot": "slashfilm",
+          "ballot": "latimes-nicholson",
           "rank": 4
         },
         {
-          "ballot": "soundvenue",
-          "rank": 8
+          "ballot": "av-siede",
+          "rank": 2
         },
         {
-          "ballot": "ew-hall",
-          "rank": 9
+          "ballot": "playlist",
+          "rank": 8
         }
       ],
-      "rank": 26
+      "rank": 28
     },
     {
       "title": "Nirvanna the Band the Show the Movie",
@@ -3824,24 +4580,32 @@
           "rank": 9
         }
       ],
-      "rank": 27
+      "rank": 29
     },
     {
-      "title": "Josephine",
-      "points": 16,
-      "mentions": 2,
+      "title": "Rose of Nevada",
+      "points": 15,
+      "mentions": 4,
       "firsts": 0,
       "placements": [
         {
-          "ballot": "latimes-nicholson",
-          "rank": 4
+          "ballot": "ap-coyle",
+          "rank": 10
         },
         {
-          "ballot": "av-siede",
-          "rank": 2
+          "ballot": "skinny",
+          "rank": 5
+        },
+        {
+          "ballot": "pylcrow",
+          "rank": 8
+        },
+        {
+          "ballot": "little-white-lies",
+          "rank": 6
         }
       ],
-      "rank": 28
+      "rank": 30
     },
     {
       "title": "Club Kid",
@@ -3862,7 +4626,25 @@
           "rank": 2
         }
       ],
-      "rank": 29
+      "rank": 31
+    },
+    {
+      "title": "L’Inconnue",
+      "points": 15,
+      "mentions": 2,
+      "firsts": 1,
+      "placements": [
+        {
+          "ballot": "chaos-reign",
+          "rank": 1
+        },
+        {
+          "ballot": "dazed-chen",
+          "rank": 6,
+          "sourceTitle": "The Unknown"
+        }
+      ],
+      "rank": 32
     },
     {
       "title": "My Father's Shadow",
@@ -3880,7 +4662,7 @@
           "sourceTitle": "Un jour avec mon père"
         }
       ],
-      "rank": 30
+      "rank": 33
     },
     {
       "title": "Marty Supreme",
@@ -3895,15 +4677,14 @@
         {
           "ballot": "chaos-reign",
           "rank": 7,
-          "tie": true,
-          "points": 3.5
+          "tie": true
         },
         {
           "ballot": "soundvenue",
           "rank": 3
         }
       ],
-      "rank": 31
+      "rank": 34
     },
     {
       "title": "Godzilla Minus Zero",
@@ -3920,7 +4701,7 @@
           "rank": 5
         }
       ],
-      "rank": 32
+      "rank": 35
     },
     {
       "title": "Maddie's Secret",
@@ -3937,7 +4718,7 @@
           "rank": 5
         }
       ],
-      "rank": 33
+      "rank": 36
     },
     {
       "title": "Notre Salut",
@@ -3954,24 +4735,38 @@
           "rank": 4
         }
       ],
-      "rank": 34
+      "rank": 37
     },
     {
-      "title": "The Debut",
+      "title": "La bola negra",
       "points": 13,
-      "mentions": 2,
-      "firsts": 1,
+      "mentions": 5,
+      "firsts": 0,
       "placements": [
         {
-          "ballot": "ew-hall",
-          "rank": 1
+          "ballot": "bfi",
+          "rank": 10
         },
         {
-          "ballot": "latimes-nicholson",
-          "rank": 8
+          "ballot": "av-castillo",
+          "rank": 9
+        },
+        {
+          "ballot": "timeout",
+          "rank": 7,
+          "sourceTitle": "La Bola Negra"
+        },
+        {
+          "ballot": "av-siede",
+          "rank": 9,
+          "sourceTitle": "La Bola Negra"
+        },
+        {
+          "ballot": "nme",
+          "rank": 7
         }
       ],
-      "rank": 35
+      "rank": 38
     },
     {
       "title": "Artificial",
@@ -3988,7 +4783,7 @@
           "rank": 7
         }
       ],
-      "rank": 36
+      "rank": 39
     },
     {
       "title": "Mouse",
@@ -4009,7 +4804,7 @@
           "rank": 9
         }
       ],
-      "rank": 37
+      "rank": 40
     },
     {
       "title": "Resurrection",
@@ -4026,7 +4821,7 @@
           "rank": 5
         }
       ],
-      "rank": 38
+      "rank": 41
     },
     {
       "title": "My Undesirable Friends: Part II — Exile",
@@ -4044,28 +4839,7 @@
           "sourceTitle": "My Undesirable Friends: Part II—Exile"
         }
       ],
-      "rank": 39
-    },
-    {
-      "title": "Rose of Nevada",
-      "points": 10,
-      "mentions": 3,
-      "firsts": 0,
-      "placements": [
-        {
-          "ballot": "ap-coyle",
-          "rank": 10
-        },
-        {
-          "ballot": "skinny",
-          "rank": 5
-        },
-        {
-          "ballot": "pylcrow",
-          "rank": 8
-        }
-      ],
-      "rank": 40
+      "rank": 42
     },
     {
       "title": "Filipiñana",
@@ -4078,7 +4852,7 @@
           "rank": 1
         }
       ],
-      "rank": 41
+      "rank": 43
     },
     {
       "title": "Jackass: Best and Last",
@@ -4091,20 +4865,20 @@
           "rank": 1
         }
       ],
-      "rank": 42
+      "rank": 44
     },
     {
-      "title": "L’Inconnue",
+      "title": "My Wife Cries",
       "points": 10,
       "mentions": 1,
       "firsts": 1,
       "placements": [
         {
-          "ballot": "chaos-reign",
+          "ballot": "otros-kovacsics",
           "rank": 1
         }
       ],
-      "rank": 43
+      "rank": 45
     },
     {
       "title": "Silent Friend",
@@ -4117,7 +4891,7 @@
           "rank": 1
         }
       ],
-      "rank": 44
+      "rank": 46
     },
     {
       "title": "Sirat",
@@ -4130,34 +4904,7 @@
           "rank": 1
         }
       ],
-      "rank": 45
-    },
-    {
-      "title": "La bola negra",
-      "points": 9,
-      "mentions": 4,
-      "firsts": 0,
-      "placements": [
-        {
-          "ballot": "bfi",
-          "rank": 10
-        },
-        {
-          "ballot": "av-castillo",
-          "rank": 9
-        },
-        {
-          "ballot": "timeout",
-          "rank": 7,
-          "sourceTitle": "La Bola Negra"
-        },
-        {
-          "ballot": "av-siede",
-          "rank": 9,
-          "sourceTitle": "La Bola Negra"
-        }
-      ],
-      "rank": 46
+      "rank": 47
     },
     {
       "title": "The Christophers",
@@ -4172,15 +4919,31 @@
         {
           "ballot": "deep-focus-eggert",
           "rank": 7,
-          "tie": true,
-          "points": 2
+          "tie": true
         },
         {
           "ballot": "ny-chang",
           "rank": 8
         }
       ],
-      "rank": 47
+      "rank": 48
+    },
+    {
+      "title": "Bucking Fastard",
+      "points": 9,
+      "mentions": 2,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "waters",
+          "rank": 6
+        },
+        {
+          "ballot": "otros-kovacsics",
+          "rank": 7
+        }
+      ],
+      "rank": 49
     },
     {
       "title": "Fjord",
@@ -4197,7 +4960,41 @@
           "rank": 9
         }
       ],
-      "rank": 48
+      "rank": 50
+    },
+    {
+      "title": "Les roches rouges",
+      "points": 9,
+      "mentions": 2,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "cineclub-caen",
+          "rank": 8
+        },
+        {
+          "ballot": "otros-kovacsics",
+          "rank": 5
+        }
+      ],
+      "rank": 51
+    },
+    {
+      "title": "Remake",
+      "points": 9,
+      "mentions": 2,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "av-castillo",
+          "rank": 10
+        },
+        {
+          "ballot": "little-white-lies",
+          "rank": 3
+        }
+      ],
+      "rank": 52
     },
     {
       "title": "The Voice of Hind Rajab",
@@ -4215,7 +5012,7 @@
           "sourceTitle": "Hind Rajabs stemme"
         }
       ],
-      "rank": 49
+      "rank": 53
     },
     {
       "title": "La Vénus électrique",
@@ -4228,7 +5025,32 @@
           "rank": 2
         }
       ],
-      "rank": 50
+      "rank": 54
+    },
+    {
+      "title": "Your Mother Your Mother Your Mother",
+      "points": 8,
+      "mentions": 4,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "complex",
+          "rank": 10
+        },
+        {
+          "ballot": "pylcrow",
+          "rank": 7
+        },
+        {
+          "ballot": "av-siede",
+          "rank": 10
+        },
+        {
+          "ballot": "little-white-lies",
+          "rank": 9
+        }
+      ],
+      "rank": 55
     },
     {
       "title": "EPiC: Elvis Presley in Concert",
@@ -4246,7 +5068,41 @@
           "sourceTitle": "EPiC"
         }
       ],
-      "rank": 51
+      "rank": 56
+    },
+    {
+      "title": "Resident Evil",
+      "points": 8,
+      "mentions": 2,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "complex",
+          "rank": 6
+        },
+        {
+          "ballot": "dazed-chen",
+          "rank": 8
+        }
+      ],
+      "rank": 57
+    },
+    {
+      "title": "The Dreamed Adventure",
+      "points": 8,
+      "mentions": 2,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "film-comment",
+          "rank": 10
+        },
+        {
+          "ballot": "otros-kovacsics",
+          "rank": 4
+        }
+      ],
+      "rank": 58
     },
     {
       "title": "Digger",
@@ -4259,7 +5115,20 @@
           "rank": 3
         }
       ],
-      "rank": 52
+      "rank": 59
+    },
+    {
+      "title": "Le journal d'une femme de chambre",
+      "points": 8,
+      "mentions": 1,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "otros-kovacsics",
+          "rank": 3
+        }
+      ],
+      "rank": 60
     },
     {
       "title": "The Rivals of Amziah King",
@@ -4272,7 +5141,7 @@
           "rank": 3
         }
       ],
-      "rank": 53
+      "rank": 61
     },
     {
       "title": "Un poeta",
@@ -4285,7 +5154,28 @@
           "rank": 3
         }
       ],
-      "rank": 54
+      "rank": 62
+    },
+    {
+      "title": "Pillion",
+      "points": 7,
+      "mentions": 3,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "soundvenue",
+          "rank": 9
+        },
+        {
+          "ballot": "av-siede",
+          "rank": 8
+        },
+        {
+          "ballot": "esquire-cea",
+          "rank": 9
+        }
+      ],
+      "rank": 63
     },
     {
       "title": "Dry Leaf",
@@ -4302,7 +5192,7 @@
           "rank": 8
         }
       ],
-      "rank": 55
+      "rank": 64
     },
     {
       "title": "Is God Is",
@@ -4319,7 +5209,24 @@
           "rank": 7
         }
       ],
-      "rank": 56
+      "rank": 65
+    },
+    {
+      "title": "The Testament of Ann Lee",
+      "points": 7,
+      "mentions": 2,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "irish-times",
+          "rank": 7
+        },
+        {
+          "ballot": "little-white-lies",
+          "rank": 8
+        }
+      ],
+      "rank": 66
     },
     {
       "title": "Buddy",
@@ -4332,7 +5239,7 @@
           "rank": 4
         }
       ],
-      "rank": 57
+      "rank": 67
     },
     {
       "title": "Mother Mary",
@@ -4345,7 +5252,7 @@
           "rank": 4
         }
       ],
-      "rank": 58
+      "rank": 68
     },
     {
       "title": "Nouvelle Vague",
@@ -4358,7 +5265,20 @@
           "rank": 4
         }
       ],
-      "rank": 59
+      "rank": 69
+    },
+    {
+      "title": "Oasis: Don’t Look Back in Anger",
+      "points": 7,
+      "mentions": 1,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "nme",
+          "rank": 4
+        }
+      ],
+      "rank": 70
     },
     {
       "title": "Spider-Man: Brand New Day",
@@ -4371,7 +5291,7 @@
           "rank": 4
         }
       ],
-      "rank": 60
+      "rank": 71
     },
     {
       "title": "Wicker",
@@ -4384,7 +5304,7 @@
           "rank": 4
         }
       ],
-      "rank": 61
+      "rank": 72
     },
     {
       "title": "Merci d’être venu",
@@ -4395,8 +5315,7 @@
         {
           "ballot": "chaos-reign",
           "rank": 10,
-          "tie": true,
-          "points": 0.3333333333333333
+          "tie": true
         },
         {
           "ballot": "cineclub-caen",
@@ -4404,28 +5323,7 @@
           "sourceTitle": "Merci d'être venu"
         }
       ],
-      "rank": 62
-    },
-    {
-      "title": "Your Mother Your Mother Your Mother",
-      "points": 6,
-      "mentions": 3,
-      "firsts": 0,
-      "placements": [
-        {
-          "ballot": "complex",
-          "rank": 10
-        },
-        {
-          "ballot": "pylcrow",
-          "rank": 7
-        },
-        {
-          "ballot": "av-siede",
-          "rank": 10
-        }
-      ],
-      "rank": 63
+      "rank": 73
     },
     {
       "title": "Late Fame",
@@ -4436,15 +5334,14 @@
         {
           "ballot": "deep-focus-eggert",
           "rank": 7,
-          "tie": true,
-          "points": 2
+          "tie": true
         },
         {
           "ballot": "time-zacharek",
           "rank": 7
         }
       ],
-      "rank": 64
+      "rank": 74
     },
     {
       "title": "The History of Concrete",
@@ -4461,7 +5358,7 @@
           "rank": 9
         }
       ],
-      "rank": 65
+      "rank": 75
     },
     {
       "title": "I Love Boosters",
@@ -4474,7 +5371,7 @@
           "rank": 5
         }
       ],
-      "rank": 66
+      "rank": 76
     },
     {
       "title": "Never After Dark",
@@ -4487,7 +5384,7 @@
           "rank": 5
         }
       ],
-      "rank": 67
+      "rank": 77
     },
     {
       "title": "Rose",
@@ -4500,7 +5397,7 @@
           "rank": 5
         }
       ],
-      "rank": 68
+      "rank": 78
     },
     {
       "title": "Tony",
@@ -4513,7 +5410,7 @@
           "rank": 5
         }
       ],
-      "rank": 69
+      "rank": 79
     },
     {
       "title": "Two Prosecutors",
@@ -4526,37 +5423,20 @@
           "rank": 5
         }
       ],
-      "rank": 70
+      "rank": 80
     },
     {
-      "title": "Pillion",
-      "points": 5,
-      "mentions": 2,
-      "firsts": 0,
-      "placements": [
-        {
-          "ballot": "soundvenue",
-          "rank": 9
-        },
-        {
-          "ballot": "av-siede",
-          "rank": 8
-        }
-      ],
-      "rank": 71
-    },
-    {
-      "title": "Bucking Fastard",
+      "title": "A veces me entra tristeza, otras veces rebelión",
       "points": 5,
       "mentions": 1,
       "firsts": 0,
       "placements": [
         {
-          "ballot": "waters",
+          "ballot": "otros-kovacsics",
           "rank": 6
         }
       ],
-      "rank": 72
+      "rank": 81
     },
     {
       "title": "Clarissa",
@@ -4569,7 +5449,7 @@
           "rank": 6
         }
       ],
-      "rank": 73
+      "rank": 82
     },
     {
       "title": "Everybody to Kenmure Street",
@@ -4582,7 +5462,7 @@
           "rank": 6
         }
       ],
-      "rank": 74
+      "rank": 83
     },
     {
       "title": "Pompei: Below the Clouds",
@@ -4595,20 +5475,7 @@
           "rank": 6
         }
       ],
-      "rank": 75
-    },
-    {
-      "title": "Resident Evil",
-      "points": 5,
-      "mentions": 1,
-      "firsts": 0,
-      "placements": [
-        {
-          "ballot": "complex",
-          "rank": 6
-        }
-      ],
-      "rank": 76
+      "rank": 84
     },
     {
       "title": "Sentimental Value",
@@ -4622,7 +5489,7 @@
           "sourceTitle": "Affektionsværdi"
         }
       ],
-      "rank": 77
+      "rank": 85
     },
     {
       "title": "The Only Living Pickpocket in New York",
@@ -4635,7 +5502,7 @@
           "rank": 6
         }
       ],
-      "rank": 78
+      "rank": 86
     },
     {
       "title": "Toy Story 5",
@@ -4648,7 +5515,7 @@
           "rank": 6
         }
       ],
-      "rank": 79
+      "rank": 87
     },
     {
       "title": "Disclosure Day",
@@ -4663,15 +5530,14 @@
         {
           "ballot": "chaos-reign",
           "rank": 10,
-          "tie": true,
-          "points": 0.3333333333333333
+          "tie": true
         },
         {
           "ballot": "slashfilm",
           "rank": 8
         }
       ],
-      "rank": 80
+      "rank": 88
     },
     {
       "title": "Dreams in Nightmares",
@@ -4688,7 +5554,24 @@
           "rank": 10
         }
       ],
-      "rank": 81
+      "rank": 89
+    },
+    {
+      "title": "Hamnet",
+      "points": 4,
+      "mentions": 2,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "episodi",
+          "rank": 8
+        },
+        {
+          "ballot": "nme",
+          "rank": 10
+        }
+      ],
+      "rank": 90
     },
     {
       "title": "All That’s Left of You",
@@ -4701,7 +5584,7 @@
           "rank": 7
         }
       ],
-      "rank": 82
+      "rank": 91
     },
     {
       "title": "Fast",
@@ -4714,7 +5597,7 @@
           "rank": 7
         }
       ],
-      "rank": 83
+      "rank": 92
     },
     {
       "title": "I Swear",
@@ -4728,7 +5611,7 @@
           "sourceTitle": "I Swear – Minun ääneni"
         }
       ],
-      "rank": 84
+      "rank": 93
     },
     {
       "title": "Mineshaft: The Cruising Murders",
@@ -4741,20 +5624,7 @@
           "rank": 7
         }
       ],
-      "rank": 85
-    },
-    {
-      "title": "The Testament of Ann Lee",
-      "points": 4,
-      "mentions": 1,
-      "firsts": 0,
-      "placements": [
-        {
-          "ballot": "irish-times",
-          "rank": 7
-        }
-      ],
-      "rank": 86
+      "rank": 94
     },
     {
       "title": "Making Marie Antoinette",
@@ -4771,7 +5641,7 @@
           "rank": 10
         }
       ],
-      "rank": 87
+      "rank": 95
     },
     {
       "title": "The Furious",
@@ -4788,7 +5658,7 @@
           "rank": 10
         }
       ],
-      "rank": 88
+      "rank": 96
     },
     {
       "title": "Barbara Forever",
@@ -4801,7 +5671,7 @@
           "rank": 8
         }
       ],
-      "rank": 89
+      "rank": 97
     },
     {
       "title": "Eagles of the Republic",
@@ -4814,20 +5684,7 @@
           "rank": 8
         }
       ],
-      "rank": 90
-    },
-    {
-      "title": "Hamnet",
-      "points": 3,
-      "mentions": 1,
-      "firsts": 0,
-      "placements": [
-        {
-          "ballot": "episodi",
-          "rank": 8
-        }
-      ],
-      "rank": 91
+      "rank": 98
     },
     {
       "title": "I See Buildings Fall Like Lightning",
@@ -4840,7 +5697,7 @@
           "rank": 8
         }
       ],
-      "rank": 92
+      "rank": 99
     },
     {
       "title": "If I Had Legs I'd Kick You",
@@ -4853,20 +5710,20 @@
           "rank": 8
         }
       ],
-      "rank": 93
+      "rank": 100
     },
     {
-      "title": "Les roches rouges",
+      "title": "Lo demás es ruido",
       "points": 3,
       "mentions": 1,
       "firsts": 0,
       "placements": [
         {
-          "ballot": "cineclub-caen",
+          "ballot": "otros-kovacsics",
           "rank": 8
         }
       ],
-      "rank": 94
+      "rank": 101
     },
     {
       "title": "Miroirs No. 3",
@@ -4879,7 +5736,20 @@
           "rank": 8
         }
       ],
-      "rank": 95
+      "rank": 102
+    },
+    {
+      "title": "The Love That Remains",
+      "points": 3,
+      "mentions": 1,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "esquire-cea",
+          "rank": 8
+        }
+      ],
+      "rank": 103
     },
     {
       "title": "Behemoth!",
@@ -4892,7 +5762,7 @@
           "rank": 9
         }
       ],
-      "rank": 96
+      "rank": 104
     },
     {
       "title": "Erupcja",
@@ -4905,7 +5775,20 @@
           "rank": 9
         }
       ],
-      "rank": 97
+      "rank": 105
+    },
+    {
+      "title": "La libertad doble",
+      "points": 2,
+      "mentions": 1,
+      "firsts": 0,
+      "placements": [
+        {
+          "ballot": "otros-kovacsics",
+          "rank": 9
+        }
+      ],
+      "rank": 106
     },
     {
       "title": "La risa y la navaja",
@@ -4918,7 +5801,7 @@
           "rank": 9
         }
       ],
-      "rank": 98
+      "rank": 107
     },
     {
       "title": "The Blue Trail",
@@ -4931,7 +5814,7 @@
           "rank": 9
         }
       ],
-      "rank": 99
+      "rank": 108
     },
     {
       "title": "The Python Hunt",
@@ -4944,7 +5827,7 @@
           "rank": 9
         }
       ],
-      "rank": 100
+      "rank": 109
     },
     {
       "title": "Young Mothers",
@@ -4957,7 +5840,7 @@
           "rank": 9
         }
       ],
-      "rank": 101
+      "rank": 110
     },
     {
       "title": "Send Help",
@@ -4972,11 +5855,10 @@
         {
           "ballot": "chaos-reign",
           "rank": 10,
-          "tie": true,
-          "points": 0.3333333333333333
+          "tie": true
         }
       ],
-      "rank": 102
+      "rank": 111
     },
     {
       "title": "Coyote vs. Acme",
@@ -4989,7 +5871,7 @@
           "rank": 10
         }
       ],
-      "rank": 103
+      "rank": 112
     },
     {
       "title": "Elsinore",
@@ -5002,7 +5884,7 @@
           "rank": 10
         }
       ],
-      "rank": 104
+      "rank": 113
     },
     {
       "title": "Fiume o Morte!",
@@ -5015,7 +5897,7 @@
           "rank": 10
         }
       ],
-      "rank": 105
+      "rank": 114
     },
     {
       "title": "Hair, paper, water...",
@@ -5028,7 +5910,7 @@
           "rank": 10
         }
       ],
-      "rank": 106
+      "rank": 115
     },
     {
       "title": "La grazia",
@@ -5041,33 +5923,20 @@
           "rank": 10
         }
       ],
-      "rank": 107
+      "rank": 116
     },
     {
-      "title": "Remake",
+      "title": "La noche está marchándose ya",
       "points": 1,
       "mentions": 1,
       "firsts": 0,
       "placements": [
         {
-          "ballot": "av-castillo",
+          "ballot": "otros-kovacsics",
           "rank": 10
         }
       ],
-      "rank": 108
-    },
-    {
-      "title": "The Dreamed Adventure",
-      "points": 1,
-      "mentions": 1,
-      "firsts": 0,
-      "placements": [
-        {
-          "ballot": "film-comment",
-          "rank": 10
-        }
-      ],
-      "rank": 109
+      "rank": 117
     },
     {
       "title": "The Weight",
@@ -5080,7 +5949,7 @@
           "rank": 10
         }
       ],
-      "rank": 110
+      "rank": 118
     }
   ],
   "unranked": [
@@ -5304,6 +6173,85 @@
         "Two Prosecutors": "Dois Procuradores"
       },
       "note": "Portugisiske premierer. Ingen uttrykkelige plasseringer; flere filmer beholder lokal kildetittel."
+    },
+    {
+      "name": "Dana Stevens",
+      "url": "https://www.yearendlists.com/2026/dana-stevens-the-10-best-movies-of-2026",
+      "date": "2026-12-07",
+      "source": "Slate (sekundær indeks)",
+      "titles": [
+        "Blue Heron",
+        "The Debut",
+        "Filipiñana",
+        "My Undesirable Friends: Part II — Exile",
+        "The Odyssey",
+        "Once Upon a Time in Harlem",
+        "Paper Tiger",
+        "Possible Love",
+        "Tender Loving Care",
+        "You Can See Everything"
+      ],
+      "note": "Alfabetisk, ikke rangert."
+    },
+    {
+      "name": "Max Cea – hederlig omtale",
+      "url": "https://www.esquire.com/entertainment/movies/a74696117/2026-best-new-movies/",
+      "date": "2026-12-14",
+      "source": "Esquire",
+      "titles": [
+        "Artificial",
+        "Behemoth!",
+        "Blue Film",
+        "Clarissa",
+        "La Gradiva",
+        "Maddie's Secret",
+        "Minotaur",
+        "Natchez",
+        "Nirvanna the Band the Show the Movie",
+        "The Scout",
+        "$Positions",
+        "Primetime",
+        "The Voice of Hind Rajab"
+      ],
+      "note": "Urangerte tillegg til kritikerens topp ti."
+    },
+    {
+      "name": "Violeta Kovacsics – ekstra anbefaling",
+      "url": "https://www.otroscines.com/post/balance-2026-las-peliculas-favoritas-y-los-mejores-eventos-cinefilos-segun-violeta-kovacsics",
+      "date": "2026-12-11",
+      "source": "Otros Cines",
+      "titles": [
+        "El príncipe de Nanawa"
+      ],
+      "note": "Bonusfilm uten plassering."
+    },
+    {
+      "name": "Alissa Wilkinson – øvrige anbefalinger",
+      "url": "https://www.yearendlists.com/2026/alissa-wilkinson-best-movies-of-2026",
+      "date": "2026-12-02",
+      "source": "The New York Times (sekundær indeks)",
+      "titles": [
+        "Artificial",
+        "The Christophers",
+        "Clarissa",
+        "Coyote vs. Acme",
+        "The Debut",
+        "Disclosure Day",
+        "Everybody to Kenmure Street",
+        "Fjord",
+        "Josephine",
+        "The Love That Remains",
+        "Minotaur",
+        "NAZA",
+        "The Oldest Person in the World",
+        "One in a Million",
+        "The Only Living Pickpocket in New York",
+        "Paper Tiger",
+        "Possible Love",
+        "The Sheep Detectives",
+        "Teenage Sex and Death at Camp Miasma"
+      ],
+      "note": "Urangerte tillegg, sekundær dokumentasjon."
     }
   ],
   "exclusions": [
@@ -5325,7 +6273,7 @@
     {
       "name": "Rembobinage – franskspråklig podkast",
       "url": "https://www.pieuvre.ca/2026/12/17/podcast-rembobinage-246-meilleurs-films-2026/",
-      "reason": "17. desember · rangering ikke tilgjengelig i lesbar tekst"
+      "reason": "Tre rangerte lister vises separat; lokale titler og skråstrekoppføringer gjenstår å avstemme."
     },
     {
       "name": "Alonso Duralde – The Film Verdict",
@@ -5402,7 +6350,7 @@
     {
       "name": "Rembobinage – franskspråklig podkast",
       "url": "https://www.pieuvre.ca/2026/12/17/podcast-rembobinage-246-meilleurs-films-2026/",
-      "note": "17. desember · rangering ikke tilgjengelig i lesbar tekst"
+      "note": "17. desember · tre personlige rangeringer registrert separat; lokale titler og skråstrekoppføringer"
     },
     {
       "name": "Alonso Duralde – The Film Verdict",
@@ -5553,6 +6501,141 @@
       "name": "American Film Institute (AFI)",
       "url": "https://www.afi.com/press/afi-awards-2026-honorees-announced/",
       "note": "3. desember · ti urangerte filmutmerkelser og to spesialpriser"
+    },
+    {
+      "name": "Nick Chen (Dazed)",
+      "url": "https://editors.dazeddigital.com/film-tv/article/71452/1/20-best-films-2026-ranked-you-can-see-everything-possible-love-backrooms-drama",
+      "note": "02. desember · topp 20 dokumentert; topp ti beregnes. Verdenspremierer i 2026"
+    },
+    {
+      "name": "The Playlist",
+      "url": "https://theplaylist.net/best-films-2026-21-movies-20261216/",
+      "note": "16. desember · topp 21 dokumentert; topp ti beregnes. Redaksjonens årsfavoritter"
+    },
+    {
+      "name": "Little White Lies",
+      "url": "https://www.lwlies.com/top-ranking/the-30-best-films-of-2026",
+      "note": "04. desember · topp 30 dokumentert; topp ti beregnes. Britisk kinovindu 1. februar 2026–31. januar 2027"
+    },
+    {
+      "name": "Max Cea (Esquire)",
+      "url": "https://www.esquire.com/entertainment/movies/a74696117/2026-best-new-movies/",
+      "note": "14. desember · topp 10 dokumentert; topp ti beregnes. Personlig årsoversikt"
+    },
+    {
+      "name": "Violeta Kovacsics (Otros Cines)",
+      "url": "https://www.otroscines.com/post/balance-2026-las-peliculas-favoritas-y-los-mejores-eventos-cinefilos-segun-violeta-kovacsics",
+      "note": "11. desember · topp 20 dokumentert; topp ti beregnes. Personlig festival- og premiereutvalg fra Barcelona"
+    },
+    {
+      "name": "NME",
+      "url": "https://www.nme.com/lists/end-of-year/best-films-2026-3978856",
+      "note": "17. desember · topp 20 dokumentert; topp ti beregnes. Redaksjonell årsoversikt, bekreftet fra originalens indekserte rangering"
+    },
+    {
+      "name": "Alissa Wilkinson (The New York Times)",
+      "url": "https://www.yearendlists.com/2026/alissa-wilkinson-best-movies-of-2026",
+      "note": "2026-12-02 · separat rangert liste; Fullstendige plasseringer dokumentert i sekundær indeks, men originalens rangering ikke kontrollert i sin helhet. Ingen rangpoeng foreløpig."
+    },
+    {
+      "name": "Alissa Wilkinson (The New York Times) – originalpublikasjon",
+      "url": "https://www.nytimes.com/2026/12/02/movies/best-movies-2026.html",
+      "note": "Originalkilde identifisert; full rangering ikke lesbar."
+    },
+    {
+      "name": "Manohla Dargis (The New York Times)",
+      "url": "https://www.yearendlists.com/2026/manohla-dargis-best-movies-of-2026",
+      "note": "2026-12-02 · separat rangert liste; Fullstendige plasseringer dokumentert i sekundær indeks, men originalens rangering ikke kontrollert i sin helhet. Ingen rangpoeng foreløpig."
+    },
+    {
+      "name": "David Rooney (The Hollywood Reporter)",
+      "url": "https://cinetrailers.fr/actus/hollywood-reporter-meilleurs-films-2026-possible-love-la-gradiva-soudain-paper-tiger/",
+      "note": "2026-12-09 · separat rangert liste; Fullstendige plasseringer dokumentert i sekundær indeks, men originalens rangering ikke kontrollert i sin helhet. Ingen rangpoeng foreløpig."
+    },
+    {
+      "name": "David Rooney (The Hollywood Reporter) – originalpublikasjon",
+      "url": "https://www.hollywoodreporter.com/lists/best-movies-2026/",
+      "note": "Originalkilde identifisert; full rangering ikke lesbar."
+    },
+    {
+      "name": "Owen Gleiberman (Variety)",
+      "url": "https://cinetrailers.fr/actus/variety-meilleurs-films-2026-you-can-see-everything-artificial-club-kid-remake-all-of-a-sudden/",
+      "note": "2026-12-04 · separat rangert liste; Fullstendige plasseringer dokumentert i sekundær indeks, men originalens rangering ikke kontrollert i sin helhet. Ingen rangpoeng foreløpig."
+    },
+    {
+      "name": "Owen Gleiberman (Variety) – originalpublikasjon",
+      "url": "https://variety.com/lists/best-movies-of-2026/",
+      "note": "Originalkilde identifisert; full rangering ikke lesbar."
+    },
+    {
+      "name": "Slant Magazine – samlet topp 25",
+      "url": "https://www.yearendlists.com/2026/slant-the-25-best-films-of-2026",
+      "note": "2026-12-09 · separat rangert liste; Fullstendige plasseringer dokumentert i sekundær indeks, men originalens rangering ikke kontrollert i sin helhet. Ingen rangpoeng foreløpig."
+    },
+    {
+      "name": "Slant Magazine – samlet topp 25 – originalpublikasjon",
+      "url": "https://www.slantmagazine.com/film/the-25-best-films-of-2026/",
+      "note": "Originalkilde identifisert; full rangering ikke lesbar."
+    },
+    {
+      "name": "Film Comment – redaktørenes topp 10",
+      "url": "https://www.filmcomment.com/best-films-of-2026-editors-poll/",
+      "note": "2026-12-18 · separat rangert liste; Samme kildefamilie som Film Comment; ikke dobbeltelt."
+    },
+    {
+      "name": "RogerEbert.com – samlet topp 10",
+      "url": "https://www.yearendlists.com/2026/rogerebert-com-the-ten-best-films-of-2026",
+      "note": "2026-12-09 · separat rangert liste; Fullstendige plasseringer dokumentert i sekundær indeks, men originalens rangering ikke kontrollert i sin helhet. Ingen rangpoeng foreløpig."
+    },
+    {
+      "name": "RogerEbert.com – samlet topp 10 – originalpublikasjon",
+      "url": "https://www.rogerebert.com/features/the-ten-best-films-of-2026",
+      "note": "Originalkilde identifisert; full rangering ikke lesbar."
+    },
+    {
+      "name": "Matt Zoller Seitz (RogerEbert.com)",
+      "url": "https://www.yearendlists.com/2026/matt-zoller-seitz-top-ten-films-of-2026",
+      "note": "2026-12-12 · separat rangert liste; Fullstendige plasseringer dokumentert i sekundær indeks, men originalens rangering ikke kontrollert i sin helhet. Ingen rangpoeng foreløpig."
+    },
+    {
+      "name": "Cahiers du Cinéma – topp 10",
+      "url": "https://www.yearendlists.com/2026/cahiers-du-cinema-top-10-films-of-2026",
+      "note": "2026-11-27 · separat rangert liste; Fullstendige plasseringer dokumentert i sekundær indeks, men originalens rangering ikke kontrollert i sin helhet. Ingen rangpoeng foreløpig. Andre omtaler oppgir 15 titler; registrert del er topp ti."
+    },
+    {
+      "name": "Brian Truitt (USA Today)",
+      "url": "https://www.yearendlists.com/2026/brian-truitt-the-10-best-movies-of-2026",
+      "note": "2026-12-10 · separat rangert liste; Fullstendige plasseringer dokumentert i sekundær indeks, men originalens rangering ikke kontrollert i sin helhet. Ingen rangpoeng foreløpig."
+    },
+    {
+      "name": "Andrew Dignan (In Review Online / Bluesky)",
+      "url": "https://www.yearendlists.com/2026/andrew-dignan-best-films-of-2026",
+      "note": "2026-12-13 · separat rangert liste; Fullstendige plasseringer dokumentert i sekundær indeks, men originalens rangering ikke kontrollert i sin helhet. Ingen rangpoeng foreløpig."
+    },
+    {
+      "name": "Dana Stevens",
+      "url": "https://www.yearendlists.com/2026/dana-stevens-the-10-best-movies-of-2026",
+      "note": "Alfabetisk, ikke rangert."
+    },
+    {
+      "name": "The Critical Drinker – YouTube",
+      "url": "https://www.youtube.com/watch?v=KB8wmzve1OA",
+      "note": "14. desember · personlig topp fem; rekkefølgen ikke dokumentert i tilgjengelig beskrivelse."
+    },
+    {
+      "name": "Sight and Sound – alle individuelle stemmer",
+      "url": "https://www.bfi.org.uk/sight-and-sound/polls/best-films-2026-all-votes",
+      "note": "2. desember · 132 bidragsytere; individuell arkivering gjenstår; ikke dobbeltelt."
+    },
+    {
+      "name": "Film Comment – individuelle stemmesedler",
+      "url": "https://www.filmcomment.com/best-films-2026-individual-ballots/",
+      "note": "Individuelle stemmer identifisert; underliggende i allerede poenggivende avstemning."
+    },
+    {
+      "name": "Platekompaniet – Best of 2026",
+      "url": "https://www.platekompaniet.no/salg/best-of-2026/arets-beste-filmer",
+      "note": "Kommersielt utvalg; ingen dokumentert kritikerrekkefølge."
     }
   ],
   "audience": [
@@ -6117,6 +7200,3250 @@
           "rank": 10
         }
       ]
+    },
+    {
+      "name": "Alissa Wilkinson (The New York Times)",
+      "url": "https://www.yearendlists.com/2026/alissa-wilkinson-best-movies-of-2026",
+      "date": "2026-12-02",
+      "scope": "Amerikansk filmdistribusjon",
+      "role": "kritiker",
+      "reason": "Fullstendige plasseringer dokumentert i sekundær indeks, men originalens rangering ikke kontrollert i sin helhet. Ingen rangpoeng foreløpig.",
+      "entries": [
+        {
+          "title": "Remake",
+          "rank": 1
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 2
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 3
+        },
+        {
+          "title": "My Undesirable Friends: Part II — Exile",
+          "rank": 4
+        },
+        {
+          "title": "Tender Loving Care",
+          "rank": 5
+        },
+        {
+          "title": "Fatherland",
+          "rank": 6
+        },
+        {
+          "title": "Once Upon a Time in Harlem",
+          "rank": 7
+        },
+        {
+          "title": "The Odyssey",
+          "rank": 8
+        },
+        {
+          "title": "The History of Concrete",
+          "rank": 9
+        },
+        {
+          "title": "Blue Heron",
+          "rank": 10
+        }
+      ],
+      "originalUrl": "https://www.nytimes.com/2026/12/02/movies/best-movies-2026.html"
+    },
+    {
+      "name": "Manohla Dargis (The New York Times)",
+      "url": "https://www.yearendlists.com/2026/manohla-dargis-best-movies-of-2026",
+      "date": "2026-12-02",
+      "scope": "Amerikansk filmdistribusjon",
+      "role": "kritiker",
+      "reason": "Fullstendige plasseringer dokumentert i sekundær indeks, men originalens rangering ikke kontrollert i sin helhet. Ingen rangpoeng foreløpig.",
+      "entries": [
+        {
+          "title": "Once Upon a Time in Harlem",
+          "rank": 1
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 2
+        },
+        {
+          "title": "Fatherland",
+          "rank": 3
+        },
+        {
+          "title": "La Gradiva",
+          "rank": 4
+        },
+        {
+          "title": "Pompei: Below the Clouds",
+          "rank": 5
+        },
+        {
+          "title": "Magellan",
+          "rank": 6
+        },
+        {
+          "title": "Miroirs No. 3",
+          "rank": 7
+        },
+        {
+          "title": "My Undesirable Friends: Part II — Exile",
+          "rank": 8
+        },
+        {
+          "title": "NAZA",
+          "rank": 9
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 10
+        },
+        {
+          "title": "Artificial",
+          "rank": 11
+        }
+      ],
+      "originalUrl": "https://www.nytimes.com/2026/12/02/movies/best-movies-2026.html"
+    },
+    {
+      "name": "David Rooney (The Hollywood Reporter)",
+      "url": "https://cinetrailers.fr/actus/hollywood-reporter-meilleurs-films-2026-possible-love-la-gradiva-soudain-paper-tiger/",
+      "date": "2026-12-09",
+      "scope": "Personlig kritikerliste",
+      "role": "kritiker",
+      "reason": "Fullstendige plasseringer dokumentert i sekundær indeks, men originalens rangering ikke kontrollert i sin helhet. Ingen rangpoeng foreløpig.",
+      "entries": [
+        {
+          "title": "Possible Love",
+          "rank": 1
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 2,
+          "sourceTitle": "Soudain"
+        },
+        {
+          "title": "Paper Tiger",
+          "rank": 3
+        },
+        {
+          "title": "Once Upon a Time in Harlem",
+          "rank": 4
+        },
+        {
+          "title": "Everytime",
+          "rank": 5
+        },
+        {
+          "title": "La Gradiva",
+          "rank": 6
+        },
+        {
+          "title": "Clarissa",
+          "rank": 7
+        },
+        {
+          "title": "Disclosure Day",
+          "rank": 8
+        },
+        {
+          "title": "Tender Loving Care",
+          "rank": 9
+        },
+        {
+          "title": "Godzilla Minus Zero",
+          "rank": 10
+        }
+      ],
+      "originalUrl": "https://www.hollywoodreporter.com/lists/best-movies-2026/"
+    },
+    {
+      "name": "Jon Frosch (The Hollywood Reporter)",
+      "url": "https://cinetrailers.fr/actus/hollywood-reporter-meilleurs-films-2026-possible-love-la-gradiva-soudain-paper-tiger/",
+      "date": "2026-12-09",
+      "scope": "Personlig kritikerliste",
+      "role": "kritiker",
+      "reason": "Fullstendige plasseringer dokumentert i sekundær indeks, men originalens rangering ikke kontrollert i sin helhet. Ingen rangpoeng foreløpig.",
+      "entries": [
+        {
+          "title": "La Gradiva",
+          "rank": 1
+        },
+        {
+          "title": "The Little Sister",
+          "rank": 2
+        },
+        {
+          "title": "Everytime",
+          "rank": 3
+        },
+        {
+          "title": "Possible Love",
+          "rank": 4
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 5,
+          "sourceTitle": "Soudain"
+        },
+        {
+          "title": "Minotaur",
+          "rank": 6,
+          "sourceTitle": "Minotaure"
+        },
+        {
+          "title": "Once Upon a Time in Harlem",
+          "rank": 7
+        },
+        {
+          "title": "Remake",
+          "rank": 8
+        },
+        {
+          "title": "Mouse",
+          "rank": 9
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 10
+        }
+      ],
+      "originalUrl": "https://www.hollywoodreporter.com/lists/best-movies-2026/"
+    },
+    {
+      "name": "Sheri Linden (The Hollywood Reporter)",
+      "url": "https://cinetrailers.fr/actus/hollywood-reporter-meilleurs-films-2026-possible-love-la-gradiva-soudain-paper-tiger/",
+      "date": "2026-12-09",
+      "scope": "Personlig kritikerliste",
+      "role": "kritiker",
+      "reason": "Fullstendige plasseringer dokumentert i sekundær indeks, men originalens rangering ikke kontrollert i sin helhet. Ingen rangpoeng foreløpig.",
+      "entries": [
+        {
+          "title": "Minotaur",
+          "rank": 1,
+          "sourceTitle": "Minotaure"
+        },
+        {
+          "title": "Possible Love",
+          "rank": 2
+        },
+        {
+          "title": "Once Upon a Time in Harlem",
+          "rank": 3
+        },
+        {
+          "title": "Paper Tiger",
+          "rank": 4
+        },
+        {
+          "title": "Late Fame",
+          "rank": 5
+        },
+        {
+          "title": "Behemoth!",
+          "rank": 6
+        },
+        {
+          "title": "NAZA",
+          "rank": 7
+        },
+        {
+          "title": "La Gradiva",
+          "rank": 8
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 9
+        },
+        {
+          "title": "The Sheep Detectives",
+          "rank": 10
+        }
+      ],
+      "originalUrl": "https://www.hollywoodreporter.com/lists/best-movies-2026/"
+    },
+    {
+      "name": "Richard Lawson (The Hollywood Reporter)",
+      "url": "https://cinetrailers.fr/actus/hollywood-reporter-meilleurs-films-2026-possible-love-la-gradiva-soudain-paper-tiger/",
+      "date": "2026-12-09",
+      "scope": "Personlig kritikerliste",
+      "role": "kritiker",
+      "reason": "Fullstendige plasseringer dokumentert i sekundær indeks, men originalens rangering ikke kontrollert i sin helhet. Ingen rangpoeng foreløpig.",
+      "entries": [
+        {
+          "title": "Possible Love",
+          "rank": 1
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 2
+        },
+        {
+          "title": "NAZA",
+          "rank": 3
+        },
+        {
+          "title": "Tender Loving Care",
+          "rank": 4
+        },
+        {
+          "title": "Elsinore",
+          "rank": 5
+        },
+        {
+          "title": "La Gradiva",
+          "rank": 6
+        },
+        {
+          "title": "Paper Tiger",
+          "rank": 7
+        },
+        {
+          "title": "It Ends",
+          "rank": 8
+        },
+        {
+          "title": "La bola negra",
+          "rank": 9
+        },
+        {
+          "title": "The Devil Wears Prada 2",
+          "rank": 10
+        }
+      ],
+      "originalUrl": "https://www.hollywoodreporter.com/lists/best-movies-2026/"
+    },
+    {
+      "name": "Owen Gleiberman (Variety)",
+      "url": "https://cinetrailers.fr/actus/variety-meilleurs-films-2026-you-can-see-everything-artificial-club-kid-remake-all-of-a-sudden/",
+      "date": "2026-12-04",
+      "scope": "Personlig kritikerliste",
+      "role": "kritiker",
+      "reason": "Fullstendige plasseringer dokumentert i sekundær indeks, men originalens rangering ikke kontrollert i sin helhet. Ingen rangpoeng foreløpig.",
+      "entries": [
+        {
+          "title": "You Can See Everything",
+          "rank": 1
+        },
+        {
+          "title": "Artificial",
+          "rank": 2
+        },
+        {
+          "title": "Club Kid",
+          "rank": 3
+        },
+        {
+          "title": "The Invite",
+          "rank": 4
+        },
+        {
+          "title": "Minotaur",
+          "rank": 5
+        },
+        {
+          "title": "EPiC: Elvis Presley in Concert",
+          "rank": 6
+        },
+        {
+          "title": "Tony",
+          "rank": 7
+        },
+        {
+          "title": "Power Ballad",
+          "rank": 8
+        },
+        {
+          "title": "Fjord",
+          "rank": 9
+        },
+        {
+          "title": "Godzilla Minus Zero",
+          "rank": 10
+        }
+      ],
+      "originalUrl": "https://variety.com/lists/best-movies-of-2026/"
+    },
+    {
+      "name": "Guy Lodge (Variety)",
+      "url": "https://cinetrailers.fr/actus/variety-meilleurs-films-2026-you-can-see-everything-artificial-club-kid-remake-all-of-a-sudden/",
+      "date": "2026-12-04",
+      "scope": "Personlig kritikerliste",
+      "role": "kritiker",
+      "reason": "Fullstendige plasseringer dokumentert i sekundær indeks, men originalens rangering ikke kontrollert i sin helhet. Ingen rangpoeng foreløpig.",
+      "entries": [
+        {
+          "title": "Remake",
+          "rank": 1
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 2
+        },
+        {
+          "title": "Silent Friend",
+          "rank": 3
+        },
+        {
+          "title": "La Gradiva",
+          "rank": 4
+        },
+        {
+          "title": "Rose of Nevada",
+          "rank": 5
+        },
+        {
+          "title": "Rose",
+          "rank": 6
+        },
+        {
+          "title": "Minotaur",
+          "rank": 7
+        },
+        {
+          "title": "Your Mother Your Mother Your Mother",
+          "rank": 8
+        },
+        {
+          "title": "Blue Heron",
+          "rank": 9
+        },
+        {
+          "title": "Is God Is",
+          "rank": 10
+        }
+      ],
+      "originalUrl": "https://variety.com/lists/best-movies-of-2026/"
+    },
+    {
+      "name": "Slant Magazine – samlet topp 25",
+      "url": "https://www.yearendlists.com/2026/slant-the-25-best-films-of-2026",
+      "date": "2026-12-09",
+      "scope": "Redaksjonell samleavstemning",
+      "role": "redaksjon",
+      "reason": "Fullstendige plasseringer dokumentert i sekundær indeks, men originalens rangering ikke kontrollert i sin helhet. Ingen rangpoeng foreløpig.",
+      "entries": [
+        {
+          "title": "You Can See Everything",
+          "rank": 1
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 2
+        },
+        {
+          "title": "Chronovisor",
+          "rank": 3
+        },
+        {
+          "title": "Blue Heron",
+          "rank": 4
+        },
+        {
+          "title": "Dry Leaf",
+          "rank": 5
+        },
+        {
+          "title": "La Gradiva",
+          "rank": 6
+        },
+        {
+          "title": "Tender Loving Care",
+          "rank": 7
+        },
+        {
+          "title": "Paper Tiger",
+          "rank": 8
+        },
+        {
+          "title": "NAZA",
+          "rank": 9
+        },
+        {
+          "title": "The Odyssey",
+          "rank": 10
+        },
+        {
+          "title": "Possible Love",
+          "rank": 11
+        },
+        {
+          "title": "A. Rimbaud",
+          "rank": 12
+        },
+        {
+          "title": "Teenage Sex and Death at Camp Miasma",
+          "rank": 13
+        },
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "rank": 14
+        },
+        {
+          "title": "Nirvanna the Band the Show the Movie",
+          "rank": 15
+        },
+        {
+          "title": "Once Upon a Time in Harlem",
+          "rank": 16
+        },
+        {
+          "title": "Queen at Sea",
+          "rank": 17
+        },
+        {
+          "title": "The History of Concrete",
+          "rank": 18
+        },
+        {
+          "title": "The Currents",
+          "rank": 19
+        },
+        {
+          "title": "Disclosure Day",
+          "rank": 20
+        },
+        {
+          "title": "Rose of Nevada",
+          "rank": 21
+        },
+        {
+          "title": "Remake",
+          "rank": 22
+        },
+        {
+          "title": "Mouse",
+          "rank": 23
+        },
+        {
+          "title": "Everytime",
+          "rank": 24
+        },
+        {
+          "title": "The Samurai and the Prisoner",
+          "rank": 25
+        }
+      ],
+      "originalUrl": "https://www.slantmagazine.com/film/the-25-best-films-of-2026/"
+    },
+    {
+      "name": "Chris Barsanti (Slant Magazine)",
+      "url": "https://www.slantmagazine.com/film/the-25-best-films-of-2026/",
+      "date": "2026-12-09",
+      "scope": "Individuell stemmeseddel",
+      "role": "kritiker",
+      "reason": "Underliggende stemme til Slants samleavstemning; vises separat.",
+      "entries": [
+        {
+          "title": "You Can See Everything",
+          "rank": 1
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 2
+        },
+        {
+          "title": "The Odyssey",
+          "rank": 3
+        },
+        {
+          "title": "Nirvanna the Band the Show the Movie",
+          "rank": 4
+        },
+        {
+          "title": "Blue Heron",
+          "rank": 5
+        },
+        {
+          "title": "Knife: The Attempted Murder of Salman Rushdie",
+          "rank": 6
+        },
+        {
+          "title": "Artificial",
+          "rank": 7
+        },
+        {
+          "title": "The Invite",
+          "rank": 8
+        },
+        {
+          "title": "Behemoth!",
+          "rank": 9
+        },
+        {
+          "title": "Rehearsals for a Revolution",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Justin Clark (Slant Magazine)",
+      "url": "https://www.slantmagazine.com/film/the-25-best-films-of-2026/",
+      "date": "2026-12-09",
+      "scope": "Individuell stemmeseddel",
+      "role": "kritiker",
+      "reason": "Underliggende stemme til Slants samleavstemning; vises separat.",
+      "entries": [
+        {
+          "title": "You Can See Everything",
+          "rank": 1
+        },
+        {
+          "title": "Josephine",
+          "rank": 2
+        },
+        {
+          "title": "Behemoth!",
+          "rank": 3
+        },
+        {
+          "title": "The Odyssey",
+          "rank": 4
+        },
+        {
+          "title": "Godzilla Minus Zero",
+          "rank": 5
+        },
+        {
+          "title": "Wicker",
+          "rank": 6
+        },
+        {
+          "title": "Teenage Sex and Death at Camp Miasma",
+          "rank": 7
+        },
+        {
+          "title": "Artificial",
+          "rank": 8
+        },
+        {
+          "title": "Mother Mary",
+          "rank": 9
+        },
+        {
+          "title": "Coyote vs. Acme",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Jake Cole (Slant Magazine)",
+      "url": "https://www.slantmagazine.com/film/the-25-best-films-of-2026/",
+      "date": "2026-12-09",
+      "scope": "Individuell stemmeseddel",
+      "role": "kritiker",
+      "reason": "Underliggende stemme til Slants samleavstemning; vises separat.",
+      "entries": [
+        {
+          "title": "You Can See Everything",
+          "rank": 1
+        },
+        {
+          "title": "Everytime",
+          "rank": 2
+        },
+        {
+          "title": "Possible Love",
+          "rank": 3
+        },
+        {
+          "title": "Dorothy",
+          "rank": 4
+        },
+        {
+          "title": "Blue Heron",
+          "rank": 5
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 6
+        },
+        {
+          "title": "Dry Leaf",
+          "rank": 7
+        },
+        {
+          "title": "By Design",
+          "rank": 8
+        },
+        {
+          "title": "Chronovisor",
+          "rank": 9
+        },
+        {
+          "title": "A. Rimbaud",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Clayton Dillard (Slant Magazine)",
+      "url": "https://www.slantmagazine.com/film/the-25-best-films-of-2026/",
+      "date": "2026-12-09",
+      "scope": "Individuell stemmeseddel",
+      "role": "kritiker",
+      "reason": "Underliggende stemme til Slants samleavstemning; vises separat.",
+      "entries": [
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "rank": 1
+        },
+        {
+          "title": "Tender Loving Care",
+          "rank": 2
+        },
+        {
+          "title": "Dry Leaf",
+          "rank": 3
+        },
+        {
+          "title": "The Odyssey",
+          "rank": 4
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 5
+        },
+        {
+          "title": "Fatherland",
+          "rank": 6
+        },
+        {
+          "title": "Paper Tiger",
+          "rank": 7
+        },
+        {
+          "title": "Once Upon a Time in Harlem",
+          "rank": 8
+        },
+        {
+          "title": "The Dreamed Adventure",
+          "rank": 9
+        },
+        {
+          "title": "NAZA",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Eli Friedberg (Slant Magazine)",
+      "url": "https://www.slantmagazine.com/film/the-25-best-films-of-2026/",
+      "date": "2026-12-09",
+      "scope": "Individuell stemmeseddel",
+      "role": "kritiker",
+      "reason": "Underliggende stemme til Slants samleavstemning; vises separat.",
+      "entries": [
+        {
+          "title": "The Samurai and the Prisoner",
+          "rank": 1
+        },
+        {
+          "title": "NAZA",
+          "rank": 2
+        },
+        {
+          "title": "The History of Concrete",
+          "rank": 3
+        },
+        {
+          "title": "The Drama",
+          "rank": 4
+        },
+        {
+          "title": "Ray Gunn",
+          "rank": 5
+        },
+        {
+          "title": "Behemoth!",
+          "rank": 6
+        },
+        {
+          "title": "Arco",
+          "rank": 7
+        },
+        {
+          "title": "Iron Boy",
+          "rank": 8
+        },
+        {
+          "title": "Blue Heron",
+          "rank": 9
+        },
+        {
+          "title": "Blue Film",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Kenji Fujishima (Slant Magazine)",
+      "url": "https://www.slantmagazine.com/film/the-25-best-films-of-2026/",
+      "date": "2026-12-09",
+      "scope": "Individuell stemmeseddel",
+      "role": "kritiker",
+      "reason": "Underliggende stemme til Slants samleavstemning; vises separat.",
+      "entries": [
+        {
+          "title": "All of a Sudden",
+          "rank": 1
+        },
+        {
+          "title": "A. Rimbaud",
+          "rank": 2
+        },
+        {
+          "title": "Chronovisor",
+          "rank": 3
+        },
+        {
+          "title": "The Day She Returns",
+          "rank": 4
+        },
+        {
+          "title": "The Currents",
+          "rank": 5
+        },
+        {
+          "title": "Once Upon a Time in Harlem",
+          "rank": 6
+        },
+        {
+          "title": "Blue Heron",
+          "rank": 7
+        },
+        {
+          "title": "What Does That Nature Say to You",
+          "rank": 8
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 9
+        },
+        {
+          "title": "Obex",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Ed Gonzalez (Slant Magazine)",
+      "url": "https://www.slantmagazine.com/film/the-25-best-films-of-2026/",
+      "date": "2026-12-09",
+      "scope": "Individuell stemmeseddel",
+      "role": "kritiker",
+      "reason": "Underliggende stemme til Slants samleavstemning; vises separat.",
+      "entries": [
+        {
+          "title": "All of a Sudden",
+          "rank": 1
+        },
+        {
+          "title": "La Gradiva",
+          "rank": 2
+        },
+        {
+          "title": "The Dreamed Adventure",
+          "rank": 3
+        },
+        {
+          "title": "Iron Boy",
+          "rank": 4
+        },
+        {
+          "title": "Queen at Sea",
+          "rank": 5
+        },
+        {
+          "title": "Paper Tiger",
+          "rank": 6
+        },
+        {
+          "title": "The Day She Returns",
+          "rank": 7
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 8
+        },
+        {
+          "title": "Chronovisor",
+          "rank": 9
+        },
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Wes Greene (Slant Magazine)",
+      "url": "https://www.slantmagazine.com/film/the-25-best-films-of-2026/",
+      "date": "2026-12-09",
+      "scope": "Individuell stemmeseddel",
+      "role": "kritiker",
+      "reason": "Underliggende stemme til Slants samleavstemning; vises separat.",
+      "entries": [
+        {
+          "title": "You Can See Everything",
+          "rank": 1
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 2
+        },
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "rank": 3
+        },
+        {
+          "title": "Teenage Sex and Death at Camp Miasma",
+          "rank": 4
+        },
+        {
+          "title": "Mouse",
+          "rank": 5
+        },
+        {
+          "title": "Tender Loving Care",
+          "rank": 6
+        },
+        {
+          "title": "Remake",
+          "rank": 7
+        },
+        {
+          "title": "Nirvanna the Band the Show the Movie",
+          "rank": 8
+        },
+        {
+          "title": "La Gradiva",
+          "rank": 9
+        },
+        {
+          "title": "The Bend in the River",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Brad Hanford (Slant Magazine)",
+      "url": "https://www.slantmagazine.com/film/the-25-best-films-of-2026/",
+      "date": "2026-12-09",
+      "scope": "Individuell stemmeseddel",
+      "role": "kritiker",
+      "reason": "Underliggende stemme til Slants samleavstemning; vises separat.",
+      "entries": [
+        {
+          "title": "Dorothy",
+          "rank": 1
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 2
+        },
+        {
+          "title": "Chronovisor",
+          "rank": 3
+        },
+        {
+          "title": "Dry Leaf",
+          "rank": 4
+        },
+        {
+          "title": "Paper Tiger",
+          "rank": 5
+        },
+        {
+          "title": "What Does That Nature Say to You",
+          "rank": 6
+        },
+        {
+          "title": "A. Rimbaud",
+          "rank": 7
+        },
+        {
+          "title": "The Samurai and the Prisoner",
+          "rank": 8
+        },
+        {
+          "title": "Blades of the Guardians",
+          "rank": 9
+        },
+        {
+          "title": "You Can’t Win",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Seth Katz (Slant Magazine)",
+      "url": "https://www.slantmagazine.com/film/the-25-best-films-of-2026/",
+      "date": "2026-12-09",
+      "scope": "Individuell stemmeseddel",
+      "role": "kritiker",
+      "reason": "Underliggende stemme til Slants samleavstemning; vises separat.",
+      "entries": [
+        {
+          "title": "Un poeta",
+          "rank": 1,
+          "sourceTitle": "A Poet"
+        },
+        {
+          "title": "The Christophers",
+          "rank": 2
+        },
+        {
+          "title": "Two Prosecutors",
+          "rank": 3
+        },
+        {
+          "title": "Paper Tiger",
+          "rank": 4
+        },
+        {
+          "title": "Rose of Nevada",
+          "rank": 5
+        },
+        {
+          "title": "The Odyssey",
+          "rank": 6
+        },
+        {
+          "title": "Kontinental ’25",
+          "rank": 7
+        },
+        {
+          "title": "Wild Horse Nine",
+          "rank": 8
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 9
+        },
+        {
+          "title": "Tony",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Zach Lewis (Slant Magazine)",
+      "url": "https://www.slantmagazine.com/film/the-25-best-films-of-2026/",
+      "date": "2026-12-09",
+      "scope": "Individuell stemmeseddel",
+      "role": "kritiker",
+      "reason": "Underliggende stemme til Slants samleavstemning; vises separat.",
+      "entries": [
+        {
+          "title": "Chronovisor",
+          "rank": 1
+        },
+        {
+          "title": "Dry Leaf",
+          "rank": 2
+        },
+        {
+          "title": "A. Rimbaud",
+          "rank": 3
+        },
+        {
+          "title": "Two Seasons, Two Strangers",
+          "rank": 4
+        },
+        {
+          "title": "La Gradiva",
+          "rank": 5
+        },
+        {
+          "title": "Blue Heron",
+          "rank": 6
+        },
+        {
+          "title": "Remake",
+          "rank": 7
+        },
+        {
+          "title": "Blades of the Guardians",
+          "rank": 8
+        },
+        {
+          "title": "The Samurai and the Prisoner",
+          "rank": 9
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Charles Lyons-Burt (Slant Magazine)",
+      "url": "https://www.slantmagazine.com/film/the-25-best-films-of-2026/",
+      "date": "2026-12-09",
+      "scope": "Individuell stemmeseddel",
+      "role": "kritiker",
+      "reason": "Underliggende stemme til Slants samleavstemning; vises separat.",
+      "entries": [
+        {
+          "title": "Dry Leaf",
+          "rank": 1
+        },
+        {
+          "title": "Possible Love",
+          "rank": 2
+        },
+        {
+          "title": "A Useful Ghost",
+          "rank": 3
+        },
+        {
+          "title": "Send Help",
+          "rank": 4
+        },
+        {
+          "title": "Artificial",
+          "rank": 5
+        },
+        {
+          "title": "The Dreamed Adventure",
+          "rank": 6
+        },
+        {
+          "title": "Yes",
+          "rank": 7
+        },
+        {
+          "title": "The End of Oak Street",
+          "rank": 8
+        },
+        {
+          "title": "La Gradiva",
+          "rank": 9
+        },
+        {
+          "title": "Filipiñana",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Ross McIndoe (Slant Magazine)",
+      "url": "https://www.slantmagazine.com/film/the-25-best-films-of-2026/",
+      "date": "2026-12-09",
+      "scope": "Individuell stemmeseddel",
+      "role": "kritiker",
+      "reason": "Underliggende stemme til Slants samleavstemning; vises separat.",
+      "entries": [
+        {
+          "title": "You Can See Everything",
+          "rank": 1
+        },
+        {
+          "title": "Tony",
+          "rank": 2
+        },
+        {
+          "title": "Teenage Sex and Death at Camp Miasma",
+          "rank": 3
+        },
+        {
+          "title": "Paper Tiger",
+          "rank": 4
+        },
+        {
+          "title": "Disclosure Day",
+          "rank": 5
+        },
+        {
+          "title": "The Odyssey",
+          "rank": 6
+        },
+        {
+          "title": "Your Mother Your Mother Your Mother",
+          "rank": 7
+        },
+        {
+          "title": "Tuner",
+          "rank": 8
+        },
+        {
+          "title": "Nirvanna the Band the Show the Movie",
+          "rank": 9
+        },
+        {
+          "title": "Behemoth!",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Gregory Nussen (Slant Magazine)",
+      "url": "https://www.slantmagazine.com/film/the-25-best-films-of-2026/",
+      "date": "2026-12-09",
+      "scope": "Individuell stemmeseddel",
+      "role": "kritiker",
+      "reason": "Underliggende stemme til Slants samleavstemning; vises separat.",
+      "entries": [
+        {
+          "title": "You Can See Everything",
+          "rank": 1
+        },
+        {
+          "title": "Once Upon a Time in Harlem",
+          "rank": 2
+        },
+        {
+          "title": "The Serpent’s Skin",
+          "rank": 3
+        },
+        {
+          "title": "NAZA",
+          "rank": 4
+        },
+        {
+          "title": "The Invite",
+          "rank": 5
+        },
+        {
+          "title": "The History of Concrete",
+          "rank": 6
+        },
+        {
+          "title": "Nirvanna the Band the Show the Movie",
+          "rank": 7
+        },
+        {
+          "title": "Teenage Sex and Death at Camp Miasma",
+          "rank": 8
+        },
+        {
+          "title": "Kontinental ’25",
+          "rank": 9
+        },
+        {
+          "title": "Send Help",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "William Repass (Slant Magazine)",
+      "url": "https://www.slantmagazine.com/film/the-25-best-films-of-2026/",
+      "date": "2026-12-09",
+      "scope": "Individuell stemmeseddel",
+      "role": "kritiker",
+      "reason": "Underliggende stemme til Slants samleavstemning; vises separat.",
+      "entries": [
+        {
+          "title": "The Currents",
+          "rank": 1
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 2
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 3
+        },
+        {
+          "title": "Rose of Nevada",
+          "rank": 4
+        },
+        {
+          "title": "NAZA",
+          "rank": 5
+        },
+        {
+          "title": "La Gradiva",
+          "rank": 6
+        },
+        {
+          "title": "Backrooms",
+          "rank": 7
+        },
+        {
+          "title": "Straight Circle",
+          "rank": 8
+        },
+        {
+          "title": "How to Divorce During the War",
+          "rank": 9
+        },
+        {
+          "title": "Miroirs No. 3",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "David Robb (Slant Magazine)",
+      "url": "https://www.slantmagazine.com/film/the-25-best-films-of-2026/",
+      "date": "2026-12-09",
+      "scope": "Individuell stemmeseddel",
+      "role": "kritiker",
+      "reason": "Underliggende stemme til Slants samleavstemning; vises separat.",
+      "entries": [
+        {
+          "title": "Blue Heron",
+          "rank": 1
+        },
+        {
+          "title": "Nirvanna the Band the Show the Movie",
+          "rank": 2
+        },
+        {
+          "title": "Primetime",
+          "rank": 3
+        },
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "rank": 4
+        },
+        {
+          "title": "Disclosure Day",
+          "rank": 5
+        },
+        {
+          "title": "The Currents",
+          "rank": 6
+        },
+        {
+          "title": "The History of Concrete",
+          "rank": 7
+        },
+        {
+          "title": "Rose",
+          "rank": 8
+        },
+        {
+          "title": "The Christophers",
+          "rank": 9
+        },
+        {
+          "title": "Mouse",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Steven Scaife (Slant Magazine)",
+      "url": "https://www.slantmagazine.com/film/the-25-best-films-of-2026/",
+      "date": "2026-12-09",
+      "scope": "Individuell stemmeseddel",
+      "role": "kritiker",
+      "reason": "Underliggende stemme til Slants samleavstemning; vises separat.",
+      "entries": [
+        {
+          "title": "Chronovisor",
+          "rank": 1
+        },
+        {
+          "title": "Mouse",
+          "rank": 2
+        },
+        {
+          "title": "Her Private Hell",
+          "rank": 3
+        },
+        {
+          "title": "La Gradiva",
+          "rank": 4
+        },
+        {
+          "title": "The Samurai and the Prisoner",
+          "rank": 5
+        },
+        {
+          "title": "Primetime",
+          "rank": 6
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 7
+        },
+        {
+          "title": "The Christophers",
+          "rank": 8
+        },
+        {
+          "title": "Night Nurse",
+          "rank": 9
+        },
+        {
+          "title": "Filipiñana",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Diego Semerene (Slant Magazine)",
+      "url": "https://www.slantmagazine.com/film/the-25-best-films-of-2026/",
+      "date": "2026-12-09",
+      "scope": "Individuell stemmeseddel",
+      "role": "kritiker",
+      "reason": "Underliggende stemme til Slants samleavstemning; vises separat.",
+      "entries": [
+        {
+          "title": "Coward",
+          "rank": 1
+        },
+        {
+          "title": "The Return of the Projectionist",
+          "rank": 2
+        },
+        {
+          "title": "Queen at Sea",
+          "rank": 3
+        },
+        {
+          "title": "Dry Leaf",
+          "rank": 4
+        },
+        {
+          "title": "Manas",
+          "rank": 5
+        },
+        {
+          "title": "Everytime",
+          "rank": 6
+        },
+        {
+          "title": "Two Seasons, Two Strangers",
+          "rank": 7
+        },
+        {
+          "title": "NAZA",
+          "rank": 8
+        },
+        {
+          "title": "Two Prosecutors",
+          "rank": 9
+        },
+        {
+          "title": "Rose",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Marshall Shaffer (Slant Magazine)",
+      "url": "https://www.slantmagazine.com/film/the-25-best-films-of-2026/",
+      "date": "2026-12-09",
+      "scope": "Individuell stemmeseddel",
+      "role": "kritiker",
+      "reason": "Underliggende stemme til Slants samleavstemning; vises separat.",
+      "entries": [
+        {
+          "title": "Tender Loving Care",
+          "rank": 1
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 2
+        },
+        {
+          "title": "Blue Heron",
+          "rank": 3
+        },
+        {
+          "title": "Primetime",
+          "rank": 4
+        },
+        {
+          "title": "Your Mother Your Mother Your Mother",
+          "rank": 5
+        },
+        {
+          "title": "The History of Concrete",
+          "rank": 6
+        },
+        {
+          "title": "Miroirs No. 3",
+          "rank": 7
+        },
+        {
+          "title": "Josephine",
+          "rank": 8
+        },
+        {
+          "title": "Filipiñana",
+          "rank": 9
+        },
+        {
+          "title": "Union County",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Derek Smith (Slant Magazine)",
+      "url": "https://www.slantmagazine.com/film/the-25-best-films-of-2026/",
+      "date": "2026-12-09",
+      "scope": "Individuell stemmeseddel",
+      "role": "kritiker",
+      "reason": "Underliggende stemme til Slants samleavstemning; vises separat.",
+      "entries": [
+        {
+          "title": "You Can See Everything",
+          "rank": 1
+        },
+        {
+          "title": "Chronovisor",
+          "rank": 2
+        },
+        {
+          "title": "Rose of Nevada",
+          "rank": 3
+        },
+        {
+          "title": "Dry Leaf",
+          "rank": 4
+        },
+        {
+          "title": "The Currents",
+          "rank": 5
+        },
+        {
+          "title": "Possible Love",
+          "rank": 6
+        },
+        {
+          "title": "Queen at Sea",
+          "rank": 7
+        },
+        {
+          "title": "Blue Heron",
+          "rank": 8
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 9
+        },
+        {
+          "title": "La Gradiva",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Rocco T. Thompson (Slant Magazine)",
+      "url": "https://www.slantmagazine.com/film/the-25-best-films-of-2026/",
+      "date": "2026-12-09",
+      "scope": "Individuell stemmeseddel",
+      "role": "kritiker",
+      "reason": "Underliggende stemme til Slants samleavstemning; vises separat.",
+      "entries": [
+        {
+          "title": "La bola negra",
+          "rank": 1,
+          "sourceTitle": "La Bola Negra"
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 2
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 3
+        },
+        {
+          "title": "Possible Love",
+          "rank": 4
+        },
+        {
+          "title": "A. Rimbaud",
+          "rank": 5
+        },
+        {
+          "title": "Minotaur",
+          "rank": 6
+        },
+        {
+          "title": "A Useful Ghost",
+          "rank": 7
+        },
+        {
+          "title": "La Gradiva",
+          "rank": 8
+        },
+        {
+          "title": "Blue Heron",
+          "rank": 9
+        },
+        {
+          "title": "Hope",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Kyle Turner (Slant Magazine)",
+      "url": "https://www.slantmagazine.com/film/the-25-best-films-of-2026/",
+      "date": "2026-12-09",
+      "scope": "Individuell stemmeseddel",
+      "role": "kritiker",
+      "reason": "Underliggende stemme til Slants samleavstemning; vises separat.",
+      "entries": [
+        {
+          "title": "Chronovisor",
+          "rank": 1
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 2
+        },
+        {
+          "title": "Disclosure Day",
+          "rank": 3
+        },
+        {
+          "title": "Minotaur",
+          "rank": 4
+        },
+        {
+          "title": "Clarissa",
+          "rank": 5
+        },
+        {
+          "title": "Stop! That! Train!",
+          "rank": 6
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 7
+        },
+        {
+          "title": "How to Divorce During the War",
+          "rank": 8
+        },
+        {
+          "title": "Club Kid",
+          "rank": 9
+        },
+        {
+          "title": "Maddie's Secret",
+          "rank": 10,
+          "sourceTitle": "Maddie’s Secret"
+        }
+      ]
+    },
+    {
+      "name": "Taylor Williams (Slant Magazine)",
+      "url": "https://www.slantmagazine.com/film/the-25-best-films-of-2026/",
+      "date": "2026-12-09",
+      "scope": "Individuell stemmeseddel",
+      "role": "kritiker",
+      "reason": "Underliggende stemme til Slants samleavstemning; vises separat.",
+      "entries": [
+        {
+          "title": "You Can See Everything",
+          "rank": 1
+        },
+        {
+          "title": "La Gradiva",
+          "rank": 2
+        },
+        {
+          "title": "NAZA",
+          "rank": 3
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 4
+        },
+        {
+          "title": "Paper Tiger",
+          "rank": 5
+        },
+        {
+          "title": "The Odyssey",
+          "rank": 6
+        },
+        {
+          "title": "Possible Love",
+          "rank": 7
+        },
+        {
+          "title": "The History of Concrete",
+          "rank": 8
+        },
+        {
+          "title": "Minotaur",
+          "rank": 9
+        },
+        {
+          "title": "Miroirs No. 3",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Keith Uhlich (Slant Magazine)",
+      "url": "https://www.slantmagazine.com/film/the-25-best-films-of-2026/",
+      "date": "2026-12-09",
+      "scope": "Individuell stemmeseddel",
+      "role": "kritiker",
+      "reason": "Underliggende stemme til Slants samleavstemning; vises separat.",
+      "entries": [
+        {
+          "title": "A. Rimbaud",
+          "rank": 1
+        },
+        {
+          "title": "Tender Loving Care",
+          "rank": 2
+        },
+        {
+          "title": "Disclosure Day",
+          "rank": 3
+        },
+        {
+          "title": "Teenage Sex and Death at Camp Miasma",
+          "rank": 4
+        },
+        {
+          "title": "Her Private Hell",
+          "rank": 5
+        },
+        {
+          "title": "Blades of the Guardians",
+          "rank": 6
+        },
+        {
+          "title": "Bitter Christmas",
+          "rank": 7
+        },
+        {
+          "title": "The Debut",
+          "rank": 8
+        },
+        {
+          "title": "Chronovisor",
+          "rank": 9
+        },
+        {
+          "title": "Backrooms",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Anzhe Zhang (Slant Magazine)",
+      "url": "https://www.slantmagazine.com/film/the-25-best-films-of-2026/",
+      "date": "2026-12-09",
+      "scope": "Individuell stemmeseddel",
+      "role": "kritiker",
+      "reason": "Underliggende stemme til Slants samleavstemning; vises separat.",
+      "entries": [
+        {
+          "title": "All of a Sudden",
+          "rank": 1
+        },
+        {
+          "title": "The Christophers",
+          "rank": 2
+        },
+        {
+          "title": "La Gradiva",
+          "rank": 3
+        },
+        {
+          "title": "Artificial",
+          "rank": 4
+        },
+        {
+          "title": "Minotaur",
+          "rank": 5
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 6
+        },
+        {
+          "title": "The Drama",
+          "rank": 7
+        },
+        {
+          "title": "Two Seasons, Two Strangers",
+          "rank": 8
+        },
+        {
+          "title": "Dry Leaf",
+          "rank": 9
+        },
+        {
+          "title": "Her Private Hell",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Hugo Prévost (Rembobinage)",
+      "url": "https://www.pieuvre.ca/2026/12/17/podcast-rembobinage-246-meilleurs-films-2026/",
+      "date": "2026-12-17",
+      "scope": "Québec, personlig podkastfavoritt; lokale kildetitler",
+      "role": "podkastkritiker",
+      "reason": "Foreløpig separat: lokale titler og skråstrekoppføringer må avstemmes; skråstrekfeltene beholdes som kildelinjer.",
+      "entries": [
+        {
+          "title": "La grazia",
+          "rank": 1,
+          "sourceTitle": "La Grazia"
+        },
+        {
+          "title": "The Odyssey",
+          "rank": 2,
+          "sourceTitle": "L’Odyssée"
+        },
+        {
+          "title": "Mesdames et messieurs, Brian Mulroney",
+          "rank": 3
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 4
+        },
+        {
+          "title": "Project Hail Mary",
+          "rank": 5
+        },
+        {
+          "title": "Teenage Sex and Death at Camp Miasma",
+          "rank": 6
+        },
+        {
+          "title": "Le Corset",
+          "rank": 7
+        },
+        {
+          "title": "Le chant des forêts",
+          "rank": 8
+        },
+        {
+          "title": "Indomptables",
+          "rank": 9
+        },
+        {
+          "title": "Resident Evil",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Kevin Laforest (Rembobinage)",
+      "url": "https://www.pieuvre.ca/2026/12/17/podcast-rembobinage-246-meilleurs-films-2026/",
+      "date": "2026-12-17",
+      "scope": "Québec, personlig podkastfavoritt; lokale kildetitler",
+      "role": "podkastkritiker",
+      "reason": "Foreløpig separat: lokale titler og skråstrekoppføringer må avstemmes; skråstrekfeltene beholdes som kildelinjer.",
+      "entries": [
+        {
+          "title": "You Can See Everything",
+          "rank": 1
+        },
+        {
+          "title": "The Odyssey",
+          "rank": 2,
+          "sourceTitle": "L’Odyssée"
+        },
+        {
+          "title": "Project Hail Mary",
+          "rank": 3
+        },
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "rank": 4
+        },
+        {
+          "title": "Folichonneries",
+          "rank": 5
+        },
+        {
+          "title": "Teenage Sex and Death at Camp Miasma",
+          "rank": 6
+        },
+        {
+          "title": "Disclosure Day",
+          "rank": 7
+        },
+        {
+          "title": "Blue Heron",
+          "rank": 8
+        },
+        {
+          "title": "The Debut",
+          "rank": 9
+        },
+        {
+          "title": "I Play Rocky",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Chloé Baril (Rembobinage)",
+      "url": "https://www.pieuvre.ca/2026/12/17/podcast-rembobinage-246-meilleurs-films-2026/",
+      "date": "2026-12-17",
+      "scope": "Québec, personlig podkastfavoritt; lokale kildetitler",
+      "role": "podkastkritiker",
+      "reason": "Foreløpig separat: lokale titler og skråstrekoppføringer må avstemmes; skråstrekfeltene beholdes som kildelinjer.",
+      "entries": [
+        {
+          "title": "Shaun the Sheep: The Beast of Mossy Bottom",
+          "rank": 1
+        },
+        {
+          "title": "Le Corset",
+          "rank": 2
+        },
+        {
+          "title": "Wild Horse Nine",
+          "rank": 3
+        },
+        {
+          "title": "Kairos",
+          "rank": 4
+        },
+        {
+          "title": "Congo Boy",
+          "rank": 5
+        },
+        {
+          "title": "Un grand raccourci",
+          "rank": 6
+        },
+        {
+          "title": "Le château d’Arioka (The Samurai and the Prisoner)",
+          "rank": 7
+        },
+        {
+          "title": "Breakfree / L’espèce explosive",
+          "rank": 8
+        },
+        {
+          "title": "Je serai partie en juin",
+          "rank": 9
+        },
+        {
+          "title": "Devil Wears Prada 2 / Only Living Pickpocket in New York",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Film Comment – redaktørenes topp 10",
+      "url": "https://www.filmcomment.com/best-films-of-2026-editors-poll/",
+      "date": "2026-12-18",
+      "scope": "Redaksjonsavstemning",
+      "role": "redaksjon",
+      "reason": "Samme kildefamilie som Film Comment; ikke dobbeltelt.",
+      "entries": [
+        {
+          "title": "The Dreamed Adventure",
+          "rank": 1
+        },
+        {
+          "title": "Tender Loving Care",
+          "rank": 2
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 3
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 4
+        },
+        {
+          "title": "NAZA",
+          "rank": 5
+        },
+        {
+          "title": "Possible Love",
+          "rank": 6
+        },
+        {
+          "title": "Once Upon a Time in Harlem",
+          "rank": 7
+        },
+        {
+          "title": "Dry Leaf",
+          "rank": 8
+        },
+        {
+          "title": "Clarissa",
+          "rank": 9
+        },
+        {
+          "title": "Paper Tiger",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Devika Girish (Film Comment)",
+      "url": "https://www.filmcomment.com/best-films-of-2026-editors-poll/",
+      "date": "2026-12-18",
+      "scope": "Redaktørens individuelle stemme",
+      "role": "kritiker",
+      "reason": "Underliggende stemme; ikke dobbeltelt.",
+      "entries": [
+        {
+          "title": "The Dreamed Adventure",
+          "rank": 1
+        },
+        {
+          "title": "Dry Leaf",
+          "rank": 2
+        },
+        {
+          "title": "I Love Boosters",
+          "rank": 3
+        },
+        {
+          "title": "Clarissa",
+          "rank": 4
+        },
+        {
+          "title": "Your Mother Your Mother Your Mother",
+          "rank": 5
+        },
+        {
+          "title": "With Hasan in Gaza",
+          "rank": 6
+        },
+        {
+          "title": "Maddie's Secret",
+          "rank": 7,
+          "sourceTitle": "Maddie’s Secret"
+        },
+        {
+          "title": "Mad Bills to Pay (or Destiny, dile que no soy malo)",
+          "rank": 8
+        },
+        {
+          "title": "Tender Loving Care",
+          "rank": 9
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 10
+        },
+        {
+          "title": "Once Upon a Time in Harlem",
+          "rank": 11
+        },
+        {
+          "title": "Paper Tiger",
+          "rank": 12
+        },
+        {
+          "title": "Rose of Nevada",
+          "rank": 13
+        },
+        {
+          "title": "La Gradiva",
+          "rank": 14
+        },
+        {
+          "title": "Bouchra",
+          "rank": 15
+        },
+        {
+          "title": "If I Go Will They Miss Me",
+          "rank": 16
+        },
+        {
+          "title": "Everytime",
+          "rank": 17
+        },
+        {
+          "title": "Powwow People",
+          "rank": 18
+        },
+        {
+          "title": "Our Land",
+          "rank": 19
+        },
+        {
+          "title": "Club Kid",
+          "rank": 20
+        }
+      ]
+    },
+    {
+      "name": "Clinton Krute (Film Comment)",
+      "url": "https://www.filmcomment.com/best-films-of-2026-editors-poll/",
+      "date": "2026-12-18",
+      "scope": "Redaktørens individuelle stemme",
+      "role": "kritiker",
+      "reason": "Underliggende stemme; ikke dobbeltelt.",
+      "entries": [
+        {
+          "title": "All of a Sudden",
+          "rank": 1
+        },
+        {
+          "title": "The Dreamed Adventure",
+          "rank": 2
+        },
+        {
+          "title": "Tender Loving Care",
+          "rank": 3
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 4
+        },
+        {
+          "title": "NAZA",
+          "rank": 5
+        },
+        {
+          "title": "Dry Leaf",
+          "rank": 6
+        },
+        {
+          "title": "Miroirs No. 3",
+          "rank": 7
+        },
+        {
+          "title": "Our Land",
+          "rank": 8
+        },
+        {
+          "title": "Once Upon a Time in Harlem",
+          "rank": 9
+        },
+        {
+          "title": "Your Mother Your Mother Your Mother",
+          "rank": 10
+        },
+        {
+          "title": "Paper Tiger",
+          "rank": 11
+        },
+        {
+          "title": "What Does That Nature Say to You",
+          "rank": 12
+        },
+        {
+          "title": "Maddie's Secret",
+          "rank": 13,
+          "sourceTitle": "Maddie’s Secret"
+        },
+        {
+          "title": "Bouchra",
+          "rank": 14
+        },
+        {
+          "title": "Two Prosecutors",
+          "rank": 15
+        },
+        {
+          "title": "Bitter Christmas",
+          "rank": 16
+        },
+        {
+          "title": "I Love Boosters",
+          "rank": 17
+        },
+        {
+          "title": "Clarissa",
+          "rank": 18
+        },
+        {
+          "title": "Possible Love",
+          "rank": 19
+        },
+        {
+          "title": "La Gradiva",
+          "rank": 20
+        }
+      ]
+    },
+    {
+      "name": "Michael Blair (Film Comment)",
+      "url": "https://www.filmcomment.com/best-films-of-2026-editors-poll/",
+      "date": "2026-12-18",
+      "scope": "Redaktørens individuelle stemme",
+      "role": "kritiker",
+      "reason": "Underliggende stemme; ikke dobbeltelt.",
+      "entries": [
+        {
+          "title": "The Dreamed Adventure",
+          "rank": 1
+        },
+        {
+          "title": "Tender Loving Care",
+          "rank": 2
+        },
+        {
+          "title": "Remake",
+          "rank": 3
+        },
+        {
+          "title": "Paper Tiger",
+          "rank": 4
+        },
+        {
+          "title": "What Does That Nature Say to You",
+          "rank": 5
+        },
+        {
+          "title": "Possible Love",
+          "rank": 6
+        },
+        {
+          "title": "The Day She Returns",
+          "rank": 7
+        },
+        {
+          "title": "Our Land",
+          "rank": 8
+        },
+        {
+          "title": "Kontinental ’25",
+          "rank": 9
+        },
+        {
+          "title": "Once Upon a Time in Harlem",
+          "rank": 10
+        },
+        {
+          "title": "Bitter Christmas",
+          "rank": 11
+        },
+        {
+          "title": "Chime",
+          "rank": 12
+        },
+        {
+          "title": "Mad Bills to Pay (or Destiny, dile que no soy malo)",
+          "rank": 13
+        },
+        {
+          "title": "Powwow People",
+          "rank": 14
+        },
+        {
+          "title": "Dry Leaf",
+          "rank": 15
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 16
+        },
+        {
+          "title": "Maddie's Secret",
+          "rank": 17,
+          "sourceTitle": "Maddie’s Secret"
+        },
+        {
+          "title": "Two Seasons, Two Strangers",
+          "rank": 18
+        },
+        {
+          "title": "Coyote vs. Acme",
+          "rank": 19
+        },
+        {
+          "title": "Barbara Forever",
+          "rank": 20
+        }
+      ]
+    },
+    {
+      "name": "Steven Mears (Film Comment)",
+      "url": "https://www.filmcomment.com/best-films-of-2026-editors-poll/",
+      "date": "2026-12-18",
+      "scope": "Redaktørens individuelle stemme",
+      "role": "kritiker",
+      "reason": "Underliggende stemme; ikke dobbeltelt.",
+      "entries": [
+        {
+          "title": "Possible Love",
+          "rank": 1
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 2
+        },
+        {
+          "title": "Remake",
+          "rank": 3
+        },
+        {
+          "title": "Late Fame",
+          "rank": 4
+        },
+        {
+          "title": "Once Upon a Time in Harlem",
+          "rank": 5
+        },
+        {
+          "title": "Rose of Nevada",
+          "rank": 6
+        },
+        {
+          "title": "Blue Heron",
+          "rank": 7
+        },
+        {
+          "title": "NAZA",
+          "rank": 8
+        },
+        {
+          "title": "The Only Living Pickpocket in New York",
+          "rank": 9
+        },
+        {
+          "title": "Queen at Sea",
+          "rank": 10
+        },
+        {
+          "title": "Minotaur",
+          "rank": 11
+        },
+        {
+          "title": "EPiC: Elvis Presley in Concert",
+          "rank": 12,
+          "sourceTitle": "EPIC: Elvis Presley in Concert"
+        },
+        {
+          "title": "Everytime",
+          "rank": 13
+        },
+        {
+          "title": "Is God Is",
+          "rank": 14
+        },
+        {
+          "title": "The Samurai and the Prisoner",
+          "rank": 15
+        },
+        {
+          "title": "The Christophers",
+          "rank": 16
+        },
+        {
+          "title": "Kontinental ’25",
+          "rank": 17
+        },
+        {
+          "title": "The Sheep Detectives",
+          "rank": 18
+        },
+        {
+          "title": "The Stranger",
+          "rank": 19
+        },
+        {
+          "title": "Wild Inside",
+          "rank": 20
+        }
+      ]
+    },
+    {
+      "name": "J. Hoberman (Film Comment)",
+      "url": "https://www.filmcomment.com/best-films-of-2026-editors-poll/",
+      "date": "2026-12-18",
+      "scope": "Redaktørens individuelle stemme",
+      "role": "kritiker",
+      "reason": "Underliggende stemme; ikke dobbeltelt.",
+      "entries": [
+        {
+          "title": "NAZA",
+          "rank": 1
+        },
+        {
+          "title": "My Undesirable Friends: Part II – Exile",
+          "rank": 2
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 3
+        },
+        {
+          "title": "Clarissa",
+          "rank": 4
+        },
+        {
+          "title": "Fatherland",
+          "rank": 5
+        },
+        {
+          "title": "Kontinental ’25",
+          "rank": 6
+        },
+        {
+          "title": "Once Upon a Time in Harlem",
+          "rank": 7
+        },
+        {
+          "title": "Our Land",
+          "rank": 8
+        },
+        {
+          "title": "Coyote vs. Acme",
+          "rank": 9,
+          "sourceTitle": "Coyote Vs. Acme"
+        },
+        {
+          "title": "Dead Souls",
+          "rank": 10
+        },
+        {
+          "title": "Tender Loving Care",
+          "rank": 11
+        },
+        {
+          "title": "Amrum",
+          "rank": 12
+        },
+        {
+          "title": "Two Prosecutors",
+          "rank": 13
+        },
+        {
+          "title": "Miroirs No. 3",
+          "rank": 14
+        },
+        {
+          "title": "Fjord",
+          "rank": 15
+        },
+        {
+          "title": "The Stranger",
+          "rank": 16
+        },
+        {
+          "title": "Late Fame",
+          "rank": 17
+        },
+        {
+          "title": "Mr Nobody Against Putin",
+          "rank": 18
+        },
+        {
+          "title": "Digger",
+          "rank": 19
+        },
+        {
+          "title": "Yes",
+          "rank": 20
+        }
+      ]
+    },
+    {
+      "name": "Nathan Lee (Film Comment)",
+      "url": "https://www.filmcomment.com/best-films-of-2026-editors-poll/",
+      "date": "2026-12-18",
+      "scope": "Redaktørens individuelle stemme",
+      "role": "kritiker",
+      "reason": "Underliggende stemme; ikke dobbeltelt.",
+      "entries": [
+        {
+          "title": "Dry Leaf",
+          "rank": 1
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 2
+        },
+        {
+          "title": "Teenage Sex and Death at Camp Miasma",
+          "rank": 3
+        },
+        {
+          "title": "Our Land",
+          "rank": 4
+        },
+        {
+          "title": "The Day She Returns",
+          "rank": 5
+        },
+        {
+          "title": "Send Help",
+          "rank": 6
+        },
+        {
+          "title": "The Dreamed Adventure",
+          "rank": 7
+        },
+        {
+          "title": "Buffet Infinity",
+          "rank": 8
+        },
+        {
+          "title": "Miroirs No. 3",
+          "rank": 9
+        },
+        {
+          "title": "Hope",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Beatrice Loayza (Film Comment)",
+      "url": "https://www.filmcomment.com/best-films-of-2026-editors-poll/",
+      "date": "2026-12-18",
+      "scope": "Redaktørens individuelle stemme",
+      "role": "kritiker",
+      "reason": "Underliggende stemme; ikke dobbeltelt.",
+      "entries": [
+        {
+          "title": "Tender Loving Care",
+          "rank": 1
+        },
+        {
+          "title": "The Dreamed Adventure",
+          "rank": 2
+        },
+        {
+          "title": "Everytime",
+          "rank": 3
+        },
+        {
+          "title": "Queen at Sea",
+          "rank": 4
+        },
+        {
+          "title": "Paper Tiger",
+          "rank": 5
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 6
+        },
+        {
+          "title": "Rose of Nevada",
+          "rank": 7
+        },
+        {
+          "title": "La Gradiva",
+          "rank": 8
+        },
+        {
+          "title": "Mad Bills to Pay (or Destiny, dile que no soy malo)",
+          "rank": 9
+        },
+        {
+          "title": "NAZA",
+          "rank": 10,
+          "sourceTitle": "Naza"
+        },
+        {
+          "title": "Two Prosecutors",
+          "rank": 11
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 12
+        },
+        {
+          "title": "The Odyssey",
+          "rank": 13
+        },
+        {
+          "title": "Resident Evil",
+          "rank": 14
+        },
+        {
+          "title": "Mouse",
+          "rank": 15
+        },
+        {
+          "title": "Rose",
+          "rank": 16
+        },
+        {
+          "title": "Dry Leaf",
+          "rank": 17
+        },
+        {
+          "title": "Chronovisor",
+          "rank": 18
+        },
+        {
+          "title": "Night Nurse",
+          "rank": 19
+        },
+        {
+          "title": "Drunken Noodles",
+          "rank": 20
+        }
+      ]
+    },
+    {
+      "name": "Inney Prakash (Film Comment)",
+      "url": "https://www.filmcomment.com/best-films-of-2026-editors-poll/",
+      "date": "2026-12-18",
+      "scope": "Redaktørens individuelle stemme",
+      "role": "kritiker",
+      "reason": "Underliggende stemme; ikke dobbeltelt.",
+      "entries": [
+        {
+          "title": "All of a Sudden",
+          "rank": 1
+        },
+        {
+          "title": "Chronovisor",
+          "rank": 2
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 3
+        },
+        {
+          "title": "With Hasan in Gaza",
+          "rank": 4
+        },
+        {
+          "title": "The Dreamed Adventure",
+          "rank": 5
+        },
+        {
+          "title": "Dry Leaf",
+          "rank": 6
+        },
+        {
+          "title": "Clarissa",
+          "rank": 7
+        },
+        {
+          "title": "Paper Tiger",
+          "rank": 8
+        },
+        {
+          "title": "Possible Love",
+          "rank": 9
+        },
+        {
+          "title": "Your Mother Your Mother Your Mother",
+          "rank": 10
+        },
+        {
+          "title": "Once Upon a Time in Harlem",
+          "rank": 11
+        },
+        {
+          "title": "What Does That Nature Say to You",
+          "rank": 12,
+          "sourceTitle": "What Does That Nature Say To You"
+        },
+        {
+          "title": "The Misconceived",
+          "rank": 13
+        },
+        {
+          "title": "Miroirs No. 3",
+          "rank": 14
+        },
+        {
+          "title": "Teenage Sex and Death at Camp Miasma",
+          "rank": 15
+        },
+        {
+          "title": "Minotaur",
+          "rank": 16
+        },
+        {
+          "title": "The Samurai and the Prisoner",
+          "rank": 17
+        },
+        {
+          "title": "Bouchra",
+          "rank": 18
+        },
+        {
+          "title": "The Christophers",
+          "rank": 19
+        },
+        {
+          "title": "Misty Green",
+          "rank": 20
+        }
+      ]
+    },
+    {
+      "name": "Jonathan Romney (Film Comment)",
+      "url": "https://www.filmcomment.com/best-films-of-2026-editors-poll/",
+      "date": "2026-12-18",
+      "scope": "Redaktørens individuelle stemme",
+      "role": "kritiker",
+      "reason": "Underliggende stemme; ikke dobbeltelt.",
+      "entries": [
+        {
+          "title": "Fatherland",
+          "rank": 1
+        },
+        {
+          "title": "Everytime",
+          "rank": 2
+        },
+        {
+          "title": "Rehearsals for a Revolution",
+          "rank": 3
+        },
+        {
+          "title": "NAZA",
+          "rank": 4
+        },
+        {
+          "title": "La Gradiva",
+          "rank": 5
+        },
+        {
+          "title": "Coyote vs. Acme",
+          "rank": 6,
+          "sourceTitle": "Coyote Vs. Acme"
+        },
+        {
+          "title": "Red Rocks",
+          "rank": 7
+        },
+        {
+          "title": "Beloved",
+          "rank": 8
+        },
+        {
+          "title": "Possible Love",
+          "rank": 9
+        },
+        {
+          "title": "Everybody Digs Bill Evans",
+          "rank": 10
+        },
+        {
+          "title": "Rose",
+          "rank": 11
+        },
+        {
+          "title": "Once Upon a Time in Harlem",
+          "rank": 12
+        },
+        {
+          "title": "Queen at Sea",
+          "rank": 13
+        },
+        {
+          "title": "A Child of My Own",
+          "rank": 14
+        },
+        {
+          "title": "Tender Loving Care",
+          "rank": 15
+        },
+        {
+          "title": "The Weight",
+          "rank": 16
+        },
+        {
+          "title": "Behemoth!",
+          "rank": 17
+        }
+      ]
+    },
+    {
+      "name": "Amy Taubin (Film Comment)",
+      "url": "https://www.filmcomment.com/best-films-of-2026-editors-poll/",
+      "date": "2026-12-18",
+      "scope": "Redaktørens individuelle stemme",
+      "role": "kritiker",
+      "reason": "Underliggende stemme; ikke dobbeltelt.",
+      "entries": [
+        {
+          "title": "My Undesirable Friends: Part II – Exile",
+          "rank": 1
+        },
+        {
+          "title": "NAZA",
+          "rank": 2
+        },
+        {
+          "title": "The Dreamed Adventure",
+          "rank": 3
+        },
+        {
+          "title": "Artificial",
+          "rank": 4
+        },
+        {
+          "title": "Tender Loving Care",
+          "rank": 5
+        },
+        {
+          "title": "La Gradiva",
+          "rank": 6
+        },
+        {
+          "title": "Rose",
+          "rank": 7
+        },
+        {
+          "title": "Chronovisor",
+          "rank": 8
+        },
+        {
+          "title": "Once Upon a Time in Harlem",
+          "rank": 9
+        },
+        {
+          "title": "The Christophers",
+          "rank": 10
+        },
+        {
+          "title": "Everything Else is Noise",
+          "rank": 11
+        },
+        {
+          "title": "Behemoth!",
+          "rank": 12
+        },
+        {
+          "title": "Cloud",
+          "rank": 13
+        },
+        {
+          "title": "I Love Boosters",
+          "rank": 14
+        },
+        {
+          "title": "The Silent Friend",
+          "rank": 15
+        },
+        {
+          "title": "Paper Tiger",
+          "rank": 16
+        },
+        {
+          "title": "Union Town",
+          "rank": 17
+        },
+        {
+          "title": "Clarissa",
+          "rank": 18
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 19
+        },
+        {
+          "title": "The Lorraine",
+          "rank": 20
+        }
+      ]
+    },
+    {
+      "name": "Genevieve Yue (Film Comment)",
+      "url": "https://www.filmcomment.com/best-films-of-2026-editors-poll/",
+      "date": "2026-12-18",
+      "scope": "Redaktørens individuelle stemme",
+      "role": "kritiker",
+      "reason": "Underliggende stemme; ikke dobbeltelt.",
+      "entries": [
+        {
+          "title": "All of a Sudden",
+          "rank": 1
+        },
+        {
+          "title": "Dry Leaf",
+          "rank": 2
+        },
+        {
+          "title": "NAZA",
+          "rank": 3
+        },
+        {
+          "title": "The Dreamed Adventure",
+          "rank": 4
+        },
+        {
+          "title": "Possible Love",
+          "rank": 5
+        },
+        {
+          "title": "The Bend in the River",
+          "rank": 6
+        },
+        {
+          "title": "Chronovisor",
+          "rank": 7
+        },
+        {
+          "title": "With Hasan in Gaza",
+          "rank": 8
+        },
+        {
+          "title": "What Does That Nature Say to You",
+          "rank": 9,
+          "sourceTitle": "What Does that Nature Say to You"
+        },
+        {
+          "title": "Clarissa",
+          "rank": 10
+        },
+        {
+          "title": "The History of Concrete",
+          "rank": 11
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 12
+        },
+        {
+          "title": "Once Upon a Time in Harlem",
+          "rank": 13
+        },
+        {
+          "title": "Our Land",
+          "rank": 14
+        },
+        {
+          "title": "Miroirs No. 3",
+          "rank": 15
+        },
+        {
+          "title": "Project Hail Mary",
+          "rank": 16
+        },
+        {
+          "title": "Primetime",
+          "rank": 17
+        },
+        {
+          "title": "La Gradiva",
+          "rank": 18
+        },
+        {
+          "title": "Tender Loving Care",
+          "rank": 19
+        },
+        {
+          "title": "Paper Tiger",
+          "rank": 20
+        }
+      ]
+    },
+    {
+      "name": "RogerEbert.com – samlet topp 10",
+      "url": "https://www.yearendlists.com/2026/rogerebert-com-the-ten-best-films-of-2026",
+      "date": "2026-12-09",
+      "scope": "Redaksjonens samleavstemning",
+      "role": "redaksjon",
+      "reason": "Fullstendige plasseringer dokumentert i sekundær indeks, men originalens rangering ikke kontrollert i sin helhet. Ingen rangpoeng foreløpig.",
+      "entries": [
+        {
+          "title": "You Can See Everything",
+          "rank": 1
+        },
+        {
+          "title": "Possible Love",
+          "rank": 2
+        },
+        {
+          "title": "Tender Loving Care",
+          "rank": 3
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 4
+        },
+        {
+          "title": "Once Upon a Time in Harlem",
+          "rank": 5
+        },
+        {
+          "title": "Blue Heron",
+          "rank": 6
+        },
+        {
+          "title": "Paper Tiger",
+          "rank": 7
+        },
+        {
+          "title": "Teenage Sex and Death at Camp Miasma",
+          "rank": 8
+        },
+        {
+          "title": "Coyote vs. Acme",
+          "rank": 9
+        },
+        {
+          "title": "Project Hail Mary",
+          "rank": 10
+        }
+      ],
+      "originalUrl": "https://www.rogerebert.com/features/the-ten-best-films-of-2026"
+    },
+    {
+      "name": "Matt Zoller Seitz (RogerEbert.com)",
+      "url": "https://www.yearendlists.com/2026/matt-zoller-seitz-top-ten-films-of-2026",
+      "date": "2026-12-12",
+      "scope": "Individuell stemme",
+      "role": "kritiker",
+      "reason": "Fullstendige plasseringer dokumentert i sekundær indeks, men originalens rangering ikke kontrollert i sin helhet. Ingen rangpoeng foreløpig.",
+      "entries": [
+        {
+          "title": "Remake",
+          "rank": 1
+        },
+        {
+          "title": "The Rivals of Amziah King",
+          "rank": 2
+        },
+        {
+          "title": "Union County",
+          "rank": 3
+        },
+        {
+          "title": "The Weight",
+          "rank": 4
+        },
+        {
+          "title": "The Furious",
+          "rank": 5
+        },
+        {
+          "title": "Look Back",
+          "rank": 6
+        },
+        {
+          "title": "Everybody Digs Bill Evans",
+          "rank": 7
+        },
+        {
+          "title": "Once Upon a Time in Harlem",
+          "rank": 8
+        },
+        {
+          "title": "Hope",
+          "rank": 9
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Cahiers du Cinéma – topp 10",
+      "url": "https://www.yearendlists.com/2026/cahiers-du-cinema-top-10-films-of-2026",
+      "date": "2026-11-27",
+      "scope": "Fransk redaksjon",
+      "role": "redaksjon",
+      "reason": "Fullstendige plasseringer dokumentert i sekundær indeks, men originalens rangering ikke kontrollert i sin helhet. Ingen rangpoeng foreløpig. Andre omtaler oppgir 15 titler; registrert del er topp ti.",
+      "entries": [
+        {
+          "title": "Notre Salut",
+          "rank": 1,
+          "sourceTitle": "A Man of His Time"
+        },
+        {
+          "title": "Dao",
+          "rank": 2
+        },
+        {
+          "title": "La Gradiva",
+          "rank": 3
+        },
+        {
+          "title": "The Mastermind",
+          "rank": 4
+        },
+        {
+          "title": "Ella McCay",
+          "rank": 5
+        },
+        {
+          "title": "Marie Madeleine",
+          "rank": 6
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 7
+        },
+        {
+          "title": "L’Inconnue",
+          "rank": 8,
+          "sourceTitle": "The Unknown"
+        },
+        {
+          "title": "Hope",
+          "rank": 9
+        },
+        {
+          "title": "Merci d’être venu",
+          "rank": 10,
+          "sourceTitle": "Thanks for Coming"
+        }
+      ]
+    },
+    {
+      "name": "Brian Truitt (USA Today)",
+      "url": "https://www.yearendlists.com/2026/brian-truitt-the-10-best-movies-of-2026",
+      "date": "2026-12-10",
+      "scope": "Personlig kritikerliste",
+      "role": "kritiker",
+      "reason": "Fullstendige plasseringer dokumentert i sekundær indeks, men originalens rangering ikke kontrollert i sin helhet. Ingen rangpoeng foreløpig.",
+      "entries": [
+        {
+          "title": "The Odyssey",
+          "rank": 1
+        },
+        {
+          "title": "Project Hail Mary",
+          "rank": 2
+        },
+        {
+          "title": "Elsinore",
+          "rank": 3
+        },
+        {
+          "title": "La bola negra",
+          "rank": 4
+        },
+        {
+          "title": "Wildwood",
+          "rank": 5
+        },
+        {
+          "title": "Tender Loving Care",
+          "rank": 6
+        },
+        {
+          "title": "The Debut",
+          "rank": 7
+        },
+        {
+          "title": "Obsession",
+          "rank": 8
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 9
+        },
+        {
+          "title": "Behemoth!",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Andrew Dignan (In Review Online / Bluesky)",
+      "url": "https://www.yearendlists.com/2026/andrew-dignan-best-films-of-2026",
+      "date": "2026-12-13",
+      "scope": "Personlig liste på Bluesky",
+      "role": "kritiker og digital skaper",
+      "reason": "Fullstendige plasseringer dokumentert i sekundær indeks, men originalens rangering ikke kontrollert i sin helhet. Ingen rangpoeng foreløpig.",
+      "entries": [
+        {
+          "title": "You Can See Everything",
+          "rank": 1
+        },
+        {
+          "title": "Maddie's Secret",
+          "rank": 2
+        },
+        {
+          "title": "Nirvanna the Band the Show the Movie",
+          "rank": 3
+        },
+        {
+          "title": "The Rivals of Amziah King",
+          "rank": 4
+        },
+        {
+          "title": "Possible Love",
+          "rank": 5
+        },
+        {
+          "title": "The Christophers",
+          "rank": 6
+        },
+        {
+          "title": "NAZA",
+          "rank": 7
+        },
+        {
+          "title": "The End of Oak Street",
+          "rank": 8
+        },
+        {
+          "title": "The Drama",
+          "rank": 9
+        },
+        {
+          "title": "Wild Horse Nine",
+          "rank": 10
+        },
+        {
+          "title": "The Sheep Detectives",
+          "rank": 11
+        },
+        {
+          "title": "Night Nurse",
+          "rank": 12
+        },
+        {
+          "title": "Mother Mary",
+          "rank": 13
+        },
+        {
+          "title": "Your Mother Your Mother Your Mother",
+          "rank": 14
+        },
+        {
+          "title": "Mouse",
+          "rank": 15
+        },
+        {
+          "title": "Resident Evil",
+          "rank": 16
+        },
+        {
+          "title": "Josephine",
+          "rank": 17
+        },
+        {
+          "title": "Send Help",
+          "rank": 18
+        },
+        {
+          "title": "The Python Hunt",
+          "rank": 19
+        },
+        {
+          "title": "Buffet Infinity",
+          "rank": 20
+        },
+        {
+          "title": "Wild Inside",
+          "rank": 21
+        },
+        {
+          "title": "Boorman and the Devil",
+          "rank": 22
+        },
+        {
+          "title": "Minotaur",
+          "rank": 23
+        },
+        {
+          "title": "Tender Loving Care",
+          "rank": 24
+        },
+        {
+          "title": "The Odyssey",
+          "rank": 25
+        }
+      ]
     }
   ],
   "awards": [
@@ -6141,6 +10468,99 @@
         "You Can See Everything"
       ],
       "note": "Urangert institusjonell utmerkelse; egne spesialutmerkelser, ikke rangpoeng."
+    }
+  ],
+  "norwegianWatchlist": [
+    {
+      "name": "VG",
+      "url": "https://www.vg.no/tag/filmanmeldelse",
+      "status": "ikke funnet",
+      "note": "VG TV-guidens liste er IMDb-basert; ikke en redaksjonell årsliste.",
+      "checked": "2026-12-19"
+    },
+    {
+      "name": "Aftenposten",
+      "url": "https://www.aftenposten.no/",
+      "status": "ikke funnet",
+      "note": "Søk etter filmåret og beste filmer ga ikke dokumentert årsrangering.",
+      "checked": "2026-12-19"
+    },
+    {
+      "name": "Dagbladet",
+      "url": "https://www.dagbladet.no/",
+      "status": "tilgang begrenset",
+      "note": "Domeneinnhenting begrenset; ingen verifisert årsoversikt.",
+      "checked": "2026-12-19"
+    },
+    {
+      "name": "Dagsavisen",
+      "url": "https://www.dagsavisen.no/",
+      "status": "ikke funnet",
+      "note": "Sesongtips og prisomtaler, ikke hel årsoversikt.",
+      "checked": "2026-12-19"
+    },
+    {
+      "name": "Morgenbladet",
+      "url": "https://www.morgenbladet.no/",
+      "status": "ikke funnet",
+      "note": "Ingen dokumentert 2026-årsliste i søket.",
+      "checked": "2026-12-19"
+    },
+    {
+      "name": "Klassekampen",
+      "url": "https://klassekampen.no/",
+      "status": "ikke funnet",
+      "note": "Filmanmeldelser indeksert, ikke samlet 2026-årsrangering.",
+      "checked": "2026-12-19"
+    },
+    {
+      "name": "Dagens Næringsliv",
+      "url": "https://www.dn.no/d2/kommentar/film/kino/anmeldelser/arets-beste-filmer/2-1-2082583",
+      "status": "delvis tilgjengelig",
+      "note": "Øyvor Dalan Viks årsoppsummering 17. desember; full rangering ikke lesbar.",
+      "checked": "2026-12-19"
+    },
+    {
+      "name": "Montages",
+      "url": "https://montages.no/",
+      "status": "ikke funnet",
+      "note": "Ingen dokumentert 2026-årsliste i søket.",
+      "checked": "2026-12-19"
+    },
+    {
+      "name": "NRK",
+      "url": "https://www.nrk.no/",
+      "status": "tilgang begrenset",
+      "note": "Domeneinnhenting begrenset av robots.txt.",
+      "checked": "2026-12-19"
+    },
+    {
+      "name": "Filmweb",
+      "url": "https://www.filmweb.no/",
+      "status": "ikke funnet",
+      "note": "Filmnyheter, ingen dokumentert egen årsliste.",
+      "checked": "2026-12-19"
+    },
+    {
+      "name": "Rushprint",
+      "url": "https://rushprint.no/",
+      "status": "ikke funnet",
+      "note": "Bransjenyheter og prisomtaler, ingen dokumentert egen årsliste.",
+      "checked": "2026-12-19"
+    },
+    {
+      "name": "Den Høye Fotograf",
+      "url": "https://denhoyefotograf.wordpress.com/2026/12/01/konkurranseregler-og-liste-over-arets-filmer-12/",
+      "status": "pågående",
+      "note": "Bloggens julekalender annonserer vinner 24. desember.",
+      "checked": "2026-12-19"
+    },
+    {
+      "name": "Norsk filmklubbforbund",
+      "url": "https://filmklubb.no/de-beste-filmene-vi-sa-i-2026/",
+      "status": "registrert",
+      "note": "Personlige, urangerte anbefalinger.",
+      "checked": "2026-12-19"
     }
   ]
 }
