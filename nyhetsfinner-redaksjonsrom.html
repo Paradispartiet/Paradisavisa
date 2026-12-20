@@ -9,6 +9,12 @@
 <p id="room-status" role="status" aria-live="polite">Ingen arbeidsfil åpnet.</p>
 <section id="room-overview" aria-label="Arbeidsoversikt" hidden>
 <div id="room-stages" class="room-stages"></div>
+<section class="room-plan" aria-label="Redaksjonell dagsplan">
+<div class="room-plan-head"><h2>Dagsplan</h2><label for="room-plan-date">Plandato (Oslo)<input id="room-plan-date" type="date"></label><button id="room-plan-export" type="button">Last ned dagsplan</button></div>
+<p>Arbeidsfrister for redaksjonen – ikke planlagt automatisk publisering.</p>
+<div id="room-plan-filters" class="room-plan-filters"></div>
+<button id="room-queue" type="button">Til redaktørens vurdering</button>
+</section>
 <div class="room-filters"><label for="room-query">Søk i arbeidsutkast<input id="room-query" type="search" placeholder="Tittel, kategori eller format"></label><label for="room-priority-filter">Prioritet<select id="room-priority-filter"><option value="all">Alle</option><option value="high">Høy</option><option value="normal">Normal</option><option value="low">Lav</option></select></label></div>
 <p id="room-results" role="status"></p>
 </section>

@@ -45,17 +45,49 @@ export function draftStage(d){
  return !r.textReady?"writing":!r.sourcesReady?"sources":!r.ready?"review":"ready";
 }
 export function draftTitle(d){return nonempty(d?.writing?.title)?d.writing.title:nonempty(d?.workingTitle)?d.workingTitle:d.id;}
-export function editorialOverview(payload,{query="",stage="all",priority="all"}={}){
+export const planLabels=Object.freeze({overdue:"Frist passert",today:"Frist på plandato",upcoming:"Senere frist",unscheduled:"Ingen frist"});
+export const nextActions=Object.freeze({writing:"Fullfør teksten",sources:"Kontroller kildegrunnlaget",review:"Fullfør redaksjonell klarsjekk",ready:"Redaktørens vurdering"});
+export function osloDate(now=new Date()){
+ const parts=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Oslo",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(now);
+ return ["year","month","day"].map(k=>parts.find(p=>p.type===k).value).join("-");
+}
+export function draftDeadline(d){return validDate(d?.deadline)?d.deadline:null;}
+export function deadlineBucket(d,date){
+ if(!validDate(date))throw Error("Ugyldig plandato");
+ const deadline=draftDeadline(d);
+ return !deadline?"unscheduled":deadline<date?"overdue":deadline===date?"today":"upcoming";
+}
+export function editDeadline(payload,id,deadline){
+ const {next,d}=draftCopy(payload,id);
+ if(deadline!==null&&!validDate(deadline))throw Error("Ugyldig arbeidsfrist");
+ d.deadline=deadline;return validateWorkspace(next);
+}
+export function editorialOverview(payload,{query="",stage="all",priority="all",plan="all",date=osloDate()}={}){
  validateWorkspace(payload);
- if(stage!=="all"&&!Object.hasOwn(stageLabels,stage)||priority!=="all"&&!Object.hasOwn(priorityLabels,priority)||typeof query!=="string")throw Error("Ugyldig arbeidsfilter");
- const counts={writing:0,sources:0,review:0,ready:0},rank={high:0,normal:1,low:2};
+ if(stage!=="all"&&!Object.hasOwn(stageLabels,stage)||priority!=="all"&&!Object.hasOwn(priorityLabels,priority)||typeof query!=="string"||plan!=="all"&&!Object.hasOwn(planLabels,plan)||!validDate(date))throw Error("Ugyldig arbeidsfilter");
+ const counts={writing:0,sources:0,review:0,ready:0},planCounts={overdue:0,today:0,upcoming:0,unscheduled:0},rank={high:0,normal:1,low:2};
  const rows=payload.drafts.map(d=>{
-  const stage=draftStage(d),priority=draftPriority(d);counts[stage]++;
-  return {id:d.id,title:draftTitle(d),category:typeof d.category==="string"?d.category:"",format:typeof d.format==="string"?d.format:"",stage,priority,review:reviewStatus(d)};
+  const stage=draftStage(d),priority=draftPriority(d),deadline=draftDeadline(d),bucket=deadlineBucket(d,date);counts[stage]++;planCounts[bucket]++;
+  return {id:d.id,title:draftTitle(d),category:typeof d.category==="string"?d.category:"",format:typeof d.format==="string"?d.format:"",stage,priority,deadline,bucket,nextAction:nextActions[stage],review:reviewStatus(d)};
  });
  const q=query.trim().toLocaleLowerCase("nb-NO");
- const visible=rows.filter(r=>(stage==="all"||r.stage===stage)&&(priority==="all"||r.priority===priority)&&(!q||[r.title,r.category,r.format,r.id].join(" ").toLocaleLowerCase("nb-NO").includes(q))).sort((a,b)=>rank[a.priority]-rank[b.priority]);
- return {counts,total:rows.length,visible};
+ const byPriority=(a,b)=>rank[a.priority]-rank[b.priority];
+ const byDeadline=(a,b)=>(a.deadline||"9999-99-99").localeCompare(b.deadline||"9999-99-99")||byPriority(a,b);
+ const visible=rows.filter(r=>(stage==="all"||r.stage===stage)&&(priority==="all"||r.priority===priority)&&(plan==="all"||r.bucket===plan)&&(!q||[r.title,r.category,r.format,r.id].join(" ").toLocaleLowerCase("nb-NO").includes(q))).sort(plan==="all"&&stage!=="ready"?byPriority:byDeadline);
+ const queue=rows.filter(r=>r.stage==="ready").sort(byDeadline);
+ return {counts,planCounts,date,total:rows.length,visible,queue};
+}
+export function dailyPlan(payload,date=osloDate()){
+ const plan=editorialOverview(payload,{date}),lines=["PRIVAT REDAKSJONSPLAN – "+date,"Arbeidsfrister, ikke publiseringstidspunkt. Ingen saker er godkjent eller publisert.",""];
+ for(const key of ["overdue","today","upcoming","unscheduled"]){
+  const group=editorialOverview(payload,{date,plan:key}).visible;
+  lines.push(planLabels[key]+" ("+group.length+")");
+  for(const r of group)lines.push("- "+r.title+" | "+(r.deadline||"uten frist")+" | "+priorityLabels[r.priority]+" | "+r.nextAction);
+  lines.push("");
+ }
+ lines.push("Til redaktørens vurdering ("+plan.queue.length+")");
+ for(const r of plan.queue)lines.push("- "+r.title+" | "+(r.deadline||"uten frist"));
+ return lines.join("\n")+"\n";
 }
 export function editPriority(payload,id,priority){
  const {next,d}=draftCopy(payload,id);
@@ -173,5 +205,6 @@ export function createEditorialSession(){
   edit(id,fields){return replace(editDraft(local,id,fields))},
   source(id,index,fields){return replace(editSource(local,id,index,fields))},
   review(id,key,value){return replace(editReview(local,id,key,value))},
-  prioritize(id,value){return replace(editPriority(local,id,value))}});
+  prioritize(id,value){return replace(editPriority(local,id,value))},
+  deadline(id,value){return replace(editDeadline(local,id,value))}});
 }

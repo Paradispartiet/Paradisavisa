@@ -1,7 +1,9 @@
-import {createEditorialSession,importWorkspace,reviewLabels,reviewStatus,safeSourceUrl,manuscript,editorialOverview,priorityLabels,stageLabels,draftPriority,draftTitle} from "./nyhetsfinner-redaksjonsrom.mjs";
+import {createEditorialSession,importWorkspace,reviewLabels,reviewStatus,safeSourceUrl,manuscript,editorialOverview,priorityLabels,stageLabels,draftPriority,draftTitle,osloDate,draftDeadline,planLabels,dailyPlan} from "./nyhetsfinner-redaksjonsrom.mjs";
 const session=createEditorialSession(),$=id=>document.getElementById(id);
 const el=(tag,text)=>{const n=document.createElement(tag);n.textContent=text;return n;};
-let selected=null,opened=false,revision=0,stageFilter="all";
+let selected=null,opened=false,revision=0,stageFilter="all",planFilter="all";
+$("room-plan-date").value=osloDate();
+const planDate=()=>draftDeadline({deadline:$("room-plan-date").value})||osloDate();
 const status=text=>$("room-status").textContent=text;
 const currentDraft=()=>session.snapshot().local.drafts.find(x=>x.id===selected);
 function changed(){status("Arbeidsfilen er endret. Last ned for å bevare arbeidet.");refreshReview();renderOverview();}
@@ -19,7 +21,7 @@ function renderOverview(){
  const p=session.snapshot().local,nav=$("room-list"),stages=$("room-stages");
  $("room-overview").hidden=!opened;
  if(!opened){nav.replaceChildren();stages.replaceChildren();return;}
- const overview=editorialOverview(p,{query:$("room-query").value,stage:stageFilter,priority:$("room-priority-filter").value});
+ const overview=editorialOverview(p,{query:$("room-query").value,stage:stageFilter,priority:$("room-priority-filter").value,plan:planFilter,date:planDate()});
  for(const [key,title] of [["all","Alle utkast"],...Object.entries(stageLabels)]){
   let b=stages.querySelector('[data-stage="'+key+'"]');
   if(!b){
@@ -28,6 +30,14 @@ function renderOverview(){
   }
   b.setAttribute("aria-pressed",String(key===stageFilter));b.firstChild.textContent=String(key==="all"?overview.total:overview.counts[key]);
  }
+ const planButtons=$("room-plan-filters");
+ for(const [key,title] of [["all","Alle frister"],...Object.entries(planLabels)]){
+  let b=planButtons.querySelector('[data-plan="'+key+'"]');
+  if(!b){b=el("button","");b.type="button";b.dataset.plan=key;b.append(el("strong",""),el("span",title));b.onclick=()=>{planFilter=key;renderOverview();};planButtons.append(b);}
+  b.setAttribute("aria-pressed",String(key===planFilter));b.firstChild.textContent=String(key==="all"?overview.total:overview.planCounts[key]);
+ }
+ $("room-queue").textContent="Til redaktørens vurdering ("+overview.queue.length+")";
+ $("room-queue").setAttribute("aria-pressed",String(stageFilter==="ready"&&planFilter==="all"));
  $("room-results").textContent=overview.visible.length+" av "+overview.total+" arbeidsutkast";
  const visibleIds=new Set(overview.visible.map(r=>r.id));
  for(const item of [...nav.children])if(!visibleIds.has(item.dataset.draftId))item.remove();
@@ -35,11 +45,11 @@ function renderOverview(){
   let b=nav.querySelector('[data-draft-id="'+row.id+'"]');
   if(!b){
    b=el("button","");b.className="room-draft";b.type="button";b.dataset.draftId=row.id;
-   b.append(el("strong",""),el("span",""),el("span",""));
+   b.append(el("strong",""),el("span",""),el("span",""),el("span",""));
    b.onclick=()=>{selected=row.id;render();};
   }
   b.setAttribute("aria-pressed",String(selected===row.id));
-  const fields=[row.title,stageLabels[row.stage]+" · "+priorityLabels[row.priority]+" prioritet",[row.category,row.format].filter(Boolean).join(" · ")];
+  const fields=[row.title,stageLabels[row.stage]+" · "+priorityLabels[row.priority]+" prioritet",[row.category,row.format].filter(Boolean).join(" · "), (row.deadline?(row.bucket==="overdue"?"Frist passert: ":"Frist: ")+row.deadline:"Ingen frist")+" · "+row.nextAction];
   fields.forEach((value,j)=>{if(b.children[j].textContent!==value)b.children[j].textContent=value;});
   if(nav.children[i]!==b)nav.insertBefore(b,nav.children[i]||null);
  }
@@ -59,6 +69,8 @@ function render(){
  const priorityLabel=el("label","Prioritet"),priority=el("select","");priority.id="room-priority";
  for(const [key,name] of Object.entries(priorityLabels)){const option=el("option",name);option.value=key;priority.append(option);}
  priority.value=draftPriority(d);priority.onchange=()=>{try{session.prioritize(d.id,priority.value);changed();}catch(e){priority.value=draftPriority(currentDraft());status(e.message);}};priorityLabel.append(priority);section.append(priorityLabel);
+ const deadlineLabel=el("label","Arbeidsfrist (valgfri)"),deadline=el("input","");deadline.id="room-deadline";deadline.type="date";deadline.value=draftDeadline(d)||"";
+ deadline.onchange=()=>{try{session.deadline(d.id,deadline.value||null);changed();}catch(e){deadline.value=draftDeadline(currentDraft())||"";status(e.message);}};deadlineLabel.append(deadline);section.append(deadlineLabel);
  const note=d.format==="notis";const fields=note?[["text","Notistekst",true]]:[["title","Overskrift",false],["lead","Ingress",true],["paragraphs","Brødtekst (ett avsnitt per tom linje)",true]];
  for(const [key,name,multiline] of fields){
   const l=el("label",name),input=el(multiline?"textarea":"input","");
@@ -122,10 +134,13 @@ $("room-import").addEventListener("change",async()=>{
   const p=importWorkspace(JSON.parse(await f.text()));
   if(ticket!==revision)return;
   if(opened&&!window.confirm("Erstatt arbeidsrommet i denne fanen? Last ned gjeldende arbeidsfil først hvis du vil bevare den."))return;
-  session.replace(p);opened=true;stageFilter="all";$("room-query").value="";$("room-priority-filter").value="all";selected=p.drafts[0]?.id??null;render();status(p.drafts.length+" arbeidsutkast åpnet. Ingen data sendes til serveren.");
+  session.replace(p);opened=true;stageFilter="all";planFilter="all";$("room-plan-date").value=osloDate();$("room-query").value="";$("room-priority-filter").value="all";selected=p.drafts[0]?.id??null;render();status(p.drafts.length+" arbeidsutkast åpnet. Ingen data sendes til serveren.");
  }catch(e){if(ticket===revision)status("Import avvist: "+e.message);}
  finally{if(ticket===revision)$("room-import").value="";}
 });
+$("room-plan-date").addEventListener("change",()=>{$("room-plan-date").value=planDate();renderOverview();});
+$("room-queue").addEventListener("click",()=>{stageFilter="ready";planFilter="all";$("room-query").value="";$("room-priority-filter").value="all";renderOverview();});
+$("room-plan-export").addEventListener("click",()=>{if(!opened)return;const date=planDate();download(dailyPlan(session.snapshot().local,date),"text/plain;charset=utf-8","nyhetsfinner-dagsplan-"+date+".txt");status("Privat dagsplan klargjort for nedlasting.");});
 $("room-query").addEventListener("input",renderOverview);
 $("room-priority-filter").addEventListener("change",renderOverview);
 $("room-export").addEventListener("click",()=>{
