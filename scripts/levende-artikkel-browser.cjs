@@ -61,6 +61,28 @@ async function run(){
       const page=await context.newPage();
       const errors=[];
       page.on("pageerror",error=>errors.push(error.message));
+      // Verify the individually approved Markveien/Toftes gate news story at all four viewport sizes.
+      const streetPath="/artikler/2026-12-20-markveien-toftes-gate-20261220.html";
+      const streetResponse=await page.goto(base+streetPath,{waitUntil:"load"});
+      assert.ok(streetResponse?.ok(),name+": Markveien article missing");
+      assert.equal(await page.locator("article h1").count(),1,name+": Markveien title");
+      assert.equal(await page.locator('meta[name="robots"]').getAttribute("content"),"index, follow");
+      assert.equal(await page.locator('meta[property="article:published_time"]').getAttribute("content"),"2026-12-20");
+      const streetImages=await page.locator("article figure img").evaluateAll(async imgs=>{
+        for(const img of imgs)img.loading="eager";
+        await Promise.all(imgs.map(img=>img.decode()));
+        return imgs.map(img=>({width:img.naturalWidth,height:img.naturalHeight,objectFit:getComputedStyle(img).objectFit,alt:img.alt}));
+      });
+      assert.equal(streetImages.length,2,name+": two distinct photographic files");
+      assert.deepEqual(streetImages.map(i=>[i.width,i.height]),[[1920,1080],[1920,1078]]);
+      assert.ok(streetImages.every(i=>i.alt&&i.objectFit==="contain"),name+": photo clipping or alt");
+      const streetBounds=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth}));
+      assert.ok(streetBounds.width<=streetBounds.viewport+4,name+": horizontal overflow in Markveien article");
+      assert.equal(await page.locator("article table.av-datatabell").count(),2);
+      assert.ok(await page.locator("article .av-kilder-samlet a[href^='https://']").count()>=10);
+      assert.ok(await page.locator(".avisa-article-fallback, .avisa-artikkel-injisert").count()===1);
+      await page.screenshot({path:path.join(root,"qa-screenshots","markveien-toftes-gate-"+name+".png"),fullPage:true});
+      console.log("OK: Markveien og Toftes gate, "+name);
       await page.goto(base+"/redaksjon/artikkel-demo.html",{waitUntil:"load"});
       assert.match(await page.title(),/Levende artikkel/);
       await assertCompactZoomLinks(page,name+": demonstrasjon");

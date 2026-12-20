@@ -1,7 +1,7 @@
 {
   "arbeidsflyt": "fortlopende",
   "beskrivelse": "Hver artikkel behandles og publiseres enkeltvis når den er faktakontrollert og godkjent. Datoen registrert angir arbeidsmappen, ikke publiseringsdato eller utgave.",
-  "oppdatert": "2026-12-19",
+  "oppdatert": "2026-12-20",
   "artikler": [
     {
       "id": "israel-regjeringsdannelse-20261203",
@@ -1126,6 +1126,48 @@
       },
       "publisert_dato": "2026-12-20",
       "publisert_url": "artikler/2026-12-20-kjaerlighetens-signaler-20261219.html"
+    },
+    {
+      "id": "markveien-toftes-gate-20261220",
+      "tittel": "Byrådet vil gjøre Markveien til sykkelgate og gi Toftes gate bredere fortau",
+      "kategori": "Nyhet · Byutvikling",
+      "geografi": "innenriks",
+      "artikkel": "utkast/2026-12-20/markveien-toftes-gate.html",
+      "bilde": "utkast/2026-12-20/bilder/markveien-arkivfoto.webp",
+      "registrert": "2026-12-20",
+      "status": "publisert",
+      "faktasjekk": "godkjent",
+      "godkjent": true,
+      "publisert": true,
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "bilder/markveien-arkivfoto.webp",
+            "rolle": "hovedbilde",
+            "type": "foto",
+            "funksjon": "Dokumenterer gatehistorie, handel og forholdet mellom fotgjengerareal og kjørebane i Markveien.",
+            "opphav": "Ssu / Wikimedia Commons, CC BY-SA 4.0 (2015)"
+          },
+          {
+            "src": "bilder/toftes-gate-arkivfoto.webp",
+            "rolle": "mellombilde",
+            "type": "foto",
+            "funksjon": "Gir oversikt over Toftes gate, Olaf Ryes plass og tilgrensende byrom.",
+            "opphav": "Kjetil Ree / Wikimedia Commons, CC BY-SA 3.0 (2018)"
+          }
+        ],
+        "statistikk": {
+          "status": "dokumentert",
+          "anker": "parkering-i-utredningen",
+          "begrunnelse": "Parkeringsregistrering i mai 2023, dokumentert i trafikkanalysen fra februar 2024; historisk situasjonsgrunnlag, ikke en telling fra desember 2026.",
+          "kilder": [
+            "https://innsyn.pbe.oslo.kommune.no/saksinnsyn/showfile.asp?fileid=11398832&jno=2025566582"
+          ]
+        }
+      },
+      "publisert_dato": "2026-12-20",
+      "publisert_url": "artikler/2026-12-20-markveien-toftes-gate-20261220.html"
     }
   ]
 }
