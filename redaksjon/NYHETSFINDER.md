@@ -50,3 +50,7 @@ Ingen oppdiktede fakta, intervjuer, sitater, resultater eller bilder. Skill fors
 ### Import av nye runder
 
 En rundefil inneholder `round` (id, date, note) og `candidates` med kandidatfeltene fra registeret. Kjør `node scripts/importer-nyhetsrunde.mjs rundefil.json` for tørrkjøring og legg til `--write` for å oppdatere registeret i arbeidsgrenen. Behold eksisterende ID og første funndato for oppfølginger. Importen avviser duplikat-ID, gjentatt runde og publiseringsstatus. Den endrer aldri hovedavisas artikkel- eller notisregister. Dette er en teknisk import, ikke en faktasjekk. Ikke legg private redaksjonelle valg i det offentlige repoet.
+
+### Redaksjonell arbeidskø (2.4)
+
+Velg saker på Nyhetsfinner og bruk «Vis valgte saker» eller «Eksporter arbeidskø». Arbeidsfilen inneholder de valgte kandidatenes ID, kilder, oppfølgingsbehov og foreslått produksjonsløp. Saker med mulig tidligere dekning går først til duplikat- og oppdateringskontroll. Kjør `node scripts/les-nyhetsfinner-arbeidsko.mjs /sti/til/privat/arbeidsfil.json` for kontroll mot gjeldende register. Endrede eller fjernede kandidater skilles ut for ny vurdering. Utdata er kun et produksjonsgrunnlag, ikke en publiseringsordre eller et nytt artikkelregister. Oppbevar utvalget privat; ikke commit filen til det offentlige repoet. Videre arbeid følger eksisterende artikkel- og notisstandarder.

@@ -38,11 +38,11 @@ For kortnyheter bruker vi samme redaksjonelle prinsipp: hver notis blir kontroll
 ## Løpende arbeidsflyt – én sak om gangen
 
 1. **Finn en reell nyhet.** Følg utviklingen i relevante primærkilder og flere redaktørstyrte medier. Prioriter etter vesentlighet, relevans og dokumentasjon.
-2. **Lag ett utkast.** Skriv presis overskrift, dekkende ingress og sammenhengende hovedtekst etter den kanoniske artikkelstandarden. Legg dokumentasjonslenker inn ved relevante påstander, med korte klikkbare kildenoter under faktabærende avsnitt. Skill mellom hva som er bekreftet, omstridt og uavklart.
-3. **Kontroller kilder.** Les originalrapporter, vedtak, regnskap og pressemeldinger. Suppler med uavhengige kilder og relevante motforestillinger; gi omtalte parter mulighet til å svare på alvorlig kritikk.
-4. **Lag bilder.** Etter godkjent tekst: velg et hovedbilde og ved behov relevante sekundærbilder, plassert i leseflyten. Følg bildehåndboken. Bruk egne eller lovlig lisensierte foto; originale/KI-genererte illustrasjoner merkes som **Illustrasjon**, ikke dokumentarfotografi. Ikke oppfinn intervjuer eller hendelser vi ikke har observert.
+2. **Lag ett utkast.** Velg primærsjanger og følg den tilhørende [artikkeloppskriften](redaksjon/ARTIKKELSTANDARD.md#6-sjangeroppskrifter-uten-egne-konkurrerende-maler). Skriv presis overskrift, dekkende ingress og sammenhengende hovedtekst etter den kanoniske artikkelstandarden. Legg dokumentasjonslenker inn ved relevante påstander, med korte klikkbare kildenoter under faktabærende avsnitt. Skill mellom hva som er bekreftet, omstridt og uavklart.
+3. **Kontroller kilder og omfang.** Les originalrapporter, vedtak, regnskap og pressemeldinger. Undersøk alltid relevant statistikk; bruk kildebelagte nøkkeltall, sammenligning, tabell eller graf. Hvis egnet statistikk ikke finnes, dokumenter søket og bruk presis annen kontekst uten å konstruere tall. Suppler med uavhengige kilder og relevante motforestillinger; gi omtalte parter mulighet til å svare på alvorlig kritikk.
+4. **Lag bilder.** Etter godkjent tekst: velg minst to selvstendige bilder: et hovedbilde og minst ett relevant sekundærbilde, plassert i leseflyten. Definer hva hvert motiv skal formidle før det lages. Følg bildehåndboken. Bruk egne eller lovlig lisensierte foto; originale/KI-genererte illustrasjoner merkes som **Illustrasjon**, ikke dokumentarfotografi. Ikke oppfinn intervjuer eller hendelser vi ikke har observert.
 5. **Sjekk ferskhet.** Før publisering må datoer, sakens status, tall og eventuelle nye hendelser kontrolleres på nytt. Særlig konsertomtaler, domstolsavgjørelser og planlagte rapporter kan bli utdatert raskt.
-6. **Godkjenn enkeltvis.** Kontroller kvalitet, kildehenvisninger, bildebruk, balanse, tittel og korrektur for akkurat den saken. Ingen annen artikkel må være ferdig først.
+6. **Godkjenn enkeltvis.** Kontroller kvalitet, kildehenvisninger, minst to godkjente selvstendige bilder, dokumentert statistikk eller begrunnet fravær, balanse, tittel og korrektur for akkurat den saken. Ingen annen artikkel må være ferdig først.
 7. **Publiser én sak.** Etter uttrykkelig redaksjonell beslutning flyttes den godkjente artikkelen fra `utkast/` til `artikler/`. Bruk reelle lenker til bilder og CSS. Oppgi faktisk publiseringsdato i relevant JSON-strøm (`Nyhetshjul.json`, `Kulturhjul.json` osv.). Ikke publiser et helt mappesett samlet.
 8. **Følg opp.** Korriger feil åpent, merk vesentlige endringer og dater oppdateringer. Arkivstoff skal ikke framstå som nytt.
 
@@ -51,7 +51,7 @@ For kortnyheter bruker vi samme redaksjonelle prinsipp: hver notis blir kontroll
 - `utkast/artikler.json` er **den ene oversikten** over de individuelle utkastene. Den inneholder tittel, kategori, filbane, bilde, arbeidsmappens dato, status, faktasjekk og godkjenning.
 - `utkast/index.html` viser denne artikkelkøen med søk, aktive og arkiverte tekster og kontrollstatus. Den er `noindex` og er **ikke** en offentlig avisforside eller en publiseringsknapp.
 - Eksisterende arbeidsmapper `utkast/2026-10-28/`, `utkast/2026-10-30/` og `utkast/2026-11-02/` beholdes fordi de inneholder artikler, illustrasjoner og kilder. **Dato i mappen er ikke en utgave- eller publiseringsdato.**
-- Den eldre Ibsen-teksten er merket arkivert, men ikke slettet. Andre artikler står som aktive utkast. Ingen av dem har automatisk publiseringsgodkjenning.
+- Den eldre Ibsen-teksten er merket arkivert, men ikke slettet. Andre artikler står som aktive utkast. Ingen av dem har automatisk publiseringsgodkjenning. Fra 19. desember 2026 er to selvstendige bilder og statistikk-/omfangsarbeid del av godkjenningsporten for nye fullartikler. Notiser har egen rutine; tidligere publiserte artikler masseendres ikke.
 
 Et utkast kan ha disse statusene: `utkast` (under arbeid), `arkivert` (ikke prioritert), `godkjent` (redaksjonelt klar) og `publisert` (lagt ut). Status og publisering må stemme med faktiske filer; oppdater aldri `publisert` uten å gjennomføre publiseringen.
 
@@ -62,13 +62,13 @@ Et utkast kan ha disse statusene: `utkast` (under arbeid), `arkivert` (ikke prio
 Skriptet `scripts/publiser-artikkel.cjs` klargjør **én** artikkel i en lokal arbeidskopi. Det publiserer **ikke** automatisk på GitHub og kjører aldri over alle utkast.
 
 1. Gjør ferdig journalistisk faktakontroll og korrektur. Ingen metadataflagg kan erstatte dette arbeidet.
-2. Godkjenn individuelt i `utkast/artikler.json`: `status: "godkjent"`, `godkjent: true`, `faktasjekk: "godkjent"`. De øvrige sakene skal beholde sine statuser.
+2. Fyll ut kvalitetskortet etter [artikkelstandarden](redaksjon/ARTIKKELSTANDARD.md#maskinlesbart-kvalitetskort) og kjør `node scripts/artikkelkvalitet.cjs <artikkel-id>`. Godkjenn individuelt i `utkast/artikler.json`: `status: "godkjent"`, `godkjent: true`, `faktasjekk: "godkjent"`. De øvrige sakene skal beholde sine statuser.
 3. Se planen uten endringer: `node scripts/publiser-artikkel.cjs <artikkel-id> 2026-11-02`. Bruk riktig faktisk publiseringsdato.
 4. Klargjør bare denne saken: `node scripts/publiser-artikkel.cjs <artikkel-id> 2026-11-02 --publiser`.
 5. Kontroller de nye filene i `artikler/` og `Bilder/Artikler/`, samt den relevante JSON-strømmen og artikkelkøen. Skriptet oppdaterer lenker, dato, illustrasjon og synlig kildeoversikt.
 6. Kontroller `node scripts/valider-artikler.cjs` og nettleservisning. Commit og merge/publisering må fortsatt skje som en eksplisitt handling.
 
-**Sperrer:** Skriptet avviser ukontrollerte utkast, tidligere publiserte saker, ugyldige datoer, dupliserte artikler og direkte lenker til andre upubliserte artikkelutkast. Samtidig publisering av flere saker er ikke nødvendig.
+**Sperrer:** Skriptet avviser mangler ved bildeplan og statistikkvurdering, ukontrollerte utkast, tidligere publiserte saker, ugyldige datoer, dupliserte artikler og direkte lenker til andre upubliserte artikkelutkast. Samtidig publisering av flere saker er ikke nødvendig.
 
 ## Spesielle oppfølgingspunkter i eksisterende utkast
 
