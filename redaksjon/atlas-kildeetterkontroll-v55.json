@@ -1,0 +1,261 @@
+{
+  "schema": "paradisavisa.atlas-source-recheck.v1",
+  "checked_at": "2026-12-17",
+  "entries": [
+    {
+      "candidate_id": "samfunnsatlas:inflasjonsmaal",
+      "previous_sources": [
+        {
+          "publisher": "Norges Bank",
+          "url": "https://www.norges-bank.no/aktuelt/nyheter/Pressemeldinger/2026/2026-09-18-mandat/",
+          "supports": "Bestemmelse § 2 og dato"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Norges Bank",
+          "url": "https://www.norges-bank.no/aktuelt/nyheter/Pressemeldinger/2026/2026-09-18-mandat/",
+          "supports": "Bestemmelse § 2 og dato",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "Norges Bank, 18.9.2026, § 2: årsvekst nær 2 prosent over tid."
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarmesystem",
+      "previous_sources": [
+        {
+          "publisher": "NVE",
+          "url": "https://www.nve.no/konsesjon/konsesjonsbehandling-av-fjernvarme/",
+          "supports": "Definisjon av fjernvarmeanlegg"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "NVE",
+          "url": "https://www.nve.no/konsesjon/konsesjonsbehandling-av-fjernvarme/",
+          "supports": "Definisjon av fjernvarmeanlegg",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "NVE, innledning, sist oppdatert 23.1.2026: varmtvann eller annen varmebærer til eksterne forbrukere."
+    },
+    {
+      "candidate_id": "samfunnsatlas:iskantsonen-historisk-avgrensning",
+      "previous_sources": [
+        {
+          "publisher": "Klima- og miljødepartementet",
+          "url": "https://www.regjeringen.no/no/dokumenter/meld.-st.-20-2014-2015/id2408321/?ch=2",
+          "supports": "Historiske observasjonsperioder"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Klima- og miljødepartementet",
+          "url": "https://www.regjeringen.no/no/dokumenter/meld.-st.-20-2014-2015/id2408321/?ch=2",
+          "supports": "Historiske observasjonsperioder",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "Meld. St. 20 (2014–2015), 2.3.4–2.3.5: 1967–1989 og 1985–2014."
+    },
+    {
+      "candidate_id": "samfunnsatlas:eu-raavareforordning-2030-maal",
+      "previous_sources": [
+        {
+          "publisher": "EU-kommisjonen",
+          "url": "https://commission.europa.eu/topics/competitiveness/critical-raw-materials_en?prefLang=pt",
+          "supports": "2030-mål for strategiske råvarer"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "EU-kommisjonen",
+          "url": "https://commission.europa.eu/topics/competitiveness/critical-raw-materials_en?prefLang=pt",
+          "supports": "2030-mål for strategiske råvarer",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "EU-kommisjonen, 2030 EU targets for strategic raw materials: 10, 40 og 25 prosent."
+    },
+    {
+      "candidate_id": "samfunnsatlas:eu-raavareforsyning-diversifisering",
+      "previous_sources": [
+        {
+          "publisher": "EU-kommisjonen",
+          "url": "https://commission.europa.eu/topics/competitiveness/critical-raw-materials_en?prefLang=pt",
+          "supports": "2030-referansemål for avhengighet av enkeltland"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "EU-kommisjonen",
+          "url": "https://commission.europa.eu/topics/competitiveness/critical-raw-materials_en?prefLang=pt",
+          "supports": "2030-referansemål for avhengighet av enkeltland",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-15",
+      "source_section": "Samme kilde: maksimalt 65 prosent fra ett tredjeland; mål, ikke faktisk importandel."
+    },
+    {
+      "candidate_id": "kunstatlas:guggenheim-abu-dhabi",
+      "previous_sources": [
+        {
+          "publisher": "Guggenheim Foundation",
+          "url": "https://www.guggenheim.org/about-us/architecture",
+          "supports": "Arkitekt og plassering på Saadiyat"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "Guggenheim Abu Dhabi",
+          "url": "https://www.guggenheimabudhabi.ae/en/press",
+          "supports": "Arkitekt og beliggenhet, avsnitt The building",
+          "access": "full_text"
+        },
+        {
+          "publisher": "Department of Culture and Tourism – Abu Dhabi",
+          "url": "https://www.mediaoffice.abudhabi/en/arts-culture/department-of-culture-and-tourism-abu-dhabi-reveals-guggenheim-abu-dhabis-architectural-vision-ahead-of-11-december-opening/",
+          "supports": "Arkitektur og plassering på Saadiyat Island",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "Museets presside, The building, og DCTs arkitekturpresentasjon: Frank Gehry og Saadiyat Island."
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-vm-1930-format",
+      "previous_sources": [
+        {
+          "publisher": "FIFA",
+          "url": "https://www.fifa.com/es/tournaments/mens/worldcup/articles/numero-selecciones-por-edicion",
+          "supports": "Antall deltakere i 1930"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "FIFA",
+          "url": "https://inside.fifa.com/en/tournaments/mens/worldcup/2018russia/news/32-days-to-go-france-1998-opens-its-arms-wide",
+          "supports": "13 lag ved det første VM i 1930",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "Inside FIFA, 13.5.2018: 13 nasjoner i Uruguay 1930."
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-vm-1982-format",
+      "previous_sources": [
+        {
+          "publisher": "FIFA",
+          "url": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-format-evolution-change-history-1930-2026",
+          "supports": "Utvikling i turneringsformat"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "FIFA",
+          "url": "https://inside.fifa.com/en/tournaments/mens/worldcup/2018russia/news/32-days-to-go-france-1998-opens-its-arms-wide",
+          "supports": "24-lagsformatet fra 1982 til utvidelsen i 1998",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "Inside FIFA, 13.5.2018: 24 lag fra 1982 til 32 i 1998."
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-vm-1998-format",
+      "previous_sources": [
+        {
+          "publisher": "FIFA",
+          "url": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-format-evolution-change-history-1930-2026",
+          "supports": "Første VM med 32 lag; historisk formatutvikling"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "FIFA",
+          "url": "https://inside.fifa.com/en/tournaments/mens/worldcup/2018russia/news/32-days-to-go-france-1998-opens-its-arms-wide",
+          "supports": "Første sluttspill med 32 lag i 1998",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "Inside FIFA, 13.5.2018: første VM med 32 lag."
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-vm-2022-format",
+      "previous_sources": [
+        {
+          "publisher": "FIFA",
+          "url": "https://inside.fifa.com/tournament-organisation/world-cup-2022-in-numbers/fifa-world-cup-qatar-2022-at-a-glance",
+          "supports": "Antall lag og kamper"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "FIFA",
+          "url": "https://inside.fifa.com/organisation/president/news/fifa-president-congratulates-32-participating-nations-for-qatar-2022",
+          "supports": "32 kvalifiserte nasjoner og 64 kamper i turneringsplanen",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "Inside FIFA, kvalifiserte nasjoner og 64. og siste kamp i Qatar 2022."
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-vm-2026-format",
+      "previous_sources": [
+        {
+          "publisher": "FIFA",
+          "url": "https://gpcustomersupportfwc2026.tickets.fifa.com/hc/en-gb/articles/28784798873117-10-What-is-the-format-for-the-FIFA-World-Cup-2026-tournament",
+          "supports": "48 lag og 12 grupper"
+        },
+        {
+          "publisher": "FIFA",
+          "url": "https://www.fifa.com/en/articles/match-schedule-fixtures-results-teams-stadiums",
+          "supports": "104 kamper"
+        },
+        {
+          "publisher": "FIFA",
+          "url": "https://inside.fifa.com/tournament-organisation/world-cup-2022-in-numbers/fifa-world-cup-qatar-2022-at-a-glance",
+          "supports": "64 kamper i 2022"
+        }
+      ],
+      "new_sources": [
+        {
+          "publisher": "FIFA",
+          "url": "https://gpcustomersupportfwc2026.tickets.fifa.com/hc/en-gb/articles/28784798873117-10-What-is-the-format-for-the-FIFA-World-Cup-2026-tournament",
+          "supports": "48 lag og 12 grupper på fire",
+          "access": "full_text"
+        },
+        {
+          "publisher": "FIFA",
+          "url": "https://inside.fifa.com/strategic-objectives-2023-2027/goal-9",
+          "supports": "104 kamper i 2026",
+          "access": "full_text"
+        },
+        {
+          "publisher": "FIFA",
+          "url": "https://inside.fifa.com/organisation/president/news/fifa-president-congratulates-32-participating-nations-for-qatar-2022",
+          "supports": "64 kamper i Qatar 2022",
+          "access": "full_text"
+        }
+      ],
+      "previous_checked_at": "2026-12-13",
+      "source_section": "FIFA FAQ, 19.7.2026, 48 lag og 12 grupper; Goal 9, 104 kamper; FIFA 2022, 64 kamper."
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "samfunnsatlas:nr-09174-omfang",
+      "reason": "SSB-katalogen gir tittel og årsspenn i søkeutdrag. Direkte åpning av tabell og API ga ikke lesbare data. Ingen oppgradering eller import."
+    }
+  ],
+  "policy": "Kun lesbare kilder; gamle URL-er beholdt i revisjonshistorikk. Kildestatus er ikke redaksjonell godkjenning."
+}
