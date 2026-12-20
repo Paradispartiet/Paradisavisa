@@ -1,0 +1,25 @@
+# Nyhetsfinner 2.6 – privat redaksjonslagring (utviklingspakke)
+
+**Ikke installert i produksjon.** SQL-filen er et migrasjonsforslag, ikke en kjørt migrasjon. Hver redaktør får sitt eget arbeidsrom som kan hentes fra flere enheter etter innlogging. Arbeidsrommet kan ikke brukes til å publisere nyheter. Det er ikke delt redigering mellom forskjellige redaktører.
+
+## Sikkerhetsmodell
+
+- Supabase Auth + eksplisitt medlemskap administrert av en databaseadministrator.
+- RLS på begge tabeller; ingen tilgang for anonym besøkende; en vanlig innlogget bruker blir ikke automatisk redaktør.
+- Bare eieren med aktivt medlemskap kan lese, opprette, oppdatere og slette sitt arbeidsrom. Inntrukket medlemskap sperrer videre databaseforespørsler. Lokalt nedlastede kopier kan ikke trekkes tilbake.
+- Databasegenerert revisjon og tilfeldig versjonstoken med atomisk sammenligning før oppdatering. Det gamle tokenet kan ikke overskrive en ny versjon.
+- Server og klient avviser arbeidsutkast med publiserings-/godkjenningsflagg. Ingen kobling til publisering eller offentlig artikkel-/notisregister.
+- Kun prosjektets publiserbare nøkkel og innlogget brukers kortlivede access token i klienten; ingen administrator-, service_role- eller hemmelig nøkkel. Ingen tokenlagring i denne adapteren.
+- JSON-pakke med valgte/avventende saker og arbeidsutkast. Inntil 480 kB i klient, 524 288 byte i database, ingen automatisk opplasting.
+- Bruker kan eksplisitt slette eget arbeidsrom. Kontosletting sletter medlemskap og arbeidsrom via fremmednøkkel. Backuper og lokale eksportkopier følger separat lagrings-/sletterutine.
+
+## Før aktivering
+
+1. Avklar separat, dedikert Paradisavisa-prosjekt og testmiljø; ikke installer i andre appers databaser.
+2. Kontroller eksisterende tabeller, autentisering, Data API-eksponering, innloggings- og redirectinnstillinger, og prosjektets sikkerhetsrådgiver.
+3. Opprett migrasjonen via prosjektets etablerte Supabase CLI-arbeidsflyt, bruk SQL-forslaget, og verifiser mot faktisk Supabase Auth/API med egne testkontoer. RLS-testen i repoet simulerer verifiserte JWT-roller i en isolert Postgres-instans, ikke ekte Supabase-innlogging.
+4. Medlemskap opprettes bare etter at redaktørens auth-ID og tiltaksgrunnlag er bekreftet av eieren. Ingen åpen selvregistrering som redaktør.
+5. Koble en innlogget redaksjonsside til `nyhetsfinner-hvelv.mjs`, vis server- og lokalversjon ved konflikt, og krev eksplisitt lagring/sletting. Offentlig Nyhetsfinner skal fortsatt fungere uten tilkobling.
+6. Verifiser konto A/B, ikke-medlem, anonym, trekk tilbake tilgang, nettfeil og lagring fra to enheter. Ikke lagre fortrolige kildeopplysninger før disse kontrollene og en redaksjonell databehandler-/tilgangsvurdering er fullført.
+
+Relevant Supabase-dokumentasjon: [Row Level Security](https://supabase.com/docs/guides/database/postgres/row-level-security), [Data API](https://supabase.com/docs/guides/api/securing-your-api), [Auth](https://supabase.com/docs/guides/auth).
