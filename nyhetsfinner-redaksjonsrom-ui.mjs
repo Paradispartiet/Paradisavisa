@@ -1,8 +1,20 @@
-import {createEditorialSession,importWorkspace} from "./nyhetsfinner-redaksjonsrom.mjs";
+import {createEditorialSession,importWorkspace,reviewLabels,reviewStatus,safeSourceUrl,manuscript} from "./nyhetsfinner-redaksjonsrom.mjs";
 const session=createEditorialSession(),$=id=>document.getElementById(id);
 const el=(tag,text)=>{const n=document.createElement(tag);n.textContent=text;return n;};
 let selected=null,opened=false,revision=0;
 const status=text=>$("room-status").textContent=text;
+const currentDraft=()=>session.snapshot().local.drafts.find(x=>x.id===selected);
+function changed(){status("Arbeidsfilen er endret. Last ned for å bevare arbeidet.");refreshReview();}
+function refreshReview(){
+ const d=currentDraft(),summary=$("review-summary");if(!d||!summary)return;
+ const r=reviewStatus(d);
+ summary.textContent=(r.ready?"Klarsjekk fullført – redaktørbeslutning gjenstår.":"Klarsjekk ikke fullført.")+" Tekst: "+(r.textReady?"utfylt":"mangler")+". Kilder: "+r.complete+"/"+r.total+" (inkl. dokumentert dato og uavhengighet). Kontroller: "+r.checks+"/"+r.checkTotal+".";
+ if(!r.sourcesReady)summary.textContent+=" Minst én selvstendig kilde og unike, fullstendig kontrollerte kilder kreves.";
+ for(const key of Object.keys(reviewLabels))$("review-"+key).checked=d.editorialChecks?.[key]===true;
+}
+function download(text,type,name){
+ const url=URL.createObjectURL(new Blob([text],{type})),a=el("a","");a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
 function render(){
  const p=session.snapshot().local;
  $("room-export").disabled=!opened;$("room-list").replaceChildren();$("room-edit").replaceChildren();
@@ -21,20 +33,52 @@ function render(){
   const value=d.writing?.[key];input.value=Array.isArray(value)?value.join("\n\n"):typeof value==="string"?value:"";
   input.oninput=()=>{
    const v=key==="paragraphs"?input.value.split(/\n\s*\n/):input.value;
-   try{session.edit(d.id,{[key]:v});status("Arbeidsfilen er endret. Last ned for å bevare arbeidet.");}
+   try{session.edit(d.id,{[key]:v});changed();}
    catch(e){const previous=session.snapshot().local.drafts.find(x=>x.id===d.id)?.writing?.[key];input.value=Array.isArray(previous)?previous.join("\n\n"):typeof previous==="string"?previous:"";status("Endringen ble avvist. Forrige tekst er bevart: "+e.message);}
   };l.append(input);section.append(l);
  }
- if(Array.isArray(d.sourceChecklist)&&d.sourceChecklist.length){
-  section.append(el("h3","Kildegrunnlag"));
-  const list=el("ul","");
-  for(const source of d.sourceChecklist){
-   try{const url=new URL(source.url);if(url.protocol!=="https:"||url.username||url.password)continue;
-    const li=el("li",""),a=el("a",url.hostname);a.href=url.href;a.target="_blank";a.rel="noopener noreferrer";li.append(a);list.append(li);
-   }catch{}
+ section.append(el("h3","Kildekontroll"));
+ const sources=Array.isArray(d.sourceChecklist)?d.sourceChecklist:[];
+ if(!sources.length)section.append(el("p","Ingen kilder registrert i utkastspakken."));
+ for(const [i,source] of sources.entries()){
+  const group=el("fieldset","");group.className="room-source";
+  group.append(el("legend","Kilde "+(i+1)));
+  const url=safeSourceUrl(source?.url);
+  if(!url){group.append(el("p","Ugyldig kildeadresse. Hent korrigert utkastspakke."));section.append(group);continue;}
+  const a=el("a",url.href);a.href=url.href;a.target="_blank";a.rel="noopener noreferrer";group.append(a);
+  const controls={};
+  function sync(){
+   const current=currentDraft().sourceChecklist[i];
+   for(const key of ["title","publisher","date"])controls[key].value=typeof current[key]==="string"?current[key]:"";
+   controls.independent.value=current.independent===true?"yes":current.independent===false?"no":"";
+   controls.checked.checked=current.checked===true;
   }
-  section.append(list);
+  function update(key,value){
+   try{session.source(d.id,i,{[key]:value});changed();}
+   catch(e){status("Kildekontroll: "+e.message);}
+   sync();
+  }
+  for(const [key,title] of [["title","Kildens tittel"],["publisher","Utgiver"],["date","Publiseringsdato"]]){
+   const label=el("label",title),input=el("input","");input.id="source-"+i+"-"+key;if(key==="date")input.type="date";
+   input.onchange=()=>update(key,input.value||null);controls[key]=input;label.append(input);group.append(label);
+  }
+  const label=el("label","Selvstendig kilde (ikke bare gjengivelse av en annen kilde)?"),select=el("select","");
+  select.id="source-"+i+"-independent";
+  for(const [value,title] of [["","Ikke vurdert"],["yes","Ja"],["no","Nei"]]){const o=el("option",title);o.value=value;select.append(o);}
+  select.onchange=()=>update("independent",select.value===""?null:select.value==="yes");controls.independent=select;label.append(select);group.append(label);
+  const checkLabel=el("label",""),check=el("input","");check.type="checkbox";check.id="source-"+i+"-checked";checkLabel.className="room-check";
+  check.onchange=()=>update("checked",check.checked);controls.checked=check;checkLabel.append(check,el("span","Kilden er lest og opplysningene kontrollert"));group.append(checkLabel);sync();section.append(group);
  }
+ section.append(el("h3","Redaksjonell klarsjekk"));
+ const review=el("p","");review.id="review-summary";review.setAttribute("aria-live","polite");section.append(review);
+ for(const [key,title] of Object.entries(reviewLabels)){
+  const label=el("label",""),check=el("input","");check.type="checkbox";check.id="review-"+key;label.className="room-check";
+  check.onchange=()=>{try{session.review(d.id,key,check.checked);changed();}catch(e){status(e.message);refreshReview();}};
+  label.append(check,el("span",title));section.append(label);
+ }
+ const exportText=el("button","Last ned manusutkast");exportText.type="button";exportText.id="room-manuscript";
+ exportText.onclick=()=>{const current=currentDraft();download(manuscript(current),"text/plain;charset=utf-8",current.id+"-arbeidsutkast.txt");status("Privat manusutkast klargjort for nedlasting. Ikke publisert.");};
+ section.append(exportText);refreshReview();
  if(typeof d.next==="string")section.append(el("p",d.next));
 }
 $("room-import").addEventListener("change",async()=>{
@@ -51,8 +95,7 @@ $("room-import").addEventListener("change",async()=>{
 });
 $("room-export").addEventListener("click",()=>{
  if(!opened)return;
- const blob=new Blob([JSON.stringify(session.snapshot().local,null,2)],{type:"application/json"});
- const url=URL.createObjectURL(blob),a=el("a","");a.href=url;a.download="nyhetsfinner-redaksjonsrom.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+ download(JSON.stringify(session.snapshot().local,null,2),"application/json","nyhetsfinner-redaksjonsrom.json");
  status("Arbeidsfilen er klargjort for nedlasting.");
 });
 render();

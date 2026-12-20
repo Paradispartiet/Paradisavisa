@@ -12,3 +12,10 @@ header .return-link{font:600 .9rem system-ui,sans-serif;text-decoration:underlin
 #room-edit textarea:focus-visible{outline:3px solid #815c17;outline-offset:3px}
 #room-status{font-size:.9rem;color:#534b3b}
 @media(max-width:660px){.room-grid{grid-template-columns:1fr}.room-toolbar{align-items:stretch}.room-toolbar button{width:100%}}
+.room-source{min-width:0;border:1px solid #d1cfc5;border-radius:6px;padding:.9rem;margin:1rem 0}
+.room-source legend{font-weight:600;padding:0 .35rem}
+.room-source a{overflow-wrap:anywhere}
+#room-edit select{width:100%;font:inherit;padding:.55rem;background:white;border:1px solid #aaa;border-radius:5px;color:inherit}
+#room-edit .room-check{display:flex;align-items:flex-start;gap:.65rem;font-weight:400}
+#room-edit .room-check input{width:1.2rem;height:1.2rem;flex:0 0 auto;margin:.1rem 0 0;accent-color:#72501d}
+#review-summary{border-left:3px solid #9b7d49;padding:.65rem .8rem;background:#f7f3e9;font-size:.9rem}
