@@ -1094,7 +1094,36 @@
       "status": "utkast",
       "faktasjekk": "kreves",
       "godkjent": false,
-      "publisert": false
+      "publisert": false,
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "bilder/kjaerlighetens-signaler.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Viser den samme partneren gjennom to ulike opplevelsesfiltre; illustrerer forskningens spørsmål.",
+            "opphav": "Paradisavisa, KI-generert redaksjonell illustrasjon"
+          },
+          {
+            "src": "bilder/kjaerlighetens-signaler-mellombilde.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Viser fortolkningen av sammensatte kroppslige og relasjonelle signaler som en hypotese.",
+            "opphav": "Paradisavisa, KI-generert redaksjonell illustrasjon"
+          }
+        ],
+        "statistikk": {
+          "status": "dokumentert",
+          "anker": "studietall-data",
+          "begrunnelse": "Tre studier med ulikt datagrunnlag og utfall; ingen av tallene angir en bruddandel etter prevensjonsstopp.",
+          "kilder": [
+            "https://doi.org/10.1093/humupd/dmt038",
+            "https://doi.org/10.1016/j.yhbeh.2024.105546",
+            "https://doi.org/10.1038/s41598-026-56430-8"
+          ]
+        }
+      }
     }
   ]
 }

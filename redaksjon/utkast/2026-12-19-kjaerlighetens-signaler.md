@@ -9,3 +9,5 @@
 - Avgrensning: Brudd etter p-pilleslutt og fenomenets utbredelse på Instagram er ikke verifisert. Kongruenshypotesen har blandet støtte; hormonell feilattribusjon er en foreslått mekanisme. Utkastet skiller mellom studier av p-pillepause, oppstart, avslutning og seksuell tilfredshet.
 - Ingen klinisk fagfellevurdering og ingen egen empirisk undersøkelse.
 - Redaktørgodkjenning: avventes. Ikke publisert.
+
+- Maskinlesbart kvalitetskort v1: to selvstendige illustrasjoner og tre kildekoblede studier. Lokal strukturell forhåndskontroll bestått 20. desember 2026. Redaksjonell godkjenning er fortsatt ikke gitt.
