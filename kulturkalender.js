@@ -312,9 +312,179 @@ const ARENA_PHOTOS=Object.freeze({
     "width": 500,
     "height": 747,
     "version": "Wikimedia Commons, nedskalert til 500 px; ikke beskåret"
+  },
+  "nordstrand-kirke": {
+    "src": "assets/kulturarenaer/nordstrand-kirke.jpg",
+    "title": "Nordstrand kirke 20081026-4.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Nordstrand_kirke_20081026-4.jpg",
+    "year": 2008,
+    "alt": "Nordstrand kirke",
+    "width": 640,
+    "height": 427,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "author": "Hans A. Rosbach",
+    "caption": "Nordstrand kirke"
+  },
+  "cinemateket": {
+    "src": "assets/kulturarenaer/cinemateket.jpg",
+    "title": "Cinemateket - Filmens Hus, Dronningens gate 16, Oslo.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Cinemateket_-_Filmens_Hus%2C_Dronningens_gate_16%2C_Oslo.jpg",
+    "year": 2019,
+    "alt": "Filmens Hus, Cinemateket",
+    "width": 480,
+    "height": 640,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "author": "Ssu",
+    "caption": "Filmens Hus, Cinemateket"
+  },
+  "parkteatret": {
+    "src": "assets/kulturarenaer/parkteatret.jpg",
+    "title": "Parkteatret-oslo.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Parkteatret-oslo.jpg",
+    "year": 2008,
+    "alt": "Parkteatret",
+    "width": 640,
+    "height": 427,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "author": "GAD",
+    "caption": "Parkteatret"
+  },
+  "arkitektur": {
+    "src": "assets/kulturarenaer/arkitektur.jpg",
+    "title": "Nasjonalmuseet Akritektur gamle norgesbank IMG 3894 rk 87641.JPG",
+    "license": "CC BY-SA 3.0 NO",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/no/",
+    "source": "https://commons.wikimedia.org/wiki/File:Nasjonalmuseet_Akritektur_gamle_norgesbank_IMG_3894_rk_87641.JPG",
+    "year": 2014,
+    "alt": "Nasjonalmuseet – Arkitektur, den gamle Norges Bank-bygningen",
+    "width": 640,
+    "height": 427,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "author": "Bjoertvedt",
+    "caption": "Nasjonalmuseet – Arkitektur, den gamle Norges Bank-bygningen"
   }
 });
-function arenaPhoto(name,city){if(city!=="Oslo")return null;const place=MAP_PLACES.find(p=>p.venues.includes(name));return place&&Object.prototype.hasOwnProperty.call(ARENA_PHOTOS,place.id)?ARENA_PHOTOS[place.id]:null}
+const ADDITIONAL_ARENA_PHOTOS=Object.freeze({
+  "Stovner kirke": {
+    "src": "assets/kulturarenaer/stovner-kirke.jpg",
+    "title": "Stovner kirke.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Stovner_kirke.jpg",
+    "year": 2010,
+    "alt": "Stovner kirke",
+    "width": 640,
+    "height": 429,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "author": "Hans-Petter Fjeld",
+    "caption": "Stovner kirke"
+  },
+  "Norges idrettshøgskole": {
+    "src": "assets/kulturarenaer/idrettshogskolen.jpg",
+    "title": "Norges Idrettshøgskole.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Norges_Idrettsh%C3%B8gskole.jpg",
+    "year": 2011,
+    "alt": "Norges idrettshøgskole",
+    "width": 640,
+    "height": 359,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "author": "Gf uip",
+    "caption": "Norges idrettshøgskole"
+  },
+  "Bjerke videregående skole": {
+    "src": "assets/kulturarenaer/bjerke-vgs.jpg",
+    "title": "2013-05 Bjerke vgs01.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:2013-05_Bjerke_vgs01.jpg",
+    "year": 2013,
+    "alt": "Bjerke videregående skole",
+    "width": 640,
+    "height": 414,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "author": "Chell Hill",
+    "caption": "Bjerke videregående skole"
+  },
+  "Bjørnholt videregående skole": {
+    "src": "assets/kulturarenaer/bjornholt-vgs.jpg",
+    "title": "Bjørnholt Videregående skole.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Bj%C3%B8rnholt_Videreg%C3%A5ende_skole.jpg",
+    "year": 2015,
+    "alt": "Bjørnholt videregående skole",
+    "width": 640,
+    "height": 439,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "author": "Fisle",
+    "caption": "Bjørnholt videregående skole"
+  },
+  "Ullern videregående skole": {
+    "src": "assets/kulturarenaer/ullern-vgs.jpg",
+    "title": "Ullern videregående skole.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ullern_videreg%C3%A5ende_skole.jpg",
+    "year": 2024,
+    "alt": "Ullern videregående skole",
+    "width": 640,
+    "height": 360,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "author": "Far min",
+    "caption": "Ullern videregående skole"
+  },
+  "Hellerud videregående skole, Wilhelm Stenersens vei 6": {
+    "src": "assets/kulturarenaer/hellerud-vgs.jpg",
+    "title": "Hellerud videregående skole.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Hellerud_videreg%C3%A5ende_skole.JPG",
+    "year": 2010,
+    "alt": "Hellerud videregående skole",
+    "width": 640,
+    "height": 427,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "author": "Vidariv",
+    "caption": "Hellerud videregående skole"
+  },
+  "Stovner videregående skole": {
+    "src": "assets/kulturarenaer/stovner-vgs.jpg",
+    "title": "Stovner videregående skole.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Stovner_videreg%C3%A5ende_skole.jpg",
+    "year": 2019,
+    "alt": "Stovner videregående skole",
+    "width": 640,
+    "height": 480,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "author": "ST1ENG5",
+    "caption": "Stovner videregående skole"
+  },
+  "Chat Noir": {
+    "src": "assets/kulturarenaer/chat-noir.jpg",
+    "title": "Chat Noir, Oslo (2022).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Chat_Noir%2C_Oslo_%282022%29.jpg",
+    "year": 2022,
+    "alt": "Chat Noir i Oslo",
+    "width": 640,
+    "height": 480,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "author": "Ssu",
+    "caption": "Chat Noir i Oslo"
+  }
+});
+function arenaPhoto(name,city){if(city!=="Oslo")return null;if(name==="Bymuseet")return ARENA_PHOTOS["frogner-hovedgard"];if(Object.prototype.hasOwnProperty.call(ADDITIONAL_ARENA_PHOTOS,name))return ADDITIONAL_ARENA_PHOTOS[name];const place=MAP_PLACES.find(p=>p.venues.includes(name));return place&&Object.prototype.hasOwnProperty.call(ARENA_PHOTOS,place.id)?ARENA_PHOTOS[place.id]:null}
 // Redaksjonelt kontrollerte motivbilder. Ingen automatisk kobling på søkeord eller arena.
 const EVENT_PHOTOS=Object.freeze({
   "jul-i-vinterland": {
@@ -415,6 +585,62 @@ const EVENT_PHOTOS=Object.freeze({
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "version": "Nedskalert, komprimert JPEG; ikke beskåret",
     "originalVideo": "https://www.youtube.com/watch?v=4dAykcEKz98"
+  },
+  "beethoven": {
+    "src": "assets/kulturarrangementer/beethoven.jpg",
+    "title": "Beethoven 1820.jpg",
+    "license": "Public Domain Mark 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Beethoven_1820.jpg",
+    "year": "1820",
+    "alt": "Komponisten Ludwig van Beethoven, portrett fra 1820 – ikke fra konserten",
+    "width": 515,
+    "height": 640,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "credit": "Kunstverk: Joseph Karl Stieler",
+    "caption": "Komponisten Ludwig van Beethoven, portrett fra 1820 – ikke fra konserten"
+  },
+  "verdi": {
+    "src": "assets/kulturarrangementer/verdi.jpg",
+    "title": "Giuseppe Verdi by Giovanni Boldini.jpg",
+    "license": "Public Domain Mark 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Giuseppe_Verdi_by_Giovanni_Boldini.jpg",
+    "year": "1886",
+    "alt": "Komponisten Giuseppe Verdi, portrett fra 1886 – ikke fra forestillingen",
+    "width": 467,
+    "height": 640,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "credit": "Kunstverk: Giovanni Boldini",
+    "caption": "Komponisten Giuseppe Verdi, portrett fra 1886 – ikke fra forestillingen"
+  },
+  "wagner": {
+    "src": "assets/kulturarrangementer/wagner.jpg",
+    "title": "Richard Wagner. Franz Hanfstaengl, München, 1871.jpg",
+    "license": "Public Domain Mark 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Richard_Wagner._Franz_Hanfstaengl%2C_M%C3%BCnchen%2C_1871.jpg",
+    "year": "1871",
+    "alt": "Komponisten Richard Wagner, portrett fra 1871 – ikke fra forestillingen",
+    "width": 493,
+    "height": 640,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "credit": "Foto: Franz Hanfstaengl",
+    "caption": "Komponisten Richard Wagner, portrett fra 1871 – ikke fra forestillingen"
+  },
+  "bettan": {
+    "src": "assets/kulturarrangementer/bettan.jpg",
+    "title": "Elisabeth \"Bettan\" Andreassen.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Elisabeth_%22Bettan%22_Andreassen.jpg",
+    "year": "2025",
+    "alt": "Artistfoto av Elisabeth Andreassen fra 2025 – ikke fra julekonserten",
+    "width": 427,
+    "height": 640,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "credit": "Foto: MandyPettersen",
+    "caption": "Artistfoto av Elisabeth Andreassen fra 2025 – ikke fra julekonserten"
   }
 });
 const EVENT_PHOTO_BINDINGS=Object.freeze({
@@ -577,6 +803,262 @@ const EVENT_PHOTO_BINDINGS=Object.freeze({
     "city": "Oslo",
     "source": "Dansens Hus",
     "url": "https://www.dansenshus.com/forestillinger/rocio-molina-calentamiento"
+  },
+  "ofo-beethoven9-20270114": {
+    "photo": "beethoven",
+    "title": "Hør Beethovens niende symfoni",
+    "venue": "Oslo Konserthus",
+    "city": "Oslo",
+    "source": "Oslo-filharmonien",
+    "url": "https://ofo.no/no/konserter/2027-01-14/hor-beethoven-niende-symfoni"
+  },
+  "ofo-beethoven9-20270115": {
+    "photo": "beethoven",
+    "title": "Hør Beethovens niende symfoni",
+    "venue": "Oslo Konserthus",
+    "city": "Oslo",
+    "source": "Oslo-filharmonien",
+    "url": "https://ofo.no/no/konserter/2027-01-14/hor-beethoven-niende-symfoni"
+  },
+  "opera-otello-20270213-1800": {
+    "photo": "verdi",
+    "title": "Otello",
+    "venue": "Operaen, Hovedscenen",
+    "city": "Oslo",
+    "source": "Den Norske Opera & Ballett",
+    "url": "https://www.operaen.no/forestillinger/otello-opera/"
+  },
+  "opera-otello-20270217-1900": {
+    "photo": "verdi",
+    "title": "Otello",
+    "venue": "Operaen, Hovedscenen",
+    "city": "Oslo",
+    "source": "Den Norske Opera & Ballett",
+    "url": "https://www.operaen.no/forestillinger/otello-opera/"
+  },
+  "opera-otello-20270219-1900": {
+    "photo": "verdi",
+    "title": "Otello",
+    "venue": "Operaen, Hovedscenen",
+    "city": "Oslo",
+    "source": "Den Norske Opera & Ballett",
+    "url": "https://www.operaen.no/forestillinger/otello-opera/"
+  },
+  "opera-otello-20270224-1900": {
+    "photo": "verdi",
+    "title": "Otello",
+    "venue": "Operaen, Hovedscenen",
+    "city": "Oslo",
+    "source": "Den Norske Opera & Ballett",
+    "url": "https://www.operaen.no/forestillinger/otello-opera/"
+  },
+  "opera-otello-20270227-1800": {
+    "photo": "verdi",
+    "title": "Otello",
+    "venue": "Operaen, Hovedscenen",
+    "city": "Oslo",
+    "source": "Den Norske Opera & Ballett",
+    "url": "https://www.operaen.no/forestillinger/otello-opera/"
+  },
+  "opera-otello-20270302-1900": {
+    "photo": "verdi",
+    "title": "Otello",
+    "venue": "Operaen, Hovedscenen",
+    "city": "Oslo",
+    "source": "Den Norske Opera & Ballett",
+    "url": "https://www.operaen.no/forestillinger/otello-opera/"
+  },
+  "opera-otello-20270310-1900": {
+    "photo": "verdi",
+    "title": "Otello",
+    "venue": "Operaen, Hovedscenen",
+    "city": "Oslo",
+    "source": "Den Norske Opera & Ballett",
+    "url": "https://www.operaen.no/forestillinger/otello-opera/"
+  },
+  "opera-otello-20270312-1900": {
+    "photo": "verdi",
+    "title": "Otello",
+    "venue": "Operaen, Hovedscenen",
+    "city": "Oslo",
+    "source": "Den Norske Opera & Ballett",
+    "url": "https://www.operaen.no/forestillinger/otello-opera/"
+  },
+  "opera-rhingullet-20270122-1900": {
+    "photo": "wagner",
+    "title": "Rhingullet",
+    "venue": "Operaen, Hovedscenen",
+    "city": "Oslo",
+    "source": "Den Norske Opera & Ballett",
+    "url": "https://www.operaen.no/forestillinger/rhingullet-opera/"
+  },
+  "opera-rhingullet-20270124-1500": {
+    "photo": "wagner",
+    "title": "Rhingullet",
+    "venue": "Operaen, Hovedscenen",
+    "city": "Oslo",
+    "source": "Den Norske Opera & Ballett",
+    "url": "https://www.operaen.no/forestillinger/rhingullet-opera/"
+  },
+  "opera-rhingullet-20270128-1900": {
+    "photo": "wagner",
+    "title": "Rhingullet",
+    "venue": "Operaen, Hovedscenen",
+    "city": "Oslo",
+    "source": "Den Norske Opera & Ballett",
+    "url": "https://www.operaen.no/forestillinger/rhingullet-opera/"
+  },
+  "opera-rhingullet-20270131-1500": {
+    "photo": "wagner",
+    "title": "Rhingullet",
+    "venue": "Operaen, Hovedscenen",
+    "city": "Oslo",
+    "source": "Den Norske Opera & Ballett",
+    "url": "https://www.operaen.no/forestillinger/rhingullet-opera/"
+  },
+  "opera-rhingullet-20270204-1900": {
+    "photo": "wagner",
+    "title": "Rhingullet",
+    "venue": "Operaen, Hovedscenen",
+    "city": "Oslo",
+    "source": "Den Norske Opera & Ballett",
+    "url": "https://www.operaen.no/forestillinger/rhingullet-opera/"
+  },
+  "opera-rhingullet-20270206-1800": {
+    "photo": "wagner",
+    "title": "Rhingullet",
+    "venue": "Operaen, Hovedscenen",
+    "city": "Oslo",
+    "source": "Den Norske Opera & Ballett",
+    "url": "https://www.operaen.no/forestillinger/rhingullet-opera/"
+  },
+  "opera-rhingullet-20270209-1900": {
+    "photo": "wagner",
+    "title": "Rhingullet",
+    "venue": "Operaen, Hovedscenen",
+    "city": "Oslo",
+    "source": "Den Norske Opera & Ballett",
+    "url": "https://www.operaen.no/forestillinger/rhingullet-opera/"
+  },
+  "opera-rhingullet-20270211-1930": {
+    "photo": "wagner",
+    "title": "Rhingullet",
+    "venue": "Operaen, Hovedscenen",
+    "city": "Oslo",
+    "source": "Den Norske Opera & Ballett",
+    "url": "https://www.operaen.no/forestillinger/rhingullet-opera/"
+  },
+  "ullern-kirke-20261222": {
+    "photo": "bettan",
+    "title": "Julekonsert med Elisabeth Andreassen, Rein Alexander og Kim Rysstad",
+    "venue": "Ullern kirke",
+    "city": "Oslo",
+    "source": "Ullern menighet",
+    "url": "https://www.eventim.no/event/deilig-er-jorden-ullern-kirke-21549813/"
+  },
+  "julivinterland-2026-12-21": {
+    "photo": "jul-i-vinterland",
+    "title": "Jul i Vinterland",
+    "venue": "Spikersuppa",
+    "city": "Oslo",
+    "source": "Jul i Vinterland",
+    "url": "https://www.julivinterland.no/info/hva-er-apningstidene-pa-jul-i-vinterland"
+  },
+  "julivinterland-2026-12-22": {
+    "photo": "jul-i-vinterland",
+    "title": "Jul i Vinterland",
+    "venue": "Spikersuppa",
+    "city": "Oslo",
+    "source": "Jul i Vinterland",
+    "url": "https://www.julivinterland.no/info/hva-er-apningstidene-pa-jul-i-vinterland"
+  },
+  "julivinterland-2026-12-23": {
+    "photo": "jul-i-vinterland",
+    "title": "Jul i Vinterland",
+    "venue": "Spikersuppa",
+    "city": "Oslo",
+    "source": "Jul i Vinterland",
+    "url": "https://www.julivinterland.no/info/hva-er-apningstidene-pa-jul-i-vinterland"
+  },
+  "julivinterland-2026-12-25": {
+    "photo": "jul-i-vinterland",
+    "title": "Jul i Vinterland",
+    "venue": "Spikersuppa",
+    "city": "Oslo",
+    "source": "Jul i Vinterland",
+    "url": "https://www.julivinterland.no/info/hva-er-apningstidene-pa-jul-i-vinterland"
+  },
+  "julivinterland-2026-12-26": {
+    "photo": "jul-i-vinterland",
+    "title": "Jul i Vinterland",
+    "venue": "Spikersuppa",
+    "city": "Oslo",
+    "source": "Jul i Vinterland",
+    "url": "https://www.julivinterland.no/info/hva-er-apningstidene-pa-jul-i-vinterland"
+  },
+  "julivinterland-2026-12-27": {
+    "photo": "jul-i-vinterland",
+    "title": "Jul i Vinterland",
+    "venue": "Spikersuppa",
+    "city": "Oslo",
+    "source": "Jul i Vinterland",
+    "url": "https://www.julivinterland.no/info/hva-er-apningstidene-pa-jul-i-vinterland"
+  },
+  "julivinterland-2026-12-28": {
+    "photo": "jul-i-vinterland",
+    "title": "Jul i Vinterland",
+    "venue": "Spikersuppa",
+    "city": "Oslo",
+    "source": "Jul i Vinterland",
+    "url": "https://www.julivinterland.no/info/hva-er-apningstidene-pa-jul-i-vinterland"
+  },
+  "julivinterland-2026-12-29": {
+    "photo": "jul-i-vinterland",
+    "title": "Jul i Vinterland",
+    "venue": "Spikersuppa",
+    "city": "Oslo",
+    "source": "Jul i Vinterland",
+    "url": "https://www.julivinterland.no/info/hva-er-apningstidene-pa-jul-i-vinterland"
+  },
+  "julivinterland-2026-12-30": {
+    "photo": "jul-i-vinterland",
+    "title": "Jul i Vinterland",
+    "venue": "Spikersuppa",
+    "city": "Oslo",
+    "source": "Jul i Vinterland",
+    "url": "https://www.julivinterland.no/info/hva-er-apningstidene-pa-jul-i-vinterland"
+  },
+  "julivinterland-2026-12-31": {
+    "photo": "jul-i-vinterland",
+    "title": "Jul i Vinterland",
+    "venue": "Spikersuppa",
+    "city": "Oslo",
+    "source": "Jul i Vinterland",
+    "url": "https://www.julivinterland.no/info/hva-er-apningstidene-pa-jul-i-vinterland"
+  },
+  "julivinterland-2027-01-01": {
+    "photo": "jul-i-vinterland",
+    "title": "Jul i Vinterland",
+    "venue": "Spikersuppa",
+    "city": "Oslo",
+    "source": "Jul i Vinterland",
+    "url": "https://www.julivinterland.no/info/hva-er-apningstidene-pa-jul-i-vinterland"
+  },
+  "julivinterland-2027-01-02": {
+    "photo": "jul-i-vinterland",
+    "title": "Jul i Vinterland",
+    "venue": "Spikersuppa",
+    "city": "Oslo",
+    "source": "Jul i Vinterland",
+    "url": "https://www.julivinterland.no/info/hva-er-apningstidene-pa-jul-i-vinterland"
+  },
+  "julivinterland-2027-01-03": {
+    "photo": "jul-i-vinterland",
+    "title": "Jul i Vinterland",
+    "venue": "Spikersuppa",
+    "city": "Oslo",
+    "source": "Jul i Vinterland",
+    "url": "https://www.julivinterland.no/info/hva-er-apningstidene-pa-jul-i-vinterland"
   }
 });
 function eventPhoto(e){
@@ -585,27 +1067,59 @@ function eventPhoto(e){
   if(["title","venue","city","source","url"].some(key=>e[key]!==binding[key]))return null;
   return EVENT_PHOTOS[binding.photo]||null;
 }
+const CATEGORY_PHOTOS=Object.freeze({
+  "Teater":"nationaltheatret","Musikk":"oslo-konserthus","Film":"cinemateket",
+  "Dans og ballett":"opera","Kunst og museum":"nasjonalmuseet","Litteratur":"litteraturhuset",
+  "Fotball og idrett":"jordal-amfi","Barn og familie":"teknisk",
+  "Festival og marked":"jul-i-vinterland","Foredrag og debatt":"nasjonalbiblioteket",
+  "Kurs og verksted":"teknisk","Byliv og frivillighet":"radhuset"
+});
+function photoChoices(e){
+  const results=[], seen=new Set();
+  function add(p,kind){
+    if(!p||seen.has(p.src))return;
+    seen.add(p.src);
+    let caption=p.caption||p.alt, credit=p.credit||("Foto: "+p.author);
+    if(kind==="arena")caption="Arenafoto: "+caption+" · "+p.year;
+    if(kind==="illustration")caption="Kategoriillustrasjon: "+caption+" (ikke fra arrangementet)";
+    results.push({...p,kind,caption,credit});
+  }
+  add(eventPhoto(e),"event");
+  add(arenaPhoto(e.venue,e.city),"arena");
+  const id=CATEGORY_PHOTOS[e.category];
+  const illustration=Object.prototype.hasOwnProperty.call(ARENA_PHOTOS,id)?ARENA_PHOTOS[id]:Object.prototype.hasOwnProperty.call(EVENT_PHOTOS,id)?EVENT_PHOTOS[id]:null;
+  add(illustration,"illustration");
+  add(ARENA_PHOTOS.radhuset,"illustration");
+  add(ARENA_PHOTOS.nasjonalmuseet,"illustration");
+  return results;
+}
+function displayPhoto(e){return photoChoices(e)[0]||null}
 function mapGroups(events){const index=new Map();for(const place of MAP_PLACES)for(const name of place.venues)index.set(name,place);const groups=new Map();for(const e of events){const place=e.city==="Oslo"?index.get(e.venue):null;if(!place)continue;if(!groups.has(place.id))groups.set(place.id,{...place,count:0,entries:new Map()});const g=groups.get(place.id);g.count++;g.entries.set(e.venue,(g.entries.get(e.venue)||0)+1)}return [...groups.values()].map(g=>({...g,entries:[...g.entries].map(([name,count])=>({name,count}))})).sort((a,b)=>b.count-a.count||a.name.localeCompare(b.name,"nb-NO"))}
 function safeUrl(s){try{const u=new URL(s);return u.protocol==="https:"?u.href:null}catch{return null}}
 function formatPrice(e){if(e.price===0)return "Gratis";if(Number.isFinite(e.price)&&e.price>0)return e.price+" kr";if(e.priceBasis==="adult-from"&&Number.isFinite(e.priceFrom)&&e.priceFrom>0)return "Voksen fra "+e.priceFrom+" kr";if(Number.isFinite(e.priceFrom)&&Number.isFinite(e.priceTo)&&e.priceTo>=e.priceFrom){if(e.priceFrom===0)return "0–"+e.priceTo+" kr · avhenger av billettkategori";return e.priceFrom===e.priceTo?e.priceFrom+" kr":e.priceFrom+"–"+e.priceTo+" kr"}if(Number.isFinite(e.priceFrom)&&e.priceFrom>0)return "Fra "+e.priceFrom+" kr";return "Pris ikke oppgitt"}
-if(typeof module!=="undefined")module.exports={osloDate,plusDays,filterEvents,safeUrl,districtOptions,UNKNOWN_DISTRICT,formatPrice,groupCounts,weekendRange,venueProfile,mapGroups,MAP_PLACES,arenaPhoto,ARENA_PHOTOS,eventPhoto,EVENT_PHOTOS,EVENT_PHOTO_BINDINGS};
+if(typeof module!=="undefined")module.exports={osloDate,plusDays,filterEvents,safeUrl,districtOptions,UNKNOWN_DISTRICT,formatPrice,groupCounts,weekendRange,venueProfile,mapGroups,MAP_PLACES,arenaPhoto,ARENA_PHOTOS,eventPhoto,EVENT_PHOTOS,EVENT_PHOTO_BINDINGS,ADDITIONAL_ARENA_PHOTOS,photoChoices,displayPhoto};
 if(!root.document)return;
 const d=root.document, mount=d.querySelector("[data-kalender]");if(!mount)return;
 const el=(tag,text,cls)=>{const n=d.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n};
 const form=mount.querySelector("form"),status=mount.querySelector("[data-status]"),list=mount.querySelector("[data-events]");
 function link(label,url){const a=el("a",label);const href=safeUrl(url);if(href)a.href=href;return a}
 function renderEventPhoto(e){
-  const p=eventPhoto(e);if(!p)return null;
-  const figure=el("figure",undefined,"kalender-motivfoto"),img=el("img"),credit=el("figcaption");
-  img.alt=p.alt;img.width=p.width;img.height=p.height;img.loading="lazy";img.decoding="async";
-  img.addEventListener("error",()=>figure.remove(),{once:true});
-  img.src=p.src;figure.dataset.eventPhoto=e.id;
-  const sources=el("span",undefined,"kalender-motiv-kilder");
-  sources.append(link("Bildekilde",p.source),link(p.license,p.licenseUrl));
-  if(p.originalVideo)sources.append(link("Originalvideo",p.originalVideo));
-  credit.append(el("strong",p.caption),el("span",p.credit),sources,el("span",p.version,"kalender-motiv-versjon"));
-  figure.append(img,credit);return figure;
+  const photos=photoChoices(e);
+  function renderAt(i){
+    const p=photos[i];if(!p)return null;
+    const figure=el("figure",undefined,"kalender-bildeflate "+(p.kind==="event"?"kalender-motivfoto":p.kind==="arena"?"kalender-arenafoto":"kalender-kategoriillustrasjon")),img=el("img"),credit=el("figcaption");
+    figure.dataset.photoKind=p.kind;if(p.kind==="event")figure.dataset.eventPhoto=e.id;
+    img.alt=p.alt;img.width=p.width;img.height=p.height;img.loading="lazy";img.decoding="async";
+    img.addEventListener("error",()=>{const next=renderAt(i+1);if(next)figure.replaceWith(next);else figure.remove()},{once:true});
+    const sources=el("span",undefined,"kalender-motiv-kilder");
+    sources.append(link("Bildekilde",p.source),link(p.license,p.licenseUrl));
+    if(p.originalVideo)sources.append(link("Originalvideo",p.originalVideo));
+    credit.append(el("strong",p.caption),el("span",p.credit),sources,el("span",p.version,"kalender-motiv-versjon"));
+    figure.append(img,credit);img.src=p.src;return figure;
+  }
+  return renderAt(0);
 }
+
 fetch("data/kulturkalender.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(data=>{
 const cat=form.elements.category;for(const c of data.categories){const o=el("option",c);o.value=c;cat.append(o)}
 const city=form.elements.city;for(const c of [...new Set(data.events.map(e=>e.city))].sort()){const o=el("option",c);o.value=c;city.append(o)}if(mount.dataset.city){city.value=mount.dataset.city;city.disabled=true}
@@ -631,7 +1145,7 @@ function renderMap(events){if(!mapPanel)return;currentGroups=mapGroups(events);c
 mapToggle?.addEventListener("click",()=>{mapPanel.hidden=!mapPanel.hidden;mapToggle.setAttribute("aria-expanded",String(!mapPanel.hidden));if(activeMap&&!mapPanel.hidden){activeMap.invalidateSize();updateMapMarkers()}});
 function loadLeaflet(){if(loadingMap)return loadingMap;loadingMap=new Promise((resolve,reject)=>{const style=d.createElement("link");style.rel="stylesheet";style.href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css";style.integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=";style.crossOrigin="anonymous";const script=d.createElement("script");script.src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js";script.integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=";script.crossOrigin="anonymous";let cssReady=false,jsReady=!!root.L,settled=false;const finish=()=>{if(!settled&&cssReady&&jsReady){settled=true;root.clearTimeout(timeout);resolve()}};const fail=()=>{if(settled)return;settled=true;root.clearTimeout(timeout);style.remove();script.remove();reject(Error("Kartbibliotek utilgjengelig"))};const timeout=root.setTimeout(fail,12000);style.onload=()=>{cssReady=true;finish()};style.onerror=fail;script.onload=()=>{jsReady=!!root.L;jsReady?finish():fail()};script.onerror=fail;d.head.append(style);if(!jsReady)d.head.append(script)}).catch(error=>{loadingMap=null;throw error});return loadingMap}
 mapLoad?.addEventListener("click",async()=>{if(activeMap)return;mapLoad.disabled=true;mapLoad.textContent="Laster kart…";mapError.hidden=true;try{await loadLeaflet();mapCanvas.hidden=false;activeMap=root.L.map(mapCanvas,{scrollWheelZoom:false}).setView([59.92,10.75],12);const tiles=root.L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'});tiles.on("tileerror",()=>{mapError.hidden=false});tiles.addTo(activeMap);markerLayer=root.L.layerGroup().addTo(activeMap);activeMap.invalidateSize();updateMapMarkers();mapLoad.textContent="Kart lastet"}catch{if(activeMap){activeMap.remove();activeMap=null;markerLayer=null}mapCanvas.hidden=true;mapError.hidden=false;mapLoad.disabled=false;mapLoad.textContent="Prøv kartet igjen"}});
-function render(){syncQuick();renderArena();const filtered=filterEvents(data.events,{period:form.elements.period.value,category:cat.value,city:city.value,district:district?.value||"",venue:venue?.value||"",query:form.elements.query.value,priceFilter:form.elements.priceFilter.value,availability:form.elements.availability.value});renderMap(filtered);list.replaceChildren();status.textContent=filtered.length+" oppføringer · "+data.coverage+" Sist kildekontroll "+data.checked+".";
+function render(){syncQuick();renderArena();const filtered=filterEvents(data.events,{period:form.elements.period.value,category:cat.value,city:city.value,district:district?.value||"",venue:venue?.value||"",query:form.elements.query.value,priceFilter:form.elements.priceFilter.value,availability:form.elements.availability.value});renderMap(filtered);list.replaceChildren();status.textContent=filtered.length+" oppføringer · "+data.coverage+" Sist generell kildekontroll "+data.checked+"."+(data.updated?" Seneste deloppdatering "+data.updated+".":"");
 if(!filtered.length){list.append(el("p","Ingen registrerte arrangementer i dette utvalget. Prøv en annen dato, kategori eller bydel. Sjekk arrangørkildene nedenfor."));return}
 let lastDate="";
 for(const e of filtered){if(e.date!==lastDate){lastDate=e.date;const day=el("h3",undefined,"kalender-dag");const label=el("time",new Intl.DateTimeFormat("nb-NO",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"UTC"}).format(new Date(e.date+"T12:00:00Z")));label.dateTime=e.date;day.append(label);list.append(day)}const card=el("article",undefined,"kalender-kort");const date=new Date(e.date+"T12:00:00Z"),dateRow=el("div",undefined,"kalender-dato"),tile=el("span",undefined,"dato-tall"),month=el("small",new Intl.DateTimeFormat("nb-NO",{month:"short",timeZone:"UTC"}).format(date));tile.append(d.createTextNode(String(date.getUTCDate())),month);tile.setAttribute("aria-hidden","true");const time=el("time",new Intl.DateTimeFormat("nb-NO",{weekday:"long",day:"numeric",month:"long",timeZone:"UTC"}).format(date)+(e.time?" · "+e.time+(e.endTime?"–"+e.endTime:""):" · tid hos arrangør"));time.dateTime=e.date+(e.time?"T"+e.time:"");dateRow.append(tile,time);const venueLine=el("p",undefined,"kalender-arenalinje");if(venue&&e.venue){const b=el("button",e.venue,"kalender-arenalenke");b.type="button";b.addEventListener("click",()=>{if(!mount.dataset.city&&city.value!==e.city){city.value=e.city;syncDistricts();if(district)district.value="";syncVenues();renderDiscovery()}venue.value=e.venue;render();arenaMount?.scrollIntoView({block:"start"})});venueLine.append(b);if(e.district)venueLine.append(d.createTextNode(" · "+e.district));}else venueLine.textContent=e.venue+(e.district?" · "+e.district:"");card.append(dateRow);const motif=renderEventPhoto(e);if(motif)card.append(motif);card.append(el("p",e.category+" · "+e.city,"kalender-meta"),el("h3",e.title),venueLine,el("p",formatPrice(e),"kalender-pris"),el("p",e.status==="avlyst"?"Avlyst":e.status==="utsolgt"?"Utsolgt":"Billettstatus ikke kontrollert"));if(e.priceNote||e.price===0||e.timeNote){const details=el("details"),summary=el("summary","Pris- og programdetaljer");details.append(summary);if(e.priceNote)details.append(el("p",e.priceNote));else if(e.price===0)details.append(el("p","Sjekk eventuelle billettkrav."));if(e.timeNote)details.append(el("p",e.timeNote));card.append(details)}card.append(link("Program / billetter – "+e.source+" ↗",e.url));list.append(card)}}

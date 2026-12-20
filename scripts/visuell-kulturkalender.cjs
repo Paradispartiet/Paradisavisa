@@ -57,8 +57,8 @@ const server=http.createServer((req,res)=>{
         await mount.locator('input[name="query"]').fill("John Savio");assert.equal(await cards.locator(".kalender-motivfoto").count(),5);
         const savioPhoto=cards.locator(".kalender-motivfoto").first();await savioPhoto.scrollIntoViewIfNeeded();await savioPhoto.locator("img").evaluate(img=>img.decode());assert.match(await savioPhoto.locator("figcaption").innerText(),/selvportrett/);
         await page.route("**/assets/kulturarrangementer/tommy-tee.jpg",route=>route.abort());await mount.locator('input[name="query"]').fill("Tommy Tee");
-        await cards.locator(".kalender-motivfoto img").scrollIntoViewIfNeeded({timeout:1000}).catch(()=>{});await cards.locator(".kalender-motivfoto").waitFor({state:"detached"});assert.deepEqual(await cards.locator("h3").allTextContents(),["Tommy Tee"]);await page.unroute("**/assets/kulturarrangementer/tommy-tee.jpg");
-        await mount.locator('input[name="query"]').fill("Museumsmandag");assert.equal(await cards.locator(".kalender-motivfoto").count(),0);
+        await cards.locator(".kalender-motivfoto img").scrollIntoViewIfNeeded({timeout:1000}).catch(()=>{});await cards.locator(".kalender-motivfoto").waitFor({state:"detached"});assert.deepEqual(await cards.locator("h3").allTextContents(),["Tommy Tee"]);assert.equal(await cards.locator(".kalender-arenafoto").count(),1);await page.unroute("**/assets/kulturarrangementer/tommy-tee.jpg");
+        await mount.locator('input[name="query"]').fill("Museumsmandag");assert.equal(await cards.locator(".kalender-motivfoto").count(),0);assert.equal(await cards.locator(".kalender-bildeflate").count(),await cards.count());
         await mount.locator("[data-reset]").click();
         const weekend=mount.locator('button[data-period="weekend"]');await weekend.click();assert.equal(await weekend.getAttribute("aria-pressed"),"true");const weekendEvents=filterEvents(data.events,{today:"2026-12-13",period:"weekend",city:file==="paradisoslo.html"?"Oslo":""});assert.deepEqual(await cards.locator("h3").allTextContents(),weekendEvents.map(e=>e.title));const listButton=mount.locator('button[data-view="list"]');await listButton.click();assert.equal(await listButton.getAttribute("aria-pressed"),"true");assert.equal(await mount.locator("[data-events]").getAttribute("data-view"),"list");assert.equal(await cards.count(),weekendEvents.length);const listBounds=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth}));assert.ok(listBounds.width<=listBounds.viewport+4);await mount.locator('button[data-view="cards"]').click();await mount.locator('button[data-reset]').click();assert.equal(await mount.locator('select[name="period"]').inputValue(),"7");
 
@@ -87,6 +87,7 @@ const server=http.createServer((req,res)=>{
         const populated=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth}));
         assert.ok(populated.width<=populated.viewport+4,label+" "+file+" overløp med arrangementer");
         await page.evaluate(()=>scrollTo(0,0));
+        assert.equal(await cards.locator(".kalender-bildeflate").count(),await cards.count());
         await page.screenshot({path:"/tmp/paradisoslo-v2-populated-"+label+"-"+file+".png",fullPage:false});
         await mount.locator('select[name="district"]').selectOption("");
         await mount.locator('select[name="category"]').selectOption("");

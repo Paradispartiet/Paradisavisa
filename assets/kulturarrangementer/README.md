@@ -1,4 +1,4 @@
-# Arrangementsmotiver – Kulturkalender 2.9
+# Arrangementsmotiver – Kulturkalender 3.0
 
 Bilder fra Wikimedia Commons, dokumentert per 20. desember 2026. Dette er tidligere motiv-, kunstverk- eller artistbilder, ikke fotografier av fremtidige arrangementer. John Savios selvportrett er et verk av kunstneren; det er ikke bekreftet at akkurat verket vises i utstillingen. Bildene er nedskalert og komprimert til JPEG uten beskjæring. CC BY-SA-filer distribueres under samme lisens som originalen. Arrangementsregisteret avgrenser visning til eksakte ID-er, titler, byer, arenaer og arrangørlenker.
 
@@ -11,7 +11,11 @@ Bilder fra Wikimedia Commons, dokumentert per 20. desember 2026. Dette er tidlig
 | tommy-tee.jpg | Artistfoto fra Quartfestivalen, 2016 | Foto: Tore Sætre / Wikimedia | [Original](https://commons.wikimedia.org/wiki/File:Tommy_Tee_%28215255%29.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | timothy-garton-ash.jpg | Forfatterfoto: foredrag ved CEU, 2017 | Foto: Daniel Vegel (www.vegeldaniel.com) | [Original](https://commons.wikimedia.org/wiki/File:Timothy-Garton-Ash-Daniel-Vegel-CEU-Lecture-2017.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | rocio-molina.jpg | Artistbilde fra video, 2019 | Videobilde: Abya Yala Televisión | [Original](https://commons.wikimedia.org/wiki/File:Roc%C3%ADo_Molina_en_junio_de_2019.png) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| beethoven.jpg | Komponisten Ludwig van Beethoven, portrett fra 1820 – ikke fra konserten | Kunstverk: Joseph Karl Stieler | [Original](https://commons.wikimedia.org/wiki/File:Beethoven_1820.jpg) | [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/) |
+| verdi.jpg | Komponisten Giuseppe Verdi, portrett fra 1886 – ikke fra forestillingen | Kunstverk: Giovanni Boldini | [Original](https://commons.wikimedia.org/wiki/File:Giuseppe_Verdi_by_Giovanni_Boldini.jpg) | [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/) |
+| wagner.jpg | Komponisten Richard Wagner, portrett fra 1871 – ikke fra forestillingen | Foto: Franz Hanfstaengl | [Original](https://commons.wikimedia.org/wiki/File:Richard_Wagner._Franz_Hanfstaengl%2C_M%C3%BCnchen%2C_1871.jpg) | [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/) |
+| bettan.jpg | Artistfoto av Elisabeth Andreassen fra 2025 – ikke fra julekonserten | Foto: MandyPettersen | [Original](https://commons.wikimedia.org/wiki/File:Elisabeth_%22Bettan%22_Andreassen.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 
 Rocío Molina: [originalvideo](https://www.youtube.com/watch?v=4dAykcEKz98).
 
-Dersom et bilde ikke kan lastes, fjernes figuren. Program og billettlenker vises fortsatt. Ingen arrangementer uten verifisert motivbilde får et annet arrangements bilde.
+Dersom et motivbilde ikke kan lastes, velges et korrekt merket arenafoto eller kategoriillustrasjon. Program og billettlenker vises fortsatt. Ingen arrangementer får et annet arrangements bilde uten tydelig illustrasjonsmerking.
