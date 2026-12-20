@@ -1091,10 +1091,10 @@
       "artikkel": "utkast/2026-12-19/kjaerlighetens-signaler.html",
       "bilde": "utkast/2026-12-19/bilder/kjaerlighetens-signaler.webp",
       "registrert": "2026-12-19",
-      "status": "utkast",
-      "faktasjekk": "kreves",
-      "godkjent": false,
-      "publisert": false,
+      "status": "publisert",
+      "faktasjekk": "godkjent",
+      "godkjent": true,
+      "publisert": true,
       "kvalitetskontroll": {
         "versjon": 1,
         "bilder": [
@@ -1123,7 +1123,9 @@
             "https://doi.org/10.1038/s41598-026-56430-8"
           ]
         }
-      }
+      },
+      "publisert_dato": "2026-12-20",
+      "publisert_url": "artikler/2026-12-20-kjaerlighetens-signaler-20261219.html"
     }
   ]
 }
