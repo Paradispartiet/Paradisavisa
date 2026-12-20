@@ -1,6 +1,6 @@
 # Arenafotografier i ParadisOslo og Kulturkalenderen
 
-Lokale JPEG-fotografier (Wikimedia Commons sine 960 px-breddeversjoner) med originalt bildeforhold. Ingen beskjæring eller kunstig redigering. Fotografiene har sine egne individuelle lisenser; de er ikke omfattet av eventuell generell lisens for kildekoden. Kildene og lisensene ble kontrollert 20. desember 2026. Kreditering vises også på arenaprofilen.
+Lokale JPEG-fotografier (Wikimedia Commons sine 500 eller 960 px-breddeversjoner) med originalt bildeforhold. Ingen beskjæring eller kunstig redigering. Fotografiene har sine egne individuelle lisenser; de er ikke omfattet av eventuell generell lisens for kildekoden. Kildene og lisensene ble kontrollert 20. desember 2026. Kreditering vises også på arenaprofilen.
 
 | Fil | Originalfoto | Fotograf | År | Lisens |
 | --- | --- | --- | --- | --- |
@@ -14,3 +14,18 @@ Lokale JPEG-fotografier (Wikimedia Commons sine 960 px-breddeversjoner) med orig
 | jordal-amfi.jpg | [Jordal amfi åpnet 2020 med første del av Jordal park foran.jpg](https://commons.wikimedia.org/wiki/File:Jordal_amfi_%C3%A5pnet_2020_med_f%C3%B8rste_del_av_Jordal_park_foran.jpg) | Helge Høifødt | 2020 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | frogner-hovedgard.jpg | [Frogner Hovedgård.jpg](https://commons.wikimedia.org/wiki/File:Frogner_Hovedg%C3%A5rd.jpg) | Vanasan | 2024 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | oslo-konserthus.jpg | [Oslo konserthus 20150914.jpg](https://commons.wikimedia.org/wiki/File:Oslo_konserthus_20150914.jpg) | Ssu | 2015 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| riksscena.jpg | [2016-06 Riksscenen.jpg](https://commons.wikimedia.org/wiki/File:2016-06_Riksscenen.jpg) | Chell Hill | 2016 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| john-dee.jpg | [John Dee Live Club and pub, Torggata 16, Oslo.jpg](https://commons.wikimedia.org/wiki/File:John_Dee_Live_Club_and_pub%2C_Torggata_16%2C_Oslo.jpg) | Ssu | 2020 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| rockefeller.jpg | [Torggata Bad 2013.JPG](https://commons.wikimedia.org/wiki/File:Torggata_Bad_2013.JPG) | Ole Anders Flatmo | 2013 | [CC BY-SA 3.0 NO](https://creativecommons.org/licenses/by-sa/3.0/no/) |
+| arbeidermuseet.jpg | [Arbeidermuseet Oslo.JPG](https://commons.wikimedia.org/wiki/File:Arbeidermuseet_Oslo.JPG) | Helge Høifødt | 2013 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| cosmopolite.jpg | [Soria Moria, Torshovteatret, Vogts gate 64, 2015-05-24, DSC 2449 05.JPG](https://commons.wikimedia.org/wiki/File:Soria_Moria%2C_Torshovteatret%2C_Vogts_gate_64%2C_2015-05-24%2C_DSC_2449_05.JPG) | Anne-Sophie Ofrim | 2015 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| sentrum-scene.jpg | [Sentrum Scene, Arbeidersamfunnets plass 1, Oslo.jpg](https://commons.wikimedia.org/wiki/File:Sentrum_Scene%2C_Arbeidersamfunnets_plass_1%2C_Oslo.jpg) | Ssu | 2020 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| det-norske-teatret.jpg | [DetNorskeTeatret.JPG](https://commons.wikimedia.org/wiki/File:DetNorskeTeatret.JPG) | Hans A. Rosbach | 2006 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| nasjonalbiblioteket.jpg | [Nasjonalbiblioteket i Oslo.jpg](https://commons.wikimedia.org/wiki/File:Nasjonalbiblioteket_i_Oslo.jpg) | Bjørn Erik Pedersen | 2009 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| oslo-spektrum.jpg | [Oslo Spektrum, 2023.jpg](https://commons.wikimedia.org/wiki/File:Oslo_Spektrum%2C_2023.jpg) | Ssu | 2023 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| ullern-kirke.jpg | [UllernKirke.jpg](https://commons.wikimedia.org/wiki/File:UllernKirke.jpg) | Hans A. Rosbach | 2007 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| oslo-ladegard.jpg | [Snow at Oslo Ladegård.jpg](https://commons.wikimedia.org/wiki/File:Snow_at_Oslo_Ladeg%C3%A5rd.jpg) | Leif Jørgensen | 2018 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| radhuset.jpg | [Oslo Rådhus - Oslo City Hall - Oslo, Norway 2020-09-16.jpg](https://commons.wikimedia.org/wiki/File:Oslo_R%C3%A5dhus_-_Oslo_City_Hall_-_Oslo%2C_Norway_2020-09-16.jpg) | Ryan Hodnett | 2020 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| grorud-kirke.jpg | [Grorud church 1.jpg](https://commons.wikimedia.org/wiki/File:Grorud_church_1.jpg) | Chell Hill | 2007 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+
+**Motivavgrensning:** Rockefeller ligger i [Torggata Bad](https://www.rockefeller.no/om-oss); bildet viser bygningen fra Arbeidersamfunnets plass, ikke publikumsinngangen. Soria Moria er felles bygning for Torshovteatret og [Cosmopolite](https://cosmopolite.no/contact). Bildet knyttet til Rådhushallen viser rådhusets eksteriør, ikke hallen. Grorud kirke bruker Commons sin 500 px-versjon for å holde portrettbildet lett.
