@@ -123,3 +123,15 @@ Nyhet kan være kort eller dyptgående; kultur og sport kan også bruke reportas
 - [ ] Ferdig nettside kontrolleres etter deploy, ikke bare i kode.
 
 **Ikke bakovermigrer alle gamle artikler ukritisk.** Start med nye saker, og oppgrader publiserte artikler enkeltvis når faktiske kilde- og bildefiler er kontrollert.
+
+### Maskinlesbart kvalitetskort
+
+Alle nye fullartikler må ha `kvalitetskontroll` i sin oppføring i `utkast/artikler.json` før individuell godkjenning. Bruk samme arbeidskort i utkastfasen; godkjenningsstatus endres ikke av kontrollen.
+
+- `versjon: 1`.
+- `bilder`: minst to registreringer, hver med `src` (lokal filbane fra artikkelen), `rolle` (hovedbilde eller mellombilde), `type` (foto eller illustrasjon), `funksjon` (hva motivet tilfører) og `opphav` (kreditering/lisens eller egen KI-illustrasjon). Minst to ulike filer med forskjellige alt-tekster og bildetekster i egne figure-elementer; hovedbildet må stemme med køens bilde. Datagrafikk er et separat tillegg.
+- `statistikk`: `status` er enten `dokumentert` eller `ikke_funnet`, `anker` er ID-en til en synlig innholdsblokk i artikkelen, og `begrunnelse` beskriver omfanget og vurderingen. Ved dokumentert statistikk angis `kilder` som en liste direkte HTTPS-lenker til kildene; ankerblokken viser tall og lenker direkte eller via artikkelens kildeliste. Ved fravær angis `undersokt` som liste med objekter `{kilde, resultat}` og ankerblokken forklarer alternativ kontekst.
+- `node scripts/artikkelkvalitet.cjs <artikkel-id>` kontrollerer et enkelt utkast uten filendringer, også før godkjenning. Publiseringsskriptet avviser mangelfulle kort; CI kontrollerer nye godkjente og publiserte køartikler, de offentlige bildefilene og nye oppføringer i de fem nyhetsstrømmene.
+- Historiske publiserte køartikler og strømoppføringer er låst i `redaksjon/artikkelstandard-historikk.json` fra innføringen. Dette gjelder ikke upubliserte gamle utkast som senere skal godkjennes. Ikke bruk historikklisten for å unnta nye artikler.
+
+Kontrollen er strukturell. Den kan ikke vurdere om motivene er journalistisk gode, om ulike bildefiler viser samme motiv, om kildeopplysningene er sanne, om statistikk er relevant eller om tolkningen er forsvarlig. Det må redaksjonen kontrollere manuelt. Ingen test endrer godkjenning eller publiserer en artikkel.
