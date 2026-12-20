@@ -31,6 +31,11 @@ const types={".html":"text/html; charset=utf-8",".css":"text/css",".mjs":"text/j
    const downloaded=page.waitForEvent("download");await page.locator("#export").click();const download=await downloaded;
    const packet=JSON.parse(await readFile(await download.path(),"utf8"));
    assert.equal(packet.selected.length,1);assert.equal(packet.selected[0].publication,"ikke publisert");
+   await page.locator("#work-filter").click();assert.equal(await page.locator("#items article").count(),1);
+   const workDownload=page.waitForEvent("download");await page.locator("#work-export").click();const work=JSON.parse(await readFile(await (await workDownload).path(),"utf8"));
+   assert.equal(work.tasks.length,1);assert.equal(work.tasks[0].candidate.id,packet.selected[0].id);assert.equal(work.tasks[0].godkjent,false);assert.equal(work.tasks[0].publisert,false);
+   assert.deepEqual(work.tasks[0].candidate.sources,data.candidates.find(x=>x.id===packet.selected[0].id).sources);
+
    await page.reload();await page.waitForFunction(()=>document.querySelector("#chosen").textContent==="1");
    await page.locator("#filter").selectOption("selected");await page.getByRole("button",{name:"Nullstill valg"}).click();assert.equal(await page.locator("#chosen").textContent(),"0");
    page.once("dialog",d=>d.accept());await page.locator("#import").setInputFiles({name:"utvalg.json",mimeType:"application/json",buffer:Buffer.from(JSON.stringify(packet))});
