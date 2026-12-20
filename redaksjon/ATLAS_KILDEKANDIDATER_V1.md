@@ -219,3 +219,8 @@ FIFAs lesbare originalkilder bekrefter alle fem eksisterende VM-milepæler; verd
 ## V57 – siste kandidat og samordning (20. desember 2026)
 
 Engelsk Statbank-visning av tabell 09174 er lesbar: 1970–2025, 20 innholdsvariabler, 56 år, 51 næringsvalg og foreløpige tall etter basisåret 2023. Norsk katalog bekrefter tabellens omfang. Fullteksttilgang gjelder bare variabel- og metadatabeskrivelsen, ikke datauttrekk. Ingen observasjoner importert. Tidligere kildestatus bevart i atlas-kildeetterkontroll-v57.json. Alle 506 kandidater har nå dokumentert tilgang; alle avventer fortsatt fagkontroll og AHA-analyse. V55–V56 samordnet med main uten å overskrive parallelle endringer.
+
+
+## V58 – fagkontrollkø (20. desember 2026)
+
+`node scripts/planlegg-atlas-fagkontroll.mjs --limit 25` lager en lokal, deterministisk arbeidskø. `--atlas sportsstatistikk` begrenser utvalget. Grupperer eksakte kildeadresser per atlas, prioriterer uavklart tilgang, metadata-only og kandidater med tilknyttede statistikkserier. Hvert element har kandidatens SHA-256, relasjoner, statistikk-ID-er og påkrevde kontroller. Prioriteringen er en arbeidsrekkefølge, ikke kvalitetsvurdering. Ingen nettverkskall, kildeinnhenting, AHA-analyse, godkjenning eller publisering utføres av køen. Det tomme godkjente fagregisteret forblir uendret. CI tester determinisme, avgrensning, deduplisering, prioritet og bevaring av registrene.
