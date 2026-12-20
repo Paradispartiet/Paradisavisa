@@ -1,6 +1,6 @@
 import {sourceIdentity} from "./verdiprofil-v2.mjs";
 const CAL_PATH="medieobservatorium/calibration-2026-12-14.json";
-const CAL_BLOB="06aa227a302fb702af26e2f4271581174a537db7";
+const CAL_BLOB="7bc44b5b6c1007bbfd104a875f552cdc3635ac2c";
 const RUBRIC_BLOB="22c8602c727fdeed96fddadc867c2397ac1f7ac7";
 const IDS="capital labor growth consumer individual collective anticapital authority moral religious nation technology closure".split(" ");
 const ok=(v,m)=>{if(!v)throw Error(m);};

@@ -113,7 +113,7 @@ if(!nav)stop("Felles hovedmeny mangler");
 const links=[...nav.matchAll(/<a\s+href="([a-z0-9-]+\.html(?:#[a-z0-9-]+)?)">([^<]+)<\/a>/gi)];
 if(links.length<10||links.length!==(nav.match(/<a\b/g)||[]).length)stop("Ugyldig felles hovedmeny");
 if(!["artikkel-header.css","artikkel-header.js"].every(f=>fs.existsSync(path.join(root,f))))stop("Felles artikkelmeny mangler filer");
-const fallback='<header class="avisa-article-fallback"><div class="pa-header-inner"><div class="pa-header-brand"><a href="../index.html">PARADISAVISA</a><p>Objektivt sett, fra vår synsvinkel.</p></div><div class="pa-header-actions"><a href="../index.html">Forsiden</a><details class="pa-menu"><summary>Meny</summary><nav aria-label="Hovedmeny">'+links.map(([,href,label])=>'<a href="../'+href+'">'+label+'</a>').join("")+'</nav></details></div></div></header>';
+const fallback='<header class="avisa-article-fallback"><div class="pa-header-inner"><div class="pa-header-brand"><a href="../index.html">PARADISAVISA</a><p>Objektivt sett, fra vår synsvinkel.</p></div><div class="pa-header-actions"><a href="../index.html">Forsiden</a><details class="pa-menu"><summary>Meny</summary><nav aria-label="Hovedmeny">'+nav.replace(/href="/g,'href="../')+'</nav></details></div></div></header>';
 if(/<header class="utkast-masthead">[\s\S]*?<\/header>/.test(html)){
  html=html.replace(/<header class="utkast-masthead">[\s\S]*?<\/header>/,fallback);
 }else if(/<header class="av-artikkel-topp">[\s\S]*?<\/header>/.test(html)){
