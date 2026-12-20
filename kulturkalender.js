@@ -315,15 +315,297 @@ const ARENA_PHOTOS=Object.freeze({
   }
 });
 function arenaPhoto(name,city){if(city!=="Oslo")return null;const place=MAP_PLACES.find(p=>p.venues.includes(name));return place&&Object.prototype.hasOwnProperty.call(ARENA_PHOTOS,place.id)?ARENA_PHOTOS[place.id]:null}
+// Redaksjonelt kontrollerte motivbilder. Ingen automatisk kobling på søkeord eller arena.
+const EVENT_PHOTOS=Object.freeze({
+  "jul-i-vinterland": {
+    "src": "assets/kulturarrangementer/jul-i-vinterland.jpg",
+    "width": 640,
+    "height": 480,
+    "title": "Julemarked i Spikersuppa, Oslo 2024.jpg",
+    "caption": "Julemarked i Spikersuppa, 2024",
+    "alt": "Julemarkedet i Spikersuppa i desember 2024",
+    "year": "2024",
+    "credit": "Foto: Ssu",
+    "source": "https://commons.wikimedia.org/wiki/File:Julemarked_i_Spikersuppa%2C_Oslo_2024.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret"
+  },
+  "john-savio": {
+    "src": "assets/kulturarrangementer/john-savio.jpg",
+    "width": 533,
+    "height": 640,
+    "title": "John Savio selfportrait.jpg",
+    "caption": "Verk av kunstneren: selvportrett, før 1938",
+    "alt": "Selvportrett av John Savio",
+    "year": "før 1938",
+    "credit": "Kunstverk: John Savio",
+    "source": "https://commons.wikimedia.org/wiki/File:John_Savio_selfportrait.jpg",
+    "license": "Public Domain Mark 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret"
+  },
+  "oystein-sunde": {
+    "src": "assets/kulturarrangementer/oystein-sunde.jpg",
+    "width": 501,
+    "height": 640,
+    "title": "Øystein Sunde Cosmopolite (205830).jpg",
+    "caption": "Artistfoto fra Cosmopolite, 2017",
+    "alt": "Øystein Sunde med gitar under konsert ved Cosmopolite",
+    "year": "2017",
+    "credit": "Foto: Tore Sætre / Wikimedia",
+    "source": "https://commons.wikimedia.org/wiki/File:%C3%98ystein_Sunde_Cosmopolite_%28205830%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret"
+  },
+  "jethro-tull": {
+    "src": "assets/kulturarrangementer/jethro-tull.jpg",
+    "width": 640,
+    "height": 604,
+    "title": "Ian Anderson - Jethro Tull live in Cambridge 23rd April 2024 (53688414617).jpg",
+    "caption": "Artistfoto: Ian Anderson i Cambridge, 2024",
+    "alt": "Ian Anderson fra Jethro Tull under konsert i Cambridge",
+    "year": "2024",
+    "credit": "Foto: Steve Knight",
+    "source": "https://commons.wikimedia.org/wiki/File:Ian_Anderson_-_Jethro_Tull_live_in_Cambridge_23rd_April_2024_%2853688414617%29.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret"
+  },
+  "tommy-tee": {
+    "src": "assets/kulturarrangementer/tommy-tee.jpg",
+    "width": 584,
+    "height": 640,
+    "title": "Tommy Tee (215255).jpg",
+    "caption": "Artistfoto fra Quartfestivalen, 2016",
+    "alt": "Tommy Tee på Quartfestivalen i Kristiansand",
+    "year": "2016",
+    "credit": "Foto: Tore Sætre / Wikimedia",
+    "source": "https://commons.wikimedia.org/wiki/File:Tommy_Tee_%28215255%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret"
+  },
+  "timothy-garton-ash": {
+    "src": "assets/kulturarrangementer/timothy-garton-ash.jpg",
+    "width": 640,
+    "height": 427,
+    "title": "Timothy-Garton-Ash-Daniel-Vegel-CEU-Lecture-2017.jpg",
+    "caption": "Forfatterfoto: foredrag ved CEU, 2017",
+    "alt": "Timothy Garton Ash holder foredrag ved CEU",
+    "year": "2017",
+    "credit": "Foto: Daniel Vegel (www.vegeldaniel.com)",
+    "source": "https://commons.wikimedia.org/wiki/File:Timothy-Garton-Ash-Daniel-Vegel-CEU-Lecture-2017.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret"
+  },
+  "rocio-molina": {
+    "src": "assets/kulturarrangementer/rocio-molina.jpg",
+    "width": 640,
+    "height": 519,
+    "title": "Rocío Molina en junio de 2019.png",
+    "caption": "Artistbilde fra video, 2019",
+    "alt": "Rocío Molina i juni 2019",
+    "year": "2019",
+    "credit": "Videobilde: Abya Yala Televisión",
+    "source": "https://commons.wikimedia.org/wiki/File:Roc%C3%ADo_Molina_en_junio_de_2019.png",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "originalVideo": "https://www.youtube.com/watch?v=4dAykcEKz98"
+  }
+});
+const EVENT_PHOTO_BINDINGS=Object.freeze({
+  "julivinterland-2026-12-14": {
+    "photo": "jul-i-vinterland",
+    "title": "Jul i Vinterland",
+    "venue": "Spikersuppa",
+    "city": "Oslo",
+    "source": "Jul i Vinterland",
+    "url": "https://www.julivinterland.no/info/hva-er-apningstidene-pa-jul-i-vinterland"
+  },
+  "julivinterland-2026-12-15": {
+    "photo": "jul-i-vinterland",
+    "title": "Jul i Vinterland",
+    "venue": "Spikersuppa",
+    "city": "Oslo",
+    "source": "Jul i Vinterland",
+    "url": "https://www.julivinterland.no/info/hva-er-apningstidene-pa-jul-i-vinterland"
+  },
+  "julivinterland-2026-12-16": {
+    "photo": "jul-i-vinterland",
+    "title": "Jul i Vinterland",
+    "venue": "Spikersuppa",
+    "city": "Oslo",
+    "source": "Jul i Vinterland",
+    "url": "https://www.julivinterland.no/info/hva-er-apningstidene-pa-jul-i-vinterland"
+  },
+  "julivinterland-2026-12-17": {
+    "photo": "jul-i-vinterland",
+    "title": "Jul i Vinterland",
+    "venue": "Spikersuppa",
+    "city": "Oslo",
+    "source": "Jul i Vinterland",
+    "url": "https://www.julivinterland.no/info/hva-er-apningstidene-pa-jul-i-vinterland"
+  },
+  "julivinterland-2026-12-18": {
+    "photo": "jul-i-vinterland",
+    "title": "Jul i Vinterland",
+    "venue": "Spikersuppa",
+    "city": "Oslo",
+    "source": "Jul i Vinterland",
+    "url": "https://www.julivinterland.no/info/hva-er-apningstidene-pa-jul-i-vinterland"
+  },
+  "julivinterland-2026-12-19": {
+    "photo": "jul-i-vinterland",
+    "title": "Jul i Vinterland",
+    "venue": "Spikersuppa",
+    "city": "Oslo",
+    "source": "Jul i Vinterland",
+    "url": "https://www.julivinterland.no/info/hva-er-apningstidene-pa-jul-i-vinterland"
+  },
+  "julivinterland-2026-12-20": {
+    "photo": "jul-i-vinterland",
+    "title": "Jul i Vinterland",
+    "venue": "Spikersuppa",
+    "city": "Oslo",
+    "source": "Jul i Vinterland",
+    "url": "https://www.julivinterland.no/info/hva-er-apningstidene-pa-jul-i-vinterland"
+  },
+  "munch-savio-dropin-20270115-1200": {
+    "photo": "john-savio",
+    "title": "John Savio – Motstemmen: drop-in-omvisning",
+    "venue": "MUNCH, 9. etasje",
+    "city": "Oslo",
+    "source": "MUNCH",
+    "url": "https://www.munch.no/hva_skjer/omv-savio-drop-in/"
+  },
+  "munch-savio-medlem-20270126-1545": {
+    "photo": "john-savio",
+    "title": "John Savio – Motstemmen: medlemsomvisning",
+    "venue": "MUNCH, 9. etasje",
+    "city": "Oslo",
+    "source": "MUNCH",
+    "url": "https://www.munch.no/hva_skjer/omvisning-for-medlem-john-savio/"
+  },
+  "munch-savio-medlem-20270128-1700": {
+    "photo": "john-savio",
+    "title": "John Savio – Motstemmen: medlemsomvisning",
+    "venue": "MUNCH, 9. etasje",
+    "city": "Oslo",
+    "source": "MUNCH",
+    "url": "https://www.munch.no/hva_skjer/omvisning-for-medlem-john-savio/"
+  },
+  "munch-savio-medlem-20270330-1545": {
+    "photo": "john-savio",
+    "title": "John Savio – Motstemmen: medlemsomvisning",
+    "venue": "MUNCH, 9. etasje",
+    "city": "Oslo",
+    "source": "MUNCH",
+    "url": "https://www.munch.no/hva_skjer/omvisning-for-medlem-john-savio/"
+  },
+  "munch-savio-medlem-20270401-1700": {
+    "photo": "john-savio",
+    "title": "John Savio – Motstemmen: medlemsomvisning",
+    "venue": "MUNCH, 9. etasje",
+    "city": "Oslo",
+    "source": "MUNCH",
+    "url": "https://www.munch.no/hva_skjer/omvisning-for-medlem-john-savio/"
+  },
+  "rockefeller-vhuvwcjxg0": {
+    "photo": "oystein-sunde",
+    "title": "Øystein Sunde",
+    "venue": "Sentrum Scene",
+    "city": "Oslo",
+    "source": "Rockefeller / John Dee / Sentrum Scene",
+    "url": "https://www.rockefeller.no/events/oystein-sunde/vHUVwCjxg0"
+  },
+  "rockefeller-uvvoirihkx": {
+    "photo": "oystein-sunde",
+    "title": "Øystein Sunde",
+    "venue": "Sentrum Scene",
+    "city": "Oslo",
+    "source": "Rockefeller / John Dee / Sentrum Scene",
+    "url": "https://www.rockefeller.no/events/oystein-sunde/uvvoIRIHKX"
+  },
+  "okh-jethro-tull-20270124": {
+    "photo": "jethro-tull",
+    "title": "Jethro Tull",
+    "venue": "Oslo Konserthus, Store sal",
+    "city": "Oslo",
+    "source": "Oslo Konserthus",
+    "url": "https://oslokonserthus.no/program/jethro-tull-3"
+  },
+  "rockefeller-9vqviww3r7": {
+    "photo": "tommy-tee",
+    "title": "Tommy Tee",
+    "venue": "Sentrum Scene",
+    "city": "Oslo",
+    "source": "Rockefeller / John Dee / Sentrum Scene",
+    "url": "https://www.rockefeller.no/events/event/9VqviWw3R7"
+  },
+  "litteraturhuset-20270208-1900": {
+    "photo": "timothy-garton-ash",
+    "title": "Den europeiske drømmen: Timothy Garton Ash",
+    "venue": "Litteraturhuset",
+    "city": "Oslo",
+    "source": "Litteraturhuset",
+    "url": "https://www.litteraturhuset.no/nb/arrangement/den-europeiske-droemmen-timothy-garton-ash-08022027"
+  },
+  "dansenshus-calentamiento-20270402-1900": {
+    "photo": "rocio-molina",
+    "title": "Rocío Molina – Calentamiento",
+    "venue": "Dansens Hus, Hovedscenen",
+    "city": "Oslo",
+    "source": "Dansens Hus",
+    "url": "https://www.dansenshus.com/forestillinger/rocio-molina-calentamiento"
+  },
+  "dansenshus-calentamiento-20270403-1700": {
+    "photo": "rocio-molina",
+    "title": "Rocío Molina – Calentamiento",
+    "venue": "Dansens Hus, Hovedscenen",
+    "city": "Oslo",
+    "source": "Dansens Hus",
+    "url": "https://www.dansenshus.com/forestillinger/rocio-molina-calentamiento"
+  },
+  "dansenshus-calentamiento-20270404-1900": {
+    "photo": "rocio-molina",
+    "title": "Rocío Molina – Calentamiento",
+    "venue": "Dansens Hus, Hovedscenen",
+    "city": "Oslo",
+    "source": "Dansens Hus",
+    "url": "https://www.dansenshus.com/forestillinger/rocio-molina-calentamiento"
+  }
+});
+function eventPhoto(e){
+  if(!e||!Object.prototype.hasOwnProperty.call(EVENT_PHOTO_BINDINGS,e.id))return null;
+  const binding=EVENT_PHOTO_BINDINGS[e.id];
+  if(["title","venue","city","source","url"].some(key=>e[key]!==binding[key]))return null;
+  return EVENT_PHOTOS[binding.photo]||null;
+}
 function mapGroups(events){const index=new Map();for(const place of MAP_PLACES)for(const name of place.venues)index.set(name,place);const groups=new Map();for(const e of events){const place=e.city==="Oslo"?index.get(e.venue):null;if(!place)continue;if(!groups.has(place.id))groups.set(place.id,{...place,count:0,entries:new Map()});const g=groups.get(place.id);g.count++;g.entries.set(e.venue,(g.entries.get(e.venue)||0)+1)}return [...groups.values()].map(g=>({...g,entries:[...g.entries].map(([name,count])=>({name,count}))})).sort((a,b)=>b.count-a.count||a.name.localeCompare(b.name,"nb-NO"))}
 function safeUrl(s){try{const u=new URL(s);return u.protocol==="https:"?u.href:null}catch{return null}}
 function formatPrice(e){if(e.price===0)return "Gratis";if(Number.isFinite(e.price)&&e.price>0)return e.price+" kr";if(e.priceBasis==="adult-from"&&Number.isFinite(e.priceFrom)&&e.priceFrom>0)return "Voksen fra "+e.priceFrom+" kr";if(Number.isFinite(e.priceFrom)&&Number.isFinite(e.priceTo)&&e.priceTo>=e.priceFrom){if(e.priceFrom===0)return "0–"+e.priceTo+" kr · avhenger av billettkategori";return e.priceFrom===e.priceTo?e.priceFrom+" kr":e.priceFrom+"–"+e.priceTo+" kr"}if(Number.isFinite(e.priceFrom)&&e.priceFrom>0)return "Fra "+e.priceFrom+" kr";return "Pris ikke oppgitt"}
-if(typeof module!=="undefined")module.exports={osloDate,plusDays,filterEvents,safeUrl,districtOptions,UNKNOWN_DISTRICT,formatPrice,groupCounts,weekendRange,venueProfile,mapGroups,MAP_PLACES,arenaPhoto,ARENA_PHOTOS};
+if(typeof module!=="undefined")module.exports={osloDate,plusDays,filterEvents,safeUrl,districtOptions,UNKNOWN_DISTRICT,formatPrice,groupCounts,weekendRange,venueProfile,mapGroups,MAP_PLACES,arenaPhoto,ARENA_PHOTOS,eventPhoto,EVENT_PHOTOS,EVENT_PHOTO_BINDINGS};
 if(!root.document)return;
 const d=root.document, mount=d.querySelector("[data-kalender]");if(!mount)return;
 const el=(tag,text,cls)=>{const n=d.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n};
 const form=mount.querySelector("form"),status=mount.querySelector("[data-status]"),list=mount.querySelector("[data-events]");
 function link(label,url){const a=el("a",label);const href=safeUrl(url);if(href)a.href=href;return a}
+function renderEventPhoto(e){
+  const p=eventPhoto(e);if(!p)return null;
+  const figure=el("figure",undefined,"kalender-motivfoto"),img=el("img"),credit=el("figcaption");
+  img.alt=p.alt;img.width=p.width;img.height=p.height;img.loading="lazy";img.decoding="async";
+  img.addEventListener("error",()=>figure.remove(),{once:true});
+  img.src=p.src;figure.dataset.eventPhoto=e.id;
+  const sources=el("span",undefined,"kalender-motiv-kilder");
+  sources.append(link("Bildekilde",p.source),link(p.license,p.licenseUrl));
+  if(p.originalVideo)sources.append(link("Originalvideo",p.originalVideo));
+  credit.append(el("strong",p.caption),el("span",p.credit),sources,el("span",p.version,"kalender-motiv-versjon"));
+  figure.append(img,credit);return figure;
+}
 fetch("data/kulturkalender.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(data=>{
 const cat=form.elements.category;for(const c of data.categories){const o=el("option",c);o.value=c;cat.append(o)}
 const city=form.elements.city;for(const c of [...new Set(data.events.map(e=>e.city))].sort()){const o=el("option",c);o.value=c;city.append(o)}if(mount.dataset.city){city.value=mount.dataset.city;city.disabled=true}
@@ -352,7 +634,7 @@ mapLoad?.addEventListener("click",async()=>{if(activeMap)return;mapLoad.disabled
 function render(){syncQuick();renderArena();const filtered=filterEvents(data.events,{period:form.elements.period.value,category:cat.value,city:city.value,district:district?.value||"",venue:venue?.value||"",query:form.elements.query.value,priceFilter:form.elements.priceFilter.value,availability:form.elements.availability.value});renderMap(filtered);list.replaceChildren();status.textContent=filtered.length+" oppføringer · "+data.coverage+" Sist kildekontroll "+data.checked+".";
 if(!filtered.length){list.append(el("p","Ingen registrerte arrangementer i dette utvalget. Prøv en annen dato, kategori eller bydel. Sjekk arrangørkildene nedenfor."));return}
 let lastDate="";
-for(const e of filtered){if(e.date!==lastDate){lastDate=e.date;const day=el("h3",undefined,"kalender-dag");const label=el("time",new Intl.DateTimeFormat("nb-NO",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"UTC"}).format(new Date(e.date+"T12:00:00Z")));label.dateTime=e.date;day.append(label);list.append(day)}const card=el("article",undefined,"kalender-kort");const date=new Date(e.date+"T12:00:00Z"),dateRow=el("div",undefined,"kalender-dato"),tile=el("span",undefined,"dato-tall"),month=el("small",new Intl.DateTimeFormat("nb-NO",{month:"short",timeZone:"UTC"}).format(date));tile.append(d.createTextNode(String(date.getUTCDate())),month);tile.setAttribute("aria-hidden","true");const time=el("time",new Intl.DateTimeFormat("nb-NO",{weekday:"long",day:"numeric",month:"long",timeZone:"UTC"}).format(date)+(e.time?" · "+e.time+(e.endTime?"–"+e.endTime:""):" · tid hos arrangør"));time.dateTime=e.date+(e.time?"T"+e.time:"");dateRow.append(tile,time);const venueLine=el("p",undefined,"kalender-arenalinje");if(venue&&e.venue){const b=el("button",e.venue,"kalender-arenalenke");b.type="button";b.addEventListener("click",()=>{if(!mount.dataset.city&&city.value!==e.city){city.value=e.city;syncDistricts();if(district)district.value="";syncVenues();renderDiscovery()}venue.value=e.venue;render();arenaMount?.scrollIntoView({block:"start"})});venueLine.append(b);if(e.district)venueLine.append(d.createTextNode(" · "+e.district));}else venueLine.textContent=e.venue+(e.district?" · "+e.district:"");card.append(dateRow,el("p",e.category+" · "+e.city,"kalender-meta"),el("h3",e.title),venueLine,el("p",formatPrice(e),"kalender-pris"),el("p",e.status==="avlyst"?"Avlyst":e.status==="utsolgt"?"Utsolgt":"Billettstatus ikke kontrollert"));if(e.priceNote||e.price===0||e.timeNote){const details=el("details"),summary=el("summary","Pris- og programdetaljer");details.append(summary);if(e.priceNote)details.append(el("p",e.priceNote));else if(e.price===0)details.append(el("p","Sjekk eventuelle billettkrav."));if(e.timeNote)details.append(el("p",e.timeNote));card.append(details)}card.append(link("Program / billetter – "+e.source+" ↗",e.url));list.append(card)}}
+for(const e of filtered){if(e.date!==lastDate){lastDate=e.date;const day=el("h3",undefined,"kalender-dag");const label=el("time",new Intl.DateTimeFormat("nb-NO",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"UTC"}).format(new Date(e.date+"T12:00:00Z")));label.dateTime=e.date;day.append(label);list.append(day)}const card=el("article",undefined,"kalender-kort");const date=new Date(e.date+"T12:00:00Z"),dateRow=el("div",undefined,"kalender-dato"),tile=el("span",undefined,"dato-tall"),month=el("small",new Intl.DateTimeFormat("nb-NO",{month:"short",timeZone:"UTC"}).format(date));tile.append(d.createTextNode(String(date.getUTCDate())),month);tile.setAttribute("aria-hidden","true");const time=el("time",new Intl.DateTimeFormat("nb-NO",{weekday:"long",day:"numeric",month:"long",timeZone:"UTC"}).format(date)+(e.time?" · "+e.time+(e.endTime?"–"+e.endTime:""):" · tid hos arrangør"));time.dateTime=e.date+(e.time?"T"+e.time:"");dateRow.append(tile,time);const venueLine=el("p",undefined,"kalender-arenalinje");if(venue&&e.venue){const b=el("button",e.venue,"kalender-arenalenke");b.type="button";b.addEventListener("click",()=>{if(!mount.dataset.city&&city.value!==e.city){city.value=e.city;syncDistricts();if(district)district.value="";syncVenues();renderDiscovery()}venue.value=e.venue;render();arenaMount?.scrollIntoView({block:"start"})});venueLine.append(b);if(e.district)venueLine.append(d.createTextNode(" · "+e.district));}else venueLine.textContent=e.venue+(e.district?" · "+e.district:"");card.append(dateRow);const motif=renderEventPhoto(e);if(motif)card.append(motif);card.append(el("p",e.category+" · "+e.city,"kalender-meta"),el("h3",e.title),venueLine,el("p",formatPrice(e),"kalender-pris"),el("p",e.status==="avlyst"?"Avlyst":e.status==="utsolgt"?"Utsolgt":"Billettstatus ikke kontrollert"));if(e.priceNote||e.price===0||e.timeNote){const details=el("details"),summary=el("summary","Pris- og programdetaljer");details.append(summary);if(e.priceNote)details.append(el("p",e.priceNote));else if(e.price===0)details.append(el("p","Sjekk eventuelle billettkrav."));if(e.timeNote)details.append(el("p",e.timeNote));card.append(details)}card.append(link("Program / billetter – "+e.source+" ↗",e.url));list.append(card)}}
 form.addEventListener("input",ev=>{if(ev.target===city){syncDistricts();renderDiscovery()}if(ev.target===city||ev.target===district)syncVenues();render()});form.addEventListener("submit",ev=>{ev.preventDefault();render()});render()
 }).catch(()=>{status.textContent="Kalenderen kunne ikke lastes. Se arrangørkildene nedenfor."});
 })(typeof globalThis!=="undefined"?globalThis:this);

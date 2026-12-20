@@ -42,6 +42,24 @@ const server=http.createServer((req,res)=>{
           assert.deepEqual(await cards.locator("h3").allTextContents(),filterEvents(data.events,{today:"2026-12-13",period:"7",venue:name,city:file==="paradisoslo.html"?"Oslo":""}).map(e=>e.title));
         }
         await page.route("**/assets/kulturarenaer/**",route=>route.abort());await arenaSelect.selectOption("Nasjonalmuseet");await photoProfile.locator(".arena-foto img").scrollIntoViewIfNeeded({timeout:1000}).catch(()=>{});await photoProfile.locator(".arena-foto").waitFor({state:"detached"});assert.ok(await photoProfile.locator(".arena-tall").isVisible());await page.unroute("**/assets/kulturarenaer/**");await mount.locator("[data-reset]").click();
+        // Event-specific artwork and artist photos retain their context in both views.
+        await mount.locator('select[name="period"]').selectOption("all");
+        await mount.locator('input[name="query"]').fill("Jul i Vinterland");
+        const marketPhoto=cards.locator(".kalender-motivfoto").first();
+        await marketPhoto.scrollIntoViewIfNeeded();await marketPhoto.locator("img").evaluate(img=>img.decode());
+        assert.equal(await marketPhoto.locator("img").getAttribute("src"),"assets/kulturarrangementer/jul-i-vinterland.jpg");
+        assert.match(await marketPhoto.locator("figcaption").innerText(),/2024.*\s.*Ssu/);
+        assert.equal(await marketPhoto.locator('a[href="https://creativecommons.org/licenses/by-sa/4.0/"]').count(),1);
+        await mount.locator('button[data-view="list"]').click();assert.ok(await marketPhoto.isVisible());
+        const motifBounds=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth}));assert.ok(motifBounds.width<=motifBounds.viewport+4);
+        await marketPhoto.scrollIntoViewIfNeeded();await page.screenshot({path:"/tmp/paradisoslo-v29-list-"+label+"-"+file+".png",fullPage:false});
+        await mount.locator('button[data-view="cards"]').click();await marketPhoto.scrollIntoViewIfNeeded();await page.screenshot({path:"/tmp/paradisoslo-v29-card-"+label+"-"+file+".png",fullPage:false});
+        await mount.locator('input[name="query"]').fill("John Savio");assert.equal(await cards.locator(".kalender-motivfoto").count(),5);
+        const savioPhoto=cards.locator(".kalender-motivfoto").first();await savioPhoto.scrollIntoViewIfNeeded();await savioPhoto.locator("img").evaluate(img=>img.decode());assert.match(await savioPhoto.locator("figcaption").innerText(),/selvportrett/);
+        await page.route("**/assets/kulturarrangementer/tommy-tee.jpg",route=>route.abort());await mount.locator('input[name="query"]').fill("Tommy Tee");
+        await cards.locator(".kalender-motivfoto img").scrollIntoViewIfNeeded({timeout:1000}).catch(()=>{});await cards.locator(".kalender-motivfoto").waitFor({state:"detached"});assert.deepEqual(await cards.locator("h3").allTextContents(),["Tommy Tee"]);await page.unroute("**/assets/kulturarrangementer/tommy-tee.jpg");
+        await mount.locator('input[name="query"]').fill("Museumsmandag");assert.equal(await cards.locator(".kalender-motivfoto").count(),0);
+        await mount.locator("[data-reset]").click();
         const weekend=mount.locator('button[data-period="weekend"]');await weekend.click();assert.equal(await weekend.getAttribute("aria-pressed"),"true");const weekendEvents=filterEvents(data.events,{today:"2026-12-13",period:"weekend",city:file==="paradisoslo.html"?"Oslo":""});assert.deepEqual(await cards.locator("h3").allTextContents(),weekendEvents.map(e=>e.title));const listButton=mount.locator('button[data-view="list"]');await listButton.click();assert.equal(await listButton.getAttribute("aria-pressed"),"true");assert.equal(await mount.locator("[data-events]").getAttribute("data-view"),"list");assert.equal(await cards.count(),weekendEvents.length);const listBounds=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth}));assert.ok(listBounds.width<=listBounds.viewport+4);await mount.locator('button[data-view="cards"]').click();await mount.locator('button[data-reset]').click();assert.equal(await mount.locator('select[name="period"]').inputValue(),"7");
 
         const categoryButton=mount.locator("[data-discovery-categories] button").first();await categoryButton.waitFor();const selectedCategory=await categoryButton.getAttribute("data-discovery-value");await categoryButton.click();assert.equal(await mount.locator('select[name="category"]').inputValue(),selectedCategory);assert.deepEqual(await cards.locator("h3").allTextContents(),filterEvents(data.events,{today:"2026-12-13",period:"7",category:selectedCategory,city:file==="paradisoslo.html"?"Oslo":""}).map(e=>e.title));
