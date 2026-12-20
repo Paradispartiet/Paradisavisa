@@ -140,6 +140,178 @@ const ARENA_PHOTOS=Object.freeze({
     "width": 960,
     "height": 720,
     "version": "Wikimedia Commons, nedskalert til 960 px; ikke beskåret"
+  },
+  "riksscena": {
+    "src": "assets/kulturarenaer/riksscena.jpg",
+    "title": "2016-06 Riksscenen.jpg",
+    "author": "Chell Hill",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:2016-06_Riksscenen.jpg",
+    "year": 2016,
+    "alt": "Riksscena i Schouskvartalet",
+    "width": 960,
+    "height": 656,
+    "version": "Wikimedia Commons, nedskalert til 960 px; ikke beskåret"
+  },
+  "john-dee": {
+    "src": "assets/kulturarenaer/john-dee.jpg",
+    "title": "John Dee Live Club and pub, Torggata 16, Oslo.jpg",
+    "author": "Ssu",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:John_Dee_Live_Club_and_pub%2C_Torggata_16%2C_Oslo.jpg",
+    "year": 2020,
+    "alt": "John Dee ved Torggata Bad",
+    "width": 960,
+    "height": 720,
+    "version": "Wikimedia Commons, nedskalert til 960 px; ikke beskåret"
+  },
+  "rockefeller": {
+    "src": "assets/kulturarenaer/rockefeller.jpg",
+    "title": "Torggata Bad 2013.JPG",
+    "author": "Ole Anders Flatmo",
+    "license": "CC BY-SA 3.0 NO",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/no/",
+    "source": "https://commons.wikimedia.org/wiki/File:Torggata_Bad_2013.JPG",
+    "year": 2013,
+    "alt": "Torggata Bad, bygningen der Rockefeller holder til",
+    "width": 960,
+    "height": 720,
+    "version": "Wikimedia Commons, nedskalert til 960 px; ikke beskåret",
+    "caption": "Torggata Bad, bygningen der Rockefeller holder til"
+  },
+  "arbeidermuseet": {
+    "src": "assets/kulturarenaer/arbeidermuseet.jpg",
+    "title": "Arbeidermuseet Oslo.JPG",
+    "author": "Helge Høifødt",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Arbeidermuseet_Oslo.JPG",
+    "year": 2013,
+    "alt": "Arbeidermuseet i Apotekergården på Sagene",
+    "width": 960,
+    "height": 561,
+    "version": "Wikimedia Commons, nedskalert til 960 px; ikke beskåret"
+  },
+  "cosmopolite": {
+    "src": "assets/kulturarenaer/cosmopolite.jpg",
+    "title": "Soria Moria, Torshovteatret, Vogts gate 64, 2015-05-24, DSC 2449 05.JPG",
+    "author": "Anne-Sophie Ofrim",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Soria_Moria%2C_Torshovteatret%2C_Vogts_gate_64%2C_2015-05-24%2C_DSC_2449_05.JPG",
+    "year": 2015,
+    "alt": "Soria Moria på Torshov, med Torshovteatret og Cosmopolite",
+    "width": 960,
+    "height": 638,
+    "version": "Wikimedia Commons, nedskalert til 960 px; ikke beskåret",
+    "caption": "Soria Moria på Torshov, med Torshovteatret og Cosmopolite"
+  },
+  "sentrum-scene": {
+    "src": "assets/kulturarenaer/sentrum-scene.jpg",
+    "title": "Sentrum Scene, Arbeidersamfunnets plass 1, Oslo.jpg",
+    "author": "Ssu",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Sentrum_Scene%2C_Arbeidersamfunnets_plass_1%2C_Oslo.jpg",
+    "year": 2020,
+    "alt": "Sentrum Scene på Arbeidersamfunnets plass",
+    "width": 960,
+    "height": 720,
+    "version": "Wikimedia Commons, nedskalert til 960 px; ikke beskåret"
+  },
+  "det-norske-teatret": {
+    "src": "assets/kulturarenaer/det-norske-teatret.jpg",
+    "title": "DetNorskeTeatret.JPG",
+    "author": "Hans A. Rosbach",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:DetNorskeTeatret.JPG",
+    "year": 2006,
+    "alt": "Det Norske Teatret i Kristian IVs gate",
+    "width": 960,
+    "height": 720,
+    "version": "Wikimedia Commons, nedskalert til 960 px; ikke beskåret"
+  },
+  "nasjonalbiblioteket": {
+    "src": "assets/kulturarenaer/nasjonalbiblioteket.jpg",
+    "title": "Nasjonalbiblioteket i Oslo.jpg",
+    "author": "Bjørn Erik Pedersen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Nasjonalbiblioteket_i_Oslo.jpg",
+    "year": 2009,
+    "alt": "Nasjonalbiblioteket ved Solli plass",
+    "width": 960,
+    "height": 516,
+    "version": "Wikimedia Commons, nedskalert til 960 px; ikke beskåret"
+  },
+  "oslo-spektrum": {
+    "src": "assets/kulturarenaer/oslo-spektrum.jpg",
+    "title": "Oslo Spektrum, 2023.jpg",
+    "author": "Ssu",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Oslo_Spektrum%2C_2023.jpg",
+    "year": 2023,
+    "alt": "Oslo Spektrum ved Oslo S",
+    "width": 960,
+    "height": 720,
+    "version": "Wikimedia Commons, nedskalert til 960 px; ikke beskåret"
+  },
+  "ullern-kirke": {
+    "src": "assets/kulturarenaer/ullern-kirke.jpg",
+    "title": "UllernKirke.jpg",
+    "author": "Hans A. Rosbach",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:UllernKirke.jpg",
+    "year": 2007,
+    "alt": "Ullern kirke i Oslo",
+    "width": 960,
+    "height": 640,
+    "version": "Wikimedia Commons, nedskalert til 960 px; ikke beskåret"
+  },
+  "oslo-ladegard": {
+    "src": "assets/kulturarenaer/oslo-ladegard.jpg",
+    "title": "Snow at Oslo Ladegård.jpg",
+    "author": "Leif Jørgensen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Snow_at_Oslo_Ladeg%C3%A5rd.jpg",
+    "year": 2018,
+    "alt": "Oslo ladegård om vinteren",
+    "width": 960,
+    "height": 720,
+    "version": "Wikimedia Commons, nedskalert til 960 px; ikke beskåret"
+  },
+  "radhuset": {
+    "src": "assets/kulturarenaer/radhuset.jpg",
+    "title": "Oslo Rådhus - Oslo City Hall - Oslo, Norway 2020-09-16.jpg",
+    "author": "Ryan Hodnett",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Oslo_R%C3%A5dhus_-_Oslo_City_Hall_-_Oslo%2C_Norway_2020-09-16.jpg",
+    "year": 2020,
+    "alt": "Oslo rådhus sett fra Rådhusplassen (eksteriør)",
+    "width": 960,
+    "height": 540,
+    "version": "Wikimedia Commons, nedskalert til 960 px; ikke beskåret",
+    "caption": "Oslo rådhus sett fra Rådhusplassen (eksteriør)"
+  },
+  "grorud-kirke": {
+    "src": "assets/kulturarenaer/grorud-kirke.jpg",
+    "title": "Grorud church 1.jpg",
+    "author": "Chell Hill",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Grorud_church_1.jpg",
+    "year": 2007,
+    "alt": "Grorud kirke i Oslo",
+    "width": 500,
+    "height": 747,
+    "version": "Wikimedia Commons, nedskalert til 500 px; ikke beskåret"
   }
 });
 function arenaPhoto(name,city){if(city!=="Oslo")return null;const place=MAP_PLACES.find(p=>p.venues.includes(name));return place&&Object.prototype.hasOwnProperty.call(ARENA_PHOTOS,place.id)?ARENA_PHOTOS[place.id]:null}
@@ -168,7 +340,7 @@ for(const b of mount.querySelectorAll("[data-free]"))b.addEventListener("click",
 for(const b of mount.querySelectorAll("[data-view]"))b.addEventListener("click",()=>{const mode=b.dataset.view;list.dataset.view=mode;for(const other of mount.querySelectorAll("[data-view]"))other.setAttribute("aria-pressed",String(other.dataset.view===mode));});
 mount.querySelector("[data-reset]")?.addEventListener("click",()=>{form.reset();if(mount.dataset.city)city.value=mount.dataset.city;syncDistricts();if(district)district.value="";syncVenues();if(venue)venue.value="";renderDiscovery();render()});
 const arenaMount=mount.querySelector("[data-arena-profile]");
-function renderArena(){if(!arenaMount)return;const p=venueProfile(data.events,{venue:venue?.value||"",city:city.value,district:district?.value||""});arenaMount.replaceChildren();arenaMount.hidden=!p;if(!p)return;const top=el("div",undefined,"arena-profil-top"),heading=el("div");heading.append(el("p","KULTURARENA / PROGRAM","lokal-kicker"),el("h3",p.name),el("p",p.places.join(" · ")||"Område ikke registrert","arena-omrade"));const back=el("button","Alle arenaer","arena-tilbake");back.type="button";back.addEventListener("click",()=>{venue.value="";render();venue.focus()});top.append(heading,back);arenaMount.append(top);const overview=el("div",undefined,"arena-oversikt"),program=el("div",undefined,"arena-programoversikt");overview.append(program);arenaMount.append(overview);if(p.photo){const figure=el("figure",undefined,"arena-foto"),img=el("img"),credit=el("figcaption");img.src=p.photo.src;img.alt=p.photo.alt;img.width=p.photo.width;img.height=p.photo.height;img.loading="lazy";img.decoding="async";img.addEventListener("error",()=>{figure.remove();overview.classList.remove("has-photo")},{once:true});credit.append(el("span","Arenafoto · "+p.photo.year+" · "+p.photo.author),link("Original",p.photo.source),link(p.photo.license,p.photo.licenseUrl),el("span","Nedskalert, ikke beskåret","arena-foto-versjon"));figure.append(img,credit);overview.classList.add("has-photo");overview.prepend(figure)}const stats=el("div",undefined,"arena-tall");for(const [label,value] of [["Kommende oppføringer",p.total],["Neste 7 dager",p.week],["I helgen",p.weekend],["Gratis, planlagt",p.free]]){const item=el("div");item.append(el("strong",String(value)),el("span",label));stats.append(item)}program.append(stats);if(p.categories.length){const topics=el("div",undefined,"arena-tema");for(const c of p.categories)topics.append(el("span",c.label));program.append(topics)}if(p.next.length){const upcoming=el("div",undefined,"arena-neste");upcoming.append(el("h4","Neste registrerte arrangementer"));for(const e of p.next){const row=el("div",undefined,"arena-programrad"),date=el("time",new Intl.DateTimeFormat("nb-NO",{day:"numeric",month:"short",timeZone:"UTC"}).format(new Date(e.date+"T12:00:00Z"))+(e.time?" · "+e.time:""));date.dateTime=e.date+(e.time?"T"+e.time:"");row.append(date,link(e.title,e.url),el("span",formatPrice(e)));upcoming.append(row)}program.append(upcoming)}const all=el("button","Se hele arenaprogrammet ↓","arena-alle");all.type="button";all.addEventListener("click",()=>{form.elements.period.value="all";cat.value="";form.elements.query.value="";form.elements.priceFilter.value="";form.elements.availability.value="";render();status.scrollIntoView({block:"nearest"})});program.append(all,el("p","Bygger på registrerte kalenderoppføringer, ikke en fullstendig oversikt over arenaens program. Billettstatus og pris må kontrolleres hos arrangøren.","arena-forbehold"));}
+function renderArena(){if(!arenaMount)return;const p=venueProfile(data.events,{venue:venue?.value||"",city:city.value,district:district?.value||""});arenaMount.replaceChildren();arenaMount.hidden=!p;if(!p)return;const top=el("div",undefined,"arena-profil-top"),heading=el("div");heading.append(el("p","KULTURARENA / PROGRAM","lokal-kicker"),el("h3",p.name),el("p",p.places.join(" · ")||"Område ikke registrert","arena-omrade"));const back=el("button","Alle arenaer","arena-tilbake");back.type="button";back.addEventListener("click",()=>{venue.value="";render();venue.focus()});top.append(heading,back);arenaMount.append(top);const overview=el("div",undefined,"arena-oversikt"),program=el("div",undefined,"arena-programoversikt");overview.append(program);arenaMount.append(overview);if(p.photo){const figure=el("figure",undefined,"arena-foto"),img=el("img"),credit=el("figcaption");img.src=p.photo.src;img.alt=p.photo.alt;img.width=p.photo.width;img.height=p.photo.height;img.loading="lazy";img.decoding="async";img.addEventListener("error",()=>{figure.remove();overview.classList.remove("has-photo")},{once:true});credit.append(el("span",(p.photo.caption||"Arenafoto")+" · "+p.photo.year+" · Foto: "+p.photo.author),link("Originalfoto",p.photo.source),link(p.photo.license,p.photo.licenseUrl),el("span","Nedskalert til "+p.photo.width+" px, ikke beskåret","arena-foto-versjon"));figure.append(img,credit);overview.classList.add("has-photo");overview.prepend(figure)}const stats=el("div",undefined,"arena-tall");for(const [label,value] of [["Kommende oppføringer",p.total],["Neste 7 dager",p.week],["I helgen",p.weekend],["Gratis, planlagt",p.free]]){const item=el("div");item.append(el("strong",String(value)),el("span",label));stats.append(item)}program.append(stats);if(p.categories.length){const topics=el("div",undefined,"arena-tema");for(const c of p.categories)topics.append(el("span",c.label));program.append(topics)}if(p.next.length){const upcoming=el("div",undefined,"arena-neste");upcoming.append(el("h4","Neste registrerte arrangementer"));for(const e of p.next){const row=el("div",undefined,"arena-programrad"),date=el("time",new Intl.DateTimeFormat("nb-NO",{day:"numeric",month:"short",timeZone:"UTC"}).format(new Date(e.date+"T12:00:00Z"))+(e.time?" · "+e.time:""));date.dateTime=e.date+(e.time?"T"+e.time:"");row.append(date,link(e.title,e.url),el("span",formatPrice(e)));upcoming.append(row)}program.append(upcoming)}const all=el("button","Se hele arenaprogrammet ↓","arena-alle");all.type="button";all.addEventListener("click",()=>{form.elements.period.value="all";cat.value="";form.elements.query.value="";form.elements.priceFilter.value="";form.elements.availability.value="";render();status.scrollIntoView({block:"nearest"})});program.append(all,el("p","Bygger på registrerte kalenderoppføringer, ikke en fullstendig oversikt over arenaens program. Billettstatus og pris må kontrolleres hos arrangøren.","arena-forbehold"));}
 const mapPanel=mount.querySelector("[data-map-panel]"),mapToggle=mount.querySelector("[data-map-toggle]"),mapLoad=mount.querySelector("[data-map-load]"),mapCanvas=mount.querySelector("[data-map-canvas]"),mapList=mount.querySelector("[data-map-list]"),mapStatus=mount.querySelector("[data-map-status]"),mapError=mount.querySelector("[data-map-error]");let currentGroups=[],activeMap=null,markerLayer=null,loadingMap=null;
 function selectMapVenue(name){if(!venue)return;if([...venue.options].some(o=>o.value===name)){venue.value=name;render();arenaMount?.scrollIntoView({block:"start"})}}
 function mapEntryButtons(group){const wrap=el("div",undefined,"kulturkart-valg");for(const entry of group.entries){const b=el("button",entry.name+" · "+entry.count);b.type="button";b.dataset.mapVenue=entry.name;b.addEventListener("click",()=>selectMapVenue(entry.name));wrap.append(b)}return wrap}
