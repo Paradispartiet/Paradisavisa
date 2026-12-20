@@ -2,6 +2,13 @@ import {inspectWorkQueue,validateRegister} from "./nyhetsfinner-core.mjs";
 
 export const draftSchema="paradisavisa.nyhetsfinner.privat-utkast.v1";
 
+/** Used by both command-line and browser clients. Fail closed on missing register shape. */
+export function collectExistingIds(articles,notes){
+ if(!Array.isArray(articles?.artikler)||!Array.isArray(notes))throw Error("Ugyldig artikkel- eller notisregister");
+ return [...new Set([...articles.artikler,...notes].map(r=>r?.id).filter(id=>typeof id==="string"&&id))];
+}
+
+
 /** Build a private research packet. This never creates an official article or feed entry. */
 export function buildDraftPacket(register,queue,existingIds,createdAt){
  validateRegister(register);

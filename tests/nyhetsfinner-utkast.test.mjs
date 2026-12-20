@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import {buildWorkQueue} from "../nyhetsfinner-core.mjs";
-import {buildDraftPacket,draftSchema} from "../nyhetsfinner-utkast.mjs";
+import {buildDraftPacket,draftSchema,collectExistingIds} from "../nyhetsfinner-utkast.mjs";
 const register=JSON.parse(readFileSync(new URL("../redaksjon/nyhetsfinner-kandidater.json",import.meta.url)));
 const time="2026-12-20T10:00:00Z";
 const seed=register.candidates.find(c=>c.kind!=="mulig oppdatering"&&c.sources.length);
@@ -41,3 +41,6 @@ const cliRun=packet=>{
 test("CLI oppretter kun privat utkastspakke via stdout",()=>{const r=cliRun(buildWorkQueue(register,{[cliCandidate.id]:"selected"},time));assert.equal(r.status,0,r.stderr);const p=JSON.parse(r.stdout);assert.equal(p.drafts.length,1);assert.equal(p.drafts[0].publisert,false);});
 test("CLI markerer endret kandidat med avslutningskode 2",()=>{const p=buildWorkQueue(register,{[cliCandidate.id]:"selected"},time);p.tasks[0].candidate.title+=" (testendring)";const r=cliRun(p);assert.equal(r.status,2,r.stderr);assert.deepEqual(JSON.parse(r.stdout).changed,[cliCandidate.id]);});
 test("CLI avviser ugyldig arbeidsfil med avslutningskode 1",()=>{const r=cliRun(null);assert.equal(r.status,1);assert.equal(r.stdout,"");});
+
+test("felles ID-kontroll samler og dedupliserer to registre",()=>assert.deepEqual(collectExistingIds({artikler:[{id:"a"},{id:"b"},{}]},[{id:"a"},{id:"c"},null]),["a","b","c"]));
+test("felles ID-kontroll avviser manglende eller feilformede registre",()=>{assert.throws(()=>collectExistingIds(null,[]));assert.throws(()=>collectExistingIds({artikler:[]},{notiser:[]}));});
