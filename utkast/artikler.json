@@ -1,7 +1,7 @@
 {
   "arbeidsflyt": "fortlopende",
   "beskrivelse": "Hver artikkel behandles og publiseres enkeltvis når den er faktakontrollert og godkjent. Datoen registrert angir arbeidsmappen, ikke publiseringsdato eller utgave.",
-  "oppdatert": "2026-12-13",
+  "oppdatert": "2026-12-19",
   "artikler": [
     {
       "id": "israel-regjeringsdannelse-20261203",
@@ -1082,6 +1082,50 @@
       "publisert": true,
       "publisert_dato": "2026-12-13",
       "publisert_url": "artikler/2026-12-13-guggenheim-abu-dhabi-aapner-20261212.html"
+    },
+    {
+      "id": "kjaerlighetens-signaler-20261219",
+      "tittel": "Når kjærligheten kjennes annerledes",
+      "kategori": "Feature · Vitenskap og samfunn",
+      "geografi": "utenriks",
+      "artikkel": "utkast/2026-12-19/kjaerlighetens-signaler.html",
+      "bilde": "utkast/2026-12-19/bilder/kjaerlighetens-signaler.webp",
+      "registrert": "2026-12-19",
+      "status": "publisert",
+      "faktasjekk": "godkjent",
+      "godkjent": true,
+      "publisert": true,
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "bilder/kjaerlighetens-signaler.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Viser den samme partneren gjennom to ulike opplevelsesfiltre; illustrerer forskningens spørsmål.",
+            "opphav": "Paradisavisa, KI-generert redaksjonell illustrasjon"
+          },
+          {
+            "src": "bilder/kjaerlighetens-signaler-mellombilde.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Viser fortolkningen av sammensatte kroppslige og relasjonelle signaler som en hypotese.",
+            "opphav": "Paradisavisa, KI-generert redaksjonell illustrasjon"
+          }
+        ],
+        "statistikk": {
+          "status": "dokumentert",
+          "anker": "studietall-data",
+          "begrunnelse": "Tre studier med ulikt datagrunnlag og utfall; ingen av tallene angir en bruddandel etter prevensjonsstopp.",
+          "kilder": [
+            "https://doi.org/10.1093/humupd/dmt038",
+            "https://doi.org/10.1016/j.yhbeh.2024.105546",
+            "https://doi.org/10.1038/s41598-026-56430-8"
+          ]
+        }
+      },
+      "publisert_dato": "2026-12-20",
+      "publisert_url": "artikler/2026-12-20-kjaerlighetens-signaler-20261219.html"
     }
   ]
 }

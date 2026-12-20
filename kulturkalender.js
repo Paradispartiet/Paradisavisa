@@ -7,10 +7,146 @@ const UNKNOWN_DISTRICT="__unknown__";
 function districtOptions(events,city=""){const selected=events.filter(e=>!city||e.city===city);return [...new Set(selected.map(e=>e.district).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"nb-NO")).concat(selected.some(e=>!e.district)?[UNKNOWN_DISTRICT]:[])}
 function filterEvents(events,{today=osloDate(),period="7",category="",city="",district="",venue="",query="",priceFilter="",availability=""}={}){const q=query.trim().toLocaleLowerCase("nb-NO");const range=period==="weekend"?weekendRange(today):{start:today,end:period==="all"?null:plusDays(today,Number(period)-1)};return events.filter(e=>e.date>=range.start&&(!range.end||e.date<=range.end)&&(!category||e.category===category)&&(!city||e.city===city)&&(!venue||e.venue===venue)&&(!district||(district===UNKNOWN_DISTRICT?!e.district:e.district===district))&&(!priceFilter||priceFilter==="free"&&e.price===0)&&(!availability||e.status==="planlagt")&&(!q||[e.title,e.venue,e.city,e.category,e.district||""].join(" ").toLocaleLowerCase("nb-NO").includes(q))).sort((a,b)=>(a.date+(a.time||"99:99")).localeCompare(b.date+(b.time||"99:99")))}
 function groupCounts(events,field){const counts=new Map();for(const e of events){const value=e[field];if(typeof value==="string"&&value.trim())counts.set(value,(counts.get(value)||0)+1)}return [...counts].map(([label,count])=>({label,count})).sort((a,b)=>b.count-a.count||a.label.localeCompare(b.label,"nb-NO"))}
-function venueProfile(events,{today=osloDate(),venue="",city="",district=""}={}){if(!venue)return null;const all=filterEvents(events,{today,period:"all",venue,city,district});const week=filterEvents(all,{today,period:"7"});const weekend=filterEvents(all,{today,period:"weekend"});return {name:venue,total:all.length,week:week.length,weekend:weekend.length,free:all.filter(e=>e.price===0&&e.status==="planlagt").length,places:[...new Set(all.map(e=>[e.district,e.city].filter(Boolean).join(", ")).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"nb-NO")),categories:groupCounts(all,"category"),next:all.filter(e=>e.status==="planlagt").slice(0,3)}}
+function venueProfile(events,{today=osloDate(),venue="",city="",district=""}={}){if(!venue)return null;const all=filterEvents(events,{today,period:"all",venue,city,district});const week=filterEvents(all,{today,period:"7"});const weekend=filterEvents(all,{today,period:"weekend"});return {name:venue,photo:all.length&&all.every(e=>e.city==="Oslo")?arenaPhoto(venue,"Oslo"):null,total:all.length,week:week.length,weekend:weekend.length,free:all.filter(e=>e.price===0&&e.status==="planlagt").length,places:[...new Set(all.map(e=>[e.district,e.city].filter(Boolean).join(", ")).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"nb-NO")),categories:groupCounts(all,"category"),next:all.filter(e=>e.status==="planlagt").slice(0,3)}}
+const MAP_PLACES=[{"id":"opera","name":"Operaen","lat":59.90748,"lon":10.75268,"venues":["Operaen – Hovedscenen","Operaen – Formidlingssenteret","Operaen, Hovedscenen","Operaen, Scene 2"],"source":"https://mapcarta.com/25730492"},{"id":"nasjonalmuseet","name":"Nasjonalmuseet","lat":59.911678,"lon":10.728665,"venues":["Nasjonalmuseet"],"source":"https://www.wikidata.org/wiki/Q112339532"},{"id":"teknisk","name":"Norsk Teknisk Museum","lat":59.967029,"lon":10.78344,"venues":["Norsk Teknisk Museum"],"source":"https://www.coe.int/en/web/cultural-routes/-/norwegian-museum-of-science-and-technology"},{"id":"cinemateket","name":"Cinemateket","lat":59.90953,"lon":10.74572,"venues":["Cinemateket – Tancred","Cinemateket – Lillebil"],"source":"https://mapcarta.com/N2555016576"},{"id":"rockefeller","name":"Rockefeller","lat":59.9161,"lon":10.75028,"venues":["Rockefeller"],"source":"https://mapcarta.com/26226588"},{"id":"john-dee","name":"John Dee","lat":59.91584,"lon":10.7502,"venues":["John Dee"],"source":"https://mapcarta.com/26226592"},{"id":"sentrum-scene","name":"Sentrum Scene","lat":59.91548,"lon":10.75178,"venues":["Sentrum Scene"],"source":"https://mapcarta.com/26226586"},{"id":"parkteatret","name":"Parkteatret","lat":59.92362,"lon":10.75835,"venues":["Parkteatret"],"source":"https://mapcarta.com/no/N838853686"},{"id":"cosmopolite","name":"Soria Moria – Cosmopolite / Torshovteatret","lat":59.93611,"lon":10.76566,"venues":["Cosmopolite","Torshovteatret"],"source":"https://ibsenstage.hf.uio.no/pages/venue/12427"},{"id":"victoria","name":"Victoria Nasjonal jazzscene","lat":59.91411,"lon":10.73819,"venues":["Victoria Nasjonal jazzscene"],"source":"https://mapcarta.com/no/N5141613754"},{"id":"nasjonalbiblioteket","name":"Nasjonalbiblioteket","lat":59.91406,"lon":10.71758,"venues":["Nasjonalbiblioteket"],"source":"https://mapcarta.com/W25409857"},{"id":"arkitektur","name":"Nasjonalmuseet – Arkitektur","lat":59.90876,"lon":10.74023,"venues":["Nasjonalmuseet – Arkitektur"],"source":"https://no.geoview.info/nasjonalmuseet_arkitektur%2C855363455n"},{"id":"nationaltheatret","name":"Nationaltheatret","lat":59.91417,"lon":10.73492,"venues":["Nationaltheatret","Nationaltheatret, Hovedscenen","Nationaltheatret, Amfiscenen","Nationaltheatret, Kongelosjen","Nationaltheatret, Vestibyle"],"source":"https://ibsenstage.hf.uio.no/pages/venue/11737"},{"id":"litteraturhuset","name":"Litteraturhuset","lat":59.92043,"lon":10.72867,"venues":["Litteraturhuset"],"source":"https://mapcarta.com/W107919316"},{"id":"dansens-hus","name":"Dansens Hus","lat":59.92154,"lon":10.75227,"venues":["Dansens Hus, Hovedscenen","Dansens Hus, Studioscenen"],"source":"https://dh-ibsenstage.hf.uio.no/pages/venue/15074"},{"id":"munch","name":"MUNCH","lat":59.905624,"lon":10.755155,"venues":["MUNCH","MUNCH, 9. etasje","MUNCH, 10. etasje","MUNCH, Toppsal"],"source":"https://mapy.com/en/?id=148573003&source=osm"},{"id":"arbeidermuseet","name":"Arbeidermuseet","lat":59.930903,"lon":10.755722,"venues":["Arbeidermuseet, Sagveien 28"],"source":"https://commons.wikimedia.org/wiki/Category%3AArbeidermuseet%2C_Oslo"},{"id":"frogner-hovedgard","name":"Frogner hovedgård","lat":59.92441,"lon":10.70299,"venues":["Frogner hovedgård"],"source":"https://mapcarta.com/no/W133318097"},{"id":"jordal-amfi","name":"Jordal Amfi","lat":59.9111,"lon":10.7841,"venues":["Jordal Amfi"],"source":"https://lokalhistoriewiki.no/wiki/Nye_Jordal_Amfi_%282020%E2%80%93%29"},{"id":"oslo-konserthus","name":"Oslo Konserthus","lat":59.91298,"lon":10.72991,"venues":["Oslo Konserthus","Oslo Konserthus, Lille sal","Oslo Konserthus, Store sal"],"source":"https://www.geonames.org/11844220/oslo-konserthus.html"},{"id":"det-norske-teatret","name":"Det Norske Teatret","lat":59.915219,"lon":10.738625,"venues":["Det Norske Teatret, Hovudscenen","Det Norske Teatret, Scene 2","Det Norske Teatret, Scene 3"],"source":"https://www.outdooractive.com/en/poi/oslo/det-norske-teatret/807638341/"},{"id":"oslo-spektrum","name":"Oslo Spektrum","lat":59.912944,"lon":10.754639,"venues":["Oslo Spektrum"],"source":"https://en.wikipedia.org/wiki/Oslo_Spektrum"},{"id":"grorud-kirke","name":"Grorud kirke","lat":59.95779,"lon":10.88464,"venues":["Grorud kirke"],"source":"https://stadnamn.kartverket.no/fakta/65491"},{"id":"nordstrand-kirke","name":"Nordstrand kirke","lat":59.85925,"lon":10.80265,"venues":["Nordstrand kirke"],"source":"https://stadnamn.kartverket.no/fakta/915148"},{"id":"ullern-kirke","name":"Ullern kirke","lat":59.92568,"lon":10.65474,"venues":["Ullern kirke"],"source":"https://lokalhistoriewiki.no/wiki/Ullern_kirke"},{"id":"oslo-ladegard","name":"Oslo ladegård","lat":59.90607,"lon":10.76759,"venues":["Oslo ladegård, Oslo gate 13"],"source":"https://www.geonames.org/11817641/oslo-ladegard.html"},{"id":"radhuset","name":"Oslo rådhus","lat":59.911828,"lon":10.733672,"venues":["Rådhushallen"],"source":"https://www.visitoslofjorden.no/attraksjoner-i-oslo-og-oslofjorden/2019/2/19/rdhuset"},{"id":"spikersuppa","name":"Spikersuppa","lat":59.91405,"lon":10.73598,"venues":["Spikersuppa"],"source":"https://allemannsdata.com/wiki/sted/59.91405/10.73598/?navn=Spikersuppa&section=geography"},{"id":"riksscena","name":"Riksscena (Schouskvartalet)","lat":59.918947,"lon":10.760475,"venues":["Riksscena"],"source":"https://commons.wikimedia.org/wiki/Category%3ASchous_Bryggeri","locationSource":"https://riksscena.no/ditt-besoek"}];
+// Photos are local, reviewed Commons derivatives. Each credit links the original and license.
+const ARENA_PHOTOS=Object.freeze({
+  "opera": {
+    "src": "assets/kulturarenaer/opera.jpg",
+    "title": "Oslo Opera house exterior in 2010.jpg",
+    "author": "JopkeB",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Oslo_Opera_house_exterior_in_2010.jpg",
+    "year": 2010,
+    "alt": "Operahuset ved Bjørvika",
+    "width": 960,
+    "height": 541,
+    "version": "Wikimedia Commons, nedskalert til 960 px; ikke beskåret"
+  },
+  "nationaltheatret": {
+    "src": "assets/kulturarenaer/nationaltheatret.jpg",
+    "title": "Nationaltheatret, Oslo.jpg",
+    "author": "Yair-haklai",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Nationaltheatret%2C_Oslo.jpg",
+    "year": 2010,
+    "alt": "Nationaltheatrets bygning i Oslo",
+    "width": 960,
+    "height": 720,
+    "version": "Wikimedia Commons, nedskalert til 960 px; ikke beskåret"
+  },
+  "nasjonalmuseet": {
+    "src": "assets/kulturarenaer/nasjonalmuseet.jpg",
+    "title": "Nasjonalmuseet Oslo 2022-08-17 01.jpg",
+    "author": "Leonhard Lenz",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Nasjonalmuseet_Oslo_2022-08-17_01.jpg",
+    "year": 2022,
+    "alt": "Nasjonalmuseets fasade ved Dronning Mauds gate",
+    "width": 960,
+    "height": 643,
+    "version": "Wikimedia Commons, nedskalert til 960 px; ikke beskåret"
+  },
+  "munch": {
+    "src": "assets/kulturarenaer/munch.jpg",
+    "title": "MUNCH Munch Museum Oslo opened 22 October 2021.jpg",
+    "author": "Helge Høifødt",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:MUNCH_Munch_Museum_Oslo_opened_22_October_2021.jpg",
+    "year": 2021,
+    "alt": "MUNCH i Bjørvika på åpningsdagen",
+    "width": 960,
+    "height": 641,
+    "version": "Wikimedia Commons, nedskalert til 960 px; ikke beskåret"
+  },
+  "litteraturhuset": {
+    "src": "assets/kulturarenaer/litteraturhuset.jpg",
+    "title": "Litteraturhuset Oslo (2022).jpg",
+    "author": "Premeditated",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Litteraturhuset_Oslo_(2022).jpg",
+    "year": 2022,
+    "alt": "Litteraturhuset i Wergelandsveien",
+    "width": 960,
+    "height": 720,
+    "version": "Wikimedia Commons, nedskalert til 960 px; ikke beskåret"
+  },
+  "teknisk": {
+    "src": "assets/kulturarenaer/teknisk.jpg",
+    "title": "Norsk Teknisk Museum TRS 070501 011.jpg",
+    "author": "Trond Strandsberg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Norsk_Teknisk_Museum_TRS_070501_011.jpg",
+    "year": 2007,
+    "alt": "Norsk Teknisk Museum på Kjelsås",
+    "width": 960,
+    "height": 640,
+    "version": "Wikimedia Commons, nedskalert til 960 px; ikke beskåret"
+  },
+  "dansens-hus": {
+    "src": "assets/kulturarenaer/dansens-hus.jpg",
+    "title": "Dansens hus oslo.jpg",
+    "author": "Brage.aronsen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Dansens_hus_oslo.jpg",
+    "year": 2014,
+    "alt": "Dansens Hus ved Vulkan",
+    "width": 960,
+    "height": 636,
+    "version": "Wikimedia Commons, nedskalert til 960 px; ikke beskåret"
+  },
+  "jordal-amfi": {
+    "src": "assets/kulturarenaer/jordal-amfi.jpg",
+    "title": "Jordal amfi åpnet 2020 med første del av Jordal park foran.jpg",
+    "author": "Helge Høifødt",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Jordal_amfi_%C3%A5pnet_2020_med_f%C3%B8rste_del_av_Jordal_park_foran.jpg",
+    "year": 2020,
+    "alt": "Nye Jordal Amfi med Jordal park foran",
+    "width": 960,
+    "height": 577,
+    "version": "Wikimedia Commons, nedskalert til 960 px; ikke beskåret"
+  },
+  "frogner-hovedgard": {
+    "src": "assets/kulturarenaer/frogner-hovedgard.jpg",
+    "title": "Frogner Hovedgård.jpg",
+    "author": "Vanasan",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Frogner_Hovedg%C3%A5rd.jpg",
+    "year": 2024,
+    "alt": "Frogner hovedgård",
+    "width": 960,
+    "height": 720,
+    "version": "Wikimedia Commons, nedskalert til 960 px; ikke beskåret"
+  },
+  "oslo-konserthus": {
+    "src": "assets/kulturarenaer/oslo-konserthus.jpg",
+    "title": "Oslo konserthus 20150914.jpg",
+    "author": "Ssu",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Oslo_konserthus_20150914.jpg",
+    "year": 2015,
+    "alt": "Oslo Konserthus i Vika",
+    "width": 960,
+    "height": 720,
+    "version": "Wikimedia Commons, nedskalert til 960 px; ikke beskåret"
+  }
+});
+function arenaPhoto(name,city){if(city!=="Oslo")return null;const place=MAP_PLACES.find(p=>p.venues.includes(name));return place&&Object.prototype.hasOwnProperty.call(ARENA_PHOTOS,place.id)?ARENA_PHOTOS[place.id]:null}
+function mapGroups(events){const index=new Map();for(const place of MAP_PLACES)for(const name of place.venues)index.set(name,place);const groups=new Map();for(const e of events){const place=e.city==="Oslo"?index.get(e.venue):null;if(!place)continue;if(!groups.has(place.id))groups.set(place.id,{...place,count:0,entries:new Map()});const g=groups.get(place.id);g.count++;g.entries.set(e.venue,(g.entries.get(e.venue)||0)+1)}return [...groups.values()].map(g=>({...g,entries:[...g.entries].map(([name,count])=>({name,count}))})).sort((a,b)=>b.count-a.count||a.name.localeCompare(b.name,"nb-NO"))}
 function safeUrl(s){try{const u=new URL(s);return u.protocol==="https:"?u.href:null}catch{return null}}
 function formatPrice(e){if(e.price===0)return "Gratis";if(Number.isFinite(e.price)&&e.price>0)return e.price+" kr";if(e.priceBasis==="adult-from"&&Number.isFinite(e.priceFrom)&&e.priceFrom>0)return "Voksen fra "+e.priceFrom+" kr";if(Number.isFinite(e.priceFrom)&&Number.isFinite(e.priceTo)&&e.priceTo>=e.priceFrom){if(e.priceFrom===0)return "0–"+e.priceTo+" kr · avhenger av billettkategori";return e.priceFrom===e.priceTo?e.priceFrom+" kr":e.priceFrom+"–"+e.priceTo+" kr"}if(Number.isFinite(e.priceFrom)&&e.priceFrom>0)return "Fra "+e.priceFrom+" kr";return "Pris ikke oppgitt"}
-if(typeof module!=="undefined")module.exports={osloDate,plusDays,filterEvents,safeUrl,districtOptions,UNKNOWN_DISTRICT,formatPrice,groupCounts,weekendRange,venueProfile};
+if(typeof module!=="undefined")module.exports={osloDate,plusDays,filterEvents,safeUrl,districtOptions,UNKNOWN_DISTRICT,formatPrice,groupCounts,weekendRange,venueProfile,mapGroups,MAP_PLACES,arenaPhoto,ARENA_PHOTOS};
 if(!root.document)return;
 const d=root.document, mount=d.querySelector("[data-kalender]");if(!mount)return;
 const el=(tag,text,cls)=>{const n=d.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n};
@@ -32,8 +168,16 @@ for(const b of mount.querySelectorAll("[data-free]"))b.addEventListener("click",
 for(const b of mount.querySelectorAll("[data-view]"))b.addEventListener("click",()=>{const mode=b.dataset.view;list.dataset.view=mode;for(const other of mount.querySelectorAll("[data-view]"))other.setAttribute("aria-pressed",String(other.dataset.view===mode));});
 mount.querySelector("[data-reset]")?.addEventListener("click",()=>{form.reset();if(mount.dataset.city)city.value=mount.dataset.city;syncDistricts();if(district)district.value="";syncVenues();if(venue)venue.value="";renderDiscovery();render()});
 const arenaMount=mount.querySelector("[data-arena-profile]");
-function renderArena(){if(!arenaMount)return;const p=venueProfile(data.events,{venue:venue?.value||"",city:city.value,district:district?.value||""});arenaMount.replaceChildren();arenaMount.hidden=!p;if(!p)return;const top=el("div",undefined,"arena-profil-top"),heading=el("div");heading.append(el("p","KULTURARENA / PROGRAM","lokal-kicker"),el("h3",p.name),el("p",p.places.join(" · ")||"Område ikke registrert","arena-omrade"));const back=el("button","Alle arenaer","arena-tilbake");back.type="button";back.addEventListener("click",()=>{venue.value="";render();venue.focus()});top.append(heading,back);arenaMount.append(top);const stats=el("div",undefined,"arena-tall");for(const [label,value] of [["Kommende oppføringer",p.total],["Neste 7 dager",p.week],["I helgen",p.weekend],["Gratis, planlagt",p.free]]){const item=el("div");item.append(el("strong",String(value)),el("span",label));stats.append(item)}arenaMount.append(stats);if(p.categories.length){const topics=el("div",undefined,"arena-tema");for(const c of p.categories)topics.append(el("span",c.label));arenaMount.append(topics)}if(p.next.length){const upcoming=el("div",undefined,"arena-neste");upcoming.append(el("h4","Neste registrerte arrangementer"));for(const e of p.next){const row=el("div",undefined,"arena-programrad"),date=el("time",new Intl.DateTimeFormat("nb-NO",{day:"numeric",month:"short",timeZone:"UTC"}).format(new Date(e.date+"T12:00:00Z"))+(e.time?" · "+e.time:""));date.dateTime=e.date+(e.time?"T"+e.time:"");row.append(date,link(e.title,e.url),el("span",formatPrice(e)));upcoming.append(row)}arenaMount.append(upcoming)}const all=el("button","Se hele arenaprogrammet ↓","arena-alle");all.type="button";all.addEventListener("click",()=>{form.elements.period.value="all";cat.value="";form.elements.query.value="";form.elements.priceFilter.value="";form.elements.availability.value="";render();status.scrollIntoView({block:"nearest"})});arenaMount.append(all,el("p","Bygger på registrerte kalenderoppføringer, ikke en fullstendig oversikt over arenaens program. Billettstatus og pris må kontrolleres hos arrangøren.","arena-forbehold"));}
-function render(){syncQuick();renderArena();const filtered=filterEvents(data.events,{period:form.elements.period.value,category:cat.value,city:city.value,district:district?.value||"",venue:venue?.value||"",query:form.elements.query.value,priceFilter:form.elements.priceFilter.value,availability:form.elements.availability.value});list.replaceChildren();status.textContent=filtered.length+" oppføringer · "+data.coverage+" Sist kildekontroll "+data.checked+".";
+function renderArena(){if(!arenaMount)return;const p=venueProfile(data.events,{venue:venue?.value||"",city:city.value,district:district?.value||""});arenaMount.replaceChildren();arenaMount.hidden=!p;if(!p)return;const top=el("div",undefined,"arena-profil-top"),heading=el("div");heading.append(el("p","KULTURARENA / PROGRAM","lokal-kicker"),el("h3",p.name),el("p",p.places.join(" · ")||"Område ikke registrert","arena-omrade"));const back=el("button","Alle arenaer","arena-tilbake");back.type="button";back.addEventListener("click",()=>{venue.value="";render();venue.focus()});top.append(heading,back);arenaMount.append(top);const overview=el("div",undefined,"arena-oversikt"),program=el("div",undefined,"arena-programoversikt");overview.append(program);arenaMount.append(overview);if(p.photo){const figure=el("figure",undefined,"arena-foto"),img=el("img"),credit=el("figcaption");img.src=p.photo.src;img.alt=p.photo.alt;img.width=p.photo.width;img.height=p.photo.height;img.loading="lazy";img.decoding="async";img.addEventListener("error",()=>{figure.remove();overview.classList.remove("has-photo")},{once:true});credit.append(el("span","Arenafoto · "+p.photo.year+" · "+p.photo.author),link("Original",p.photo.source),link(p.photo.license,p.photo.licenseUrl),el("span","Nedskalert, ikke beskåret","arena-foto-versjon"));figure.append(img,credit);overview.classList.add("has-photo");overview.prepend(figure)}const stats=el("div",undefined,"arena-tall");for(const [label,value] of [["Kommende oppføringer",p.total],["Neste 7 dager",p.week],["I helgen",p.weekend],["Gratis, planlagt",p.free]]){const item=el("div");item.append(el("strong",String(value)),el("span",label));stats.append(item)}program.append(stats);if(p.categories.length){const topics=el("div",undefined,"arena-tema");for(const c of p.categories)topics.append(el("span",c.label));program.append(topics)}if(p.next.length){const upcoming=el("div",undefined,"arena-neste");upcoming.append(el("h4","Neste registrerte arrangementer"));for(const e of p.next){const row=el("div",undefined,"arena-programrad"),date=el("time",new Intl.DateTimeFormat("nb-NO",{day:"numeric",month:"short",timeZone:"UTC"}).format(new Date(e.date+"T12:00:00Z"))+(e.time?" · "+e.time:""));date.dateTime=e.date+(e.time?"T"+e.time:"");row.append(date,link(e.title,e.url),el("span",formatPrice(e)));upcoming.append(row)}program.append(upcoming)}const all=el("button","Se hele arenaprogrammet ↓","arena-alle");all.type="button";all.addEventListener("click",()=>{form.elements.period.value="all";cat.value="";form.elements.query.value="";form.elements.priceFilter.value="";form.elements.availability.value="";render();status.scrollIntoView({block:"nearest"})});program.append(all,el("p","Bygger på registrerte kalenderoppføringer, ikke en fullstendig oversikt over arenaens program. Billettstatus og pris må kontrolleres hos arrangøren.","arena-forbehold"));}
+const mapPanel=mount.querySelector("[data-map-panel]"),mapToggle=mount.querySelector("[data-map-toggle]"),mapLoad=mount.querySelector("[data-map-load]"),mapCanvas=mount.querySelector("[data-map-canvas]"),mapList=mount.querySelector("[data-map-list]"),mapStatus=mount.querySelector("[data-map-status]"),mapError=mount.querySelector("[data-map-error]");let currentGroups=[],activeMap=null,markerLayer=null,loadingMap=null;
+function selectMapVenue(name){if(!venue)return;if([...venue.options].some(o=>o.value===name)){venue.value=name;render();arenaMount?.scrollIntoView({block:"start"})}}
+function mapEntryButtons(group){const wrap=el("div",undefined,"kulturkart-valg");for(const entry of group.entries){const b=el("button",entry.name+" · "+entry.count);b.type="button";b.dataset.mapVenue=entry.name;b.addEventListener("click",()=>selectMapVenue(entry.name));wrap.append(b)}return wrap}
+function updateMapMarkers(){if(!activeMap||!markerLayer||mapPanel.hidden)return;markerLayer.clearLayers();const points=[];for(const g of currentGroups){const icon=root.L.divIcon({className:"kulturkart-pin",html:String(g.count),iconSize:[32,32],iconAnchor:[16,16]});const marker=root.L.marker([g.lat,g.lon],{icon,title:g.name,alt:g.name,keyboard:true});const content=el("div",undefined,"kulturkart-popup");content.append(el("strong",g.name),mapEntryButtons(g));marker.bindPopup(content);marker.addTo(markerLayer);points.push([g.lat,g.lon])}if(points.length===1)activeMap.setView(points[0],15);else if(points.length>1)activeMap.fitBounds(points,{padding:[30,30],maxZoom:15});else activeMap.setView([59.92,10.75],12)}
+function renderMap(events){if(!mapPanel)return;currentGroups=mapGroups(events);const covered=currentGroups.reduce((n,g)=>n+g.count,0);mapStatus.textContent=covered+" av "+events.length+" oppføringer kan kartfestes · "+currentGroups.length+" steder";mapList.replaceChildren();for(const g of currentGroups){const item=el("div",undefined,"kulturkart-arena");item.append(el("strong",g.name),mapEntryButtons(g),link("Koordinatkilde",g.source));if(g.locationSource)item.append(link("Arenaens adresse",g.locationSource));mapList.append(item)}if(!currentGroups.length)mapList.append(el("p","Ingen kartfestede arenaer i dette utvalget."));updateMapMarkers()}
+mapToggle?.addEventListener("click",()=>{mapPanel.hidden=!mapPanel.hidden;mapToggle.setAttribute("aria-expanded",String(!mapPanel.hidden));if(activeMap&&!mapPanel.hidden){activeMap.invalidateSize();updateMapMarkers()}});
+function loadLeaflet(){if(loadingMap)return loadingMap;loadingMap=new Promise((resolve,reject)=>{const style=d.createElement("link");style.rel="stylesheet";style.href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css";style.integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=";style.crossOrigin="anonymous";const script=d.createElement("script");script.src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js";script.integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=";script.crossOrigin="anonymous";let cssReady=false,jsReady=!!root.L,settled=false;const finish=()=>{if(!settled&&cssReady&&jsReady){settled=true;root.clearTimeout(timeout);resolve()}};const fail=()=>{if(settled)return;settled=true;root.clearTimeout(timeout);style.remove();script.remove();reject(Error("Kartbibliotek utilgjengelig"))};const timeout=root.setTimeout(fail,12000);style.onload=()=>{cssReady=true;finish()};style.onerror=fail;script.onload=()=>{jsReady=!!root.L;jsReady?finish():fail()};script.onerror=fail;d.head.append(style);if(!jsReady)d.head.append(script)}).catch(error=>{loadingMap=null;throw error});return loadingMap}
+mapLoad?.addEventListener("click",async()=>{if(activeMap)return;mapLoad.disabled=true;mapLoad.textContent="Laster kart…";mapError.hidden=true;try{await loadLeaflet();mapCanvas.hidden=false;activeMap=root.L.map(mapCanvas,{scrollWheelZoom:false}).setView([59.92,10.75],12);const tiles=root.L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'});tiles.on("tileerror",()=>{mapError.hidden=false});tiles.addTo(activeMap);markerLayer=root.L.layerGroup().addTo(activeMap);activeMap.invalidateSize();updateMapMarkers();mapLoad.textContent="Kart lastet"}catch{if(activeMap){activeMap.remove();activeMap=null;markerLayer=null}mapCanvas.hidden=true;mapError.hidden=false;mapLoad.disabled=false;mapLoad.textContent="Prøv kartet igjen"}});
+function render(){syncQuick();renderArena();const filtered=filterEvents(data.events,{period:form.elements.period.value,category:cat.value,city:city.value,district:district?.value||"",venue:venue?.value||"",query:form.elements.query.value,priceFilter:form.elements.priceFilter.value,availability:form.elements.availability.value});renderMap(filtered);list.replaceChildren();status.textContent=filtered.length+" oppføringer · "+data.coverage+" Sist kildekontroll "+data.checked+".";
 if(!filtered.length){list.append(el("p","Ingen registrerte arrangementer i dette utvalget. Prøv en annen dato, kategori eller bydel. Sjekk arrangørkildene nedenfor."));return}
 let lastDate="";
 for(const e of filtered){if(e.date!==lastDate){lastDate=e.date;const day=el("h3",undefined,"kalender-dag");const label=el("time",new Intl.DateTimeFormat("nb-NO",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"UTC"}).format(new Date(e.date+"T12:00:00Z")));label.dateTime=e.date;day.append(label);list.append(day)}const card=el("article",undefined,"kalender-kort");const date=new Date(e.date+"T12:00:00Z"),dateRow=el("div",undefined,"kalender-dato"),tile=el("span",undefined,"dato-tall"),month=el("small",new Intl.DateTimeFormat("nb-NO",{month:"short",timeZone:"UTC"}).format(date));tile.append(d.createTextNode(String(date.getUTCDate())),month);tile.setAttribute("aria-hidden","true");const time=el("time",new Intl.DateTimeFormat("nb-NO",{weekday:"long",day:"numeric",month:"long",timeZone:"UTC"}).format(date)+(e.time?" · "+e.time+(e.endTime?"–"+e.endTime:""):" · tid hos arrangør"));time.dateTime=e.date+(e.time?"T"+e.time:"");dateRow.append(tile,time);const venueLine=el("p",undefined,"kalender-arenalinje");if(venue&&e.venue){const b=el("button",e.venue,"kalender-arenalenke");b.type="button";b.addEventListener("click",()=>{if(!mount.dataset.city&&city.value!==e.city){city.value=e.city;syncDistricts();if(district)district.value="";syncVenues();renderDiscovery()}venue.value=e.venue;render();arenaMount?.scrollIntoView({block:"start"})});venueLine.append(b);if(e.district)venueLine.append(d.createTextNode(" · "+e.district));}else venueLine.textContent=e.venue+(e.district?" · "+e.district:"");card.append(dateRow,el("p",e.category+" · "+e.city,"kalender-meta"),el("h3",e.title),venueLine,el("p",formatPrice(e),"kalender-pris"),el("p",e.status==="avlyst"?"Avlyst":e.status==="utsolgt"?"Utsolgt":"Billettstatus ikke kontrollert"));if(e.priceNote||e.price===0||e.timeNote){const details=el("details"),summary=el("summary","Pris- og programdetaljer");details.append(summary);if(e.priceNote)details.append(el("p",e.priceNote));else if(e.price===0)details.append(el("p","Sjekk eventuelle billettkrav."));if(e.timeNote)details.append(el("p",e.timeNote));card.append(details)}card.append(link("Program / billetter – "+e.source+" ↗",e.url));list.append(card)}}

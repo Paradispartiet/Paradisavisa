@@ -1,5 +1,5 @@
 # Paradisavisa – redaksjonell bildehåndbok
-**Versjon:** 2.2 · **Dato:** 9. desember 2026 · **Bruk:** intern redaksjonell standard
+**Versjon:** 2.3 · **Dato:** 19. desember 2026 · **Bruk:** intern redaksjonell standard
 
 > **Hovedregel:** Ett gjennomarbeidet motiv med ekte rom, lys og mening er bedre enn ti ikoner. Illustrasjonen skal vise idéen – ikke skrive den. Et bilde som er godkjent i samtalen, skal publiseres som den faktiske godkjente bildefilen; et nytt SVG-utkast er ikke samme bilde.
 
@@ -152,14 +152,14 @@ Les hele artikkelen og velg sammenhenger der et bilde kan tilføre innsikt. Finn
 - **Unngå:** Unngå oppdiktede kulturverk, kopier av beskyttet kunst eller KI-tekst på plakater.
 
 ## 2A. Hovedbilde og symbolmettet sekundærbilde – generell regel
-Dette er to **ulike redaksjonelle oppgaver** og skal planlegges separat når en sak har både hovedbilde og sekundærbilde.
+Dette er to **ulike redaksjonelle oppgaver** og skal planlegges separat i alle nye fullartikler. Minst to selvstendige bilder er obligatorisk: hovedbildet presenterer sakens kjerne, og minst ett mellombilde tilfører ny journalistisk innsikt. Notiser følger egen notisrutine. To utsnitt av samme bilde, logoer, ikoner og dekor teller ikke. Kildebelagt statistikk og datagrafikk planlegges i tillegg etter artikkelstandarden. Før produksjon: Hva sier artikkelen, og hva skal hvert bilde si som det andre ikke sier?
 
 - **Hovedbilde:** Et umiddelbart lesbart og saklig hovedmotiv. Det skal først og fremst vise hvem, hva eller hvor, med mange artikkelspesifikke, integrerte referanser og tydelig visuelt hierarki. Dette er det foretrukne motivet til forsidekort og deling.
-- **Sekundærbilde:** En **symbolmettet, flerlaget redaksjonell analyseillustrasjon** som samler **artikkelens hovedbudskap og de forskjellige vesentlige elementene i saken** i én helhetlig komposisjon. Bildet skal gi en rikere lesning enn hovedbildet: konfliktlinjer, årsaker, konsekvenser, kontraster, historikk og ettermæle kan få hver sine meningsbærende visuelle tegn.
+- **Sekundærbilde:** Ved analyse og meningsstoff gjerne en **symbolmettet, flerlaget redaksjonell analyseillustrasjon** som samler **artikkelens hovedbudskap og de forskjellige vesentlige elementene i saken** i én helhetlig komposisjon. Bildet skal gi en rikere lesning enn hovedbildet: konfliktlinjer, årsaker, konsekvenser, kontraster, historikk og ettermæle kan få hver sine meningsbærende visuelle tegn. I nyhet, reportasje og intervju kan et selvstendig autentisk foto eller en faktatro illustrasjon være mer opplysende enn en symbolsk syntese.
 - **Komposisjon:** Også det symbolske sekundærbildet må ha et tydelig hovedmotiv, fokushierarki og dybde i forgrunn, mellomgrunn og bakgrunn. Bruk flere relevante elementer når saken krever det; ikke et vilkårlig maksimum på fire. Hvert element må tilføre journalistisk mening og kunne forklares med artikkelen.
 - **Stil:** Gjerne detaljrik, filmatisk og naturtro redaksjonell fotomontasje eller kunstnerisk illustrasjon – **ikke** flat kollasj, ikonplakat eller infografikk. Symbolene skal inngå i et troverdig visuelt rom, og motivet skal fungere også uten innbakte ord.
 - **Etikk:** Skill dokumenterte fakta fra fortolkning. Oppdiktede møtescener, påståtte handlinger, dommer, skandaler, ukorrekte flagg og misvisende personframstillinger er ikke tillatt. Konstruerte scener merkes «KI-assistert redaksjonell illustrasjon. Ikke dokumentarfotografi».
-- **Arbeidsrekkefølge:** Skriv og kontroller artikkelen først. Lag/velg hovedbildet. Utform deretter sekundærbildet som en egen, artikkelspesifikk symbolsk syntese. Vis begge bilder i full størrelse; få separat godkjenning og publiser **akkurat de godkjente bildefilene**, ikke nytegnede SVG-erstatninger.
+- **Arbeidsrekkefølge:** Skriv og kontroller artikkelen først. Lag/velg hovedbildet. Utform deretter sekundærbildet med et eget artikkelspesifikt motiv, som en symbolsk syntese dersom det passer sjangeren. Vis begge bilder i full størrelse; få separat godkjenning og publiser **akkurat de godkjente bildefilene**, ikke nytegnede SVG-erstatninger.
 - **Integrasjon:** Begge filer får egen alt-tekst, relevant bildetekst og reell filbane. Hovedbildet brukes normalt til `og:image`, `twitter:image` og forsidekort; sekundærbildet plasseres i selve artikkelens naturlige leseflyt. Valg om å bytte disse rollene krever uttrykkelig redaksjonell beslutning.
 - **Kontroll:** Sjekk at begge bilder finnes i repositoriet, at alle lenker er korrekte, at fullformat og mobilutsnitt fungerer og at GitHub Pages viser eksakt godkjent fil.
 
@@ -210,7 +210,7 @@ Denne metoden brukes **før selve bildeprompten**, spesielt for analyse, politik
 **Beslutningsregel:** Når man er usikker på enda et symbol, kontroller det mot artikkelens innhold og komposisjonen. Bildet skal invitere til tolkning, mens artikkelen leverer fakta og nyanser.
 
 ## 5. Arbeidsflyt med publiseringssperre
-1. **Brief:** Velg kategori, hovedidé, sentralt motiv, sekundære symboler, feil som må unngås og bildetype.
+1. **Brief:** Velg kategori, primærsjanger, hovedidé, to selvstendige bildemotiver og deres ulike journalistiske funksjoner, sekundære symboler, feil som må unngås og bildetype.
 2. **Referanse:** Finn autentiske, lisensierte foto ved nyhetshendelser; ellers velg en kunstnerisk illustrasjon som ikke utgir seg for å være foto.
 3. **Generering:** Lag først ett helhetlig hovedmotiv. Revider idé og komposisjon, ikke bare legg på flere symboler.
 4. **Redaksjonell vurdering:** Vis faktisk bildefil i full størrelse og som utsnitt på mobil. Behold en tydelig versjon/status: foreslått, til revisjon eller godkjent.
