@@ -62,13 +62,13 @@ Et utkast kan ha disse statusene: `utkast` (under arbeid), `arkivert` (ikke prio
 Skriptet `scripts/publiser-artikkel.cjs` klargjør **én** artikkel i en lokal arbeidskopi. Det publiserer **ikke** automatisk på GitHub og kjører aldri over alle utkast.
 
 1. Gjør ferdig journalistisk faktakontroll og korrektur. Ingen metadataflagg kan erstatte dette arbeidet.
-2. Godkjenn individuelt i `utkast/artikler.json`: `status: "godkjent"`, `godkjent: true`, `faktasjekk: "godkjent"`. De øvrige sakene skal beholde sine statuser.
+2. Fyll ut kvalitetskortet etter [artikkelstandarden](redaksjon/ARTIKKELSTANDARD.md#maskinlesbart-kvalitetskort) og kjør `node scripts/artikkelkvalitet.cjs <artikkel-id>`. Godkjenn individuelt i `utkast/artikler.json`: `status: "godkjent"`, `godkjent: true`, `faktasjekk: "godkjent"`. De øvrige sakene skal beholde sine statuser.
 3. Se planen uten endringer: `node scripts/publiser-artikkel.cjs <artikkel-id> 2026-11-02`. Bruk riktig faktisk publiseringsdato.
 4. Klargjør bare denne saken: `node scripts/publiser-artikkel.cjs <artikkel-id> 2026-11-02 --publiser`.
 5. Kontroller de nye filene i `artikler/` og `Bilder/Artikler/`, samt den relevante JSON-strømmen og artikkelkøen. Skriptet oppdaterer lenker, dato, illustrasjon og synlig kildeoversikt.
 6. Kontroller `node scripts/valider-artikler.cjs` og nettleservisning. Commit og merge/publisering må fortsatt skje som en eksplisitt handling.
 
-**Sperrer:** Skriptet avviser ukontrollerte utkast, tidligere publiserte saker, ugyldige datoer, dupliserte artikler og direkte lenker til andre upubliserte artikkelutkast. Samtidig publisering av flere saker er ikke nødvendig.
+**Sperrer:** Skriptet avviser mangler ved bildeplan og statistikkvurdering, ukontrollerte utkast, tidligere publiserte saker, ugyldige datoer, dupliserte artikler og direkte lenker til andre upubliserte artikkelutkast. Samtidig publisering av flere saker er ikke nødvendig.
 
 ## Spesielle oppfølgingspunkter i eksisterende utkast
 
