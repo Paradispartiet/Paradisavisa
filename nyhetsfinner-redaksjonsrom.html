@@ -7,5 +7,10 @@
 <p class="notice"><strong>Lokal arbeidsmodus.</strong> Serverlagring er ikke aktivert. Utkast holdes i denne fanen og slettes når den lukkes. Last ned arbeidsfil før du avslutter. Ikke bruk fortrolige kildeopplysninger.</p>
 <div class="room-toolbar"><label>Åpne utkastspakke eller arbeidsfil <input id="room-import" type="file" accept=".json,application/json"></label><button id="room-export" disabled>Last ned arbeidsfil</button></div>
 <p id="room-status" role="status" aria-live="polite">Ingen arbeidsfil åpnet.</p>
+<section id="room-overview" aria-label="Arbeidsoversikt" hidden>
+<div id="room-stages" class="room-stages"></div>
+<div class="room-filters"><label for="room-query">Søk i arbeidsutkast<input id="room-query" type="search" placeholder="Tittel, kategori eller format"></label><label for="room-priority-filter">Prioritet<select id="room-priority-filter"><option value="all">Alle</option><option value="high">Høy</option><option value="normal">Normal</option><option value="low">Lav</option></select></label></div>
+<p id="room-results" role="status"></p>
+</section>
 <div class="room-grid"><nav aria-label="Arbeidsutkast" id="room-list"></nav><section id="room-edit" aria-label="Rediger arbeidsutkast"><p>Åpne en utkastspakke fra Nyhetsfinner for å begynne.</p></section></div>
 </main></body></html>

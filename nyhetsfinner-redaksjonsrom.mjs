@@ -37,6 +37,31 @@ export function reviewStatus(d){
  return {textReady,complete,total:sources.length,sourcesReady,checks,checkTotal:Object.keys(reviewLabels).length,
   ready:textReady&&sourcesReady&&checks===Object.keys(reviewLabels).length};
 }
+export const priorityLabels=Object.freeze({high:"Høy",normal:"Normal",low:"Lav"});
+export const stageLabels=Object.freeze({writing:"Skriving",sources:"Kildekontroll",review:"Klarsjekk",ready:"Klar til vurdering"});
+export function draftPriority(d){return typeof d?.priority==="string"&&Object.hasOwn(priorityLabels,d.priority)?d.priority:"normal";}
+export function draftStage(d){
+ const r=reviewStatus(d);
+ return !r.textReady?"writing":!r.sourcesReady?"sources":!r.ready?"review":"ready";
+}
+export function draftTitle(d){return nonempty(d?.writing?.title)?d.writing.title:nonempty(d?.workingTitle)?d.workingTitle:d.id;}
+export function editorialOverview(payload,{query="",stage="all",priority="all"}={}){
+ validateWorkspace(payload);
+ if(stage!=="all"&&!Object.hasOwn(stageLabels,stage)||priority!=="all"&&!Object.hasOwn(priorityLabels,priority)||typeof query!=="string")throw Error("Ugyldig arbeidsfilter");
+ const counts={writing:0,sources:0,review:0,ready:0},rank={high:0,normal:1,low:2};
+ const rows=payload.drafts.map(d=>{
+  const stage=draftStage(d),priority=draftPriority(d);counts[stage]++;
+  return {id:d.id,title:draftTitle(d),category:typeof d.category==="string"?d.category:"",format:typeof d.format==="string"?d.format:"",stage,priority,review:reviewStatus(d)};
+ });
+ const q=query.trim().toLocaleLowerCase("nb-NO");
+ const visible=rows.filter(r=>(stage==="all"||r.stage===stage)&&(priority==="all"||r.priority===priority)&&(!q||[r.title,r.category,r.format,r.id].join(" ").toLocaleLowerCase("nb-NO").includes(q))).sort((a,b)=>rank[a.priority]-rank[b.priority]);
+ return {counts,total:rows.length,visible};
+}
+export function editPriority(payload,id,priority){
+ const {next,d}=draftCopy(payload,id);
+ if(typeof priority!=="string"||!Object.hasOwn(priorityLabels,priority))throw Error("Ugyldig prioritet");
+ d.priority=priority;return validateWorkspace(next);
+}
 export function editSource(payload,id,index,fields){
  const {next,d}=draftCopy(payload,id);
  if(!Number.isInteger(index)||!Array.isArray(d.sourceChecklist)||!d.sourceChecklist[index]||!safeSourceUrl(d.sourceChecklist[index].url))throw Error("Ugyldig kilde");
@@ -147,5 +172,6 @@ export function createEditorialSession(){
  return Object.freeze({snapshot,replace,disconnect,connect,save,refreshConflict,resolveConflict,
   edit(id,fields){return replace(editDraft(local,id,fields))},
   source(id,index,fields){return replace(editSource(local,id,index,fields))},
-  review(id,key,value){return replace(editReview(local,id,key,value))}});
+  review(id,key,value){return replace(editReview(local,id,key,value))},
+  prioritize(id,value){return replace(editPriority(local,id,value))}});
 }

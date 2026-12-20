@@ -1,10 +1,10 @@
-import {createEditorialSession,importWorkspace,reviewLabels,reviewStatus,safeSourceUrl,manuscript} from "./nyhetsfinner-redaksjonsrom.mjs";
+import {createEditorialSession,importWorkspace,reviewLabels,reviewStatus,safeSourceUrl,manuscript,editorialOverview,priorityLabels,stageLabels,draftPriority,draftTitle} from "./nyhetsfinner-redaksjonsrom.mjs";
 const session=createEditorialSession(),$=id=>document.getElementById(id);
 const el=(tag,text)=>{const n=document.createElement(tag);n.textContent=text;return n;};
-let selected=null,opened=false,revision=0;
+let selected=null,opened=false,revision=0,stageFilter="all";
 const status=text=>$("room-status").textContent=text;
 const currentDraft=()=>session.snapshot().local.drafts.find(x=>x.id===selected);
-function changed(){status("Arbeidsfilen er endret. Last ned for å bevare arbeidet.");refreshReview();}
+function changed(){status("Arbeidsfilen er endret. Last ned for å bevare arbeidet.");refreshReview();renderOverview();}
 function refreshReview(){
  const d=currentDraft(),summary=$("review-summary");if(!d||!summary)return;
  const r=reviewStatus(d);
@@ -15,17 +15,50 @@ function refreshReview(){
 function download(text,type,name){
  const url=URL.createObjectURL(new Blob([text],{type})),a=el("a","");a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
 }
+function renderOverview(){
+ const p=session.snapshot().local,nav=$("room-list"),stages=$("room-stages");
+ $("room-overview").hidden=!opened;
+ if(!opened){nav.replaceChildren();stages.replaceChildren();return;}
+ const overview=editorialOverview(p,{query:$("room-query").value,stage:stageFilter,priority:$("room-priority-filter").value});
+ for(const [key,title] of [["all","Alle utkast"],...Object.entries(stageLabels)]){
+  let b=stages.querySelector('[data-stage="'+key+'"]');
+  if(!b){
+   b=el("button","");b.type="button";b.dataset.stage=key;b.append(el("strong",""),el("span",title));
+   b.onclick=()=>{stageFilter=key;renderOverview();};stages.append(b);
+  }
+  b.setAttribute("aria-pressed",String(key===stageFilter));b.firstChild.textContent=String(key==="all"?overview.total:overview.counts[key]);
+ }
+ $("room-results").textContent=overview.visible.length+" av "+overview.total+" arbeidsutkast";
+ const visibleIds=new Set(overview.visible.map(r=>r.id));
+ for(const item of [...nav.children])if(!visibleIds.has(item.dataset.draftId))item.remove();
+ for(const [i,row] of overview.visible.entries()){
+  let b=nav.querySelector('[data-draft-id="'+row.id+'"]');
+  if(!b){
+   b=el("button","");b.className="room-draft";b.type="button";b.dataset.draftId=row.id;
+   b.append(el("strong",""),el("span",""),el("span",""));
+   b.onclick=()=>{selected=row.id;render();};
+  }
+  b.setAttribute("aria-pressed",String(selected===row.id));
+  const fields=[row.title,stageLabels[row.stage]+" · "+priorityLabels[row.priority]+" prioritet",[row.category,row.format].filter(Boolean).join(" · ")];
+  fields.forEach((value,j)=>{if(b.children[j].textContent!==value)b.children[j].textContent=value;});
+  if(nav.children[i]!==b)nav.insertBefore(b,nav.children[i]||null);
+ }
+ if(!overview.visible.length)nav.append(el("p",overview.total?"Ingen saker samsvarer med filtrene.":"Ingen arbeidsutkast."));
+ if(selected&&!visibleIds.has(selected))nav.append(el("p","Åpent utkast er utenfor gjeldende filter. Du kan fortsette å redigere det."));
+ const title=$("room-current-title"),current=p.drafts.find(d=>d.id===selected);if(title&&current)title.textContent=draftTitle(current);
+}
 function render(){
  const p=session.snapshot().local;
- $("room-export").disabled=!opened;$("room-list").replaceChildren();$("room-edit").replaceChildren();
- for(const d of p.drafts){
-  const b=el("button",d.workingTitle||d.id);b.type="button";b.setAttribute("aria-pressed",String(selected===d.id));
-  b.onclick=()=>{selected=d.id;render();};$("room-list").append(b);
- }
+ $("room-export").disabled=!opened;$("room-edit").replaceChildren();
+ renderOverview();
  const d=p.drafts.find(x=>x.id===selected);
  if(!d){$("room-edit").append(el("p",opened?"Ingen arbeidsutkast i filen.":"Åpne en utkastspakke fra Nyhetsfinner for å begynne."));return;}
  const section=$("room-edit");
- section.append(el("div",String(d.category||"Arbeidsutkast")+" · "+String(d.format||"artikkel")),el("h2",d.workingTitle||d.id),el("p","Faktasjekk kreves · ikke publisert"));
+ const title=el("h2",draftTitle(d));title.id="room-current-title";
+ section.append(el("div",String(d.category||"Arbeidsutkast")+" · "+String(d.format||"artikkel")),title,el("p","Faktasjekk kreves · ikke publisert"));
+ const priorityLabel=el("label","Prioritet"),priority=el("select","");priority.id="room-priority";
+ for(const [key,name] of Object.entries(priorityLabels)){const option=el("option",name);option.value=key;priority.append(option);}
+ priority.value=draftPriority(d);priority.onchange=()=>{try{session.prioritize(d.id,priority.value);changed();}catch(e){priority.value=draftPriority(currentDraft());status(e.message);}};priorityLabel.append(priority);section.append(priorityLabel);
  const note=d.format==="notis";const fields=note?[["text","Notistekst",true]]:[["title","Overskrift",false],["lead","Ingress",true],["paragraphs","Brødtekst (ett avsnitt per tom linje)",true]];
  for(const [key,name,multiline] of fields){
   const l=el("label",name),input=el(multiline?"textarea":"input","");
@@ -89,10 +122,12 @@ $("room-import").addEventListener("change",async()=>{
   const p=importWorkspace(JSON.parse(await f.text()));
   if(ticket!==revision)return;
   if(opened&&!window.confirm("Erstatt arbeidsrommet i denne fanen? Last ned gjeldende arbeidsfil først hvis du vil bevare den."))return;
-  session.replace(p);opened=true;selected=p.drafts[0]?.id??null;render();status(p.drafts.length+" arbeidsutkast åpnet. Ingen data sendes til serveren.");
+  session.replace(p);opened=true;stageFilter="all";$("room-query").value="";$("room-priority-filter").value="all";selected=p.drafts[0]?.id??null;render();status(p.drafts.length+" arbeidsutkast åpnet. Ingen data sendes til serveren.");
  }catch(e){if(ticket===revision)status("Import avvist: "+e.message);}
  finally{if(ticket===revision)$("room-import").value="";}
 });
+$("room-query").addEventListener("input",renderOverview);
+$("room-priority-filter").addEventListener("change",renderOverview);
 $("room-export").addEventListener("click",()=>{
  if(!opened)return;
  download(JSON.stringify(session.snapshot().local,null,2),"application/json","nyhetsfinner-redaksjonsrom.json");

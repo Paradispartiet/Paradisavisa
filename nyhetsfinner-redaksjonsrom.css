@@ -19,3 +19,17 @@ header .return-link{font:600 .9rem system-ui,sans-serif;text-decoration:underlin
 #room-edit .room-check{display:flex;align-items:flex-start;gap:.65rem;font-weight:400}
 #room-edit .room-check input{width:1.2rem;height:1.2rem;flex:0 0 auto;margin:.1rem 0 0;accent-color:#72501d}
 #review-summary{border-left:3px solid #9b7d49;padding:.65rem .8rem;background:#f7f3e9;font-size:.9rem}
+.room-stages{display:grid;grid-template-columns:repeat(auto-fit,minmax(122px,1fr));gap:.5rem;margin:1.25rem 0 1rem}
+.room-stages button{display:grid;gap:.25rem;text-align:left;min-height:76px}
+.room-stages strong{font:700 1.5rem Georgia,serif}
+.room-stages span{font-size:.8rem;font-weight:600}
+.room-filters{display:flex;gap:.75rem;flex-wrap:wrap;align-items:end}
+.room-filters label{display:grid;gap:.35rem;font-size:.85rem;font-weight:600;min-width:0}
+.room-filters label:first-child{flex:1 1 220px}
+.room-filters input,.room-filters select{width:100%;min-width:0}
+#room-results{font-size:.85rem;color:#534b3b;margin:.75rem 0}
+#room-list .room-draft{display:grid;gap:.3rem}
+.room-draft span{font-size:.78rem}
+.room-draft span:empty{display:none}
+#room-list p{font-size:.85rem;margin:.4rem 0}
+@media(max-width:660px){.room-stages{grid-template-columns:repeat(2,minmax(0,1fr))}.room-stages button:first-child{grid-column:1/-1}.room-stages button{min-height:60px}}
