@@ -31,3 +31,5 @@ test("missing access has priority without approval, invalid scope and limits fai
  for(const limit of [0,101,1.5])assert.throws(()=>buildReviewQueue(refs,reg,stats,{limit}),/invalid_review_limit/);
  assert.throws(()=>buildReviewQueue(refs,reg,stats,{atlas:"unknown"}),/invalid_review_atlas/);
 });
+
+test("stable pagination reaches all candidates without repeats",()=>{const ids=[];let offset=0;do{const q=buildReviewQueue(refs,reg,stats,{limit:100,offset});ids.push(...q.batch.map(x=>x.candidate_id));offset=q.next_offset;}while(offset!==null);assert.equal(ids.length,reg.candidates.length);assert.equal(new Set(ids).size,ids.length);assert.throws(()=>buildReviewQueue(refs,reg,stats,{offset:-1}),/invalid_review_offset/);});

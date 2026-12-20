@@ -5,9 +5,10 @@ import {sourceHash} from "./atlas-source-hash.mjs";
 const cmp=(a,b)=>a<b?-1:a>b?1:0;
 const sorted=values=>[...new Set(values)].sort(cmp);
 // This is a preparation queue, not an evidence assessment or a model request.
-export function buildReviewQueue(refs,registry,statistics,{limit=25,atlas=null}={}){
+export function buildReviewQueue(refs,registry,statistics,{limit=25,atlas=null,offset=0}={}){
  validateCandidates(registry,refs);validateSeries(statistics,refs,registry);
  if(!Number.isInteger(limit)||limit<1||limit>100)throw Error("invalid_review_limit");
+ if(!Number.isSafeInteger(offset)||offset<0)throw Error("invalid_review_offset");
  if(atlas!==null&&!refs.some(r=>r.id===atlas))throw Error("invalid_review_atlas");
  const incoming=new Map(),seriesByCandidate=new Map();
  for(const c of registry.candidates)for(const id of c.related_candidates){
@@ -37,5 +38,5 @@ export function buildReviewQueue(refs,registry,statistics,{limit=25,atlas=null}=
   groups.get(key).candidate_ids.push(item.candidate_id);
  }
  const source_groups=[...groups.values()].map(g=>({...g,candidate_ids:sorted(g.candidate_ids)})).sort((a,b)=>cmp(a.atlas_id,b.atlas_id)||cmp(a.url,b.url));
- return {schema:"paradisavisa.atlas-review-queue.v1",scope:atlas??"all",totals:{candidates:items.length,source_groups:source_groups.length,distinct_source_urls:new Set(source_groups.map(g=>g.url)).size,linked_to_series:items.filter(x=>x.series_ids.length).length,source_recheck:items.filter(x=>x.priority===0).length,metadata_only:items.filter(x=>x.metadata_only).length},policy:{network_requests:false,paid_model_calls:false,automatic_approval:false,automatic_publication:false},batch:items.slice(0,limit),remaining:Math.max(0,items.length-limit),source_groups};
+ return {schema:"paradisavisa.atlas-review-queue.v1",scope:atlas??"all",totals:{candidates:items.length,source_groups:source_groups.length,distinct_source_urls:new Set(source_groups.map(g=>g.url)).size,linked_to_series:items.filter(x=>x.series_ids.length).length,source_recheck:items.filter(x=>x.priority===0).length,metadata_only:items.filter(x=>x.metadata_only).length},policy:{network_requests:false,paid_model_calls:false,automatic_approval:false,automatic_publication:false},offset,batch:items.slice(offset,offset+limit),next_offset:offset+limit<items.length?offset+limit:null,remaining:Math.max(0,items.length-offset-limit),source_groups};
 }
