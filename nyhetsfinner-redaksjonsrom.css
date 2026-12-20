@@ -1,0 +1,14 @@
+header .return-link{font:600 .9rem system-ui,sans-serif;text-decoration:underline}
+.room-toolbar{display:flex;align-items:end;flex-wrap:wrap;gap:1rem;margin:1rem 0}
+.room-toolbar label{display:grid;gap:.4rem;font-size:.9rem;min-width:0;max-width:100%}
+.room-toolbar input{max-width:100%}
+.room-grid{display:grid;grid-template-columns:minmax(180px,1fr) minmax(0,2.3fr);gap:1.2rem;align-items:start}
+#room-list{display:grid;gap:.5rem}
+#room-list button{text-align:left;overflow-wrap:anywhere}
+#room-edit{background:white;border:1px solid #d1cfc5;padding:1rem;min-width:0;overflow-wrap:anywhere}
+#room-edit label{display:grid;font-weight:600;font-size:.9rem;gap:.35rem;margin:1rem 0}
+#room-edit input,#room-edit textarea{width:100%;font:inherit;font-weight:400}
+#room-edit textarea{resize:vertical;border:1px solid #aaa;border-radius:5px;padding:.7rem;min-height:100px}
+#room-edit textarea:focus-visible{outline:3px solid #815c17;outline-offset:3px}
+#room-status{font-size:.9rem;color:#534b3b}
+@media(max-width:660px){.room-grid{grid-template-columns:1fr}.room-toolbar{align-items:stretch}.room-toolbar button{width:100%}}

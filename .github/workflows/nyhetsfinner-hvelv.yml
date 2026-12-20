@@ -3,6 +3,10 @@ on:
   pull_request:
     paths:
       - 'nyhetsfinner-hvelv.mjs'
+      - 'nyhetsfinner-redaksjonsrom*'
+      - 'nyhetsfinner.html'
+      - 'tests/nyhetsfinner-redaksjonsrom*'
+      - 'scripts/nyhetsfinner-redaksjonsrom-browser.cjs'
       - 'redaksjon/lagring/**'
       - 'tests/nyhetsfinner-hvelv*'
       - '.github/workflows/nyhetsfinner-hvelv.yml'
@@ -30,8 +34,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test tests/nyhetsfinner-hvelv.test.mjs
+      - run: node --test tests/nyhetsfinner-hvelv.test.mjs tests/nyhetsfinner-redaksjonsrom.test.mjs
       - name: Isolated Postgres access and version tests
         env:
           PGPASSWORD: test-only
         run: psql -h 127.0.0.1 -U postgres -d nyhetsfinner_test -v ON_ERROR_STOP=1 -f tests/nyhetsfinner-hvelv.sql
+      - run: npm install --no-save playwright@1.56.1
+      - run: npx playwright install --with-deps --only-shell chromium
+      - run: node scripts/nyhetsfinner-redaksjonsrom-browser.cjs

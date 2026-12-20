@@ -23,3 +23,7 @@
 6. Verifiser konto A/B, ikke-medlem, anonym, trekk tilbake tilgang, nettfeil og lagring fra to enheter. Ikke lagre fortrolige kildeopplysninger før disse kontrollene og en redaksjonell databehandler-/tilgangsvurdering er fullført.
 
 Relevant Supabase-dokumentasjon: [Row Level Security](https://supabase.com/docs/guides/database/postgres/row-level-security), [Data API](https://supabase.com/docs/guides/api/securing-your-api), [Auth](https://supabase.com/docs/guides/auth).
+
+## 2.6.1 – lokal skriveflate og konfliktkontroll
+
+Nyhetsfinner lenker til redaksjonsrommet, som åpner private JSON-utkast, redigerer notistekst eller artikkeltittel/ingress/brødtekst og eksporterer en arbeidsfil. Arbeidet er kun i minnet; ingen innlogging, nettlagring eller automatisk lokal lagring er aktivert. Den separate sesjonsmotoren er testet med en simulert autorisert lagringsforbindelse: versjonskonflikt bevarer lokalt utkast, henter serverversjonen, og krever en uttrykkelig beslutning pluss ny lagrehandling før eventuell overskriving. Faktisk Supabase Auth, tilgangsgodkjent prosjekt og brukergrensesnitt for serverkonflikter må integreres og verifiseres før aktivering.
