@@ -29,3 +29,17 @@ Lokale JPEG-fotografier (Wikimedia Commons sine 500 eller 960 px-breddeversjoner
 | grorud-kirke.jpg | [Grorud church 1.jpg](https://commons.wikimedia.org/wiki/File:Grorud_church_1.jpg) | Chell Hill | 2007 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 
 **Motivavgrensning:** Rockefeller ligger i [Torggata Bad](https://www.rockefeller.no/om-oss); bildet viser bygningen fra Arbeidersamfunnets plass, ikke publikumsinngangen. Soria Moria er felles bygning for Torshovteatret og [Cosmopolite](https://cosmopolite.no/contact). Bildet knyttet til Rådhushallen viser rådhusets eksteriør, ikke hallen. Grorud kirke bruker Commons sin 500 px-versjon for å holde portrettbildet lett.
+| stovner-kirke.jpg | [Stovner kirke.jpg](https://commons.wikimedia.org/wiki/File:Stovner_kirke.jpg) | Hans-Petter Fjeld | 2010 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| nordstrand-kirke.jpg | [Nordstrand kirke 20081026-4.jpg](https://commons.wikimedia.org/wiki/File:Nordstrand_kirke_20081026-4.jpg) | Hans A. Rosbach | 2008 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| idrettshogskolen.jpg | [Norges Idrettshøgskole.jpg](https://commons.wikimedia.org/wiki/File:Norges_Idrettsh%C3%B8gskole.jpg) | Gf uip | 2011 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| bjerke-vgs.jpg | [2013-05 Bjerke vgs01.jpg](https://commons.wikimedia.org/wiki/File:2013-05_Bjerke_vgs01.jpg) | Chell Hill | 2013 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| bjornholt-vgs.jpg | [Bjørnholt Videregående skole.jpg](https://commons.wikimedia.org/wiki/File:Bj%C3%B8rnholt_Videreg%C3%A5ende_skole.jpg) | Fisle | 2015 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| ullern-vgs.jpg | [Ullern videregående skole.jpg](https://commons.wikimedia.org/wiki/File:Ullern_videreg%C3%A5ende_skole.jpg) | Far min | 2024 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| hellerud-vgs.jpg | [Hellerud videregående skole.JPG](https://commons.wikimedia.org/wiki/File:Hellerud_videreg%C3%A5ende_skole.JPG) | Vidariv | 2010 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| stovner-vgs.jpg | [Stovner videregående skole.jpg](https://commons.wikimedia.org/wiki/File:Stovner_videreg%C3%A5ende_skole.jpg) | ST1ENG5 | 2019 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| chat-noir.jpg | [Chat Noir, Oslo (2022).jpg](https://commons.wikimedia.org/wiki/File:Chat_Noir%2C_Oslo_%282022%29.jpg) | Ssu | 2022 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| cinemateket.jpg | [Cinemateket - Filmens Hus, Dronningens gate 16, Oslo.jpg](https://commons.wikimedia.org/wiki/File:Cinemateket_-_Filmens_Hus%2C_Dronningens_gate_16%2C_Oslo.jpg) | Ssu | 2019 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| parkteatret.jpg | [Parkteatret-oslo.jpg](https://commons.wikimedia.org/wiki/File:Parkteatret-oslo.jpg) | GAD | 2008 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| arkitektur.jpg | [Nasjonalmuseet Akritektur gamle norgesbank IMG 3894 rk 87641.JPG](https://commons.wikimedia.org/wiki/File:Nasjonalmuseet_Akritektur_gamle_norgesbank_IMG_3894_rk_87641.JPG) | Bjoertvedt | 2014 | [CC BY-SA 3.0 NO](https://creativecommons.org/licenses/by-sa/3.0/no/) |
+
+Nye bilder 21. desember 2026: maksimalt 640 px, nedskalert og JPEG-komprimert. Arenafoto vises også på arrangementskortene.
