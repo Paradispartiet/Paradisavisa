@@ -107,6 +107,54 @@ En meningsytring eller overgang uten etterprøvbare nye påstander trenger ikke 
 
 Nyhet kan være kort eller dyptgående; kultur og sport kan også bruke reportasje, nyhet eller analyse. Oppskriftene er arbeidsrekkefølger, ikke et krav om at hver del skal få egen mellomtittel. En enkelt artikkel kan være kortfattet, men skal fortsatt oppfylle bilde- og dokumentasjonskravene.
 
+### Arbeidskort før førsteutkast
+
+Kopier kortet til artikkelens arbeidsnotat. Bruk én primærsjanger fra tabellen og oppgi eventuelt en sekundærsjanger. Ved research fra AHA Research overføres litteraturliste, metode, motfunn og åpne spørsmål til arbeidsnotatet. Gå til originalkildene når påstandene kontrolleres.
+
+~~~text
+Arbeidstittel og primærsjanger:
+Leserspørsmål eller nyhetskrok i én setning:
+Hva kan vi dokumentere? Hva står fortsatt åpent?
+Kilde til hovedpåstanden, med direkte lenke:
+Viktigste uavhengige kilde, motfunn eller tilsvar:
+Tall som faktisk besvarer spørsmålet:
+  Verdi, enhet, periode, populasjon/nevner, kilde og viktigste forbehold.
+  Ved hull: hvor vi lette, hva vi fant og hvilken kontekst leseren får.
+Hovedbilde:
+  Hva skal leseren forstå? Motiv, opphav/rettigheter og bildetekst.
+Mellombilde:
+  Hvilken ny opplysning skal bildet gi, og ved hvilket avsnitt?
+  Motiv, opphav/rettigheter og bildetekst.
+Disposisjon i 3–5 ledd:
+Kontrollen for valgt sjanger nedenfor:
+~~~
+
+### Siste spørsmål før korrektur
+
+| Primærsjanger | Spørsmål redaktøren skal kunne svare på |
+| --- | --- |
+| Nyhet | Kan jeg lese tittel og ingress og forstå hva som skjedde, når og hvem det berører? Er status kontrollert på nytt? |
+| Feature | Hvilket leserspørsmål holder fortellingen sammen? Er åpningsscenen dokumentert, eller tydelig presentert som en tenkt situasjon? |
+| Forklarer | Kan leseren gjengi mekanismen etter å ha lest eksempelet? Hvor slutter forklaringen å gjelde? |
+| Forskningsjournalistikk | Stemmer hovedpåstanden med hva studien faktisk målte, hvem den undersøkte og hva studiedesignet kan si? Hvilket motfunn må leseren få se? |
+| Analyse | Hvilke premisser kan leseren kontrollere, og hvilken annen forklaring passer også med materialet? |
+| Reportasje | Hvilke detaljer observerte reporteren selv? Kan øvrige detaljer spores til en navngitt eller redaksjonelt kontrollert kilde? |
+| Intervju/portrett | Er sitater sjekket mot opptak eller notater, og er skillet mellom direkte sitat og referat tydelig? |
+| Undersøkende journalistikk | Kan en annen journalist gjenskape hovedfunnet fra kildene og metoden? Er vesentlige innvendinger og svar gjengitt? |
+| Datajournalistikk | Kan leseren finne datakilden, forstå definisjonene og gjenskape beregningen? Er manglende observasjoner og metodebrudd synlige? |
+| Faktasjekk | Er den testbare påstanden gjengitt i riktig sammenheng, og svarer konklusjonen på akkurat den? |
+| Kommentar | Er tesen og den sterkeste relevante innvendingen formulert tydelig? Er faktapremissene kontrollert? |
+| Leder | Er avisens standpunkt og den viktigste avveiningen klare? Er anbefalingen konkret nok til å forstå? |
+| Debatt | Fremgår det hvem som skriver og hvilken tilknytning vedkommende har til saken? Er faktapremisser og behov for tilsvar kontrollert? |
+| Kulturkritikk/anmeldelse | Har anmelderen sett, hørt eller lest verket? Hvilke konkrete grep i verket bærer vurderingen? |
+| Sport | Er resultat og konkurranseformat kontrollert? Hvilke observerbare øyeblikk eller data underbygger forklaringen? |
+
+### Tre eksempler på å velge sjanger
+
+- **Feature med forskningsjournalistikk.** [Når kjærligheten kjennes annerledes](../artikler/2026-12-20-kjaerlighetens-signaler-20261219.html) åpner med spørsmålet leseren kjenner igjen, undersøker mulige mekanismer og sammenholder tre studier. Hovedbildet gjør idéen om ulik opplevelse synlig. Mellombildet viser flere signaler som kan påvirke fortolkningen. Oppskriften for forskning brukes til å skille måleresultatene fra hypotesen om samlivsbrudd.
+- **Nyhet om et kommunalt vedtak.** Åpne med hvilket vedtak som ble fattet og når det får virkning. Bruk selve vedtaket, saksframlegget og relevante stemmer. Vis stedet eller tjenesten som berøres i hovedbildet, og vis en konkret følge i mellombildet. Finn om mulig antall berørte eller dokumentert kostnadsendring.
+- **Anmeldelse av en konsert.** Åpne med et musikalsk øyeblikk og la vurderingen vokse fram av det anmelderen faktisk hørte. Bruk et rettighetsavklart bilde fra konserten og et selvstendig motiv som belyser samspillet, instrumentet eller rommet. Bruk publikumstall bare dersom de er dokumentert og bidrar til forståelsen.
+
 ## 7. Publiseringsport (hver enkelt artikkel)
 
 - [ ] Teksten er gjennomlest og kildekontrollert; direkte lenker åpnes og samsvarer med det de skal støtte.
