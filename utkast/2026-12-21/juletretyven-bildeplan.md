@@ -39,3 +39,7 @@ Konflikten er mellom gjenstående varers synkende verdi, mannens knapphet, selge
 ## Bildestatus – 21. desember 2026
 
 Begge motivene er generert som originale KI-assisterte redaksjonelle illustrasjoner og konvertert lokalt til WebP kvalitet 95 uten beskjæring, 1672 × 941 piksler. Hovedbilde: 582 984 byte; mellombilde: 443 036 byte. PNG-originaler er bevart lokalt. Kandidatene er vist i redaksjonssamtalen. Binær overføring til GitHub er ikke gjennomført; ingen bildelenker aktiveres før filene er i grenen. Individuell godkjenning, sammenligning mot de tre siste illustrasjonene og øvrig redaksjonell kontroll gjenstår. Kommunens statistikk og NAVs generelle informasjon er kontrollert mot de offentlige nettsidene. Januarvedtaket er ikke etterprøvd.
+
+## Oppdatert status – bildene er integrert
+
+Begge WebP-filer ligger nå i artikkelgrenen og er knyttet til HTML med dimensjoner, alternativ tekst og kreditering. Hovedbilde 582 984 byte, Git-blob 90a75616fce152a394e4e4c559095323d94fe212; mellombilde 443 036 byte, Git-blob 49ff1132053d31b3236a0ff16b6c6e24a0aa3fe2. Samme bildefiler som i forhåndsvisningen, ingen ny generering. Registrert i utkastkø, ikke i publisert strøm. Direkte NAV-veiledning 26.11.2026 kontrollert: https://www.nav.no/samarbeidspartner/jul-og-hoytid . Oslo kommunes tabell bekrefter 26 304 mottakerhusholdninger og 6 500 barn (månedlig gjennomsnitt). Uavklarte intervjusvar, individuell dokumentasjon og endelig godkjenning beholdes som redaksjonelle kontrollpunkter. Tidligere notat om blokkert binær overføring er avløst av denne statusen.
