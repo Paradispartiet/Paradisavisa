@@ -1,0 +1,455 @@
+{
+  "schema": "paradisavisa.atlas-claim-review.v1",
+  "checked_at": "2026-12-21",
+  "base_commit": "a6b1f3898f5f8a71a2c3e737c5eecf19711b8e2d",
+  "registry_blob_sha": "6b77a0654aebac926873dd1276a99a5e6bd87303",
+  "statistics_blob_sha": "fc8008811090f05aaaf8c22914f41811328314aa",
+  "scope": "queue_candidates_176_to_200",
+  "review_method": "Direkte lesing av 16 kildesider fra SSB, FIFA, UNHCR, Nasjonalbiblioteket og US National Archives. Linjeankere viser lesbar nettvisning ved kontroll, ikke arkivert original. Ingen AHA-motorkall.",
+  "limitations": [
+    "Ingen originale nettresponsbytes eller SHA-256.",
+    "Ingen fullstendig cellekontroll av statistikkserier.",
+    "Ingen rettighetskontroll eller redaksjonell godkjenning.",
+    "Ingen endring av kandidatregister eller statistikkverdier."
+  ],
+  "entries": [
+    {
+      "candidate_id": "samfunnsatlas:inntektsulikhet-gini",
+      "claim_at_review": "Mål mellom 0 og 1 for hvordan inntekt er fordelt i populasjonen. 0 svarer til lik fordeling, 1 til at én person har hele inntekten.",
+      "source_urls": [
+        "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger"
+      ],
+      "anchor": "Definisjoner, l.359",
+      "assessment": "Gini måler fordeling av inntekt etter skatt per forbruksenhet i den aktuelle populasjonen; 0 full likhet, 1 full konsentrasjon.",
+      "status": "supported",
+      "linked_series_ids": [
+        "ifh-gini-2023-2024"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:inntektsulikhet-p90-p10",
+      "claim_at_review": "Forholdet mellom grenseverdiene for øverste og nederste tidel av inntektsfordelingen, ikke forholdet mellom gruppenes gjennomsnitt.",
+      "source_urls": [
+        "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger"
+      ],
+      "anchor": "Definisjoner, l.360–366",
+      "assessment": "Forhold mellom 90- og 10-persentilen. Skill fra S80/S20 som bruker gruppegjennomsnitt.",
+      "status": "supported",
+      "linked_series_ids": [
+        "ifh-p90-p10-2023-2024"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:kpi-historisk-aarsgjennomsnitt",
+      "claim_at_review": "SSBs tabell 3 publiserer historiske indeksverdier med 2025 som referanseår. Årsverdiene er gjennomsnitt av månedsindeksene; januar og februar 1920 mangler i tabellen.",
+      "source_urls": [
+        "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen"
+      ],
+      "anchor": "Tabell 3, l.235–239, 344–345",
+      "assessment": "Referanse 2025=100; årsgjennomsnitt av månedsindekser. Januar og februar 1920 er markert med punktum, ikke null.",
+      "status": "supported",
+      "linked_series_ids": [
+        "kpi-aar-1920-2014"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-vm-1930-format",
+      "claim_at_review": "Det første fotball-VM for menn fant sted i 1930 med 13 deltakende landslag.",
+      "source_urls": [
+        "https://inside.fifa.com/en/tournaments/mens/worldcup/2018russia/news/32-days-to-go-france-1998-opens-its-arms-wide"
+      ],
+      "anchor": "FIFA-artikkel 13.05.2018, l.38",
+      "assessment": "Første VM i Uruguay 1930 hadde 13 nasjoner.",
+      "status": "supported",
+      "linked_series_ids": [
+        "vm-lag-milepaeler"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:idrett-medlemskap-sporreundersokelse",
+      "claim_at_review": "I Norsk kulturbarometer 2025 oppga 28 prosent medlemskap i idrettslag de siste tolv månedene. Undersøkelsesandelen kan ikke erstatte NIFs opptelling av klubbmedlemskap.",
+      "source_urls": [
+        "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/frivillig-og-betalt-innsats-i-kulturen/tabeller/tabell-2-andel-av-befolkningen-som-er-medlem-i-teatergruppe-kunstforening-eller-idrettslag-pa-fritiden-etter-ulike-befolkningsgrupper.2021.prosent"
+      ],
+      "anchor": "Tabell 2, l.83, 110, 119",
+      "assessment": "28 prosent i 2025; fotnote angir siste 12 måneder. Utvalgsandel, ikke registeropptelling.",
+      "status": "supported",
+      "linked_series_ids": [
+        "kulturbarometer-medlem-idrett-1991-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:unhcr-global-fordrivelse-2025",
+      "claim_at_review": "I UNHCRs tabell publisert med Mid-Year Trends 2026 er det globale totalanslaget ved utgangen av 2025 117,83 millioner. Dette er et revidert beholdningstall, ikke nye fordrivelser i året.",
+      "source_urls": [
+        "https://www.unhcr.org/about-unhcr/overview/figures-glance"
+      ],
+      "anchor": "Global forced displacement trend, l.75–104",
+      "assessment": "117,83 millioner ved utgangen av 2025 i Mid-Year Trends-utgaven 17.11.2026; midtåret 2026 er separat referansepunkt. Behold dataversjon.",
+      "status": "supported",
+      "linked_series_ids": [
+        "global-fordrivelse-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:folkebibliotek-digitale-medier",
+      "claim_at_review": "E-bøker, lydbøker og film er separate rader i SSBs tabell over folkebibliotekenes utlån. Dette gjør det mulig å følge registrerte utlån uten å blande dem med bokutlån eller antall verk.",
+      "source_urls": [
+        "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod"
+      ],
+      "anchor": "Tabell 3, l.124–132",
+      "assessment": "Lydbøker, film og e-bøker har separate rader. 2025: 76334, 303009 og 877582 utlån. Ingen summering til unike verk eller lesere.",
+      "status": "supported",
+      "linked_series_ids": [
+        "kultur-ebokutlaan-2023-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:museum-besok-metodebrudd-2025",
+      "claim_at_review": "I 2025 ble skillet mellom enkelt- og gruppebesøk erstattet av besøk fra voksne og barn eller unge. SSB advarer mot direkte sammenligning av totalt besøk mellom 2024 og 2025.",
+      "source_urls": [
+        "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/museum-og-samlingar"
+      ],
+      "anchor": "Tabell 1, l.90–103, fotnote 2",
+      "assessment": "Nytt spørreskjema skiller voksne og barn/unge i stedet for enkelt- og gruppebesøk; totalene 2024 og 2025 er ikke direkte sammenlignbare.",
+      "status": "supported",
+      "linked_series_ids": [
+        "museum-besok-2023-2024"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-avkjoelt-luft",
+      "claim_at_review": "Tabell 2 viser 790 GWh avkjølt mot luft i 2025 som egen memopost. SSB har fjernet denne posten fra bruttobegrepet tilbake til 1983.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/"
+      ],
+      "anchor": "Tabell 2, l.126; definisjon l.255–257; sammenlignbarhet l.394–395",
+      "assessment": "790 GWh i 2025; endring innført våren 2017 tilbake til 1983, separat memopost.",
+      "status": "supported",
+      "linked_series_ids": [
+        "fjernvarme-avkjoelt-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-flis-produksjon",
+      "claim_at_review": "Nettoproduksjon fra flisfyringsanlegg var 2 203,8 GWh i 2025. Statistikken fører biooljeanlegg separat i perioden 2016–2025.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/"
+      ],
+      "anchor": "Tabell 5, l.207–208 og 215",
+      "assessment": "2203,8 GWh netto i 2025. Bioolje separat, inkludert i flis til og med 2012.",
+      "status": "supported",
+      "linked_series_ids": [
+        "fjernvarme-flisproduksjon-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-forbruksgruppe-brudd",
+      "claim_at_review": "SSB merker en klassifikasjonsendring mellom 2016 og 2017. Manglende tall for bygg og anlegg og annet i 2016 er ikke nullverdier.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/"
+      ],
+      "anchor": "Tabell 2, l.125 og 130, fotnote 4",
+      "assessment": "Klassifikasjonsbrudd 2017 og manglende 2016-tall for Annet bekreftet. Den konkrete 2016-cellen for bygg og anlegg må etterkontrolleres.",
+      "status": "partial",
+      "linked_series_ids": [
+        "fjernvarme-levert-tjenesteyting-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-kull-produksjon",
+      "claim_at_review": "SSB oppgir null GWh nettoproduksjon fra kullanlegg i 2024 og 2025, mot 49,9 GWh i 2023. Tallene gjelder statistikkens fjernvarmepopulasjon.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/"
+      ],
+      "anchor": "Tabell 5, l.206",
+      "assessment": "49,9 GWh 2023, eksplisitt 0,0 i 2024 og 2025; avgrenset til statistikkpopulasjonen, ikke alt kullforbruk.",
+      "status": "supported",
+      "linked_series_ids": [
+        "fjernvarme-kullproduksjon-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-varmepumpe-produksjon",
+      "claim_at_review": "Varmepumpeanlegg bidro med 739,4 GWh nettoproduksjon i 2025. Denne produksjonskategorien er ikke det samme som registrert elektrisitetsinnsats.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/"
+      ],
+      "anchor": "Tabell 5, l.201–210",
+      "assessment": "739,4 GWh netto varme i 2025. Produksjonsmålet er ikke elektrisitetsinnsatsen.",
+      "status": "supported",
+      "linked_series_ids": [
+        "fjernvarme-varmepumpeproduksjon-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:helse-spesialist-aarsverk",
+      "claim_at_review": "Registerbasert årsverksstatistikk har tidsseriebrudd i 2008. Administrasjon og service inngår i virksomhetens arbeidsinnsats.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helsetjenester/statistikk/spesialisthelsetjenesten"
+      ],
+      "anchor": "Definisjoner, l.145–147; sammenlignbarhet l.360–362",
+      "assessment": "2008 overgang fra skjema til register; administrasjon og service eget tjenesteområde.",
+      "status": "supported",
+      "linked_series_ids": [
+        "helse-spesialist-aarsverk-2024-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:kpi-historisk-grunnlag",
+      "claim_at_review": "SSBs historiske sammenstilling bygger blant annet på levekostnadsindeksen i perioden 1914–1959 og KPI fra 1959. Historiske observasjoner bør ikke forstås som en uendret undersøkelsesmetode.",
+      "source_urls": [
+        "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen"
+      ],
+      "anchor": "Sammenlignbarhet, l.616",
+      "assessment": "Historisk sammenstilling bygger på SSBs levekostnadsindeks 1914–1959 og KPI fra 1959; eldre perioder har andre datakilder.",
+      "status": "supported",
+      "linked_series_ids": [
+        "kpi-aar-1920-2014"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:renter-innskudd-husholdninger",
+      "claim_at_review": "Innskuddsrenter i månedsutvalget er gjennomsnitt av renter som gjelder ved månedens slutt. Dette målet er adskilt fra nye boliglån.",
+      "source_urls": [
+        "https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/renter-i-banker-og-kredittforetak"
+      ],
+      "anchor": "Beregninger, l.303–309",
+      "assessment": "Gjennomsnitt av gjeldende renter ved månedsslutt for utestående innskudd, annualisert; nye utlån er separat mål.",
+      "status": "supported",
+      "linked_series_ids": [
+        "rente-innskudd-2026m09-m10"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:spedbarnsdoedelighet",
+      "claim_at_review": "SSBs tabell 2 uttrykker spedbarnsdødelighet som dødsfall før ettårsdagen per 1 000 levendefødte. For begge kjønn var tallet 8,5 i 1985 og 1,8 i 2025.",
+      "source_urls": [
+        "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode"
+      ],
+      "anchor": "Tabell 2, l.111–121",
+      "assessment": "8,5 i 1985 og 1,8 i 2025 per 1000 levendefødte, begge kjønn. Dødsfall før ettårsdagen.",
+      "status": "supported",
+      "linked_series_ids": [
+        "spedbarnsdoedelighet-1985-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-vm-1982-format",
+      "claim_at_review": "I 1982 ble sluttspillet utvidet til 24 lag. Formatet ble beholdt frem til og med 1994, før utvidelsen til 32 i 1998.",
+      "source_urls": [
+        "https://inside.fifa.com/en/tournaments/mens/worldcup/2018russia/news/32-days-to-go-france-1998-opens-its-arms-wide"
+      ],
+      "anchor": "FIFA-artikkel 13.05.2018, l.38",
+      "assessment": "24 lag fra 1982 frem til 1998-utvidelsen; 1994 omfattes av dette intervallet.",
+      "status": "supported",
+      "linked_series_ids": [
+        "vm-lag-milepaeler"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:idrettslag-ssb-serie",
+      "claim_at_review": "SSBs kulturstatistikk gjengir NIF-tall med antall lag per år. Tabellen har 7 359 lag for 2025 og dokumenterer historiske revisjoner; endring i antall rapporterte lag er ikke nødvendigvis antall opprettelser eller nedleggelser.",
+      "source_urls": [
+        "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/idrett-og-friluftsliv/tabeller/tabell-1-antall-idrettslag-og-medlemskap-etter-idrettskrets"
+      ],
+      "anchor": "Tabell 1, l.97, 113–124",
+      "assessment": "7359 idrettslag i 2025, NIF som kilde; eldre tall revidert. Bestandsendring alene identifiserer ikke etableringer og nedleggelser.",
+      "status": "supported",
+      "linked_series_ids": [
+        "idrett-lag-2018-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:nr-produktivitet",
+      "claim_at_review": "Forhold mellom produksjon og arbeidsinnsats. I næringsanalysene kan produksjonen måles med bruttoprodukt og innsatsen med timeverk.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer"
+      ],
+      "anchor": "Innledning l.75 og metode l.91–93",
+      "assessment": "Arbeidskraftproduktivitet beregnes fra bruttoprodukt i faste priser relativt til timeverk. Omfatter også kapital, teknologi og organisering, ikke bare individuell arbeidsinnsats.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:pliktavlevering-prinsipp",
+      "claim_at_review": "Nasjonalbiblioteket opplyser at allment tilgjengelig dokumentmateriale i Norge omfattes av pliktavlevering uavhengig av medium. Ordningen omfatter også digitalt publisert materiale og digitale grunnlagsdokumenter.",
+      "source_urls": [
+        "https://www.nb.no/tjenester/pliktavlevering/"
+      ],
+      "anchor": "Nasjonalbiblioteket, l.133–134",
+      "assessment": "Allment tilgjengelige dokumenter omfattes uavhengig av medium, også digitalt utgitte dokumenter og digitale grunnlagsdokumenter. Praktiske vilkår må vurderes for hver utgivelse.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:nr-produktivitet-revisjon",
+      "claim_at_review": "SSB opplyser om tilbakegående revisjoner i 2019, 2022 og 2024. Oppdateringen 29. januar 2026 bygger på hovedrevisjonen 2024; eldre arkivtabeller representerer andre dataversjoner.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer"
+      ],
+      "anchor": "SSB produktivitetsartikkel l.78–86",
+      "assessment": "Revisjoner i 2019, 2022 og 2024; artikkelen endret 29.01.2026 bygger på hovedrevisjonen 2024. Avgrenset til markedsrettet fastlandsaktivitet uten boligtjenester.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:fns-sikkerhetsraad",
+      "claim_at_review": "Sikkerhetsrådet består av fem faste medlemmer og ti medlemmer valgt av Generalforsamlingen for to år.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/united-nations-charter"
+      ],
+      "anchor": "FN-pakten artikkel 23 nr. 1–2, l.165–168",
+      "assessment": "15 medlemmer, fem faste og ti valgt av Generalforsamlingen for to år; dette er paktsregelen, ikke en liste over dagens medlemsland.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:bruktbolig-prisindeks",
+      "claim_at_review": "Indeksen bruker priser fra brukte boliger omsatt i fritt salg. Sesongjusterte kvartalsendringer kan revideres når nye observasjoner kommer til.",
+      "source_urls": [
+        "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger"
+      ],
+      "anchor": "Omfang l.221–229; revisjon l.264–266 og 358–360",
+      "assessment": "Fritt salg; FINN.no dekker anslagsvis 70 prosent av slike omsetninger. Sesongjusterte serier revideres ved nye kvartalstall.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:fn-generalsekretaer-utnevnelse",
+      "claim_at_review": "Generalforsamlingen utnevner generalsekretæren etter anbefaling fra Sikkerhetsrådet. Dette er den formelle regelen, ikke en oppdatering om en pågående utnevnelsesprosess.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/united-nations-charter"
+      ],
+      "anchor": "FN-pakten artikkel 97, l.477–478",
+      "assessment": "Generalforsamlingen utnevner etter Sikkerhetsrådets anbefaling. Institusjonell regel, ikke status for en konkret utnevnelsesprosess.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    }
+  ]
+}
