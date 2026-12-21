@@ -211,6 +211,7 @@ function opinionCampaignProgress(data,sample={articles:[]}){
  for(const a of data.articles){
   const u=safeHttps(a.url);if(!u)fail();const canon=new URL(u);canon.hash="";
   if(urls.has(canon.href)||!outlets.has(a.medium)||!["Leder","Kommentar"].includes(a.genre)||!a.title||!a.role||!safeHttps(a.role_source)||!/^\d{4}-\d{2}-\d{2}$/.test(a.published)||!Number.isFinite(Date.parse(a.published+"T00:00:00Z"))||new Date(a.published+"T00:00:00Z").toISOString().slice(0,10)!==a.published||a.published>data.checked_date||!["paywall","permission_pending","available_authorized","open_manual"].includes(a.access)||a.status!=="unmeasured")fail();
+  if(data.access_policy==="open_only"&&a.access!=="open_manual")fail();
   if(a.genre==="Leder"?a.author!==null:typeof a.author!=="string"||!a.author.trim())fail();
   urls.add(canon.href);
   const key=JSON.stringify([a.medium,a.genre]),n=(ranks.get(key)||0)+1;if(a.rank!==n)fail();ranks.set(key,n);
@@ -283,7 +284,7 @@ function opinionAuthorStats(data,sample,review){
 }
 function opinionMeasurementPreparation(article){
  const url=safeHttps(article?.url);
- if(!url||typeof article.title!=="string"||!article.title.trim()||typeof article.medium!=="string"||!article.medium.trim()||!["Leder","Kommentar"].includes(article.genre)||!["open_manual","available_authorized","paywall","permission_pending"].includes(article.access)||typeof article.published!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(article.published))throw Error("Ugyldig meningskilde.");
+ if(!url||typeof article.title!=="string"||!article.title.trim()||typeof article.medium!=="string"||!article.medium.trim()||!["Leder","Kommentar"].includes(article.genre)||article.access!=="open_manual"||typeof article.published!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(article.published))throw Error("Ugyldig meningskilde.");
  return {url,title:article.title,medium:article.medium,date:article.published,genre:article.genre,editorial:"",quotes:"",requiresAuthorizedText:article.access!=="open_manual"};
 }
 const api={measure,summarize,rankArticles,safeHttps,paginateTimeline,filterJourneys,comparisonStats,measureSegments,measureArticle,summarizeArticle,fetchArticleHtml,extractArticleHtml,normalizeMeasurement,measurementKey,mergeMeasurementArchives,exportMeasurementArchive,importMeasurementArchive,archiveMethod,validateArticleQueue,validateQueueContinuation,sampleProgress,opinionCampaignProgress,opinionContextReview,opinionAuthorStats,opinionMeasurementPreparation,opinionBalancedProgress};
