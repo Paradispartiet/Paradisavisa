@@ -5,7 +5,14 @@ test("atlaslenker er kompakt sekundær navigasjon kun på forsiden",()=>{
   const front=read("index.html");
   const pairs=[["nyheter.html#innenriks","samfunnsatlas.html"],["nyheter.html#utenriks","konfliktatlas.html"],["kultur.html","kunstatlas.html"],["sport.html","sportsstatistikk.html"]];
   const groups=[...front.matchAll(/<div class="avis-seksjonslenker">([\s\S]*?)<\/div>/g)].map(m=>m[1]);
-  assert.equal(groups.length,4);
+  const atlasGroups=groups.filter(group=>group.includes('class="avis-atlaslenke"'));
+  assert.equal(atlasGroups.length,4);
+  const otherGroups=groups.filter(group=>!group.includes('class="avis-atlaslenke"'));
+  assert.ok(otherGroups.length<=1,"Only the separate research archive may add a non-atlas navigation group");
+  for(const group of otherGroups){
+    assert.ok(group.includes('class="avis-seksjonslenke" href="forskning.html"'));
+    assert.ok(fs.existsSync(new URL("../forskning.html",import.meta.url)));
+  }
   for(const [archive,atlas] of pairs){
     const matches=groups.filter(group=>group.includes('class="avis-seksjonslenke" href="'+archive+'"'));
     assert.equal(matches.length,1);
