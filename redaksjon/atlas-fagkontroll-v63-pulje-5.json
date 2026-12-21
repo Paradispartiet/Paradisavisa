@@ -1,0 +1,518 @@
+{
+  "schema": "paradisavisa.atlas-claim-review.v1",
+  "checked_at": "2026-12-21",
+  "base_commit": "a55e6d4a920b8e3462a346fc40432b055bf7e53e",
+  "registry_blob_sha": "6b77a0654aebac926873dd1276a99a5e6bd87303",
+  "statistics_blob_sha": "fc8008811090f05aaaf8c22914f41811328314aa",
+  "scope": "queue_candidates_101_to_125",
+  "review_method": "Direkte lesing av SSB- og NVE-nettsider 21.12.2026. Linjeankere gjelder lesbar nettvisning, ikke arkivert original. Ikke AHA-motorkall.",
+  "limitations": [
+    "Ingen originale nettresponsbytes eller SHA-256.",
+    "Ingen fullstendig cellekontroll av statistikkserier.",
+    "Ingen rettighetskontroll eller redaksjonell godkjenning.",
+    "Ingen endring av kandidatregister eller statistikkverdier."
+  ],
+  "entries": [
+    {
+      "candidate_id": "samfunnsatlas:kpi-jae",
+      "claim_at_review": "KPI-JAE er konsumprisindeksen justert for avgiftsendringer og uten energivarer. Den brukes som en indikator på den underliggende utviklingen i konsumprisene.",
+      "source_urls": [
+        "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen",
+        "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/artikler/dyrere-tjenester-preget-prisveksten-i-2025"
+      ],
+      "anchor": "SSB KPI, Avledede indikatorer, 397–423; artikkel 9. januar 2026, 73–85",
+      "assessment": "Kombinerer avgiftsjustering og utelatelse av energivarer. Indikator på underliggende prisvekst, ikke en fullstendig måling av den.",
+      "status": "supported",
+      "linked_series_ids": [
+        "kpi-indeks-jae-2026m11",
+        "kpi-maanedsendring-jae-2026m11",
+        "kpi-tolvmaanedersendring-jae-2026m11"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:energi-kraft-bruttoforbruk",
+      "claim_at_review": "Produksjon pluss import minus eksport. Ikke identisk med sluttbrukernes målte elektrisitetsforbruk.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet"
+      ],
+      "anchor": "Elektrisitet, definisjoner 478–493",
+      "assessment": "Produksjon pluss nettoimport; omfatter mer enn målt sluttforbruk.",
+      "status": "supported",
+      "linked_series_ids": [
+        "energi-kraft-aar-brutto-2014-2025",
+        "energi-kraft-maaned-brutto-endring-nov2026",
+        "energi-kraft-maaned-brutto-nov2025-2026"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:utd-videregaaende-nivaa",
+      "claim_at_review": "Personer med videregående som høyeste fullførte utdanning. Fagskolenivå ble skilt ut som eget nivå i 2016, noe som påvirker historisk sammenligning.",
+      "source_urls": [
+        "https://www.ssb.no/utdanning/utdanningsniva/statistikk/befolkningens-utdanningsniva"
+      ],
+      "anchor": "Utdanningsnivå, tabell 1, 92–101",
+      "assessment": "Fagskole skilt fra videregående i 2016. Bevar endret klassifikasjon ved historisk sammenligning.",
+      "status": "supported",
+      "linked_series_ids": [
+        "utd-vgo-andel-2020-2025",
+        "utd-vgo-antall-2020-2025",
+        "utd-vgo-kvinner-2020-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:aarsloenn-historisk-kildesnapshot",
+      "claim_at_review": "En eldre SSB-tabell viser nominell årslønn og lønnsvekst 2008–2013. Siste år var foreløpig i denne utgaven; tallene skal ikke blandes med senere reviderte serier.",
+      "source_urls": [
+        "https://www.ssb.no/206893/%C3%A5rsl%C3%B8nn-p%C3%A5l%C3%B8pt.nominelt-og-reelt.gjennomsnitt-for-alle-l%C3%B8nnstakere"
+      ],
+      "anchor": "Arkivtabell 206893, 5–12",
+      "assessment": "Nominell årslønn og vekst 2008–2013; fotnote angir foreløpig 2013. Kildetabell 09786; behold utgave separat.",
+      "status": "supported",
+      "linked_series_ids": [
+        "historisk-arsloenn-2008-2013-kildeutgave",
+        "historisk-arsloenn-vekst-2008-2013-kildeutgave",
+        "historisk-realloenn-vekst-2008-2013-kildeutgave"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-alkohol",
+      "claim_at_review": "Andel som oppgir ukentlig alkoholbruk, adskilt fra mengde og risikofylt drikkemønster.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler"
+      ],
+      "anchor": "Russtatistikk, definisjoner 132",
+      "assessment": "Selvrapportert drikking minst ukentlig; svar over tre dager i måneden inngår også. Måler ikke mengde.",
+      "status": "supported",
+      "linked_series_ids": [
+        "folkehelse-rus-alkohol-alle-2025-2026",
+        "folkehelse-rus-alkohol-kvinner-2025-2026",
+        "folkehelse-rus-alkohol-menn-2025-2026"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:helse-avlastning",
+      "claim_at_review": "Egen registrert omsorgstjeneste med mottakertall etter alder, adskilt fra støttekontakt og omsorgsstønad.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester"
+      ],
+      "anchor": "Omsorgstenester, tabell 8, 274–286",
+      "assessment": "Avlastning egen tjeneste, aldersfordelte brukere, ikke støttekontakt.",
+      "status": "supported",
+      "linked_series_ids": [
+        "helse-avlastning-0-66-2021-2025",
+        "helse-avlastning-67-pluss-2021-2025",
+        "helse-avlastning-alle-2021-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:boutgiftsbelastning",
+      "claim_at_review": "Andelen husholdninger der boligrelaterte utgifter når minst 40 prosent av inntekten, brukes her som mål på høy belastning. Andelen var 18,5 prosent i 2025.",
+      "source_urls": [
+        "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen"
+      ],
+      "anchor": "Boforhold, tabell 1, 86–96",
+      "assessment": "18,5 prosent i 2025 mot 21,6 i 2024, med terskel 40 prosent av inntekt.",
+      "status": "supported",
+      "linked_series_ids": [
+        "boligokonomi-belastning-20-39-2024-2025",
+        "boligokonomi-belastning-40-pluss-2024-2025",
+        "boligokonomi-belastning-under20-2024-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:energi-nettap",
+      "claim_at_review": "Differansen etter fradrag for pumpekraft og målt nettoforbruk fra bruttoforbruket. Omfatter også statistisk differanse.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet"
+      ],
+      "anchor": "Elektrisitet, definisjoner 478–493",
+      "assessment": "Residual etter fradrag for pumpekraft og nettoforbruk; ikke rent fysisk målt tap.",
+      "status": "supported",
+      "linked_series_ids": [
+        "energi-kraft-aar-tap-2014-2025",
+        "energi-kraft-maaned-tap-endring-nov2026",
+        "energi-kraft-maaned-tap-nov2025-2026"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:energi-regulerbar-vannkraft",
+      "claim_at_review": "Mange vannkraftverk kan tilpasse produksjonen til endringer i forbruk og uregulerbar produksjon. Regulerbarhet er en annen egenskap enn energimengden i et normalår.",
+      "source_urls": [
+        "https://www.nve.no/energi/energisystem/vannkraft/"
+      ],
+      "anchor": "NVE Vannkraft, 233–249",
+      "assessment": "NVE skiller fleksibilitet, effekt og normalårsproduksjon, men hovedsiden viser til faktaark for selve reguleringsevnen. Faktaarket må kontrolleres før full støtte.",
+      "status": "partial",
+      "linked_series_ids": [
+        "energi-kraft-aar-vann-2014-2025",
+        "energi-kraft-maaned-vann-endring-nov2026",
+        "energi-kraft-maaned-vann-nov2025-2026"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-pris-forbruksgrupper",
+      "claim_at_review": "I 2025 var den rapporterte gjennomsnittsprisen 94,9 øre/kWh for husholdninger, 66,2 for industri m.m. og 106,0 for tjenesteyting, alle uten merverdiavgift. Gruppene har ulike forbruksmønstre.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/"
+      ],
+      "anchor": "Fjernvarme, tabell 3, 148–150",
+      "assessment": "Samtlige tre priser og ekskludert moms bekreftet. Ulike forbruksmønstre er en tilleggspåstand som ikke følger direkte av pristabellen.",
+      "status": "partial",
+      "linked_series_ids": [
+        "fjernvarme-pris-husholdning-2016-2025",
+        "fjernvarme-pris-industri-2016-2025",
+        "fjernvarme-pris-tjenester-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:helse-psykisk-vern-voksne",
+      "claim_at_review": "Statistikken omfatter registrert behandling i voksenpsykiatrien. Tallene må ikke tolkes som forekomsten av psykiske lidelser i befolkningen.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helsetjenester/statistikk/pasienter-pa-sykehus"
+      ],
+      "anchor": "Pasienter i spesialisthelsetjenesten, 77–97 og 121–123",
+      "assessment": "Register over behandling, ikke prevalens. Barn/unge og tverrfaglig spesialisert rusbehandling utelatt.",
+      "status": "supported",
+      "linked_series_ids": [
+        "helse-pasient-psykisk-alle-2024-2025",
+        "helse-pasient-psykisk-kvinner-2024-2025",
+        "helse-pasient-psykisk-menn-2024-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:helse-spesialist-kapasitet",
+      "claim_at_review": "Kapasitetstall er forskjellige fra aktivitetsmål som utskrivninger og liggedager.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helsetjenester/statistikk/spesialisthelsetjenesten"
+      ],
+      "anchor": "Spesialisthelsetjenesten, 86–94 og 242–244",
+      "assessment": "Kapasitet og aktivitet rapporteres separat; senger er ikke utskrivninger eller liggedager.",
+      "status": "supported",
+      "linked_series_ids": [
+        "helse-spesialist-dogn-2024-2025",
+        "helse-spesialist-plasser-2024-2025",
+        "helse-spesialist-utskrivninger-2024-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:museum-aarsverk",
+      "claim_at_review": "Museumsstatistikken skiller alle årsverk fra lønnede årsverk og årsverk i faste stillinger. Årsverk må ikke leses som antall ansatte personer.",
+      "source_urls": [
+        "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/museum-og-samlingar"
+      ],
+      "anchor": "Museum og samlingar, tabell 2, 120–132",
+      "assessment": "Totale, lønnede og faste årsverk i separate kolonner. Årsverk er arbeidsmengde, ikke hoder.",
+      "status": "supported",
+      "linked_series_ids": [
+        "museum-aarsverk-fast-2015-2025",
+        "museum-aarsverk-lonnet-2015-2025",
+        "museum-aarsverk-totalt-2015-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:energi-pumpekraft",
+      "claim_at_review": "Elektrisitet som brukes til å løfte vann for senere kraftproduksjon. Kan ikke regnes som ny primærenergi.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet"
+      ],
+      "anchor": "Elektrisitet, 482–489 og 903",
+      "assessment": "Strøm til oppumping for senere produksjon. Metodebrudd mai 2019: annet eget forbruk ble skilt ut. Ikke ny primærenergi.",
+      "status": "supported",
+      "linked_series_ids": [
+        "energi-kraft-aar-pumpe-2014-2025",
+        "energi-kraft-maaned-pumpe-endring-nov2026",
+        "energi-kraft-maaned-pumpe-nov2025-2026"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:energi-sol-nettmaalt",
+      "claim_at_review": "Månedlig Elhub-basert statistikk registrerer innmating på nettet, ikke solproduksjon brukt direkte av produsenten. Målet underestimerer derfor total solproduksjon.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet"
+      ],
+      "anchor": "Elektrisitet, 469 og 527–528",
+      "assessment": "Elhub registrerer nettinnmating; egenbrukt solproduksjon mangler. Gjelder både måneds- og årsstatistikken.",
+      "status": "supported",
+      "linked_series_ids": [
+        "energi-kraft-aar-sol-2014-2025",
+        "energi-kraft-maaned-sol-endring-nov2026",
+        "energi-kraft-maaned-sol-nov2025-2026"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-alkohol-seks",
+      "claim_at_review": "Undersøkelsen måler ukentlig forekomst av minst seks enheter ved samme anledning; ikke en klinisk diagnose.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler"
+      ],
+      "anchor": "Russtatistikk, definisjoner 134–135",
+      "assessment": "Selvrapportert ukentlig forekomst siste år; ikke diagnose.",
+      "status": "supported",
+      "linked_series_ids": [
+        "folkehelse-rus-seks-alle-2025-2026",
+        "folkehelse-rus-seks-kvinner-2025-2026",
+        "folkehelse-rus-seks-menn-2025-2026"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-cannabis",
+      "claim_at_review": "Rusundersøkelsens cannabisindikator gjelder hjemmeboende 16–64 år, en annen aldersavgrensning enn tobakksindikatorene.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler"
+      ],
+      "anchor": "Russtatistikk, omfang 220–223",
+      "assessment": "Hjemmeboende 16–64 år, i motsetning til hovedutvalgets 16–79 år.",
+      "status": "supported",
+      "linked_series_ids": [
+        "folkehelse-rus-cannabis-alle-2025-2026",
+        "folkehelse-rus-cannabis-kvinner-2025-2026",
+        "folkehelse-rus-cannabis-menn-2025-2026"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-snus",
+      "claim_at_review": "Egen selvrapportert indikator for hjemmeboende 16–79 år. Kan ikke uten videre summeres med røykeandelen.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler"
+      ],
+      "anchor": "Russtatistikk, 129 og 220–223",
+      "assessment": "Selvrapportert daglig bruk; inkluderer nikotinposer uten tobakk etter spørsmålsformuleringen. Overlapp med røyking må håndteres.",
+      "status": "supported",
+      "linked_series_ids": [
+        "folkehelse-rus-snus-alle-2025-2026",
+        "folkehelse-rus-snus-kvinner-2025-2026",
+        "folkehelse-rus-snus-menn-2025-2026"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:helse-bpa",
+      "claim_at_review": "Egen tjenestekategori i omsorgsstatistikken. Flere aldersspesifikke celler er skjermet eller mangler, og skal ikke rekonstrueres fra summer.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester"
+      ],
+      "anchor": "Omsorgstenester, tabell 8, 291–296",
+      "assessment": "Kolonmarkerte celler beholdes som manglende/skjermet. 2021 korrigert 28. juni 2022; ikke rekonstruer skjermede celler.",
+      "status": "supported",
+      "linked_series_ids": [
+        "helse-bpa-0-66-2021-2025",
+        "helse-bpa-67-pluss-2021-2025",
+        "helse-bpa-alle-2021-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:helse-omsorgsstonad",
+      "claim_at_review": "Egen tjenestekategori i kommunal omsorgsstatistikk, med mottakerbestand ved årsslutt.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester"
+      ],
+      "anchor": "Omsorgstenester, tabell 8, 287–295",
+      "assessment": "Egen brukergruppe med bestand per 31.12.",
+      "status": "supported",
+      "linked_series_ids": [
+        "helse-omsorgsstonad-0-66-2021-2025",
+        "helse-omsorgsstonad-67-pluss-2021-2025",
+        "helse-omsorgsstonad-alle-2021-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:helse-poliklinisk",
+      "claim_at_review": "Poliklinisk kontakt og dagbehandling er forskjellige registrerte omsorgsnivåer uten overnatting.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helsetjenester/statistikk/pasienter-pa-sykehus"
+      ],
+      "anchor": "Pasienter, definisjoner 125–126",
+      "assessment": "Omsorgsnivå 2 dagbehandling uten overnatting og nivå 3 poliklinisk kontakt; også oppfølgingsaktiviteter.",
+      "status": "supported",
+      "linked_series_ids": [
+        "helse-pasient-poliklinikk-alle-2024-2025",
+        "helse-pasient-poliklinikk-kvinner-2024-2025",
+        "helse-pasient-poliklinikk-menn-2024-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:helse-stottekontakt",
+      "claim_at_review": "Registreres som særskilt omsorgstjeneste, ikke som årsverk eller antall timer.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester"
+      ],
+      "anchor": "Omsorgstenester, tabell 8, 283–286 og 295",
+      "assessment": "Mottakerbestand, ikke årsverk eller timer.",
+      "status": "supported",
+      "linked_series_ids": [
+        "helse-stottekontakt-0-66-2021-2025",
+        "helse-stottekontakt-67-pluss-2021-2025",
+        "helse-stottekontakt-alle-2021-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:kpi-ja-definisjon",
+      "claim_at_review": "KPI-JA er et avledet mål som justerer prisindeksen for avgiftsendringer. Det må holdes adskilt fra KPI-JAE, som i tillegg utelater energivarer.",
+      "source_urls": [
+        "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen"
+      ],
+      "anchor": "KPI, avledede indikatorer 406–423",
+      "assessment": "Avgiftsjustering med samme vektgrunnlag, mens KPI-JAE i tillegg ekskluderer energivarer.",
+      "status": "supported",
+      "linked_series_ids": [
+        "kpi-indeks-ja-2026m11",
+        "kpi-maanedsendring-ja-2026m11",
+        "kpi-tolvmaanedersendring-ja-2026m11"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:utd-beregnet-bakgrunn",
+      "claim_at_review": "Fra 2014 inneholder SSBs utdanningsstatistikk beregnede nivåer for innvandrere der registeret mangler utdanningsopplysninger.",
+      "source_urls": [
+        "https://www.ssb.no/utdanning/utdanningsniva/statistikk/befolkningens-utdanningsniva"
+      ],
+      "anchor": "Utdanningsnivå, 101, 224, 644, 666",
+      "assessment": "Imputerte nivåer for innvandrere med manglende opplysninger fra 2014; metodebrudd må bevares.",
+      "status": "supported",
+      "linked_series_ids": [
+        "utd-uoppgitt-andel-2020-2025",
+        "utd-uoppgitt-antall-2020-2025",
+        "utd-uoppgitt-kvinner-2020-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:utd-fagskolenivaa",
+      "claim_at_review": "Omfatter utdanning som bygger på videregående, men ikke er godkjent som universitets- eller høgskoleutdanning i denne grupperingen.",
+      "source_urls": [
+        "https://www.ssb.no/utdanning/utdanningsniva/statistikk/befolkningens-utdanningsniva"
+      ],
+      "anchor": "Utdanningsnivå, definisjon 518 og tabell 1 fotnote 101",
+      "assessment": "Bygger på videregående uten å være godkjent som universitets- eller høgskoleutdanning, også under to års varighet.",
+      "status": "supported",
+      "linked_series_ids": [
+        "utd-fagskole-andel-2020-2025",
+        "utd-fagskole-antall-2020-2025",
+        "utd-fagskole-kvinner-2020-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    }
+  ]
+}
