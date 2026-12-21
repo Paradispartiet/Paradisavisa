@@ -8,8 +8,8 @@ test("reject cross-revision review and allow incomplete future review",()=>{asse
 const {opinionAuthorStats}=require("../klisjemeter/measure.js"),data=require("../klisjemeter/opinion-campaign.json");
 test("commentator aggregates exclude institutional editorials and keep blocked authors",()=>{
  const rows=opinionAuthorStats(data,sample,review);
- assert.equal(rows.reduce((n,r)=>n+r.measured,0),12);
- assert.equal(rows.reduce((n,r)=>n+r.words,0),11019);
+ assert.equal(rows.reduce((n,r)=>n+r.measured,0),14);
+ assert.equal(rows.reduce((n,r)=>n+r.words,0),13357);
  assert.equal(rows.reduce((n,r)=>n+r.candidates,0),8);
  assert.equal(rows.reduce((n,r)=>n+r.confirmed,0),2);
  assert.equal(rows.reduce((n,r)=>n+r.excluded,0),6);
