@@ -1,6 +1,6 @@
 # Paradisavisa – kanonisk artikkelstandard
 
-**Status:** Gjeldende redaksjonell utformingsstandard fra 11. november 2026. Utvidet 19. desember 2026 med to-bilders minimum, dokumentasjon av omfang og detaljerte sjangeroppskrifter. Utvidet 21. desember 2026 med arbeidskort, sjangerkontroller og eksempler.
+**Status:** Gjeldende redaksjonell utformingsstandard fra 11. november 2026. Utvidet 19. desember 2026 med to-bilders minimum, dokumentasjon av omfang og detaljerte sjangeroppskrifter.
 
 **Én kilde til sannhet:** Denne veilederen fastsetter **artikkelens oppbygning, kildeplassering og lesbarhet**. Den operative HTML-malen er [Maler/mal-artikkel.html](../Maler/mal-artikkel.html), med [artikkel.css](../artikkel.css). [LEVENDE-ARTIKLER.md](LEVENDE-ARTIKLER.md) er den utfyllende komponenthåndboken for polls/avstemninger, faktabokser, forstørrbare grafer, interaktive tidslinjer og forklaringsgrafikk; [artikkel-demo.html](artikkel-demo.html) demonstrerer komponentene. Bildets motiv, etikk, produksjon og godkjenning følger [BILDEHANDBOK.md](BILDEHANDBOK.md). [REDAKSJONSPLAN.md](../REDAKSJONSPLAN.md) styrer faktakontroll, redaksjonell godkjenning og publisering. Ingen av disse dokumentene erstatter de andre.
 
