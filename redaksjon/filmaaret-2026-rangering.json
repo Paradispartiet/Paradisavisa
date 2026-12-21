@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "asOf": "2026-12-21",
   "status": "pilot",
   "method": {
@@ -11114,6 +11114,87 @@
       "url": "https://www.youtube.com/watch?v=o7xd93C9md4",
       "verificationUrl": null,
       "scope": "Filmene i de navngitte hovedkapitlene. Backrooms og Obsession deler et kapittel. Rekkefølgen følger videoen."
+    },
+    {
+      "name": "The Washington Post – redaksjonens filmfavoritter",
+      "source": "The Washington Post",
+      "date": "2026-12-15",
+      "url": "https://www.washingtonpost.com/entertainment/movies/2026/12/15/our-favorite-movies-2026/",
+      "titles": [
+        "Club Kid",
+        "Chronovisor",
+        "The Debut",
+        "The Devils",
+        "Digger",
+        "The History of Concrete",
+        "I Love Boosters",
+        "The Invite",
+        "La Bola Negra",
+        "The Odyssey",
+        "Paper Tiger",
+        "Project Hail Mary",
+        "Resident Evil",
+        "Wild Horse Nine",
+        "You Can See Everything",
+        "Your Mother Your Mother Your Mother"
+      ],
+      "scope": "Urangert redaksjonsutvalg. Restaureringen av The Devils er inkludert slik avisen presenterer den."
+    },
+    {
+      "name": "Kelly Woo (Tom’s Guide)",
+      "source": "Tom’s Guide",
+      "date": "2026-12-20",
+      "url": "https://www.tomsguide.com/entertainment/i-watch-movies-and-tv-for-a-living-here-are-my-20-best-films-and-shows-of-2026-including-the-odyssey-the-pitt-and-you-can-see-everything",
+      "titles": [
+        "Artificial",
+        "Club Kid",
+        "The Invite",
+        "The Odyssey",
+        "The Only Living Pickpocket in New York",
+        "Paper Tiger",
+        "Possible Love",
+        "Project Hail Mary",
+        "Wild Horse Nine",
+        "You Can See Everything"
+      ],
+      "scope": "De ti filmene i en oversikt som også omfatter TV."
+    },
+    {
+      "name": "Peter Bradshaw – årets dokumentarer",
+      "source": "The Guardian",
+      "date": "2026-12-18",
+      "url": "https://www.theguardian.com/film/2026/dec/18/braddies-peter-bradshaw-fillm-picks-of-the-year-2026",
+      "titles": [
+        "14th",
+        "NAZA",
+        "You Can See Everything",
+        "Ask E Jean",
+        "Everybody to Kenmure Street",
+        "Maverick: The Epic Adventures of David Lean",
+        "Oasis: Don’t Look Back in Anger",
+        "Knife: The Attempted Murder of Salman Rushdie",
+        "Pompei: Below the Clouds",
+        "Acting"
+      ],
+      "scope": "Dokumentarkategorien i Braddies."
+    },
+    {
+      "name": "The Atlantic – ni ekstra filmfavoritter",
+      "source": "The Atlantic",
+      "date": "2026-12-17",
+      "url": "https://www.theatlantic.com/newsletters/2026/12/best-movies-2026-honorable-mentions-fatherland-resident-evil/689812/",
+      "titles": [
+        "Fatherland",
+        "Paper Tiger",
+        "Tender Loving Care",
+        "Rose of Nevada",
+        "Nirvanna the Band the Show the Movie",
+        "Resident Evil",
+        "The History of Concrete",
+        "Teenage Sex and Death at Camp Miasma",
+        "Digger"
+      ],
+      "scope": "Hederlige omtaler. Registrert fra det tilgjengelige kildeutdraget."
     }
   ],
   "exclusions": [
@@ -11563,6 +11644,21 @@
       "name": "Tom van der Linden (Like Stories of Old)",
       "url": "https://www.youtube.com/watch?v=o7xd93C9md4",
       "note": "11 urangerte filmoppføringer"
+    },
+    {
+      "name": "The Washington Post – redaksjonens filmfavoritter",
+      "url": "https://www.washingtonpost.com/entertainment/movies/2026/12/15/our-favorite-movies-2026/",
+      "note": "Urangert redaksjonsutvalg. Restaureringen av The Devils er inkludert slik avisen presenterer den."
+    },
+    {
+      "name": "Kelly Woo (Tom’s Guide)",
+      "url": "https://www.tomsguide.com/entertainment/i-watch-movies-and-tv-for-a-living-here-are-my-20-best-films-and-shows-of-2026-including-the-odyssey-the-pitt-and-you-can-see-everything",
+      "note": "De ti filmene i en oversikt som også omfatter TV."
+    },
+    {
+      "name": "The Atlantic – ni ekstra filmfavoritter",
+      "url": "https://www.theatlantic.com/newsletters/2026/12/best-movies-2026-honorable-mentions-fatherland-resident-evil/689812/",
+      "note": "Hederlige omtaler. Registrert fra det tilgjengelige kildeutdraget."
     }
   ],
   "audience": [
