@@ -1,7 +1,7 @@
 {
   "arbeidsflyt": "fortlopende",
   "beskrivelse": "Hver artikkel behandles og publiseres enkeltvis når den er faktakontrollert og godkjent. Datoen registrert angir arbeidsmappen, ikke publiseringsdato eller utgave.",
-  "oppdatert": "2026-12-20",
+  "oppdatert": "2026-12-21",
   "artikler": [
     {
       "id": "israel-regjeringsdannelse-20261203",
@@ -1168,6 +1168,48 @@
       },
       "publisert_dato": "2026-12-20",
       "publisert_url": "artikler/2026-12-20-markveien-toftes-gate-20261220.html"
+    },
+    {
+      "id": "fattighuset-fattigdom-oslo-20261221",
+      "tittel": "Fattighuset stanset penge- og tannlegestøtten før jul",
+      "kategori": "Nyhet · Velferd",
+      "geografi": "innenriks",
+      "artikkel": "utkast/2026-12-21/fattighuset-fattigdom-oslo.html",
+      "bilde": "utkast/2026-12-21/bilder/mat-regninger-tannbehandling.webp",
+      "registrert": "2026-12-21",
+      "status": "publisert",
+      "faktasjekk": "godkjent",
+      "godkjent": true,
+      "publisert": true,
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "bilder/mat-regninger-tannbehandling.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Visualiserer nødvendige utgifter til mat, regninger og tannbehandling før jul med et symbolsk stilleben, uten å fremstille en dokumentert hendelse.",
+            "opphav": "Paradisavisa, KI-assistert redaksjonell illustrasjon, 21. desember 2026; godkjent motiv, original PNG konvertert til WebP 95 uten beskjæring."
+          },
+          {
+            "src": "bilder/gronlandsleiret-arkivfoto.webp",
+            "rolle": "mellombilde",
+            "type": "foto",
+            "funksjon": "Stedfestet miljøfoto fra Grønlandsleiret; viser gaten der Fattighuset holder til, ikke bygningen eller drift i desember.",
+            "opphav": "Ssu / Wikimedia Commons, CC BY-SA 4.0, 1. juli 2026; godkjent WebP-fil beholdt uendret."
+          }
+        ],
+        "statistikk": {
+          "status": "dokumentert",
+          "anker": "sosialhjelp-i-oslo",
+          "begrunnelse": "Registrerte husholdninger i Oslo og Gamle Oslo som mottok økonomisk sosialhjelp i 2023–2025. Kommunal årsrapport 2025, tabell 3.4. Ikke Fattighusets brukertall.",
+          "kilder": [
+            "https://www.oslo.kommune.no/get-file/1951300/5f3fc88b3aa7287178d0b3e49dfca8c6a9d741e880b766a7430f28041a3f88aa#page=22"
+          ]
+        }
+      },
+      "publisert_dato": "2026-12-21",
+      "publisert_url": "artikler/2026-12-21-fattighuset-fattigdom-oslo-20261221.html"
     }
   ]
 }
