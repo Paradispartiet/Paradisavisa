@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "asOf": "2026-12-21",
   "status": "pilot",
   "method": {
@@ -11023,6 +11023,97 @@
       "source": "Filmtopp",
       "scope": "Svenske premierer med 4 eller 5 av 5 fra en av sidens anmeldere. Løpende og urangerte filmtips.",
       "checked": "2026-12-21"
+    },
+    {
+      "name": "Danny Leigh (Financial Times)",
+      "source": "Financial Times",
+      "date": "2026-12-19",
+      "titles": [
+        "Backrooms",
+        "The Bride!",
+        "The Christophers",
+        "La Gradiva",
+        "I Love Boosters",
+        "Minotaur",
+        "NAZA",
+        "Possible Love",
+        "Resident Evil",
+        "Sirāt",
+        "Teenage Sex and Death at Camp Miasma",
+        "You Can See Everything"
+      ],
+      "url": "https://www.ft.com/content/451d7b5f-952b-4717-a5eb-7a7080fde4bc",
+      "verificationUrl": "https://www.yearendlists.com/2026/danny-leigh-the-12-best-films-of-2026",
+      "scope": "Tolv favoritter. Hederlige omtaler holdes utenfor denne listen."
+    },
+    {
+      "name": "The Economist",
+      "source": "The Economist",
+      "date": "2026-12-11",
+      "titles": [
+        "The Christophers",
+        "De Gaulle - Part I: Resistance",
+        "De Gaulle - Part II: Liberty",
+        "Dreams",
+        "Fjord",
+        "The Invite",
+        "Knife: The Attempted Murder of Salman Rushdie",
+        "NAZA",
+        "No Other Choice",
+        "Primetime",
+        "The Sheep Detectives",
+        "Tony",
+        "Toy Story 5",
+        "Wild Horse Nine",
+        "You Can See Everything"
+      ],
+      "url": "https://www.yearendlists.com/2026/economist-the-best-films-of-2026",
+      "verificationUrl": null,
+      "scope": "Urangert årsutvalg gjengitt av Year-End Lists."
+    },
+    {
+      "name": "Hadley Freeman (The Sunday Times)",
+      "source": "The Sunday Times",
+      "date": "2026-12-19",
+      "titles": [
+        "Hamnet",
+        "The Odyssey",
+        "The Drama",
+        "Tuner",
+        "California Schemin’",
+        "Obsession",
+        "Project Hail Mary",
+        "The Sheep Detectives",
+        "The Christophers",
+        "Shaun the Sheep: The Beast of Mossy Bottom",
+        "De Gaulle - Part I: Resistance",
+        "De Gaulle - Part II: Liberty",
+        "You Can See Everything"
+      ],
+      "url": "https://www.thetimes.com/culture/film/article/the-best-films-of-2026-that-you-can-stream-now-zbd95hkpt",
+      "verificationUrl": "https://www.yearendlists.com/2026/hadley-freeman-my-favourite-films-of-2026",
+      "scope": "Filmer tilgjengelige for hjemmevisning ved publisering."
+    },
+    {
+      "name": "Tom van der Linden (Like Stories of Old)",
+      "source": "YouTube",
+      "date": "2026-12-19",
+      "titles": [
+        "The Odyssey",
+        "Dune: Part Three",
+        "You Can See Everything",
+        "Primetime",
+        "The Drama",
+        "Minotaur",
+        "Possible Love",
+        "Mouse",
+        "Backrooms",
+        "Obsession",
+        "Wild Horse Nine"
+      ],
+      "url": "https://www.youtube.com/watch?v=o7xd93C9md4",
+      "verificationUrl": null,
+      "scope": "Filmene i de navngitte hovedkapitlene. Backrooms og Obsession deler et kapittel. Rekkefølgen følger videoen."
     }
   ],
   "exclusions": [
@@ -11437,6 +11528,41 @@
       "name": "VG TV-guiden – IMDb",
       "url": "https://tvguide.vg.no/lister/film/2020-tallet/2026",
       "note": "21. desember · topp 10 etter IMDb-brukervurderinger"
+    },
+    {
+      "name": "Kevin Maher (The Sunday Times)",
+      "url": "https://www.thetimes.com/culture/film/article/best-films-movies-2026-the-odyssey-obession-drama-xdfsp8bst",
+      "note": "12 rangerte filmoppføringer · kontrollert mot Year-End Lists"
+    },
+    {
+      "name": "The Independent",
+      "url": "https://www.independent.co.uk/arts-entertainment/films/features/best-films-movies-2026-b3101184.html",
+      "note": "20 rangerte filmoppføringer · kontrollert mot Year-End Lists"
+    },
+    {
+      "name": "William Bibbiani (TheWrap)",
+      "url": "https://www.thewrap.com/creative-content/movies/best-2026-movies/",
+      "note": "25 rangerte filmoppføringer · kontrollert mot Year-End Lists"
+    },
+    {
+      "name": "Danny Leigh (Financial Times)",
+      "url": "https://www.ft.com/content/451d7b5f-952b-4717-a5eb-7a7080fde4bc",
+      "note": "12 urangerte filmoppføringer · kontrollert mot Year-End Lists"
+    },
+    {
+      "name": "The Economist",
+      "url": "https://www.yearendlists.com/2026/economist-the-best-films-of-2026",
+      "note": "15 urangerte filmoppføringer"
+    },
+    {
+      "name": "Hadley Freeman (The Sunday Times)",
+      "url": "https://www.thetimes.com/culture/film/article/the-best-films-of-2026-that-you-can-stream-now-zbd95hkpt",
+      "note": "13 urangerte filmoppføringer · kontrollert mot Year-End Lists"
+    },
+    {
+      "name": "Tom van der Linden (Like Stories of Old)",
+      "url": "https://www.youtube.com/watch?v=o7xd93C9md4",
+      "note": "11 urangerte filmoppføringer"
     }
   ],
   "audience": [
@@ -32122,6 +32248,264 @@
         {
           "title": "De Levande Döda I Rojava",
           "rank": 10
+        }
+      ]
+    },
+    {
+      "name": "Kevin Maher (The Sunday Times)",
+      "date": "2026-12-19",
+      "url": "https://www.thetimes.com/culture/film/article/best-films-movies-2026-the-odyssey-obession-drama-xdfsp8bst",
+      "verificationUrl": "https://www.yearendlists.com/2026/kevin-maher-the-12-best-films-of-2026",
+      "scope": "Årsliste for film",
+      "reason": "Plasseringene er dokumentert hos Year-End Lists. Listen arkiveres uten tilleggspoeng.",
+      "entries": [
+        {
+          "title": "You Can See Everything",
+          "rank": 1
+        },
+        {
+          "title": "Wild Horse Nine",
+          "rank": 2
+        },
+        {
+          "title": "Obsession",
+          "rank": 3
+        },
+        {
+          "title": "Fatherland",
+          "rank": 4
+        },
+        {
+          "title": "The Invite",
+          "rank": 5
+        },
+        {
+          "title": "The Odyssey",
+          "rank": 6
+        },
+        {
+          "title": "The Drama",
+          "rank": 7
+        },
+        {
+          "title": "Project Hail Mary",
+          "rank": 8
+        },
+        {
+          "title": "Sirāt",
+          "rank": 9
+        },
+        {
+          "title": "I See Buildings Fall Like Lightning",
+          "rank": 10
+        },
+        {
+          "title": "Hamnet",
+          "rank": 11
+        },
+        {
+          "title": "Finding Emily",
+          "rank": 12
+        }
+      ]
+    },
+    {
+      "name": "The Independent",
+      "date": "2026-12-15",
+      "url": "https://www.independent.co.uk/arts-entertainment/films/features/best-films-movies-2026-b3101184.html",
+      "verificationUrl": "https://www.yearendlists.com/2026/independent-the-20-best-movies-of-2026",
+      "scope": "Årsliste for film",
+      "reason": "Arkivert uten tilleggspoeng.",
+      "entries": [
+        {
+          "title": "You Can See Everything",
+          "rank": 1
+        },
+        {
+          "title": "The Odyssey",
+          "rank": 2
+        },
+        {
+          "title": "NAZA",
+          "rank": 3
+        },
+        {
+          "title": "Magellan",
+          "rank": 4
+        },
+        {
+          "title": "Sirāt",
+          "rank": 5
+        },
+        {
+          "title": "Blue Heron",
+          "rank": 6
+        },
+        {
+          "title": "Hoppers",
+          "rank": 7
+        },
+        {
+          "title": "Teenage Sex and Death at Camp Miasma",
+          "rank": 8
+        },
+        {
+          "title": "Sound of Falling",
+          "rank": 9
+        },
+        {
+          "title": "Possible Love",
+          "rank": 10
+        },
+        {
+          "title": "The Drama",
+          "rank": 11
+        },
+        {
+          "title": "If I Had Legs I'd Kick You",
+          "rank": 12
+        },
+        {
+          "title": "28 Years Later: The Bone Temple",
+          "rank": 13
+        },
+        {
+          "title": "Bad Apples",
+          "rank": 14
+        },
+        {
+          "title": "Two Prosecutors",
+          "rank": 15
+        },
+        {
+          "title": "Wicker",
+          "rank": 16
+        },
+        {
+          "title": "The Love That Remains",
+          "rank": 17
+        },
+        {
+          "title": "Rebuilding",
+          "rank": 18
+        },
+        {
+          "title": "Faces of Death",
+          "rank": 19
+        },
+        {
+          "title": "Dune: Part Three",
+          "rank": 20
+        }
+      ]
+    },
+    {
+      "name": "William Bibbiani (TheWrap)",
+      "date": "2026-12-18",
+      "url": "https://www.thewrap.com/creative-content/movies/best-2026-movies/",
+      "verificationUrl": "https://www.yearendlists.com/2026/william-bibbiani-the-25-best-films-of-2026",
+      "scope": "Årsliste for film",
+      "reason": "Arkivert uten tilleggspoeng.",
+      "entries": [
+        {
+          "title": "The Rivals of Amziah King",
+          "rank": 1
+        },
+        {
+          "title": "Teenage Sex and Death at Camp Miasma",
+          "rank": 2
+        },
+        {
+          "title": "Castration Movie Chapter iii.ii Junior Ghosts-Premorphic Drift; a fragmentary passage",
+          "rank": 3
+        },
+        {
+          "title": "The Amazing Digital Circus: The Last Act",
+          "rank": 4
+        },
+        {
+          "title": "Is God Is",
+          "rank": 5
+        },
+        {
+          "title": "Coyote vs. Acme",
+          "rank": 6
+        },
+        {
+          "title": "Artificial",
+          "rank": 7
+        },
+        {
+          "title": "Wildwood",
+          "rank": 8
+        },
+        {
+          "title": "Everybody to Kenmure Street",
+          "rank": 9
+        },
+        {
+          "title": "Possible Love",
+          "rank": 10
+        },
+        {
+          "title": "The Sheep Detectives",
+          "rank": 11
+        },
+        {
+          "title": "Tuner",
+          "rank": 12
+        },
+        {
+          "title": "I Love Boosters",
+          "rank": 13
+        },
+        {
+          "title": "NAZA",
+          "rank": 14
+        },
+        {
+          "title": "Sense and Sensibility",
+          "rank": 15
+        },
+        {
+          "title": "28 Years Later: The Bone Temple",
+          "rank": 16
+        },
+        {
+          "title": "Nirvanna the Band the Show the Movie",
+          "rank": 17
+        },
+        {
+          "title": "All of a Sudden",
+          "rank": 18
+        },
+        {
+          "title": "Chronovisor",
+          "rank": 19
+        },
+        {
+          "title": "You Can See Everything",
+          "rank": 20
+        },
+        {
+          "title": "Iron Lung",
+          "rank": 21
+        },
+        {
+          "title": "The Samurai and the Prisoner",
+          "rank": 22
+        },
+        {
+          "title": "Project Hail Mary",
+          "rank": 23
+        },
+        {
+          "title": "Mouse",
+          "rank": 24
+        },
+        {
+          "title": "Spider-Man: Brand New Day",
+          "rank": 25
         }
       ]
     }
