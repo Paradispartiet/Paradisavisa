@@ -21,9 +21,9 @@
   <title>Paradisavisa</title>
   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,700;6..96,800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=44">
-<link rel="stylesheet" href="avisdesign.css?v=10">
+<link rel="stylesheet" href="avisdesign.css?v=11">
 <link rel="stylesheet" href="sprak.css">
-<script defer src="script.js?v=47"></script>
+<script defer src="script.js?v=48"></script>
 <link rel="stylesheet" href="kategoriatlas.css?v=2">
 </head>
 
@@ -34,7 +34,7 @@
 <header class="tittellinje avis-topp avis-masthead">
   <div class="avis-topp-inner">
     <div class="avis-masthead-rail">
-      <nav class="avis-kategorier" aria-label="Gå til avisens seksjoner"><a href="#nyhetshjul">Innenriks</a> <span aria-hidden="true">·</span> <a href="#utenrikshjul">Utenriks</a> <span aria-hidden="true">·</span> <a href="#kulturhjul">Kultur</a> <span aria-hidden="true">·</span> <a href="paradisoslo.html">ParadisOslo</a> <span aria-hidden="true">·</span> <a href="#sportshjul">Sport</a> <span aria-hidden="true">·</span> <a href="#debatt">Debatt</a></nav>
+      <nav class="avis-kategorier" aria-label="Gå til avisens seksjoner"><a href="#nyhetshjul">Innenriks</a> <span aria-hidden="true">·</span> <a href="#utenrikshjul">Utenriks</a> <span aria-hidden="true">·</span> <a href="#forskningshjul">Forskning</a> <span aria-hidden="true">·</span> <a href="#kulturhjul">Kultur</a> <span aria-hidden="true">·</span> <a href="paradisoslo.html">ParadisOslo</a> <span aria-hidden="true">·</span> <a href="#sportshjul">Sport</a> <span aria-hidden="true">·</span> <a href="#debatt">Debatt</a></nav>
       <div class="avis-topp-handlinger">
         <button class="nav-toggle" type="button" aria-controls="avis-hovedmeny" aria-expanded="false" aria-label="Åpne meny" hidden>
           <span class="nav-toggle-icon" aria-hidden="true">☰</span>
@@ -55,6 +55,7 @@
         <a href="index.html#kulturhjul">Kultur</a>
         <a href="index.html#sportshjul">Sport</a>
         <a href="index.html#nyhetshjul2">Feature</a>
+        <a href="index.html#forskningshjul">Forskning</a>
         <a href="notiser.html">Notiser</a>
         <a href="paradisoslo.html">ParadisOslo</a>
       </section>
@@ -65,6 +66,7 @@
         <a href="nyheter.html#utenriks">Utenriksarkiv</a>
         <a href="kultur.html">Kulturarkiv</a>
         <a href="sport.html">Sportsarkiv</a>
+        <a href="forskning.html">Forskningsarkiv</a>
         <a href="kulturkalender.html">Kulturkalender</a>
       </section>
       <section class="avis-menygruppe" aria-label="Atlasene">
@@ -140,6 +142,20 @@
     </div>
     <p class="seksjonsinfo" data-nyhetsstatus>Henter publiseringsdatoer …</p>
     <div id="nyhetshjul2-grid"></div>
+  </section>
+
+  <section id="forskningshjul" class="avis-seksjon" aria-labelledby="forskning-tittel">
+    <div class="avis-seksjonshode">
+      <div class="avis-seksjonsidentitet">
+        <h2 id="forskning-tittel" class="seksjonstittel">Forskning</h2>
+      </div>
+      <div class="avis-seksjonslenker">
+        <a class="avis-seksjonslenke" href="forskning.html">Forskningsarkiv <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <p class="seksjonsinfo">Kildebelagte analyser, forskningsformidling og undersøkelser fra AHA Research og andre forskningsmiljøer.</p>
+    <p class="seksjonsinfo" data-nyhetsstatus aria-live="polite">Henter publiseringsdatoer …</p>
+    <div id="forskningshjul-grid"></div>
   </section>
 
   <section id="kulturhjul" class="avis-seksjon" aria-labelledby="kultur-tittel">

@@ -1,6 +1,6 @@
 /* Paradisavisa: sikker mellomlagring innenfor eget GitHub Pages-område.
    Viktig: gamle stilark og nyhetsfiler hentes fra nett først. */
-const VERSION = "paradisavisa-v5-2026-11-04";
+const VERSION = "paradisavisa-v6-forskning-2026-12-19";
 const CACHE_PREFIX = "paradisavisa-";
 const SCOPE = new URL(self.registration.scope);
 

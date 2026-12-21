@@ -184,6 +184,8 @@ test("Nyhetsmeny, arkivlenker og mobile kortstiler er tydelige på begge spor", 
   assert.match(archive, /data-nyhetsomrade="utenriks"/);
   assert.match(css, /:is\(#nyhetshjul-grid,#utenrikshjul-grid\)/);
   assert.match(baseCss, /:is\(#nyhetshjul-grid,#utenrikshjul-grid\)/);
-  assert.match(home, /script\.js\?v=47/);
-  assert.match(archive, /script\.js\?v=47/);
+  for (const html of [home, archive]) {
+    const version = Number(html.match(/<script\b[^>]*\bsrc="script\.js\?v=(\d+)"/)?.[1]);
+    assert.ok(version >= 47, "Nyhetssidene må laste skriptet med støtte for begge nyhetsspor");
+  }
 });

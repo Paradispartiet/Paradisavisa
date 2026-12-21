@@ -14,6 +14,10 @@ Nyhetshjulene på forsiden oppdateres når en enkelt sak publiseres. De viser fa
 
 Paradisavisa er en selvstendig nettavis, ikke et partiorgan. Stoffvalg kan ha et gjenkjennelig redaksjonelt blikk, men nyheter skal bygge på etterprøvbare fakta – ikke på Paradispartiets standpunkter. Kommentarer, analyser og debattinnlegg merkes tydelig.
 
+## Forskning
+
+Forskning er en egen avisseksjon med [forskningsarkiv](forskning.html) og publikumsstrøm `Forskningshjul.json`. [Forskningsstandarden](redaksjon/FORSKNING.md) dokumenterer forbindelsen til AHA Research, sjangrene, sporbar identitet og kontrollkrav. Forskning bruker den eksisterende artikkelmalen og individuelle redaksjonelle godkjenningen. Ingen utkast eller ubekreftede hypoteser merkes som resultater.
+
 ## Kultur → Språk
 
 Detaljert arbeidsflyt, kildeversjoner og tekstforarbeid: [Språkredaksjonen](redaksjon/SPRAK.md).

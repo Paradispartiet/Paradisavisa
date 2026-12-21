@@ -62,10 +62,12 @@ const publicImage="Bilder/Artikler/"+date+"-"+id+path.extname(a.bilde);
 if(fs.existsSync(path.join(root,publicHtml))||fs.existsSync(path.join(root,publicImage)))
  stop("En av publiseringsfilene eksisterer allerede");
 const category=String(a.kategori||"").toLocaleLowerCase("nb-NO");
-const feed=/^feature\b/.test(category)?"Nyhetshjul2.json":
+const feed=/^forskning\b/.test(category)?"Forskningshjul.json":
+ /^feature\b/.test(category)?"Nyhetshjul2.json":
  /kultur|film|musikk|scenekunst/.test(category)?"Kulturhjul.json":
  /sport|idrett/.test(category)?"Sportshjul.json":
  /kommentar|mening/.test(category)?"kommentarer.json":"Nyhetshjul.json";
+if(feed==="Forskningshjul.json" && (!["forskningsformidling","analyse","hypotese","egen-undersokelse"].includes(a.forskningstype)|| !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(a.forskningsid||""))) stop("Forskningsartikkelen mangler sjanger eller forsknings-ID");
 // Innenriks/Utenriks er redaksjonell merking, ikke gjetting fra overskriften.
 if(["Nyhetshjul.json","Nyhetshjul2.json"].includes(feed) && !["innenriks","utenriks"].includes(a.geografi))
  stop("Nyhetsartikkelen må ha geografi: innenriks eller utenriks");
@@ -79,6 +81,7 @@ const draftDir=path.posix.dirname(a.artikkel);
 if(path.posix.dirname(a.bilde)!==draftDir+"/bilder")stop("Hovedbildet må ligge i artikkelens bildemappe");
 const refs=[...draft.matchAll(/<img\b[^>]*?\s+src\s*=\s*(["'])(.*?)\1/gi)].map(m=>m[2]);
 if(!refs.includes(imageName))stop("Bildebanen i utkastet stemmer ikke");
+if(feed==="Forskningshjul.json" && new Set(refs).size<2)stop("Forskningsartikler krever minst to forskjellige illustrasjoner");
 const images=new Map();
 for(const src of [imageName,...refs]){
  if(images.has(src))continue;
@@ -98,6 +101,7 @@ let html=draft.replace(/<meta name="robots" content="noindex\s*,\s*nofollow">/,
  .replaceAll('href="../../styles.css"','href="../styles.css"')
  .replaceAll('href="../../favicon.PNG"','href="../favicon.PNG"')
  .replaceAll('href="../../sprak.html"','href="../sprak.html"')
+ .replaceAll('href="../../forskning.html"','href="../forskning.html"')
  .replace(/<p class="av-kategori">REDAKSJONELT UTKAST · ([^<]+)<\/p>/,
   (_,label)=>'<p class="av-kategori">'+label+'</p>')
  .replace(/<p class="av-byline">([^<]+) · Ikke publisert<\/p>/,
@@ -150,6 +154,7 @@ if(/noindex\s*,\s*nofollow/.test(html)||html.includes("REDAKSJONELT UTKAST")||
 const record={title:a.tittel,excerpt:excerpt.replaceAll("&quot;",'"').replaceAll("&amp;","&"),
  image:publicImage,url:publicHtml,date};
 if(["Nyhetshjul.json","Nyhetshjul2.json"].includes(feed))record.geografi=a.geografi;
+if(feed==="Forskningshjul.json"){record.forskningstype=a.forskningstype;record.forskningsid=a.forskningsid;}
 if(feed==="Kulturhjul.json" && /^kultur\s*·\s*språk(?:\s*·|$)/.test(category))record.seksjon="sprak";
 if(flag!=="--publiser"){
  console.log("FORHÅNDSVISNING – ingen filer er endret");
