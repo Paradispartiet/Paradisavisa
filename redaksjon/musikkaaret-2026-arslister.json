@@ -1,0 +1,334 @@
+{
+  "schema_version": 1,
+  "year": 2026,
+  "updated": "2026-12-21",
+  "status": "source_catalog_draft",
+  "policy": {
+    "access": "Only openly accessible original sources. Do not bypass paywalls or use alternate copies of paywalled lists.",
+    "counts": "Each distinct list, not each web page, counts once. Unverified sizes are null. Separate geographic and genre scopes, editorial and audience selections; do not assign rank to unranked lists.",
+    "scoring": "No composite ranking until list entries and methodology are verified. No reproduced reviews, lyrics or album art."
+  },
+  "lists": [
+    {
+      "id": "popklikk-amundsen",
+      "source": "Popklikk",
+      "author": "Espen A. Amundsen",
+      "category": "album",
+      "scope": "NO",
+      "kind": "critic",
+      "order": "ranked",
+      "url": "https://www.popklikk.no/musikk/musikkanmeldelser-musikk/popklikk-arets-beste-norske-plater/",
+      "main_list_size": 20,
+      "publication_date": "2026-12-17",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "not_transcribed",
+      "verified_first_place": {
+        "artist": "Sondre Lerche",
+        "title": "Acrobats"
+      },
+      "note": "Parentetisk samleplate på 21. plass utenfor hovedlisten."
+    },
+    {
+      "id": "popklikk-eriksen",
+      "source": "Popklikk",
+      "author": "Jon Erik Eriksen",
+      "category": "album",
+      "scope": "NO",
+      "kind": "critic",
+      "order": "ranked",
+      "url": "https://www.popklikk.no/musikk/musikkanmeldelser-musikk/popklikk-arets-beste-norske-plater/",
+      "main_list_size": 20,
+      "publication_date": "2026-12-17",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "not_transcribed",
+      "verified_first_place": {
+        "artist": "Stein Torleif Bjella",
+        "title": "Velkommen skodde"
+      }
+    },
+    {
+      "id": "popklikk-sveinsson",
+      "source": "Popklikk",
+      "author": "Terje Sveinsson",
+      "category": "album",
+      "scope": "NO",
+      "kind": "critic",
+      "order": "ranked",
+      "url": "https://www.popklikk.no/musikk/musikkanmeldelser-musikk/popklikk-arets-beste-norske-plater/",
+      "main_list_size": null,
+      "publication_date": "2026-12-17",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "not_transcribed",
+      "verified_first_place": {
+        "artist": "Reolô",
+        "title": "Følgefeil"
+      }
+    },
+    {
+      "id": "under-dusken-revolt",
+      "source": "Under Dusken / Radio Revolt",
+      "author": "Musikkredaksjonene",
+      "category": "album",
+      "scope": "global",
+      "kind": "editorial",
+      "order": "unranked",
+      "url": "https://www.underdusken.no/arets-album-2026/351454",
+      "main_list_size": 20,
+      "publication_date": "2026-12-06",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "not_transcribed"
+    },
+    {
+      "id": "leffes-oyvind-no",
+      "source": "Leffes Lab",
+      "author": "Øyvind Rønning",
+      "category": "album",
+      "scope": "NO",
+      "kind": "critic",
+      "order": "mixed",
+      "url": "https://leffeslab.com/arets-beste-norske-album-2025-oyvinds-liste/",
+      "main_list_size": 10,
+      "publication_date": "2026-12-10",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "not_transcribed",
+      "verified_first_place": {
+        "artist": "Stein Torleif Bjella",
+        "title": "Velkommen skodde"
+      },
+      "note": "20 ekstra titler utenfor topp ti. URL inneholder 2025, artikkelens overskrift og innhold oppgir 2026."
+    },
+    {
+      "id": "leffes-leffe-no",
+      "source": "Leffes Lab",
+      "author": "Leffe",
+      "category": "album",
+      "scope": "NO",
+      "kind": "critic",
+      "order": "unranked",
+      "url": "https://leffeslab.com/arets-beste-norske-album-2026-leffes-valg/",
+      "main_list_size": 10,
+      "publication_date": "2026-12-12",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "not_transcribed",
+      "note": "Ekstra omtaler under streken holdes separat."
+    },
+    {
+      "id": "leffes-oyvind-global",
+      "source": "Leffes Lab",
+      "author": "Øyvind Rønning",
+      "category": "album",
+      "scope": "non-NO",
+      "kind": "critic",
+      "order": "ranked",
+      "url": "https://leffeslab.com/arets-beste-internasjonale-album-2026-oyvinds-utvalgte/",
+      "main_list_size": null,
+      "publication_date": "2026-12-16",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "not_transcribed",
+      "verified_first_place": {
+        "artist": "Jay Buchanan",
+        "title": "Weapons of Beauty"
+      }
+    },
+    {
+      "id": "leffes-leffe-global",
+      "source": "Leffes Lab",
+      "author": "Leffe",
+      "category": "album",
+      "scope": "non-NO",
+      "kind": "critic",
+      "order": "unranked",
+      "url": "https://leffeslab.com/internasjonale-plater/",
+      "main_list_size": 10,
+      "publication_date": "2026-12-18",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "not_transcribed"
+    },
+    {
+      "id": "leffes-leffe-se",
+      "source": "Leffes Lab",
+      "author": "Leffe",
+      "category": "album",
+      "scope": "SE",
+      "kind": "critic",
+      "order": "unranked",
+      "url": "https://leffeslab.com/arets-svenske-album-2026/",
+      "main_list_size": 10,
+      "publication_date": "2026-12-14",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "not_transcribed"
+    },
+    {
+      "id": "pitchfork-album",
+      "source": "Pitchfork",
+      "author": "Redaksjon og frilansere",
+      "category": "album",
+      "scope": "global",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://pitchfork.com/story/best-albums-2026/",
+      "main_list_size": 50,
+      "publication_date": "2026-12-01",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "not_transcribed",
+      "verified_first_place": {
+        "artist": "Tinashe",
+        "title": "Popstar"
+      },
+      "note": "Utgivelsesvindu 2.12.2025–30.11.2026."
+    },
+    {
+      "id": "pitchfork-song",
+      "source": "Pitchfork",
+      "author": "Redaksjon og frilansere",
+      "category": "song",
+      "scope": "global",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://pitchfork.com/story/best-songs-2026/",
+      "main_list_size": 100,
+      "publication_date": "2026-11-30",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "not_transcribed",
+      "note": "Utgivelsesvindu 2.12.2025–30.11.2026."
+    },
+    {
+      "id": "guardian-album",
+      "source": "The Guardian",
+      "author": "Musikkredaksjonen",
+      "category": "album",
+      "scope": "global",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://www.theguardian.com/music/ng-interactive/2026/dec/07/50-best-albums-of-2026",
+      "main_list_size": 50,
+      "publication_date": "2026-12-07",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "not_transcribed",
+      "verified_first_place": {
+        "artist": "Tinashe",
+        "title": "Popstar"
+      }
+    },
+    {
+      "id": "guardian-song",
+      "source": "The Guardian",
+      "author": "34 skribenter",
+      "category": "song",
+      "scope": "global",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://www.theguardian.com/music/ng-interactive/2026/dec/02/the-20-best-songs-of-2026",
+      "main_list_size": 20,
+      "publication_date": "2026-12-02",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "not_transcribed"
+    },
+    {
+      "id": "stereogum-album",
+      "source": "Stereogum",
+      "author": "Redaksjon og bidragsytere",
+      "category": "album",
+      "scope": "global",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://stereogum.com/2520250/the-50-best-albums-of-2026/lists/year-in-review/2026-in-review",
+      "main_list_size": 50,
+      "publication_date": "2026-12-01",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "not_transcribed"
+    },
+    {
+      "id": "stereogum-song",
+      "source": "Stereogum",
+      "author": "Redaksjonen",
+      "category": "song",
+      "scope": "global",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://stereogum.com/2523504/the-50-best-songs-of-2026/lists/year-in-review/2026-in-review",
+      "main_list_size": 50,
+      "publication_date": "2026-12-02",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "not_transcribed"
+    },
+    {
+      "id": "pitchfork-audience-album",
+      "source": "Pitchfork",
+      "author": "Leserne",
+      "category": "album",
+      "scope": "global",
+      "kind": "audience",
+      "order": "ranked",
+      "url": "https://pitchfork.com/story/2026-readers-poll-results/",
+      "main_list_size": 100,
+      "publication_date": "2026-12-04",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "not_transcribed"
+    },
+    {
+      "id": "pitchfork-audience-song",
+      "source": "Pitchfork",
+      "author": "Leserne",
+      "category": "song",
+      "scope": "global",
+      "kind": "audience",
+      "order": "ranked",
+      "url": "https://pitchfork.com/story/2026-readers-poll-results/",
+      "main_list_size": 100,
+      "publication_date": "2026-12-04",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "not_transcribed",
+      "verified_first_place": {
+        "artist": "Tinashe",
+        "title": "Melatonin"
+      }
+    }
+  ],
+  "follow_up": [
+    {
+      "source": "Aftenposten",
+      "status": "access_unconfirmed",
+      "note": "Album- og låtelister identifisert i åpne søkeresultater; innhold ikke registrert."
+    },
+    {
+      "source": "Dagsavisen",
+      "status": "access_unconfirmed",
+      "note": "Albumliste omtalt på kulturforsiden. Ikke registrert."
+    },
+    {
+      "source": "Subjekt",
+      "status": "paywall_excluded",
+      "note": "Merket Pluss; utelatt."
+    },
+    {
+      "source": "VG, Dagbladet, Klassekampen, DN, Morgenbladet, NRK, GAFFA, Ballade",
+      "status": "pending_open_source_check"
+    },
+    {
+      "source": "Oddiks musikkblogg",
+      "status": "source_unavailable"
+    },
+    {
+      "source": "NPR",
+      "status": "source_unavailable"
+    }
+  ]
+}
