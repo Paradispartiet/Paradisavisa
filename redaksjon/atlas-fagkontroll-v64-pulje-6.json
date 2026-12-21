@@ -1,0 +1,493 @@
+{
+  "schema": "paradisavisa.atlas-claim-review.v1",
+  "checked_at": "2026-12-21",
+  "base_commit": "6d27af8b8676a056f5349fb994c2fc2e364d4c6c",
+  "registry_blob_sha": "6b77a0654aebac926873dd1276a99a5e6bd87303",
+  "statistics_blob_sha": "fc8008811090f05aaaf8c22914f41811328314aa",
+  "scope": "queue_candidates_126_to_150",
+  "review_method": "Direkte kontroll av primærkilder fra SSB og FHI. Linjeankere gjelder lesbar nettvisning, ikke arkivert original. Ingen AHA-motorkall.",
+  "limitations": [
+    "Ingen originale nettresponsbytes eller SHA-256.",
+    "Ingen fullstendig cellekontroll av statistikkserier.",
+    "Ingen rettighetskontroll eller redaksjonell godkjenning.",
+    "Ingen endring av kandidatregister eller statistikkverdier."
+  ],
+  "entries": [
+    {
+      "candidate_id": "samfunnsatlas:utd-grunnskolenivaa",
+      "claim_at_review": "Høyeste fullførte utdanning klassifisert på grunnskolenivå. Andelen gjelder hele den aktuelle befolkningsgruppen, ikke en måling av elevenes læringsutbytte.",
+      "source_urls": [
+        "https://www.ssb.no/utdanning/utdanningsniva/statistikk/befolkningens-utdanningsniva"
+      ],
+      "anchor": "Tabell 2, 115–121; Omfang 620",
+      "assessment": "Grunnskolenivå er en kategori for høyeste fullførte utdanning; prosentandelen har den aktuelle bosatte aldersgruppen som grunnlag, ikke elevprestasjoner.",
+      "status": "supported",
+      "linked_series_ids": [
+        "utd-grunn-andel-2020-2025",
+        "utd-grunn-antall-2020-2025",
+        "utd-grunn-kvinner-2020-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:periodelevealder",
+      "claim_at_review": "Forventet levealder ved fødselen bygger på dødeligheten ved ulike alderstrinn i en bestemt periode. Den er en hypotetisk gjennomsnittsverdi, ikke en prognose for levetiden til en bestemt nyfødt.",
+      "source_urls": [
+        "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode"
+      ],
+      "anchor": "Døde, definisjoner 365–367; tabell 6",
+      "assessment": "Hypotetisk levetid fra aldersspesifikke dødssannsynligheter i ett år. Ingen individuell prognose.",
+      "status": "supported",
+      "linked_series_ids": [
+        "levealder-kvinner-1995-2025",
+        "levealder-menn-1995-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:nr-timeverk",
+      "claim_at_review": "Faktisk arbeidstid i innenlandsk produksjon, med overtid og uten fravær. Kalenderforhold kan påvirke årsendringen.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/metoder-og-dokumentasjon/begreper-i-nasjonalregnskapet"
+      ],
+      "anchor": "Begreper, 674–677",
+      "assessment": "Utført normalarbeid og overtid, minus fravær; kalenderens arbeidsdager kan variere.",
+      "status": "supported",
+      "linked_series_ids": [
+        "nr-vekst-timeverk-aar-2024-2025",
+        "nr-vekst-timeverk-kvartal-2026q3"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:boliglaan-rente-ny-utestaaende",
+      "claim_at_review": "Nye lån måles når rentebetingelsene først avtales; utestående lån er beholdningen av ikke innfridde lån. Rentene for de to gruppene kan være forskjellige.",
+      "source_urls": [
+        "https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/renter-i-banker-og-kredittforetak"
+      ],
+      "anchor": "Definisjoner 203–206; tabell 2, 120–129",
+      "assessment": "Nye lån omfatter første fastsettelse av rentevilkår; utestående lån er beholdning med eksplisitte unntak, blant annet misligholdte lån med stoppet renteføring.",
+      "status": "supported",
+      "linked_series_ids": [
+        "rente-nye-2026m09-m10",
+        "rente-utestaaende-2026m09-m10"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:dem-folkevekst",
+      "claim_at_review": "Forskjellen mellom folkemengden ved slutten og starten av en periode. Fødselsoverskudd og nettoflytting kan avvike fra denne forskjellen på grunn av korreksjoner.",
+      "source_urls": [
+        "https://www.ssb.no/befolkning/folketall/statistikk/befolkning"
+      ],
+      "anchor": "Folketilvekst, 248–254",
+      "assessment": "Bestandsdifferansen og summen av fødselsoverskudd og nettoflytting kan avvike. Årsvekst beregnes fra folkemengdene i endelig statistikk.",
+      "status": "supported",
+      "linked_series_ids": [
+        "dem-vekst-2025",
+        "dem-vekst-q3-2025-2026"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:nr-arbeidskraftregnskap",
+      "claim_at_review": "Regnskapsdelen dekker arbeidsinnsats, jobber og lønn. Sysselsatte personer, årsverk og arbeidstimer er forskjellige mål.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/metoder-og-dokumentasjon/begreper-i-nasjonalregnskapet"
+      ],
+      "anchor": "Begreper, 97–98",
+      "assessment": "Integrert delsystem for personer, årsverk, timeverk, jobber og lønn; enhetene er forskjellige.",
+      "status": "supported",
+      "linked_series_ids": [
+        "nr-vekst-sysselsatte-aar-2024-2025",
+        "nr-vekst-sysselsatte-kvartal-2026q3"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:paaloept-aarsloenn",
+      "claim_at_review": "Ved påløpt årslønn plasseres etterbetalinger i opptjeningsmåneden; ved utbetalt årslønn i utbetalingsmåneden. Årslønn gjelder kalenderåret.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn/artikler/hoyest-lonnsvekst-i-toppen"
+      ],
+      "anchor": "Faktaboks, 236–237",
+      "assessment": "Etterbetalinger tilbakeføres til opptjeningsmåneden i påløpt mål; utbetalt mål bruker betalingsmåneden. Kalenderåret avgrenser målet.",
+      "status": "supported",
+      "linked_series_ids": [
+        "historisk-arsloenn-2008-2013-kildeutgave",
+        "historisk-arsloenn-vekst-2008-2013-kildeutgave"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:boligpris-nye-boliger",
+      "claim_at_review": "SSBs samlede indeks kombinerer delindeksene for nye eneboliger og nye flerboliger. Basisåret er 2015.",
+      "source_urls": [
+        "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-nye-boliger"
+      ],
+      "anchor": "Tabell 1, 85–95; metode 174–177 og 252–254",
+      "assessment": "Samlet indeks er vektet av enebolig og flerbolig. 2015=100 er referanseår; beregningen bruker årlig kjeding med skiftende basis.",
+      "status": "supported",
+      "linked_series_ids": [
+        "nybolig-aarsendring-alle-2025q3-2026q3",
+        "nybolig-indeks-alle-2025q3-2026q3"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-bruttoproduksjon",
+      "claim_at_review": "I 2025 var bruttoproduksjonen 7 908 GWh; 433 GWh gikk til elektrisitetsproduksjon. Nettoproduksjon og bruttoproduksjon må ikke summeres.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/"
+      ],
+      "anchor": "Fjernvarmebalanse, 114–118",
+      "assessment": "2025: 7908 GWh brutto, 433 til elektrisitetsproduksjon, 7475 netto. Brutto og netto er ikke additive.",
+      "status": "supported",
+      "linked_series_ids": [
+        "fjernvarme-brutto-2016-2025",
+        "fjernvarme-elektrisitetsproduksjon-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:lavinntekt-eu60",
+      "claim_at_review": "Personer i husholdninger under 60 prosent av medianen for forbruksjustert inntekt etter skatt. Dette er en relativ indikator, ikke en fullstendig definisjon av fattigdom.",
+      "source_urls": [
+        "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger"
+      ],
+      "anchor": "Tabellfotnoter 110–111; definisjoner 350",
+      "assessment": "60 % av median etter skatt per forbruksenhet; relativ terskel, ikke helhetlig fattigdomsmål. Skill medianberegningens populasjon fra rapportert lavinntektsutvalg.",
+      "status": "supported",
+      "linked_series_ids": [
+        "ifh-lavinntekt-2023-2024",
+        "ifh-lavinntekt-barn-2023-2024"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:kommunale-kulturskoler",
+      "claim_at_review": "SSB rapporterer både samlet elevtall, elever i alderen 6–15 år og andelen barn i denne aldersgruppen som går i kulturskole. Målene har forskjellig nevner og skal ikke blandes.",
+      "source_urls": [
+        "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod"
+      ],
+      "anchor": "Tabell 2, 106–112",
+      "assessment": "2025: 98 238 elever totalt; 81 476 barn 6–15 år; 12,9 % av aldersgruppen. Antall og andel er ulike mål.",
+      "status": "supported",
+      "linked_series_ids": [
+        "kultur-kulturskole-barn-2023-2025",
+        "kultur-kulturskole-elever-2023-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:kulturbarometer-museum-kunst",
+      "claim_at_review": "I 2025 oppga 46 prosent museumsbruk og 26 prosent bruk av kunstutstillinger. Undersøkelsen rapporterer separate tilbudskategorier, ikke nødvendigvis gjensidig utelukkende grupper.",
+      "source_urls": [
+        "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/"
+      ],
+      "anchor": "Tabell 1, 88–101",
+      "assessment": "2025: 46 % museum, 26 % kunstutstilling; tilbudskategorier for siste tolv måneder, befolkningen 9 år og eldre, ikke nødvendigvis disjunkte.",
+      "status": "supported",
+      "linked_series_ids": [
+        "kulturbarometer-kunstutstilling-2016-2025",
+        "kulturbarometer-museum-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-energibruk-2025",
+      "claim_at_review": "SSB beskriver leveransene på 6 578 GWh i 2025 som omtrent to prosent av Norges samlede energiforbruk. Dette er en historisk andel og ikke et mål på all varmebruk.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/artikler/nedgang-i-bruk-av-fjernvarme-i-2025"
+      ],
+      "anchor": "Artikkel 12.05.2026, 73–79",
+      "assessment": "SSB oppgir 6578 GWh som omtrent 2 % av samlet norsk energibruk i 2025. Andelen er avrundet, ikke all varmebruk.",
+      "status": "supported",
+      "linked_series_ids": [
+        "fjernvarme-levert-husholdning-2016-2025",
+        "fjernvarme-levert-industri-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-dodsarsak-kreft",
+      "claim_at_review": "Kreft var største dødsårsaksgruppe i 2025, samtidig som dødelighetsraten var nær de foregående års nivå. Antall og rate må holdes fra hverandre.",
+      "source_urls": [
+        "https://www.fhi.no/publ/2026/dodsarsaker-i-norge-2025/"
+      ],
+      "anchor": "FHI hovedbudskap, 8–16",
+      "assessment": "Endelig rapport 29.10.2026: kreft største dødsårsaksgruppe; dødelighetsraten falt litt, nær nivået i 2023 og 2024. Antall dødsfall kan utvikle seg annerledes.",
+      "status": "supported",
+      "linked_series_ids": [
+        "folkehelse-nyre-dode-kvinner-2025",
+        "folkehelse-nyre-dode-menn-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:idrett-medlemskap-barn-2025",
+      "claim_at_review": "SSBs 2025-rad viser 290 484 medlemskap blant gutter og 259 910 blant jenter i aldersgruppen 0–12 år. Dette er klubbmedlemskap, ikke antall individuelle barn.",
+      "source_urls": [
+        "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/idrett-og-friluftsliv/tabeller/tabell-1-antall-idrettslag-og-medlemskap-etter-idrettskrets"
+      ],
+      "anchor": "Tabell 1, 2025-rad, 97",
+      "assessment": "290 484 gutte- og 259 910 jentemedlemskap i 0–12-årsgruppen. Summen 550 394 gjelder medlemskap, ikke unike barn.",
+      "status": "supported",
+      "linked_series_ids": [
+        "idrett-kvinner-0-12-2018-2025",
+        "idrett-menn-0-12-2018-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:kino-kapasitet-og-besok",
+      "claim_at_review": "Statistikken skiller mellom kinobygg, kinosaler og besøk. Besøk er ikke antall unike personer. I 2025 ble 8 366 031 kinobesøk registrert i tabellen.",
+      "source_urls": [
+        "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod"
+      ],
+      "anchor": "Tabell 4, 143–149",
+      "assessment": "2025: 203 bygg, 680 saler, 8 366 031 besøk. Telleobjektene holdes fra hverandre.",
+      "status": "supported",
+      "linked_series_ids": [
+        "kultur-kinobesok-2023-2025",
+        "kultur-kinosaler-2023-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:kommunale-kulturutgifter",
+      "claim_at_review": "SSB viser kommunenes netto driftsutgifter til kultur både per innbygger og som andel av alle netto driftsutgifter. Nominelle kroner per innbygger sier ikke alene noe om realvekst eller kvaliteten på kulturtilbudet.",
+      "source_urls": [
+        "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod"
+      ],
+      "anchor": "Tabell 1, 86–93",
+      "assessment": "2025: 3403 nominelle kroner per innbygger, 4,1 % av kommunenes netto driftsutgifter. Endelige tall publiseres i juni.",
+      "status": "supported",
+      "linked_series_ids": [
+        "kultur-budsjettandel-2023-2025",
+        "kultur-netto-driftsutgifter-2023-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:kulturbarometer-konsert-festival",
+      "claim_at_review": "I Kulturbarometeret 2025 oppga henholdsvis 60 og 32 prosent at de hadde brukt konsert- og festivaltilbud i løpet av de siste tolv månedene.",
+      "source_urls": [
+        "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/"
+      ],
+      "anchor": "Tabell 1, 88–100",
+      "assessment": "2025: 60 % konsert, 32 % festival siste tolv måneder, 9 år og eldre. Ikke summer som unik kulturbruk.",
+      "status": "supported",
+      "linked_series_ids": [
+        "kulturbarometer-festival-2016-2025",
+        "kulturbarometer-konsert-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:boligpris-nye-eneboliger",
+      "claim_at_review": "Prisen på en ny enebolig måles uten tomtekostnad og med merverdiavgift; observasjonen knyttes til tinglysingskvartalet.",
+      "source_urls": [
+        "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-nye-boliger"
+      ],
+      "anchor": "Definisjoner 126–130; metode 198–199",
+      "assessment": "Tomt utelatt, moms inkludert, tinglysingskvartal. Ikke direkte sammenlignbar med kontraktsbasert flerboligindeks.",
+      "status": "supported",
+      "linked_series_ids": [
+        "nybolig-aarsendring-eneboliger-2025q3-2026q3",
+        "nybolig-indeks-eneboliger-2025q3-2026q3"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:boligpris-nye-flerboliger",
+      "claim_at_review": "Ny flerbolig registreres ved kontraktsinngåelse; tomt, merverdiavgift og eventuell andel fellesgjeld inngår.",
+      "source_urls": [
+        "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-nye-boliger"
+      ],
+      "anchor": "Definisjoner 119–122; metode 198–199",
+      "assessment": "Tomt og moms inkludert; fellesgjeld for borettslag. Observasjon ved kontrakt, ikke tinglysing.",
+      "status": "supported",
+      "linked_series_ids": [
+        "nybolig-aarsendring-flerboliger-2025q3-2026q3",
+        "nybolig-indeks-flerboliger-2025q3-2026q3"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:dem-fodealder",
+      "claim_at_review": "Observert fødealder bygger på faktiske fødsler; hypotetisk fødealder er beregnet uavhengig av forskjeller i størrelsen på årskullene.",
+      "source_urls": [
+        "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/fodte"
+      ],
+      "anchor": "Definisjoner 408–416",
+      "assessment": "Observert morsalder fra faktiske fødsler; hypotetisk mors-/farsalder korrigert for ulik årskullstørrelse.",
+      "status": "supported",
+      "linked_series_ids": [
+        "dem-far-forste-2015-2025",
+        "dem-mor-forste-2015-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:dem-korreksjonspost",
+      "claim_at_review": "Avvik mellom registrert folkevekst og summen av fødselsoverskudd og nettoflytting. Kan blant annet skyldes korrigeringer og forsinkede meldinger.",
+      "source_urls": [
+        "https://www.ssb.no/befolkning/folketall/statistikk/befolkning"
+      ],
+      "anchor": "Definisjoner 248–254",
+      "assessment": "Korreksjonspost er differansen mellom to vekstberegninger; årsaker inkluderer annullering og forsinkede meldinger. Ikke ny migrasjonskategori.",
+      "status": "supported",
+      "linked_series_ids": [
+        "dem-korreksjon-2025",
+        "dem-korreksjon-q3-2025-2026"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-avfall-produksjon",
+      "claim_at_review": "Avfallsforbrenningsanlegg leverte 3 027,2 GWh nettoproduksjon i 2025, mot 3 866,0 GWh registrert avfallsinnsats. De to målene kommer fra forskjellige tabeller.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/"
+      ],
+      "anchor": "Tabell 4, 170–176; tabell 5, 201–204",
+      "assessment": "3866,0 GWh avfallsinnsats og 3027,2 GWh netto fra avfallsforbrenning. Forskjellig systemavgrensning; forholdet er ikke direkte et kontrollert virkningsgradsmål.",
+      "status": "supported",
+      "linked_series_ids": [
+        "fjernvarme-avfallsinnsats-2016-2025",
+        "fjernvarme-avfallsproduksjon-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:gjenstaaende-levetid",
+      "claim_at_review": "Forventet gjenstående levetid ved en bestemt alder er beregnet antall år som gjenstår gitt periodens dødelighetsforhold. I 2025 oppgir SSB 15,70 år for menn på 70 år og 17,65 år for kvinner på samme alder.",
+      "source_urls": [
+        "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode"
+      ],
+      "anchor": "Tabell 4, 169–180; definisjon 365–367",
+      "assessment": "Ved 70 år i 2025: 15,70 år menn, 17,65 kvinner. Periodemål, ikke individuell forventning.",
+      "status": "supported",
+      "linked_series_ids": [
+        "gjenstaaende-70-kvinner-1995-2025",
+        "gjenstaaende-70-menn-1995-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:helse-brukerrettede-aarsverk",
+      "claim_at_review": "Skiller personell med helsefaglig bakgrunn i brukerrettet tjeneste fra alle årsverk i omsorgstjenestene.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester"
+      ],
+      "anchor": "Tabell 1, 101–110",
+      "assessment": "2025: 163 755 avtalte årsverk totalt og 107 554 brukerrettede med helsefaglig utdanning. Ny arbeidstidsmetode fra 2020; 72,4 % brukerrettet andel har annen nevner enn totalt antall årsverk.",
+      "status": "supported",
+      "linked_series_ids": [
+        "helse-omsorg-aarsverk-fag-2025",
+        "helse-omsorg-fagandel-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    }
+  ]
+}
