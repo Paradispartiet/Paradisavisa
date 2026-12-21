@@ -120,3 +120,12 @@ test("3.1: Folkemuseets separate omvisninger og betinget museumsbillett",()=>{
   assert.equal(rows.filter(e=>e.id.startsWith("folkemuseum-gol-")).length,18);
   assert.ok(rows.filter(e=>e.date==="2026-12-28").every(e=>e.id.startsWith("folkemuseum-romjul-")));
 });
+test("3.1: avlyst romjulskamp beholdes med opprinnelig ID og skjules fra planlagte",()=>{
+  const sparta=data.events.find(e=>e.id==="vif-sparta-20261228");
+  assert.equal(sparta.status,"avlyst");assert.match(sparta.url,/vloatny/);
+  assert.equal(sparta.date,"2026-12-28");assert.equal(sparta.time,"18:30");
+  const nidaros=data.events.find(e=>e.id==="vif-nidaros-20270103");
+  assert.equal(nidaros.status,"planlagt");assert.equal(nidaros.time,"16:00");
+  const upcoming=filterEvents([sparta,nidaros],{today:"2026-12-21",period:"all",availability:"planned"});
+  assert.deepEqual(upcoming.map(e=>e.id),[nidaros.id]);
+});
