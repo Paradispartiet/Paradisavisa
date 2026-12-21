@@ -8,7 +8,7 @@ function districtOptions(events,city=""){const selected=events.filter(e=>!city||
 function filterEvents(events,{today=osloDate(),period="7",category="",city="",district="",venue="",query="",priceFilter="",availability=""}={}){const q=query.trim().toLocaleLowerCase("nb-NO");const range=period==="weekend"?weekendRange(today):{start:today,end:period==="all"?null:plusDays(today,Number(period)-1)};return events.filter(e=>e.date>=range.start&&(!range.end||e.date<=range.end)&&(!category||e.category===category)&&(!city||e.city===city)&&(!venue||e.venue===venue)&&(!district||(district===UNKNOWN_DISTRICT?!e.district:e.district===district))&&(!priceFilter||priceFilter==="free"&&e.price===0)&&(!availability||e.status==="planlagt")&&(!q||[e.title,e.venue,e.city,e.category,e.district||""].join(" ").toLocaleLowerCase("nb-NO").includes(q))).sort((a,b)=>(a.date+(a.time||"99:99")).localeCompare(b.date+(b.time||"99:99")))}
 function groupCounts(events,field){const counts=new Map();for(const e of events){const value=e[field];if(typeof value==="string"&&value.trim())counts.set(value,(counts.get(value)||0)+1)}return [...counts].map(([label,count])=>({label,count})).sort((a,b)=>b.count-a.count||a.label.localeCompare(b.label,"nb-NO"))}
 function venueProfile(events,{today=osloDate(),venue="",city="",district=""}={}){if(!venue)return null;const all=filterEvents(events,{today,period:"all",venue,city,district});const week=filterEvents(all,{today,period:"7"});const weekend=filterEvents(all,{today,period:"weekend"});return {name:venue,photo:all.length&&all.every(e=>e.city==="Oslo")?arenaPhoto(venue,"Oslo"):null,total:all.length,week:week.length,weekend:weekend.length,free:all.filter(e=>e.price===0&&e.status==="planlagt").length,places:[...new Set(all.map(e=>[e.district,e.city].filter(Boolean).join(", ")).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"nb-NO")),categories:groupCounts(all,"category"),next:all.filter(e=>e.status==="planlagt").slice(0,3)}}
-const MAP_PLACES=[{"id":"opera","name":"Operaen","lat":59.90748,"lon":10.75268,"venues":["Operaen – Hovedscenen","Operaen – Formidlingssenteret","Operaen, Hovedscenen","Operaen, Scene 2"],"source":"https://mapcarta.com/25730492"},{"id":"nasjonalmuseet","name":"Nasjonalmuseet","lat":59.911678,"lon":10.728665,"venues":["Nasjonalmuseet"],"source":"https://www.wikidata.org/wiki/Q112339532"},{"id":"teknisk","name":"Norsk Teknisk Museum","lat":59.967029,"lon":10.78344,"venues":["Norsk Teknisk Museum"],"source":"https://www.coe.int/en/web/cultural-routes/-/norwegian-museum-of-science-and-technology"},{"id":"cinemateket","name":"Cinemateket","lat":59.90953,"lon":10.74572,"venues":["Cinemateket – Tancred","Cinemateket – Lillebil"],"source":"https://mapcarta.com/N2555016576"},{"id":"rockefeller","name":"Rockefeller","lat":59.9161,"lon":10.75028,"venues":["Rockefeller"],"source":"https://mapcarta.com/26226588"},{"id":"john-dee","name":"John Dee","lat":59.91584,"lon":10.7502,"venues":["John Dee"],"source":"https://mapcarta.com/26226592"},{"id":"sentrum-scene","name":"Sentrum Scene","lat":59.91548,"lon":10.75178,"venues":["Sentrum Scene"],"source":"https://mapcarta.com/26226586"},{"id":"parkteatret","name":"Parkteatret","lat":59.92362,"lon":10.75835,"venues":["Parkteatret"],"source":"https://mapcarta.com/no/N838853686"},{"id":"cosmopolite","name":"Soria Moria – Cosmopolite / Torshovteatret","lat":59.93611,"lon":10.76566,"venues":["Cosmopolite","Torshovteatret"],"source":"https://ibsenstage.hf.uio.no/pages/venue/12427"},{"id":"victoria","name":"Victoria Nasjonal jazzscene","lat":59.91411,"lon":10.73819,"venues":["Victoria Nasjonal jazzscene"],"source":"https://mapcarta.com/no/N5141613754"},{"id":"nasjonalbiblioteket","name":"Nasjonalbiblioteket","lat":59.91406,"lon":10.71758,"venues":["Nasjonalbiblioteket"],"source":"https://mapcarta.com/W25409857"},{"id":"arkitektur","name":"Nasjonalmuseet – Arkitektur","lat":59.90876,"lon":10.74023,"venues":["Nasjonalmuseet – Arkitektur"],"source":"https://no.geoview.info/nasjonalmuseet_arkitektur%2C855363455n"},{"id":"nationaltheatret","name":"Nationaltheatret","lat":59.91417,"lon":10.73492,"venues":["Nationaltheatret","Nationaltheatret, Hovedscenen","Nationaltheatret, Amfiscenen","Nationaltheatret, Kongelosjen","Nationaltheatret, Vestibyle"],"source":"https://ibsenstage.hf.uio.no/pages/venue/11737"},{"id":"litteraturhuset","name":"Litteraturhuset","lat":59.92043,"lon":10.72867,"venues":["Litteraturhuset"],"source":"https://mapcarta.com/W107919316"},{"id":"dansens-hus","name":"Dansens Hus","lat":59.92154,"lon":10.75227,"venues":["Dansens Hus, Hovedscenen","Dansens Hus, Studioscenen"],"source":"https://dh-ibsenstage.hf.uio.no/pages/venue/15074"},{"id":"munch","name":"MUNCH","lat":59.905624,"lon":10.755155,"venues":["MUNCH","MUNCH, 9. etasje","MUNCH, 10. etasje","MUNCH, Toppsal"],"source":"https://mapy.com/en/?id=148573003&source=osm"},{"id":"arbeidermuseet","name":"Arbeidermuseet","lat":59.930903,"lon":10.755722,"venues":["Arbeidermuseet, Sagveien 28"],"source":"https://commons.wikimedia.org/wiki/Category%3AArbeidermuseet%2C_Oslo"},{"id":"frogner-hovedgard","name":"Frogner hovedgård","lat":59.92441,"lon":10.70299,"venues":["Frogner hovedgård"],"source":"https://mapcarta.com/no/W133318097"},{"id":"jordal-amfi","name":"Jordal Amfi","lat":59.9111,"lon":10.7841,"venues":["Jordal Amfi"],"source":"https://lokalhistoriewiki.no/wiki/Nye_Jordal_Amfi_%282020%E2%80%93%29"},{"id":"oslo-konserthus","name":"Oslo Konserthus","lat":59.91298,"lon":10.72991,"venues":["Oslo Konserthus","Oslo Konserthus, Lille sal","Oslo Konserthus, Store sal"],"source":"https://www.geonames.org/11844220/oslo-konserthus.html"},{"id":"det-norske-teatret","name":"Det Norske Teatret","lat":59.915219,"lon":10.738625,"venues":["Det Norske Teatret, Hovudscenen","Det Norske Teatret, Scene 2","Det Norske Teatret, Scene 3"],"source":"https://www.outdooractive.com/en/poi/oslo/det-norske-teatret/807638341/"},{"id":"oslo-spektrum","name":"Oslo Spektrum","lat":59.912944,"lon":10.754639,"venues":["Oslo Spektrum"],"source":"https://en.wikipedia.org/wiki/Oslo_Spektrum"},{"id":"grorud-kirke","name":"Grorud kirke","lat":59.95779,"lon":10.88464,"venues":["Grorud kirke"],"source":"https://stadnamn.kartverket.no/fakta/65491"},{"id":"nordstrand-kirke","name":"Nordstrand kirke","lat":59.85925,"lon":10.80265,"venues":["Nordstrand kirke"],"source":"https://stadnamn.kartverket.no/fakta/915148"},{"id":"ullern-kirke","name":"Ullern kirke","lat":59.92568,"lon":10.65474,"venues":["Ullern kirke"],"source":"https://lokalhistoriewiki.no/wiki/Ullern_kirke"},{"id":"oslo-ladegard","name":"Oslo ladegård","lat":59.90607,"lon":10.76759,"venues":["Oslo ladegård, Oslo gate 13"],"source":"https://www.geonames.org/11817641/oslo-ladegard.html"},{"id":"radhuset","name":"Oslo rådhus","lat":59.911828,"lon":10.733672,"venues":["Rådhushallen"],"source":"https://www.visitoslofjorden.no/attraksjoner-i-oslo-og-oslofjorden/2019/2/19/rdhuset"},{"id":"spikersuppa","name":"Spikersuppa","lat":59.91405,"lon":10.73598,"venues":["Spikersuppa"],"source":"https://allemannsdata.com/wiki/sted/59.91405/10.73598/?navn=Spikersuppa&section=geography"},{"id":"riksscena","name":"Riksscena (Schouskvartalet)","lat":59.918947,"lon":10.760475,"venues":["Riksscena"],"source":"https://commons.wikimedia.org/wiki/Category%3ASchous_Bryggeri","locationSource":"https://riksscena.no/ditt-besoek"}];
+const MAP_PLACES=[{"id":"opera","name":"Operaen","lat":59.90748,"lon":10.75268,"venues":["Operaen – Hovedscenen","Operaen – Formidlingssenteret","Operaen, Hovedscenen","Operaen, Scene 2"],"source":"https://mapcarta.com/25730492"},{"id":"nasjonalmuseet","name":"Nasjonalmuseet","lat":59.911678,"lon":10.728665,"venues":["Nasjonalmuseet"],"source":"https://www.wikidata.org/wiki/Q112339532"},{"id":"teknisk","name":"Norsk Teknisk Museum","lat":59.967029,"lon":10.78344,"venues":["Norsk Teknisk Museum"],"source":"https://www.coe.int/en/web/cultural-routes/-/norwegian-museum-of-science-and-technology"},{"id":"cinemateket","name":"Cinemateket","lat":59.90953,"lon":10.74572,"venues":["Cinemateket – Tancred","Cinemateket – Lillebil"],"source":"https://mapcarta.com/N2555016576"},{"id":"rockefeller","name":"Rockefeller","lat":59.9161,"lon":10.75028,"venues":["Rockefeller"],"source":"https://mapcarta.com/26226588"},{"id":"john-dee","name":"John Dee","lat":59.91584,"lon":10.7502,"venues":["John Dee"],"source":"https://mapcarta.com/26226592"},{"id":"sentrum-scene","name":"Sentrum Scene","lat":59.91548,"lon":10.75178,"venues":["Sentrum Scene"],"source":"https://mapcarta.com/26226586"},{"id":"parkteatret","name":"Parkteatret","lat":59.92362,"lon":10.75835,"venues":["Parkteatret"],"source":"https://mapcarta.com/no/N838853686"},{"id":"cosmopolite","name":"Soria Moria – Cosmopolite / Torshovteatret","lat":59.93611,"lon":10.76566,"venues":["Cosmopolite","Torshovteatret"],"source":"https://ibsenstage.hf.uio.no/pages/venue/12427"},{"id":"victoria","name":"Victoria Nasjonal jazzscene","lat":59.91411,"lon":10.73819,"venues":["Victoria Nasjonal jazzscene"],"source":"https://mapcarta.com/no/N5141613754"},{"id":"nasjonalbiblioteket","name":"Nasjonalbiblioteket","lat":59.91406,"lon":10.71758,"venues":["Nasjonalbiblioteket"],"source":"https://mapcarta.com/W25409857"},{"id":"arkitektur","name":"Nasjonalmuseet – Arkitektur","lat":59.90876,"lon":10.74023,"venues":["Nasjonalmuseet – Arkitektur"],"source":"https://no.geoview.info/nasjonalmuseet_arkitektur%2C855363455n"},{"id":"nationaltheatret","name":"Nationaltheatret","lat":59.91417,"lon":10.73492,"venues":["Nationaltheatret","Nationaltheatret, Hovedscenen","Nationaltheatret, Amfiscenen","Nationaltheatret, Kongelosjen","Nationaltheatret, Vestibyle"],"source":"https://ibsenstage.hf.uio.no/pages/venue/11737"},{"id":"litteraturhuset","name":"Litteraturhuset","lat":59.92043,"lon":10.72867,"venues":["Litteraturhuset"],"source":"https://mapcarta.com/W107919316"},{"id":"dansens-hus","name":"Dansens Hus","lat":59.92154,"lon":10.75227,"venues":["Dansens Hus, Hovedscenen","Dansens Hus, Studioscenen"],"source":"https://dh-ibsenstage.hf.uio.no/pages/venue/15074"},{"id":"munch","name":"MUNCH","lat":59.905624,"lon":10.755155,"venues":["MUNCH","MUNCH, 9. etasje","MUNCH, 10. etasje","MUNCH, Toppsal"],"source":"https://mapy.com/en/?id=148573003&source=osm"},{"id":"arbeidermuseet","name":"Arbeidermuseet","lat":59.930903,"lon":10.755722,"venues":["Arbeidermuseet, Sagveien 28"],"source":"https://commons.wikimedia.org/wiki/Category%3AArbeidermuseet%2C_Oslo"},{"id":"frogner-hovedgard","name":"Frogner hovedgård","lat":59.92441,"lon":10.70299,"venues":["Frogner hovedgård"],"source":"https://mapcarta.com/no/W133318097"},{"id":"jordal-amfi","name":"Jordal Amfi","lat":59.9111,"lon":10.7841,"venues":["Jordal Amfi"],"source":"https://lokalhistoriewiki.no/wiki/Nye_Jordal_Amfi_%282020%E2%80%93%29"},{"id":"oslo-konserthus","name":"Oslo Konserthus","lat":59.91298,"lon":10.72991,"venues":["Oslo Konserthus","Oslo Konserthus, Lille sal","Oslo Konserthus, Store sal"],"source":"https://www.geonames.org/11844220/oslo-konserthus.html"},{"id":"det-norske-teatret","name":"Det Norske Teatret","lat":59.915219,"lon":10.738625,"venues":["Det Norske Teatret, Hovudscenen","Det Norske Teatret, Scene 2","Det Norske Teatret, Scene 3","Det Norske Teatret, Formidlingsrommet"],"source":"https://www.outdooractive.com/en/poi/oslo/det-norske-teatret/807638341/"},{"id":"oslo-spektrum","name":"Oslo Spektrum","lat":59.912944,"lon":10.754639,"venues":["Oslo Spektrum"],"source":"https://en.wikipedia.org/wiki/Oslo_Spektrum"},{"id":"grorud-kirke","name":"Grorud kirke","lat":59.95779,"lon":10.88464,"venues":["Grorud kirke"],"source":"https://stadnamn.kartverket.no/fakta/65491"},{"id":"nordstrand-kirke","name":"Nordstrand kirke","lat":59.85925,"lon":10.80265,"venues":["Nordstrand kirke"],"source":"https://stadnamn.kartverket.no/fakta/915148"},{"id":"ullern-kirke","name":"Ullern kirke","lat":59.92568,"lon":10.65474,"venues":["Ullern kirke"],"source":"https://lokalhistoriewiki.no/wiki/Ullern_kirke"},{"id":"oslo-ladegard","name":"Oslo ladegård","lat":59.90607,"lon":10.76759,"venues":["Oslo ladegård, Oslo gate 13"],"source":"https://www.geonames.org/11817641/oslo-ladegard.html"},{"id":"radhuset","name":"Oslo rådhus","lat":59.911828,"lon":10.733672,"venues":["Rådhushallen"],"source":"https://www.visitoslofjorden.no/attraksjoner-i-oslo-og-oslofjorden/2019/2/19/rdhuset"},{"id":"spikersuppa","name":"Spikersuppa","lat":59.91405,"lon":10.73598,"venues":["Spikersuppa"],"source":"https://allemannsdata.com/wiki/sted/59.91405/10.73598/?navn=Spikersuppa&section=geography"},{"id":"riksscena","name":"Riksscena (Schouskvartalet)","lat":59.918947,"lon":10.760475,"venues":["Riksscena"],"source":"https://commons.wikimedia.org/wiki/Category%3ASchous_Bryggeri","locationSource":"https://riksscena.no/ditt-besoek"}];
 // Photos are local, reviewed Commons derivatives. Each credit links the original and license.
 const ARENA_PHOTOS=Object.freeze({
   "opera": {
@@ -482,6 +482,118 @@ const ADDITIONAL_ARENA_PHOTOS=Object.freeze({
     "version": "Nedskalert, komprimert JPEG; ikke beskåret",
     "author": "Ssu",
     "caption": "Chat Noir i Oslo"
+  },
+  "Latter": {
+    "src": "assets/kulturarenaer/latter.jpg",
+    "title": "Latter Aker brygge.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Latter_Aker_brygge.jpg",
+    "year": 2009,
+    "alt": "Latter på Aker Brygge",
+    "width": 640,
+    "height": 427,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "author": "GAD",
+    "caption": "Latter på Aker Brygge"
+  },
+  "BLÅ": {
+    "src": "assets/kulturarenaer/blaa.jpg",
+    "title": "Blå Brenneriveien Oslo.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Bl%C3%A5_Brenneriveien_Oslo.JPG",
+    "year": 2010,
+    "alt": "BLÅ ved Akerselva",
+    "width": 640,
+    "height": 427,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "author": "Vidariv",
+    "caption": "BLÅ ved Akerselva"
+  },
+  "Norsk Folkemuseum": {
+    "src": "assets/kulturarenaer/folkemuseet.jpg",
+    "title": "Gol Stavkirke, Norsk Folkemuseum.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Gol_Stavkirke%2C_Norsk_Folkemuseum.jpg",
+    "year": 2011,
+    "alt": "Gol stavkirke på Norsk Folkemuseum",
+    "width": 502,
+    "height": 640,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "author": "Eskild Engeland Fors",
+    "caption": "Gol stavkirke på Norsk Folkemuseum"
+  },
+  "Fagerborg kirke": {
+    "src": "assets/kulturarenaer/fagerborg.jpg",
+    "title": "Fagerborg kirke.jpg",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "source": "https://commons.wikimedia.org/wiki/File:Fagerborg_kirke.jpg",
+    "year": 2006,
+    "alt": "Fagerborg kirke",
+    "width": 425,
+    "height": 640,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "author": "Hans-Petter Fjeld",
+    "caption": "Fagerborg kirke"
+  },
+  "Oslo Nye Teater": {
+    "src": "assets/kulturarenaer/oslo-nye.jpg",
+    "title": "Oslo Nye Teater, Rosenkrantzgate 10, Oslo.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Oslo_Nye_Teater%2C_Rosenkrantzgate_10%2C_Oslo.jpg",
+    "year": 2022,
+    "alt": "Oslo Nye Teaters hovedscene i Rosenkrantz' gate",
+    "width": 480,
+    "height": 640,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "author": "Ssu",
+    "caption": "Oslo Nye Teaters hovedscene i Rosenkrantz' gate"
+  },
+  "Rødtvet kirke": {
+    "src": "assets/kulturarenaer/rodvet-kirke.jpg",
+    "title": "Rødtvet kirke.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:R%C3%B8dtvet_kirke.jpg",
+    "year": 2007,
+    "alt": "Rødtvet kirke",
+    "width": 640,
+    "height": 341,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "author": "Chell Hill",
+    "caption": "Rødtvet kirke"
+  },
+  "Frogner stadion": {
+    "src": "assets/kulturarenaer/frogner-stadion.jpg",
+    "title": "Frogner stadion, Oslo 2022.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Frogner_stadion%2C_Oslo_2022.jpg",
+    "year": 2022,
+    "alt": "Frogner stadion i desember",
+    "width": 640,
+    "height": 480,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "author": "Ssu",
+    "caption": "Frogner stadion i desember"
+  },
+  "Haugenstuahallen": {
+    "src": "assets/kulturarenaer/haugenstuahallen.jpg",
+    "title": "2012-08 Stovnerbanen.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:2012-08_Stovnerbanen.jpg",
+    "year": 2012,
+    "alt": "Stovnerbanen med Haugenstuahallen i bakgrunnen",
+    "width": 640,
+    "height": 350,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "author": "Chell Hill",
+    "caption": "Stovnerbanen med Haugenstuahallen i bakgrunnen"
   }
 });
 function arenaPhoto(name,city){if(city!=="Oslo")return null;if(name==="Bymuseet")return ARENA_PHOTOS["frogner-hovedgard"];if(Object.prototype.hasOwnProperty.call(ADDITIONAL_ARENA_PHOTOS,name))return ADDITIONAL_ARENA_PHOTOS[name];const place=MAP_PLACES.find(p=>p.venues.includes(name));return place&&Object.prototype.hasOwnProperty.call(ARENA_PHOTOS,place.id)?ARENA_PHOTOS[place.id]:null}
@@ -641,6 +753,62 @@ const EVENT_PHOTOS=Object.freeze({
     "version": "Nedskalert, komprimert JPEG; ikke beskåret",
     "credit": "Foto: MandyPettersen",
     "caption": "Artistfoto av Elisabeth Andreassen fra 2025 – ikke fra julekonserten"
+  },
+  "la-boheme": {
+    "src": "assets/kulturarrangementer/la-boheme.jpg",
+    "title": "La Boheme poster by Hohenstein.PNG",
+    "license": "Public Domain Mark 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:La_Boheme_poster_by_Hohenstein.PNG",
+    "year": "1896",
+    "alt": "Historisk plakat for La bohème, 1896 – ikke fra Oslo-oppsetningen",
+    "width": 427,
+    "height": 640,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "credit": "Plakat: Adolfo Hohenstein",
+    "caption": "Historisk plakat for La bohème, 1896 – ikke fra Oslo-oppsetningen"
+  },
+  "dickens": {
+    "src": "assets/kulturarrangementer/dickens.jpg",
+    "title": "Charles Dickens NPG 166645.jpg",
+    "license": "Public Domain Mark 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Charles_Dickens_NPG_166645.jpg",
+    "year": "1867",
+    "alt": "Charles Dickens, forfatteren bak En julefortelling, 1867 – ikke fra forestillingen",
+    "width": 489,
+    "height": 640,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "credit": "Foto: London Stereoscopic & Photographic Company",
+    "caption": "Charles Dickens, forfatteren bak En julefortelling, 1867 – ikke fra forestillingen"
+  },
+  "gundelach": {
+    "src": "assets/kulturarrangementer/gundelach.jpg",
+    "title": "Kai Gundelach Piknik i Parken 2017 (193824).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Kai_Gundelach_Piknik_i_Parken_2017_%28193824%29.jpg",
+    "year": "2017",
+    "alt": "Artistfoto fra Piknik i Parken, 2017 – ikke fra DJ-kvelden",
+    "width": 574,
+    "height": 640,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "credit": "Foto: Tore Sætre / Wikimedia",
+    "caption": "Artistfoto fra Piknik i Parken, 2017 – ikke fra DJ-kvelden"
+  },
+  "frank-znort": {
+    "src": "assets/kulturarrangementer/frank-znort.jpg",
+    "title": "Jørund Vålandsmyr Blå 2018 (233201).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:J%C3%B8rund_V%C3%A5landsmyr_Bl%C3%A5_2018_%28233201%29.jpg",
+    "year": "2018",
+    "alt": "Arkivfoto: Jørund Vålandsmyr med Frank Znort Quartet på BLÅ i 2018 – ikke fra denne konserten",
+    "width": 640,
+    "height": 640,
+    "version": "Nedskalert, komprimert JPEG; ikke beskåret",
+    "credit": "Foto: Tore Sætre / Wikimedia",
+    "caption": "Arkivfoto: Jørund Vålandsmyr med Frank Znort Quartet på BLÅ i 2018 – ikke fra denne konserten"
   }
 });
 const EVENT_PHOTO_BINDINGS=Object.freeze({
@@ -1059,6 +1227,166 @@ const EVENT_PHOTO_BINDINGS=Object.freeze({
     "city": "Oslo",
     "source": "Jul i Vinterland",
     "url": "https://www.julivinterland.no/info/hva-er-apningstidene-pa-jul-i-vinterland"
+  },
+  "opera-la-boheme-20261229-1800": {
+    "photo": "la-boheme",
+    "title": "La bohème",
+    "venue": "Operaen, Hovedscenen",
+    "city": "Oslo",
+    "source": "Den Norske Opera & Ballett",
+    "url": "https://www.operaen.no/forestillinger/la-boheme-opera/"
+  },
+  "opera-la-boheme-20261231-1500": {
+    "photo": "la-boheme",
+    "title": "La bohème",
+    "venue": "Operaen, Hovedscenen",
+    "city": "Oslo",
+    "source": "Den Norske Opera & Ballett",
+    "url": "https://www.operaen.no/forestillinger/la-boheme-opera/"
+  },
+  "opera-la-boheme-20270102-1800": {
+    "photo": "la-boheme",
+    "title": "La bohème",
+    "venue": "Operaen, Hovedscenen",
+    "city": "Oslo",
+    "source": "Den Norske Opera & Ballett",
+    "url": "https://www.operaen.no/forestillinger/la-boheme-opera/"
+  },
+  "opera-la-boheme-20270105-1900": {
+    "photo": "la-boheme",
+    "title": "La bohème",
+    "venue": "Operaen, Hovedscenen",
+    "city": "Oslo",
+    "source": "Den Norske Opera & Ballett",
+    "url": "https://www.operaen.no/forestillinger/la-boheme-opera/"
+  },
+  "opera-la-boheme-20270107-1900": {
+    "photo": "la-boheme",
+    "title": "La bohème",
+    "venue": "Operaen, Hovedscenen",
+    "city": "Oslo",
+    "source": "Den Norske Opera & Ballett",
+    "url": "https://www.operaen.no/forestillinger/la-boheme-opera/"
+  },
+  "opera-la-boheme-20270113-1900": {
+    "photo": "la-boheme",
+    "title": "La bohème",
+    "venue": "Operaen, Hovedscenen",
+    "city": "Oslo",
+    "source": "Den Norske Opera & Ballett",
+    "url": "https://www.operaen.no/forestillinger/la-boheme-opera/"
+  },
+  "opera-la-boheme-20270115-1900": {
+    "photo": "la-boheme",
+    "title": "La bohème",
+    "venue": "Operaen, Hovedscenen",
+    "city": "Oslo",
+    "source": "Den Norske Opera & Ballett",
+    "url": "https://www.operaen.no/forestillinger/la-boheme-opera/"
+  },
+  "opera-la-boheme-20270116-1800": {
+    "photo": "la-boheme",
+    "title": "La bohème",
+    "venue": "Operaen, Hovedscenen",
+    "city": "Oslo",
+    "source": "Den Norske Opera & Ballett",
+    "url": "https://www.operaen.no/forestillinger/la-boheme-opera/"
+  },
+  "nt-julefortelling-20261221-1700": {
+    "photo": "dickens",
+    "title": "En julefortelling",
+    "venue": "Nationaltheatret, Hovedscenen",
+    "city": "Oslo",
+    "source": "Nationaltheatret",
+    "url": "https://www.nationaltheatret.no/kalender"
+  },
+  "nt-julefortelling-20261222-1630": {
+    "photo": "dickens",
+    "title": "En julefortelling",
+    "venue": "Nationaltheatret, Hovedscenen",
+    "city": "Oslo",
+    "source": "Nationaltheatret",
+    "url": "https://www.nationaltheatret.no/kalender"
+  },
+  "nt-julefortelling-20261223-1630": {
+    "photo": "dickens",
+    "title": "En julefortelling",
+    "venue": "Nationaltheatret, Hovedscenen",
+    "city": "Oslo",
+    "source": "Nationaltheatret",
+    "url": "https://www.nationaltheatret.no/kalender"
+  },
+  "nt-julefortelling-20261226-1400": {
+    "photo": "dickens",
+    "title": "En julefortelling",
+    "venue": "Nationaltheatret, Hovedscenen",
+    "city": "Oslo",
+    "source": "Nationaltheatret",
+    "url": "https://www.nationaltheatret.no/kalender"
+  },
+  "nt-julefortelling-20261226-1730": {
+    "photo": "dickens",
+    "title": "En julefortelling",
+    "venue": "Nationaltheatret, Hovedscenen",
+    "city": "Oslo",
+    "source": "Nationaltheatret",
+    "url": "https://www.nationaltheatret.no/kalender"
+  },
+  "nt-julefortelling-20261228-1400": {
+    "photo": "dickens",
+    "title": "En julefortelling",
+    "venue": "Nationaltheatret, Hovedscenen",
+    "city": "Oslo",
+    "source": "Nationaltheatret",
+    "url": "https://www.nationaltheatret.no/kalender"
+  },
+  "nt-julefortelling-20261229-1700": {
+    "photo": "dickens",
+    "title": "En julefortelling",
+    "venue": "Nationaltheatret, Hovedscenen",
+    "city": "Oslo",
+    "source": "Nationaltheatret",
+    "url": "https://www.nationaltheatret.no/kalender"
+  },
+  "nt-julefortelling-20261230-1400": {
+    "photo": "dickens",
+    "title": "En julefortelling",
+    "venue": "Nationaltheatret, Hovedscenen",
+    "city": "Oslo",
+    "source": "Nationaltheatret",
+    "url": "https://www.nationaltheatret.no/kalender"
+  },
+  "nt-julefortelling-20261231-1500": {
+    "photo": "dickens",
+    "title": "En julefortelling",
+    "venue": "Nationaltheatret, Hovedscenen",
+    "city": "Oslo",
+    "source": "Nationaltheatret",
+    "url": "https://www.nationaltheatret.no/kalender"
+  },
+  "blaa-gundelach-20261226": {
+    "photo": "gundelach",
+    "title": "Gundelach (DJ)",
+    "venue": "BLÅ",
+    "city": "Oslo",
+    "source": "BLÅ",
+    "url": "https://www.blaaoslo.no/?p=858"
+  },
+  "blaa-frank-znort-20261227-1630": {
+    "photo": "frank-znort",
+    "title": "Frank Znort Quartet",
+    "venue": "BLÅ",
+    "city": "Oslo",
+    "source": "BLÅ",
+    "url": "https://www.blaaoslo.no/events/frank-znort-quartet/M81GiYX0wH"
+  },
+  "blaa-frank-znort-20270103-1630": {
+    "photo": "frank-znort",
+    "title": "Frank Znort Quartet",
+    "venue": "BLÅ",
+    "city": "Oslo",
+    "source": "BLÅ",
+    "url": "https://www.blaaoslo.no/events/frank-znort-quartet/MMlCFme3dl"
   }
 });
 function eventPhoto(e){

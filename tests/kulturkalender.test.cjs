@@ -86,3 +86,37 @@ test("3.0: særåpent i romjulen og kildedato",()=>{
   const museum=data.events.filter(e=>e.id.startsWith("bymuseet-romjul-"));
   assert.equal(museum.length,2);assert.ok(museum.every(e=>e.price===null&&e.priceTo===130&&displayPhoto(e).kind==="arena"));
 });
+
+test("3.1: romjulsprogram ved teatre og Operaen, uten gjetning om kjøpsstatus",()=>{
+  const opera=data.events.filter(e=>e.id.startsWith("opera-la-boheme-"));
+  assert.equal(opera.length,8);
+  assert.ok(opera.every(e=>e.status==="utsolgt"&&e.price===null&&e.priceFrom===195&&e.priceTo===995&&eventPhoto(e)===EVENT_PHOTOS["la-boheme"]));
+  const jule=data.events.filter(e=>e.id.startsWith("nt-julefortelling-"));
+  assert.equal(jule.length,9);
+  assert.ok(jule.every(e=>eventPhoto(e)===EVENT_PHOTOS.dickens&&e.venue==="Nationaltheatret, Hovedscenen"));
+  assert.match(EVENT_PHOTOS.dickens.caption,/ikke fra forestillingen/);
+  assert.match(EVENT_PHOTOS["la-boheme"].caption,/ikke fra Oslo-oppsetningen/);
+  assert.equal(jule.find(e=>e.date==="2026-12-22").status,"utsolgt");
+  const unni=data.events.filter(e=>e.id.startsWith("dnt-unni-og-gunni-julespesial-"));
+  assert.equal(unni.length,3);assert.ok(unni.every(e=>e.venue==="Det Norske Teatret, Formidlingsrommet"&&arenaPhoto(e.venue,e.city)===ARENA_PHOTOS["det-norske-teatret"]&&e.price===null));
+});
+test("3.1: romjulsprogram for barn og unge med dokumentert målgruppe, pris og arena",()=>{
+  const city=data.events.filter(e=>e.id.startsWith("romjul-")&&e.source.startsWith("Oslo kommune"));
+  assert.equal(city.length,29);
+  const futsal=city.filter(e=>e.id.startsWith("romjul-futsal-"));
+  assert.equal(futsal.length,8);
+  assert.ok(futsal.every(e=>e.price===0&&e.venue==="Haugenstuahallen"&&displayPhoto(e).kind==="arena"));
+  assert.match(arenaPhoto("Haugenstuahallen","Oslo").caption,/i bakgrunnen/);
+  const skate=city.find(e=>e.id==="romjul-skoytedag-20261228");
+  assert.equal(skate.district,"Frogner");assert.equal(skate.time,null);assert.match(skate.timeNote,/Påmelding/);
+  assert.ok(city.every(e=>e.timeNote.includes("programendringer")));
+  assert.ok(city.filter(e=>e.district==="Søndre Nordstrand"&&!e.id.startsWith("romjul-bua-")).every(e=>e.price===null));
+});
+test("3.1: Folkemuseets separate omvisninger og betinget museumsbillett",()=>{
+  const rows=data.events.filter(e=>e.id.startsWith("folkemuseum-"));
+  assert.equal(rows.length,42);
+  assert.ok(rows.every(e=>e.price===null&&e.priceFrom===0&&e.priceTo===200&&displayPhoto(e).kind==="arena"));
+  assert.equal(rows.filter(e=>e.id.startsWith("folkemuseum-romjul-")).length,6);
+  assert.equal(rows.filter(e=>e.id.startsWith("folkemuseum-gol-")).length,18);
+  assert.ok(rows.filter(e=>e.date==="2026-12-28").every(e=>e.id.startsWith("folkemuseum-romjul-")));
+});
