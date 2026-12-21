@@ -1,4 +1,4 @@
-# Arrangementsmotiver – Kulturkalender 3.0
+# Arrangementsmotiver – Kulturkalender 3.1
 
 Bilder fra Wikimedia Commons, dokumentert per 20. desember 2026. Dette er tidligere motiv-, kunstverk- eller artistbilder, ikke fotografier av fremtidige arrangementer. John Savios selvportrett er et verk av kunstneren; det er ikke bekreftet at akkurat verket vises i utstillingen. Bildene er nedskalert og komprimert til JPEG uten beskjæring. CC BY-SA-filer distribueres under samme lisens som originalen. Arrangementsregisteret avgrenser visning til eksakte ID-er, titler, byer, arenaer og arrangørlenker.
 
@@ -15,6 +15,10 @@ Bilder fra Wikimedia Commons, dokumentert per 20. desember 2026. Dette er tidlig
 | verdi.jpg | Komponisten Giuseppe Verdi, portrett fra 1886 – ikke fra forestillingen | Kunstverk: Giovanni Boldini | [Original](https://commons.wikimedia.org/wiki/File:Giuseppe_Verdi_by_Giovanni_Boldini.jpg) | [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/) |
 | wagner.jpg | Komponisten Richard Wagner, portrett fra 1871 – ikke fra forestillingen | Foto: Franz Hanfstaengl | [Original](https://commons.wikimedia.org/wiki/File:Richard_Wagner._Franz_Hanfstaengl%2C_M%C3%BCnchen%2C_1871.jpg) | [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/) |
 | bettan.jpg | Artistfoto av Elisabeth Andreassen fra 2025 – ikke fra julekonserten | Foto: MandyPettersen | [Original](https://commons.wikimedia.org/wiki/File:Elisabeth_%22Bettan%22_Andreassen.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| la-boheme.jpg | Historisk plakat for La bohème, 1896 – ikke fra Oslo-oppsetningen | Plakat: Adolfo Hohenstein | [Original](https://commons.wikimedia.org/wiki/File:La_Boheme_poster_by_Hohenstein.PNG) | [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/) |
+| dickens.jpg | Charles Dickens, forfatteren bak En julefortelling, 1867 – ikke fra forestillingen | Foto: London Stereoscopic & Photographic Company | [Original](https://commons.wikimedia.org/wiki/File:Charles_Dickens_NPG_166645.jpg) | [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/) |
+| gundelach.jpg | Artistfoto fra Piknik i Parken, 2017 – ikke fra DJ-kvelden | Foto: Tore Sætre / Wikimedia | [Original](https://commons.wikimedia.org/wiki/File:Kai_Gundelach_Piknik_i_Parken_2017_%28193824%29.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| frank-znort.jpg | Arkivfoto: Jørund Vålandsmyr med Frank Znort Quartet på BLÅ i 2018 – ikke fra denne konserten | Foto: Tore Sætre / Wikimedia | [Original](https://commons.wikimedia.org/wiki/File:J%C3%B8rund_V%C3%A5landsmyr_Bl%C3%A5_2018_%28233201%29.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 
 Rocío Molina: [originalvideo](https://www.youtube.com/watch?v=4dAykcEKz98).
 

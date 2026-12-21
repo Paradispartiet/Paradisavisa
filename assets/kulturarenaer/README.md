@@ -43,3 +43,16 @@ Lokale JPEG-fotografier (Wikimedia Commons sine 500 eller 960 px-breddeversjoner
 | arkitektur.jpg | [Nasjonalmuseet Akritektur gamle norgesbank IMG 3894 rk 87641.JPG](https://commons.wikimedia.org/wiki/File:Nasjonalmuseet_Akritektur_gamle_norgesbank_IMG_3894_rk_87641.JPG) | Bjoertvedt | 2014 | [CC BY-SA 3.0 NO](https://creativecommons.org/licenses/by-sa/3.0/no/) |
 
 Nye bilder 21. desember 2026: maksimalt 640 px, nedskalert og JPEG-komprimert. Arenafoto vises også på arrangementskortene.
+
+## Tillegg 21. desember 2026 – 3.1
+
+| Lokal fil | Original | Fotograf | År | Lisens |
+|---|---|---|---|---|
+| latter.jpg | [Latter Aker brygge.jpg](https://commons.wikimedia.org/wiki/File:Latter_Aker_brygge.jpg) | GAD | 2009 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| blaa.jpg | [Blå Brenneriveien Oslo.JPG](https://commons.wikimedia.org/wiki/File:Bl%C3%A5_Brenneriveien_Oslo.JPG) | Vidariv | 2010 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| folkemuseet.jpg | [Gol Stavkirke, Norsk Folkemuseum.jpg](https://commons.wikimedia.org/wiki/File:Gol_Stavkirke%2C_Norsk_Folkemuseum.jpg) | Eskild Engeland Fors | 2011 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| fagerborg.jpg | [Fagerborg kirke.jpg](https://commons.wikimedia.org/wiki/File:Fagerborg_kirke.jpg) | Hans-Petter Fjeld | 2006 | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) |
+| oslo-nye.jpg | [Oslo Nye Teater, Rosenkrantzgate 10, Oslo.jpg](https://commons.wikimedia.org/wiki/File:Oslo_Nye_Teater%2C_Rosenkrantzgate_10%2C_Oslo.jpg) | Ssu | 2022 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| rodvet-kirke.jpg | [Rødtvet kirke.jpg](https://commons.wikimedia.org/wiki/File:R%C3%B8dtvet_kirke.jpg) | Chell Hill | 2007 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| frogner-stadion.jpg | [Frogner stadion, Oslo 2022.jpg](https://commons.wikimedia.org/wiki/File:Frogner_stadion%2C_Oslo_2022.jpg) | Ssu | 2022 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| haugenstuahallen.jpg | [2012-08 Stovnerbanen.jpg](https://commons.wikimedia.org/wiki/File:2012-08_Stovnerbanen.jpg) | Chell Hill | 2012 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
