@@ -1,7 +1,7 @@
 "use strict";
 const test=require("node:test"),assert=require("node:assert/strict");
 const {opinionContextReview}=require("../klisjemeter/measure.js"),sample=require("../klisjemeter/opinion-sample-2026-12-13.json"),review=require("../klisjemeter/opinion-context-2026-12-13.json");
-test("previous ten reviewed; new candidates await review",()=>{const r=opinionContextReview(sample,review);assert.equal(r.total,10);assert.equal(r.reviewed,10);assert.equal(r.confirmed,2);assert.equal(r.excluded,8);});
+test("previous ten reviewed; new candidates await review",()=>{const r=opinionContextReview(sample,review);assert.equal(r.total,11);assert.equal(r.reviewed,10);assert.equal(r.confirmed,2);assert.equal(r.excluded,8);});
 test("reject duplicate and unknown candidate",()=>{assert.throws(()=>opinionContextReview(sample,{...review,rows:[review.rows[0],review.rows[0]]}));assert.throws(()=>opinionContextReview(sample,{...review,rows:[{...review.rows[0],entry_id:"unknown"}]}));});
 test("reject cross-revision review and allow incomplete future review",()=>{assert.throws(()=>opinionContextReview(sample,{...review,register_revision:"other"}));assert.equal(opinionContextReview(sample,{...review,rows:[]}).reviewed,0);});
 
@@ -15,7 +15,7 @@ test("commentator aggregates exclude institutional editorials and keep blocked a
  assert.equal(rows.reduce((n,r)=>n+r.excluded,0),6);
  assert.ok(rows.every(r=>r.author));
  const t=rows.find(r=>r.author==="Thomas Vermes"&&r.medium==="ABC Nyheter");assert.equal(t.measured,5);assert.equal(t.words,4470);assert.equal(t.candidates,5);assert.equal(t.excluded,4);assert.equal(t.confirmedDensity,100/4470);
- const blocked=rows.find(r=>r.author==="Anita Hoemsnes");assert.equal(blocked.measured,0);assert.equal(blocked.candidateDensity,null);assert.equal(blocked.confirmedDensity,null);
+ assert.ok(!rows.some(r=>r.author==="Anita Hoemsnes"));
 });
 test("unreviewed candidates prevent confirmed density and use weighted counts",()=>{
  const rows=opinionAuthorStats(data,sample,{...review,rows:[]});
@@ -36,3 +36,5 @@ test("preparation rejects unsafe URLs and unsupported genre",()=>{
  assert.throws(()=>opinionMeasurementPreparation({...data.articles[0],url:"javascript:alert(1)"}));
  assert.throws(()=>opinionMeasurementPreparation({...data.articles[0],genre:"Nyhet"}));
 });
+
+test("preparation rejects closed and uncertain access",()=>{for(const access of ["paywall","permission_pending","available_authorized"])assert.throws(()=>opinionMeasurementPreparation({...data.articles[0],access}));});

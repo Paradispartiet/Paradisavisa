@@ -1,34 +1,37 @@
 {
   "schema_version": 1,
-  "checked_date": "2026-12-15",
+  "checked_date": "2026-12-21",
   "target": 100,
-  "selection": "Pilot: de to første lederartiklene og de to første kommentarene med eksplisitt egen redaksjonell rolle på hver av de tilgjengelige meningsoversiktene, i kildeorden. Eksterne skribenter utelatt. Ikke et representativt utvalg. Ingen erstatning av utilgjengelige tekster. V18: første to i hver separat sjangeroversikt for BT; Dagsavisen første to ledere og første to dokumenterte interne kommentatorer. BT-uttrekket er eldre enn øvrige aviser. Ikke sammenlign perioder. V19: Dagsavisens lederoversikt plass 3–7, alle beholdt; fire ytterligere kommentarer med dokumentert redaksjonell rolle fra kommentaroversikten. Kommentarutvalget er ikke dokumentert som uttømmende fortløpende utvalg. V20: en supplerende ABC Nyheter-kommentar identifisert i nettsøk; ikke en fortløpende eller representativ sekvens. V22: fem supplerende signerte kommentarer identifisert ved nettsøk, ikke uttømmende kildeorden; ABC Nyheter, Journalisten og Dagens Perspektiv. Eldre ABC-tekst brukes bare i pilot, ikke samme-periode-sammenligning. V23: fire supplerende kommentarer fra nettsøk, ikke en fortløpende sekvens. Vårt Land er fra oktober; Journalistens flerdelte spalte avventer avgrensning; Subjekts Pluss-tekster ikke målt. V24: ny supplerende ABC Nyheter-kommentar fra oktober og Vårt Land-kommentar fra september (betalingsmur). Journalisten sin registrerte spalte måles nå avgrenset til hovedkommentaren, ikke de etterfølgende separate nyhetsbrevdelene. Ingen sammenligning på tvers av datoer. V25, 14.12.2026: Dagsavisens lederoversikt plass 8–10 (første sju beholdt), én aktuell signert kommentar og fire DN-kommentarer fra søk (ikke fortløpende DN-utvalg). V27: én supplerende signert kommentar fra Journalistens arkiv, september 2026; ikke representativ tidsserie. V28: to supplerende arkivkommentarer fra september, samme navngitte ABC Nyheter-kommentator; ikke et fortløpende representativt utvalg. V30: to åpne signerte kommentarer fra forskning.no, supplerende fagmediepilot med artikler fra juni og november; ikke sammenlignbare perioder. V31: tre ytterligere VG-kommentarer med dokumentert redaksjonell rolle registrert fra originalsidene; ikke fortløpende uttømmende kildeutvalg. Tidligere ranger beholdt. VGs vilkår krever avklaring av systematisk tekstutvinning.",
-  "method": "Mål leder og kommentar separat. Dokumenter rolle, dato, kilde og fullteksttilgang; avklar rett til systematisk analyse. Lønnsforhold er ikke dokumentert av byline. Ingen måling av betalingsmur-utdrag. Direkte sitater skilles ut; kandidater kontekstkontrolleres. Nyhetskampanjen fra V16 er separat. Åpen enkeltartikkel kan undersøkes manuelt i avgrenset pilot; ingen systematisk innhenting eller rettighetsavtale påstått.",
+  "selection": "Kun åpne artikler med tilgjengelig brødtekst og dokumentert redaksjonell avsender. Tidligere lukkede eller uavklarte kilder er tatt ut; historiske målinger beholdt. Arkivartikler fra ulike perioder, ikke representativt utvalg. Hovedutvalget beholder fem aviser og ti åpne artikler per sjanger; overskytende og øvrige åpne medier vises separat.",
+  "method": "Åpen fulltekst uten abonnement eller innlogging, ingen omgåelse eller systematisk innhenting uten nødvendig tillatelse. Leder og signert redaksjonell kommentar måles separat; sitater skilles ut. Dokumenter rolle, dato, kilde og registerrevisjon. Lønnsforhold er ikke dokumentert av byline. Ingen rangering før sammenlignbart utvalg.",
   "outlets": [
     {
       "name": "Aftenposten",
       "source": "https://www.aftenposten.no/meninger",
       "role_source": "https://www.aftenposten.no/slik-jobber-vi-i-aftenposten/i/bgAArq/de-fleste-artikler-i-aftenposten-er-signert-unntaket-er-lederartikkelen",
-      "status": "pilot"
+      "status": "planned",
+      "note": "Ingen åpent tilgjengelige artikler i aktivt utvalg ennå."
     },
     {
       "name": "VG",
       "source": "https://www.vg.no/meninger",
       "role_source": "https://www.vg.no/informasjon/ofte-stilte-sporsmal",
-      "status": "pilot"
+      "status": "planned",
+      "note": "Ingen åpent tilgjengelige artikler i aktivt utvalg ennå."
     },
     {
       "name": "Dagbladet",
       "source": "https://www.dagbladet.no/meninger",
-      "status": "discovery_blocked"
+      "status": "planned",
+      "note": "Ingen åpent tilgjengelige artikler i aktivt utvalg ennå."
     },
     {
       "name": "Bergens Tidende",
-      "status": "pilot",
+      "status": "planned",
       "source": "https://www.bt.no/btmeninger",
       "role_source": "https://www.bt.no/btmeninger/kommentar",
       "leader_source": "https://www.bt.no/btmeninger/leder",
-      "note": "Arkivvisningene gir eldre tekster; ikke samme tidsperiode som Dagsavisen."
+      "note": "Ingen åpent tilgjengelige artikler i aktivt utvalg ennå."
     },
     {
       "name": "Dagsavisen",
@@ -36,7 +39,7 @@
       "source": "https://www.dagsavisen.no/kommentar/",
       "role_source": "https://www.dagsavisen.no/lederartikler",
       "leader_source": "https://www.dagsavisen.no/lederartikler",
-      "note": "To spaltister øverst i kommentaroversikten utelatt fordi byline ikke dokumenterer egen redaksjonell rolle."
+      "note": "Kun åpne ledere og signerte redaksjonelle kommentarer. Arkivutvalg, ikke representativ tidsserie."
     },
     {
       "name": "ABC Nyheter",
@@ -53,32 +56,11 @@
       "note": "Redaktørens signerte mediekommentar, først publisert i nyhetsbrev. Supplerende fagmediepilot."
     },
     {
-      "name": "Dagens Perspektiv",
-      "source": "https://www.dagensperspektiv.no/leder/regjeringskrise-til-a-leve-med/1475181",
-      "role_source": "https://www.dagensperspektiv.no/synspunkt/hvorfor-vil-regjeringen-stenge-dora-for-dem-som-har-plass-aller-nederst-ved-bordet/1471018",
-      "status": "pilot",
-      "note": "Signerte kommentarer, også der URL ligger under /leder. To krever abonnement; én fulltekst synlig, men utgiverens kopieringsvilkår må avklares for systematisk bruk."
-    },
-    {
       "name": "Vårt Land",
       "source": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
       "role_source": "https://www.vl.no/meninger/medlemsjuks-og-kundeklubber/10607491",
       "status": "pilot",
       "note": "Supplerende signert kommentar identifisert ved søk. Eldre artikkel enn desemberutvalget."
-    },
-    {
-      "name": "Subjekt",
-      "source": "https://subjekt.no/profiler/danbychoi/",
-      "role_source": "https://subjekt.no/profiler/danbychoi/",
-      "status": "pilot",
-      "note": "Kulturmedium, separat fra riksavisene. Pluss-artikler ikke målt."
-    },
-    {
-      "name": "Dagens Næringsliv",
-      "source": "https://www.dn.no/kommentar",
-      "role_source": "https://www.dn.no/kommentar/helse/tannleger/regjeringen/tannhelsereform-full-av-hull/2-1-2084141",
-      "status": "pilot",
-      "note": "Fire supplerende signerte kommentarer fra søk 14.12. Brødtekst ikke tilgjengelig i oppslaget. Ikke et representativt utvalg."
     },
     {
       "name": "forskning.no",
@@ -89,162 +71,6 @@
     }
   ],
   "articles": [
-    {
-      "medium": "Aftenposten",
-      "genre": "Kommentar",
-      "rank": 1,
-      "title": "Dette er mediene på sitt styggeste",
-      "url": "https://www.aftenposten.no/meninger/kommentar/i/xJ3q5R/han-ble-offer-for-en-bisarr-bloeff-i-serien-alle-elsker-rasmus",
-      "published": "2026-12-13",
-      "author": "Joacim Lund",
-      "role": "Kommentator i Aftenposten",
-      "role_source": "https://www.aftenposten.no/meninger/kommentar/i/xJ3q5R/han-ble-offer-for-en-bisarr-bloeff-i-serien-alle-elsker-rasmus",
-      "access": "paywall",
-      "status": "unmeasured"
-    },
-    {
-      "medium": "Aftenposten",
-      "genre": "Kommentar",
-      "rank": 2,
-      "title": "Talentet tok et modig oppgjør. Norge kan ikke fortsette som nå.",
-      "url": "https://www.aftenposten.no/meninger/kommentar/i/1vBxVX/hva-skjer-med-kvinnelaget-i-langrenn-talentet-tok-et-modig-oppgjoer",
-      "published": "2026-12-13",
-      "author": "Daniel Røed-Johansen",
-      "role": "Kommentator i Aftenposten",
-      "role_source": "https://www.aftenposten.no/meninger/kommentar/i/1vBxVX/hva-skjer-med-kvinnelaget-i-langrenn-talentet-tok-et-modig-oppgjoer",
-      "access": "paywall",
-      "status": "unmeasured"
-    },
-    {
-      "medium": "Aftenposten",
-      "genre": "Leder",
-      "rank": 1,
-      "title": "Disse 18-åringene gjør en utrolig viktig innsats",
-      "url": "https://www.aftenposten.no/meninger/leder/i/Xo8XLE/for-mange-unge-har-det-faelt-paa-skolen-her-er-noe-av-svaret",
-      "published": "2026-12-12",
-      "author": null,
-      "role": "Dagens lederartikkel; avisens syn",
-      "role_source": "https://www.aftenposten.no/meninger/leder/i/Xo8XLE/for-mange-unge-har-det-faelt-paa-skolen-her-er-noe-av-svaret",
-      "access": "paywall",
-      "status": "unmeasured"
-    },
-    {
-      "medium": "Aftenposten",
-      "genre": "Leder",
-      "rank": 2,
-      "title": "Nobelkomiteens medlemmer er ikke dommere",
-      "url": "https://www.aftenposten.no/meninger/leder/i/z0gpnO/nobelkomiteens-medlemmer-er-ikke-dommere",
-      "published": "2026-12-11",
-      "author": null,
-      "role": "Dagens lederartikkel; avisens syn",
-      "role_source": "https://www.aftenposten.no/meninger/leder/i/z0gpnO/nobelkomiteens-medlemmer-er-ikke-dommere",
-      "access": "paywall",
-      "status": "unmeasured"
-    },
-    {
-      "medium": "VG",
-      "genre": "Kommentar",
-      "rank": 1,
-      "title": "Listhaugs drømmeuke",
-      "url": "https://www.vg.no/nyheter/i/ezKAPl/listhaugs-droemmeuke",
-      "published": "2026-12-12",
-      "author": "Hanne Skartveit",
-      "role": "Redaktør i VG",
-      "role_source": "https://www.vg.no/nyheter/i/ezKAPl/listhaugs-droemmeuke",
-      "access": "paywall",
-      "status": "unmeasured"
-    },
-    {
-      "medium": "VG",
-      "genre": "Kommentar",
-      "rank": 2,
-      "title": "For en dame!",
-      "url": "https://www.vg.no/nyheter/i/6PzOvz/navi-pillay-er-en-ekte-helt",
-      "published": "2026-12-10",
-      "author": "Ayesha Wolasmal",
-      "role": "Utenrikskommentator i VG",
-      "role_source": "https://www.vg.no/nyheter/i/6PzOvz/navi-pillay-er-en-ekte-helt",
-      "access": "permission_pending",
-      "status": "unmeasured"
-    },
-    {
-      "medium": "VG",
-      "genre": "Leder",
-      "rank": 1,
-      "title": "Selvsagt skal vi være stolte",
-      "url": "https://www.vg.no/nyheter/i/BrlLBg/selvsagt-skal-vi-vaere-stolte",
-      "published": "2026-12-10",
-      "author": null,
-      "role": "VG mener / Leder",
-      "role_source": "https://www.vg.no/nyheter/i/BrlLBg/selvsagt-skal-vi-vaere-stolte",
-      "access": "paywall",
-      "status": "unmeasured"
-    },
-    {
-      "medium": "VG",
-      "genre": "Leder",
-      "rank": 2,
-      "title": "Bedre lykke neste gang",
-      "url": "https://www.vg.no/nyheter/i/R19BQO/bedre-lykke-neste-gang",
-      "published": "2026-12-07",
-      "author": null,
-      "role": "VG mener / Leder",
-      "role_source": "https://www.vg.no/nyheter/i/R19BQO/bedre-lykke-neste-gang",
-      "access": "paywall",
-      "status": "unmeasured"
-    },
-    {
-      "medium": "Bergens Tidende",
-      "genre": "Leder",
-      "rank": 1,
-      "title": "Det burde ikkje vere vanskeleg å avvise holocaust-fornekting",
-      "url": "https://www.bt.no/btmeninger/leder/i/7P0moW/det-burde-ikkje-vere-vanskeleg-aa-avvise-holocaust-fornekting",
-      "published": "2026-11-17",
-      "author": null,
-      "role": "Leder / Bergens Tidende",
-      "role_source": "https://www.bt.no/btmeninger/leder/i/7P0moW/det-burde-ikkje-vere-vanskeleg-aa-avvise-holocaust-fornekting",
-      "access": "paywall",
-      "status": "unmeasured"
-    },
-    {
-      "medium": "Bergens Tidende",
-      "genre": "Leder",
-      "rank": 2,
-      "title": "«Luftfartstilsynet er ute av kontroll»",
-      "url": "https://www.bt.no/btmeninger/leder/i/VgVxKJ/luftfartstilsynet-er-ute-av-kontroll",
-      "published": "2026-10-30",
-      "author": null,
-      "role": "Leder / Bergens Tidende",
-      "role_source": "https://www.bt.no/btmeninger/leder/i/VgVxKJ/luftfartstilsynet-er-ute-av-kontroll",
-      "access": "paywall",
-      "status": "unmeasured"
-    },
-    {
-      "medium": "Bergens Tidende",
-      "genre": "Kommentar",
-      "rank": 1,
-      "title": "Det er kanskje humor. Men er det interessant?",
-      "url": "https://www.bt.no/btmeninger/kommentar/i/ARdv1z/kalenderen-sexy-sosialister-avdekker-identitetskrise-i-sv-og-en-gammel-kvinnekrangel-pengene-skal-gaa-til-roedt-og-sv-men-de-takker-nei-og-kvinnefronten-raser",
-      "published": "2026-11-15",
-      "author": "Eirin Eikefjord",
-      "role": "Politisk redaktør i BT",
-      "role_source": "https://www.bt.no/btmeninger/kommentar/i/ARdv1z/kalenderen-sexy-sosialister-avdekker-identitetskrise-i-sv-og-en-gammel-kvinnekrangel-pengene-skal-gaa-til-roedt-og-sv-men-de-takker-nei-og-kvinnefronten-raser",
-      "access": "paywall",
-      "status": "unmeasured"
-    },
-    {
-      "medium": "Bergens Tidende",
-      "genre": "Kommentar",
-      "rank": 2,
-      "title": "– Jeg er usikker på om jeg har kastet vekk livet ved å lese disse 3500 sidene",
-      "url": "https://www.bt.no/btmeninger/kommentar/i/7PlbV8/forfatter-karl-ove-knausgaard-er-ute-med-boken-underjordisk-den-siste-i-morgenstjernen-serien",
-      "published": "2026-11-14",
-      "author": "Kjetil Kopren Ullebø",
-      "role": "Kommentator i BT",
-      "role_source": "https://www.bt.no/btmeninger/kommentar/i/7PlbV8/forfatter-karl-ove-knausgaard-er-ute-med-boken-underjordisk-den-siste-i-morgenstjernen-serien",
-      "access": "paywall",
-      "status": "unmeasured"
-    },
     {
       "medium": "Dagsavisen",
       "genre": "Leder",
@@ -273,47 +99,8 @@
     },
     {
       "medium": "Dagsavisen",
-      "genre": "Kommentar",
-      "rank": 1,
-      "title": "Et valg for tiden vi lever i",
-      "url": "https://www.dagsavisen.no/kommentar/et-valg-for-tiden-vi-lever-i/10671055",
-      "published": "2026-12-10",
-      "author": "Helle Lyng Svendsen",
-      "role": "Kommentator i Dagsavisen",
-      "role_source": "https://www.dagsavisen.no/kommentar/et-valg-for-tiden-vi-lever-i/10671055",
-      "access": "paywall",
-      "status": "unmeasured"
-    },
-    {
-      "medium": "Dagsavisen",
-      "genre": "Kommentar",
-      "rank": 2,
-      "title": "Hard kamp i den rødgrønne leiren",
-      "url": "https://www.dagsavisen.no/kommentar/hard-kamp-i-den-rodgronne-leiren/10672674",
-      "published": "2026-12-09",
-      "author": "Kristian Skard",
-      "role": "Politisk redaktør",
-      "role_source": "https://www.dagsavisen.no/kommentar/hard-kamp-i-den-rodgronne-leiren/10672674",
-      "access": "paywall",
-      "status": "unmeasured"
-    },
-    {
-      "medium": "Dagsavisen",
       "genre": "Leder",
       "rank": 3,
-      "title": "Felles ansvar for budsjett",
-      "url": "https://www.dagsavisen.no/kommentar/felles-ansvar-for-budsjett/10663217",
-      "published": "2026-12-02",
-      "author": null,
-      "role": "Leder / Dagsavisen mener",
-      "role_source": "https://www.dagsavisen.no/kommentar/felles-ansvar-for-budsjett/10663217",
-      "access": "paywall",
-      "status": "unmeasured"
-    },
-    {
-      "medium": "Dagsavisen",
-      "genre": "Leder",
-      "rank": 4,
       "title": "Riktig av regjeringen å kjempe for innleieforbudet",
       "url": "https://www.dagsavisen.no/kommentar/riktig-av-regjeringen-a-kjempe-for-innleieforbudet/10659453",
       "published": "2026-11-30",
@@ -326,7 +113,7 @@
     {
       "medium": "Dagsavisen",
       "genre": "Leder",
-      "rank": 5,
+      "rank": 4,
       "title": "Godt politisk håndverk",
       "url": "https://www.dagsavisen.no/kommentar/godt-politisk-handverk/10656309",
       "published": "2026-11-28",
@@ -339,7 +126,7 @@
     {
       "medium": "Dagsavisen",
       "genre": "Leder",
-      "rank": 6,
+      "rank": 5,
       "title": "26. november",
       "url": "https://www.dagsavisen.no/kommentar/26-november/10650519",
       "published": "2026-11-26",
@@ -352,7 +139,7 @@
     {
       "medium": "Dagsavisen",
       "genre": "Leder",
-      "rank": 7,
+      "rank": 6,
       "title": "Et ødelagt boligmarked",
       "url": "https://www.dagsavisen.no/kommentar/et-odelagt-boligmarked/10639910",
       "published": "2026-11-18",
@@ -365,46 +152,7 @@
     {
       "medium": "Dagsavisen",
       "genre": "Kommentar",
-      "rank": 3,
-      "title": "De ville avsløre NRKs korrespondent, men avslørte heller seg selv",
-      "url": "https://www.dagsavisen.no/kommentar/de-ville-avslore-nrks-korrespondent-men-avslorte-heller-seg-selv/10664738",
-      "published": "2026-12-08",
-      "author": "Helle Lyng Svendsen",
-      "role": "Kommentator i Dagsavisen",
-      "role_source": "https://www.dagsavisen.no/kommentar/de-ville-avslore-nrks-korrespondent-men-avslorte-heller-seg-selv/10664738",
-      "access": "paywall",
-      "status": "unmeasured"
-    },
-    {
-      "medium": "Dagsavisen",
-      "genre": "Kommentar",
-      "rank": 4,
-      "title": "Det må satses på ammehjelp. Nå.",
-      "url": "https://www.dagsavisen.no/kommentar/det-ma-satses-pa-ammehjelp-na/10672114",
-      "published": "2026-12-08",
-      "author": "Kathleen Buer",
-      "role": "Publiseringsredaktør",
-      "role_source": "https://www.dagsavisen.no/kommentar/det-ma-satses-pa-ammehjelp-na/10672114",
-      "access": "paywall",
-      "status": "unmeasured"
-    },
-    {
-      "medium": "Dagsavisen",
-      "genre": "Kommentar",
-      "rank": 5,
-      "title": "På tide å skjerpe greiene",
-      "url": "https://www.dagsavisen.no/kommentar/pa-tide-a-skjerpe-greiene/10670579",
-      "published": "2026-12-07",
-      "author": "Kristian Skard",
-      "role": "Politisk redaktør",
-      "role_source": "https://www.dagsavisen.no/kommentar/pa-tide-a-skjerpe-greiene/10670579",
-      "access": "paywall",
-      "status": "unmeasured"
-    },
-    {
-      "medium": "Dagsavisen",
-      "genre": "Kommentar",
-      "rank": 6,
+      "rank": 1,
       "title": "Min fiendes fiende",
       "url": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
       "published": "2026-12-05",
@@ -454,45 +202,6 @@
       "status": "unmeasured"
     },
     {
-      "medium": "Dagens Perspektiv",
-      "genre": "Kommentar",
-      "rank": 1,
-      "title": "Regjeringskrise til å leve med",
-      "url": "https://www.dagensperspektiv.no/leder/regjeringskrise-til-a-leve-med/1475181",
-      "published": "2026-12-03",
-      "author": "Magne Lerø",
-      "role": "Ansvarlig redaktør",
-      "role_source": "https://www.dagensperspektiv.no/leder/regjeringskrise-til-a-leve-med/1475181",
-      "access": "paywall",
-      "status": "unmeasured"
-    },
-    {
-      "medium": "Dagens Perspektiv",
-      "genre": "Kommentar",
-      "rank": 2,
-      "title": "Hvorfor vil regjeringen stenge døra for dem som har plass aller nederst ved bordet?",
-      "url": "https://www.dagensperspektiv.no/synspunkt/hvorfor-vil-regjeringen-stenge-dora-for-dem-som-har-plass-aller-nederst-ved-bordet/1471018",
-      "published": "2026-11-20",
-      "author": "Knut Petter Rønne",
-      "role": "Redaktør",
-      "role_source": "https://www.dagensperspektiv.no/synspunkt/hvorfor-vil-regjeringen-stenge-dora-for-dem-som-har-plass-aller-nederst-ved-bordet/1471018",
-      "access": "permission_pending",
-      "status": "unmeasured"
-    },
-    {
-      "medium": "Dagens Perspektiv",
-      "genre": "Kommentar",
-      "rank": 3,
-      "title": "Mediene som leverandør av politisk svada",
-      "url": "https://www.dagensperspektiv.no/leder/mediene-som-leverandor-av-politisk-svada/1470561",
-      "published": "2026-11-19",
-      "author": "Magne Lerø",
-      "role": "Ansvarlig redaktør",
-      "role_source": "https://www.dagensperspektiv.no/leder/mediene-som-leverandor-av-politisk-svada/1470561",
-      "access": "paywall",
-      "status": "unmeasured"
-    },
-    {
       "medium": "Vårt Land",
       "genre": "Kommentar",
       "rank": 1,
@@ -519,32 +228,6 @@
       "status": "unmeasured"
     },
     {
-      "medium": "Subjekt",
-      "genre": "Kommentar",
-      "rank": 1,
-      "title": "Dette må være en av årets dummeste uttalelser",
-      "url": "https://subjekt.no/2026/12/09/dette-ma-vaere-en-av-arets-dummeste-uttalelser/",
-      "published": "2026-12-09",
-      "author": "Danby Choi",
-      "role": "Sjefredaktør",
-      "role_source": "https://subjekt.no/profiler/danbychoi/",
-      "access": "paywall",
-      "status": "unmeasured"
-    },
-    {
-      "medium": "Subjekt",
-      "genre": "Kommentar",
-      "rank": 2,
-      "title": "Ironiserte over politiseringen av Nobelkomitéen",
-      "url": "https://subjekt.no/2026/12/05/ironiserte-over-politiseringen-av-nobelkomiteen/",
-      "published": "2026-12-05",
-      "author": "Danby Choi",
-      "role": "Sjefredaktør",
-      "role_source": "https://subjekt.no/profiler/danbychoi/",
-      "access": "paywall",
-      "status": "unmeasured"
-    },
-    {
       "medium": "ABC Nyheter",
       "genre": "Kommentar",
       "rank": 3,
@@ -558,22 +241,9 @@
       "status": "unmeasured"
     },
     {
-      "medium": "Vårt Land",
-      "genre": "Kommentar",
-      "rank": 2,
-      "title": "Er denne gjengen virkelig helt enige om alt?",
-      "url": "https://www.vl.no/meninger/er-denne-gjengen-virkelig-helt-enige-om-alt/10535584",
-      "published": "2026-09-21",
-      "author": "Elise Kruse",
-      "role": "Religionsredaktør og stedfortredende sjefredaktør",
-      "role_source": "https://www.vl.no/meninger/er-denne-gjengen-virkelig-helt-enige-om-alt/10535584",
-      "access": "paywall",
-      "status": "unmeasured"
-    },
-    {
       "medium": "Dagsavisen",
       "genre": "Leder",
-      "rank": 8,
+      "rank": 7,
       "title": "LO vs. Arbeiderpartiet",
       "url": "https://www.dagsavisen.no/kommentar/lo-vs-arbeiderpartiet/10635750",
       "published": "2026-11-16",
@@ -587,7 +257,7 @@
     {
       "medium": "Dagsavisen",
       "genre": "Leder",
-      "rank": 9,
+      "rank": 8,
       "title": "Verftsarbeiderne trygler Ap",
       "url": "https://www.dagsavisen.no/lederartikler/verftsarbeiderne-trygler-ap/10621691",
       "published": "2026-11-06",
@@ -601,7 +271,7 @@
     {
       "medium": "Dagsavisen",
       "genre": "Leder",
-      "rank": 10,
+      "rank": 9,
       "title": "David mot Meta",
       "url": "https://www.dagsavisen.no/kommentar/david-mot-meta/10611581",
       "published": "2026-11-02",
@@ -611,81 +281,6 @@
       "access": "open_manual",
       "status": "unmeasured",
       "checked_date": "2026-12-14"
-    },
-    {
-      "medium": "Dagens Næringsliv",
-      "genre": "Kommentar",
-      "rank": 1,
-      "title": "Tannhelsereform full av hull",
-      "url": "https://www.dn.no/kommentar/helse/tannleger/regjeringen/tannhelsereform-full-av-hull/2-1-2084141",
-      "published": "2026-12-10",
-      "author": "Anita Hoemsnes",
-      "role": "Kommentator i Dagens Næringsliv",
-      "role_source": "https://www.dn.no/kommentar/helse/tannleger/regjeringen/tannhelsereform-full-av-hull/2-1-2084141",
-      "access": "permission_pending",
-      "status": "unmeasured",
-      "checked_date": "2026-12-14",
-      "access_note": "Originaloppslaget viser byline, ingress og abonnementslenker, men ikke brødtekst. Ikke dokumentert at betalingsmur er eneste årsak; må avklare tilgang før måling."
-    },
-    {
-      "medium": "Dagens Næringsliv",
-      "genre": "Kommentar",
-      "rank": 2,
-      "title": "Fra stolthet til fordom",
-      "url": "https://www.dn.no/kommentar/nobelprisen/donald-trump/oljefondet/fra-stolthet-til-fordom/2-1-2085856",
-      "published": "2026-12-09",
-      "author": "Sverre Strandhagen",
-      "role": "Kommentator i Dagens Næringsliv",
-      "role_source": "https://www.dn.no/kommentar/nobelprisen/donald-trump/oljefondet/fra-stolthet-til-fordom/2-1-2085856",
-      "access": "permission_pending",
-      "status": "unmeasured",
-      "checked_date": "2026-12-14",
-      "access_note": "Originaloppslaget viser byline, ingress og abonnementslenker, men ikke brødtekst. Ikke dokumentert at betalingsmur er eneste årsak; må avklare tilgang før måling."
-    },
-    {
-      "medium": "Dagens Næringsliv",
-      "genre": "Kommentar",
-      "rank": 3,
-      "title": "Selv de mektigste KI-konger får ikke alltid viljen sin",
-      "url": "https://www.dn.no/kommentar/selv-de-mektigste-ki-konger-far-ikke-alltid-viljen-sin/2-1-2085714",
-      "published": "2026-12-09",
-      "author": "Bård Bjerkholt",
-      "role": "Kommentator i Dagens Næringsliv",
-      "role_source": "https://www.dn.no/kommentar/selv-de-mektigste-ki-konger-far-ikke-alltid-viljen-sin/2-1-2085714",
-      "access": "permission_pending",
-      "status": "unmeasured",
-      "checked_date": "2026-12-14",
-      "access_note": "Originaloppslaget viser byline, ingress og abonnementslenker, men ikke brødtekst. Ikke dokumentert at betalingsmur er eneste årsak; må avklare tilgang før måling."
-    },
-    {
-      "medium": "Dagens Næringsliv",
-      "genre": "Kommentar",
-      "rank": 4,
-      "title": "Jul i høyresvingen",
-      "url": "https://www.dn.no/kommentar/jul-i-hoyresvingen/2-1-2085261",
-      "published": "2026-12-08",
-      "author": "Simen Ekern",
-      "role": "Kommentator i Dagens Næringsliv",
-      "role_source": "https://www.dn.no/kommentar/jul-i-hoyresvingen/2-1-2085261",
-      "access": "permission_pending",
-      "status": "unmeasured",
-      "checked_date": "2026-12-14",
-      "access_note": "Originaloppslaget viser byline, ingress og abonnementslenker, men ikke brødtekst. Ikke dokumentert at betalingsmur er eneste årsak; må avklare tilgang før måling."
-    },
-    {
-      "medium": "Dagsavisen",
-      "genre": "Kommentar",
-      "rank": 7,
-      "title": "Grønn makt",
-      "url": "https://www.dagsavisen.no/kommentar/gronn-makt/10672325",
-      "published": "2026-12-13",
-      "author": "Lars West Johnsen",
-      "role": "Sjefredaktør",
-      "role_source": "https://www.dagsavisen.no/kommentar/gronn-makt/10672325",
-      "access": "paywall",
-      "status": "unmeasured",
-      "checked_date": "2026-12-14",
-      "access_note": "Originalside krever aktivt abonnement."
     },
     {
       "medium": "Journalisten",
@@ -758,49 +353,60 @@
       "checked_date": "2026-12-15"
     },
     {
-      "medium": "VG",
+      "medium": "Dagsavisen",
+      "genre": "Leder",
+      "rank": 10,
+      "title": "Heia Jensen",
+      "url": "https://www.dagsavisen.no/lederartikler/heia-jensen/10476556",
+      "published": "2026-08-12",
+      "author": null,
+      "role": "Dagsavisen mener",
+      "role_source": "https://www.dagsavisen.no/lederartikler/heia-jensen/10476556",
+      "access": "open_manual",
+      "status": "unmeasured",
+      "checked_date": "2026-12-21"
+    },
+    {
+      "medium": "Dagsavisen",
+      "genre": "Leder",
+      "rank": 11,
+      "title": "Få han inn i regjeringa",
+      "url": "https://www.dagsavisen.no/kommentar/fa-han-inn-i-regjeringa/10384159",
+      "published": "2026-06-09",
+      "author": null,
+      "role": "Dagsavisen mener",
+      "role_source": "https://www.dagsavisen.no/kommentar/fa-han-inn-i-regjeringa/10384159",
+      "access": "open_manual",
+      "status": "unmeasured",
+      "checked_date": "2026-12-21"
+    },
+    {
+      "medium": "forskning.no",
       "genre": "Kommentar",
       "rank": 3,
-      "title": "Ja, Støre kan ryke",
-      "url": "https://www.vg.no/nyheter/i/1vBvJe/vgs-kommentar-stoere-har-et-mdg-problem",
-      "published": "2026-12-02",
-      "author": "Frøy Gudbrandsen",
-      "role": "Politisk redaktør",
-      "role_source": "https://www.vg.no/nyheter/i/1vBvJe/vgs-kommentar-stoere-har-et-mdg-problem",
-      "access": "permission_pending",
+      "title": "Da toget kom på 1800-tallet, ble folk ruinert. Vil det samme skje med KI nå?",
+      "url": "https://www.forskning.no/finans-kommentar-pensjon/da-toget-kom-pa-1800-tallet-ble-folk-ruinert-vil-det-samme-skje-med-ki-na/2692715",
+      "published": "2026-07-27",
+      "author": "Aksel Kjær Vidnes",
+      "role": "Ansvarlig redaktør",
+      "role_source": "https://www.forskning.no/finans-kommentar-pensjon/da-toget-kom-pa-1800-tallet-ble-folk-ruinert-vil-det-samme-skje-med-ki-na/2692715",
+      "access": "open_manual",
       "status": "unmeasured",
-      "checked_date": "2026-12-15",
-      "access_note": "Brødtekst synlig i originaloppslag; VG krever avtale for tekst- og datautvinning. Ingen måling utført."
+      "checked_date": "2026-12-21"
     },
     {
-      "medium": "VG",
+      "medium": "forskning.no",
       "genre": "Kommentar",
       "rank": 4,
-      "title": "Elever slår, mens politikere krangler",
-      "url": "https://www.vg.no/nyheter/i/0vnwdo/elever-slaar-mens-politikere-krangler",
-      "published": "2026-11-28",
-      "author": "Hanne Skartveit",
-      "role": "Redaktør",
-      "role_source": "https://www.vg.no/nyheter/i/0vnwdo/elever-slaar-mens-politikere-krangler",
-      "access": "permission_pending",
+      "title": "Staten krever toppkarakter av forskerne – og ingenting av trossamfunnene",
+      "url": "https://www.forskning.no/forskningsfinansiering-forskningspolitikk-kommentar/staten-krever-toppkarakter-av-forskerne-og-ingenting-av-trossamfunnene/2687701",
+      "published": "2026-07-04",
+      "author": "Aksel Kjær Vidnes",
+      "role": "Ansvarlig redaktør",
+      "role_source": "https://www.forskning.no/forskningsfinansiering-forskningspolitikk-kommentar/staten-krever-toppkarakter-av-forskerne-og-ingenting-av-trossamfunnene/2687701",
+      "access": "open_manual",
       "status": "unmeasured",
-      "checked_date": "2026-12-15",
-      "access_note": "Brødtekst synlig i originaloppslag; VG krever avtale for tekst- og datautvinning. Ingen måling utført."
-    },
-    {
-      "medium": "VG",
-      "genre": "Kommentar",
-      "rank": 5,
-      "title": "En oppvisning i avmakt",
-      "url": "https://www.vg.no/nyheter/i/KL3wM4/vg-kommentar-mdg-og-de-roedgroenne",
-      "published": "2026-11-25",
-      "author": "Hans Petter Sjøli",
-      "role": "Kommentator",
-      "role_source": "https://www.vg.no/nyheter/i/KL3wM4/vg-kommentar-mdg-og-de-roedgroenne",
-      "access": "permission_pending",
-      "status": "unmeasured",
-      "checked_date": "2026-12-15",
-      "access_note": "Brødtekst synlig i originaloppslag; VG krever avtale for tekst- og datautvinning. Ingen måling utført."
+      "checked_date": "2026-12-21"
     }
   ],
   "balanced_design": {
@@ -816,6 +422,7 @@
       "Kommentar"
     ],
     "per_group": 10,
-    "rule": "Første ti registrerte kilder per avis og sjanger; ingen erstatning av utilgjengelige artikler. Supplerende medier og eventuelle kilder utover kvoten vises separat. Dekning av samme tidsperiode må kontrolleres før sammenligning."
-  }
+    "rule": "Første ti åpne kilder per avis og sjanger i det aktive utvalget. Kilder uten tilgjengelig fulltekst eller uavklarte vilkår teller ikke. Supplerende medier og kilder utover kvoten vises separat. Ulike tidsperioder kan ikke sammenlignes direkte."
+  },
+  "access_policy": "open_only"
 }
