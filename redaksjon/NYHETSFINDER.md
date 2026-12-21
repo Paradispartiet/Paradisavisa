@@ -50,3 +50,17 @@ Ingen oppdiktede fakta, intervjuer, sitater, resultater eller bilder. Skill fors
 ### Import av nye runder
 
 En rundefil inneholder `round` (id, date, note) og `candidates` med kandidatfeltene fra registeret. Kjør `node scripts/importer-nyhetsrunde.mjs rundefil.json` for tørrkjøring og legg til `--write` for å oppdatere registeret i arbeidsgrenen. Behold eksisterende ID og første funndato for oppfølginger. Importen avviser duplikat-ID, gjentatt runde og publiseringsstatus. Den endrer aldri hovedavisas artikkel- eller notisregister. Dette er en teknisk import, ikke en faktasjekk. Ikke legg private redaksjonelle valg i det offentlige repoet.
+
+### Redaksjonell arbeidskø (2.4)
+
+Velg saker på Nyhetsfinner og bruk «Vis valgte saker» eller «Eksporter arbeidskø». Arbeidsfilen inneholder de valgte kandidatenes ID, kilder, oppfølgingsbehov og foreslått produksjonsløp. Saker med mulig tidligere dekning går først til duplikat- og oppdateringskontroll. Kjør `node scripts/les-nyhetsfinner-arbeidsko.mjs /sti/til/privat/arbeidsfil.json` for kontroll mot gjeldende register. Endrede eller fjernede kandidater skilles ut for ny vurdering. Utdata er kun et produksjonsgrunnlag, ikke en publiseringsordre eller et nytt artikkelregister. Oppbevar utvalget privat; ikke commit filen til det offentlige repoet. Videre arbeid følger eksisterende artikkel- og notisstandarder.
+
+### Privat utkastspakke (2.5)
+
+Etter eksport av arbeidskøen kan redaksjonen kjøre `node scripts/lag-nyhetsfinner-utkast.mjs /sti/til/privat/arbeidsfil.json`. JSON-pakken skriver bare til standardutdata; lagre eventuelt med omdirigering til en **privat mappe utenfor repoet**. Den gjenkontrollerer kandidat-ID og alle kildefelter mot dagens register, og sjekker eksakte ID-er i eksisterende artikkel- og notisregister. Mulige oppdateringer, manglende kilder og kjente ID-er settes til side. Ukjente og endrede kandidater krever ny vurdering. Eksakt ID-kontroll erstatter ikke journalistisk dublettsøk.
+
+Arbeidsutkast inneholder tomme skrivefelt, separat kildegrunnlag og avkryssing for kildekontroll, samtidig imøtegåelse og tidligere dekning. Ingen kilde erklæres lest, ingen faktapåstand gjøres om til ferdig journalistikk, og ingen publiseringsdato fastsettes. Avslutningskode 2 betyr at minst én kandidat krever oppfølging; kode 1 betyr ugyldig arbeidsfil. Ingen endringer i offisielle utkast, notiser eller nyhetsstrøm. Permanent delt lagring med tilgangskontroll er et separat senere trinn.
+
+### Utkast direkte i Nyhetsfinner (2.5.1)
+
+Velg saker, åpne arbeidskøen og trykk «Kontroller og klargjør utkast». Nettleseren leser ferske versjoner av de tre offentlige registrene uten å sende valg eller utkast til serveren. Forhåndsvisningen skiller klargjorte utkast fra oppfølgingssaker. «Last ned utkastspakke» gir det samme private JSON-skjemaet som kommandolinjeverktøyet, inkludert årsaker til sperrede, endrede og fjernede kandidater. Endres utvalget, må kontrollen kjøres på nytt. Ved nett- eller registerfeil klargjøres ingen utkast. Dette er ikke et sikkert delt redaksjonsrom: arbeidsfilen må oppbevares privat, og redaksjonell kildekontroll og godkjenning er fortsatt nødvendig.

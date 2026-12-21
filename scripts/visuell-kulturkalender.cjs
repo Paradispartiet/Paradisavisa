@@ -9,7 +9,7 @@ const {filterNews}=require("../paradisoslo.js");
 const data=require("../data/kulturkalender.json");
 const news=require("../data/paradisoslo-nyheter.json");
 const root=path.resolve(__dirname,"..");
-const mime={".html":"text/html; charset=utf-8",".css":"text/css",".js":"text/javascript",".json":"application/json",".webp":"image/webp"};
+const mime={".html":"text/html; charset=utf-8",".css":"text/css",".js":"text/javascript",".json":"application/json",".webp":"image/webp",".jpg":"image/jpeg"};
 const server=http.createServer((req,res)=>{
   const p=path.resolve(root,"."+new URL(req.url,"http://localhost").pathname);
   if(!p.startsWith(root+path.sep)){res.writeHead(403);return res.end()}
@@ -31,6 +31,35 @@ const server=http.createServer((req,res)=>{
         const mount=page.locator("[data-kalender]");
         await mount.locator('select[name="district"] option[value="Gamle Oslo"]').waitFor({state:"attached"});
         const cards=mount.locator("[data-events] article");
+        const mapToggle=mount.locator("[data-map-toggle]");await mapToggle.click();const mapPanel=mount.locator("[data-map-panel]");assert.ok(await mapPanel.isVisible());const mapVenue=mapPanel.locator("[data-map-list] button").first();await mapVenue.waitFor();const mapName=await mapVenue.getAttribute("data-map-venue");await mapVenue.click();assert.equal(await mount.locator('select[name="venue"]').inputValue(),mapName);assert.ok(await mount.locator("[data-arena-profile]").isVisible());assert.deepEqual(await cards.locator("h3").allTextContents(),filterEvents(data.events,{today:"2026-12-13",period:"7",venue:mapName,city:file==="paradisoslo.html"?"Oslo":""}).map(e=>e.title));await mount.locator("[data-reset]").click();await page.route("https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/**",route=>route.abort());await mapPanel.locator("[data-map-load]").click();await mapPanel.locator("[data-map-error]").waitFor({state:"visible"});assert.equal(await mapPanel.locator("[data-map-canvas]").isVisible(),false);assert.ok(await mapPanel.locator("[data-map-load]").isEnabled());assert.equal(await mapPanel.locator("[data-map-load]").textContent(),"Prøv kartet igjen");assert.ok(await mapPanel.locator("[data-map-list] button").first().isVisible());await page.unroute("https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/**");await mapToggle.click();assert.equal(await mapPanel.isVisible(),false);const mainMenu=page.locator(".lokal-hovedmeny");await mainMenu.locator("summary").click();assert.ok(await mainMenu.locator('a[href="nyhetsfinner.html"]').isVisible());await mainMenu.locator("summary").click();
+
+        const arenaSelect=mount.locator('select[name="venue"]');await arenaSelect.selectOption("Norsk Teknisk Museum");const photoProfile=mount.locator("[data-arena-profile]"),photo=photoProfile.locator(".arena-foto img");await photo.waitFor({state:"visible"});await photo.scrollIntoViewIfNeeded();await page.waitForFunction(()=>{const img=document.querySelector(".arena-foto img");return img&&img.complete&&img.naturalWidth>0});assert.equal(await photo.getAttribute("src"),"assets/kulturarenaer/teknisk.jpg");assert.match(await photoProfile.locator(".arena-foto figcaption").innerText(),/Trond Strandsberg/);assert.equal(await photoProfile.locator('.arena-foto a[href="https://creativecommons.org/licenses/by-sa/3.0/"]').count(),1);assert.deepEqual(await cards.locator("h3").allTextContents(),filterEvents(data.events,{today:"2026-12-13",period:"7",venue:"Norsk Teknisk Museum",city:file==="paradisoslo.html"?"Oslo":""}).map(e=>e.title));const photoBounds=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth}));assert.ok(photoBounds.width<=photoBounds.viewport+4);await page.screenshot({path:"/tmp/paradisoslo-v27-arena-"+label+"-"+file+".png",fullPage:false});
+        // Verify actual new photographs, same-building labels and accurately scoped credits.
+        for(const [name,id] of [["Rockefeller","rockefeller"],["John Dee","john-dee"],["Cosmopolite","cosmopolite"],["Torshovteatret","cosmopolite"],["Riksscena","riksscena"]]){
+          await arenaSelect.selectOption(name);await photo.waitFor({state:"visible"});await photo.scrollIntoViewIfNeeded();await page.waitForFunction(()=>{const img=document.querySelector(".arena-foto img");return img&&img.complete&&img.naturalWidth>0});
+          assert.equal(await photo.getAttribute("src"),"assets/kulturarenaer/"+id+".jpg");assert.equal(await photoProfile.locator("h3").textContent(),name);
+          if(id==="rockefeller"){assert.match(await photoProfile.locator("figcaption").innerText(),/Torggata Bad/);assert.equal(await photoProfile.locator('a[href="https://creativecommons.org/licenses/by-sa/3.0/no/"]').count(),1)}
+          assert.deepEqual(await cards.locator("h3").allTextContents(),filterEvents(data.events,{today:"2026-12-13",period:"7",venue:name,city:file==="paradisoslo.html"?"Oslo":""}).map(e=>e.title));
+        }
+        await page.route("**/assets/kulturarenaer/**",route=>route.abort());await arenaSelect.selectOption("Nasjonalmuseet");await photoProfile.locator(".arena-foto img").scrollIntoViewIfNeeded({timeout:1000}).catch(()=>{});await photoProfile.locator(".arena-foto").waitFor({state:"detached"});assert.ok(await photoProfile.locator(".arena-tall").isVisible());await page.unroute("**/assets/kulturarenaer/**");await mount.locator("[data-reset]").click();
+        // Event-specific artwork and artist photos retain their context in both views.
+        await mount.locator('select[name="period"]').selectOption("all");
+        await mount.locator('input[name="query"]').fill("Jul i Vinterland");
+        const marketPhoto=cards.locator(".kalender-motivfoto").first();
+        await marketPhoto.scrollIntoViewIfNeeded();await marketPhoto.locator("img").evaluate(img=>img.decode());
+        assert.equal(await marketPhoto.locator("img").getAttribute("src"),"assets/kulturarrangementer/jul-i-vinterland.jpg");
+        assert.match(await marketPhoto.locator("figcaption").innerText(),/2024.*\s.*Ssu/);
+        assert.equal(await marketPhoto.locator('a[href="https://creativecommons.org/licenses/by-sa/4.0/"]').count(),1);
+        await mount.locator('button[data-view="list"]').click();assert.ok(await marketPhoto.isVisible());
+        const motifBounds=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth}));assert.ok(motifBounds.width<=motifBounds.viewport+4);
+        await marketPhoto.scrollIntoViewIfNeeded();await page.screenshot({path:"/tmp/paradisoslo-v29-list-"+label+"-"+file+".png",fullPage:false});
+        await mount.locator('button[data-view="cards"]').click();await marketPhoto.scrollIntoViewIfNeeded();await page.screenshot({path:"/tmp/paradisoslo-v29-card-"+label+"-"+file+".png",fullPage:false});
+        await mount.locator('input[name="query"]').fill("John Savio");assert.equal(await cards.locator(".kalender-motivfoto").count(),5);
+        const savioPhoto=cards.locator(".kalender-motivfoto").first();await savioPhoto.scrollIntoViewIfNeeded();await savioPhoto.locator("img").evaluate(img=>img.decode());assert.match(await savioPhoto.locator("figcaption").innerText(),/selvportrett/);
+        await page.route("**/assets/kulturarrangementer/tommy-tee.jpg",route=>route.abort());await mount.locator('input[name="query"]').fill("Tommy Tee");
+        await cards.locator(".kalender-motivfoto img").scrollIntoViewIfNeeded({timeout:1000}).catch(()=>{});await cards.locator(".kalender-motivfoto").waitFor({state:"detached"});assert.deepEqual(await cards.locator("h3").allTextContents(),["Tommy Tee"]);assert.equal(await cards.locator(".kalender-arenafoto").count(),1);await page.unroute("**/assets/kulturarrangementer/tommy-tee.jpg");
+        await mount.locator('input[name="query"]').fill("Museumsmandag");assert.equal(await cards.locator(".kalender-motivfoto").count(),0);assert.equal(await cards.locator(".kalender-bildeflate").count(),await cards.count());
+        await mount.locator("[data-reset]").click();
         const weekend=mount.locator('button[data-period="weekend"]');await weekend.click();assert.equal(await weekend.getAttribute("aria-pressed"),"true");const weekendEvents=filterEvents(data.events,{today:"2026-12-13",period:"weekend",city:file==="paradisoslo.html"?"Oslo":""});assert.deepEqual(await cards.locator("h3").allTextContents(),weekendEvents.map(e=>e.title));const listButton=mount.locator('button[data-view="list"]');await listButton.click();assert.equal(await listButton.getAttribute("aria-pressed"),"true");assert.equal(await mount.locator("[data-events]").getAttribute("data-view"),"list");assert.equal(await cards.count(),weekendEvents.length);const listBounds=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth}));assert.ok(listBounds.width<=listBounds.viewport+4);await mount.locator('button[data-view="cards"]').click();await mount.locator('button[data-reset]').click();assert.equal(await mount.locator('select[name="period"]').inputValue(),"7");
 
         const categoryButton=mount.locator("[data-discovery-categories] button").first();await categoryButton.waitFor();const selectedCategory=await categoryButton.getAttribute("data-discovery-value");await categoryButton.click();assert.equal(await mount.locator('select[name="category"]').inputValue(),selectedCategory);assert.deepEqual(await cards.locator("h3").allTextContents(),filterEvents(data.events,{today:"2026-12-13",period:"7",category:selectedCategory,city:file==="paradisoslo.html"?"Oslo":""}).map(e=>e.title));
@@ -58,6 +87,7 @@ const server=http.createServer((req,res)=>{
         const populated=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth}));
         assert.ok(populated.width<=populated.viewport+4,label+" "+file+" overløp med arrangementer");
         await page.evaluate(()=>scrollTo(0,0));
+        assert.equal(await cards.locator(".kalender-bildeflate").count(),await cards.count());
         await page.screenshot({path:"/tmp/paradisoslo-v2-populated-"+label+"-"+file+".png",fullPage:false});
         await mount.locator('select[name="district"]').selectOption("");
         await mount.locator('select[name="category"]').selectOption("");

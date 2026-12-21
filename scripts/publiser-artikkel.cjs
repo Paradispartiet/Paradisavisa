@@ -5,6 +5,7 @@
 "use strict";
 const fs=require("node:fs"),path=require("node:path"),root=path.resolve(__dirname,"..");
 const {finnLenkerTilUtkast,fjernInterneNotater}=require("./redaksjonelle-sperrer.cjs");
+const {kontrollerArtikkelkvalitet}=require("./artikkelkvalitet.cjs");
 const [id,date,flag]=process.argv.slice(2);
 function stop(msg){console.error("Publisering avvist: "+msg);process.exit(1)}
 function read(p){return fs.readFileSync(path.join(root,p),"utf8")}
@@ -25,7 +26,7 @@ if(a.publisert||a.status==="publisert")stop("Allerede publisert");
 if(a.status!=="godkjent"||a.godkjent!==true||a.faktasjekk!=="godkjent")
  stop("Artikkelen krever individuell kildekontroll og eksplisitt redaksjonell godkjenning");
 if(!/^utkast\/\d{4}-\d{2}-\d{2}\/[a-z0-9-]+\.html$/.test(a.artikkel)||
-   !/^utkast\/\d{4}-\d{2}-\d{2}\/bilder\/[a-z0-9-]+\.(?:svg|webp)$/.test(a.bilde))
+   !/^utkast\/\d{4}-\d{2}-\d{2}\/bilder\/[a-z0-9-]+\.(?:svg|webp|jpe?g|png)$/.test(a.bilde))
  stop("Ugyldig filbane");
 // Fjern bare den eksakte interne navigasjonslinjen i dybdesakenes utkast.
 // Alle øvrige lenker til upubliserte artikler skal fortsatt avvises.
@@ -46,6 +47,10 @@ function imageBytes(relative){
      bytes.toString("ascii",8,12)!=="WEBP"||bytes.readUInt32LE(4)+8!==bytes.length||
      !["VP8 ","VP8L","VP8X"].includes(bytes.toString("ascii",12,16)))
    stop("Ugyldig WebP: "+relative);
+ }else if(/\.jpe?g$/.test(relative)){
+  if(bytes.length<5||bytes[0]!==255||bytes[1]!==216||bytes.at(-2)!==255||bytes.at(-1)!==217)stop("Ugyldig JPEG: "+relative);
+ }else if(relative.endsWith(".png")){
+  if(bytes.length<=24||!bytes.subarray(0,8).equals(Buffer.from("89504e470d0a1a0a","hex")))stop("Ugyldig PNG: "+relative);
  }else stop("Ukjent bildeformat: "+relative);
  return bytes;
 }
@@ -80,13 +85,15 @@ if(feed==="Forskningshjul.json" && new Set(refs).size<2)stop("Forskningsartikler
 const images=new Map();
 for(const src of [imageName,...refs]){
  if(images.has(src))continue;
- if(!/^bilder\/[a-z0-9-]+\.(?:svg|webp)$/.test(src))stop("Ugyldig illustrasjonsbane: "+src);
+ if(!/^bilder\/[a-z0-9-]+\.(?:svg|webp|jpe?g|png)$/.test(src))stop("Ugyldig illustrasjonsbane: "+src);
  const relative=draftDir+"/"+src;
  if(!fs.existsSync(path.join(root,relative)))stop("Mangler illustrasjon: "+relative);
  const destination=src===imageName?publicImage:"Bilder/Artikler/"+date+"-"+id+"-illustrasjon-"+images.size+path.extname(src);
  if(fs.existsSync(path.join(root,destination)))stop("En av publiseringsfilene eksisterer allerede");
  images.set(src,{destination,bytes:imageBytes(relative)});
 }
+const qualityErrors=kontrollerArtikkelkvalitet(a,draft,root);
+if(qualityErrors.length)stop("Artikkelstandard: "+qualityErrors.join("; "));
 const pretty=new Intl.DateTimeFormat("nb-NO",{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"}).format(new Date(date+"T12:00:00Z"));
 let html=draft.replace(/<meta name="robots" content="noindex\s*,\s*nofollow">/,
  '<meta name="robots" content="index, follow">\n<meta property="article:published_time" content="'+date+'">')

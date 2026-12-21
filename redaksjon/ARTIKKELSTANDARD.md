@@ -1,6 +1,6 @@
 # Paradisavisa – kanonisk artikkelstandard
 
-**Status:** Gjeldende redaksjonell utformingsstandard fra 11. november 2026.
+**Status:** Gjeldende redaksjonell utformingsstandard fra 11. november 2026. Utvidet 19. desember 2026 med to-bilders minimum, dokumentasjon av omfang og detaljerte sjangeroppskrifter.
 
 **Én kilde til sannhet:** Denne veilederen fastsetter **artikkelens oppbygning, kildeplassering og lesbarhet**. Den operative HTML-malen er [Maler/mal-artikkel.html](../Maler/mal-artikkel.html), med [artikkel.css](../artikkel.css). [LEVENDE-ARTIKLER.md](LEVENDE-ARTIKLER.md) er den utfyllende komponenthåndboken for polls/avstemninger, faktabokser, forstørrbare grafer, interaktive tidslinjer og forklaringsgrafikk; [artikkel-demo.html](artikkel-demo.html) demonstrerer komponentene. Bildets motiv, etikk, produksjon og godkjenning følger [BILDEHANDBOK.md](BILDEHANDBOK.md). [REDAKSJONSPLAN.md](../REDAKSJONSPLAN.md) styrer faktakontroll, redaksjonell godkjenning og publisering. Ingen av disse dokumentene erstatter de andre.
 
@@ -21,10 +21,11 @@ Eldre filer som article.html, Maler/mal-nyhet.html, Maler/mal-sport.html, Maler/
 3. **Byline og dato:** Forfatter/avsender, faktisk publiseringsdato; «oppdatert» og endringshistorikk når relevant. Ikke endre opprinnelig dato ved en designrettelse.
 4. **Hovedillustrasjon:** Relevant, ferdig godkjent bilde med alt-tekst, forklarende bildetekst og rettigheter/KI-merking. Hovedbildet skal ikke sluke lesesiden.
 5. **Brødtekst:** Lesbar énspaltet fortelling med relevante lenker og korte kildehenvisninger under faktabærende avsnitt.
-6. **Mellombilder:** Normalt ett eller to for en lengre artikkel, noen ganger flere når de gjør konkret journalistisk arbeid. Bilder er ikke fyll. Ved lange artikler kan bildene gi naturlige pustepauser.
-7. **Levende fordypning etter behov:** Bruk en klikkbar faktaboks, lokal avstemning, forstørrbar graf med datatabell, utvidbar tidslinje eller interaktiv forklaringsgrafikk bare når den faktisk hjelper leseren. Se [komponenthåndboken](LEVENDE-ARTIKLER.md).
-8. **Kilder og videre lesning:** Full oversikt med direkte URL, tittel, utgiver og helst dato. Oversikten supplerer – erstatter ikke – kildene i teksten.
-9. **Merknad ved behov:** Hva er ukjent? Hvor kommer tallene fra? Hva er redaksjonens egen tolkning?
+6. **Mellombilder:** Minst ett selvstendig, relevant mellombilde i alle nye fullartikler, slik at hovedbildet og minst ett mellombilde utgjør minimum to bilder. Lengre saker kan ha flere når de tilfører journalistisk innsikt.
+7. **Statistikk og dokumentert omfang:** Søk alltid etter relevant, etterprøvbar statistikk; vis den som nøkkeltall, tabell eller graf når egnet. Hvis tallgrunnlag mangler, dokumenter dette og bruk annen presis kontekst, aldri konstruerte tall. Se § 6.
+8. **Levende fordypning etter behov:** Bruk en klikkbar faktaboks, lokal avstemning, forstørrbar graf med datatabell, utvidbar tidslinje eller interaktiv forklaringsgrafikk bare når den faktisk hjelper leseren. Se [komponenthåndboken](LEVENDE-ARTIKLER.md).
+9. **Kilder og videre lesning:** Full oversikt med direkte URL, tittel, utgiver og helst dato. Oversikten supplerer – erstatter ikke – kildene i teksten.
+10. **Merknad ved behov:** Hva er ukjent? Hvor kommer tallene fra? Hva er redaksjonens egen tolkning?
 
 ## 3. Slik fletter vi kilder inn i teksten
 
@@ -56,7 +57,7 @@ En meningsytring eller overgang uten etterprøvbare nye påstander trenger ikke 
 ## 4. Bilderegler gjennom hele saken
 
 - **Hovedbilde:** Én klar scene, person, hendelse eller metafor. Normalt 16:9; godkjent portrett/kvadrat kan brukes uten hard beskjæring. På iPad og mobil begrenses den synlige høyden med responsiv CSS, slik at teksten kommer tidligere.
-- **Sekundærbilde:** I analyse, kommentar og debatt kan det være en **symbolmettet, men samlet illustrasjon** som knytter konflikt, årsaker, konsekvenser og kontekst sammen. Dette prinsippet er definert i bildehåndboken og trenger ingen rivaliserende bildepremiss her.
+- **Sekundærbilde (obligatorisk):** I analyse, kommentar og debatt kan det være en **symbolmettet, men samlet illustrasjon** som knytter konflikt, årsaker, konsekvenser og kontekst sammen. Dette prinsippet er definert i bildehåndboken og trenger ingen rivaliserende bildepremiss her.
 - **Andre bilder:** Dokumentert sted, arkivbilde, grafikk, gjenstand, detalj eller tidslinje – bare når det gjør saken bedre å forstå. Ikke dupliser hovedmotivet.
 - **Plassering:** Mellom naturlige tekstbolker, ofte etter noen innledende avsnitt, ikke en vegg av bilder før første argument. Ikke plasser samme motiv på topp og midt i saken.
 - **Alle bilder:** Egen meningsbærende alt-tekst, bildetekst som tilfører kontekst, navngitt opphav/kilde, lisens der nødvendig og presis merking av KI-generert illustrasjon eller satire. Oppdiktet scene er aldri «arkivfoto».
@@ -72,24 +73,48 @@ En meningsytring eller overgang uten etterprøvbare nye påstander trenger ikke 
 - Bruk ordentlige lenker og semantisk HTML; ikke javascript-aktiverte falske lenker.
 - Illustrasjoner er del av artikkelens innhold, ikke pynt som får leseren til å miste fortellingen.
 
-## 6. Sjangerprofiler uten egne konkurrerende maler
+## 6. Sjangeroppskrifter uten egne konkurrerende maler
 
-| Sjanger | Innfallsvinkel | Særlig kontroll |
-| --- | --- | --- |
-| Nyhet | Hva har skjedd, hvem berøres, hva er kjent? | Kilder, dato, kontradiksjon, ingen meningspåstand forkledd som nyhet |
-| Feature | Hvordan virker det, hvorfor er dette viktig? | Flere uavhengige kilder, forklarende bilder, forsiktig med årsaksforklaringer |
-| Kultur | Verk, opplevelse, kontekst og vurdering | Skill verkbeskrivelse fra kritikervurdering; korrekte rettigheter |
-| Sport | Hendelse, prestasjon, konsekvens og sammenheng | Verifiser score, tidspunkt, turnering og sitater |
-| Analyse | Tolkning som bygger på klarlagt fakta | Vis premisser, alternative tolkninger og usikkerhet |
-| Kommentar | Redaksjonell vurdering med argumenter | Merk som kommentar; fakta kan dokumenteres |
-| Debatt | Identifiserbar avsender med tydelig standpunkt | Merk som debatt; la påstander være etterprøvbare, skille mening fra fakta |
+**Velg primærsjanger før research.** Emne (helse, politikk, økonomi, kultur, sport, lokalt, utenriks, natur osv.) og journalistisk sjanger er to ulike valg. Kombinasjoner er naturlige, men leseren skal vite om teksten primært informerer, undersøker, analyserer eller argumenterer. Alle oppskrifter bruker samme HTML-mal og den felles produksjonsporten i § 7.
+
+### Felles minimum for enhver ny fullartikkel
+
+- **Minst to selvstendige bilder:** ett hovedbilde som presenterer kjernen i saken, og minst ett mellombilde som tilfører en ny, konkret journalistisk innsikt. To beskjæringer av samme fil, logoer, kortminiatyrer, ikoner og ren dekor teller ikke. Datagrafikk er et eget supplement, ikke en automatisk erstatning for bilde nummer to.
+- **Statistikk og dokumentert omfang:** Gjør alltid et eksplisitt søk etter relevante tall. Legg normalt inn minst ett kildebelagt nøkkeltall, sammenligning, tabell eller graf i artikkelen. Oppgi enhet, tidsrom, populasjon/nevner når relevant og direkte kilde; oppgi metode og usikkerhet ved behov. Hvis egnede tall faktisk ikke finnes, dokumenter søket i arbeidsnotatet og gi leseren en presis kvalitativ eller kronologisk kontekst i stedet. Ikke dikt opp tall, press inn irrelevante prosenter eller bruk selvselekterte nettreaksjoner som prevalens.
+- **Levendespor:** Vurder om faktaboks, datagraf, kart, tidslinje, forklaringssekvens, dokumentutdrag, sitat eller sammenligning vil gi selvstendig innsikt. Bruk det som passer, ikke alle samtidig. Se [komponenthåndboken](LEVENDE-ARTIKLER.md).
+- **Visuell brief før bildeproduksjon:** Hva sier artikkelen? Hva skal bilde 1 fortelle umiddelbart? Hva skal bilde 2 tilføre som bilde 1 ikke sier? Knytt hvert motiv til en faktisk passasje og skill dokumentasjon, analyse og hypotese.
+- Dette er et minstekrav til **fullartikler**, ikke kortnotiser i [notisrutinen](NOTISRUTINE.md). Eldre publiserte artikler masseendres ikke; ved redaksjonell oppgradering brukes den nye standarden.
+
+### Oppskrifter
+
+| Sjanger | Fortelling og research | Bilder | Tall, dokumentasjon og fordypning |
+| --- | --- | --- | --- |
+| Nyhet | Nyheten først → hvem berøres → relevant bakgrunn → hva skjer videre. Bekreft hendelse, dato og status hos originalkilde og uavhengige kilder. | Hendelsen/aktørene → stedet, konsekvensen eller relevant dokument. | Omfang, berørte, endring eller sammenligning; kort faktaboks når nødvendig. |
+| Feature | Dokumentert observasjon/spørsmål → menneskelig betydning → bakgrunn → flere perspektiver → åpen avslutning. Scene og intervjuer må være reelle eller tydelig merkede. | Temaets sentrale motiv → konkret detalj eller forklarende scene. | Utvikling over tid, studietall eller omfang; velg graf eller tidslinje etter behov. |
+| Forklarer | Konkret leserspørsmål → presis definisjon → mekanisme i trinn → eksempel → begrensninger og videre lesning. | Fenomenet → mekanisme, sammenligning eller gjennomskjæring. | Dokumentert størrelse, definisjoner, enheter; forklaringsgrafikk og evt. datatabell. |
+| Forskningsjournalistikk | Hva undersøkes → hva er studert og hvordan → funn → metodiske begrensninger → alternative forklaringer → hva vet vi ennå ikke? Les originalstudier og faglig motmateriale. | Forskningsspørsmålet → mekanisme eller forskningsmetode. | Utvalgsstørrelse, effektstørrelse, nevner og usikkerhet der rapportert. Skill korrelasjon, årsak og hypotese; ingen generalisering fra netthistorier. |
+| Analyse | Klar problemstilling → dokumenterte premisser → mekanismer → rivaliserende forklaringer → nyansert vurdering. | Sakens sentrale konflikt → struktur, mekanisme eller konsekvens. | Sammenlignbare indikatorer, historikk eller scenarier; merk forutsetninger og prognoser. |
+| Reportasje | Sted og autentisk observasjon → handling → relevante stemmer → kontekst → konsekvens. Skill reporterens observasjon fra andres opplysninger. | Miljøet → detalj, dokumentert handling eller berørt person. | Lokal/nasjonal kontekst der relevant; kart eller tidslinje om det faktisk hjelper. |
+| Intervju/portrett | Person og relevans → forberedte spørsmål → dokumenterte sitater → kontekst og oppfølging. Ikke opprett fiktive svar. Merk om det er sitert, referert eller egen observasjon. | Personen i relevant miljø → arbeid, livsløp eller gjenstand. | Kildebelagte milepæler eller relevant fagstatistikk; korte presise fakta. |
+| Undersøkende journalistikk | Avgrenset spørsmål → dokumentinnhenting → mønster → uavhengig etterprøving → forelegg alvorlig kritikk → funn og begrensninger. | Dokumentert saksfelt → bevismateriale eller konkret konsekvens, med personvernhensyn. | Etterprøvbare beregninger, datagrunnlag og metode; ikke publiser uforsvarlig identifiserende informasjon. |
+| Datajournalistikk | Spørsmål → datakilde og definisjon → analyse → visualisering → kontroll av alternative tolkninger → metode. | Fenomenets virkelige kontekst → konkret menneskelig eller fysisk konsekvens. | Tallserier og datatabell er bærende; kilde, nevner, tid, enheter og beregningsmetode. |
+| Faktasjekk | Autorisert utsagn i kontekst → presis testbar påstand → originaldata → motbevis/alternativer → avgrenset konklusjon og usikkerhet. | Utsagnets relevante kontekst → dokumentasjon/visuell forklaring. | Tall med riktig nevner og definisjon; vis beregningen. |
+| Kommentar | Tydelig, merket tese → dokumenterte premisser → argument → sterk relevant innvending → selvstendig konklusjon. | Problemstillingen → symbolsk syntese eller faktisk konsekvens. | Tall som belyser argumentet, også relevante motfunn; ikke poll som bevis. |
+| Leder | Avisens tydelig merkede standpunkt → samfunnsspørsmål → dokumentasjon → avveining → anbefaling. | Saklig tema → temaets dilemma eller foreslåtte retning. | Nøkkeltall og beslutningsgrunnlag, med alternative tolkninger. |
+| Debatt | Identifiserbar avsender → konkret standpunkt → argumenter → innvendinger → avslutning. Redaksjonen kontrollerer faktapremisser og tilsvar. | Dokumentert tema → konkret konsekvens eller standpunktets illustrasjon. | Kildebelagte fakta og motargumenter; evt. frivillig lokal avstemning, ikke representativ. |
+| Kulturkritikk/anmeldelse | Verket og konteksten → konkret beskrivelse → analyse → begrunnet vurdering. Skill anmeldelse fra forhåndsomtale, og påstå ikke å ha sett verket hvis vi ikke har det. | Rettighetsavklart, verksnært bilde → annen relevant detalj eller kontekst. | Relevante fakta (år, spilletid, publikumstall, historikk); vurdering er ikke statistikk. |
+| Sport | Resultat/prestasjon → dokumentert kamp- eller konkurranseforløp → spillmessig forklaring → konsekvens. | Faktisk aktør/hendelse → spill, arena eller dokumentert taktisk situasjon. | Resultat, tabell, sammenlignbar prestasjonsstatistikk med sesong/turnering; eventuell graf/tidslinje. |
+
+Nyhet kan være kort eller dyptgående; kultur og sport kan også bruke reportasje, nyhet eller analyse. Oppskriftene er arbeidsrekkefølger, ikke et krav om at hver del skal få egen mellomtittel. En enkelt artikkel kan være kortfattet, men skal fortsatt oppfylle bilde- og dokumentasjonskravene.
 
 ## 7. Publiseringsport (hver enkelt artikkel)
 
 - [ ] Teksten er gjennomlest og kildekontrollert; direkte lenker åpnes og samsvarer med det de skal støtte.
 - [ ] Sentrale dokumenter/tall har lenker **i riktig avsnitt** og eventuelt korte kildenoter under.
 - [ ] Kildeoversikten er fullstendig og speiler faktisk brukte kilder.
-- [ ] Hovedbilde og eventuelle mellombilder er relevante, godkjente og rettighetsavklart; alt/figcaption/merking finnes.\n- [ ] Eventuelle levende moduler er relevante, data-/kildekontrollerte og fungerer på iPad, PC og med tastatur. Grafer har lesbar tabell; avstemninger later ikke som de har samlet tall fra andre.
+- [ ] Minst to selvstendige bildefiler (hovedbilde og minst ett mellombilde) er relevante, godkjente og rettighetsavklart; alt/figcaption/merking finnes. Motivene har ulik journalistisk oppgave.
+- [ ] Relevant statistikk er undersøkt; publiserte tall har direkte kilde, enhet, periode og nevner ved behov. Ved fravær er søket og alternativ kontekst dokumentert i arbeidsnotatet.
+- [ ] Eventuelle levende moduler er relevante, data-/kildekontrollerte og fungerer på iPad, PC og med tastatur. Grafer har lesbar tabell; avstemninger later ikke som de har samlet tall fra andre.
 - [ ] Bildene vises riktig uten forstyrrende beskjæring på iPad og mobil.
 - [ ] Én H1, god ingress, riktig sjanger/byline/dato og ikke overdreven bruk av mellomtitler.
 - [ ] Metadata (canonical, og:title, og:image, twitter:image, publiseringsdato) peker på artikkel og **samme hovedbilde**.
@@ -98,3 +123,15 @@ En meningsytring eller overgang uten etterprøvbare nye påstander trenger ikke 
 - [ ] Ferdig nettside kontrolleres etter deploy, ikke bare i kode.
 
 **Ikke bakovermigrer alle gamle artikler ukritisk.** Start med nye saker, og oppgrader publiserte artikler enkeltvis når faktiske kilde- og bildefiler er kontrollert.
+
+### Maskinlesbart kvalitetskort
+
+Alle nye fullartikler må ha `kvalitetskontroll` i sin oppføring i `utkast/artikler.json` før individuell godkjenning. Bruk samme arbeidskort i utkastfasen; godkjenningsstatus endres ikke av kontrollen.
+
+- `versjon: 1`.
+- `bilder`: minst to registreringer, hver med `src` (lokal filbane fra artikkelen), `rolle` (hovedbilde eller mellombilde), `type` (foto eller illustrasjon), `funksjon` (hva motivet tilfører) og `opphav` (kreditering/lisens eller egen KI-illustrasjon). Minst to ulike filer med forskjellige alt-tekster og bildetekster i egne figure-elementer; hovedbildet må stemme med køens bilde. Datagrafikk er et separat tillegg.
+- `statistikk`: `status` er enten `dokumentert` eller `ikke_funnet`, `anker` er ID-en til en synlig innholdsblokk i artikkelen, og `begrunnelse` beskriver omfanget og vurderingen. Ved dokumentert statistikk angis `kilder` som en liste direkte HTTPS-lenker til kildene; ankerblokken viser tall og lenker direkte eller via artikkelens kildeliste. Ved fravær angis `undersokt` som liste med objekter `{kilde, resultat}` og ankerblokken forklarer alternativ kontekst.
+- `node scripts/artikkelkvalitet.cjs <artikkel-id>` kontrollerer et enkelt utkast uten filendringer, også før godkjenning. Publiseringsskriptet avviser mangelfulle kort; CI kontrollerer nye godkjente og publiserte køartikler, de offentlige bildefilene og nye oppføringer i de fem nyhetsstrømmene.
+- Historiske publiserte køartikler og strømoppføringer er låst i `redaksjon/artikkelstandard-historikk.json` fra innføringen. Dette gjelder ikke upubliserte gamle utkast som senere skal godkjennes. Ikke bruk historikklisten for å unnta nye artikler.
+
+Kontrollen er strukturell. Den kan ikke vurdere om motivene er journalistisk gode, om ulike bildefiler viser samme motiv, om kildeopplysningene er sanne, om statistikk er relevant eller om tolkningen er forsvarlig. Det må redaksjonen kontrollere manuelt. Ingen test endrer godkjenning eller publiserer en artikkel.

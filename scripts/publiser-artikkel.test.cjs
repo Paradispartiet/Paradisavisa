@@ -33,8 +33,21 @@ function fixture(options={}) {
     artikkel:sourceFile,
     bilde:"utkast/2026-10-30/bilder/faktatest."+(options.webp?"webp":"svg")
   };
+  const mainSrc="bilder/faktatest."+(options.webp?"webp":"svg");
+  const secondSrc="bilder/sekundar.webp";
+  const imagePlan=[
+    {src:mainSrc,rolle:"hovedbilde",type:"illustrasjon",funksjon:"Viser artikkelens hovedtema",opphav:"Testmotiv"},
+    {src:secondSrc,rolle:"mellombilde",type:"illustrasjon",funksjon:"Viser selvstendig sammenheng",opphav:"Testmotiv"}
+  ];
+  article.kvalitetskontroll={versjon:1,bilder:options.oneImage?imagePlan.slice(0,1):imagePlan,statistikk:{
+    status:"dokumentert",anker:"statistikk-fakta",begrunnelse:"Testgrunnlaget demonstrerer omfang og metode.",kilder:["https://example.org/rapport"]
+  }};
+  if(options.noQuality)delete article.kvalitetskontroll;
+  if(options.noStatistics)delete article.kvalitetskontroll.statistikk;
+  if(options.noData)article.kvalitetskontroll.statistikk={status:"ikke_funnet",anker:"statistikk-fakta",begrunnelse:"Det ble ikke funnet tall som svarer til spørsmålet.",undersokt:options.noSearch?[]:[{kilde:"https://example.org/rapport",resultat:"Rapporten har ingen relevante numeriske data."}]};
   const another={...article,id:"annen-sak",tittel:"En annen sak i redaksjonell kø",status:"utkast",faktasjekk:"kreves",godkjent:false,artikkel:"utkast/2026-10-30/annen-sak.html",bilde:"utkast/2026-10-30/bilder/annen-sak.svg"};
   write("scripts/publiser-artikkel.cjs",fs.readFileSync(path.join(root,"scripts/publiser-artikkel.cjs"),"utf8"));
+  write("scripts/artikkelkvalitet.cjs",fs.readFileSync(path.join(root,"scripts/artikkelkvalitet.cjs"),"utf8"));
   write("scripts/redaksjonelle-sperrer.cjs",fs.readFileSync(path.join(root,"scripts/redaksjonelle-sperrer.cjs"),"utf8"));
   for(const name of ["header.html","artikkel-header.css","artikkel-header.js"])
     write(name,fs.readFileSync(path.join(root,name),"utf8"));
@@ -42,10 +55,11 @@ function fixture(options={}) {
   write(feedFile,"[]");
   write("Nyhetshjul2.json","[]");
   write("Kulturhjul.json","[]");
-  const webp=Buffer.from("UklGRhoAAABXRUJQVlA4TA4AAAAvAUAAAAcQEf0PRET/Aw==","base64");
+  const webp=Buffer.from("UklGRjwAAABXRUJQVlA4IDAAAADQAQCdASoCAAIAAgA0JaACdLoB+AADsAD+8MQL/yC5YXXI1/8gP+QH/ID/+PIAAAA=","base64");
+  const second=Buffer.from("UklGRjgAAABXRUJQVlA4ICwAAACQAQCdASoCAAIAAgA0JaACdLoAA5gA/vmTb/+QH/+QH/+QH/8gP+IXeyAwAA==","base64");
   if(options.webp)write(article.bilde,options.invalid?Buffer.from("invalid"):webp);
   else write(article.bilde,'<svg xmlns="http://www.w3.org/2000/svg"></svg>');
-  if(options.secondary&&!options.missing)write("utkast/2026-10-30/bilder/sekundar.webp",webp);
+  if(!options.oneImage&&!options.missing)write("utkast/2026-10-30/bilder/sekundar.webp",options.duplicate?webp:second);
   write(sourceFile,[
     '<!doctype html><html lang="no"><head>',
     '<meta name="robots" content="noindex, nofollow">',
@@ -56,8 +70,10 @@ function fixture(options={}) {
     '<a href="../../index.html">Forside</a>',
     '<p class="utkast-etikett">REDAKSJONELT UTKAST – IKKE PUBLISERT</p>',
     '<p class="utkast-kategori">Samfunn · Utkast</p>',
-    '<h1>Fiktiv sak</h1><img src="bilder/faktatest.'+(options.webp?"webp":"svg")+'">',
-    options.secondary?'<img src="bilder/sekundar.webp">':"",
+    '<main><h1>Fiktiv sak</h1><figure><img src="'+mainSrc+'" alt="Rød illustrasjon"><figcaption>Hovedmotiv av saken</figcaption></figure>',
+    options.oneImage?"":'<figure><img src="'+secondSrc+'" alt="Blå illustrasjon"><figcaption>Et alternativt motiv</figcaption></figure>',
+    options.noData?'<section id="statistikk-fakta"><p>Rapporten gir ingen tall for spørsmålet, men beskriver kvalitative sammenhenger.</p></section>':'<section id="statistikk-fakta"><p>'+ (options.noNumbers?"Ingen tall er dokumentert":"12 deltakere inngår i undersøkelsen")+'. <a href="'+(options.wrongSource?"https://example.org/annet":"https://example.org/rapport")+'">Kilden</a>.</p></section>',
+    '</main>',
     '<aside><h2>Kilder og dokumentasjon</h2>',
     '<ul><li><a href="https://example.org/rapport">Offentlig kilde</a></li></ul>',
     '<p><strong>Kildesjekk 1. november 2026:</strong> Internt notat</p>',
@@ -258,8 +274,9 @@ test("Språkartikkel: publiser nyere artikkelmal med riktig kulturstrøm, meny o
    '</head><body><header class="av-artikkel-topp"><a href="../../index.html">PARADISAVISA</a></header>',
    '<main><article class="av-artikkel"><p class="av-kategori">REDAKSJONELT UTKAST · KULTUR / SPRÅK / BEGREPSKRITIKK</p>',
    '<h1>Språkprøve</h1><p class="av-byline">Paradisavisa · Begrepskritikk · Ikke publisert</p>',
-   '<figure><img src="bilder/faktatest.webp"><figcaption>Symbolsk illustrasjon</figcaption></figure>',
-   '<figure><img src="bilder/sekundar.webp"></figure>',
+   '<figure><img src="bilder/faktatest.webp" alt="Symbolsk hovedbilde"><figcaption>Symbolsk illustrasjon</figcaption></figure>',
+   '<figure><img src="bilder/sekundar.webp" alt="Annen scene"><figcaption>Supplerende illustrasjon</figcaption></figure>',
+   '<section id="statistikk-fakta"><p>12 deltakere i undersøkelsen. <a href="https://example.org/rapport">Rapport</a></p></section>',
    '<section><h2>Kilder og dokumentasjon</h2><a href="https://example.org/rapport">Kilde</a></section></article></main>',
    '<footer class="av-artikkel-footer"><a href="../../sprak.html">Til språkseksjonen</a> · <a href="../index.html">Til artikkelkøen</a></footer>',
    '</body></html>'
@@ -298,4 +315,55 @@ test("Kultur uten språkmerking får ikke språkseksjon",()=>{
   assert.equal(result.status,0,result.stderr);
   assert.equal(f.json("Kulturhjul.json")[0].seksjon,undefined);
  }finally{f.cleanup();}
+});
+
+for(const [label,options,error] of [
+ ["ett bilde",{oneImage:true},/minst to selvstendige bilder/],
+ ["identiske bildefiler",{webp:true,duplicate:true},/identisk filinnhold/],
+ ["manglende arbeidskort",{noQuality:true},/Mangler kvalitetskontroll/],
+ ["manglende statistikkvurdering",{noStatistics:true},/statistikkvurdering/],
+ ["ingen synlige tall",{noNumbers:true},/synlige tall/],
+ ["kilde uten kobling",{wrongSource:true},/registrerte direkte kilder/],
+ ["ingen dokumentert leting",{noData:true,noSearch:true},/dokumentert søk/]
+])test("Kvalitetsport avviser "+label+" uten filendring",()=>{
+ const f=fixture(options);
+ try{
+  const before=f.read(metadataFile);
+  for(const publish of [false,true]){
+   const result=f.run(publish);
+   assert.notEqual(result.status,0);
+   assert.match(result.stderr,error);
+   assert.equal(f.read(metadataFile),before);
+   assert.equal(f.exists(filename),false);
+   assert.deepEqual(f.json(feedFile),[]);
+  }
+ }finally{f.cleanup()}
+});
+test("Dokumentert fravær av statistikk tillates uten oppdiktede tall",()=>{
+ const f=fixture({noData:true});
+ try{const r=f.run(true);assert.equal(r.status,0,r.stderr);assert.ok(f.exists(filename))}finally{f.cleanup()}
+});
+test("Offentlig artikkel kontrolleres med originale bilders filidentitet",()=>{
+ const f=fixture({webp:true});
+ try{
+  const r=f.run(true);assert.equal(r.status,0,r.stderr);
+  const {kontrollerArtikkelkvalitet}=require("./artikkelkvalitet.cjs");
+  const a=f.json(metadataFile).artikler[0];
+  assert.deepEqual(kontrollerArtikkelkvalitet(a,f.read(filename),f.folder,true),[]);
+  f.write("Bilder/Artikler/"+publicationDate+"-faktatest-illustrasjon-1.webp","falskt bilde");
+  assert.match(kontrollerArtikkelkvalitet(a,f.read(filename),f.folder,true).join("; "),/Bilde må vises/);
+ }finally{f.cleanup()}
+});
+test("Historisk unntak gjelder bare dokumentert identitet, nye strømoppføringer krever registrert publisering",()=>{
+ const {erHistorisk,kontrollerNyStrompost}=require("./artikkelkvalitet.cjs");
+ const old={id:"old",status:"publisert",publisert_url:"artikler/old.html",publisert_dato:"2026-12-01"};
+ const legacy={publiserte:[{id:old.id,url:old.publisert_url,dato:old.publisert_dato}],stromurl:[old.publisert_url]};
+ assert.equal(erHistorisk(legacy,old),true);
+ assert.equal(erHistorisk(legacy,{...old,id:"new"}),false);
+ assert.equal(erHistorisk(legacy,{...old,status:"godkjent"}),false);
+ assert.deepEqual(kontrollerNyStrompost(legacy,[],{url:old.publisert_url}),[]);
+ assert.equal(kontrollerNyStrompost(legacy,[],{url:"artikler/new.html"}).length,1);
+ const fresh={...old,id:"new",publisert_url:"artikler/new.html",publisert:true,godkjent:true,faktasjekk:"godkjent",kvalitetskontroll:{versjon:1}};
+ assert.deepEqual(kontrollerNyStrompost(legacy,[fresh],{url:fresh.publisert_url}),[]);
+ assert.equal(kontrollerNyStrompost(legacy,[{...fresh,godkjent:false}],{url:fresh.publisert_url}).length,1);
 });

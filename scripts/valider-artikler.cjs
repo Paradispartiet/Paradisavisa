@@ -6,6 +6,8 @@ const fs=require("node:fs");
 const path=require("node:path");
 const root=path.resolve(__dirname,"..");
 const {finnLenkerTilUtkast}=require("./redaksjonelle-sperrer.cjs");
+const {kontrollerArtikkelkvalitet,erHistorisk,kontrollerNyStrompost}=require("./artikkelkvalitet.cjs");
+const legacy=JSON.parse(fs.readFileSync(path.join(root,"redaksjon/artikkelstandard-historikk.json"),"utf8"));
 const errors=[];
 let inspected=0;
 function read(relative) {
@@ -103,6 +105,9 @@ for(const article of catalog.artikler||[]){
     expect(article.godkjent===true&&article.faktasjekk==="godkjent"&&article.publisert===false,
       "Godkjent-status krever individuell kontroll og ingen publisering: "+htmlPath);
   }
+  if((article.status==="godkjent"||article.status==="publisert")&&!erHistorisk(legacy,article)){
+    for(const error of kontrollerArtikkelkvalitet(article,html,root))errors.push("Artikkelstandard: "+slug+" "+error);
+  }
   if(article.status==="publisert") {
     expect(article.publisert===true,"Publisert-status krever publisert=true: "+htmlPath);
   }
@@ -121,6 +126,9 @@ for(const article of catalog.artikler||[]){
       "Publisert artikkel mangler gyldig offentlig filbane: "+htmlPath);
     if(typeof article.publisert_url==="string"&&/^artikler\/[a-z0-9-]+\.html$/.test(article.publisert_url)) {
       const publicHtml=read(article.publisert_url);
+      if(!erHistorisk(legacy,article)){
+        for(const error of kontrollerArtikkelkvalitet(article,publicHtml,root,true))errors.push("Offentlig artikkelstandard: "+slug+" "+error);
+      }
       expect(publicHtml.includes('name="robots" content="index, follow"'),
         "Publisert artikkel må være tilgjengelig for søk: "+article.publisert_url);
       expect(!/<strong>(?:Før publisering|Kildesjekk[^<]*):<\/strong>/.test(publicHtml),
@@ -211,6 +219,9 @@ for(const name of ["Nyhetshjul.json","Nyhetshjul2.json","Kulturhjul.json","Sport
   try{feed=JSON.parse(src)}catch(e){errors.push("Ugyldig JSON i "+name)}
   if(!Array.isArray(feed))errors.push("Nyhetsstrøm må være en liste: "+name);
   for(const item of Array.isArray(feed)?feed:[]){
+    if(typeof item.url==="string"){
+      for(const error of kontrollerNyStrompost(legacy,catalog.artikler||[],item))errors.push(error);
+    }
     if(name==="Forskningshjul.json"){
       const valid=typeof item.title==="string"&&item.title.trim()&&typeof item.excerpt==="string"&&item.excerpt.trim()&&
         /^artikler\/[a-z0-9-]+\.html$/.test(item.url||"")&&/^Bilder\/Artikler\/[a-zA-Z0-9_-]+\.(?:webp|png|jpe?g|svg|avif)$/.test(item.image||"")&&

@@ -1,6 +1,6 @@
 # Paradisavisa – levende artikler og komponentbibliotek
 
-**Versjon 1.0 · 11. november 2026 · Redaksjonell standard**
+**Versjon 1.1 · 19. desember 2026 · Redaksjonell standard**
 
 > Paradisavisas artikler skal være lette å lese som gode tekster, men rikere å utforske enn en tradisjonell nettavis. **Interaktivitet må tjene forståelsen.** Den skal ikke konkurrere med fortellingen eller kamuflere ubekreftede opplysninger.
 
@@ -14,7 +14,7 @@
 
 ## 1. Identitet: et rolig og levende format
 
-Hver artikkel har likt grunnskjelett: sjangermerke, H1, ingress, byline med dato, relevant hovedbilde med bildetekst, løpende kildebelagt brødtekst, eventuelt velvalgte levende moduler, og kilder/videre lesning. Artiklene skal se ut som samme avis på iPhone, iPad og datamaskin.
+Hver artikkel har likt grunnskjelett: sjangermerke, H1, ingress, byline med dato, relevant hovedbilde med bildetekst, løpende kildebelagt brødtekst, minst ett selvstendig mellombilde, relevant kildebelagt statistikk der den finnes, eventuelt velvalgte levende moduler, og kilder/videre lesning. Artiklene skal se ut som samme avis på iPhone, iPad og datamaskin.
 
 - Stor, lesbar avisoverskrift i serif; luft mellom avsnittene; én rolig hovedspalte, ca. 46rem i brødtekst.
 - Sort bakgrunn, varme lyse tekstfarger og gule, tydelig understrekede lenker.
@@ -29,8 +29,8 @@ Hver artikkel har likt grunnskjelett: sjangermerke, H1, ingress, byline med dato
 | Modul | Når den brukes | Hva redaksjonen må levere | Hva den ikke skal gjøre |
 | --- | --- | --- | --- |
 | **Kildenote** | Etter faktabærende avsnitt | Direkte kilde, navn, dato, vurdering av kvalitet | Lenke til tilfeldig forside eller udokumentert KI-sammendrag |
-| **Hovedbilde** | Som normal regel | Godkjent fil, alt, bildetekst, opphav/rettigheter og ev. KI-merking | Ta hele iPad-skjermen uten grunn |
-| **Sekundærbilde** | Når ny informasjon eller symbolsk analyse tilføres | Eget motiv og bildetekst, separat bildesjekk | Dekor uten funksjon |
+| **Hovedbilde** | Obligatorisk i fullartikler | Godkjent fil, alt, bildetekst, opphav/rettigheter og ev. KI-merking | Ta hele iPad-skjermen uten grunn |
+| **Sekundærbilde** | Obligatorisk i fullartikler, tilfører ny informasjon eller innsikt | Eget motiv og bildetekst, separat bildesjekk | Dekor uten funksjon |
 | **Faktaboks** | Begrep, metode, bakgrunn, spørsmål/svar | Få presise fakta og kilder | Skjule avgjørende informasjon leseren må se |
 | **Avstemning** | Redaksjonelt begrunnet meningsspørsmål | Nøytral problemstilling, klart alternativsett, tids-/statusinfo | Presentere lokalt svar som nasjonalt representativt resultat |
 | **Graf** | Sammenlignbare dokumenterte tall | Originalkilde, enhet, tidsperiode, metode og datatabell | Skjult akse, feil skala, oppdiktede data |
@@ -86,9 +86,11 @@ Bruk native `<details><summary>` for begrepsforklaringer, korte kildesammendrag,
 
 ## 7. Sjangerprofiler – samme oppsett, ulikt journalistisk tempo
 
+Her beskrives modulvalg. Fullstendige sjangeroppskrifter og produksjonskrav ligger i [artikkelstandarden § 6](ARTIKKELSTANDARD.md#6-sjangeroppskrifter-uten-egne-konkurrerende-maler).
+
 | Sjanger | Foretrukket fortelling | Ofte nyttige moduler | Bør normalt unngås |
 | --- | --- | --- | --- |
-| **Kort nyhet** | Hendelse → betydning → oppfølging | Kilde i avsnitt, ett bilde, én faktaboks | Fire grafer og poll som distraherer fra hendelsen |
+| **Kort nyhet** | Hendelse → betydning → oppfølging | Kilde i avsnitt, to selvstendige bilder, relevant nøkkeltall eller faktaboks | Fire grafer og poll som distraherer fra hendelsen |
 | **Dyp nyhet/feature** | Scene → forklaring → konsekvenser og spørsmål | Tidslinje, graf, faktaboks, kildeoversikt | Oppdiktet dramatisering |
 | **Analyse** | Premiss → mekanisme → andre forklaringer → vurdering | Graf, sammenligning, forklaringssteg | Diagram som utgir uenighet for avgjort |
 | **Politisk kommentar** | Tese → dokumentert begrunnelse → motargument → konklusjon | Nøkkeltall, symbolsk sekundærillustrasjon, faktaboks | Poll brukt som bevis for redaksjonens tese |
@@ -97,10 +99,12 @@ Bruk native `<details><summary>` for begrepsforklaringer, korte kildesammendrag,
 | **Sport** | Prestasjon/hendelse → spillmessig forklaring → konsekvenser | Kampforløp, statistikkgraf, tidslinje | Tall uten sesong/turnering og ubegrunnet karikatur |
 | **Forklarer** | Et spørsmål → trinnvis svar → begrensninger | Forklaringssteg, graf, ordliste/faktaboks | Avsnitt som bare gjentar trinnkortene |
 
-### Anbefalt vekt, ikke mekaniske kvoter
+### Anbefalt modulvekt, ikke mekaniske kvoter
+
+Kravet om minst to selvstendige bilder i alle fulle artikler og aktivt søk etter dokumentert statistikk er fastsatt i [artikkelstandarden](ARTIKKELSTANDARD.md#6-sjangeroppskrifter-uten-egne-konkurrerende-maler). Nøkkeltall, graf, tabell eller annen konkret kontekst velges etter sjanger og datagrunnlag; oppgi når relevant statistikk mangler. Modulantallet er ikke en erstatning for dette kravet.
 
 - Kort nyhet: helst 0–1 levende modul, fordi leseren vil ha nyheten raskt.
-- Middels artikkel: oftest én eller to relevante moduler; hovedbilde og ev. sekundærbilde etter tekstens behov.
+- Middels artikkel: oftest én eller to relevante moduler; hovedbilde og minst ett selvstendig sekundærbilde.
 - Lang feature eller forklarende artikkel: flere moduler kan brukes, men hvert brudd i teksten må kunne begrunnes journalistisk.
 - Avstemninger passer bare når et konkret spørsmål faktisk er relevant. **Ingen automatisk poll i hver artikkel.**
 
@@ -120,8 +124,8 @@ Bruk native `<details><summary>` for begrepsforklaringer, korte kildesammendrag,
 1. **Journalistisk arbeid:** Skriv hele artikkelen først; lag en faktaliste med kildelenker og risiko.
 2. **Redaksjonell plan:** Marker hvilke avsnitt som trenger kildenote, og hvilke spørsmål det kan lønne seg å forklare visuelt.
 3. **Velg moduler:** Velg kun de som forbedrer historien. Tegn en enkel leserytme: tekst → utdypning → tekst.
-4. **Bilder:** Velg hovedbilde og ev. sekundærbilde i tråd med bildehåndboken; godkjenn eksakt fil.
-5. **Grafer og data:** Legg inn kildekontrollerte tall, riktig metode, datatabell og alt-tekst. Ingen illustrative demodata i publisert artikkel.
+4. **Bilder:** Velg hovedbilde og minst ett selvstendig sekundærbilde i tråd med bildehåndboken; godkjenn eksakte filer.
+5. **Grafer og data:** Undersøk alltid relevant statistikk; legg inn kildekontrollerte tall med enheter, periode, nevner og metode der relevant. Grafer har datatabell og alt-tekst. Hvis egnet statistikk ikke finnes, dokumenter søket og bruk annen relevant kontekst. Ingen illustrative demodata i publisert artikkel.
 6. **Interaktivitet:** Test åpne/lukke, skjermleser, tastatur, mobil og uten JavaScript. Demonstrasjonsavstemning skal aldri vise falske fellestall.
 7. **Redaksjonell godkjenning:** Kontrollér all tekst, bilder, dokumentlenker, sitater og tekniske deler. Hver artikkel godkjennes enkeltvis.
 8. **Publisering:** Oppdater riktig nyhetsstrøm, metadata og faktiske URL-er. Utkast er `noindex`; forhåndsvisning er ikke publisering.
