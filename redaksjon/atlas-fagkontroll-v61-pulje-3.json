@@ -1,0 +1,654 @@
+{
+  "schema": "paradisavisa.atlas-claim-review.v1",
+  "checked_at": "2026-12-21",
+  "base_commit": "4fcd2d483c70ff85c10be3fd89f467f2367e4fb2",
+  "registry_blob_sha": "6b77a0654aebac926873dd1276a99a5e6bd87303",
+  "statistics_blob_sha": "fc8008811090f05aaaf8c22914f41811328314aa",
+  "scope": "queue_candidates_51_to_75",
+  "review_method": "Direkte kontroll av lesbare primærkilder fra SSB, NVE og FHI. Linjeankere viser nettvisningen ved kontrolltidspunktet. Ikke arkivert kilde eller AHA-motorkall.",
+  "limitations": [
+    "Ingen originale nettresponsbytes eller SHA-256.",
+    "Ingen fullstendig cellekontroll av statistikkserier.",
+    "Ingen fullstendig rettighetskontroll eller redaksjonell godkjenning.",
+    "Ingen endringer i kandidatregister eller statistikkverdier."
+  ],
+  "entries": [
+    {
+      "candidate_id": "samfunnsatlas:kpi-leveringssektor",
+      "claim_at_review": "Tabell 1 skiller blant annet varer og tjenester. Leveringssektor er en annen gruppering enn konsumformål, og de to inndelingene skal ikke summeres.",
+      "source_urls": [
+        "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen"
+      ],
+      "anchor": "Tabell 1, linje 109–113; klassifikasjoner, 646–652",
+      "assessment": "Varer og tjenester er leveringssektorgrupper. Konsumformål er en separat klassifikasjon; summering på tvers gir dobbelttelling.",
+      "status": "supported",
+      "linked_series_ids": [
+        "kpi-indeks-arbeidskraft-2026m11",
+        "kpi-indeks-arbeidskraft-uten-admin-2026m11",
+        "kpi-indeks-tjenester-2026m11",
+        "kpi-indeks-varer-2026m11",
+        "kpi-maanedsendring-arbeidskraft-2026m11",
+        "kpi-maanedsendring-arbeidskraft-uten-admin-2026m11",
+        "kpi-maanedsendring-tjenester-2026m11",
+        "kpi-maanedsendring-varer-2026m11",
+        "kpi-tolvmaanedersendring-arbeidskraft-2026m11",
+        "kpi-tolvmaanedersendring-arbeidskraft-uten-admin-2026m11",
+        "kpi-tolvmaanedersendring-tjenester-2026m11",
+        "kpi-tolvmaanedersendring-varer-2026m11"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:energi-eget-forbruk",
+      "claim_at_review": "Energi som brukes av energiprodusentene til drift og støtteformål, utenom selve transformasjonsprosessen.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap"
+      ],
+      "anchor": "Definisjoner, linje 307–311",
+      "assessment": "Driftsenergi i energiproduserende næringer skilles fra energi brukt som innsats i omvandling.",
+      "status": "supported",
+      "linked_series_ids": [
+        "energi-balanse-eget-2024-2025",
+        "energi-balanse-eget-endring-2025",
+        "energi-balanse-produkt-avfall-eget-2025",
+        "energi-balanse-produkt-bio-eget-2025",
+        "energi-balanse-produkt-elektrisitet-eget-2025",
+        "energi-balanse-produkt-fjernvarme-eget-2025",
+        "energi-balanse-produkt-kull-eget-2025",
+        "energi-balanse-produkt-naturgass-eget-2025",
+        "energi-balanse-produkt-olje-eget-2025",
+        "energi-kraft-aar-kraftstasjon-2014-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:energi-kraftintensiv-industri",
+      "claim_at_review": "SSBs gruppering omfatter blant annet metallproduksjon, kjemiske råvarer og papirmasse. Ikke all industri inngår i denne gruppen.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet"
+      ],
+      "anchor": "Årsstatistikkens SN2007-inndeling, linje 538–573",
+      "assessment": "Avgrensede industrikoder for papir, kjemiske råvarer og metallproduksjon; øvrig industri separat.",
+      "status": "supported",
+      "linked_series_ids": [
+        "energi-kraft-maaned-aluminium-endring-nov2026",
+        "energi-kraft-maaned-aluminium-nov2025-2026",
+        "energi-kraft-maaned-jern-endring-nov2026",
+        "energi-kraft-maaned-jern-nov2025-2026",
+        "energi-kraft-maaned-kjemi-endring-nov2026",
+        "energi-kraft-maaned-kjemi-nov2025-2026",
+        "energi-kraft-maaned-kraftintensiv-endring-nov2026",
+        "energi-kraft-maaned-kraftintensiv-nov2025-2026",
+        "energi-kraft-maaned-papir-endring-nov2026",
+        "energi-kraft-maaned-papir-nov2025-2026"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:energi-kraft-nettoproduksjon",
+      "claim_at_review": "Kraftproduksjon etter fradrag for forbruk til hjelpeutstyr. Pumpekraftforbruk inngår som separat post i kraftbalansen.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet"
+      ],
+      "anchor": "Definisjoner, linje 520–522; kraftbalanse, linje 168–176",
+      "assessment": "Bruttoproduksjon minus hjelpeutstyr; pumpekraftforbruk føres særskilt under forbruk.",
+      "status": "supported",
+      "linked_series_ids": [
+        "energi-kraft-aar-prod-2014-2025",
+        "energi-kraft-aar-varme-2014-2025",
+        "energi-kraft-aar-vind-2014-2025",
+        "energi-kraft-maaned-prod-endring-nov2026",
+        "energi-kraft-maaned-prod-nov2025-2026",
+        "energi-kraft-maaned-varme-endring-nov2026",
+        "energi-kraft-maaned-varme-nov2025-2026",
+        "energi-kraft-maaned-vind-endring-nov2026",
+        "energi-kraft-maaned-vind-nov2025-2026"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:energi-netto-tilgang",
+      "claim_at_review": "Primærproduksjon og import fratrukket eksport og internasjonal bunkers, justert for lagerendringer.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap"
+      ],
+      "anchor": "Tabell 2, linje 119–124",
+      "assessment": "Post 6 = 1+2−3−4+5; lagerendringen føres med kildens fortegn.",
+      "status": "supported",
+      "linked_series_ids": [
+        "energi-balanse-produkt-avfall-tilgang-2025",
+        "energi-balanse-produkt-bio-tilgang-2025",
+        "energi-balanse-produkt-elektrisitet-tilgang-2025",
+        "energi-balanse-produkt-fjernvarme-tilgang-2025",
+        "energi-balanse-produkt-kull-tilgang-2025",
+        "energi-balanse-produkt-naturgass-tilgang-2025",
+        "energi-balanse-produkt-olje-tilgang-2025",
+        "energi-balanse-tilgang-2024-2025",
+        "energi-balanse-tilgang-endring-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:energi-primaer",
+      "claim_at_review": "Energi utvunnet fra naturressurser, for eksempel råolje, naturgass, kull og vannkraft.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap"
+      ],
+      "anchor": "Definisjoner, linje 289–294",
+      "assessment": "Direkte utvunne energiprodukter skilt fra produkter framstilt gjennom omvandling.",
+      "status": "supported",
+      "linked_series_ids": [
+        "energi-balanse-prim-2024-2025",
+        "energi-balanse-prim-endring-2025",
+        "energi-balanse-produkt-avfall-prim-2025",
+        "energi-balanse-produkt-bio-prim-2025",
+        "energi-balanse-produkt-elektrisitet-prim-2025",
+        "energi-balanse-produkt-fjernvarme-prim-2025",
+        "energi-balanse-produkt-kull-prim-2025",
+        "energi-balanse-produkt-naturgass-prim-2025",
+        "energi-balanse-produkt-olje-prim-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:energi-effekt",
+      "claim_at_review": "Momentan produksjonskapasitet uttrykt i MW. Et års energiproduksjon avhenger også av driftstid og tilgjengelige ressurser.",
+      "source_urls": [
+        "https://www.nve.no/energi/energisystem/vannkraft/oversikt-over-vannkraft/"
+      ],
+      "anchor": "NVE, oversikt over vannkraft, linje 215–218 og 275",
+      "assessment": "NVE skiller effektutvidelse fra årlig energiproduksjon og bruker MW for kraftstørrelse. En eksplisitt definisjon av installert effekt og driftstidsformelen må forankres i tilleggskilde.",
+      "status": "partial",
+      "linked_series_ids": [
+        "energi-nve-sol-anlegg-2024",
+        "energi-nve-sol-effekt-2024",
+        "energi-nve-termisk-anlegg-2024",
+        "energi-nve-termisk-effekt-2024",
+        "energi-nve-total-effekt-2024",
+        "energi-nve-vann-anlegg-2024",
+        "energi-nve-vann-effekt-2024",
+        "energi-nve-vind-anlegg-2024",
+        "energi-nve-vind-effekt-2024"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-kreft-insidens",
+      "claim_at_review": "Antall nye diagnostiserte krefttilfeller i en periode, eventuelt som rate. Kreftregisteret rapporterte 40 364 nye tilfeller i 2025.",
+      "source_urls": [
+        "https://www.fhi.no/nyheter/2026/40364-nye-krefttilfeller-i-2025/"
+      ],
+      "anchor": "FHI, tittel og innledning, linje 0–11; publisert 06.05.2026",
+      "assessment": "40 364 nye tilfeller i 2025 bekreftet. Kilden er en nyhetsartikkel; presis insidensrate, risikopopulasjon og eventuell standardisering må dokumenteres i metodegrunnlaget.",
+      "status": "partial",
+      "linked_series_ids": [
+        "folkehelse-kreft-hud-menn-2025",
+        "folkehelse-kreft-livmorhals-2025",
+        "folkehelse-kreft-melanom-menn-2025",
+        "folkehelse-kreft-tilfeller-2025",
+        "folkehelse-nyre-nye-alle-2025",
+        "folkehelse-nyre-nye-kvinner-2025",
+        "folkehelse-nyre-nye-menn-2025",
+        "folkehelse-nyre-rate-kvinner-2025",
+        "folkehelse-nyre-rate-menn-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-royking",
+      "claim_at_review": "Andel av hjemmeboende 16–79 år som oppgir daglig røyking. Tall fra 2024 og senere kommer fra en endret innsamlingsmetode.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler"
+      ],
+      "anchor": "Tabellfotnote, linje 102; definisjon 128; omfang 222–223; innsamlingsmetode 230–231",
+      "assessment": "Selvrapportert dagligrøyking i hjemmeboende utvalg 16–79 år; fra 2024 web og telefon i stedet for bare telefon.",
+      "status": "supported",
+      "linked_series_ids": [
+        "folkehelse-lk-royk-alle-2025",
+        "folkehelse-lk-royk-alle-endring-2015-2025",
+        "folkehelse-lk-royk-kvinner-2025",
+        "folkehelse-lk-royk-kvinner-endring-2015-2025",
+        "folkehelse-lk-royk-menn-2025",
+        "folkehelse-lk-royk-menn-endring-2015-2025",
+        "folkehelse-rus-royk-alle-2025-2026",
+        "folkehelse-rus-royk-kvinner-2025-2026",
+        "folkehelse-rus-royk-menn-2025-2026"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:energi-raastoff",
+      "claim_at_review": "Energivarer brukt som råstoff, for eksempel i kjemisk produksjon, skilles fra sluttforbruk til energiformål. Reduksjonsmidler har en egen metodisk avgrensning.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap"
+      ],
+      "anchor": "Definisjoner, linje 312–314; tabell 2 post 10–12",
+      "assessment": "Råstoff skilles fra energiformål; reduksjonsmidler i industrien klassifiseres som energiformål i denne balansen.",
+      "status": "supported",
+      "linked_series_ids": [
+        "energi-balanse-produkt-avfall-raastoff-2025",
+        "energi-balanse-produkt-bio-raastoff-2025",
+        "energi-balanse-produkt-elektrisitet-raastoff-2025",
+        "energi-balanse-produkt-fjernvarme-raastoff-2025",
+        "energi-balanse-produkt-kull-raastoff-2025",
+        "energi-balanse-produkt-naturgass-raastoff-2025",
+        "energi-balanse-produkt-olje-raastoff-2025",
+        "energi-balanse-raastoff-2024-2025",
+        "energi-balanse-raastoff-endring-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:energi-transformasjon",
+      "claim_at_review": "I energibalansen har innsats til transformasjon negativt fortegn og framstilte sekundærprodukter positivt. Energivarebalansen bruker en annen presentasjon.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap"
+      ],
+      "anchor": "Definisjoner, linje 303–306",
+      "assessment": "Innsats negativ, produserte sekundærprodukter positive. Energivarebalansen har positiv innsats og egen produksjonspost.",
+      "status": "supported",
+      "linked_series_ids": [
+        "energi-balanse-produkt-avfall-transformasjon-2025",
+        "energi-balanse-produkt-bio-transformasjon-2025",
+        "energi-balanse-produkt-elektrisitet-transformasjon-2025",
+        "energi-balanse-produkt-fjernvarme-transformasjon-2025",
+        "energi-balanse-produkt-kull-transformasjon-2025",
+        "energi-balanse-produkt-naturgass-transformasjon-2025",
+        "energi-balanse-produkt-olje-transformasjon-2025",
+        "energi-balanse-transformasjon-2024-2025",
+        "energi-balanse-transformasjon-endring-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:helse-sykehjemsplasser",
+      "claim_at_review": "Registrert plasskapasitet ved utgangen av året, adskilt fra antall beboere og opphold gjennom året.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester"
+      ],
+      "anchor": "Tabell 2, linje 133–148; tabell 3, 165–173",
+      "assessment": "Kapasitet per 31.12, egne rader for sykehjem og aldershjem; beboertall separat.",
+      "status": "supported",
+      "linked_series_ids": [
+        "helse-institusjon-aldershjem-2021-2025",
+        "helse-institusjon-enerom-2021-2025",
+        "helse-institusjon-ideell-2021-2025",
+        "helse-institusjon-institusjoner-2021-2025",
+        "helse-institusjon-kommersiell-2021-2025",
+        "helse-institusjon-plasser-2021-2025",
+        "helse-institusjon-privat-2021-2025",
+        "helse-institusjon-sykehjem-2021-2025",
+        "helse-institusjon-tilpasset-2021-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:energi-bunkers",
+      "claim_at_review": "Drivstoff levert til internasjonal sjø- og luftfart, uavhengig av nasjonalitet, trekkes fra i energibalansens innenlandske tilgang.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap"
+      ],
+      "anchor": "Definisjon, linje 300; tabell 2, post 4 og 6",
+      "assessment": "Internasjonal sjø- og luftfart uavhengig av nasjonalitet; trekkes fra innenlandsk tilgang.",
+      "status": "supported",
+      "linked_series_ids": [
+        "energi-balanse-bunkers-2024-2025",
+        "energi-balanse-bunkers-endring-2025",
+        "energi-balanse-produkt-avfall-bunkers-2025",
+        "energi-balanse-produkt-bio-bunkers-2025",
+        "energi-balanse-produkt-elektrisitet-bunkers-2025",
+        "energi-balanse-produkt-fjernvarme-bunkers-2025",
+        "energi-balanse-produkt-kull-bunkers-2025",
+        "energi-balanse-produkt-naturgass-bunkers-2025",
+        "energi-balanse-produkt-olje-bunkers-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:energi-lagerendring",
+      "claim_at_review": "Reduksjon av lager gir positiv post, økning negativ. En lagerendring er ikke ny produksjon.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap"
+      ],
+      "anchor": "Tabell 2, linje 119–124",
+      "assessment": "Positivt ved lagernedgang, negativt ved lagerøkning. Lagerposten er ikke primærproduksjon.",
+      "status": "supported",
+      "linked_series_ids": [
+        "energi-balanse-lager-2024-2025",
+        "energi-balanse-lager-endring-2025",
+        "energi-balanse-produkt-avfall-lager-2025",
+        "energi-balanse-produkt-bio-lager-2025",
+        "energi-balanse-produkt-elektrisitet-lager-2025",
+        "energi-balanse-produkt-fjernvarme-lager-2025",
+        "energi-balanse-produkt-kull-lager-2025",
+        "energi-balanse-produkt-naturgass-lager-2025",
+        "energi-balanse-produkt-olje-lager-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:nr-offentlig-konsum",
+      "claim_at_review": "Nasjonalregnskapets konsum i offentlig forvaltning er adskilt fra investeringer og fra overføringer. Det publiseres for stat og kommune.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/statistikk/nasjonalregnskap"
+      ],
+      "anchor": "Tabell 4–6, linje 272–275, 349–352, 655–658; COFOG, linje 764",
+      "assessment": "Offentlig konsum inndelt i stat og kommune; investeringer, subsidier og overføringer er andre utgiftsarter.",
+      "status": "supported",
+      "linked_series_ids": [
+        "nr-nominell-kommune-konsum-aar-2024-2025",
+        "nr-nominell-kommune-konsum-kvartal-2025q3-2026q3",
+        "nr-nominell-offentlig-konsum-aar-2024-2025",
+        "nr-nominell-offentlig-konsum-kvartal-2025q3-2026q3",
+        "nr-nominell-stat-konsum-aar-2024-2025",
+        "nr-nominell-stat-konsum-kvartal-2025q3-2026q3",
+        "nr-vekst-offentlig-konsum-aar-2024-2025",
+        "nr-vekst-offentlig-konsum-kvartal-2026q3",
+        "nr-vekst-offentlig-konsum-maaned-2026m07-m09"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarmesystem",
+      "claim_at_review": "Et fjernvarmeanlegg leverer varme til eksterne forbrukere gjennom distribusjon av varmt vann eller en annen varmebærer.",
+      "source_urls": [
+        "https://www.nve.no/konsesjon/konsesjonsbehandling-av-fjernvarme/"
+      ],
+      "anchor": "NVE, definisjon, linje 213–215",
+      "assessment": "Anlegg produserer og fordeler varmebærer til eksterne kunder.",
+      "status": "supported",
+      "linked_series_ids": [
+        "fjernvarme-levert-2016-2025",
+        "fjernvarme-nettap-2016-2025",
+        "fjernvarme-nettlengde-2016-2025",
+        "fjernvarme-nettoproduksjon-2016-2025",
+        "fjernvarme-pris-2016-2025",
+        "fjernvarme-pris-husholdning-2016-2025",
+        "fjernvarme-pris-industri-2016-2025",
+        "fjernvarme-pris-tjenester-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:helse-hjemmetjenester",
+      "claim_at_review": "Tabell 5 grupperer mottakere av praktisk hjelp og helsetjenester i hjemmet etter alder. Dette er en bestand 31. desember.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester"
+      ],
+      "anchor": "Tabell 5, linje 204–215",
+      "assessment": "Brukere fordelt etter alder på referansedato 31.12. Årgang 2021 ble rettet 28.06.2022; behold kildeversjon.",
+      "status": "supported",
+      "linked_series_ids": [
+        "helse-hjemme-67-79-2021-2025",
+        "helse-hjemme-80-89-2021-2025",
+        "helse-hjemme-90-pluss-2021-2025",
+        "helse-hjemme-alle-2021-2025",
+        "helse-hjemme-under67-2021-2025",
+        "helse-omsorg-heimehjelp-2025",
+        "helse-omsorg-hjemme-80-andel-2025",
+        "helse-omsorg-hjemmesykepleie-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:husholdning-gjeld",
+      "claim_at_review": "Registermålet omfatter gjeld til banker og andre fordringshavere, samt andel av boligselskapets gjeld.",
+      "source_urls": [
+        "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger"
+      ],
+      "anchor": "Definisjoner, linje 315–317",
+      "assessment": "Gjeld til fordringshavere samt borettslagsandel; fra 2017 justert for skattemessige verdsettingsrabatter.",
+      "status": "supported",
+      "linked_series_ids": [
+        "ifh-formue-gjeld-andel-2024",
+        "ifh-formue-gjeld-snitt-2024",
+        "ifh-formue-gjeld-sum-2024",
+        "ifh-formue-gjeld-sumendring-2024",
+        "ifh-formue-studiegjeld-andel-2024",
+        "ifh-formue-studiegjeld-snitt-2024",
+        "ifh-formue-studiegjeld-sum-2024",
+        "ifh-formue-studiegjeld-sumendring-2024"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:gjennomsnittsloenn",
+      "claim_at_review": "Aritmetisk middel og median beskriver ulike sider ved lønnsfordelingen. Store enkeltverdier kan trekke middelverdien opp.",
+      "source_urls": [
+        "https://www.ssb.no/ssb-skole/undervisningsopplegg/om-sentralmalene-gjennomsnitt-median-og-typetall/tre-viktige-sentralmal-er-gjennomsnitt-median-og-typetall"
+      ],
+      "anchor": "SSB skole, lønnseksempel, linje 93–102",
+      "assessment": "Aritmetisk middel beregnes ved sum delt på antall; høy enkeltverdi påvirker middel mer enn median. Ikke tolk pedagogisk utvalg som nasjonal lønnsstatistikk.",
+      "status": "supported",
+      "linked_series_ids": [
+        "maanedsloenn-yrke-1342-2025",
+        "maanedsloenn-yrke-2421-2025",
+        "maanedsloenn-yrke-2611-2025",
+        "maanedsloenn-yrke-2642-2025",
+        "maanedsloenn-yrke-4110-2025",
+        "maanedsloenn-yrke-5223-2025",
+        "maanedsloenn-yrke-7115-2025",
+        "maanedsloenn-yrke-8331-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:helse-kostra-254-brudd",
+      "claim_at_review": "Fra 2024 erstattes funksjon 254 av funksjonene 257 og 258. De nye undergruppene har derfor ikke sammenhengende verdier tilbake til 2021 i tabellen.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester"
+      ],
+      "anchor": "Tabell 9, linje 310–321, fotnote 1",
+      "assessment": "254 erstattet av 257 og 258 fra 2024. Manglende celler 2021–2023 for nye grupper og 2024–2025 for gammel gruppe er ikke null.",
+      "status": "supported",
+      "linked_series_ids": [
+        "helse-omsorg-utgift-234-2021-2025",
+        "helse-omsorg-utgift-253-2021-2025",
+        "helse-omsorg-utgift-254-2021-2025",
+        "helse-omsorg-utgift-256-2021-2025",
+        "helse-omsorg-utgift-257-2021-2025",
+        "helse-omsorg-utgift-258-2021-2025",
+        "helse-omsorg-utgift-261-2021-2025",
+        "helse-omsorg-utgift-total-2021-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:leie-markedsleie-redusert",
+      "claim_at_review": "Levekårsundersøkelsen skiller ut husholdninger med markedsleie og redusert leie. Samlet boutgift omfatter også energiutgifter.",
+      "source_urls": [
+        "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen"
+      ],
+      "anchor": "Tabell 3, linje 133–144",
+      "assessment": "Skiller leietyper; samlet boutgift inkluderer strøm/fyring. Gjennomsnitt for undergrupper har ulike nevnere.",
+      "status": "supported",
+      "linked_series_ids": [
+        "leie-energi-alle-2025",
+        "leie-energi-marked-2025",
+        "leie-energi-redusert-2025",
+        "leie-husleie-alle-2025",
+        "leie-husleie-marked-2025",
+        "leie-husleie-redusert-2025",
+        "leie-samlet-marked-2025",
+        "leie-samlet-redusert-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-egenvurdert",
+      "claim_at_review": "Respondentenes vurdering av egen helse er et selvrapportert befolkningsmål, ikke en klinisk diagnose.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen"
+      ],
+      "anchor": "Statistikkbeskrivelse, linje 73; tabell 1, linje 88–94",
+      "assessment": "Egenrapportert helse, ikke diagnostisk undersøkelse.",
+      "status": "supported",
+      "linked_series_ids": [
+        "folkehelse-lk-egenvurdert-alle-2025",
+        "folkehelse-lk-egenvurdert-alle-endring-2015-2025",
+        "folkehelse-lk-egenvurdert-kvinner-2025",
+        "folkehelse-lk-egenvurdert-kvinner-endring-2015-2025",
+        "folkehelse-lk-egenvurdert-menn-2025",
+        "folkehelse-lk-egenvurdert-menn-endring-2015-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:dem-nettoinnvandring",
+      "claim_at_review": "Registrerte innvandringer fratrukket registrerte utvandringer. Flyttehendelser er ikke nødvendigvis unike personer.",
+      "source_urls": [
+        "https://www.ssb.no/befolkning/folketall/statistikk/befolkning"
+      ],
+      "anchor": "Befolkning, linje 140–152; definisjoner 264–266",
+      "assessment": "Innvandring minus utvandring; gjentatte registrerte flyttinger teller hver for seg.",
+      "status": "supported",
+      "linked_series_ids": [
+        "dem-innvandring-2025",
+        "dem-innvandring-q3-2025-2026",
+        "dem-nettoinnvandring-2025",
+        "dem-nettoinnvandring-q3-2025-2026",
+        "dem-utvandring-2025",
+        "dem-utvandring-q3-2025-2026"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:energi-kraftutveksling",
+      "claim_at_review": "Målt grensekryssende elektrisitet i hver retning. Nettoeksporten er differansen, ikke summen.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet"
+      ],
+      "anchor": "Kraftbalanse, linje 168–171; datainnsamling, linje 857–861",
+      "assessment": "Import og eksport i separate retninger; SSB mottar utvekslingsdata fra Statnett. Nettoeksport er eksport minus import.",
+      "status": "supported",
+      "linked_series_ids": [
+        "energi-kraft-aar-eksport-2014-2025",
+        "energi-kraft-aar-import-2014-2025",
+        "energi-kraft-maaned-eksport-endring-nov2026",
+        "energi-kraft-maaned-eksport-nov2025-2026",
+        "energi-kraft-maaned-import-endring-nov2026",
+        "energi-kraft-maaned-import-nov2025-2026"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-bmi",
+      "claim_at_review": "Beregnes fra selvrapportert vekt og høyde. SSBs publiserte fedmeindikator bruker BMI på minst 30; målet sier ikke alene hvordan enkeltpersoners helse er.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen"
+      ],
+      "anchor": "Tabell 1, linje 88–94; definisjon 170",
+      "assessment": "Selvrapportert kg delt på kvadrert høyde i meter; terskel 30 i publisert indikator. Ikke individuell helsediagnose.",
+      "status": "supported",
+      "linked_series_ids": [
+        "folkehelse-lk-bmi30-alle-2025",
+        "folkehelse-lk-bmi30-alle-endring-2015-2025",
+        "folkehelse-lk-bmi30-kvinner-2025",
+        "folkehelse-lk-bmi30-kvinner-endring-2015-2025",
+        "folkehelse-lk-bmi30-menn-2025",
+        "folkehelse-lk-bmi30-menn-endring-2015-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    }
+  ]
+}
