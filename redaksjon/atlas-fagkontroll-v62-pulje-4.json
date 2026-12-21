@@ -1,0 +1,559 @@
+{
+  "schema": "paradisavisa.atlas-claim-review.v1",
+  "checked_at": "2026-12-21",
+  "base_commit": "9091efbd2ebe050689bcaf74fd42eaf386f35bcd",
+  "registry_blob_sha": "6b77a0654aebac926873dd1276a99a5e6bd87303",
+  "statistics_blob_sha": "fc8008811090f05aaaf8c22914f41811328314aa",
+  "scope": "queue_candidates_76_to_100",
+  "review_method": "Direkte lesing av kilder hos SSB, NVE og UNHCR. Linjeankere gjelder nettvisning ved kontrolltidspunktet. Ikke arkivert kilde eller AHA-motorkall.",
+  "limitations": [
+    "Ingen originale nettresponsbytes eller SHA-256.",
+    "Ingen fullstendig cellekontroll av statistikkserier.",
+    "Ingen rettighetskontroll eller redaksjonell godkjenning.",
+    "Ingen endringer i kandidatregister eller statistikkverdier."
+  ],
+  "entries": [
+    {
+      "candidate_id": "samfunnsatlas:utd-student-deltakelse",
+      "claim_at_review": "Andel av aldersgruppen 19–24 eller 25–29 år som studerer i høyere utdanning; adskilt fra antall studenter og høyeste fullførte nivå.",
+      "source_urls": [
+        "https://www.ssb.no/utdanning/hoyere-utdanning/statistikk/studenter-i-universitets-og-hogskoleutdanning"
+      ],
+      "anchor": "Tabell 1, linje 93–106",
+      "assessment": "Andeler for 19–24 og 25–29 år skilt fra antall studenter; omfatter studenter i Norge og utlandet.",
+      "status": "supported",
+      "linked_series_ids": [
+        "utd-student-19-24-alle-2015-2025",
+        "utd-student-19-24-kvinner-2015-2025",
+        "utd-student-19-24-menn-2015-2025",
+        "utd-student-25-29-alle-2015-2025",
+        "utd-student-25-29-kvinner-2015-2025",
+        "utd-student-25-29-menn-2015-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:boutgifter-uten-avdrag",
+      "claim_at_review": "SSB publiserer også eierhusholdningenes utgifter uten tilbakebetaling av lånets hovedstol. Dette skiller løpende utgifter fra en del av sparingen gjennom nedbetaling.",
+      "source_urls": [
+        "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen"
+      ],
+      "anchor": "Tabell 2, linje 115–122",
+      "assessment": "Separat gjennomsnitt ekskluderer avdrag på lånets hovedstol. For eiere er dette et annet utgiftsmål enn samlet boutgift.",
+      "status": "supported",
+      "linked_series_ids": [
+        "boligeier-uten-avdrag-1-2m-2025",
+        "boligeier-uten-avdrag-2-3m-2025",
+        "boligeier-uten-avdrag-alle-2025",
+        "boligeier-uten-avdrag-over3m-2025",
+        "boligeier-uten-avdrag-under1m-2025",
+        "boligeier-uten-avdrag-uten-laan-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-mosjon",
+      "claim_at_review": "Andelen som oppgir aldri å mosjonere er en egen levevaneindikator og må ikke likestilles med samlet fysisk aktivitet.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen"
+      ],
+      "anchor": "Tabell 1, linje 88–96",
+      "assessment": "Andel som aldri mosjonerer, ikke total fysisk aktivitet.",
+      "status": "supported",
+      "linked_series_ids": [
+        "folkehelse-lk-mosjon-alle-2025",
+        "folkehelse-lk-mosjon-alle-endring-2015-2025",
+        "folkehelse-lk-mosjon-kvinner-2025",
+        "folkehelse-lk-mosjon-kvinner-endring-2015-2025",
+        "folkehelse-lk-mosjon-menn-2025",
+        "folkehelse-lk-mosjon-menn-endring-2015-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-sesjonsmaal",
+      "claim_at_review": "Fra 2011 er tallene basert på egenrapportering rundt 17-årsalderen; tidligere år bygger på fysiske sesjonsmålinger. Kildebruddet beholdes.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen"
+      ],
+      "anchor": "Tabell 2, fotnote 1, linje 143",
+      "assessment": "Fysiske målinger før 2011, egenrapportert nettskjema fra 2011, normalt ved 17 år.",
+      "status": "supported",
+      "linked_series_ids": [
+        "folkehelse-sesjon-hoyde-gutter-1910-2010",
+        "folkehelse-sesjon-hoyde-gutter-2011-2024",
+        "folkehelse-sesjon-hoyde-jenter-2011-2024",
+        "folkehelse-sesjon-vekt-gutter-1910-2010",
+        "folkehelse-sesjon-vekt-gutter-2011-2024",
+        "folkehelse-sesjon-vekt-jenter-2011-2024"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-sukkerdrikk",
+      "claim_at_review": "Selvrapportert hyppighet, ikke målt sukkermengde eller samlet kosthold.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen"
+      ],
+      "anchor": "Tabell 1, linje 88–96",
+      "assessment": "Daglig hyppighet rapportert som prosentandel; ingen mengde sukker måles i denne indikatoren.",
+      "status": "supported",
+      "linked_series_ids": [
+        "folkehelse-lk-sukkerdrikk-alle-2025",
+        "folkehelse-lk-sukkerdrikk-alle-endring-2015-2025",
+        "folkehelse-lk-sukkerdrikk-kvinner-2025",
+        "folkehelse-lk-sukkerdrikk-kvinner-endring-2015-2025",
+        "folkehelse-lk-sukkerdrikk-menn-2025",
+        "folkehelse-lk-sukkerdrikk-menn-endring-2015-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-tannhelse",
+      "claim_at_review": "Andel som selv oppgir god eller svært god tannhelse. Måles separat fra generell helse.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen"
+      ],
+      "anchor": "Tabell 1, linje 91–92",
+      "assessment": "Egenvurdert tannhelse og generell helse har separate rader.",
+      "status": "supported",
+      "linked_series_ids": [
+        "folkehelse-lk-tann-alle-2025",
+        "folkehelse-lk-tann-alle-endring-2015-2025",
+        "folkehelse-lk-tann-kvinner-2025",
+        "folkehelse-lk-tann-kvinner-endring-2015-2025",
+        "folkehelse-lk-tann-menn-2025",
+        "folkehelse-lk-tann-menn-endring-2015-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:helse-dognopphold",
+      "claim_at_review": "Somatikken teller avsluttede døgnopphold, mens voksenpsykiatrien også omfatter uavsluttede opphold i statistikkåret.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helsetjenester/statistikk/pasienter-pa-sykehus"
+      ],
+      "anchor": "Definisjoner, linje 124–127",
+      "assessment": "Somatikk teller avsluttede opphold i statistikkåret; voksenpsykiatri inkluderer uavsluttede.",
+      "status": "supported",
+      "linked_series_ids": [
+        "helse-pasient-dogn-alle-2024-2025",
+        "helse-pasient-dogn-kvinner-2024-2025",
+        "helse-pasient-dogn-menn-2024-2025",
+        "helse-pasient-psykisk-dogn-alle-2024-2025",
+        "helse-pasient-psykisk-dogn-kvinner-2024-2025",
+        "helse-pasient-psykisk-dogn-menn-2024-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:helse-institusjonsbeboere",
+      "claim_at_review": "Bestandsmål 31. desember, inkluderer blant annet sykehjem og aldershjem samt barne- og avlastningsboliger. Omsorgsboliger er skilt ut.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester"
+      ],
+      "anchor": "Tabell 3–4, linje 166–193",
+      "assessment": "Bestand per 31.12 og separat omsorgsboligstatistikk bekreftet. Full institusjonstypeavgrensning trenger eksplisitt kontroll av tabell 1/metode.",
+      "status": "partial",
+      "linked_series_ids": [
+        "helse-institusjon-67-79-2021-2025",
+        "helse-institusjon-80-89-2021-2025",
+        "helse-institusjon-90-pluss-2021-2025",
+        "helse-institusjon-alle-2021-2025",
+        "helse-institusjon-under67-2021-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:energi-normalaar",
+      "claim_at_review": "NVE beregner forventet produksjon i et gjennomsnittsår. Dette er et beregnet kapasitetsmål og ikke observert produksjon i et bestemt år.",
+      "source_urls": [
+        "https://www.nve.no/energi/energisystem/kraftproduksjon"
+      ],
+      "anchor": "NVE, linje 212–225",
+      "assessment": "Nøkkeltall per 31.12.2024, 156,6 TWh midlere årsproduksjon; vannkraftens referanseperiode 1991–2020. Ikke faktisk årsproduksjon.",
+      "status": "supported",
+      "linked_series_ids": [
+        "energi-nve-sol-normalaar-2024",
+        "energi-nve-termisk-normalaar-2024",
+        "energi-nve-total-normalaar-2024",
+        "energi-nve-vann-normalaar-2024",
+        "energi-nve-vind-normalaar-2024"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:helse-omsorgsboliger",
+      "claim_at_review": "Egen bestand etter alder ved utgangen av året, ikke lik institusjonsbeboere.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester"
+      ],
+      "anchor": "Tabell 4, linje 185–193",
+      "assessment": "Aldersfordelt bestand ved 31.12, adskilt fra institusjonsbestand.",
+      "status": "supported",
+      "linked_series_ids": [
+        "helse-omsorgsbolig-67-79-2021-2025",
+        "helse-omsorgsbolig-80-89-2021-2025",
+        "helse-omsorgsbolig-90-pluss-2021-2025",
+        "helse-omsorgsbolig-alle-2021-2025",
+        "helse-omsorgsbolig-under67-2021-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:loenn-nedre-kvartil",
+      "claim_at_review": "Nedre kvartil er et grensenivå for den laveste fjerdedelen av lønnsfordelingen.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge"
+      ],
+      "anchor": "Et mer detaljert bilde, linje 183–190",
+      "assessment": "Nedre kvartil avgrenser nederste fjerdedel; ved like verdier skal grensen ikke tolkes som et eksakt antall strengt under.",
+      "status": "supported",
+      "linked_series_ids": [
+        "loenn-nedre-kvartil-yrke-2223-2025",
+        "loenn-nedre-kvartil-yrke-2341-2025",
+        "loenn-nedre-kvartil-yrke-2642-2025",
+        "loenn-nedre-kvartil-yrke-4110-2025",
+        "loenn-nedre-kvartil-yrke-5223-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:dem-flerfodsel",
+      "claim_at_review": "Fødsler klassifisert etter antall barn ved fødselen. Flerfødsler per 1 000 fødsler bruker fødsler, ikke barn, som nevner.",
+      "source_urls": [
+        "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/fodte"
+      ],
+      "anchor": "Tabell 2, linje 119–122",
+      "assessment": "Fødsler i alt er nevneren for flerfødsler per 1000 fødsler; antall barn er et annet mål.",
+      "status": "supported",
+      "linked_series_ids": [
+        "dem-flerfodsel-alle-1961-2025",
+        "dem-flerfodsel-enkelt-1961-2025",
+        "dem-flerfodsel-rate-1961-2025",
+        "dem-flerfodsel-trilling-pluss-1961-2025",
+        "dem-flerfodsel-tvilling-1961-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:loenn-oevre-kvartil",
+      "claim_at_review": "Øvre kvartil avgrenser den høyest lønnede fjerdedelen. Intervallet fra nedre til øvre kvartil beskriver midtre halvdel.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge"
+      ],
+      "anchor": "Et mer detaljert bilde, linje 183–190",
+      "assessment": "Øvre kvartil avgrenser øverste fjerdedel og interkvartilintervallet beskriver midtre halvpart, med forbehold om like verdier.",
+      "status": "supported",
+      "linked_series_ids": [
+        "loenn-oevre-kvartil-yrke-2223-2025",
+        "loenn-oevre-kvartil-yrke-2341-2025",
+        "loenn-oevre-kvartil-yrke-2642-2025",
+        "loenn-oevre-kvartil-yrke-4110-2025",
+        "loenn-oevre-kvartil-yrke-5223-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:dem-folkemengde",
+      "claim_at_review": "Registrert bosatt befolkning på en bestemt referansedato; må holdes adskilt fra antall hendelser i en periode.",
+      "source_urls": [
+        "https://www.ssb.no/befolkning/folketall/statistikk/befolkning"
+      ],
+      "anchor": "Definisjoner, linje 244–247 og 254–258",
+      "assessment": "Registrert bosetting følger egne regler; folkemengde på dato er forskjellig fra periodens hendelser.",
+      "status": "supported",
+      "linked_series_ids": [
+        "dem-slutt-2025",
+        "dem-slutt-q3-2025-2026",
+        "dem-start-2025",
+        "dem-start-q3-2025-2026"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:unhcr-beholdning-og-strom",
+      "claim_at_review": "UNHCR skiller antall personer med en bestemt status ved årets slutt fra antall personer som gjennom året har fått en løsning, eksempelvis retur eller gjenbosetting. Årsbeholdninger skal ikke summeres som nye tilfeller.",
+      "source_urls": [
+        "https://www.unhcr.org/refugee-statistics/methodology/data-content"
+      ],
+      "anchor": "Data content, linje 63–65",
+      "assessment": "UNHCR skiller årsavslutningsbestand fra årlige strømningstall for løsninger. Summering av årsbestander kan dobbelttelle.",
+      "status": "supported",
+      "linked_series_ids": [
+        "global-asylsoekere-2016-2025",
+        "global-flyktninger-2016-2025",
+        "global-fordrivelse-2016-2025",
+        "global-internfordrevne-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:dem-fodselsoverskudd",
+      "claim_at_review": "Antall levendefødte minus antall døde i perioden. Negativ verdi betyr fødselsunderskudd.",
+      "source_urls": [
+        "https://www.ssb.no/befolkning/folketall/statistikk/befolkning"
+      ],
+      "anchor": "Definisjoner, linje 256–262",
+      "assessment": "Levendefødte minus døde; negative differanser er fødselsunderskudd.",
+      "status": "supported",
+      "linked_series_ids": [
+        "dem-dode-2025",
+        "dem-dode-q3-2025-2026",
+        "dem-overskudd-2025",
+        "dem-overskudd-q3-2025-2026"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:idrett-medlemskap-alder",
+      "claim_at_review": "Oversikten deler medlemskap etter kjønn og alder: 0–12, 13–19 og 20 år eller eldre. Den teller ikke unike barn, ungdommer eller voksne.",
+      "source_urls": [
+        "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/idrett-og-friluftsliv/tabeller/tabell-1-antall-idrettslag-og-medlemskap-etter-idrettskrets"
+      ],
+      "anchor": "Tabell 1, linje 70–73 og 94–97",
+      "assessment": "Medlemskap fordelt på tre aldersklasser og kjønn. Enheten er medlemskap, ikke dokumentert unike individer.",
+      "status": "supported",
+      "linked_series_ids": [
+        "idrett-kvinner-20-pluss-2018-2025",
+        "idrett-kvinner-2018-2025",
+        "idrett-menn-20-pluss-2018-2025",
+        "idrett-menn-2018-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:folkebibliotek-bokutlaan",
+      "claim_at_review": "SSBs kulturtilbudsstatistikk deler bokutlån inn etter målgruppe og skjønnlitteratur eller faglitteratur. Utlån er en hendelse og må ikke tolkes som antall lesere.",
+      "source_urls": [
+        "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/kulturtilbod"
+      ],
+      "anchor": "Tabell 3, linje 124–132",
+      "assessment": "Fire kategorier for barne-/voksenbøker og skjønn-/faglitteratur. Lydbøker, e-bøker og film står separat. Utlån er ikke unike lesere.",
+      "status": "supported",
+      "linked_series_ids": [
+        "kultur-bokutlaan-barn-fag-2023-2025",
+        "kultur-bokutlaan-barn-skjonn-2023-2025",
+        "kultur-bokutlaan-voksne-fag-2023-2025",
+        "kultur-bokutlaan-voksne-skjonn-2023-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:boliglaan-rentebinding",
+      "claim_at_review": "SSBs rentestatistikk skiller flytende og fast rente etter gjenstående bindingstid rundt tremånedersgrensen. Rammelån inngår i flytende rente.",
+      "source_urls": [
+        "https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/renter-i-banker-og-kredittforetak"
+      ],
+      "anchor": "Tabell 3, linje 159–178",
+      "assessment": "Inntil tre måneder klassifiseres som flytende, over tre som fast; rammelån inkludert i flytende for totale boliglån.",
+      "status": "supported",
+      "linked_series_ids": [
+        "rente-nye-fast-2026m09-m10",
+        "rente-nye-flytende-2026m09-m10",
+        "rente-utestaaende-fast-2026m09-m10",
+        "rente-utestaaende-flytende-2026m09-m10"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:dem-levendefodt",
+      "claim_at_review": "Barn som viser livstegn ved fødselen. Antall levendefødte barn er ikke det samme som antall fødsler, fordi én fødsel kan omfatte flere barn.",
+      "source_urls": [
+        "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/fodte"
+      ],
+      "anchor": "Definisjoner, linje 433–435; tabell 2, 119–121",
+      "assessment": "Livstegn ved fødsel er kriterium; antall levendefødte skiller seg fra antall fødsler.",
+      "status": "supported",
+      "linked_series_ids": [
+        "dem-fodte-q3-2025-2026",
+        "dem-gutter-2015-2025",
+        "dem-jenter-2015-2025",
+        "dem-levendefodte-2015-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:kulturbarometer-scenekunst",
+      "claim_at_review": "Kulturbarometeret skiller teater, musikal eller revy fra opera og ballett eller danseforestillinger. En person kan ha brukt flere av tilbudene; prosentandelene skal ikke summeres.",
+      "source_urls": [
+        "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/"
+      ],
+      "anchor": "Tabell 1, linje 88–94",
+      "assessment": "Separate andeler for teater/musikal/revy, opera og dans. Gruppene er ikke gjensidig utelukkende.",
+      "status": "supported",
+      "linked_series_ids": [
+        "kulturbarometer-dans-2016-2025",
+        "kulturbarometer-medlem-teater-1991-2025",
+        "kulturbarometer-opera-2016-2025",
+        "kulturbarometer-teater-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-investeringer",
+      "claim_at_review": "Investeringene i 2025 var 2 571 492 tusen kroner. Tabell 3 skiller produksjonsanlegg, distribusjonsanlegg og andre investeringer.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/"
+      ],
+      "anchor": "Tabell 3, linje 152–156; hovedtall linje 98",
+      "assessment": "2025-total 2 571 492 tusen kroner. Delposter produksjon, distribusjon, øvrige summerer eksakt til total; 2023-investeringstall publisert 23.10.2025.",
+      "status": "supported",
+      "linked_series_ids": [
+        "fjernvarme-investeringer-2016-2025",
+        "fjernvarme-investeringer-andre-2016-2025",
+        "fjernvarme-investeringer-distribusjon-2016-2025",
+        "fjernvarme-investeringer-produksjon-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:utd-studentbestand",
+      "claim_at_review": "Registrerte studenter per 1. oktober; permisjon og doktorgradsprogram er utelatt fra denne statistikken.",
+      "source_urls": [
+        "https://www.ssb.no/utdanning/hoyere-utdanning/statistikk/studenter-i-universitets-og-hogskoleutdanning"
+      ],
+      "anchor": "Innledning, linje 79–87",
+      "assessment": "Registrert per 1. oktober; permisjon og doktorgradsprogram ikke inkludert. Gradsstudenter i utlandet inngår i utenlandskategorien.",
+      "status": "supported",
+      "linked_series_ids": [
+        "utd-student-alle-2015-2025",
+        "utd-student-kvinner-2015-2025",
+        "utd-student-menn-2015-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-levert-2025",
+      "claim_at_review": "I 2025 ble det levert 6 578 GWh fjernvarme til forbrukere i Norge. SSB oppgir at tjenesteytende virksomheter mottok 52,5 prosent og husholdninger 28,3 prosent av leveransene.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/"
+      ],
+      "anchor": "Hovedtall, linje 88–98; tabell 1, linje 119–123",
+      "assessment": "6 578 GWh, tjenesteyting 52,5 %, husholdninger 28,3 %. Avrundede andeler skal ikke tvangssummeres.",
+      "status": "supported",
+      "linked_series_ids": [
+        "fjernvarme-levert-2016-2025",
+        "fjernvarme-levert-husholdning-2016-2025",
+        "fjernvarme-levert-industri-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:helse-pasient-antall",
+      "claim_at_review": "En person kan forekomme på flere behandlingsnivåer. Antall pasienter må ikke summeres ukritisk med kontakter, opphold eller utskrivninger.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helsetjenester/statistikk/pasienter-pa-sykehus"
+      ],
+      "anchor": "Tabell 1, fotnote 1, linje 97; definisjoner 124–127",
+      "assessment": "Samme person kan behandles på flere nivåer. Pasienter, opphold og oppholdsdøgn har ulike telleenheter.",
+      "status": "supported",
+      "linked_series_ids": [
+        "helse-pasient-somatikk-alle-2024-2025",
+        "helse-pasient-somatikk-kvinner-2024-2025",
+        "helse-pasient-somatikk-menn-2024-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    }
+  ]
+}

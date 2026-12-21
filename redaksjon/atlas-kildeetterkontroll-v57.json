@@ -1,0 +1,42 @@
+{
+  "schema": "paradisavisa.atlas-source-recheck.v1",
+  "checked_at": "2026-12-20",
+  "entries": [
+    {
+      "candidate_id": "samfunnsatlas:nr-09174-omfang",
+      "previous_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/statbank/table/09174",
+          "supports": "Tabellens tittel og katalogopplysninger",
+          "access": "search_excerpt"
+        }
+      ],
+      "previous_summary": "Tabellens offentlige katalog identifiserer lønn, sysselsetting og produktivitet etter næring og år 1970–2025. Det fullstendige datauttrekket var utilgjengelig; ikke registrert som importerte observasjoner.",
+      "previous_checked_at": "2026-12-15",
+      "new_sources": [
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/en/statbank1/table/09174",
+          "supports": "Lesbar engelsk variabel- og metadatavisning: tabell 09174, 1970–2025, 20 innholdsvariabler, 56 år og 51 næringsvalg; oppdatert 28.05.2026. Fotnote: tall etter 2023 er foreløpige. Ikke datauttrekk.",
+          "access": "full_text"
+        },
+        {
+          "publisher": "SSB",
+          "url": "https://www.ssb.no/historisk-statistikk/statistikkbanktabeller-med-lange-tidsserier",
+          "supports": "Årlig nasjonalregnskap, katalogpost 09174 fra 1970.",
+          "access": "full_text"
+        }
+      ],
+      "new_summary": "SSBs lesbare variabel- og metadatavisning for tabell 09174 dokumenterer lønn, sysselsetting og produktivitet etter næring og år 1970–2025. Visningen angir 20 innholdsvariabler, 56 år og 51 næringsvalg. Tall etter basisåret 2023 er foreløpige. Dette dokumenterer tabellens omfang, ikke et datauttrekk; ingen observasjoner er importert fra tabellen.",
+      "scope": "metadata_only",
+      "source_sections": [
+        "Engelsk tabellside 09174: About table, Updated, Unit, Choose variables, Footnotes.",
+        "Norsk katalog: 10. Nasjonalregnskap og konjunkturer, Årlig nasjonalregnskap."
+      ],
+      "source_updated_at": "2026-05-28",
+      "observations_imported": 0
+    }
+  ],
+  "policy": "Fulltekstklassifisering gjelder den lesbare metadata-/variabelvisningen og katalogteksten, ikke statistiske celler. Kildebelegg for kandidatens omfangspåstand er dokumentert; ingen nye data, redaksjonell godkjenning eller AHA-analyse."
+}
