@@ -1,0 +1,470 @@
+{
+  "schema": "paradisavisa.atlas-claim-review.v1",
+  "checked_at": "2026-12-21",
+  "base_commit": "d37c65f4da780141c6ac551e96e15cc1af9ad346",
+  "registry_blob_sha": "6b77a0654aebac926873dd1276a99a5e6bd87303",
+  "statistics_blob_sha": "fc8008811090f05aaaf8c22914f41811328314aa",
+  "scope": "queue_candidates_151_to_175",
+  "review_method": "Lesbare primærkilder fra SSB, FHI, FIFA og UNHCR åpnet og kontrollert 21.12.2026. Linjeankere viser nettvisning, ikke arkivert original. Ingen AHA-motorkall.",
+  "limitations": [
+    "Ingen originale nettresponsbytes eller SHA-256.",
+    "Ingen fullstendig cellekontroll av statistikkserier.",
+    "Ingen rettighetskontroll eller redaksjonell godkjenning.",
+    "Ingen endring av kandidatregister eller statistikkverdier."
+  ],
+  "entries": [
+    {
+      "candidate_id": "sportsstatistikk:idrett-medlemskap-ungdom-2025",
+      "claim_at_review": "SSBs 2025-rad viser 186 012 medlemskap for gutter og 134 656 for jenter i aldersgruppen 13–19 år.",
+      "source_urls": [
+        "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/idrett-og-friluftsliv/tabeller/tabell-1-antall-idrettslag-og-medlemskap-etter-idrettskrets"
+      ],
+      "anchor": "Tabell 1, 2025-rad, l.97; fotnote 1, l.113",
+      "assessment": "186012 og 134656 bekreftet; sum 320668 medlemskap, ikke unike ungdommer.",
+      "status": "supported",
+      "linked_series_ids": [
+        "idrett-kvinner-13-19-2018-2025",
+        "idrett-menn-13-19-2018-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:dem-fruktbarhet",
+      "claim_at_review": "Et hypotetisk periodemål for antall levendefødte barn per kvinne dersom periodens aldersspesifikke fødselsrater gjelder gjennom hele den fødedyktige alderen. Ikke et faktisk fullført barnetall.",
+      "source_urls": [
+        "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/fodte"
+      ],
+      "anchor": "Definisjoner, l.422–424",
+      "assessment": "Periodemål for kvinner 15–49 år under antakelse om uendrede aldersrater og ingen dødsfall; 2025 SFT 1,48 (tabell 1).",
+      "status": "supported",
+      "linked_series_ids": [
+        "dem-sft-2015-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:kulturbarometer-utvalg",
+      "claim_at_review": "Kulturbarometeret er en spørreundersøkelse om kulturbruk, fra 2021 med et hovedutvalg på 6 000 personer fra ni år og oppover. Utvalgsestimater må skilles fra institusjonenes registrerte besøkstall.",
+      "source_urls": [
+        "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/"
+      ],
+      "anchor": "Datagrunnlag, l.373–378",
+      "assessment": "6000 personer fra 9 år i hovedutvalget fra 2021; uttrukket utvalg er ikke antall respondenter.",
+      "status": "supported",
+      "linked_series_ids": [
+        "kulturbarometer-medlem-kunstforening-1991-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:unhcr-flyktningstatistikk",
+      "claim_at_review": "UNHCRs statistiske kategori omfatter personer anerkjent etter relevante internasjonale, regionale eller nasjonale beskyttelsesordninger. Den må leses med den konkrete tabellens avgrensning.",
+      "source_urls": [
+        "https://www.unhcr.org/refugee-statistics/methodology/definition"
+      ],
+      "anchor": "Who is included, l.61–63",
+      "assessment": "Flere beskyttelsesordninger, også midlertidig og komplementær beskyttelse; flyktningbefolkningen inkluderer også refugee-like situations.",
+      "status": "supported",
+      "linked_series_ids": [
+        "global-flyktninger-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-brenselinnsats",
+      "claim_at_review": "SSBs tabell 4 viser 8 905,4 GWh i samlet brensels- og energiinnsats i 2025. Dette er et innsatsmål og ikke levert fjernvarme.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/"
+      ],
+      "anchor": "Tabell 4, l.170–172",
+      "assessment": "8905,4 GWh tilført energi i 2025. Ikke levert varme.",
+      "status": "supported",
+      "linked_series_ids": [
+        "fjernvarme-brenselinnsats-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-nettoproduksjon",
+      "claim_at_review": "SSBs fjernvarmebalanse skiller bruttoproduksjon av varmt vann og damp fra nettoproduksjon etter fratrekk for varme levert til elektrisitetsproduksjon. I 2025 var nettoproduksjonen 7 475 GWh.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/"
+      ],
+      "anchor": "Tabell 2, l.115–118",
+      "assessment": "7908 minus 433 gir 7475 GWh netto i 2025.",
+      "status": "supported",
+      "linked_series_ids": [
+        "fjernvarme-nettoproduksjon-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:helse-avtalte-aarsverk",
+      "claim_at_review": "Avtalt arbeidstid omregnes til heltidsstillinger. Dette er ikke det samme som faktisk utførte arbeidstimer eller antall ansatte.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester"
+      ],
+      "anchor": "Tabell 1, fotnote 3, l.110; definisjoner l.349",
+      "assessment": "Referanseuke og avtalt, ikke utført, arbeidstid bekreftet; fullstendig omregningsdefinisjon for omsorgsårsverk må kontrolleres særskilt. Metodeendring fra 2020.",
+      "status": "partial",
+      "linked_series_ids": [
+        "helse-omsorg-aarsverk-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:realloenn",
+      "claim_at_review": "Reallønnsutvikling sammenholder lønnsutviklingen med prisutviklingen. Et aggregert mål gir ikke den enkelte husholdningens utvikling i disponibel inntekt.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn/artikler/hoyest-lonnsvekst-i-toppen"
+      ],
+      "anchor": "Artikkel, l.83–89",
+      "assessment": "SSB sammenholder foreløpig nominell årslønnsvekst med KPI. Individuell disponibel inntekt avhenger også av andre forhold.",
+      "status": "supported",
+      "linked_series_ids": [
+        "historisk-realloenn-vekst-2008-2013-kildeutgave"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:idrett-medlemskap-ssb-serie",
+      "claim_at_review": "SSBs oversikt summerer klubbmedlemskap. Samme person kan ha flere medlemskap. Serien skal bevares med sin egen kilde og årsetikett, ikke blandes ukritisk med NIFs årsrapporter.",
+      "source_urls": [
+        "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/idrett-og-friluftsliv/tabeller/tabell-1-antall-idrettslag-og-medlemskap-etter-idrettskrets"
+      ],
+      "anchor": "Tabell 1, fotnote 1–2, l.113–114",
+      "assessment": "Klubbmedlemskap kan dobbelttelle personer; årgangene 2015, 2016, 2017 og 2019 er korrigert. Behold kildeutgave separat.",
+      "status": "supported",
+      "linked_series_ids": [
+        "idrett-medlemskap-2018-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-gjennomsnittspris",
+      "claim_at_review": "SSB oppgir en gjennomsnittspris på 95,8 øre per kWh uten merverdiavgift i 2025. Det nasjonale gjennomsnittet er ikke en bestemt kundes tariff.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/"
+      ],
+      "anchor": "Tabell 3, l.147",
+      "assessment": "95,8 øre/kWh ekskludert moms i 2025; nasjonalt aggregat, ikke kundetariff.",
+      "status": "supported",
+      "linked_series_ids": [
+        "fjernvarme-pris-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:inntekt-eu-forbruksenhet",
+      "claim_at_review": "Husholdningsinntekt deles på en vekt: 1 for første voksne, 0,5 for øvrige voksne og 0,3 for barn under 17 år. Målet tar hensyn til stordriftsfordeler i husholdningen.",
+      "source_urls": [
+        "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger"
+      ],
+      "anchor": "Definisjoner, l.340–344",
+      "assessment": "SSBs EU-vekter 1, 0,5 og 0,3 for barn under 17; eksempel to voksne og to barn gir 2,1 enheter.",
+      "status": "supported",
+      "linked_series_ids": [
+        "ifh-median-eu-2023-2024"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:kpi-referanseaar-2025",
+      "claim_at_review": "SSBs historiske KPI-serie har årsgjennomsnittet for 2025 som referanseverdi 100. Et indeksnivå uttrykker et relativt prisnivå, ikke prosentvis prisvekst i et enkelt år.",
+      "source_urls": [
+        "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen"
+      ],
+      "anchor": "Tabell 3, l.235–239",
+      "assessment": "2025=100 for årsgjennomsnittet, ikke hver måned. November 2026 nivå 104,2 (tabell 1), tolvmånedersvekst 3,3 prosent.",
+      "status": "supported",
+      "linked_series_ids": [
+        "kpi-aar-2015-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:raa-doedsrate",
+      "claim_at_review": "Antall døde per 1 000 middelfolkemengde er et samlet forholdstall som ikke aldersstandardiserer befolkningen. Det må ikke leses som den individuelle risikoen for en person i en bestemt aldersgruppe.",
+      "source_urls": [
+        "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode"
+      ],
+      "anchor": "Tabell 2, l.111–115; tabell 3, l.133–153",
+      "assessment": "Rå dødsrate 8,0 per 1000 i 2025; aldersspesifikke rater presenteres separat per 100000.",
+      "status": "supported",
+      "linked_series_ids": [
+        "raa-doedsrate-1985-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-vm-1998-format",
+      "claim_at_review": "VM i Frankrike i 1998 var første sluttspill med 32 lag. Utvidelsen gir historisk kontekst for overgangen til 48 lag i 2026.",
+      "source_urls": [
+        "https://inside.fifa.com/en/tournaments/mens/worldcup/2018russia/news/32-days-to-go-france-1998-opens-its-arms-wide"
+      ],
+      "anchor": "FIFA-artikkel 13.05.2018, l.38–40",
+      "assessment": "Første VM med 32 lag i 1998, mot 24 siden 1982.",
+      "status": "supported",
+      "linked_series_ids": [
+        "vm-lag-milepaeler"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-vm-2022-format",
+      "claim_at_review": "VM i Qatar i 2022 hadde 32 deltakende lag og 64 kamper. Det gir et dokumentert historisk sammenligningsgrunnlag for turneringsutvidelsen i 2026.",
+      "source_urls": [
+        "https://inside.fifa.com/organisation/president/news/fifa-president-congratulates-32-participating-nations-for-qatar-2022"
+      ],
+      "anchor": "FIFA-artikkel 14.06.2022, tittel og l.87",
+      "assessment": "32 kvalifiserte lag og finalen som kamp nummer 64.",
+      "status": "supported",
+      "linked_series_ids": [
+        "vm-lag-milepaeler"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:unhcr-asylsoekere",
+      "claim_at_review": "UNHCR bruker kategorien asylsøkere om personer som har søkt internasjonal beskyttelse og fortsatt venter på avgjørelse om flyktningstatus.",
+      "source_urls": [
+        "https://www.unhcr.org/refugee-statistics/methodology/definition"
+      ],
+      "anchor": "Definisjoner, l.65",
+      "assessment": "Søkt internasjonal beskyttelse og statuskrav ennå ikke avgjort.",
+      "status": "supported",
+      "linked_series_ids": [
+        "global-asylsoekere-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-nettap",
+      "claim_at_review": "SSB registrerer distribusjonstap separat fra nettoproduksjon og levert varme. I 2025 var rapportert nettap 898 GWh. Dette er en nasjonal årsverdi, ikke tap ved et bestemt rørbrudd.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/"
+      ],
+      "anchor": "Tabell 2, l.118–120",
+      "assessment": "898 GWh nettap. 7475−898=6577 mens levert er 6578; differanse på 1 GWh for avrundede tabellverdier. Behold originalverdier.",
+      "status": "supported",
+      "linked_series_ids": [
+        "fjernvarme-nettap-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-vm-2026-format",
+      "claim_at_review": "FIFA innførte 48 lag fordelt på 12 grupper med fire lag i VM 2026. Formatet har 104 kamper, mot 64 i VM 2022.",
+      "source_urls": [
+        "https://gpcustomersupportfwc2026.tickets.fifa.com/hc/en-gb/articles/28784798873117-10-What-is-the-format-for-the-FIFA-World-Cup-2026-tournament",
+        "https://inside.fifa.com/strategic-objectives-2023-2027/goal-9",
+        "https://inside.fifa.com/organisation/president/news/fifa-president-congratulates-32-participating-nations-for-qatar-2022"
+      ],
+      "anchor": "FIFA format l.26–36; strategimål 9 l.65; 2022-artikkel l.87",
+      "assessment": "48 lag, 12 grupper på fire, 104 kamper; 64 i 2022.",
+      "status": "supported",
+      "linked_series_ids": [
+        "vm-lag-milepaeler"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:idrett-arrangement-kulturbarometer",
+      "claim_at_review": "Kulturbarometeret registrerer andelen fra ni år og oppover som har besøkt idrettsarrangementer de siste tolv månedene. Publikumsbruk er en annen størrelse enn medlemskap og egenaktivitet.",
+      "source_urls": [
+        "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/"
+      ],
+      "anchor": "Tabell 1, l.85–101",
+      "assessment": "49 prosent i 2025, aldersgruppe 9 år og eldre, siste tolv måneder; publikum ikke egenaktivitet.",
+      "status": "supported",
+      "linked_series_ids": [
+        "kulturbarometer-idrettsarrangement-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:unhcr-idmc-kilder",
+      "claim_at_review": "UNHCR bruker IDMCs globale statistikk for personer internt fordrevet av konflikt og vold. Dette er et annet dekningsgrunnlag enn bare personer som får direkte bistand fra UNHCR.",
+      "source_urls": [
+        "https://www.unhcr.org/refugee-statistics/methodology/data-content"
+      ],
+      "anchor": "Data content l.63–68; Definition l.67–68",
+      "assessment": "IDMCs globale konfliktrelaterte tall skilles fra UNHCRs egen avgrensning for bistand/beskyttelse.",
+      "status": "supported",
+      "linked_series_ids": [
+        "global-internfordrevne-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:kulturbarometer-bibliotek",
+      "claim_at_review": "I 2025 oppga 49 prosent av personer fra ni år og oppover at de hadde brukt folkebiblioteket i løpet av de foregående tolv månedene. Dette er en andel personer, ikke antall utlån.",
+      "source_urls": [
+        "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/"
+      ],
+      "anchor": "Tabell 1, l.85–91",
+      "assessment": "49 prosent i 2025, personer 9 år og eldre siste tolv måneder; ikke utlån.",
+      "status": "supported",
+      "linked_series_ids": [
+        "kulturbarometer-bibliotek-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-nettlengde",
+      "claim_at_review": "SSBs rapporterte lengde på distribusjonsnettet økte fra 1 897,8 km i 2016 til 2 327,3 km i 2025. Dette er nasjonale statistikkverdier, ikke en kartlegging av enkelte lokale rørnett.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/"
+      ],
+      "anchor": "Tabell 3, l.144–151",
+      "assessment": "1897,8 km i 2016 og 2327,3 km i 2025.",
+      "status": "supported",
+      "linked_series_ids": [
+        "fjernvarme-nettlengde-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-salgsinntekter",
+      "claim_at_review": "SSB oppgir 6 471 528 tusen kroner i salgsinntekter for 2025. Beløpene i serien er nominelle, ikke prisjusterte.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/"
+      ],
+      "anchor": "Tabell 3, l.144–146",
+      "assessment": "6471528 tusen kroner i 2025. Beløpet er oppgitt uten prisjustering.",
+      "status": "supported",
+      "linked_series_ids": [
+        "fjernvarme-salgsinntekter-2016-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-kreft-prevalens",
+      "claim_at_review": "Personer som fortsatt lever etter tidligere kreftdiagnose på en referansedato; ikke nødvendigvis personer med aktiv sykdom.",
+      "source_urls": [
+        "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/"
+      ],
+      "anchor": "FHI Nyrekreft, l.24–25",
+      "assessment": "10286 kreftoverlevere per 31.12.2025 bekreftet. Kilden gir eksempel, men ikke eksplisitt generell prevalensdefinisjon; metodegrunnlag kreves.",
+      "status": "partial",
+      "linked_series_ids": [
+        "folkehelse-nyre-prevalens-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:helse-spesialist-omfang",
+      "claim_at_review": "SSBs virksomhetsstatistikk dekker blant annet somatikk, psykisk helsevern, rusbehandling og ambulanse, inkludert avtalebaserte private tilbydere.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helsetjenester/statistikk/spesialisthelsetjenesten"
+      ],
+      "anchor": "Omfang, l.294–296",
+      "assessment": "Somatikk, psykisk helsevern, rus, ambulanse, rehabilitering og avtalebaserte private virksomheter.",
+      "status": "supported",
+      "linked_series_ids": [
+        "helse-spesialist-kostnad-2024-2025"
+      ],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    }
+  ]
+}
