@@ -25,11 +25,13 @@ on:
       - 'scripts/atlas-review-queue.mjs'
       - 'scripts/planlegg-atlas-fagkontroll.mjs'
       - 'tests/atlas-review-queue.test.mjs'
+      - 'tests/atlas-review-journals.test.mjs'
+      - 'redaksjon/atlas-fagkontroll-v*-pulje-*.json'
       - 'tests/nyhetsstats-aha-kontekst.test.mjs'
       - '.github/workflows/aha-redaksjonsbro.yml'
   push:
     branches: [main]
-    paths: ['scripts/aha-redaksjonsbro.mjs', 'scripts/motta-aha-redaksjonsresultat.mjs', 'scripts/importer-aha-redaksjonsresultat.mjs', 'tests/aha-redaksjonsretur.test.mjs', 'scripts/analyser-atlaskilde.mjs', 'tests/aha-redaksjonsbro.test.mjs', 'tests/kategoriatlas.test.mjs', 'tests/kategoriatlas-kandidater.test.mjs', 'scripts/atlas-kunnskapsregister.mjs', 'scripts/atlas-source-hash.mjs', 'atlas-redaksjon*', 'tests/atlas-redaksjon.test.mjs', 'scripts/godkjenn-atlaskandidat.mjs', 'scripts/verifiser-atlasforslag.mjs', 'tests/atlas-kunnskapsregister.test.mjs', 'kategoriatlas*', 'nyhetsstats*', 'tests/nyhetsstats-atlas.test.mjs', 'tests/kategoriatlas-statistikk.test.mjs', 'tests/fjernvarmebalanse.test.mjs', 'tests/nyhetsstats-aha-kontekst.test.mjs', 'scripts/atlas-review-queue.mjs', 'scripts/planlegg-atlas-fagkontroll.mjs', 'tests/atlas-review-queue.test.mjs']
+    paths: ['scripts/aha-redaksjonsbro.mjs', 'scripts/motta-aha-redaksjonsresultat.mjs', 'scripts/importer-aha-redaksjonsresultat.mjs', 'tests/aha-redaksjonsretur.test.mjs', 'scripts/analyser-atlaskilde.mjs', 'tests/aha-redaksjonsbro.test.mjs', 'tests/kategoriatlas.test.mjs', 'tests/kategoriatlas-kandidater.test.mjs', 'scripts/atlas-kunnskapsregister.mjs', 'scripts/atlas-source-hash.mjs', 'atlas-redaksjon*', 'tests/atlas-redaksjon.test.mjs', 'scripts/godkjenn-atlaskandidat.mjs', 'scripts/verifiser-atlasforslag.mjs', 'tests/atlas-kunnskapsregister.test.mjs', 'kategoriatlas*', 'nyhetsstats*', 'tests/nyhetsstats-atlas.test.mjs', 'tests/kategoriatlas-statistikk.test.mjs', 'tests/fjernvarmebalanse.test.mjs', 'tests/nyhetsstats-aha-kontekst.test.mjs', 'scripts/atlas-review-queue.mjs', 'scripts/planlegg-atlas-fagkontroll.mjs', 'tests/atlas-review-queue.test.mjs', 'tests/atlas-review-journals.test.mjs', 'redaksjon/atlas-fagkontroll-v*-pulje-*.json']
 permissions:
   contents: read
 jobs:
@@ -40,4 +42,4 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test tests/kategoriatlas.test.mjs tests/aha-redaksjonsbro.test.mjs tests/atlas-kunnskapsregister.test.mjs tests/kategoriatlas-kandidater.test.mjs tests/nyhetsstats-atlas.test.mjs tests/kategoriatlas-statistikk.test.mjs tests/nyhetsstats-aha-kontekst.test.mjs tests/aha-redaksjonsretur.test.mjs tests/atlas-redaksjon.test.mjs tests/fjernvarmebalanse.test.mjs tests/publisering-klisjemeter.test.cjs scripts/publisering-redaksjon.test.cjs tests/atlas-review-queue.test.mjs
+      - run: node --test tests/kategoriatlas.test.mjs tests/aha-redaksjonsbro.test.mjs tests/atlas-kunnskapsregister.test.mjs tests/kategoriatlas-kandidater.test.mjs tests/nyhetsstats-atlas.test.mjs tests/kategoriatlas-statistikk.test.mjs tests/nyhetsstats-aha-kontekst.test.mjs tests/aha-redaksjonsretur.test.mjs tests/atlas-redaksjon.test.mjs tests/fjernvarmebalanse.test.mjs tests/publisering-klisjemeter.test.cjs scripts/publisering-redaksjon.test.cjs tests/atlas-review-queue.test.mjs tests/atlas-review-journals.test.mjs
