@@ -1,0 +1,3 @@
+# V35 – Medier24 og kontekstkontroll
+
+V34 merget 0e17a9b6808b50d1e9c4a44f66db974f2a4ebb65. Fire åpne Medier24-kommentarer av Hanne McBride, med byline, rolle og dato kontrollert på originalsidene. To målt, to i kø. Samme register og seks kildeidentitetskontroller. Ingen uavhengig transkripsjonskontroll; direkte sitater adskilt, ingen fulltekst lagret. Én tidligere kontekstkontroll avsluttet på Dagsavisens Heia Jensen; ordtak klassifisert som eget konvensjonelt retorisk uttrykk. Historiske vurderinger bevart. Totalt 29 åpne artikler, 27 kandidatmålt, 18163 ord egen tekst, 12 automatiske treff; elleve gjennomgått og tre bekreftet. Hovedutvalg 11/100, supplement 16 målt. Ingen betalingsmur eller rangering. V33 offentlig produksjonskontroll avbrutt, CI for V35 gjenstår.
