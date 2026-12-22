@@ -3,7 +3,7 @@
   "checked_date": "2026-12-13",
   "register_revision": "a7028ea78508f0caaa159592fc01ab90c65ded91",
   "register_blob": "b28c0db8cce834cb52b4e1fb01b8e2672aa6afaa",
-  "method": "Manuell pilot fra to åpne originalartikler; ingress, gjentatte uthevede sitater, bildebeskrivelser og relaterte lenker utelatt; direkte sitater adskilt. Kandidatberegning med reimplementerte token- og overlappsregler, ikke uavhengig motorkontroll. Ingen fulltekst lagret. Ingen kontekstbekreftelse ennå. V19: fem åpne artikler tilføyd med samme manuelle metode. Direkte sitater og uthevede gjentakelser skilt ut; overskrifter separat. Ingen uavhengig gjennomkjøring av originalteksten. V20: en ABC Nyheter-kommentar. Direkte eller typografisk adskilte sitater i sitatfelt; indirekte referat i egen tekst. Punktliste med bokreferat i egen tekst. Ikke uavhengig motorkontroll. V22: to supplerende åpne kommentarer, manuelt avgrenset fra tilgjengelige originalsideuttrekk. Nyhetsbrevsidebokser, bildetekster, ingress, lenkelister og mellomtitler utelatt. Direkte utsagn og plakattekst skilt ut. Sitert tittel og ordomtale kan fortsatt stå i egen tekst som kandidater til kontekstkontroll. Ikke direkte uavhengig motorkontroll. V23: én Vårt Land-kommentar, brødtekstavsnitt fra originalsideuttrekk. Ingress, bildebeskrivelse, mellomtitler (inkludert gjentatt utheving) og forfatterbiografi utelatt. Ingen direkte sitater i avgrenset tekst. Foreløpig beregnet med reimplementerte regler; separat lokalt verktøy for faktisk motor etablert, ikke kjørt på ekstern originaltekst. V24: to målinger med de kildeidentiske kjernefunksjonene createMatcher og measure (og matcherens hjelpefunksjoner), kontrollert ordrett mot fast GitHub-commit før kjøring med hele registeret. Modulfilene ble ikke lastet som Node-moduler; originalteksten er manuelt avgrenset, ikke uavhengig innhentet. Journalisten: hovedkommentar, ikke tilleggsseksjoner. ABC: brødtekst, uten faktaboks og uthevede gjentakelser. V25, 14.12.2026: tre Dagsavisen-ledere med ordrett kildekontrollerte kjernefunksjoner; brødtekst manuelt avgrenset, sitater adskilt. Ingen uavhengig ny originalinnhenting eller fulltekstlagring. V27: én kommentar med kildeidentiske kjernefunksjoner; manuelt avgrenset originaltekst. Separat parallelltest mot ny AHA-blob, ikke importert. V28: to ABC-kommentarer med kildeidentiske kjernefunksjoner og manuell tekstavgrensning; separat AHA-parallellberegning, ikke registerimport. V30: to forskning.no-kommentarer beregnet med kildeidentiske kjernefunksjoner på manuelt transkribert og avgrenset tekst. V33: to åpne Dagsavisen-ledere fra arkivet, manuelt avgrenset tekst og kildeidentiske kjernefunksjoner. Ingen originaltekst lagret. Aktivt utvalg kun åpne kilder. V34: to nye åpne redaktørkommentarer og ny fullstendig avgrensning av Heia Jensen etter påvist avkorting i V33. Tidligere måling bevart i Git og korrigering dokumentert med snapshotblob. Kildeidentiske kjernefunksjoner; manuelt tekstuttrekk, ingen fulltekstlagring. V35: to åpne Medier24-kommentarer med kildeidentiske kjernefunksjoner og manuell tekstavgrensning. Ingen fulltekstlagring. V36: to åpne Medier24-kommentarer, kildeidentiske kjernefunksjoner, manuelt avgrenset tekst. Historisk register uendret.",
+  "method": "Manuell pilot fra to åpne originalartikler; ingress, gjentatte uthevede sitater, bildebeskrivelser og relaterte lenker utelatt; direkte sitater adskilt. Kandidatberegning med reimplementerte token- og overlappsregler, ikke uavhengig motorkontroll. Ingen fulltekst lagret. Ingen kontekstbekreftelse ennå. V19: fem åpne artikler tilføyd med samme manuelle metode. Direkte sitater og uthevede gjentakelser skilt ut; overskrifter separat. Ingen uavhengig gjennomkjøring av originalteksten. V20: en ABC Nyheter-kommentar. Direkte eller typografisk adskilte sitater i sitatfelt; indirekte referat i egen tekst. Punktliste med bokreferat i egen tekst. Ikke uavhengig motorkontroll. V22: to supplerende åpne kommentarer, manuelt avgrenset fra tilgjengelige originalsideuttrekk. Nyhetsbrevsidebokser, bildetekster, ingress, lenkelister og mellomtitler utelatt. Direkte utsagn og plakattekst skilt ut. Sitert tittel og ordomtale kan fortsatt stå i egen tekst som kandidater til kontekstkontroll. Ikke direkte uavhengig motorkontroll. V23: én Vårt Land-kommentar, brødtekstavsnitt fra originalsideuttrekk. Ingress, bildebeskrivelse, mellomtitler (inkludert gjentatt utheving) og forfatterbiografi utelatt. Ingen direkte sitater i avgrenset tekst. Foreløpig beregnet med reimplementerte regler; separat lokalt verktøy for faktisk motor etablert, ikke kjørt på ekstern originaltekst. V24: to målinger med de kildeidentiske kjernefunksjonene createMatcher og measure (og matcherens hjelpefunksjoner), kontrollert ordrett mot fast GitHub-commit før kjøring med hele registeret. Modulfilene ble ikke lastet som Node-moduler; originalteksten er manuelt avgrenset, ikke uavhengig innhentet. Journalisten: hovedkommentar, ikke tilleggsseksjoner. ABC: brødtekst, uten faktaboks og uthevede gjentakelser. V25, 14.12.2026: tre Dagsavisen-ledere med ordrett kildekontrollerte kjernefunksjoner; brødtekst manuelt avgrenset, sitater adskilt. Ingen uavhengig ny originalinnhenting eller fulltekstlagring. V27: én kommentar med kildeidentiske kjernefunksjoner; manuelt avgrenset originaltekst. Separat parallelltest mot ny AHA-blob, ikke importert. V28: to ABC-kommentarer med kildeidentiske kjernefunksjoner og manuell tekstavgrensning; separat AHA-parallellberegning, ikke registerimport. V30: to forskning.no-kommentarer beregnet med kildeidentiske kjernefunksjoner på manuelt transkribert og avgrenset tekst. V33: to åpne Dagsavisen-ledere fra arkivet, manuelt avgrenset tekst og kildeidentiske kjernefunksjoner. Ingen originaltekst lagret. Aktivt utvalg kun åpne kilder. V34: to nye åpne redaktørkommentarer og ny fullstendig avgrensning av Heia Jensen etter påvist avkorting i V33. Tidligere måling bevart i Git og korrigering dokumentert med snapshotblob. Kildeidentiske kjernefunksjoner; manuelt tekstuttrekk, ingen fulltekstlagring. V35: to åpne Medier24-kommentarer med kildeidentiske kjernefunksjoner og manuell tekstavgrensning. Ingen fulltekstlagring. V36: to åpne Medier24-kommentarer, kildeidentiske kjernefunksjoner, manuelt avgrenset tekst. Historisk register uendret. V40: én Dagsavisen-kommentar fra ferskt originalsideuttrekk, målt med faktisk register og kildefunksjoner i JS, manuell avgrensning, ikke uavhengig kontrollert. Ingen fulltekst lagret.",
   "articles": [
     {
       "url": "https://www.dagsavisen.no/kommentar/vi-kjopslar-ikke-om-norsk-statsborgerskap-frp/10680263",
@@ -844,6 +844,45 @@
       },
       "headline": {
         "words": 7,
+        "segments": 1,
+        "candidates": []
+      }
+    },
+    {
+      "url": "https://www.dagsavisen.no/kommentar/sa-ble-de-enige-til-slutt/10088867",
+      "medium": "Dagsavisen",
+      "genre": "Kommentar",
+      "status": "candidate_measurement",
+      "confirmed_editorial": null,
+      "checked_date": "2026-12-22",
+      "scope": "Originalsideuttrekk merket crawled today; fra første avsnitt til avslutningen, uten ingress, bilde, uthevet mellomtittel, lenkekort og nyhetsbrev. To direkte siterte politiske formuleringer separat; boktittel beholdt som omtale. Manuell avgrensning uten uavhengig kontroll.",
+      "engine_verification": {
+        "type": "exact_core_function_source",
+        "source_commit": "4b7f26358d155e407d8bebe25c48083e615ac713",
+        "matcher_blob": "985f291e483c61c80a8bce6723f0033108cb3d3c",
+        "adapter_blob": "ff1b8c8269c0b05270692ef5a00c9a1614d2ce9d"
+      },
+      "editorial": {
+        "words": 788,
+        "segments": 16,
+        "candidates": [
+          {
+            "entry_id": "kl-00844",
+            "segment": 12
+          },
+          {
+            "entry_id": "kl-00922",
+            "segment": 15
+          }
+        ]
+      },
+      "quotes": {
+        "words": 10,
+        "segments": 2,
+        "candidates": []
+      },
+      "headline": {
+        "words": 6,
         "segments": 1,
         "candidates": []
       }
