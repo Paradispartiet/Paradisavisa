@@ -1,0 +1,3 @@
+# V36 – fullført åpen Medier24-kø
+
+Bygger på V35 #583, head 357dd6fc2adeed8599c2978dbd60d6d6aa414db3; V35 CI avventer. To åpne kommentarer målt med uendret register og seks kildekontroller. Originalsidene dokumenterer rolle og dato. Manuell transkripsjon, ikke uavhengig kontrollert. Ingen fulltekst lagret. Kontekstkontroll av i skrivende stund avsluttet. Åtte observerte vendinger kontrollert isolert mot begge registre; kandidater for faglig vurdering, ikke automatisk innføring. Totalt 29 åpne artikler målt, 19355 ord, 12 kandidater og 12 vurdert. Ingen betalingsmur. CI gjenstår; PR stables på V35 inntil den er merget.
