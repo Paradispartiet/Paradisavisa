@@ -90,6 +90,51 @@
       "publisert_dato": "2026-12-22",
       "strom": "Nyhetshjul.json",
       "ingress": "Trygve Slagsvold Vedum og Kjersti Toppe vil ikke fortsette i dagens verv etter landsmøtet i april 2027. Flere politikere har åpnet for nye roller, men partiet har ennå ikke valgt en ny ledelse."
+    },
+    {
+      "id": "overflodens-fattigdom",
+      "tittel": "Overflodens fattigdom",
+      "kategori": "Forskning · Analyse",
+      "status": "publisert",
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "artikkel": "artikler/2026-12-22-overflodens-fattigdom.html",
+      "bilde": "Bilder/Artikler/2026-12-22-overflodens-fattigdom.webp",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-22-overflodens-fattigdom.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Viser gjentakelse og mengde i butikkhyllene.",
+            "opphav": "KI-generert redaksjonell illustrasjon, Paradisavisa",
+            "sha256": "379c1fdce6850a7aad09c7bdce1a8716a0a9bf294309ddb0a073aaa93b9ee543"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-22-overflodens-fattigdom-illustrasjon-1.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Viser håndarbeidet som kan forlenge brukstiden.",
+            "opphav": "KI-generert redaksjonell illustrasjon, Paradisavisa",
+            "sha256": "368d482f7edba0ea3b8ec7bf6390e6d9f120060d91cd28858868bf842da2dd4b"
+          }
+        ],
+        "statistikk": {
+          "status": "dokumentert",
+          "anker": "husholdningsavfall",
+          "begrunnelse": "SSBs mengder innsamlet husholdningsavfall i 2024 og 2025, med avgrensning mot ombruk.",
+          "kilder": [
+            "https://www.ssb.no/natur-og-miljo/avfall/statistikk/avfall-fra-hushalda"
+          ]
+        }
+      },
+      "publisert": true,
+      "publisert_dato": "2026-12-22",
+      "publisert_url": "artikler/2026-12-22-overflodens-fattigdom.html",
+      "geografi": "innenriks",
+      "strom": "Forskningshjul.json",
+      "ingress": "I butikken har hver ting en pris. Hjemme får noen av dem en historie. Til slutt havner mange i en avfallsstatistikk som forteller hva de veide, men ingenting om hvorfor vi en gang ville ha dem."
     }
   ]
 }
