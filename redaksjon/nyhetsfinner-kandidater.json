@@ -5,38 +5,61 @@
       "id": "2026-12-18-etterarbeid",
       "date": "2026-12-18",
       "note": "Import av to tidligere rapporter og oppfølgingsspor. Kildelenker er videreført som tips, ikke kontrollert i denne importen."
+    },
+    {
+      "id": "2026-12-21-nattrunde",
+      "date": "2026-12-21",
+      "note": "Kildegjennomgang 14.–20. desember; 8 eksisterende spor oppdatert, 4 nye. Primærkilder og uavhengig dekning der tilgjengelig. Status gjelder dokumentert hendelse, ikke publiseringsgodkjenning. NRK utilgjengelig; ingen komplett dekning av alle kilder. Ingen offentlig nyhetsstrøm endret."
     }
   ],
   "candidates": [
     {
       "id": "sosiale-medier-20261218",
-      "title": "Aldersgrense for sosiale medier",
+      "title": "Regjeringen legger frem lovforslag om aldersgrense i sosiale medier",
       "category": "Teknologi",
       "format": "nyhet",
       "found": "2026-12-18",
-      "round": "2026-12-18-etterarbeid",
+      "round": "2026-12-21-nattrunde",
       "kind": "mulig oppdatering",
-      "verification": "uavklart",
-      "next": "Undersøk lovforslag, alderskontroll og tidligere dekning.",
+      "verification": "delvis",
+      "next": "Kontroller Stortingets behandling, virkeområde, alderskontroll og uavhengig ekspertvurdering.",
       "sources": [
-        "https://www.regjeringen.no/no/dokumenter/prop.-40-l-20262027/id3197528/"
+        "https://www.regjeringen.no/no/dokumenter/prop.-40-l-20262027/id3197528/",
+        "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-18.-desember-2026/id3197912/"
       ],
-      "publication": "ikke publisert"
+      "publication": "ikke publisert",
+      "eventDate": "2026-12-18",
+      "sourceDate": "2026-12-18",
+      "facts": "Prop. 40 L foreslår at barn ikke skal bruke skadelige sosiale medier før 1. januar året de fyller 16. Forslag, ikke vedtatt lov.",
+      "relevance": "Barn, foreldre og plattformenes plikter.",
+      "roundHistory": [
+        "2026-12-18-etterarbeid",
+        "2026-12-21-nattrunde"
+      ]
     },
     {
       "id": "fjernvarme-20261218",
-      "title": "Sikkerheten i Oslos fjernvarmenett",
+      "title": "Hafslund undersøker korrosjon etter to fjernvarmelekkasjer",
       "category": "ParadisOslo",
       "format": "nyhet",
       "found": "2026-12-18",
-      "round": "2026-12-18-etterarbeid",
+      "round": "2026-12-21-nattrunde",
       "kind": "kandidat",
-      "verification": "uavklart",
-      "next": "Undersøk lekkasjer, korrosjon og granskning.",
+      "verification": "delvis",
+      "next": "Innhent tilsynets og kommunens vurderinger, og status for endelig undersøkelse.",
       "sources": [
-        "https://www.hafslund.no/no/om-oss/presse/korrosjon-i-ror-kan-ligge-bak-begge-lekkasjene"
+        "https://www.hafslund.no/no/om-oss/presse/korrosjon-i-ror-kan-ligge-bak-begge-lekkasjene",
+        "https://www.thelocal.no/20261217/today-in-norway-a-roundup-of-the-latest-news-on-thursday-263"
       ],
-      "publication": "ikke publisert"
+      "publication": "ikke publisert",
+      "eventDate": "2026-12-16",
+      "sourceDate": "2026-12-17",
+      "facts": "Hafslund opplyser 17. desember at foreløpige undersøkelser peker mot mulig korrosjon som felles årsak til lekkasjene i Rosenkrantz’ gate 16. desember og på Grønland 4. november. Årsaken er ikke endelig fastslått.",
+      "relevance": "Sikkerhet, varmeforsyning og ansvar for kritisk infrastruktur i Oslo.",
+      "roundHistory": [
+        "2026-12-18-etterarbeid",
+        "2026-12-21-nattrunde"
+      ]
     },
     {
       "id": "barnevern-20261218",
@@ -55,48 +78,73 @@
     },
     {
       "id": "rente-20261218",
-      "title": "Norges Banks rentebeslutning",
+      "title": "Norges Bank holder renten på 4,5 prosent – kan heve senere",
       "category": "Økonomi",
       "format": "nyhet",
       "found": "2026-12-18",
-      "round": "2026-12-18-etterarbeid",
+      "round": "2026-12-21-nattrunde",
       "kind": "mulig oppdatering",
-      "verification": "uavklart",
-      "next": "Kontroller rentebeslutning og renteutsikter; vurder oppdatering av inflasjonsartikkel.",
+      "verification": "bekreftet",
+      "next": "Sjekk rentebanen og konsekvenser; innhent selvstendige vurderinger og kontroller tidligere rentedekning.",
       "sources": [
-        "https://www.norges-bank.no/tema/pengepolitikk/Rentemoter/2026/desember-2026/"
+        "https://www.norges-bank.no/tema/pengepolitikk/Rentemoter/2026/desember-2026/",
+        "https://www.devdiscourse.com/article/international/4022687-norway-central-bank-eyes-further-rate-hike-to-curb-inflation"
       ],
-      "publication": "ikke publisert"
+      "publication": "ikke publisert",
+      "eventDate": "2026-12-16",
+      "sourceDate": "2026-12-17",
+      "facts": "Komiteen besluttet 16. desember uendret styringsrente på 4,5 prosent. Reuters omtalte beslutningen 17. desember. Videre renteheving er mulig, ikke vedtatt.",
+      "relevance": "Boliglån, sparing og bedriftenes finansiering.",
+      "roundHistory": [
+        "2026-12-18-etterarbeid",
+        "2026-12-21-nattrunde"
+      ]
     },
     {
       "id": "ukraina-eu-20261218",
-      "title": "Ukrainas EU-forhandlinger",
+      "title": "EU åpner de siste forhandlingsklyngene med Ukraina og Moldova",
       "category": "Utenriks",
       "format": "nyhet",
       "found": "2026-12-18",
-      "round": "2026-12-18-etterarbeid",
+      "round": "2026-12-21-nattrunde",
       "kind": "kandidat",
-      "verification": "uavklart",
-      "next": "Kontroller forhandlingsstatus og ukrainske reaksjoner.",
+      "verification": "delvis",
+      "next": "Innhent uavhengig dekning og vurder gjenstående vilkår.",
       "sources": [
-        "https://www.consilium.europa.eu/el/press/press-releases/2026/12/18/enlargement-eu-opens-accession-negotiations-with-ukraine-on-the-remaining-two-clusters/"
+        "https://www.consilium.europa.eu/en/press/news/20261218-moldova-and-ukraine-accession-conferences/"
       ],
-      "publication": "ikke publisert"
+      "publication": "ikke publisert",
+      "eventDate": "2026-12-18",
+      "sourceDate": "2026-12-18",
+      "facts": "EU-rådet opplyser at forhandlinger er åpnet i alle seks tematiske klynger for begge land. Dette er et forhandlingssteg, ikke medlemskap.",
+      "relevance": "Europeisk utvidelse, sikkerhet og framtidig samarbeid.",
+      "roundHistory": [
+        "2026-12-18-etterarbeid",
+        "2026-12-21-nattrunde"
+      ]
     },
     {
       "id": "kollektiv-beskyttelse-20261218",
-      "title": "Varighet av kollektiv beskyttelse",
+      "title": "Foreslår inntil sju år med kollektiv beskyttelse",
       "category": "Innenriks",
       "format": "nyhet",
       "found": "2026-12-18",
-      "round": "2026-12-18-etterarbeid",
+      "round": "2026-12-21-nattrunde",
       "kind": "kandidat",
-      "verification": "uavklart",
-      "next": "Skille lovforslag fra vedtak og individuelt opphold.",
+      "verification": "delvis",
+      "next": "Sjekk lovbehandlingen og konsekvenser med UDI og berørte; innhent uavhengig dekning.",
       "sources": [
         "https://www.regjeringen.no/no/aktuelt/videreforing-av-midlertidig-kollektiv-beskyttelse-for-fordrevne-fra-ukraina/id3197756/"
       ],
-      "publication": "ikke publisert"
+      "publication": "ikke publisert",
+      "eventDate": "2026-12-18",
+      "sourceDate": "2026-12-18",
+      "facts": "Regjeringen foreslår å utvide maksimal varighet fra fem til sju år. Tillatelser gis ett år om gangen; ordningen kan oppheves tidligere.",
+      "relevance": "Forutsigbarhet for fordrevne fra Ukraina og kommunenes integreringsarbeid.",
+      "roundHistory": [
+        "2026-12-18-etterarbeid",
+        "2026-12-21-nattrunde"
+      ]
     },
     {
       "id": "russland-sanksjoner-20261218",
@@ -115,33 +163,49 @@
     },
     {
       "id": "strandsone-20261218",
-      "title": "Tilgangen til strandsonen i Oslo og Norge",
+      "title": "Bare 31 prosent av strandsonen i Oslo er potensielt tilgjengelig",
       "category": "Klima/natur",
-      "format": "nyhet",
+      "format": "feature",
       "found": "2026-12-18",
-      "round": "2026-12-18-etterarbeid",
+      "round": "2026-12-21-nattrunde",
       "kind": "kandidat",
-      "verification": "uavklart",
-      "next": "Kontroller definisjoner, arealtall og lokale konsekvenser.",
+      "verification": "delvis",
+      "next": "Kontroller metodeendringer og lokale kart; skill potensielt tilgjengelig areal fra faktisk lovlig ferdsel.",
       "sources": [
         "https://www.ssb.no/natur-og-miljo/areal/statistikk/byggeaktivitet-i-strandsonen/artikler/69-prosent-av-strandsonen-er-tilgjengelig"
       ],
-      "publication": "ikke publisert"
+      "publication": "ikke publisert",
+      "eventDate": "2026-12-18",
+      "sourceDate": "2026-12-18",
+      "facts": "SSB oppgir potensielt tilgjengelig strandsone per 1. januar 2026: 69 prosent nasjonalt, 31 prosent i Oslo og 28 prosent i Akershus.",
+      "relevance": "Allmennhetens tilgang til kysten og arealpolitikk.",
+      "roundHistory": [
+        "2026-12-18-etterarbeid",
+        "2026-12-21-nattrunde"
+      ]
     },
     {
       "id": "arbeidsledighet-20261218",
-      "title": "Arbeidsledighet i desember",
+      "title": "NAV: Bruttoledigheten stabil på 2,6 prosent",
       "category": "Arbeidsliv/velferd",
       "format": "notis",
       "found": "2026-12-18",
-      "round": "2026-12-18-etterarbeid",
+      "round": "2026-12-21-nattrunde",
       "kind": "kandidat",
-      "verification": "uavklart",
-      "next": "Kontroller NAV-tall, sesongjustering og unge.",
+      "verification": "delvis",
+      "next": "Kontroller fylkestall, NAVs definisjoner og uavhengig arbeidsmarkedsanalyse.",
       "sources": [
         "https://www.nav.no/no/nav-og-samfunn/statistikk/arbeidssokere-og-stillinger-statistikk/nyheter/stabil-arbeidsledighet-i-desember"
       ],
-      "publication": "ikke publisert"
+      "publication": "ikke publisert",
+      "eventDate": "2026-12-18",
+      "sourceDate": "2026-12-18",
+      "facts": "Sesongjustert bruttoledighet var 2,6 prosent. NAV registrerte 60 100 helt ledige, tilsvarende 2,0 prosent uten sesongjustering.",
+      "relevance": "Arbeidsmarked, ledige stillinger og trygghet for arbeidssøkere.",
+      "roundHistory": [
+        "2026-12-18-etterarbeid",
+        "2026-12-21-nattrunde"
+      ]
     },
     {
       "id": "forbruk-20261218",
@@ -175,18 +239,27 @@
     },
     {
       "id": "frivillighet-20261218",
-      "title": "Lovforslag om Frivillighetsregisteret",
+      "title": "Ny lov om Frivillighetsregisteret på høring",
       "category": "Kultur",
-      "format": "nyhet",
+      "format": "notis",
       "found": "2026-12-18",
-      "round": "2026-12-18-etterarbeid",
+      "round": "2026-12-21-nattrunde",
       "kind": "kandidat",
-      "verification": "uavklart",
-      "next": "Kontroller høring, frister og organisasjonenes reaksjoner.",
+      "verification": "delvis",
+      "next": "Innhent frivillige organisasjoners vurdering av forslagene og mulige byrder.",
       "sources": [
+        "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-ny-lov-om-frivillighetsregisteret-og-nye-forskrifter-til-loven-mv/id3197165/",
         "https://www.regjeringen.no/no/aktuelt/forslag-til-ny-lov-vil-gjore-det-enklere-for-frivilligheten/id3197599/"
       ],
-      "publication": "ikke publisert"
+      "publication": "ikke publisert",
+      "eventDate": "2026-12-18",
+      "sourceDate": "2026-12-18",
+      "facts": "Departementet har sendt lov- og forskriftsforslag på høring, med frist 18. mars 2027. Registeret omfatter rundt 73 000 organisasjoner.",
+      "relevance": "Tilskudd, rapportering og administrasjon for frivillige lag og foreninger.",
+      "roundHistory": [
+        "2026-12-18-etterarbeid",
+        "2026-12-21-nattrunde"
+      ]
     },
     {
       "id": "lifewood-20261218",
@@ -472,6 +545,100 @@
       "next": "Kontroller møte og eventuelle konkrete tiltak.",
       "sources": [],
       "publication": "ikke publisert"
+    },
+    {
+      "id": "tiktok-dsa-bot-20261217",
+      "title": "EU-kommisjonen ilegger TikTok bot på 1,91 milliarder euro",
+      "category": "Teknologi",
+      "format": "nyhet",
+      "found": "2026-12-21",
+      "round": "2026-12-21-nattrunde",
+      "kind": "kandidat",
+      "verification": "bekreftet",
+      "next": "Følg eventuell klage og gjennomføring; avklar EØS-relevans og innhent ekspertvurdering.",
+      "sources": [
+        "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854",
+        "https://www.investing.com/news/stock-market-news/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-5092157",
+        "https://apnews.com/article/8a224c67496fa130378b600b42e48e3f"
+      ],
+      "publication": "ikke publisert",
+      "eventDate": "2026-12-17",
+      "sourceDate": "2026-12-17",
+      "facts": "Kommisjonen har ilagt bot etter DSA for manglende håndtering av risiko ved avhengighetsskapende design. TikTok bestrider vedtaket og varsler rettslig utfordring, ifølge Reuters.",
+      "relevance": "Plattformansvar og beskyttelse av barn og andre brukere.",
+      "roundHistory": [
+        "2026-12-21-nattrunde"
+      ]
+    },
+    {
+      "id": "skogvern-20261218",
+      "title": "Regjeringen vedtar vern av 41 skogområder",
+      "category": "Klima/natur",
+      "format": "nyhet",
+      "found": "2026-12-21",
+      "round": "2026-12-21-nattrunde",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Kontroller vedtakslisten, fylkesantall og uavhengige naturfaglige vurderinger.",
+      "sources": [
+        "https://www.miljodirektoratet.no/ansvarsomrader/vernet-natur/verneomrader-tilradninger/vernevedtak-skogvern-desember-20262/",
+        "https://www.regjeringen.no/no/aktuelt/ny-side3/id3197979/"
+      ],
+      "publication": "ikke publisert",
+      "eventDate": "2026-12-18",
+      "sourceDate": "2026-12-18",
+      "facts": "Regjeringen og Miljødirektoratet oppgir 41 områder; direktoratet oppgir om lag 189,8 km² nytt verneareal. Offentlige kilder spriker om antall fylker, så dette oppgis ikke som avklart.",
+      "relevance": "Naturmangfold, frivillig vern og skogbruk.",
+      "roundHistory": [
+        "2026-12-21-nattrunde"
+      ]
+    },
+    {
+      "id": "un-fredsbevarere-syria-20261219",
+      "title": "Nepal og Syria ber om FN-ledet gransking",
+      "category": "Utenriks",
+      "format": "nyhet",
+      "found": "2026-12-21",
+      "round": "2026-12-21-nattrunde",
+      "kind": "kandidat",
+      "verification": "bekreftet",
+      "next": "Følg eventuell opprettelse av gransking og innhent oppdatert uttalelse fra alle relevante parter.",
+      "sources": [
+        "https://peacekeeping.un.org/en/press-releases/security-council-press-statement-on-the-death-of-nepali-peacekeepers-from-the-united-nations-disengagement-observer-force-undof",
+        "https://kathmandupost.com/national/2026/12/19/syria-nepal-seek-un-led-probe-into-israeli-strike-that-killed-four-nepali-peacekeepers",
+        "https://sana.sy/en/politics/2369842/"
+      ],
+      "publication": "ikke publisert",
+      "eventDate": "2026-12-19",
+      "sourceDate": "2026-12-19",
+      "facts": "FNs sikkerhetsråd fordømte 18. desember hendelsen 16. desember der fire nepalske fredsbevarere ble drept. Nepal og Syria ba 19. desember om uavhengig FN-ledet gransking. Israel har ifølge FN erkjent ansvar og omtalt hendelsen som utilsiktet.",
+      "relevance": "Beskyttelse av fredsbevarere og ansvar i internasjonale operasjoner.",
+      "roundHistory": [
+        "2026-12-21-nattrunde"
+      ]
+    },
+    {
+      "id": "alta-badia-storslalom-20261220",
+      "title": "Pinheiro Braathen vant storslalåmen i Alta Badia",
+      "category": "Sport",
+      "format": "notis",
+      "found": "2026-12-21",
+      "round": "2026-12-21-nattrunde",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Finn uavhengig omtale av sluttresultatet og eventuelt utøverreaksjoner.",
+      "sources": [
+        "https://assets.fis-ski.com/DB/v2/download/competition-attachment/5f163850-804d-43db-9df7-9a9ea7732fd9.pdf",
+        "https://www.afp.com/pt/node/3858938"
+      ],
+      "publication": "ikke publisert",
+      "eventDate": "2026-12-20",
+      "sourceDate": "2026-12-20",
+      "facts": "FIS' offisielle sluttresultat viser Lucas Pinheiro Braathen (Brasil) først og Atle Lie McGrath (Norge) på femteplass. AFP omtalte første omgang, ikke sluttresultatet.",
+      "relevance": "Aktuelle verdenscupresultater med norsk tilknytning.",
+      "roundHistory": [
+        "2026-12-21-nattrunde"
+      ]
     }
   ]
 }
