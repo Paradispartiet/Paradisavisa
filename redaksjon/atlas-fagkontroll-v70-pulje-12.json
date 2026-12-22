@@ -1,0 +1,423 @@
+{
+  "schema": "paradisavisa.atlas-claim-review.v1",
+  "checked_at": "2026-12-22",
+  "base_commit": "368a278b0138007b972aee7ce796eb1ba927b9a8",
+  "registry_blob_sha": "6b77a0654aebac926873dd1276a99a5e6bd87303",
+  "statistics_blob_sha": "fc8008811090f05aaaf8c22914f41811328314aa",
+  "scope": "queue_candidates_276_to_300",
+  "review_method": "Direkte kontroll av lesbare nettsider fra registrerte kilder og supplerende UNHCR-definisjoner. Linjeankere gjelder nettvisningen ved kontrolltidspunktet, ikke en arkivert original.",
+  "limitations": [
+    "Ingen originale nettresponsbytes eller SHA-256.",
+    "Ingen fullstendig cellekontroll av statistikkserier.",
+    "Ingen rettighetskontroll eller redaksjonell godkjenning.",
+    "Ingen endring av kandidatregister eller statistikkverdier.",
+    "Ingen AHA-motorkall."
+  ],
+  "entries": [
+    {
+      "candidate_id": "konfliktatlas:fn-pakt-forrang-artikkel-103",
+      "claim_at_review": "Artikkel 103 gir medlemsstatenes plikter etter FN-pakten forrang dersom disse strider mot plikter etter andre internasjonale avtaler.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/united-nations-charter"
+      ],
+      "anchor": "Artikkel 103, l.497–498",
+      "assessment": "Forrang for medlemsstatenes paktsforpliktelser ved konflikt med andre internasjonale avtaler; ikke en generell rangering av alle rettskilder.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:fn-sekretariat-uavhengighet",
+      "claim_at_review": "Generalsekretæren og sekretariatets ansatte skal ikke søke eller motta instrukser utenfra i utførelsen av sine oppgaver. Medlemsstatene skal respektere denne uavhengigheten.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/united-nations-charter"
+      ],
+      "anchor": "Artikkel 100 nr. 1–2, l.483–485",
+      "assessment": "Sekretariatets internasjonale karakter og uavhengighet av eksterne instrukser; medlemsstatene skal respektere denne.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:fn-sg-kandidatdialog-79-327",
+      "claim_at_review": "Resolusjonen legger opp til at kandidater leverer en visjonserklæring ved nominasjon og får anledning til å presentere den gjennom åpne, strømmede dialoger.",
+      "source_urls": [
+        "https://mandates.un.org/mandate/A/RES/79/327?subject=Voting"
+      ],
+      "anchor": "A/RES/79/327 punkt 42 g, l.256–257",
+      "assessment": "Visjonserklæring ved nominasjon, offentliggjøring og strømmede dialoger for alle kandidater.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:forholdsregler-for-sivilbeskyttelse",
+      "claim_at_review": "Partene skal ta alle gjennomførbare forholdsregler for å unngå eller begrense utilsiktede sivile tap og skade på sivile objekter.",
+      "source_urls": [
+        "https://www.icrc.org/en/document/FAQ-rules-of-war-ihl?language=en"
+      ],
+      "anchor": "ICRC FAQ, l.249–251",
+      "assessment": "Gjennomførbare forholdsregler for å unngå eller minimere utilsiktet skade på sivile og sivile objekter.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:fredsoperasjoner-flerdimensjonal",
+      "claim_at_review": "Moderne fredsbevaring kan, avhengig av mandatet, omfatte politiske prosesser, sivilbeskyttelse, valgbistand, menneskerettigheter og gjenoppretting av rettsstaten.",
+      "source_urls": [
+        "https://www.unpeacemission.org/en/what-is-peacekeeping.html"
+      ],
+      "anchor": "What is peacekeeping, l.109–119",
+      "assessment": "Politiske prosesser, sivilbeskyttelse, valg, menneskerettigheter og rettsstat inngår i flerdimensjonale mandater.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:fredsoperasjoner-upartiskhet",
+      "claim_at_review": "FN skiller upartisk behandling av partene fra nøytralitet eller passivitet ved gjennomføring av mandatet.",
+      "source_urls": [
+        "https://www.unpeacemission.org/en/principles-of-peacekeeping.html"
+      ],
+      "anchor": "Principles of peacekeeping, l.118–121",
+      "assessment": "Upartiskhet overfor partene skiller seg fra passivitet ved mandatutførelse.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:haag-forste-protokoll",
+      "claim_at_review": "Protokollen fra 1954 regulerer beskyttelse av kulturverdier under okkupasjon, blant annet mot utførsel og tilbakeholdelse.",
+      "source_urls": [
+        "https://www.unesco.org/en/heritage-armed-conflicts/about"
+      ],
+      "anchor": "UNESCO General Information, l.58",
+      "assessment": "Første protokoll av 1954 om vern under okkupasjon, herunder utførsel og tilbakeholdelse av kulturverdier.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:ikke-militaere-tiltak-artikkel-41",
+      "claim_at_review": "Sikkerhetsrådet kan beslutte tiltak som ikke innebærer væpnet maktbruk, blant annet økonomiske og diplomatiske restriksjoner.",
+      "source_urls": [
+        "https://legal.un.org/repertory/art41.shtml"
+      ],
+      "anchor": "FN Repertory, artikkel 41 l.143–145",
+      "assessment": "Tiltak uten væpnet maktbruk, herunder økonomiske restriksjoner og avbrudd i diplomatiske forbindelser.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:proporsjonalitetsprinsippet",
+      "claim_at_review": "Internasjonal humanitærrett forbyr angrep der den forventede utilsiktede sivile skaden vil være uforholdsmessig stor sammenlignet med den konkrete og direkte militære fordelen som forventes.",
+      "source_urls": [
+        "https://www.icrc.org/en/document/FAQ-rules-of-war-ihl?language=en"
+      ],
+      "anchor": "ICRC FAQ, l.245–249",
+      "assessment": "Forbud mot uforholdsmessig forventet sivil skade i forhold til konkret og direkte forventet militær fordel; ingen vurdering av konkrete angrep.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:selvforsvar-artikkel-51",
+      "claim_at_review": "FN-pakten anerkjenner individuell og kollektiv selvforsvarsrett ved væpnet angrep på en medlemsstat. Tiltak i selvforsvar skal straks meldes til Sikkerhetsrådet. Retten må forstås innenfor folkerettens øvrige vilkår.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/united-nations-charter"
+      ],
+      "anchor": "Artikkel 51, l.265–267",
+      "assessment": "Individuell eller kollektiv selvforsvarsrett ved væpnet angrep; umiddelbar rapportering til rådet og dets fortsatte myndighet.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:sikkerhetsraad-stemmer-artikkel-27",
+      "claim_at_review": "Prosedyrevedtak krever ni ja-stemmer. Andre vedtak krever ni ja-stemmer med de faste medlemmenes tilslutning, etter ordlyden i artikkel 27. En part i en tvist skal avstå ved avgjørelser etter kapittel VI og artikkel 52 nr. 3. Dette beskriver ordlyden, ikke hele avstemningspraksisen.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/united-nations-charter"
+      ],
+      "anchor": "Artikkel 27 nr. 2–3, l.181–187",
+      "assessment": "Ni stemmer for prosedyresaker og ordlydens tilleggskrav for øvrige saker. Avståelsesregelen ved partsstatus gjelder kapittel VI og artikkel 52 nr. 3; faktisk praksis vurderes separat.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:sikkerhetsraad-vedtak-artikkel-25",
+      "claim_at_review": "Medlemsstatene forplikter seg etter artikkel 25 til å godta og gjennomføre Sikkerhetsrådets vedtak i samsvar med FN-pakten.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/united-nations-charter"
+      ],
+      "anchor": "Artikkel 25, l.177–178",
+      "assessment": "Medlemsstatene skal godta og gjennomføre rådets beslutninger i samsvar med pakten.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:sipri-faste-priser",
+      "claim_at_review": "SIPRI bruker prisjusterte dollarbeløp for å studere ressursbruk over tid. Den aktuelle databaseutgaven bruker 2024 som prisreferanseår.",
+      "source_urls": [
+        "https://www.sipri.org/databases/milex/sources-and-methods",
+        "https://www.sipri.org/databases/milex"
+      ],
+      "anchor": "SIPRI Methods l.165–170; databaseoversikt l.13–15",
+      "assessment": "Utgaven med data til 2025 bruker 2024 som prisreferanseår. Valg av basisår påvirker sammenligninger; behold utgaven separat.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:sipri-militaerutgifter",
+      "claim_at_review": "SIPRI behandler militærutgifter som et mål på ressursinnsats, ikke som et direkte mål på militær kapasitet eller oppnådd sikkerhet.",
+      "source_urls": [
+        "https://www.sipri.org/databases/milex/sources-and-methods"
+      ],
+      "anchor": "Purpose of the data, l.20–22",
+      "assessment": "Ressursinnsats, ikke direkte mål på kapasitet eller sikkerhetsresultat.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:unhcr-annen-internasjonal-beskyttelse",
+      "claim_at_review": "UNHCR innførte i rapporteringen for midten av 2022 en egen kategori for personer utenfor opprinnelseslandet som antas å trenge beskyttelse, men ikke allerede er registrert i de relevante øvrige kategoriene.",
+      "source_urls": [
+        "https://www.unhcr.org/refugee-statistics/methodology/",
+        "https://www.unhcr.org/refugee-statistics/methodology/definition"
+      ],
+      "anchor": "UNHCR Methodology, l.146; Definition l.66",
+      "assessment": "Innføring i midtårsstatistikken for 2022 publisert 27.10.2022; personer utenfor opprinnelsesland med antatt behov, som ikke er rapportert i angitte andre kategorier.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:unhcr-frivillig-retur",
+      "claim_at_review": "UNHCR beskriver trygg, verdig retur basert på et fritt og informert valg som en mulig varig løsning for flyktninger.",
+      "source_urls": [
+        "https://www.unhcr.org/refugee-statistics/insights/explainers/forcibly-displaced-faq.html"
+      ],
+      "anchor": "FAQ avsnitt e, l.102–106",
+      "assessment": "Frivillig retur under trygge og verdige forhold, basert på informert fritt valg, er én mulig varig løsning.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:unhcr-retur-aarsstrom",
+      "claim_at_review": "UNHCRs returstatistikk omfatter flyktninger som vendte tilbake i det aktuelle kalenderåret. Bistand etter retur kan vare lenger enn rapporteringsperioden.",
+      "source_urls": [
+        "https://www.unhcr.org/refugee-statistics/methodology/definition"
+      ],
+      "anchor": "Definition, l.74–77",
+      "assessment": "Bare returer i kalenderåret telles; bistand kan fortsette utover året. Registrert retur er ikke i seg selv dokumentasjon av full integrering.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:unhcr-statsloshet",
+      "claim_at_review": "Statsløshet viser til fravær av statsborgerskap etter staters lovgivning. En statsløs person kan også være fordrevet, og kategoriene kan derfor ikke uten videre summeres.",
+      "source_urls": [
+        "https://www.unhcr.org/refugee-statistics/methodology/definition",
+        "https://www.unhcr.org/refugee-statistics/methodology/"
+      ],
+      "anchor": "Definition l.70–71; Methodology l.150",
+      "assessment": "Definisjonen følger 1954-konvensjonen. Dobbeltrapportering av fordrevne statsløse i alle land fra årsstatistikken 2020; unngå dobbelttelling.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:wienkonvensjonen-1961",
+      "claim_at_review": "Konvensjonen ble vedtatt 18. april 1961 og regulerer diplomatisk samkvem mellom stater.",
+      "source_urls": [
+        "https://legal.un.org/diplconf_records/1961_dipl_intercourse/"
+      ],
+      "anchor": "FN konferansearkiv, l.73–74",
+      "assessment": "Vedtatt 18.04.1961; konvensjonen og valgfrie protokoller er separate instrumenter.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:digital-langtidbevaring",
+      "claim_at_review": "Nasjonalbiblioteket foretrekker åpne formater uten tekniske kopisperrer og den endelige utgitte versjonen i best mulig kvalitet.",
+      "source_urls": [
+        "https://www.nb.no/tjenester/pliktavlevering/digitale-dokument/"
+      ],
+      "anchor": "NB Foretrukne formater, l.148–151",
+      "assessment": "Åpne, ikke-proprietære formater uten tekniske kopisperrer foretrekkes; endelig utgitt versjon i best mulig kvalitet.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:filmbevaring-masterkopi",
+      "claim_at_review": "Ved pliktavlevering benyttes masterkopier av høy kvalitet til langtidsbevaring. Bevaringsarbeidet må også ta hensyn til fremtidige endringer i teknologi og filformater.",
+      "source_urls": [
+        "https://www.nb.no/tjenester/pliktavlevering/film/"
+      ],
+      "anchor": "NB Hvorfor skal det avleveres masterkopi og brukskopi?, l.228–230",
+      "assessment": "Master av høy kvalitet for digital langtidsbevaring; senere migrering og konvertering kan være nødvendig. Leveransekrav varierer med filmtype.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:klassisk-musikk-notesamling",
+      "claim_at_review": "Nasjonalbibliotekets samling inneholder norske notetrykk fra 1700-tallet og senere, i tillegg til utenlandsk notemateriale og upubliserte manuskripter.",
+      "source_urls": [
+        "https://www.nb.no/samlingen/musikk/klassisk-musikk/"
+      ],
+      "anchor": "NB Trykte notar og Musikkmanuskript, l.139–148",
+      "assessment": "Norske notetrykk fra 1700-tallet, utenlandske noter og manuskriptmateriale fra norske komponister.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:kringkastingsarkivet",
+      "claim_at_review": "Arkivet bevarer norsk radio og fjernsyn. Nasjonalbiblioteket beskriver komplette NRK-sendinger etter 1990 og samlinger fra flere kommersielle kringkastere. Digital avlevering skal etter veiledningen skje innen sju virkedager etter første publisering.",
+      "source_urls": [
+        "https://www.nb.no/samlingen/kringkasting/",
+        "https://www.nb.no/tjenester/pliktavlevering/kringkasting/"
+      ],
+      "anchor": "NB Kringkasting l.124–129; Pliktavlevering l.132–134",
+      "assessment": "Komplette NRK-sendinger etter 1990, kommersielle samlinger fra ulike startår. Digital levering senest sju virkedager etter første publiseringsdag.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:kulturverdier-i-krig",
+      "claim_at_review": "Haagkonvensjonen av 1954 omfatter blant annet betydningsfulle kunstverk, historiske bygninger, arkeologiske steder og samlinger. Også institusjoner som oppbevarer slike kulturverdier kan omfattes av vernet.",
+      "source_urls": [
+        "https://www.unesco.org/en/heritage-armed-conflicts/faq"
+      ],
+      "anchor": "UNESCO FAQ, definisjon l.48–50",
+      "assessment": "Betydningsfulle bevegelige og faste kulturverdier, samt bygninger hvis hovedformål er oppbevaring eller utstilling av disse.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:nationaltheatret-aapningsforestillinger",
+      "claim_at_review": "Åpningen i september 1899 omfattet tre kvelder: et Holberg-program, Ibsens En folkefiende og Bjørnsons Sigurd Jorsalfar.",
+      "source_urls": [
+        "https://sceneweb.no/nb/organisation/2667/Nationaltheatret",
+        "https://www.nationaltheatret.no/om-oss/organisasjon/historie/historien-bak-nationaltheatret/"
+      ],
+      "anchor": "Sceneweb l.76; Nationaltheatret l.37–38",
+      "assessment": "Holberg 1. september, En folkefiende 2. september, Sigurd Jorsalfar 3. september 1899. Begge kilder samsvarer.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    }
+  ]
+}
