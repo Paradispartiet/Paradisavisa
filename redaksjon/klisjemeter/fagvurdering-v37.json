@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "version": 37,
+  "checked_date": "2026-12-22",
+  "source_blob": "59167623248bcb352e93f0c45119c7787b76d4d5",
+  "definition_source": "https://ordbokene.no/bm/30156",
+  "method": "Foreløpig faglig triage av V36s åtte observasjoner. Ordboksbelegg dokumenterer betydning, ikke frekvens eller forslitthet. Ingen nye artikkelmålinger, ingen registerendring, ingen automatisk poengsetting. Originalsidene er ikke kontrollert på nytt i V37.",
+  "rows": [
+    {
+      "form": "stake ut redaksjonell kurs",
+      "article_url": "https://www.m24.no/aller-media-dagbladet-debatt/dette-bor-bli-dagbladets-nye-sjefredaktor/889986",
+      "family": "kurs",
+      "decision": "prioritert_kandidat",
+      "lexical_source": "https://ordbokene.no/bm/56587",
+      "reason": "Ordboka dokumenterer overført planleggingsbetydning. Innskutt adjektiv må ikke gi flere treff for samme uttrykk.",
+      "approved_for_scoring": false
+    },
+    {
+      "form": "ansikt utad",
+      "article_url": "https://www.m24.no/aller-media-dagbladet-debatt/dette-bor-bli-dagbladets-nye-sjefredaktor/889986",
+      "family": "ansikt-utad",
+      "decision": "kontekstavhengig",
+      "lexical_source": "https://naob.no/ordbok/ansikt",
+      "reason": "Etablert representasjonsmetafor; kan være presis rollebeskrivelse.",
+      "approved_for_scoring": false
+    },
+    {
+      "form": "satt seg selv i sjakk matt",
+      "article_url": "https://www.m24.no/aller-media-dagbladet-debatt/dette-bor-bli-dagbladets-nye-sjefredaktor/889986",
+      "family": "sjakkmatt",
+      "decision": "prioritert_kandidat",
+      "lexical_source": "https://naob.no/ordbok/sjakkmatt",
+      "reason": "Overført bruk dokumentert; bokstavelig sjakkbruk må skilles ut. Mellomromsvariant og refleksiv bøyning må testes.",
+      "approved_for_scoring": false
+    },
+    {
+      "form": "snu skuta",
+      "article_url": "https://www.m24.no/aller-media-dagbladet-debatt/dette-bor-bli-dagbladets-nye-sjefredaktor/889986",
+      "family": "snu-skuta",
+      "decision": "prioritert_kandidat",
+      "lexical_source": null,
+      "reason": "Metaforisk kandidat fra V36; selvstendig leksikalsk kilde for overført bruk ikke bekreftet i denne runden. Bokstavelig skipsbruk må skilles ut.",
+      "approved_for_scoring": false
+    },
+    {
+      "form": "stake ut kurs",
+      "article_url": "https://www.m24.no/aller-media-dagbladet-debatt/ny-mann-mer-slanking-sex-og-porno/897807",
+      "family": "kurs",
+      "decision": "prioritert_kandidat",
+      "lexical_source": "https://ordbokene.no/bm/56587",
+      "reason": "Samme uttrykksfamilie som første observasjon; ikke en ny registeroppføring.",
+      "approved_for_scoring": false
+    },
+    {
+      "form": "sette sitt preg på",
+      "article_url": "https://www.m24.no/aller-media-dagbladet-debatt/ny-mann-mer-slanking-sex-og-porno/897807",
+      "family": "preg",
+      "decision": "kontekstavhengig",
+      "lexical_source": "https://naob.no/ordbok/preg",
+      "reason": "Etablert uttrykk og treff i AHA, men ikke tilstrekkelig bevis for klisjébruk.",
+      "approved_for_scoring": false
+    },
+    {
+      "form": "tas på alvor",
+      "article_url": "https://www.m24.no/aller-media-dagbladet-debatt/ny-mann-mer-slanking-sex-og-porno/897807",
+      "family": "alvor",
+      "decision": "ikke_automatisk",
+      "lexical_source": "https://naob.no/ordbok/alvor",
+      "reason": "Vanlig uttrykk for å behandle noe seriøst; ikke automatisk treff.",
+      "approved_for_scoring": false
+    },
+    {
+      "form": "For ordens skyld",
+      "article_url": "https://www.m24.no/aller-media-dagbladet-debatt/ny-mann-mer-slanking-sex-og-porno/897807",
+      "family": "orden",
+      "decision": "ikke_automatisk",
+      "lexical_source": "https://naob.no/ordbok/Orden",
+      "reason": "Pragmatisk presisering; negativ kontroll ved konkret habilitetsopplysning.",
+      "approved_for_scoring": false
+    }
+  ],
+  "synthetic_context_fixtures": [
+    {
+      "family": "kurs",
+      "text": "Styret må stake ut en ny strategisk kurs.",
+      "expected": "candidate_for_context_review"
+    },
+    {
+      "family": "kurs",
+      "text": "De staket ut stien med trepinner.",
+      "expected": "exclude_literal"
+    },
+    {
+      "family": "sjakkmatt",
+      "text": "Med det vedtaket satte styret seg selv sjakk matt.",
+      "expected": "candidate_for_context_review"
+    },
+    {
+      "family": "sjakkmatt",
+      "text": "Dronningen satte kongen sjakkmatt.",
+      "expected": "exclude_literal"
+    },
+    {
+      "family": "snu-skuta",
+      "text": "Den nye ledelsen må snu skuta.",
+      "expected": "candidate_for_context_review"
+    },
+    {
+      "family": "snu-skuta",
+      "text": "Kapteinen måtte snu skuta før den nådde havna.",
+      "expected": "exclude_literal"
+    },
+    {
+      "family": "preg",
+      "text": "Arkitekten satte sitt preg på fasaden.",
+      "expected": "not_automatic"
+    },
+    {
+      "family": "alvor",
+      "text": "Varslene må tas på alvor.",
+      "expected": "not_automatic"
+    },
+    {
+      "family": "orden",
+      "text": "For ordens skyld opplyser jeg at jeg er inhabil.",
+      "expected": "not_automatic"
+    }
+  ],
+  "fixture_status": "Forslag til fremtidige konteksttester; ikke kjørte mot matcher.",
+  "activation_gate": "Dokumentert bruk i uavhengige åpne tekster, kontekstbedømmelse med negative kontroller og separat versjonert måling før aktivering. Historiske resultater skal ikke overskrives."
+}
