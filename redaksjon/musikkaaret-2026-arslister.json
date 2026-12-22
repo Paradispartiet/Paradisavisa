@@ -5,7 +5,7 @@
   "status": "entry_and_scoring_pilot_draft",
   "policy": {
     "access": "Only openly accessible original sources. Do not bypass paywalls or use alternate copies of paywalled lists.",
-    "counts": "Each distinct list, not each web page, counts once. Unverified sizes are null. Separate geographic and genre scopes, editorial and audience selections; do not assign rank to unranked lists.",
+    "counts": "Each distinct list, not each web page, counts once. Unverified sizes are null. Separate geographic and genre scopes, editorial and audience selections; do not assign rank to unranked lists. Unranked selections are stored separately with no rank; store staff release selections are not used for scoring.",
     "scoring": "Pilot, not final award. Top 10 globally/for audience, top 5 for Norway while a short critic list is included. Rank 1 receives N points, rank N one point. Each publisher family receives equal total weight; individual lists within one family are averaged. Audience and critics are separate. Grouped song ranks and genre or supplementary lists excluded. Different track versions remain separate when explicitly distinguished; only case, punctuation and documented aliases normalized. Equal points share rank. Lists with grouped album ranks are also excluded; regional scopes excluding a country are separate."
   },
   "lists": [
@@ -306,8 +306,51 @@
       "publication_date": "2026-12-12",
       "access": "open",
       "verified_on": "2026-12-21",
-      "entry_status": "not_transcribed",
-      "note": "Ekstra omtaler under streken holdes separat."
+      "entry_status": "verified_unranked_selections",
+      "note": "Ekstra omtaler under streken holdes separat. Alfabetisk, ikke rangert.",
+      "selections": [
+        {
+          "artist": "Ary",
+          "title": "Darkstar"
+        },
+        {
+          "artist": "Stein Torleif Bjella",
+          "title": "Velkommen skodde"
+        },
+        {
+          "artist": "Ane Brun",
+          "title": "I Thought We Were The Same"
+        },
+        {
+          "artist": "Marte Eberson",
+          "title": "Lights from the Ocean"
+        },
+        {
+          "artist": "Embla & The Karidotters",
+          "title": "The Fool"
+        },
+        {
+          "artist": "Giske",
+          "title": "Ten Visits, Ten Songs"
+        },
+        {
+          "artist": "Levi Henriksen & Babylon Badlands",
+          "title": "Sverige"
+        },
+        {
+          "artist": "The Impossible Green",
+          "title": "In Search of Impossible Green"
+        },
+        {
+          "artist": "Sondre Lerche",
+          "title": "Acrobats"
+        },
+        {
+          "artist": "Silver Lining",
+          "title": "Bygones"
+        }
+      ],
+      "selections_verified_on": "2026-12-22"
     },
     {
       "id": "leffes-oyvind-global",
@@ -341,7 +384,51 @@
       "publication_date": "2026-12-18",
       "access": "open",
       "verified_on": "2026-12-21",
-      "entry_status": "not_transcribed"
+      "entry_status": "verified_unranked_selections",
+      "selections": [
+        {
+          "artist": "Beck",
+          "title": "Ride Lonesome"
+        },
+        {
+          "artist": "Phoebe Bridgers",
+          "title": "Lost Weekend"
+        },
+        {
+          "artist": "Fontaines D.C.",
+          "title": "Dopamine Chamber"
+        },
+        {
+          "artist": "Gorillaz",
+          "title": "The Mountain"
+        },
+        {
+          "artist": "Kevin Morby",
+          "title": "Little Wide Open"
+        },
+        {
+          "artist": "Kacey Musgraves",
+          "title": "Middle of Nowhere"
+        },
+        {
+          "artist": "Olivia Rodrigo",
+          "title": "you seem so sad for a girl so in love"
+        },
+        {
+          "artist": "Richard Thompson",
+          "title": "Hippies, Thugs and Heroes"
+        },
+        {
+          "artist": "Twisted Teens",
+          "title": "Florida Water Blues"
+        },
+        {
+          "artist": "Westside Cowboy",
+          "title": "It Goes On"
+        }
+      ],
+      "selections_verified_on": "2026-12-22",
+      "note": "Alfabetisk, ikke rangert."
     },
     {
       "id": "leffes-leffe-se",
@@ -352,11 +439,59 @@
       "kind": "critic",
       "order": "unranked",
       "url": "https://leffeslab.com/arets-svenske-album-2026/",
-      "main_list_size": 10,
+      "main_list_size": 11,
       "publication_date": "2026-12-14",
       "access": "open",
       "verified_on": "2026-12-21",
-      "entry_status": "not_transcribed"
+      "entry_status": "verified_unranked_selections",
+      "selections": [
+        {
+          "artist": "Joel Alme",
+          "title": "Gullmar Gospel"
+        },
+        {
+          "artist": "Joakim Berg",
+          "title": "Framtiden som aldrig blev av"
+        },
+        {
+          "artist": "Amanda Bergman",
+          "title": "Embraced for a second as we die"
+        },
+        {
+          "artist": "Dungen",
+          "title": "Vidrig vår"
+        },
+        {
+          "artist": "Hannes",
+          "title": "God Bless Sweden"
+        },
+        {
+          "artist": "H. Self",
+          "title": "Vet Hut"
+        },
+        {
+          "artist": "Jonas Lundqvist",
+          "title": "Noll personlig utveckling"
+        },
+        {
+          "artist": "Veronica Maggio",
+          "title": "Sciura"
+        },
+        {
+          "artist": "Valter Nilsson",
+          "title": "Högsbo Riviera"
+        },
+        {
+          "artist": "Terra",
+          "title": "Musik för alla"
+        },
+        {
+          "artist": "Thåström",
+          "title": "flytta isbergen, vattna svärmorstungan, ta med soporna ut"
+        }
+      ],
+      "selections_verified_on": "2026-12-22",
+      "note": "Originalens hovedutvalg har 11 titler, ikke 10."
     },
     {
       "id": "pitchfork-album",
@@ -1525,13 +1660,37 @@
       "category": "album",
       "scope": "NO",
       "kind": "critic",
-      "order": "unranked",
+      "order": "unconfirmed",
       "url": "https://torhenrik.com/arets-beste-utenlandske-plater-2026/",
       "main_list_size": 5,
       "publication_date": "2026-11-29",
       "access": "open",
       "verified_on": "2026-12-22",
-      "entry_status": "not_transcribed"
+      "entry_status": "verified_unranked_selections",
+      "selections": [
+        {
+          "artist": "Stein Torleif Bjella",
+          "title": "Velkomen skodde"
+        },
+        {
+          "artist": "The Impossible Green",
+          "title": "In Search of Impossible Green"
+        },
+        {
+          "artist": "Ole Kirkeng",
+          "title": "Cowboy Lie Detector Machine"
+        },
+        {
+          "artist": "Levi Henriksen & Babylon Badlands",
+          "title": "Sverige"
+        },
+        {
+          "artist": "Odd Nordstoga",
+          "title": "Før du går"
+        }
+      ],
+      "selections_verified_on": "2026-12-22",
+      "note": "Ingen eksplisitte rangeringer i originalen."
     },
     {
       "id": "torhenrik-non-no",
@@ -1540,13 +1699,49 @@
       "category": "album",
       "scope": "non-NO",
       "kind": "critic",
-      "order": "unranked",
+      "order": "unconfirmed",
       "url": "https://torhenrik.com/arets-beste-utenlandske-plater-2026/",
       "main_list_size": 8,
       "publication_date": "2026-11-29",
       "access": "open",
       "verified_on": "2026-12-22",
-      "entry_status": "not_transcribed"
+      "entry_status": "verified_unranked_selections",
+      "selections": [
+        {
+          "artist": "Beck",
+          "title": "Ride Lonesome"
+        },
+        {
+          "artist": "Phoebe Bridgers",
+          "title": "Lost Weekend"
+        },
+        {
+          "artist": "Zach Bryan",
+          "title": "With Heaven on Top"
+        },
+        {
+          "artist": "Kevin Morby",
+          "title": "Little Wide Open"
+        },
+        {
+          "artist": "Joe Pernice",
+          "title": "Sunny, I Was Wrong"
+        },
+        {
+          "artist": "Lucinda Williams",
+          "title": "World’s Gone Wrong"
+        },
+        {
+          "artist": "Diverse artister",
+          "title": "20th Century Paddy: The Songs of Shane MacGowan"
+        },
+        {
+          "artist": "Lars Winnerbäck",
+          "title": "Längtan till våren"
+        }
+      ],
+      "selections_verified_on": "2026-12-22",
+      "note": "Ingen eksplisitte rangeringer i originalen."
     },
     {
       "id": "gubberock-no",
@@ -2995,6 +3190,423 @@
       "verified_prefix_length": 10,
       "entries_verified_on": "2026-12-22",
       "note": "Offisiell canadisk utgave; ikke en ekstra stemme fra samme magasin."
+    },
+    {
+      "id": "valebrokk-album",
+      "source": "Mitt liv som Erik",
+      "author": "Erik Valebrokk",
+      "category": "album",
+      "scope": "global",
+      "kind": "critic",
+      "order": "ranked",
+      "url": "https://erikvalebrokk.no/arets-beste-album-2026/",
+      "main_list_size": 75,
+      "publication_date": "2026-12-18",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_prefix",
+      "verified_first_place": {
+        "artist": "Gorillaz",
+        "title": "The Mountain"
+      },
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Gorillaz",
+          "title": "The Mountain"
+        },
+        {
+          "rank": 2,
+          "artist": "Sondre Lerche",
+          "title": "Acrobats"
+        },
+        {
+          "rank": 3,
+          "artist": "Olivia Rodrigo",
+          "title": "you seem pretty sad for a girl so much in love"
+        },
+        {
+          "rank": 4,
+          "artist": "Stein Torleif Bjella",
+          "title": "Velkomen skodde"
+        },
+        {
+          "rank": 5,
+          "artist": "Trashcan Sinatras",
+          "title": "Ever The Optimist"
+        },
+        {
+          "rank": 6,
+          "artist": "Kacey Musgraves",
+          "title": "Middle Of Nowhere"
+        },
+        {
+          "rank": 7,
+          "artist": "Giske",
+          "title": "Ten Visits, Ten Songs"
+        },
+        {
+          "rank": 8,
+          "artist": "Vilde Bye",
+          "title": "Never Nothing"
+        },
+        {
+          "rank": 9,
+          "artist": "Martine Haugen",
+          "title": "Hardships And Hope"
+        },
+        {
+          "rank": 10,
+          "artist": "Levi Henriksen & Babylon Badlands",
+          "title": "Sverige"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22",
+      "note": "Tittelvariant ved tredjeplass bevart fra kilden."
+    },
+    {
+      "id": "valebrokk-song",
+      "source": "Mitt liv som Erik",
+      "author": "Erik Valebrokk",
+      "category": "song",
+      "scope": "global",
+      "kind": "critic",
+      "order": "ranked",
+      "url": "https://erikvalebrokk.no/arets-beste-later-2026/",
+      "main_list_size": 100,
+      "publication_date": "2026-12-17",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_prefix",
+      "verified_first_place": {
+        "artist": "Everything But The Girl",
+        "title": "Young And Dumb"
+      },
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Everything But The Girl",
+          "title": "Young And Dumb"
+        },
+        {
+          "rank": 2,
+          "artist": "Gorillaz feat. Black Thought, Johnny Marr & Anoushka Shankar",
+          "title": "The Empty Dream Machine"
+        },
+        {
+          "rank": 3,
+          "artist": "Sondre Lerche",
+          "title": "Little Kids"
+        },
+        {
+          "rank": 4,
+          "artist": "Stein Torleif Bjella med Daniel Lanois",
+          "title": "Skodde"
+        },
+        {
+          "rank": 5,
+          "artist": "Charlotte Cornfield feat. Feist",
+          "title": "Living With It"
+        },
+        {
+          "rank": 6,
+          "artist": "Roy Lønhøiden",
+          "title": "Harmonikk Kal"
+        },
+        {
+          "rank": 7,
+          "artist": "Olivia Rodrigo",
+          "title": "Drop Dead"
+        },
+        {
+          "rank": 8,
+          "artist": "Raye feat. Hans Zimmer",
+          "title": "Click Clack Symphony"
+        },
+        {
+          "rank": 9,
+          "artist": "Lysskår",
+          "title": "Det har ingenting å si"
+        },
+        {
+          "rank": 10,
+          "artist": "Kacey Musgraves",
+          "title": "Dry Spell"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22",
+      "note": "Kun én låt per artist etter kildens regel."
+    },
+    {
+      "id": "tiger-ida",
+      "source": "Tiger",
+      "author": "Ida",
+      "category": "album",
+      "scope": "global",
+      "kind": "staff",
+      "order": "unconfirmed",
+      "url": "https://tigernet.no/blog/tiger-sine-favoritter-i-2026",
+      "main_list_size": 5,
+      "publication_date": "2026-12-04",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_unranked_selections",
+      "selections": [
+        {
+          "artist": "Reolo",
+          "title": "Følgefeil"
+        },
+        {
+          "artist": "Møster",
+          "title": "Bolts"
+        },
+        {
+          "artist": "Kanaan",
+          "title": "Kanaan"
+        },
+        {
+          "artist": "Dogmode",
+          "title": "Dogmode"
+        },
+        {
+          "artist": "Rigla",
+          "title": "Sendebud fra sandkassa"
+        }
+      ],
+      "selections_verified_on": "2026-12-22",
+      "note": "Platebutikkens personlige utgivelsesfavoritter; kan omfatte EP-er eller andre formater. Ingen eksplisitt rangering. "
+    },
+    {
+      "id": "tiger-mode",
+      "source": "Tiger",
+      "author": "Mode",
+      "category": "album",
+      "scope": "global",
+      "kind": "staff",
+      "order": "unconfirmed",
+      "url": "https://tigernet.no/blog/tiger-sine-favoritter-i-2026",
+      "main_list_size": 5,
+      "publication_date": "2026-12-04",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_unranked_selections",
+      "selections": [
+        {
+          "artist": "Superføkk",
+          "title": "Superføkk!"
+        },
+        {
+          "artist": "Protomartyr",
+          "title": "Hotel Usona"
+        },
+        {
+          "artist": "Hebbex d'Expectatio Expectata",
+          "title": "Kva er vald?"
+        },
+        {
+          "artist": "Kid, Feral",
+          "title": "2019"
+        },
+        {
+          "artist": "JR Ewing",
+          "title": "Calling In Dead"
+        }
+      ],
+      "selections_verified_on": "2026-12-22",
+      "note": "Platebutikkens personlige utgivelsesfavoritter; kan omfatte EP-er eller andre formater. Ingen eksplisitt rangering. "
+    },
+    {
+      "id": "tiger-johannes",
+      "source": "Tiger",
+      "author": "Johannes",
+      "category": "album",
+      "scope": "global",
+      "kind": "staff",
+      "order": "unconfirmed",
+      "url": "https://tigernet.no/blog/tiger-sine-favoritter-i-2026",
+      "main_list_size": 4,
+      "publication_date": "2026-12-04",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_unranked_selections",
+      "selections": [
+        {
+          "artist": "Stine Janvin & Morten Joh",
+          "title": "Or Gare - funeral procession music from Ryfylke, Norway"
+        },
+        {
+          "artist": "Que Lindo",
+          "title": "Que Lindo LP"
+        },
+        {
+          "artist": "Odd Jr.",
+          "title": "Odd Jr A' Go-Go"
+        },
+        {
+          "artist": "Lasse Lokøy & The Roommates",
+          "title": "& The Roommates"
+        }
+      ],
+      "selections_verified_on": "2026-12-22",
+      "note": "Platebutikkens personlige utgivelsesfavoritter; kan omfatte EP-er eller andre formater. Ingen eksplisitt rangering. Fire titler faktisk oppført, selv om ingressen omtaler fem."
+    },
+    {
+      "id": "tiger-brix",
+      "source": "Tiger",
+      "author": "Brix",
+      "category": "album",
+      "scope": "global",
+      "kind": "staff",
+      "order": "unconfirmed",
+      "url": "https://tigernet.no/blog/tiger-sine-favoritter-i-2026",
+      "main_list_size": 5,
+      "publication_date": "2026-12-04",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_unranked_selections",
+      "selections": [
+        {
+          "artist": "Enok Monk",
+          "title": "Brødrene Løvemat"
+        },
+        {
+          "artist": "Frederich Bech",
+          "title": "Oskorei"
+        },
+        {
+          "artist": "Pil & Bue",
+          "title": "You Have Chosen Darkness"
+        },
+        {
+          "artist": "Martin Aune",
+          "title": "Programmed by the Heart"
+        },
+        {
+          "artist": "Why Kai",
+          "title": "Light & Mud"
+        }
+      ],
+      "selections_verified_on": "2026-12-22",
+      "note": "Platebutikkens personlige utgivelsesfavoritter; kan omfatte EP-er eller andre formater. Ingen eksplisitt rangering. "
+    },
+    {
+      "id": "tiger-jorgen",
+      "source": "Tiger",
+      "author": "Jørgen",
+      "category": "album",
+      "scope": "global",
+      "kind": "staff",
+      "order": "unconfirmed",
+      "url": "https://tigernet.no/blog/tiger-sine-favoritter-i-2026",
+      "main_list_size": 5,
+      "publication_date": "2026-12-04",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_unranked_selections",
+      "selections": [
+        {
+          "artist": "Babies On Airplanes",
+          "title": "Music for a noisy environment"
+        },
+        {
+          "artist": "Superføkk",
+          "title": "Superføkk!"
+        },
+        {
+          "artist": "Boylotion",
+          "title": "End Things"
+        },
+        {
+          "artist": "ALLVEI",
+          "title": "ALLVEI"
+        },
+        {
+          "artist": "Norma",
+          "title": "Country Catering"
+        }
+      ],
+      "selections_verified_on": "2026-12-22",
+      "note": "Platebutikkens personlige utgivelsesfavoritter; kan omfatte EP-er eller andre formater. Ingen eksplisitt rangering. "
+    },
+    {
+      "id": "tiger-kristian",
+      "source": "Tiger",
+      "author": "Kristian",
+      "category": "album",
+      "scope": "global",
+      "kind": "staff",
+      "order": "unconfirmed",
+      "url": "https://tigernet.no/blog/tiger-sine-favoritter-i-2026",
+      "main_list_size": 5,
+      "publication_date": "2026-12-04",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_unranked_selections",
+      "selections": [
+        {
+          "artist": "Hebbex d'Expectatio Expectata",
+          "title": "Kva er vald?"
+        },
+        {
+          "artist": "Helene Rickhard",
+          "title": "Unpredictable Express / Everlasting High"
+        },
+        {
+          "artist": "Christian Wallumrød Ensemble",
+          "title": "Non Sonett"
+        },
+        {
+          "artist": "Joggedress",
+          "title": "Super G"
+        },
+        {
+          "artist": "AkariZen",
+          "title": "Heiwa 平和"
+        }
+      ],
+      "selections_verified_on": "2026-12-22",
+      "note": "Platebutikkens personlige utgivelsesfavoritter; kan omfatte EP-er eller andre formater. Ingen eksplisitt rangering. "
+    },
+    {
+      "id": "tiger-akin",
+      "source": "Tiger",
+      "author": "Akin",
+      "category": "album",
+      "scope": "global",
+      "kind": "staff",
+      "order": "unconfirmed",
+      "url": "https://tigernet.no/blog/tiger-sine-favoritter-i-2026",
+      "main_list_size": 5,
+      "publication_date": "2026-12-04",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_unranked_selections",
+      "selections": [
+        {
+          "artist": "Backengrillen",
+          "title": "Backengrillen."
+        },
+        {
+          "artist": "Rosa Faenskap",
+          "title": "Ingenting forblir"
+        },
+        {
+          "artist": "Hencklock",
+          "title": "Henchlock"
+        },
+        {
+          "artist": "Grant The Sun",
+          "title": "Biomes"
+        },
+        {
+          "artist": "Korrupt",
+          "title": "The Weight We Carry"
+        }
+      ],
+      "selections_verified_on": "2026-12-22",
+      "note": "Platebutikkens personlige utgivelsesfavoritter; kan omfatte EP-er eller andre formater. Ingen eksplisitt rangering. "
     }
   ],
   "follow_up": [
@@ -3056,11 +3668,12 @@
         "flood-album",
         "slant-album",
         "ourculture-album",
-        "rollingstone-album"
+        "rollingstone-album",
+        "valebrokk-album"
       ],
-      "source_families": 10,
+      "source_families": 11,
       "scale": 1,
-      "points_total": 550,
+      "points_total": 605,
       "rows": [
         {
           "artist": "Tinashe",
@@ -3183,6 +3796,57 @@
           "rank": 2
         },
         {
+          "artist": "Olivia Rodrigo",
+          "title": "You Seem Pretty Sad for a Girl So in Love",
+          "points_scaled": 51,
+          "appearances": [
+            {
+              "list_id": "guardian-album",
+              "rank": 2,
+              "source_artist": "Olivia Rodrigo",
+              "source_title": "You Seem Pretty Sad for a Girl So in Love"
+            },
+            {
+              "list_id": "stereogum-album",
+              "rank": 7,
+              "source_artist": "Olivia Rodrigo",
+              "source_title": "you seem pretty sad for a girl so in love"
+            },
+            {
+              "list_id": "exclaim-album",
+              "rank": 5,
+              "source_artist": "Olivia Rodrigo",
+              "source_title": "you seem pretty sad for a girl so in love"
+            },
+            {
+              "list_id": "flood-album",
+              "rank": 2,
+              "source_artist": "Olivia Rodrigo",
+              "source_title": "You Seem Pretty Sad for a Girl So in Love"
+            },
+            {
+              "list_id": "slant-album",
+              "rank": 6,
+              "source_artist": "Olivia Rodrigo",
+              "source_title": "You Seem Pretty Sad for a Girl So In Love"
+            },
+            {
+              "list_id": "rollingstone-album",
+              "rank": 1,
+              "source_artist": "Olivia Rodrigo",
+              "source_title": "You Seem Pretty Sad for a Girl So in Love"
+            },
+            {
+              "list_id": "valebrokk-album",
+              "rank": 3,
+              "source_artist": "Olivia Rodrigo",
+              "source_title": "you seem pretty sad for a girl so much in love"
+            }
+          ],
+          "points": 51,
+          "rank": 3
+        },
+        {
           "artist": "underscores",
           "title": "U",
           "points_scaled": 47,
@@ -3231,51 +3895,6 @@
             }
           ],
           "points": 47,
-          "rank": 3
-        },
-        {
-          "artist": "Olivia Rodrigo",
-          "title": "You Seem Pretty Sad for a Girl So in Love",
-          "points_scaled": 43,
-          "appearances": [
-            {
-              "list_id": "guardian-album",
-              "rank": 2,
-              "source_artist": "Olivia Rodrigo",
-              "source_title": "You Seem Pretty Sad for a Girl So in Love"
-            },
-            {
-              "list_id": "stereogum-album",
-              "rank": 7,
-              "source_artist": "Olivia Rodrigo",
-              "source_title": "you seem pretty sad for a girl so in love"
-            },
-            {
-              "list_id": "exclaim-album",
-              "rank": 5,
-              "source_artist": "Olivia Rodrigo",
-              "source_title": "you seem pretty sad for a girl so in love"
-            },
-            {
-              "list_id": "flood-album",
-              "rank": 2,
-              "source_artist": "Olivia Rodrigo",
-              "source_title": "You Seem Pretty Sad for a Girl So in Love"
-            },
-            {
-              "list_id": "slant-album",
-              "rank": 6,
-              "source_artist": "Olivia Rodrigo",
-              "source_title": "You Seem Pretty Sad for a Girl So In Love"
-            },
-            {
-              "list_id": "rollingstone-album",
-              "rank": 1,
-              "source_artist": "Olivia Rodrigo",
-              "source_title": "You Seem Pretty Sad for a Girl So in Love"
-            }
-          ],
-          "points": 43,
           "rank": 4
         },
         {
@@ -3351,6 +3970,27 @@
           "rank": 6
         },
         {
+          "artist": "Gorillaz",
+          "title": "The Mountain",
+          "points_scaled": 18,
+          "appearances": [
+            {
+              "list_id": "flood-album",
+              "rank": 3,
+              "source_artist": "Gorillaz",
+              "source_title": "The Mountain"
+            },
+            {
+              "list_id": "valebrokk-album",
+              "rank": 1,
+              "source_artist": "Gorillaz",
+              "source_title": "The Mountain"
+            }
+          ],
+          "points": 18,
+          "rank": 7
+        },
+        {
           "artist": "Cameron Winter",
           "title": "Live at Carnegie Hall",
           "points_scaled": 17,
@@ -3375,7 +4015,7 @@
             }
           ],
           "points": 17,
-          "rank": 7
+          "rank": 8
         },
         {
           "artist": "Kelela",
@@ -3408,7 +4048,7 @@
             }
           ],
           "points": 16,
-          "rank": 8
+          "rank": 9
         },
         {
           "artist": "Madonna",
@@ -3435,7 +4075,7 @@
             }
           ],
           "points": 15,
-          "rank": 9
+          "rank": 10
         },
         {
           "artist": "Fontaines D.C.",
@@ -3456,7 +4096,7 @@
             }
           ],
           "points": 15,
-          "rank": 9
+          "rank": 10
         },
         {
           "artist": "Fine",
@@ -3483,7 +4123,7 @@
             }
           ],
           "points": 14,
-          "rank": 11
+          "rank": 12
         },
         {
           "artist": "Ratboys",
@@ -3504,7 +4144,7 @@
             }
           ],
           "points": 13,
-          "rank": 12
+          "rank": 13
         },
         {
           "artist": "Chanel Beads",
@@ -3525,7 +4165,7 @@
             }
           ],
           "points": 12,
-          "rank": 13
+          "rank": 14
         },
         {
           "artist": "Charli xcx",
@@ -3546,7 +4186,7 @@
             }
           ],
           "points": 12,
-          "rank": 13
+          "rank": 14
         },
         {
           "artist": "Wendy Eisenberg",
@@ -3567,7 +4207,7 @@
             }
           ],
           "points": 10,
-          "rank": 15
+          "rank": 16
         },
         {
           "artist": "Aldous Harding",
@@ -3594,7 +4234,28 @@
             }
           ],
           "points": 9,
-          "rank": 16
+          "rank": 17
+        },
+        {
+          "artist": "Kacey Musgraves",
+          "title": "Middle of Nowhere",
+          "points_scaled": 9,
+          "appearances": [
+            {
+              "list_id": "flood-album",
+              "rank": 7,
+              "source_artist": "Kacey Musgraves",
+              "source_title": "Middle of Nowhere"
+            },
+            {
+              "list_id": "valebrokk-album",
+              "rank": 6,
+              "source_artist": "Kacey Musgraves",
+              "source_title": "Middle Of Nowhere"
+            }
+          ],
+          "points": 9,
+          "rank": 17
         },
         {
           "artist": "Chxrry",
@@ -3609,7 +4270,22 @@
             }
           ],
           "points": 9,
-          "rank": 16
+          "rank": 17
+        },
+        {
+          "artist": "Sondre Lerche",
+          "title": "Acrobats",
+          "points_scaled": 9,
+          "points": 9,
+          "appearances": [
+            {
+              "list_id": "valebrokk-album",
+              "rank": 2,
+              "source_artist": "Sondre Lerche",
+              "source_title": "Acrobats"
+            }
+          ],
+          "rank": 17
         },
         {
           "artist": "Angine de Poitrine",
@@ -3624,22 +4300,7 @@
             }
           ],
           "points": 8,
-          "rank": 18
-        },
-        {
-          "artist": "Gorillaz",
-          "title": "The Mountain",
-          "points_scaled": 8,
-          "appearances": [
-            {
-              "list_id": "flood-album",
-              "rank": 3,
-              "source_artist": "Gorillaz",
-              "source_title": "The Mountain"
-            }
-          ],
-          "points": 8,
-          "rank": 18
+          "rank": 21
         },
         {
           "artist": "Grace Ives",
@@ -3660,7 +4321,7 @@
             }
           ],
           "points": 7,
-          "rank": 20
+          "rank": 22
         },
         {
           "artist": "Noah Kahan",
@@ -3675,7 +4336,7 @@
             }
           ],
           "points": 7,
-          "rank": 20
+          "rank": 22
         },
         {
           "artist": "Robyn",
@@ -3690,7 +4351,22 @@
             }
           ],
           "points": 7,
-          "rank": 20
+          "rank": 22
+        },
+        {
+          "artist": "Stein Torleif Bjella",
+          "title": "Velkomen skodde",
+          "points_scaled": 7,
+          "points": 7,
+          "appearances": [
+            {
+              "list_id": "valebrokk-album",
+              "rank": 4,
+              "source_artist": "Stein Torleif Bjella",
+              "source_title": "Velkomen skodde"
+            }
+          ],
+          "rank": 22
         },
         {
           "artist": "B0YG1RL",
@@ -3705,7 +4381,7 @@
             }
           ],
           "points": 6,
-          "rank": 23
+          "rank": 26
         },
         {
           "artist": "Harry Styles",
@@ -3720,7 +4396,22 @@
             }
           ],
           "points": 6,
-          "rank": 23
+          "rank": 26
+        },
+        {
+          "artist": "Trashcan Sinatras",
+          "title": "Ever The Optimist",
+          "points_scaled": 6,
+          "points": 6,
+          "appearances": [
+            {
+              "list_id": "valebrokk-album",
+              "rank": 5,
+              "source_artist": "Trashcan Sinatras",
+              "source_title": "Ever The Optimist"
+            }
+          ],
+          "rank": 26
         },
         {
           "artist": "Karol G",
@@ -3735,7 +4426,7 @@
             }
           ],
           "points": 5,
-          "rank": 25
+          "rank": 29
         },
         {
           "artist": "Kim Petras",
@@ -3750,7 +4441,7 @@
             }
           ],
           "points": 5,
-          "rank": 25
+          "rank": 29
         },
         {
           "artist": "Mandy, Indiana",
@@ -3765,7 +4456,7 @@
             }
           ],
           "points": 5,
-          "rank": 25
+          "rank": 29
         },
         {
           "artist": "Westside Cowboy",
@@ -3780,7 +4471,7 @@
             }
           ],
           "points": 5,
-          "rank": 25
+          "rank": 29
         },
         {
           "artist": "Fred again.., LATIN MAFIA",
@@ -3795,7 +4486,7 @@
             }
           ],
           "points": 4,
-          "rank": 29
+          "rank": 33
         },
         {
           "artist": "Gilla Band",
@@ -3810,22 +4501,22 @@
             }
           ],
           "points": 4,
-          "rank": 29
+          "rank": 33
         },
         {
-          "artist": "Kacey Musgraves",
-          "title": "Middle of Nowhere",
+          "artist": "Giske",
+          "title": "Ten Visits, Ten Songs",
           "points_scaled": 4,
+          "points": 4,
           "appearances": [
             {
-              "list_id": "flood-album",
+              "list_id": "valebrokk-album",
               "rank": 7,
-              "source_artist": "Kacey Musgraves",
-              "source_title": "Middle of Nowhere"
+              "source_artist": "Giske",
+              "source_title": "Ten Visits, Ten Songs"
             }
           ],
-          "points": 4,
-          "rank": 29
+          "rank": 33
         },
         {
           "artist": "Neurosis",
@@ -3840,7 +4531,7 @@
             }
           ],
           "points": 4,
-          "rank": 29
+          "rank": 33
         },
         {
           "artist": "Troye Sivan",
@@ -3855,7 +4546,7 @@
             }
           ],
           "points": 4,
-          "rank": 29
+          "rank": 33
         },
         {
           "artist": "@",
@@ -3870,7 +4561,7 @@
             }
           ],
           "points": 3,
-          "rank": 34
+          "rank": 38
         },
         {
           "artist": "Armand Hammer",
@@ -3885,7 +4576,7 @@
             }
           ],
           "points": 3,
-          "rank": 34
+          "rank": 38
         },
         {
           "artist": "Drake",
@@ -3900,7 +4591,7 @@
             }
           ],
           "points": 3,
-          "rank": 34
+          "rank": 38
         },
         {
           "artist": "Kiwi Jr.",
@@ -3915,7 +4606,7 @@
             }
           ],
           "points": 3,
-          "rank": 34
+          "rank": 38
         },
         {
           "artist": "Nirosta Steel",
@@ -3930,7 +4621,7 @@
             }
           ],
           "points": 3,
-          "rank": 34
+          "rank": 38
         },
         {
           "artist": "Tara Clerkin Trio",
@@ -3945,7 +4636,22 @@
             }
           ],
           "points": 3,
-          "rank": 34
+          "rank": 38
+        },
+        {
+          "artist": "Vilde Bye",
+          "title": "Never Nothing",
+          "points_scaled": 3,
+          "points": 3,
+          "appearances": [
+            {
+              "list_id": "valebrokk-album",
+              "rank": 8,
+              "source_artist": "Vilde Bye",
+              "source_title": "Never Nothing"
+            }
+          ],
+          "rank": 38
         },
         {
           "artist": "Boards of Canada",
@@ -3960,7 +4666,7 @@
             }
           ],
           "points": 2,
-          "rank": 40
+          "rank": 45
         },
         {
           "artist": "Lambchop",
@@ -3975,7 +4681,22 @@
             }
           ],
           "points": 2,
-          "rank": 40
+          "rank": 45
+        },
+        {
+          "artist": "Martine Haugen",
+          "title": "Hardships And Hope",
+          "points_scaled": 2,
+          "points": 2,
+          "appearances": [
+            {
+              "list_id": "valebrokk-album",
+              "rank": 9,
+              "source_artist": "Martine Haugen",
+              "source_title": "Hardships And Hope"
+            }
+          ],
+          "rank": 45
         },
         {
           "artist": "Sideshow",
@@ -3990,7 +4711,7 @@
             }
           ],
           "points": 2,
-          "rank": 40
+          "rank": 45
         },
         {
           "artist": "ST6 JodyBoof",
@@ -4005,7 +4726,7 @@
             }
           ],
           "points": 2,
-          "rank": 40
+          "rank": 45
         },
         {
           "artist": "Vince Staples",
@@ -4020,7 +4741,7 @@
             }
           ],
           "points": 2,
-          "rank": 40
+          "rank": 45
         },
         {
           "artist": "Amanda Bergman",
@@ -4035,7 +4756,7 @@
             }
           ],
           "points": 1,
-          "rank": 45
+          "rank": 51
         },
         {
           "artist": "Ana Roxanne",
@@ -4050,7 +4771,7 @@
             }
           ],
           "points": 1,
-          "rank": 45
+          "rank": 51
         },
         {
           "artist": "Ashley Monroe",
@@ -4065,7 +4786,7 @@
             }
           ],
           "points": 1,
-          "rank": 45
+          "rank": 51
         },
         {
           "artist": "Cruel Santino",
@@ -4080,7 +4801,7 @@
             }
           ],
           "points": 1,
-          "rank": 45
+          "rank": 51
         },
         {
           "artist": "Erykah Badu & The Alchemist",
@@ -4095,7 +4816,7 @@
             }
           ],
           "points": 1,
-          "rank": 45
+          "rank": 51
         },
         {
           "artist": "Feeble Little Horse",
@@ -4110,7 +4831,22 @@
             }
           ],
           "points": 1,
-          "rank": 45
+          "rank": 51
+        },
+        {
+          "artist": "Levi Henriksen & Babylon Badlands",
+          "title": "Sverige",
+          "points_scaled": 1,
+          "points": 1,
+          "appearances": [
+            {
+              "list_id": "valebrokk-album",
+              "rank": 10,
+              "source_artist": "Levi Henriksen & Babylon Badlands",
+              "source_title": "Sverige"
+            }
+          ],
+          "rank": 51
         }
       ]
     },
@@ -4126,11 +4862,12 @@
         "fader-song",
         "flood-song",
         "slant-song",
-        "ourculture-song"
+        "ourculture-song",
+        "valebrokk-song"
       ],
-      "source_families": 8,
+      "source_families": 9,
       "scale": 1,
-      "points_total": 440,
+      "points_total": 495,
       "rows": [
         {
           "artist": "Tinashe",
@@ -4376,6 +5113,21 @@
           "rank": 8
         },
         {
+          "artist": "Everything But The Girl",
+          "title": "Young And Dumb",
+          "points_scaled": 10,
+          "points": 10,
+          "appearances": [
+            {
+              "list_id": "valebrokk-song",
+              "rank": 1,
+              "source_artist": "Everything But The Girl",
+              "source_title": "Young And Dumb"
+            }
+          ],
+          "rank": 8
+        },
+        {
           "artist": "Grace Ives",
           "title": "Stupid Bitches",
           "points_scaled": 10,
@@ -4439,7 +5191,7 @@
             }
           ],
           "points": 9,
-          "rank": 13
+          "rank": 14
         },
         {
           "artist": "Cameron Winter",
@@ -4454,7 +5206,7 @@
             }
           ],
           "points": 9,
-          "rank": 13
+          "rank": 14
         },
         {
           "artist": "Charli XCX",
@@ -4469,7 +5221,22 @@
             }
           ],
           "points": 9,
-          "rank": 13
+          "rank": 14
+        },
+        {
+          "artist": "Gorillaz feat. Black Thought, Johnny Marr & Anoushka Shankar",
+          "title": "The Empty Dream Machine",
+          "points_scaled": 9,
+          "points": 9,
+          "appearances": [
+            {
+              "list_id": "valebrokk-song",
+              "rank": 2,
+              "source_artist": "Gorillaz feat. Black Thought, Johnny Marr & Anoushka Shankar",
+              "source_title": "The Empty Dream Machine"
+            }
+          ],
+          "rank": 14
         },
         {
           "artist": "Olivia Rodrigo feat. Chappell Roan",
@@ -4484,7 +5251,7 @@
             }
           ],
           "points": 9,
-          "rank": 13
+          "rank": 14
         },
         {
           "artist": "daine",
@@ -4499,7 +5266,7 @@
             }
           ],
           "points": 8,
-          "rank": 17
+          "rank": 19
         },
         {
           "artist": "Jump Source",
@@ -4514,7 +5281,7 @@
             }
           ],
           "points": 8,
-          "rank": 17
+          "rank": 19
         },
         {
           "artist": "Kim Gordon",
@@ -4529,7 +5296,7 @@
             }
           ],
           "points": 8,
-          "rank": 17
+          "rank": 19
         },
         {
           "artist": "Phoebe Bridgers",
@@ -4544,7 +5311,7 @@
             }
           ],
           "points": 8,
-          "rank": 17
+          "rank": 19
         },
         {
           "artist": "PISS",
@@ -4559,7 +5326,22 @@
             }
           ],
           "points": 8,
-          "rank": 17
+          "rank": 19
+        },
+        {
+          "artist": "Sondre Lerche",
+          "title": "Little Kids",
+          "points_scaled": 8,
+          "points": 8,
+          "appearances": [
+            {
+              "list_id": "valebrokk-song",
+              "rank": 3,
+              "source_artist": "Sondre Lerche",
+              "source_title": "Little Kids"
+            }
+          ],
+          "rank": 19
         },
         {
           "artist": "Kim Petras",
@@ -4574,7 +5356,22 @@
             }
           ],
           "points": 7,
-          "rank": 22
+          "rank": 25
+        },
+        {
+          "artist": "Stein Torleif Bjella med Daniel Lanois",
+          "title": "Skodde",
+          "points_scaled": 7,
+          "points": 7,
+          "appearances": [
+            {
+              "list_id": "valebrokk-song",
+              "rank": 4,
+              "source_artist": "Stein Torleif Bjella med Daniel Lanois",
+              "source_title": "Skodde"
+            }
+          ],
+          "rank": 25
         },
         {
           "artist": "This Is Lorelei",
@@ -4589,7 +5386,7 @@
             }
           ],
           "points": 7,
-          "rank": 22
+          "rank": 25
         },
         {
           "artist": "underscores",
@@ -4604,7 +5401,7 @@
             }
           ],
           "points": 7,
-          "rank": 22
+          "rank": 25
         },
         {
           "artist": "300SkullsAndCounting / Jenny Sparks",
@@ -4619,7 +5416,7 @@
             }
           ],
           "points": 6,
-          "rank": 25
+          "rank": 29
         },
         {
           "artist": "Baby Osamaa",
@@ -4634,7 +5431,22 @@
             }
           ],
           "points": 6,
-          "rank": 25
+          "rank": 29
+        },
+        {
+          "artist": "Charlotte Cornfield feat. Feist",
+          "title": "Living With It",
+          "points_scaled": 6,
+          "points": 6,
+          "appearances": [
+            {
+              "list_id": "valebrokk-song",
+              "rank": 5,
+              "source_artist": "Charlotte Cornfield feat. Feist",
+              "source_title": "Living With It"
+            }
+          ],
+          "rank": 29
         },
         {
           "artist": "underscores",
@@ -4649,7 +5461,7 @@
             }
           ],
           "points": 6,
-          "rank": 25
+          "rank": 29
         },
         {
           "artist": "Madonna",
@@ -4670,7 +5482,7 @@
             }
           ],
           "points": 5,
-          "rank": 28
+          "rank": 33
         },
         {
           "artist": "Charli XCX",
@@ -4685,7 +5497,7 @@
             }
           ],
           "points": 5,
-          "rank": 28
+          "rank": 33
         },
         {
           "artist": "DIIV",
@@ -4700,7 +5512,7 @@
             }
           ],
           "points": 5,
-          "rank": 28
+          "rank": 33
         },
         {
           "artist": "Drake",
@@ -4715,7 +5527,7 @@
             }
           ],
           "points": 5,
-          "rank": 28
+          "rank": 33
         },
         {
           "artist": "My New Band Believe",
@@ -4730,7 +5542,7 @@
             }
           ],
           "points": 5,
-          "rank": 28
+          "rank": 33
         },
         {
           "artist": "Phoebe Bridgers",
@@ -4745,7 +5557,22 @@
             }
           ],
           "points": 5,
-          "rank": 28
+          "rank": 33
+        },
+        {
+          "artist": "Roy Lønhøiden",
+          "title": "Harmonikk Kal",
+          "points_scaled": 5,
+          "points": 5,
+          "appearances": [
+            {
+              "list_id": "valebrokk-song",
+              "rank": 6,
+              "source_artist": "Roy Lønhøiden",
+              "source_title": "Harmonikk Kal"
+            }
+          ],
+          "rank": 33
         },
         {
           "artist": "Rylo Rodriguez",
@@ -4760,7 +5587,7 @@
             }
           ],
           "points": 5,
-          "rank": 28
+          "rank": 33
         },
         {
           "artist": "The Avalanches feat. Portraits of Tracy",
@@ -4775,7 +5602,7 @@
             }
           ],
           "points": 5,
-          "rank": 28
+          "rank": 33
         },
         {
           "artist": "Aldous Harding",
@@ -4790,7 +5617,7 @@
             }
           ],
           "points": 4,
-          "rank": 36
+          "rank": 42
         },
         {
           "artist": "D’Angelo & Slingbaum",
@@ -4805,7 +5632,7 @@
             }
           ],
           "points": 4,
-          "rank": 36
+          "rank": 42
         },
         {
           "artist": "Kim Petras",
@@ -4820,7 +5647,7 @@
             }
           ],
           "points": 4,
-          "rank": 36
+          "rank": 42
         },
         {
           "artist": "Olivia Rodrigo",
@@ -4835,7 +5662,22 @@
             }
           ],
           "points": 4,
-          "rank": 36
+          "rank": 42
+        },
+        {
+          "artist": "Olivia Rodrigo",
+          "title": "Drop Dead",
+          "points_scaled": 4,
+          "points": 4,
+          "appearances": [
+            {
+              "list_id": "valebrokk-song",
+              "rank": 7,
+              "source_artist": "Olivia Rodrigo",
+              "source_title": "Drop Dead"
+            }
+          ],
+          "rank": 42
         },
         {
           "artist": "Star Moles",
@@ -4850,7 +5692,7 @@
             }
           ],
           "points": 4,
-          "rank": 36
+          "rank": 42
         },
         {
           "artist": "A$AP Rocky",
@@ -4865,7 +5707,7 @@
             }
           ],
           "points": 3,
-          "rank": 41
+          "rank": 48
         },
         {
           "artist": "Andry Kiddos",
@@ -4880,7 +5722,7 @@
             }
           ],
           "points": 3,
-          "rank": 41
+          "rank": 48
         },
         {
           "artist": "KAROL G, Judeline, rusowsky",
@@ -4895,7 +5737,7 @@
             }
           ],
           "points": 3,
-          "rank": 41
+          "rank": 48
         },
         {
           "artist": "Phoebe Bridges",
@@ -4910,7 +5752,22 @@
             }
           ],
           "points": 3,
-          "rank": 41
+          "rank": 48
+        },
+        {
+          "artist": "Raye feat. Hans Zimmer",
+          "title": "Click Clack Symphony",
+          "points_scaled": 3,
+          "points": 3,
+          "appearances": [
+            {
+              "list_id": "valebrokk-song",
+              "rank": 8,
+              "source_artist": "Raye feat. Hans Zimmer",
+              "source_title": "Click Clack Symphony"
+            }
+          ],
+          "rank": 48
         },
         {
           "artist": "Sophia Stel",
@@ -4925,7 +5782,7 @@
             }
           ],
           "points": 3,
-          "rank": 41
+          "rank": 48
         },
         {
           "artist": "Underscores",
@@ -4940,7 +5797,7 @@
             }
           ],
           "points": 3,
-          "rank": 41
+          "rank": 48
         },
         {
           "artist": "Charli xcx feat. David Cronenberg",
@@ -4955,7 +5812,7 @@
             }
           ],
           "points": 2,
-          "rank": 47
+          "rank": 55
         },
         {
           "artist": "Los Thuthanaka",
@@ -4970,7 +5827,22 @@
             }
           ],
           "points": 2,
-          "rank": 47
+          "rank": 55
+        },
+        {
+          "artist": "Lysskår",
+          "title": "Det har ingenting å si",
+          "points_scaled": 2,
+          "points": 2,
+          "appearances": [
+            {
+              "list_id": "valebrokk-song",
+              "rank": 9,
+              "source_artist": "Lysskår",
+              "source_title": "Det har ingenting å si"
+            }
+          ],
+          "rank": 55
         },
         {
           "artist": "Remi Wolf",
@@ -4985,7 +5857,7 @@
             }
           ],
           "points": 2,
-          "rank": 47
+          "rank": 55
         },
         {
           "artist": "Tom Waits & Massive Attack",
@@ -5000,7 +5872,7 @@
             }
           ],
           "points": 2,
-          "rank": 47
+          "rank": 55
         },
         {
           "artist": "xaviersobased",
@@ -5015,7 +5887,7 @@
             }
           ],
           "points": 2,
-          "rank": 47
+          "rank": 55
         },
         {
           "artist": "Yung Miami",
@@ -5030,7 +5902,7 @@
             }
           ],
           "points": 2,
-          "rank": 47
+          "rank": 55
         },
         {
           "artist": "AZ Chike",
@@ -5045,7 +5917,7 @@
             }
           ],
           "points": 1,
-          "rank": 53
+          "rank": 62
         },
         {
           "artist": "Gelli Haha",
@@ -5060,7 +5932,22 @@
             }
           ],
           "points": 1,
-          "rank": 53
+          "rank": 62
+        },
+        {
+          "artist": "Kacey Musgraves",
+          "title": "Dry Spell",
+          "points_scaled": 1,
+          "points": 1,
+          "appearances": [
+            {
+              "list_id": "valebrokk-song",
+              "rank": 10,
+              "source_artist": "Kacey Musgraves",
+              "source_title": "Dry Spell"
+            }
+          ],
+          "rank": 62
         },
         {
           "artist": "Knocked Loose feat. Denzel Curry",
@@ -5075,7 +5962,7 @@
             }
           ],
           "points": 1,
-          "rank": 53
+          "rank": 62
         },
         {
           "artist": "Miimii KDS",
@@ -5090,7 +5977,7 @@
             }
           ],
           "points": 1,
-          "rank": 53
+          "rank": 62
         },
         {
           "artist": "Sophia Stel",
@@ -5105,7 +5992,7 @@
             }
           ],
           "points": 1,
-          "rank": 53
+          "rank": 62
         },
         {
           "artist": "Tiffany Day",
@@ -5120,7 +6007,7 @@
             }
           ],
           "points": 1,
-          "rank": 53
+          "rank": 62
         },
         {
           "artist": "Troye Sivan",
@@ -5135,7 +6022,7 @@
             }
           ],
           "points": 1,
-          "rank": 53
+          "rank": 62
         },
         {
           "artist": "Wild Pink",
@@ -5150,7 +6037,7 @@
             }
           ],
           "points": 1,
-          "rank": 53
+          "rank": 62
         }
       ]
     },
@@ -6056,6 +6943,14 @@
       ],
       "canonical": "Fontaines D.C.",
       "note": "Punktumvariant."
+    },
+    {
+      "source": [
+        "Olivia Rodrigo – you seem pretty sad for a girl so much in love"
+      ],
+      "canonical": "Olivia Rodrigo – You Seem Pretty Sad for a Girl So in Love",
+      "evidence": "https://erikvalebrokk.no/arets-beste-later-2026/",
+      "note": "Samme tredjealbum omtalt med korrekt tittel i låtlisten."
     }
   ]
 }
