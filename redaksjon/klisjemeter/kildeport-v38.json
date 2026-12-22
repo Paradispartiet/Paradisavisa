@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-12-22",
+  "previous_version": 37,
+  "scope": "Kildekontroll, ingen registeraktivering eller nye målinger",
+  "definition": {
+    "url": "https://ordbokene.no/bm/30156",
+    "finding": "Forslitthet, ikke bare etablert språkbruk, er klassifikasjonskriteriet."
+  },
+  "families": [
+    {
+      "family": "kurs",
+      "url": "https://ordbokene.no/bm/56587",
+      "evidence": "Både fysisk merking og overført planlegging er dokumentert.",
+      "status": "lexical_verified",
+      "approved_for_scoring": false
+    },
+    {
+      "family": "sjakkmatt",
+      "url": "https://naob.no/ordbok/sjakkmatt",
+      "evidence": "Både bokstavelig og overført betydning dokumentert.",
+      "status": "lexical_verified",
+      "approved_for_scoring": false
+    },
+    {
+      "family": "ansikt-utad",
+      "url": "https://naob.no/ordbok/ansikt",
+      "evidence": "Representasjon av organisasjon eller annen enhet.",
+      "status": "lexical_verified",
+      "approved_for_scoring": false
+    },
+    {
+      "family": "preg",
+      "url": "https://naob.no/ordbok/preg",
+      "evidence": "Fast uttrykk knyttet til påvirkning av karakter.",
+      "status": "lexical_verified",
+      "approved_for_scoring": false
+    },
+    {
+      "family": "alvor",
+      "url": "https://naob.no/ordbok/alvor",
+      "evidence": "Fast uttrykk for å behandle noen eller noe seriøst.",
+      "status": "lexical_verified",
+      "approved_for_scoring": false
+    },
+    {
+      "family": "orden",
+      "url": "https://naob.no/ordbok/orden",
+      "evidence": "Formell eller praktisk presisering.",
+      "status": "lexical_verified",
+      "approved_for_scoring": false
+    },
+    {
+      "family": "snu-skuta",
+      "url": "https://naob.no/ordbok/snur",
+      "evidence": "Overført bruk av verbet er dokumentert, men ikke hele uttrykket i denne kilden.",
+      "status": "partial_evidence",
+      "approved_for_scoring": false
+    }
+  ],
+  "source_screening": {
+    "excluded_subscription_count": 3,
+    "excluded_incomplete_vg_count": 2,
+    "vg_access_and_reuse_note": "Tilgjengelig brødtekst på én VG-leder, men VG oppgir begrensning på tekst- og datamining uten avtale. Ingen måling eller aktiv import.",
+    "vg_terms_evidence": "https://www.vg.no/nyheter/i/zO0A9K/vg-mener-unoedvendig-drastisk-mdg",
+    "pending_open_recheck": [
+      {
+        "title": "Så ble de enige til slutt",
+        "url": "https://www.dagsavisen.no/kommentar/sa-ble-de-enige-til-slutt/10088867",
+        "published": "2025-12-03",
+        "medium": "Dagsavisen",
+        "genre": "Kommentar",
+        "author": "Jo Moen Bredeveien",
+        "role": "Kommentator",
+        "role_source": "https://www.dagsavisen.no/author/jo-moen-bredeveien",
+        "reason": "Originalsideuttrekk viser brødtekst, men er eldre mellomlagret versjon. Dagens åpne tilgang ikke sikkert verifisert.",
+        "eligible_for_campaign": false
+      }
+    ]
+  },
+  "activation_gate": "Uavhengige bruksbelegg, kontekstkontroll og separat registerversjon. Ingen påstand om frekvens eller klisjegrad."
+}
