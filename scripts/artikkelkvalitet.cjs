@@ -53,7 +53,7 @@ function imageHash(root,relative){
   return valid?crypto.createHash("sha256").update(bytes).digest("hex"):null;
  }catch{return null}
 }
-function kontrollerArtikkelkvalitet(article,html,root,publicMode=false){
+function kontrollerArtikkelkvalitet(article,html,root,publicMode=false,publicRegistry=false){
  const errors=[], fail=m=>errors.push(m), q=article.kvalitetskontroll, content=body(html);
  if(!content)fail("Mangler artikkelinnhold (article/main)");
  if(!q||q.versjon!==1)return [...errors,"Mangler kvalitetskontroll versjon 1"];
@@ -64,16 +64,18 @@ function kontrollerArtikkelkvalitet(article,html,root,publicMode=false){
  const seen=new Set(), hashes=new Set(), descriptions=new Set(), captions=new Set(), functions=new Set();
  if(images.filter(x=>x?.rolle==="hovedbilde").length!==1||!images.some(x=>x?.rolle==="mellombilde"))fail("Krever ett hovedbilde og minst ett mellombilde");
  for(const item of images){
-  if(!item||!validSrc(item.src)||!["hovedbilde","mellombilde"].includes(item.rolle)||!["foto","illustrasjon"].includes(item.type)||!meaningful(item.funksjon)||!meaningful(item.opphav,3)){fail("Ufullstendig bildeplan");continue}
-  if(item.rolle==="hovedbilde"&&item.src!=="bilder/"+main)fail("Hovedbilde stemmer ikke med artikkelkø");
+  if(!item||!(publicRegistry ? typeof item.src==="string"&&/^Bilder\/Artikler\/[a-z0-9-]+\.(svg|webp|jpe?g|png)$/.test(item.src) : validSrc(item.src))||!["hovedbilde","mellombilde"].includes(item.rolle)||!["foto","illustrasjon"].includes(item.type)||!meaningful(item.funksjon)||!meaningful(item.opphav,3)){fail("Ufullstendig bildeplan");continue}
+  if(item.rolle==="hovedbilde"&&item.src!==(publicRegistry?article.bilde:"bilder/"+main))fail("Hovedbilde stemmer ikke med artikkelkø");
   if(seen.has(item.src))fail("Samme bilde er registrert flere ganger");seen.add(item.src);
   if(functions.has(item.funksjon.trim().toLowerCase()))fail("Bildene må ha ulike journalistiske funksjoner");functions.add(item.funksjon.trim().toLowerCase());
-  const hash=imageHash(root,dir+"/"+item.src);
+  const hash=imageHash(root,publicRegistry?item.src:dir+"/"+item.src);
+  if(publicRegistry&&(!/^[0-9a-f]{64}$/.test(item.sha256||"")||hash!==item.sha256))fail("Bilde avviker fra godkjent SHA-256: "+item.src);
   if(!hash)fail("Manglende eller ugyldig bildefil: "+item.src);
   else if(hashes.has(hash))fail("Bildene har identisk filinnhold");
   else hashes.add(hash);
   let matches=actual.filter(f=>f.src===item.src);
-  if(publicMode)matches=actual.filter(f=>typeof f.src==="string"&&/^\.\.\/Bilder\/Artikler\/[a-z0-9-]+\.(svg|webp|jpe?g|png)$/.test(f.src)&&hash&&imageHash(root,f.src.slice(3))===hash);
+  if(publicRegistry)matches=actual.filter(f=>f.src==="../"+item.src);
+  else if(publicMode)matches=actual.filter(f=>typeof f.src==="string"&&/^\.\.\/Bilder\/Artikler\/[a-z0-9-]+\.(svg|webp|jpe?g|png)$/.test(f.src)&&hash&&imageHash(root,f.src.slice(3))===hash);
   if(matches.length!==1||!meaningful(matches[0]?.alt,3)||!meaningful(matches[0]?.caption,3)){fail("Bilde må vises én gang i egen figure med alt-tekst og bildetekst: "+item.src);continue}
   const f=matches[0], alt=f.alt.toLowerCase(), cap=f.caption.toLowerCase();
   if(descriptions.has(alt)||captions.has(cap))fail("Bildene må ha ulike alt-tekster og bildetekster");
@@ -107,9 +109,11 @@ if(require.main===module){
  const root=path.resolve(__dirname,".."), id=process.argv[2];
  try{
   if(!/^[a-z0-9-]+$/.test(id||""))throw new Error("Bruk: node scripts/artikkelkvalitet.cjs <artikkel-id>");
-  const a=JSON.parse(fs.readFileSync(path.join(root,"utkast/artikler.json"),"utf8")).artikler.find(x=>x.id===id);
-  if(!a||!/^utkast\/\d{4}-\d{2}-\d{2}\/[a-z0-9-]+\.html$/.test(a.artikkel))throw new Error("Artikkel ikke funnet eller ugyldig filbane");
-  const errors=kontrollerArtikkelkvalitet(a,fs.readFileSync(path.join(root,a.artikkel),"utf8"),root);
+  const publishedPath=path.join(root,"redaksjon/publisert.json");
+  const publicArticle=fs.existsSync(publishedPath)?JSON.parse(fs.readFileSync(publishedPath,"utf8")).artikler.find(x=>x.id===id):null;
+  const a=publicArticle||JSON.parse(fs.readFileSync(path.join(root,"utkast/artikler.json"),"utf8")).artikler.find(x=>x.id===id);
+  if(!a||!(publicArticle?/^artikler\/[a-z0-9-]+\.html$/:/^utkast\/\d{4}-\d{2}-\d{2}\/[a-z0-9-]+\.html$/).test(a.artikkel))throw new Error("Artikkel ikke funnet eller ugyldig filbane");
+  const errors=kontrollerArtikkelkvalitet(a,fs.readFileSync(path.join(root,a.artikkel),"utf8"),root,!!publicArticle,!!publicArticle);
   if(errors.length)throw new Error(errors.join("\n"));
   console.log("Artikkelstandard bestått: "+id+". Redaksjonell godkjenning er fortsatt separat.");
  }catch(error){console.error(error.message);process.exitCode=1}
