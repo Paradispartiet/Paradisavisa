@@ -8,6 +8,7 @@ const root=path.resolve(__dirname,"..");
 const {finnLenkerTilUtkast}=require("./redaksjonelle-sperrer.cjs");
 const {kontrollerArtikkelkvalitet,erHistorisk,kontrollerNyStrompost}=require("./artikkelkvalitet.cjs");
 const legacy=JSON.parse(fs.readFileSync(path.join(root,"redaksjon/artikkelstandard-historikk.json"),"utf8"));
+const {validerPubliseringsregister,validerRegisterstrom}=require("./publiseringsregister.cjs");
 const errors=[];
 let inspected=0;
 function read(relative) {
@@ -213,14 +214,21 @@ expect(read("kultur.html").includes('href="sprak.html"'),"Kultur mangler inngang
 expect(read("sprak.html").includes('id="sprakartikler-grid"'),"Språk mangler offentlig artikkelgrid");
 expect(home.includes('id="forskningshjul-grid"'),"Forskning mangler forsidegrid");
 expect(read("forskning.html").includes('data-artikkelkategori="forskning"'),"Forskningsarkivet mangler grid");
+// Nytt offentlig register; eksisterende utkastkø valideres som før.
+let publicRegister={versjon:1,artikler:[]};
+try{publicRegister=JSON.parse(read("redaksjon/publisert.json"))}catch(e){errors.push("Ugyldig offentlig register: "+e.message);}
+errors.push(...validerPubliseringsregister(publicRegister,root,catalog.artikler||[],legacy.stromurl));
+const publicArticles=Array.isArray(publicRegister?.artikler)?publicRegister.artikler.filter(x=>x&&typeof x==="object"):[];
+const allPublished=[...(catalog.artikler||[]),...publicArticles],strommer={};
 for(const name of ["Nyhetshjul.json","Nyhetshjul2.json","Kulturhjul.json","Sportshjul.json","kommentarer.json","Forskningshjul.json"]){
   const src=read(name);
   let feed=[];
   try{feed=JSON.parse(src)}catch(e){errors.push("Ugyldig JSON i "+name)}
   if(!Array.isArray(feed))errors.push("Nyhetsstrøm må være en liste: "+name);
+  strommer[name]=feed;
   for(const item of Array.isArray(feed)?feed:[]){
     if(typeof item.url==="string"){
-      for(const error of kontrollerNyStrompost(legacy,catalog.artikler||[],item))errors.push(error);
+      for(const error of kontrollerNyStrompost(legacy,allPublished,item))errors.push(error);
     }
     if(name==="Forskningshjul.json"){
       const valid=typeof item.title==="string"&&item.title.trim()&&typeof item.excerpt==="string"&&item.excerpt.trim()&&
@@ -245,6 +253,7 @@ for(const name of ["Nyhetshjul.json","Nyhetshjul2.json","Kulturhjul.json","Sport
       errors.push("Nyhet mangler Innenriks/Utenriks-merking: "+name+" "+(item.url||item.title||"ukjent"));
   }
 }
+errors.push(...validerRegisterstrom({artikler:publicArticles},strommer));
 if(errors.length){
   console.error(errors.map(e=>"FEIL: "+e).join("\n"));
   process.exitCode=1;
