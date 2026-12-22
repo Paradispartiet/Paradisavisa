@@ -135,6 +135,141 @@
       "geografi": "innenriks",
       "strom": "Forskningshjul.json",
       "ingress": "I butikken har hver ting en pris. Hjemme får noen av dem en historie. Til slutt havner mange i en avfallsstatistikk som forteller hva de veide, men ingenting om hvorfor vi en gang ville ha dem."
+    },
+    {
+      "id": "fjernvarme-dnv-gransking",
+      "tittel": "DNV gransker de to fjernvarmelekkasjene i Oslo",
+      "kategori": "Nyhet · Oslo",
+      "status": "publisert",
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "artikkel": "artikler/2026-12-22-fjernvarme-dnv-gransking.html",
+      "bilde": "Bilder/Artikler/2026-12-22-fjernvarme-dnv-gransking.webp",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-22-fjernvarme-dnv-gransking.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Teknisk illustrasjon av rør og korrosjon. Den viser prinsipper og dokumenterer ingen av lekkasjene. KI-assistert illustrasjon, Paradisavisa.",
+            "opphav": "KI-assistert redaksjonell illustrasjon, Paradisavisa",
+            "sha256": "dccf3c736f32511a76982409b7f8b7c8f67c51231c984bc8f4a6fc2ba6a7e3d9"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-22-fjernvarme-dnv-gransking-diagram.svg",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Setter antallet kontrollpunkter i sammenheng med nettets lengde.",
+            "opphav": "Redaksjonell grafikk, Paradisavisa, basert på oppgitte kilder",
+            "sha256": "3a19fe986576ef8a22ef0e339bf99d889ca1bec7ce50a5c36047b58984bc42b2"
+          }
+        ],
+        "statistikk": {
+          "status": "dokumentert",
+          "anker": "kontrollpunkter",
+          "begrunnelse": "Hafslunds oppgitte kontrollpunkter og nettlengde. Punktene gjelder utvalgte rør av samme type.",
+          "kilder": [
+            "https://www.hafslund.no/no/om-oss/presse/korrosjon-i-ror-kan-ligge-bak-begge-lekkasjene"
+          ]
+        }
+      },
+      "publisert": true,
+      "publisert_dato": "2026-12-22",
+      "publisert_url": "artikler/2026-12-22-fjernvarme-dnv-gransking.html",
+      "geografi": "innenriks",
+      "strom": "Nyhetshjul.json",
+      "ingress": "Hafslund har valgt DNV til å granske lekkasjene på Grønland og i Rosenkrantz’ gate. Foreløpige undersøkelser peker mot korrosjon som en mulig felles årsak."
+    },
+    {
+      "id": "eu-tiktok-bot",
+      "tittel": "EU-kommisjonen ilegger TikTok bot på 1,91 milliarder euro",
+      "kategori": "Nyhet · Teknologi",
+      "status": "publisert",
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "artikkel": "artikler/2026-12-22-eu-tiktok-bot.html",
+      "bilde": "Bilder/Artikler/2026-12-22-eu-tiktok-bot.webp",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-22-eu-tiktok-bot.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Mobilbruk og oppmerksomhet er fremstilt kunstnerisk. Personen er fiktiv. KI-assistert illustrasjon, Paradisavisa.",
+            "opphav": "KI-assistert redaksjonell illustrasjon, Paradisavisa",
+            "sha256": "a511cdb0361120223ed738a34e410f91da0384ba34e96a30e76d0e1420cf232d"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-22-eu-tiktok-bot-diagram.svg",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Viser tidspunktet for vedtaket og fristen for handlingsplanen.",
+            "opphav": "Redaksjonell grafikk, Paradisavisa, basert på oppgitte kilder",
+            "sha256": "a41caaa7757341b918b59094c0fa7adf6d866a9ee0e77c9f8bc900076dc671d7"
+          }
+        ],
+        "statistikk": {
+          "status": "dokumentert",
+          "anker": "brukere-eu",
+          "begrunnelse": "Kommisjonens oppgitte brukertall og bøtebeløp for EU.",
+          "kilder": [
+            "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+          ]
+        }
+      },
+      "publisert": true,
+      "publisert_dato": "2026-12-22",
+      "publisert_url": "artikler/2026-12-22-eu-tiktok-bot.html",
+      "geografi": "utenriks",
+      "strom": "Nyhetshjul.json",
+      "ingress": "Kommisjonen mener TikTok har brutt EUs regler for digitale tjenester. Selskapet må levere en handlingsplan innen utgangen av mai 2027."
+    },
+    {
+      "id": "braathen-alta-badia",
+      "tittel": "Pinheiro Braathen vant storslalåmen i Alta Badia",
+      "kategori": "Sport · Alpint",
+      "status": "publisert",
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "artikkel": "artikler/2026-12-22-braathen-alta-badia.html",
+      "bilde": "Bilder/Artikler/2026-12-22-braathen-alta-badia.webp",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-22-braathen-alta-badia.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Kunstnerisk fremstilling av en alpinist i brasilianske farger. Illustrasjonen viser ikke et dokumentert øyeblikk fra rennet. Paradisavisa.",
+            "opphav": "KI-assistert redaksjonell illustrasjon, Paradisavisa",
+            "sha256": "562c1d9e72172cf140132a711dfb5f9337221ef14b2351bc08394af0942a8b28"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-22-braathen-alta-badia-diagram.svg",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Gjør plasseringene og tidsforskjellene lesbare i sluttresultatet.",
+            "opphav": "Redaksjonell grafikk, Paradisavisa, basert på oppgitte kilder",
+            "sha256": "e8fb00d577f68f9fde9f136f0729e574a05f39dc940cdcf3458a6db653149fa3"
+          }
+        ],
+        "statistikk": {
+          "status": "dokumentert",
+          "anker": "sluttresultat",
+          "begrunnelse": "FIS’ offisielle sluttresultat med tider og differanser for de fem beste.",
+          "kilder": [
+            "https://assets.fis-ski.com/DB/v2/download/competition-attachment/5f163850-804d-43db-9df7-9a9ea7732fd9.pdf"
+          ]
+        }
+      },
+      "publisert": true,
+      "publisert_dato": "2026-12-22",
+      "publisert_url": "artikler/2026-12-22-braathen-alta-badia.html",
+      "geografi": "utenriks",
+      "strom": "Sportshjul.json",
+      "ingress": "Lucas Pinheiro Braathen holdt unna for Loïc Meillard i Alta Badia. Atle Lie McGrath ble nummer fem."
     }
   ]
 }
