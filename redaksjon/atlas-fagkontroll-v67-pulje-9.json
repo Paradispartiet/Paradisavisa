@@ -1,0 +1,447 @@
+{
+  "schema": "paradisavisa.atlas-claim-review.v1",
+  "checked_at": "2026-12-21",
+  "base_commit": "d59bb047dddcd0989d057645dcfb5068bf06b0ba",
+  "registry_blob_sha": "6b77a0654aebac926873dd1276a99a5e6bd87303",
+  "statistics_blob_sha": "fc8008811090f05aaaf8c22914f41811328314aa",
+  "scope": "queue_candidates_201_to_225",
+  "review_method": "Direkte kontroll av lesbare nettvisninger fra registrerte primærkilder og supplerende registerstatistikk 21.12.2026. Linjeankere gjelder nettleserens tekstvisning, ikke arkivert original.",
+  "limitations": [
+    "Ingen originale nettresponsbytes eller SHA-256.",
+    "Ingen fullstendig cellekontroll av statistikkserier.",
+    "Ingen rettighetskontroll eller redaksjonell godkjenning.",
+    "Ingen endring av kandidatregister eller statistikkverdier.",
+    "Ingen AHA-motorkall."
+  ],
+  "source_discrepancies": [
+    {
+      "candidate_id": "samfunnsatlas:neet-definisjon-norge",
+      "year": 2025,
+      "metric": "NEET persons aged 15–29",
+      "observations": [
+        {
+          "url": "https://www.ssb.no/arbeid-og-lonn/faktaside/hva-er-neet",
+          "anchor": "2025 hovedtall, l.78–100",
+          "value": 105318
+        },
+        {
+          "url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/",
+          "anchor": "Tabell 2, l.122–134, foreløpige tall",
+          "value": 105314
+        }
+      ],
+      "difference": 4,
+      "status": "unresolved_source_discrepancy",
+      "registry_updated": false
+    }
+  ],
+  "entries": [
+    {
+      "candidate_id": "samfunnsatlas:nr-tfp",
+      "claim_at_review": "Restledd etter beregnede bidrag fra arbeid og kapital; kan også reflektere kapasitetsutnyttelse og målefeil, ikke bare teknologisk fremgang.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer"
+      ],
+      "anchor": "Total faktorproduktivitet, l.96–105",
+      "assessment": "Vekst i bruttoprodukt dekomponeres i bidrag fra kapital, arbeid og TFP. Restfaktoren omfatter også kapasitetsutnyttelse, naturressurser, stordrift og måleusikkerhet.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:fredelig-tvisteloesning",
+      "claim_at_review": "FN-paktens artikkel 33 pålegger partene i tvister som kan true internasjonal fred og sikkerhet, først å søke en fredelig løsning. Forhandling, mekling og rettslig avgjørelse er blant de mulige fremgangsmåtene.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/united-nations-charter"
+      ],
+      "anchor": "FN-pakten artikkel 33 nr. 1–2, l.206–209",
+      "assessment": "Plikten til først å søke fredelig løsning gjelder tvister som kan true internasjonal fred og sikkerhet; forhandling, mekling og rettslig behandling er blant alternativene.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:pliktavlevering-boeker",
+      "claim_at_review": "Nasjonalbiblioteket opplyser at trykte bøker beregnet på allmennheten skal avleveres i tre eksemplarer. Digital avlevering av trykkgrunnlaget erstatter ikke plikten til å avlevere den trykte utgaven.",
+      "source_urls": [
+        "https://www.nb.no/tjenester/pliktavlevering/boker/"
+      ],
+      "anchor": "Nasjonalbiblioteket, Bøker, l.133–145",
+      "assessment": "Tre trykte eksemplarer for offentlig distribuerte bøker. Digitalt trykkgrunnlag er en tilleggskategori, ikke en erstatning for fysisk levering.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:neet-register-aku",
+      "claim_at_review": "Registerstatistikken og Arbeidskraftundersøkelsen bruker forskjellige datagrunnlag og avgrensninger. Registermålet fanger ikke opp all uformell aktivitet.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/faktaside/hva-er-neet",
+        "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/"
+      ],
+      "anchor": "Ulike tall om NEET, l.106–110; registerstatistikken l.710–717",
+      "assessment": "Intervjuundersøkelse og administrative registre har ulik dekning og referanseperiode; AKU fanger også opp uformell opplæring. Europeiske sammenligninger benytter AKU.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:sikkerhetsraad-artikkel-39",
+      "claim_at_review": "Sikkerhetsrådet avgjør etter artikkel 39 om det foreligger en trussel mot freden, fredsbrudd eller aggresjon, og kan anbefale eller beslutte tiltak etter kapittel VII.",
+      "source_urls": [
+        "https://main.un.org/securitycouncil/content/repertoire/actions"
+      ],
+      "anchor": "FN Security Council, Repertoire, l.11–17",
+      "assessment": "Kapittel VII gir rådet myndighet til å fastslå trussel, fredsbrudd eller aggresjon og anbefale eller beslutte tiltak; ingen vurdering av konkrete konflikter.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:nationaltheatret",
+      "claim_at_review": "Nationaltheatret åpnet 1. september 1899 og overtok den nasjonale teaterrollen etter Christiania Teater.",
+      "source_urls": [
+        "https://www.nationaltheatret.no/om-oss/organisasjon/historie/",
+        "https://oslobyleksikon.no/side/Nationaltheatret"
+      ],
+      "anchor": "Nationaltheatret Historie, l.0–3; Oslo byleksikon, l.10",
+      "assessment": "Åpning 1. september 1899 og overtakelse av hovedscenens nasjonale rolle etter Christiania Teater bekreftet av begge kilder.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:pliktavlevering-musikk",
+      "claim_at_review": "Nasjonalbiblioteket oppgir at fysiske musikkutgivelser avleveres i to eksemplarer og digitale lydutgivelser i ett eksemplar. Også privat utgitt musikk omfattes dersom den gjøres tilgjengelig for allmennheten.",
+      "source_urls": [
+        "https://www.nb.no/tjenester/pliktavlevering/musikk/"
+      ],
+      "anchor": "Musikk, l.133–144",
+      "assessment": "To fysiske eksemplarer, ett digitalt. Privat utgivelse som distribueres utenfor lukket krets omfattes. Veiledningen avgrenser til utgivelser i Norge.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-ball-i-spill-2025-26",
+      "claim_at_review": "Ballen er ute når hele ballen har passert en sidelinje eller mållinje, eller når dommeren stopper spillet. Regel 9 angir også særtilfeller ved kontakt med kampdommer.",
+      "source_urls": [
+        "https://www.theifab.com/laws/2025-26/the-ball-in-and-out-of-play/"
+      ],
+      "anchor": "IFAB Law 9.1, l.691–707",
+      "assessment": "Hele ballen må passere linjen, eller dommeren stoppe spillet. Kontakt med dommer på banen kan utløse stopp i tre særtilfeller. Versjonsbestemt regel.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-kampvarighet-2025-26",
+      "claim_at_review": "IFABs regelutgave 2025/26 fastsetter som utgangspunkt to omganger på 45 minutter. Kortere omganger krever avtale før kampstart og må være i tråd med konkurransereglene.",
+      "source_urls": [
+        "https://www.theifab.com/laws/2025-26/the-duration-of-the-match/"
+      ],
+      "anchor": "IFAB Law 7.1, l.691–693",
+      "assessment": "To like omganger på 45 minutter; reduksjon krever avtale mellom dommeren og begge lag før kamp, i tråd med konkurranseregler.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:forbud-mot-maktbruk",
+      "claim_at_review": "Artikkel 2 nr. 4 i FN-pakten pålegger medlemsstatene å avstå fra trusler om eller bruk av makt mot andre staters territorielle integritet eller politiske uavhengighet, eller på annen måte i strid med FN-formålene. Bestemmelsen må leses sammen med paktens øvrige regler, blant annet om selvforsvar og Sikkerhetsrådet.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/united-nations-charter"
+      ],
+      "anchor": "FN-pakten artikkel 2 nr. 4, l.78; artikkel 51, l.265–267; kapittel VII",
+      "assessment": "Hovedregel om ikke å true med eller anvende makt mot andre stater i strid med pakten. Selvforsvar ved væpnet angrep og rådets myndighet må leses i sammenheng; ingen vurdering av konkrete hendelser.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:haagkonvensjonen-1954",
+      "claim_at_review": "Konvensjonen gir et særskilt folkerettslig vern av kulturverdier under væpnet konflikt. Den ble supplert av tilleggsprotokollene til Genèvekonvensjonene i 1977.",
+      "source_urls": [
+        "https://www.icrc.org/en/law-and-policy/cultural-property",
+        "https://www.unesco.org/en/heritage-armed-conflicts/1954-convention"
+      ],
+      "anchor": "ICRC l.187, 196–197 og 211–215; UNESCO l.46–58",
+      "assessment": "Særskilt kulturvern under væpnet konflikt. Genèveprotokollene fra 1977 styrker vernet; skill fra Haagkonvensjonens egne protokoller fra 1954 og 1999.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:sikkerhetsraad-ansvar-artikkel-24",
+      "claim_at_review": "Medlemsstatene har gitt Sikkerhetsrådet hovedansvaret for internasjonal fred og sikkerhet. Rådet handler på deres vegne og innenfor paktens rammer.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/united-nations-charter"
+      ],
+      "anchor": "FN-pakten artikkel 24 nr. 1–3, l.172–176",
+      "assessment": "Rådet har primæransvar og handler på medlemsstatenes vegne innenfor paktens formål og prinsipper.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:nasjonalbiblioteket-filmsamling",
+      "claim_at_review": "Samlingen dekker norskprodusert og norskrelatert film fra 1903 og fremover, på tvers av sjangre og formater. Den omfatter også utenlandsk film. Tilveksten skjer hovedsakelig gjennom pliktavlevering.",
+      "source_urls": [
+        "https://www.nb.no/samlingen/film/"
+      ],
+      "anchor": "Filmsamlingen, l.124–128",
+      "assessment": "Norskrelatert og norskprodusert film fra 1903, også utenlandsk film; tilvekst hovedsakelig gjennom pliktavlevering og også historiske donasjoner.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:nettarkivet",
+      "claim_at_review": "Nasjonalbiblioteket bevarer norsk nettpublisering gjennom nettarkivering. Offentlig tilgjengelige norske nettsider omfattes av avleveringsplikten; arkivering og allmenn tilgang til arkivkopier er forskjellige spørsmål.",
+      "source_urls": [
+        "https://www.nb.no/tjenester/pliktavlevering/nettsider/",
+        "https://www.nb.no/samlingen/nettarkivet/tilgang-til-nettarkivet/"
+      ],
+      "anchor": "Nettsider l.133–135; Tilgang til nettarkivet l.133–148",
+      "assessment": "Offentlig norsk nettinnhold er avleveringspliktig. Arkivets tilgang er differensiert i fire kategorier, og avleveringsplikt innebærer ikke fri offentlig tilgang.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:nobelpris-opprinnelige-kategorier",
+      "claim_at_review": "Nobels testament av 27. november 1895 angir fem prisområder: fysikk, kjemi, fysiologi eller medisin, litteratur og fred. Første utdeling fant sted 10. desember 1901 i Stockholm og daværende Kristiania.",
+      "source_urls": [
+        "https://www.nobelpeaceprize.org/nobel-peace-prize/history/alfred-nobel-s-will",
+        "https://history.state.gov/historicaldocuments/frus1901/d442"
+      ],
+      "anchor": "Nobelinstituttet l.8–11; FRUS rapport 11.12.1901, l.343–347",
+      "assessment": "Fem opprinnelige prisområder i testamentet 27.11.1895, første utdeling 10.12.1901 i Stockholm og Christiania. Samtidig diplomatisk rapport understøtter dato og steder.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:pliktavlevering-aviser",
+      "claim_at_review": "Nasjonalbibliotekets avisspesifikke veiledning oppgir at aviser normalt leveres i ett fysisk eksemplar sammen med den digitale filen som brukes som trykkegrunnlag.",
+      "source_urls": [
+        "https://www.nb.no/tjenester/pliktavlevering/aviser/"
+      ],
+      "anchor": "Aviser l.133–136",
+      "assessment": "Normalt ett fysisk eksemplar og trykkgrunnlagsfil; NB kan regulere antallet. Utgiver har avleveringsansvar.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:aarsvekst-og-tolvmaanedersvekst",
+      "claim_at_review": "Årsvekst i KPI sammenligner gjennomsnittlig indeksnivå i to kalenderår. Tolvmånedersvekst sammenligner én måned med samme måned året før. Målene må ikke blandes.",
+      "source_urls": [
+        "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/artikler/dyrere-tjenester-preget-prisveksten-i-2025",
+        "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen"
+      ],
+      "anchor": "SSB prisartikkel l.78; KPI tabell 3 fotnote 1 l.345",
+      "assessment": "Årsvekst sammenligner kalenderårsgjennomsnitt, tolvmånedersvekst tilsvarende måned i to år; bruk ikke avrundede indeksverdier til eksakt rekonstruksjon.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:dem-framskriving",
+      "claim_at_review": "Betinget beregning av framtidig folkemengde og sammensetning med antakelser om fruktbarhet, dødelighet og migrasjon. Ikke en registrert observasjon.",
+      "source_urls": [
+        "https://www.ssb.no/befolkning/befolkningsframskrivinger/statistikk/nasjonale-befolkningsframskrivinger"
+      ],
+      "anchor": "Nasjonale befolkningsframskrivinger l.78–90, 307 og 402–406",
+      "assessment": "Betingede beregninger under demografiske antakelser; framskriving er ikke observert folketall, og prognose er et mer spesifikt begrep.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:dem-framskriving-alternativ",
+      "claim_at_review": "Nasjonale alternativkoder beskriver forutsetninger om fruktbarhet, levealder og innvandring; M er middels, L lav og H høy. Regional modell har i tillegg innenlands flytting.",
+      "source_urls": [
+        "https://www.ssb.no/befolkning/befolkningsframskrivinger/artikler/slik-lager-ssb-befolkningsframskrivinger"
+      ],
+      "anchor": "Slik lager SSB befolkningsframskrivinger, l.104–109",
+      "assessment": "Nasjonalt MMM, regionalt MMMM. Regional rekkefølge er fruktbarhet, levealder, innenlands flytting, innvandring; M/L/H angir middels/lav/høy.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:energi-sekundaer",
+      "claim_at_review": "Energivarer framstilt ved omforming av andre energivarer, for eksempel bensin og fjernvarme. Summen av primær og sekundær produksjon er ikke et mål på ny energi fra naturen.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/produksjon-og-forbruk-av-energi-energibalanse-og-energiregnskap"
+      ],
+      "anchor": "Definisjoner l.289–294, transformasjon l.303–306",
+      "assessment": "Sekundær energi er omformet primær eller sekundær energi; summering av produksjonsledd kan dobbelttelle energi.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-standardisert-dodelighet",
+      "claim_at_review": "Justering for alderssammensetning gjør det mulig å skille endringer i dødelighetsrisiko fra endringer i befolkningens størrelse og alder.",
+      "source_urls": [
+        "https://www.fhi.no/nyheter/2026/dette-dode-vi-av-i-2025/"
+      ],
+      "anchor": "FHI totaldødelighet, l.31–35",
+      "assessment": "Aldersstandardisert dødelighetsrate skiller utviklingen i dødelighet fra befolkningsvekst og endret aldersstruktur. Ikke identisk med dødsfall i absolutte tall.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-yld",
+      "claim_at_review": "Sykdomsforekomst vektes etter alvorlighet for å anslå helsetap i befolkningen.",
+      "source_urls": [
+        "https://www.fhi.no/helsestatistikk/sykdomsbyrde/hva-er-sykdomsbyrde"
+      ],
+      "anchor": "FHI Hva er sykdomsbyrde, l.24–32, tabell 1",
+      "assessment": "Årlig sykdomsforekomst vektes med helsetapsvekt mellom 0 og 1. YLD er helsetap, ikke antall syke eller samfunnets økonomiske kostnad.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:helse-omsorgsstatistikk",
+      "claim_at_review": "Statistikken omfatter kommunalt ansvar for omsorg, også oppdrag utført av private virksomheter. Brukere, kapasitet, personell og regnskap er ulike måleområder.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester"
+      ],
+      "anchor": "Omfang l.536–538; tabeller for personell, plasser, brukere og regnskap",
+      "assessment": "Omfatter kommunale tjenester i alle kommuner, også private institusjoner. Måleområdene har forskjellige enheter og referansetidspunkt.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:kpi-vekter",
+      "claim_at_review": "Vektandelene i KPI tar utgangspunkt i husholdningenes konsum i nasjonalregnskapet. En prisendrings bidrag til samlet indeks avhenger derfor av varens eller tjenestens vekt.",
+      "source_urls": [
+        "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen"
+      ],
+      "anchor": "Definisjoner l.374–385; datakilder l.578–580 og beregninger l.598",
+      "assessment": "Vektforhold basert på nasjonalregnskapets husholdningskonsum. Vektene endres årlig og påvirker gruppens bidrag til indeksen.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:neet-definisjon-norge",
+      "claim_at_review": "SSBs registermål avgrenser gruppen til bosatte 15–29-åringer uten arbeid, utdanning eller arbeidsmarkedstiltak.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/faktaside/hva-er-neet",
+        "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/"
+      ],
+      "anchor": "NEET faktaside l.69–71; registerstatistikk l.489–497",
+      "assessment": "Bosatte 15–29 år uten prioritert status som sysselsatt, under ordinær utdanning eller deltaker i arbeidsmarkedstiltak. Foreløpig 2025-tabell l.126 viser 105314, mens faktaside l.82 viser 105318; årsaken er ikke avklart, begge 10,1 prosent. Ingen statistikkendring.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    }
+  ]
+}
