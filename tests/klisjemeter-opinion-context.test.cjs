@@ -1,18 +1,18 @@
 "use strict";
 const test=require("node:test"),assert=require("node:assert/strict");
 const {opinionContextReview}=require("../klisjemeter/measure.js"),sample=require("../klisjemeter/opinion-sample-2026-12-13.json"),review=require("../klisjemeter/opinion-context-2026-12-13.json");
-test("previous eleven reviewed; new candidates await review",()=>{const r=opinionContextReview(sample,review);assert.equal(r.total,12);assert.equal(r.reviewed,11);assert.equal(r.confirmed,3);assert.equal(r.excluded,8);});
+test("twelve earlier candidates reviewed",()=>{const r=opinionContextReview(sample,review);assert.equal(r.total,12);assert.equal(r.reviewed,12);assert.equal(r.confirmed,3);assert.equal(r.excluded,9);});
 test("reject duplicate and unknown candidate",()=>{assert.throws(()=>opinionContextReview(sample,{...review,rows:[review.rows[0],review.rows[0]]}));assert.throws(()=>opinionContextReview(sample,{...review,rows:[{...review.rows[0],entry_id:"unknown"}]}));});
 test("reject cross-revision review and allow incomplete future review",()=>{assert.throws(()=>opinionContextReview(sample,{...review,register_revision:"other"}));assert.equal(opinionContextReview(sample,{...review,rows:[]}).reviewed,0);});
 
 const {opinionAuthorStats}=require("../klisjemeter/measure.js"),data=require("../klisjemeter/opinion-campaign.json");
 test("commentator aggregates exclude institutional editorials and keep blocked authors",()=>{
  const rows=opinionAuthorStats(data,sample,review);
- assert.equal(rows.reduce((n,r)=>n+r.measured,0),16);
- assert.equal(rows.reduce((n,r)=>n+r.words,0),14171);
+ assert.equal(rows.reduce((n,r)=>n+r.measured,0),18);
+ assert.equal(rows.reduce((n,r)=>n+r.words,0),15363);
  assert.equal(rows.reduce((n,r)=>n+r.candidates,0),9);
  assert.equal(rows.reduce((n,r)=>n+r.confirmed,0),2);
- assert.equal(rows.reduce((n,r)=>n+r.excluded,0),6);
+ assert.equal(rows.reduce((n,r)=>n+r.excluded,0),7);
  assert.ok(rows.every(r=>r.author));
  const t=rows.find(r=>r.author==="Thomas Vermes"&&r.medium==="ABC Nyheter");assert.equal(t.measured,5);assert.equal(t.words,4470);assert.equal(t.candidates,5);assert.equal(t.excluded,4);assert.equal(t.confirmedDensity,100/4470);
  assert.ok(!rows.some(r=>r.author==="Anita Hoemsnes"));
