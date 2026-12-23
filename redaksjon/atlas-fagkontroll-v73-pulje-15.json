@@ -1,0 +1,419 @@
+{
+  "schema": "paradisavisa.atlas-claim-review.v1",
+  "checked_at": "2026-12-23",
+  "base_commit": "abb9280be654a08445d7a4faa280c7b78823dbe0",
+  "registry_blob_sha": "3c9681596e0468d97d32ec35bcbaec134fe3f7c3",
+  "statistics_blob_sha": "fc8008811090f05aaaf8c22914f41811328314aa",
+  "scope": "queue_candidates_351_to_375",
+  "review_method": "Direkte tekstlesing av SSB, Norsk petroleum, regjeringen, NIF og IFAB. Tabellankere viser nettvisningen.",
+  "limitations": [
+    "Ingen originale nettresponsbytes eller SHA-256.",
+    "Ingen fullstendig cellekontroll av statistikkserier.",
+    "Ingen rettighetskontroll, AHA-motorkall eller redaksjonell godkjenning.",
+    "Annualisering i rentestatistikken krever egen etterkontroll."
+  ],
+  "entries": [
+    {
+      "candidate_id": "samfunnsatlas:nr-perioder-ap-tjenester",
+      "claim_at_review": "Gjennomsnittlige årlige vekstrater i avgrensede flerårsperioder: 1973–1983: 2 %; 1984–1991: 1,7 %; 1992–2003: 3,3 %; 2004–2011: 1,7 %; 2012–2016: 1,6 %; 2017–2024: 1,6 %. Dette er ikke seks enkeltårsverdier.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer/tabell-1.produktivitetsvekst-over-perioder-i-markedsrettede-fastlandsnaeringer.gjennomsnittlige-arlige-vekstrater.prosent"
+      ],
+      "anchor": "Tabell 1, L71–77",
+      "assessment": "Tjenesteraden for arbeidskraftproduktivitet samsvarer med seks oppgitte perioder.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:nr-perioder-ap-varer",
+      "claim_at_review": "Gjennomsnittlige årlige vekstrater i avgrensede flerårsperioder: 1973–1983: 3,5 %; 1984–1991: 3,6 %; 1992–2003: 1,9 %; 2004–2011: 1,7 %; 2012–2016: 0,5 %; 2017–2024: −0,9 %. Dette er ikke seks enkeltårsverdier.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer/tabell-1.produktivitetsvekst-over-perioder-i-markedsrettede-fastlandsnaeringer.gjennomsnittlige-arlige-vekstrater.prosent"
+      ],
+      "anchor": "Tabell 1, L71–76",
+      "assessment": "Raden for andre vareproduserende næringer samsvarer med periodetallene.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:nr-perioder-tfp-industri",
+      "claim_at_review": "Gjennomsnittlige årlige vekstrater i avgrensede flerårsperioder: 1973–1983: 1,5 %; 1984–1991: 1,2 %; 1992–2003: 1,6 %; 2004–2011: 1,6 %; 2012–2016: 0,7 %; 2017–2024: 0,7 %. Dette er ikke seks enkeltårsverdier.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer/tabell-1.produktivitetsvekst-over-perioder-i-markedsrettede-fastlandsnaeringer.gjennomsnittlige-arlige-vekstrater.prosent"
+      ],
+      "anchor": "Tabell 1, L79–81",
+      "assessment": "Industriraden under total faktorproduktivitet samsvarer med tallene.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:nr-perioder-tfp-marked",
+      "claim_at_review": "Gjennomsnittlige årlige vekstrater i avgrensede flerårsperioder: 1973–1983: 1,1 %; 1984–1991: 1,5 %; 1992–2003: 2,2 %; 2004–2011: 1,2 %; 2012–2016: 1 %; 2017–2024: 0,4 %. Dette er ikke seks enkeltårsverdier.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer/tabell-1.produktivitetsvekst-over-perioder-i-markedsrettede-fastlandsnaeringer.gjennomsnittlige-arlige-vekstrater.prosent"
+      ],
+      "anchor": "Tabell 1, L79–80",
+      "assessment": "Raden for markedsrettet virksomhet under TFP samsvarer med tallene.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:nr-perioder-tfp-tjenester",
+      "claim_at_review": "Gjennomsnittlige årlige vekstrater i avgrensede flerårsperioder: 1973–1983: 0,4 %; 1984–1991: 1,1 %; 1992–2003: 2,6 %; 2004–2011: 1,1 %; 2012–2016: 1,4 %; 2017–2024: 1,1 %. Dette er ikke seks enkeltårsverdier.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer/tabell-1.produktivitetsvekst-over-perioder-i-markedsrettede-fastlandsnaeringer.gjennomsnittlige-arlige-vekstrater.prosent"
+      ],
+      "anchor": "Tabell 1, L79–83",
+      "assessment": "Tjenesteraden under TFP samsvarer med tallene.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:nr-perioder-tfp-varer",
+      "claim_at_review": "Gjennomsnittlige årlige vekstrater i avgrensede flerårsperioder: 1973–1983: 2,4 %; 1984–1991: 2,6 %; 1992–2003: 1,5 %; 2004–2011: 1,1 %; 2012–2016: −0,1 %; 2017–2024: −1,7 %. Dette er ikke seks enkeltårsverdier.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer/tabell-1.produktivitetsvekst-over-perioder-i-markedsrettede-fastlandsnaeringer.gjennomsnittlige-arlige-vekstrater.prosent"
+      ],
+      "anchor": "Tabell 1, L79–82",
+      "assessment": "Raden for andre vareproduserende næringer under TFP samsvarer med tallene.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:nr-produktivitet-kostnadsandel",
+      "claim_at_review": "I vekstregnskapet trekkes et bidrag fra kapitalintensitet vektet med kapitalens kostnadsandel fra veksten i arbeidsproduktivitet. Resten er TFP.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer"
+      ],
+      "anchor": "L98–101",
+      "assessment": "SSB beskriver TFP som restleddet etter bidraget fra kapitalintensitet.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:nr-volumendring",
+      "claim_at_review": "Prisjustert endring i økonomisk aktivitet. Nasjonalregnskapet deflaterer produksjon og produktinnsats separat ved beregning av bruttoprodukt.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/metoder-og-dokumentasjon/begreper-i-nasjonalregnskapet"
+      ],
+      "anchor": "L690–692",
+      "assessment": "SSB beskriver volumendring og separat deflatering av produksjon og produktinnsats.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:renter-veide-gjennomsnitt",
+      "claim_at_review": "Rentestatistikken kombinerer renter og utlånsbeløp; gjennomsnittene er annualiserte etterskuddsvise satser, ikke månedlige prosentkostnader.",
+      "source_urls": [
+        "https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/renter-i-banker-og-kredittforetak"
+      ],
+      "anchor": "L78 og L201–213",
+      "assessment": "SSB beskriver rentegrunnlaget og utlånsbeløp. Annualisering er ikke eksplisitt dokumentert i den leste teksten.",
+      "status": "partial",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:rentestatistikk-utvalg-totaltelling",
+      "claim_at_review": "Månedstallene bygger på et utvalg finansforetak. Kvartalstallene bygger på totaltelling og kan ha en annen dekning.",
+      "source_urls": [
+        "https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/renter-i-banker-og-kredittforetak"
+      ],
+      "anchor": "L78, L156–161",
+      "assessment": "Månedsstatistikken dekker et utvalg, mens kvartalstallene bygger på totaltelling.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:sdoe",
+      "claim_at_review": "Gjennom SDØE eier staten direkte andeler i petroleumsfelt og tilknyttede anlegg. Staten bærer sin andel av kostnadene og mottar sin del av inntektene. Ordningen ble etablert i 1985.",
+      "source_urls": [
+        "https://www.norskpetroleum.no/okonomi/statens-inntekter/"
+      ],
+      "anchor": "L159–160",
+      "assessment": "Norsk petroleum beskriver direkte statlige andeler, kostnads- og inntektsdeling og etablering i 1985.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:sfp-prioritert-status",
+      "claim_at_review": "Registerstatistikken gir hver person en prioritert status og skiller blant annet arbeid kombinert med utdanning eller en ytelse fra personer som bare er sysselsatte.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/"
+      ],
+      "anchor": "L81 og L164–170",
+      "assessment": "SSB prioriterer én status og viser også kombinasjoner for sysselsatte.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:spu-etablering",
+      "claim_at_review": "Statens petroleumsfond ble etablert i 1990. Den første avsetningen til fondet kom i 1996. Fondet fikk senere navnet Statens pensjonsfond utland.",
+      "source_urls": [
+        "https://www.regjeringen.no/no/tema/okonomi-og-budsjett/norsk_okonomi/bruk-av-oljepenger-/id449281/",
+        "https://www.regjeringen.no/no/tema/okonomi-og-budsjett/norsk_okonomi/hvor-mye-av-olje--og-gassinntektene-bruker-vi/id450461/"
+      ],
+      "anchor": "L172 og L225",
+      "assessment": "Regjeringen daterer etableringen til 1990 og første avsetning til 1996.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:utd-student-fagfelt",
+      "claim_at_review": "Studentene grupperes etter fagfelt og studieland i statistikken; fagfelt og lærested er ulike inndelinger av studentbestanden.",
+      "source_urls": [
+        "https://www.ssb.no/utdanning/hoyere-utdanning/statistikk/studenter-i-universitets-og-hogskoleutdanning"
+      ],
+      "anchor": "L168–186 og L428",
+      "assessment": "SSB viser fagfelt og studieland som egne inndelinger.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:utd-student-utland",
+      "claim_at_review": "Utenlandstall gjelder hele utdanningen i utlandet og er basert på Lånekassens opplysninger. Utvekslingsstudenter registrert ved norsk lærested inngår ikke i denne kategorien.",
+      "source_urls": [
+        "https://www.ssb.no/utdanning/hoyere-utdanning/statistikk/studenter-i-universitets-og-hogskoleutdanning"
+      ],
+      "anchor": "L81 og L428–465",
+      "assessment": "SSB avgrenser utenlandsstudenter til hele utdanninger og bruker Lånekassens data.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:vare-og-tjenestepriser-2025",
+      "claim_at_review": "SSB rapporterer at tjenesteprisene steg 3,6 prosent fra 2024 til 2025, mens vareprisene steg 2,5 prosent. Forskjellen er 1,1 prosentpoeng.",
+      "source_urls": [
+        "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/artikler/dyrere-tjenester-preget-prisveksten-i-2025"
+      ],
+      "anchor": "L92",
+      "assessment": "SSB oppgir 3,6 prosent for tjenester og 2,5 prosent for varer. Differansen er 1,1 prosentpoeng.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:barneidrett-konkurransealder",
+      "claim_at_review": "NIFs hovedregler åpner for lokale konkurranser fra året barnet fyller seks, regionale fra ni og åpne konkurranser i Norge, Norden og Barentsregionen fra elleve. Godkjente særforbundstilpasninger kan forekomme.",
+      "source_urls": [
+        "https://www.idrettsforbundet.no/en/tema/barneidrett/bestemmelser-om-barneidrett/"
+      ],
+      "anchor": "L59–62 og L72",
+      "assessment": "NIF angir aldersgrensene seks, ni og elleve år med mulighet for godkjente tilpasninger.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:barneidrett-resultatlister",
+      "claim_at_review": "NIF åpner for resultatlister, tabeller og rangeringer fra året barnet fyller elleve dersom det er hensiktsmessig. Barn omfattes av mesterskapsforbudet til og med året de fyller tolv. Ved premiering skal alle få premie.",
+      "source_urls": [
+        "https://www.idrettsforbundet.no/en/tema/barneidrett/bestemmelser-om-barneidrett/"
+      ],
+      "anchor": "L66–72",
+      "assessment": "NIF angir resultatlister fra året barnet fyller elleve, mesterskapsgrense og premiering.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-bytteanledninger-2025-26",
+      "claim_at_review": "I IFABs 2025/26-utgave kan aktuelle toppkonkurranser tillate fem innbyttere fordelt på maksimalt tre bytteanledninger, med pausebytter i tillegg. Antall spillere byttet og antall bytteanledninger er ulike statistiske størrelser.",
+      "source_urls": [
+        "https://www.theifab.com/laws/2025-26/the-players/"
+      ],
+      "anchor": "Law 3, L698–701",
+      "assessment": "IFAB skiller mellom antall innbyttere og bytteanledninger og beskriver pausebytter.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-direkte-innkast-maal-2025-26",
+      "claim_at_review": "Mål kan ikke scores direkte fra innkast. Ball direkte i motstandernes mål gir målspark; ball direkte i eget mål gir hjørnespark.",
+      "source_urls": [
+        "https://theifab.com/laws/2025-26/the-throw-in/"
+      ],
+      "anchor": "Law 15, L693–699",
+      "assessment": "IFAB beskriver innkast direkte i begge mål og de påfølgende igangsettingene.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-dropp-2025-26",
+      "claim_at_review": "Ved dropp er ballen i spill når den treffer bakken. Dersom en spiller berører ballen før dette tidspunktet, må dommeren droppe den på nytt.",
+      "source_urls": [
+        "https://www.theifab.com/laws/2025-26/the-start-and-restart-of-play/"
+      ],
+      "anchor": "Law 8, L743–750",
+      "assessment": "IFAB beskriver når ballen er i spill og når droppen gjentas.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-indirekte-frispark-2025-26",
+      "claim_at_review": "Et indirekte frispark kan ikke gi mål i motstanderens mål uten berøring av en annen spiller. Går ballen rett inn, blir det målspark. Offsidebrudd straffes med indirekte frispark.",
+      "source_urls": [
+        "https://www.theifab.com/laws/2025-26/free-kicks/",
+        "https://www.theifab.com/laws/2025-26/offside/"
+      ],
+      "anchor": "Law 13, L699–705; Law 11",
+      "assessment": "IFAB beskriver indirekte frispark og målspark ved direkte treff i motstanderens mål.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-innkast-2025-26",
+      "claim_at_review": "Når hele ballen passerer sidelinjen, får motstanderlaget til spilleren som sist berørte ballen innkast. Dette er en egen igangsetting, ikke et frispark.",
+      "source_urls": [
+        "https://theifab.com/laws/2025-26/the-throw-in/"
+      ],
+      "anchor": "Law 15, L693",
+      "assessment": "IFAB angir innkast til motstanderen til spilleren som sist berørte ballen.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-maalspark-2025-26",
+      "claim_at_review": "Målspark tildeles når hele ballen går over mållinjen uten scoring og en angripende spiller sist berørte den.",
+      "source_urls": [
+        "https://theifab.com/laws/2025-26/the-goal-kick/"
+      ],
+      "anchor": "Law 16, L693",
+      "assessment": "IFAB angir vilkårene for målspark.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-offside-unntak-2025-26",
+      "claim_at_review": "En spiller kan ikke straffes for offside ved direkte mottak av ballen fra målspark, innkast eller hjørnespark. En senere pasning vurderes på vanlig måte.",
+      "source_urls": [
+        "https://www.theifab.com/laws/2025-26/offside/"
+      ],
+      "anchor": "Law 11, L757–765",
+      "assessment": "IFAB angir de tre direkte mottakene som gir unntak fra offside.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    }
+  ]
+}
