@@ -1,0 +1,112 @@
+{
+  "schema": "paradisavisa.atlas-claim-review.v1",
+  "checked_at": "2026-12-23",
+  "base_commit": "75f7009363e3f2ac512adbac5d58bd9be935357b",
+  "registry_blob_sha": "3c9681596e0468d97d32ec35bcbaec134fe3f7c3",
+  "statistics_blob_sha": "fc8008811090f05aaaf8c22914f41811328314aa",
+  "scope": "queue_candidates_501_to_506",
+  "review_method": "Direkte tekstlesing av FIFA, SSB, NIF, ICAO, regjeringen og FIS.",
+  "limitations": [
+    "Ingen originale nettresponsbytes eller SHA-256.",
+    "Ingen fullstendig cellekontroll av statistikkserier.",
+    "Ingen rettighetskontroll, AHA-motorkall eller redaksjonell godkjenning."
+  ],
+  "entries": [
+    {
+      "candidate_id": "sportsstatistikk:fotball-vm-kvinner-2023-vertskap",
+      "claim_at_review": "FIFAs årsrapport 2022 beskriver 2023 som første kvinne-VM arrangert av to medlemsforbund fra to forskjellige konføderasjoner.",
+      "source_urls": [
+        "https://publications.fifa.com/en/annual-report-2022/tournaments-and-events/fifa-womens-world-cup-australia-new-zealand-2023/"
+      ],
+      "anchor": "FIFA årsrapport 2022, L121–122",
+      "assessment": "FIFA beskriver første samarrangement mellom to medlemsforbund og to konføderasjoner.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:idrett-trening-alene-2024",
+      "claim_at_review": "I levekårsundersøkelsen 2024 oppga 80 prosent av personer fra 16 år at de hadde trent alene, mens 11,4 prosent hadde trent med et idrettslag. Dette er selvrapportert aktivitet, ikke klubbregisterdata.",
+      "source_urls": [
+        "https://www.ssb.no/kultur-og-fritid/idrett-og-friluftsliv/statistikk/idrett-og-friluftsliv-levekarsundersokelsen"
+      ],
+      "anchor": "SSB tabell 2, L261–262",
+      "assessment": "SSB oppgir 80,0 prosent alene og 11,4 prosent med idrettslag i undersøkelsen.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:nif-kjoennsfordeling-2024",
+      "claim_at_review": "NIF rapporterer kvinneandeler på 40,5 prosent blant registrerte medlemmer og 40,6 prosent blant aktive i 2024. Dette er ulike statistiske populasjoner.",
+      "source_urls": [
+        "https://www.idrettsforbundet.no/om-nif/rapporter/aarsrapport-2025/medlemskap--nokkeltall/"
+      ],
+      "anchor": "NIF medlemskap, L20–21",
+      "assessment": "Kvinneandelene er 40,5 prosent av medlemmer og 40,6 prosent av aktive i 2024.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:luftromsuverenitet",
+      "claim_at_review": "Chicago-konvensjonen fra 1944 fastslår i artikkel 1 at en stat har eksklusiv suverenitet over luftrommet over eget territorium.",
+      "source_urls": [
+        "https://www.icao.int/news/icao-statement-state-sovereignty-over-airspace-and-safety-assessments"
+      ],
+      "anchor": "ICAO erklæring L232",
+      "assessment": "ICAO viser til Chicago-konvensjonens artikkel 1 om staters suverenitet over eget luftrom.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:iskantsonen-historisk-avgrensning",
+      "claim_at_review": "Forvaltningsplanene fra 2006 og 2011 avgrenset det sårbare iskantområdet med grunnlag i isobservasjoner fra 1967–1989. I 2015 ble beregningsgrunnlaget oppdatert til 1985–2014. Dette beskriver historiske avgrensninger, ikke dagens gjeldende grense.",
+      "source_urls": [
+        "https://www.regjeringen.no/no/dokumenter/meld.-st.-20-2014-2015/id2408321/?ch=2"
+      ],
+      "anchor": "Meld. St. 20, L342 og L450–470",
+      "assessment": "Meldingen beskriver eldre grunnlag fra 1967–1989 og oppdatering til 1985–2014.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:langrenn-nasjonscup",
+      "claim_at_review": "FIS har egne sesongtabeller for nasjonscupen i langrenn. Lag- og nasjonsstatistikk må holdes atskilt fra individuelle seire og individuelle verdenscupstillinger.",
+      "source_urls": [
+        "https://www.fis-ski.com/DB/cross-country/cup-standings.html?cupcode=NC-WC&disciplinecode=ALL&gendercode=A&seasoncode=2026"
+      ],
+      "anchor": "FIS, Cross-Country World Cup Nations Cup",
+      "assessment": "FIS viser en egen nasjonscup med sesongvalg. Skillet fra individuelle resultater fremgår av kategoriene.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    }
+  ]
+}

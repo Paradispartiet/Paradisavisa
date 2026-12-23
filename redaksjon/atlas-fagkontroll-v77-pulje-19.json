@@ -1,0 +1,421 @@
+{
+  "schema": "paradisavisa.atlas-claim-review.v1",
+  "checked_at": "2026-12-23",
+  "base_commit": "75f7009363e3f2ac512adbac5d58bd9be935357b",
+  "registry_blob_sha": "3c9681596e0468d97d32ec35bcbaec134fe3f7c3",
+  "statistics_blob_sha": "fc8008811090f05aaaf8c22914f41811328314aa",
+  "scope": "queue_candidates_451_to_475",
+  "review_method": "Direkte tekstlesing av SSB, Stortinget, ILOSTAT og konsolidert EU-forordning, med EUR-Lex som supplerende kilde.",
+  "limitations": [
+    "Ingen originale nettresponsbytes eller SHA-256.",
+    "Ingen fullstendig cellekontroll av statistikkserier.",
+    "Ingen rettighetskontroll, AHA-motorkall eller redaksjonell godkjenning.",
+    "Tre oppdateringsdetaljer krever etterkontroll."
+  ],
+  "entries": [
+    {
+      "candidate_id": "samfunnsatlas:inntektsulikhet-s80-s20",
+      "claim_at_review": "Forholdet mellom gjennomsnittsinntektene til øverste og nederste femdel, i motsetning til P90/P10 som sammenligner grenser.",
+      "source_urls": [
+        "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger"
+      ],
+      "anchor": "L360–366",
+      "assessment": "S80/S20 sammenligner gjennomsnittene i femdelene. P90/P10 sammenligner grensene.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:kabinettssporsmaal",
+      "claim_at_review": "Et kabinettsspørsmål innebærer at regjeringen knytter sin fortsatte eksistens til utfallet av en sak i Stortinget. Bondevik I-regjeringen gikk av etter å ha tapt et slikt spørsmål om gasskraft i 2000.",
+      "source_urls": [
+        "https://www.stortinget.no/no/Stortinget-og-demokratiet/Storting-og-regjering/Parlamentarismen-i-dag/"
+      ],
+      "anchor": "L332",
+      "assessment": "Stortinget beskriver kabinettsspørsmålet og Bondevik I i 2000.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:kohortlevealder",
+      "claim_at_review": "Den faktisk oppnådde gjennomsnittlige levealderen for et fødselskull kan først beregnes endelig når hele kullet er dødt. Periodetall beregnes derimot med dødelighetsforhold fra en bestemt periode.",
+      "source_urls": [
+        "https://www.ssb.no/befolkning/artikler-og-publikasjoner/fortsatt-store-forskjeller-i-levealder-i-oslo"
+      ],
+      "anchor": "L53–57",
+      "assessment": "SSB skiller faktisk kohortlevealder fra periodelevealder basert på periodens dødelighet.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:kpi-coicop-2026",
+      "claim_at_review": "Den oppdaterte klassifiseringen innføres i norsk KPI fra januar 2026. SSB har beregnet indeksserier tilbake i tid etter den nye inndelingen.",
+      "source_urls": [
+        "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/artikler/endringer-i-konsumprisindeksen-kpi"
+      ],
+      "anchor": "L95–96",
+      "assessment": "Ny COICOP fra januar 2026 med tilbakeberegnede indekser.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:kpi-hkpi-formaal",
+      "claim_at_review": "HKPI bygger på harmoniserte standarder for sammenligning mellom europeiske land. Målet skiller seg fra nasjonal KPI blant annet ved behandlingen av selveiernes boligkonsum.",
+      "source_urls": [
+        "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen"
+      ],
+      "anchor": "L565",
+      "assessment": "HKPI følger harmoniserte regler. SSB peker på behandlingen av selveiernes boligkonsum.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:kpi-sesongjustering-revisjon",
+      "claim_at_review": "SSB skiller originale indekser fra sesongjusterte tall. Nye observasjoner kan medføre revisjon av de sesongjusterte seriene, som oppdateres fire år tilbake.",
+      "source_urls": [
+        "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen"
+      ],
+      "anchor": "L600–604",
+      "assessment": "SSB publiserer sesongjusterte tall. Fireårsgrensen for revisjon er ikke bekreftet i lest tekst.",
+      "status": "partial",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:kpi-strekkoder-2023",
+      "claim_at_review": "Fra januar 2023 knytter SSB i større grad sammen strekkoder for varer med tilnærmet samme innhold. Mindre mengdeendringer tas hensyn til ved prissammenligningen.",
+      "source_urls": [
+        "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/artikler/endringer-i-konsumprisindeksen-kpi"
+      ],
+      "anchor": "L103–106",
+      "assessment": "SSB beskriver kobling av varekoder og prisjustering ved mindre forskjeller fra januar 2023.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:kpi-vekter-oppdatering",
+      "claim_at_review": "SSBs tabell 2 viser vektandeler i promille. Vektene oppdateres i januar og holdes konstante i kalenderåret; de er ikke prisendringer.",
+      "source_urls": [
+        "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen"
+      ],
+      "anchor": "L128–131",
+      "assessment": "Vektene oppgis i promille. Tidspunkt og varighet krever egen kontroll.",
+      "status": "partial",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:kpi-vektkilde-2011",
+      "claim_at_review": "Fra 2011 bruker SSB nasjonalregnskapet i stedet for Forbruksundersøkelsen som kilde til KPI-vektene.",
+      "source_urls": [
+        "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen"
+      ],
+      "anchor": "L533",
+      "assessment": "Nasjonalregnskapet erstattet Forbruksundersøkelsen som vektkilde i 2011.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:kpi-xadm",
+      "claim_at_review": "KPI-XADM utelater varer og tjenester der prisene i betydelig grad påvirkes av myndighetene, og ble introdusert i februar 2025.",
+      "source_urls": [
+        "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/artikler/endringer-i-konsumprisindeksen-kpi"
+      ],
+      "anchor": "L101",
+      "assessment": "KPI-XADM utelater administrerte priser. Publisering startet i februar 2025.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:kraftvarmeanlegg",
+      "claim_at_review": "Et kraftvarmeanlegg produserer både varme til fjernvarmesystemet og elektrisitet. Produksjonen må skilles fra mengden varme levert til sluttbrukere.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/"
+      ],
+      "anchor": "L257",
+      "assessment": "Kraftvarmeverk produserer varme og elektrisitet. Brutto produksjon og levert varme er ulike mål.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:lavinntekt-vedvarende-tre-aar",
+      "claim_at_review": "Gjennomsnittsinntekt for tre år sammenholdes med en relativ terskel; personer må ha vært bosatt gjennom hele perioden. Ikke det samme som å ha lavinntekt hvert enkelt år.",
+      "source_urls": [
+        "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/artikler/flere-barn-med-vedvarende-lavinntekt-i-2024"
+      ],
+      "anchor": "L98–108",
+      "assessment": "Treårsinntekt sammenlignes med en relativ terskel for personer bosatt gjennom perioden.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:loenn-aordningen-2015",
+      "claim_at_review": "Fra 2015 bygger lønnsstatistikken på registerdata fra a-ordningen. Overgangen endret datagrunnlaget, og historiske sammenligninger krever oppmerksomhet på seriebrudd.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn"
+      ],
+      "anchor": "L78, L204",
+      "assessment": "Dagens lønnsstatistikk bygger på a-ordningen. Overgangen i 2015 krever historisk kontroll.",
+      "status": "partial",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:loenn-bonus",
+      "claim_at_review": "Bonus er kontant godtgjørelse som ikke nødvendigvis følger ordinære arbeidsperioder. Den fordeles i beregnet månedlig gjennomsnitt i den årlige lønnsstatistikken.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn"
+      ],
+      "anchor": "L220",
+      "assessment": "Bonus er kontant godtgjørelse beregnet som månedsgjennomsnitt for perioden.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:loenn-kjoennsgap-2025",
+      "claim_at_review": "SSBs publisering 5. februar 2026 oppgir et gjennomsnittlig gap på 12,1 prosent for november 2025. Dette er en aggregert forskjell, ikke et mål på forskjellig lønn for identisk arbeid.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn/artikler/hoyest-lonnsvekst-i-toppen"
+      ],
+      "anchor": "L152",
+      "assessment": "Kvinners gjennomsnitt var 87,9 prosent av menns i november 2025, et gap på 12,1 prosent.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:loenn-overtid",
+      "claim_at_review": "Kontant tillegg for arbeid utover avtalt tid er en egen statistikkvariabel, ikke en del av hovedmålet månedslønn.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn"
+      ],
+      "anchor": "L223",
+      "assessment": "Overtidsgodtgjørelse publiseres separat fra månedslønn.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:loenn-persentil",
+      "claim_at_review": "Hundre like store grupper, vektet etter heltidsekvivalenter, gir en finere inndeling av lønnsfordelingen enn desiler.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/hva-er-vanlig-lonn-i-norge"
+      ],
+      "anchor": "L206",
+      "assessment": "SSB beskriver 100 grupper målt i heltidsekvivalenter.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:loenn-uregelmessige-tillegg",
+      "claim_at_review": "Tillegg knyttet til blant annet arbeid på ubekvemme tider inngår i beregnet månedslønn.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn"
+      ],
+      "anchor": "L217",
+      "assessment": "Uregelmessige tillegg inkluderer blant annet ubekvem arbeidstid.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:neet-arbeidsledighet-forskjell",
+      "claim_at_review": "NEET omfatter også personer utenfor arbeidsstyrken som ikke er under utdanning eller opplæring; ungdomsledighet bruker arbeidsstyrken som nevner.",
+      "source_urls": [
+        "https://ilostat.ilo.org/databases/lfs/description/",
+        "https://ilostat.ilo.org/methods/concepts-and-definitions/description-labour-force-statistics/"
+      ],
+      "anchor": "ILOSTAT Youth NEET rate",
+      "assessment": "NEET måles mot hele ungdomsbefolkningen og omfatter også personer utenfor arbeidsstyrken.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:neet-register-forelopige-2024-2025",
+      "claim_at_review": "SSBs publisering sammenligner foreløpige registertall: 104 400 (10,0 prosent) i 2024 og 105 300 (10,1 prosent) i 2025. Sammenlign samme revisjonsstatus.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/tilknytning-til-arbeid-utdanning-og-velferdsordninger/artikler/svaert-fa-eldre-som-bare-jobber-uten-a-ta-ut-pensjon"
+      ],
+      "anchor": "L142–145",
+      "assessment": "Foreløpige tall er 104 400 i 2024 og 105 300 i 2025, henholdsvis 10,0 og 10,1 prosent.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:neet-ukjent-status",
+      "claim_at_review": "Ukjent status betyr at personen finnes i Folkeregisteret, men ikke i de relevante aktivitets- og ytelsesregistrene. Det innebærer ikke nødvendigvis inaktivitet.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/faktaside/hva-er-neet"
+      ],
+      "anchor": "L156–158",
+      "assessment": "Ukjent status innebærer registrering som bosatt uten treff i aktivitetsregistrene. Flere forklaringer er mulige.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:neet-varighet-ett-aar",
+      "claim_at_review": "Blant nye utenfor i 2016–2023 var om lag 61 prosent registrert utenfor bare ett år i SSBs analyse.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/mange-unge-er-utenfor-arbeid-og-utdanning-men-de-fleste-i-bare-en-kort-periode"
+      ],
+      "anchor": "L149",
+      "assessment": "Om lag 61 prosent av nye utenfor i 2016–2023 var utenfor bare ett år.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:neet-varighet-fem-aar",
+      "claim_at_review": "Omtrent 12 prosent av nye utenfor i 2016–2020 hadde minst fem observerte år utenfor. Avgrensningen gir lengre oppfølgingstid enn for nyere kull.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/mange-unge-er-utenfor-arbeid-og-utdanning-men-de-fleste-i-bare-en-kort-periode",
+        "https://eur-lex.europa.eu/eli/reg/2023/988"
+      ],
+      "anchor": "L152",
+      "assessment": "12 prosent av nye utenfor i 2016–2020 var utenfor i minst fem år.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:negativ-parlamentarisme",
+      "claim_at_review": "I Norge trenger en regjering ikke et formelt innsettingsvedtak fra et stortingsflertall. Den kan bli sittende så lenge Stortinget ikke feller den, men kan også velge å gå av.",
+      "source_urls": [
+        "https://www.stortinget.no/no/Stortinget-og-demokratiet/Storting-og-regjering/Parlamentarismen-i-dag/",
+        "https://eur-lex.europa.eu/eli/reg/2023/988"
+      ],
+      "anchor": "L320 og L328",
+      "assessment": "Negativ parlamentarisme innebærer at regjeringen kan sitte til den felles eller selv går av.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:nettmarkedsplass-farlig-produkt-ordre",
+      "claim_at_review": "Artikkel 22 nr. 4 gir grunnlag for pålegg fra markedstilsyn om å fjerne et konkret tilbud, sperre tilgangen eller vise en advarsel. Den konsoliderte teksten angir senest to arbeidsdager for handling etter mottak av pålegg.",
+      "source_urls": [
+        "https://regelex.com/legislation/02023R0988-20260529/art_22",
+        "https://eur-lex.europa.eu/eli/reg/2023/988"
+      ],
+      "anchor": "Art. 22 nr. 4",
+      "assessment": "Bestemmelsen angir pålegg om konkrete tilbud og frist på to arbeidsdager.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    }
+  ]
+}
