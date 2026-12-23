@@ -1,0 +1,418 @@
+{
+  "schema": "paradisavisa.atlas-claim-review.v1",
+  "checked_at": "2026-12-23",
+  "base_commit": "199bc6c9d37a26d22f7c8bf835cc49a82c9e7bf9",
+  "registry_blob_sha": "3c9681596e0468d97d32ec35bcbaec134fe3f7c3",
+  "statistics_blob_sha": "fc8008811090f05aaaf8c22914f41811328314aa",
+  "scope": "queue_candidates_426_to_450",
+  "review_method": "Direkte tekstlesing av SSB, FHI, regjeringen og EU-kommisjonen. Råvarelisten er delvis kontrollert i søkeutdrag.",
+  "limitations": [
+    "Ingen originale nettresponsbytes eller SHA-256.",
+    "Ingen fullstendig cellekontroll av statistikkserier.",
+    "Ingen rettighetskontroll, AHA-motorkall eller redaksjonell godkjenning.",
+    "Råvarelisten krever fulltekstetterkontroll."
+  ],
+  "entries": [
+    {
+      "candidate_id": "samfunnsatlas:bank-rentemargin",
+      "claim_at_review": "SSBs bankmål er forskjellen mellom gjennomsnittlig utlånsrente og innskuddsrente. Kredittforetakenes utlån er ikke med i dette bankmålet.",
+      "source_urls": [
+        "https://www.ssb.no/bank-og-finansmarked/finansinstitusjoner-og-andre-finansielle-foretak/statistikk/renter-i-banker-og-kredittforetak"
+      ],
+      "anchor": "SSB L209",
+      "assessment": "Bankenes rentemargin er forskjellen mellom utlåns- og innskuddsrente. Kredittforetakenes utlån inngår ikke.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:barnekonvensjon-barnets-beste",
+      "claim_at_review": "Myndigheter må vurdere barnets beste som et grunnleggende hensyn når avgjørelser berører barn. Deres synspunkter inngår i vurderingen.",
+      "source_urls": [
+        "https://www.regjeringen.no/no/tema/familie-og-barn/innsiktsartikler/fns-barnekonvensjon/fns-konvensjon-om-barnets-rettigheter/id2511390/"
+      ],
+      "anchor": "Regjeringen, barnekonvensjonen L177–179",
+      "assessment": "Konvensjonens prinsipper omfatter barnets beste og retten til å bli hørt.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:barnekonvensjon-norsk-lov",
+      "claim_at_review": "Norge sluttet seg til konvensjonen i 1991. Fra 2003 gjelder den som norsk lov med forrang ved motstrid med annen lovgivning.",
+      "source_urls": [
+        "https://www.regjeringen.no/no/tema/familie-og-barn/innsiktsartikler/fns-barnekonvensjon/fns-konvensjon-om-barnets-rettigheter/id2511390/"
+      ],
+      "anchor": "Regjeringen L177–179",
+      "assessment": "Norge sluttet seg til i 1991. Konvensjonen ble norsk lov med forrang i 2003.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:boligkjoep-foreldrehjelp",
+      "claim_at_review": "I 2023 rapporterte 25,4 prosent av personer som hadde kjøpt bolig de siste fire årene foreldrehjelp. Hjelpen kan ha form av garanti, lån eller pengeoverføring.",
+      "source_urls": [
+        "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen"
+      ],
+      "anchor": "SSB Boforhold, tabell 3, L190–193",
+      "assessment": "Tabellen angir 25,4 prosent av kjøpere siste fire år med foreldrehjelp i 2023.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:boligpris-boligtyper",
+      "claim_at_review": "Prisstatistikken skiller eneboliger, småhus og leiligheter i blokker. Småhus omfatter blant annet rekkehus og tomannsboliger.",
+      "source_urls": [
+        "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/artikler/hvor-mye-dyrere-har-norske-boliger-blitt-de-siste-10-arene"
+      ],
+      "anchor": "SSB, boligpriser L99–101",
+      "assessment": "SSB skiller eneboliger, småhus og blokkleiligheter. Rekkehus og tomannsboliger inngår i småhus.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:boligpris-hedonisk-metode",
+      "claim_at_review": "Regresjonsmodellen justerer for egenskaper ved de omsatte boligene slik at endret sammensetning ikke uten videre blir tolket som prisvekst.",
+      "source_urls": [
+        "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/prisindeks-for-brukte-boliger"
+      ],
+      "anchor": "SSB, prisindeks L238",
+      "assessment": "Hedonisk metode justerer for størrelse, beliggenhet, type og byggeår. Standardendringer korrigeres ikke.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:dem-bosatt",
+      "claim_at_review": "Befolkningsstatistikken avgrenser bosatte etter registreringsregler. Opphold kortere enn seks måneder er normalt ikke med.",
+      "source_urls": [
+        "https://www.ssb.no/befolkning/folketall/statistikk/befolkning"
+      ],
+      "anchor": "SSB, befolkning L270–272",
+      "assessment": "Opphold under seks måneder registreres normalt ikke som bosatte.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:dem-fodselsrate",
+      "claim_at_review": "Levendefødte i en periode relativt til antallet kvinner i den aktuelle aldersgruppen, vanligvis uttrykt per 1 000 kvinner.",
+      "source_urls": [
+        "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/fodte"
+      ],
+      "anchor": "SSB, fødte L407",
+      "assessment": "SSB definerer aldersavhengig fruktbarhetsrate som levendefødte per 1 000 kvinner i aldersgruppen.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:dem-framskriving-folketall-2026",
+      "claim_at_review": "I 2050 er hovedalternativet 6 214 071, lavalternativet 5 499 807 og høyalternativet 6 911 208. I 2100 er alternativene henholdsvis 6 384 547, 3 827 160 og 9 712 698. Scenarioer, ikke observasjoner.",
+      "source_urls": [
+        "https://www.ssb.no/befolkning/befolkningsframskrivinger/statistikk/nasjonale-befolkningsframskrivinger"
+      ],
+      "anchor": "SSB, tabell og L127–129",
+      "assessment": "Tallene for 2050 og 2100 samsvarer med hoved-, lav- og høyalternativene. Dette er framskrivinger.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:dem-kohort-barnetall",
+      "claim_at_review": "Observerte barnetall for personer fra samme fødselskull ved bestemte aldre. Må ikke blandes med periodens hypotetiske fruktbarhetstall.",
+      "source_urls": [
+        "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/fodte"
+      ],
+      "anchor": "SSB, fødte tabell 3, L197–199",
+      "assessment": "Tabellen viser barnetall etter alder og fødselskohort.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:energi-kraft-aar-maaned",
+      "claim_at_review": "Årsstatistikken er mer detaljert og inkluderer Svalbard; månedstabellen er aktuell raskere. Seriene har ulik dekning.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/elektrisitet",
+        "https://www.ssb.no/energi-og-industri/statistikker/elektrisitet/aar"
+      ],
+      "anchor": "SSB, elektrisitet L78 og L219; årsstatistikk",
+      "assessment": "Årstallene er mer detaljerte. Svalbard inngår i tabell 1 og innhentes separat fra Elhub.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:eu-kritiske-raavarer-2023-liste",
+      "claim_at_review": "Mineralstrategien dokumenterer 34 råvarer på EUs liste fra mars 2023. Tallet gjelder den daterte listen, ikke en påstand om hvor mange råvarer som til enhver tid klassifiseres som kritiske.",
+      "source_urls": [
+        "https://www.regjeringen.no/no/dokumenter/norges-mineralstrategi/id2986278/?ch=4"
+      ],
+      "anchor": "Norsk mineralstrategi L236; EU-kommisjonens liste 2023",
+      "assessment": "Kommisjonens 2023-oversikt angir 34 råvarer. Tallet er kontrollert i en søkevisning av kommisjonens presentasjon.",
+      "status": "partial",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:eu-produktsikkerhetsforordning",
+      "claim_at_review": "EU-kommisjonens oversikt beskriver den generelle produktsikkerhetsforordningen som et eksisterende rammeverk for sikre produkter på markedet. Oversikten brukes her, ikke en fulltekstkontroll av forordningens enkelte artikler.",
+      "source_urls": [
+        "https://commission.europa.eu/topics/business-and-industry/product-safety_en"
+      ],
+      "anchor": "EU-kommisjonen, Product safety L40–42",
+      "assessment": "Kommisjonen beskriver GPSR som et rammeverk for sikre produkter på markedet.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernkjoeling",
+      "claim_at_review": "Fjernkjøling distribuerer kaldt vann gjennom isolerte rør. Kjøling kan blant annet produseres ved hjelp av kjølemaskiner eller frikjøling.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/"
+      ],
+      "anchor": "SSB, fjernvarme og fjernkjøling L250",
+      "assessment": "Fjernkjøling er kaldt vann i isolerte rør og kan produseres med kjølemaskiner eller frikjøling.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-dodsarsak-hjerte",
+      "claim_at_review": "FHI beskriver 2025-raten som historisk lav, men nedgangen har avtatt. Dette er et dødelighetsmål, ikke antall personer med sykdom.",
+      "source_urls": [
+        "https://www.fhi.no/publ/2026/dodsarsaker-i-norge-2025/"
+      ],
+      "anchor": "FHI, dødsårsaker L16",
+      "assessment": "FHI omtaler historisk lav dødelighet av hjerte- og karsykdommer og avtakende nedgang.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-ehis",
+      "claim_at_review": "Samordningen med EHIS fra 2015 endret en del spørsmål og tidsserier. Helseundersøkelsen er et tverrsnitt, ikke en individuell oppfølging.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen"
+      ],
+      "anchor": "SSB, helse L78, L218–230",
+      "assessment": "SSB beskriver samordning med EHIS fra 2015 og brudd i enkelte tidsserier. Undersøkelsen er et tverrsnitt.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-frafallsvekter",
+      "claim_at_review": "Fra 2014 vektes røyke- og snustall etter alder, kjønn, utdanning og landsdel. Små utvalgsgrupper gir større tilfeldig usikkerhet.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler"
+      ],
+      "anchor": "SSB, røyk og snus L245",
+      "assessment": "Fra 2014 brukes frafallsvekter for alder, kjønn, utdanning og landsdel.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-helsetapsvekt",
+      "claim_at_review": "GBD benytter vekter mellom null og én for helsetilstander. Vektene beskriver helsetap, ikke verdien av personer eller økonomisk verdi.",
+      "source_urls": [
+        "https://www.fhi.no/helsestatistikk/sykdomsbyrde/hva-er-sykdomsbyrde"
+      ],
+      "anchor": "FHI, sykdomsbyrde L16 og L25",
+      "assessment": "Helsetapsvekter ligger mellom 0 og 1 og brukes til å måle helsetap.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-hscl",
+      "claim_at_review": "Spørsmål og terskler er endret mellom undersøkelsesår; den korte og lange symptomskalaen må ikke behandles som identiske.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen"
+      ],
+      "anchor": "SSB, helse L167",
+      "assessment": "SSB beskriver endrede terskler og en kortversjon med fem spørsmål i 2015 og 2019.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-kreft-overlevelse",
+      "claim_at_review": "Et særskilt overlevelsesmål, publisert for flereårsperioder. Det er ikke det samme som antall personer som har overlevd fem år.",
+      "source_urls": [
+        "https://www.fhi.no/kreft/nokkeltall/kreftformer/nyrekreft/"
+      ],
+      "anchor": "FHI, nyrekreft L20 og L54–56",
+      "assessment": "FHI oppgir femårig relativ overlevelse for en periode. Målet er en rate, ikke et antall personer.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-kreft-standardisert",
+      "claim_at_review": "Aldersspesifikke insidensrater vektes mot en felles standardbefolkning, slik at alderssammensetning ikke alene driver sammenligningen.",
+      "source_urls": [
+        "https://www.fhi.no/is/ncd/dodelighet-sykelighet/kreft/"
+      ],
+      "anchor": "FHI, kreft L10 og L81",
+      "assessment": "FHI bruker aldersstandardiserte insidensrater for å ta hensyn til befolkningens alderssammensetning.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:helse-finansiering-produksjon",
+      "claim_at_review": "Offentlig finansiering omfatter også kjøp fra private tilbydere. Finansieringsandel kan derfor ikke brukes som mål på offentlig produksjonsandel.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/statistikk/helseregnskap/artikler/85845-kroner-til-helse-per-innbygger-i-2023"
+      ],
+      "anchor": "SSB, helseregnskap L97–98",
+      "assessment": "Offentlig finansiering omfatter også kjøp fra private leverandører.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:helse-langtid-korttid",
+      "claim_at_review": "To særskilte kategorier for institusjonstjenester ved årets slutt.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helsetjenester/statistikk/sjukeheimar-heimetenester-og-andre-omsorgstenester"
+      ],
+      "anchor": "SSB, omsorgstenester tabell 3, L236–237",
+      "assessment": "Tidsavgrensede opphold og langtidsopphold i institusjon er separate kategorier.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:heltidsekvivalent-loenn",
+      "claim_at_review": "Deltidslønn omregnes til heltidsnivå slik at lønnsnivåer kan sammenlignes på tvers av stillingsstørrelse. Målet er ikke faktisk utbetaling til hver deltidsansatt.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn"
+      ],
+      "anchor": "SSB, lønn L254",
+      "assessment": "Deltidslønn omregnes til heltidsekvivalent for å sammenligne lønnsnivå.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:inntekt-oecd-forbruksenhet",
+      "claim_at_review": "Den eldre OECD-skalaen i SSBs definisjoner bruker vektene 1, 0,7 og 0,5; resultatene kan avvike fra EU-skalaen.",
+      "source_urls": [
+        "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger"
+      ],
+      "anchor": "SSB, inntekt L341–347",
+      "assessment": "Den eldre OECD-skalaen bruker vektene 1, 0,7 og 0,5.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    }
+  ]
+}
