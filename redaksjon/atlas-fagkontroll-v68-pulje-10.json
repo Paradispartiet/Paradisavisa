@@ -1,0 +1,425 @@
+{
+  "schema": "paradisavisa.atlas-claim-review.v1",
+  "checked_at": "2026-12-22",
+  "base_commit": "d4a91d234f9eaac8963e513a93bbb2ededc243ef",
+  "registry_blob_sha": "6b77a0654aebac926873dd1276a99a5e6bd87303",
+  "statistics_blob_sha": "fc8008811090f05aaaf8c22914f41811328314aa",
+  "scope": "queue_candidates_226_to_250",
+  "review_method": "Direkte lesing av registrerte kilder og supplerende FIFA- og FN-sider 22.12.2026. Linjeankere gjelder tekstvisning ved kontrolltidspunkt, ikke arkivert original.",
+  "limitations": [
+    "Ingen originale nettresponsbytes eller SHA-256.",
+    "Ingen fullstendig cellekontroll av statistikkserier.",
+    "Ingen rettighetskontroll eller redaksjonell godkjenning.",
+    "Ingen endring av kandidatregister eller statistikkverdier.",
+    "Ingen AHA-motorkall."
+  ],
+  "entries": [
+    {
+      "candidate_id": "samfunnsatlas:nr-produktivitet-avgrensning",
+      "claim_at_review": "SSBs særberegninger dekker markedsrettet fastlandsaktivitet uten boligtjenester. Kostnadsbasert produksjonsmåling i offentlig sektor begrenser direkte sammenligning.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer"
+      ],
+      "anchor": "SSB Produktivitetsberegninger, avsnitt før Arbeidskraftproduktivitet, l.81–87",
+      "assessment": "Særberegningene gjelder markedsrettet fastlandsvirksomhet uten boligtjenester. Kostnadsbasert måling og usikkerhet om volum i ikke-markedsrettet produksjon begrenser sammenligning.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:barneidrett-definisjon",
+      "claim_at_review": "NIFs barneidrettsbestemmelser gjelder idrettsaktiviteter til og med kalenderåret barnet fyller tolv. Bestemmelsene regulerer konkurranseaktiviteten og skal blant annet begrense reisebelastning og kostnader.",
+      "source_urls": [
+        "https://www.idrettsforbundet.no/en/tema/barneidrett/bestemmelser-om-barneidrett/"
+      ],
+      "anchor": "NIF bestemmelser, punkt 1–2, l.54–55",
+      "assessment": "Gjelder til og med året barnet fyller tolv; konkurransereglene skal blant annet redusere tidsbruk og reisekostnader.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-vm-kvinner-2023",
+      "claim_at_review": "Kvinne-VM 2023 i Australia og New Zealand var den første utgaven med 32 lag, ifølge FIFAs årsrapport 2022. RSSSFs sluttspillregister gir 48 gruppespillkamper og 16 utslagskamper, totalt 64.",
+      "source_urls": [
+        "https://publications.fifa.com/en/annual-report-2022/tournaments-and-events/fifa-womens-world-cup-australia-new-zealand-2023/",
+        "https://www.rsssf.org/tablesw/wwc2023f.html",
+        "https://www.fifa.com/en/articles/fifa-womens-world-cup-australia-and-new-zealand-2023-match-schedule-football-soccer"
+      ],
+      "anchor": "FIFA årsrapport 2022 l.119–123; RSSSF Final Tournament, l.15–220; FIFA Match Schedule",
+      "assessment": "Første kvinne-VM med 32 lag. Åtte grupper gir 48 kamper; åttedelsfinaler, kvartfinaler, semifinaler, bronsekamp og finale gir 16. FIFAs egen kampoversikt bekrefter 64 totalt.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:distinksjonsprinsippet",
+      "claim_at_review": "Partene i en væpnet konflikt må skille mellom sivile og militære mål. Angrep rettet mot sivile og vilkårlige angrep er forbudt.",
+      "source_urls": [
+        "https://www.icrc.org/en/document/FAQ-rules-of-war-ihl?language=en"
+      ],
+      "anchor": "ICRC FAQ Rules of war, avsnitt om distinksjon, l.245–247",
+      "assessment": "Forbudet omfatter direkte angrep mot sivile og angrep som ikke skiller mellom militære mål og sivile eller sivile objekter. Ingen vurdering av konkrete hendelser.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:fn-generalforsamling-stemmer-artikkel-18",
+      "claim_at_review": "Hvert medlemsland har én stemme. Artikkel 18 fastsetter to tredjedels flertall blant tilstedeværende og stemmegivende medlemmer ved viktige spørsmål, ellers ordinært flertall.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/united-nations-charter"
+      ],
+      "anchor": "FN-pakten artikkel 18, l.147–151",
+      "assessment": "Én stemme per medlem; to tredjedeler av tilstedeværende og stemmegivende ved viktige spørsmål, flertall ved øvrige spørsmål.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:fn-sg-nominasjon-79-327",
+      "claim_at_review": "Resolusjon 79/327 fastsetter at medlemsstater kan nominere én kandidat hver, alene eller sammen med andre stater.",
+      "source_urls": [
+        "https://mandates.un.org/mandate/A/RES/79/327?subject=Voting"
+      ],
+      "anchor": "A/RES/79/327 punkt 42 d–f, l.247–254",
+      "assessment": "Én kandidat per medlemsstat, individuelt eller i fellesskap. Ved tilbaketrekking kan staten senere nominere en annen kandidat; regelen gjelder ikke et absolutt livstidsforbud mot ny nominasjon.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:fredsoperasjoner-maktbruk",
+      "claim_at_review": "Fredsbevaring er ikke det samme som fredshåndheving. FN beskriver maktbruk som et unntak knyttet til selvforsvar og mandatforsvar, med Sikkerhetsrådets autorisasjon.",
+      "source_urls": [
+        "https://www.unpeacemission.org/en/principles-of-peacekeeping.html",
+        "https://peacekeeping.un.org/en/principles-of-peacekeeping"
+      ],
+      "anchor": "Principles of peacekeeping, punkt 3, l.125–132; offisiell UN Peacekeeping-side",
+      "assessment": "Selvforsvar og mandatforsvar under Sikkerhetsrådets autorisasjon; fredsbevaring og fredshåndheving er ulike virkemidler. Offisiell un.org-kilde tilføyd for å styrke proveniens.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:fredsoperasjoner-samtykke",
+      "claim_at_review": "Fredsbevaring bygger på samtykke fra de sentrale konfliktpartene. Samtykke på sentralt nivå innebærer ikke nødvendigvis samtykke på lokalt nivå.",
+      "source_urls": [
+        "https://www.unpeacemission.org/en/principles-of-peacekeeping.html",
+        "https://peacekeeping.un.org/en/principles-of-peacekeeping"
+      ],
+      "anchor": "Principles of peacekeeping, punkt 1, l.113–117; offisiell UN Peacekeeping-side",
+      "assessment": "Samtykke fra hovedpartene er grunnleggende, men garanterer ikke lokalt samtykke. Offisiell un.org-kilde tilføyd.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:genevekonvensjonene",
+      "claim_at_review": "De fire Genèvekonvensjonene ble vedtatt 12. august 1949. De regulerer beskyttelsen av blant annet sårede, syke, krigsfanger og sivile under væpnet konflikt.",
+      "source_urls": [
+        "https://www.icrc.org/en/publication/0173-geneva-conventions-august-12-1949"
+      ],
+      "anchor": "ICRC, beskrivelse av de fire Genèvekonvensjonene, l.174–175",
+      "assessment": "Dato 12.08.1949 og beskyttede grupper bekreftet. Felles artikkel gir også et minimumsvern ved ikke-internasjonale konflikter.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:sikkerhetsraadets-kapittel-vi",
+      "claim_at_review": "Kapittel VI i FN-pakten gir Sikkerhetsrådet en rolle i å anbefale fremgangsmåter og løsninger i internasjonale tvister. Dette må skilles fra tvangstiltak etter kapittel VII.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/united-nations-charter"
+      ],
+      "anchor": "FN-pakten artikkel 36–38, l.218–231",
+      "assessment": "Anbefalinger om prosedyrer og løsning av tvister; kapittel VII har særskilte bestemmelser om tiltak.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:suveren-likhet",
+      "claim_at_review": "FN-paktens artikkel 2 nr. 1 fastsetter at organisasjonen bygger på medlemsstatenes suverene likhet.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/united-nations-charter"
+      ],
+      "anchor": "FN-pakten artikkel 2 nr. 1, l.72–75",
+      "assessment": "Suveren likhet mellom medlemsstatene er et grunnprinsipp.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:unhcr-internfordrevne",
+      "claim_at_review": "Internt fordrevne har måttet forlate bostedet uten å krysse en internasjonalt anerkjent statsgrense. Globale tall over konfliktfordrivelse må skilles fra statistikk over fordrivelse som følge av katastrofer.",
+      "source_urls": [
+        "https://www.unhcr.org/refugee-statistics/methodology/definition"
+      ],
+      "anchor": "UNHCR Refugee Data Finder, definisjoner, l.67–69",
+      "assessment": "Ingen internasjonalt anerkjent statsgrense krysset. Den generelle definisjonen inkluderer katastrofer, mens UNHCRs egen statistiske kategori har en snevrere konflikt- og bistandsavgrensning.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:vetoretten",
+      "claim_at_review": "De fem faste medlemmene har en særskilt stemmerett ved ikke-prosedurale vedtak. Et negativt votum fra et fast medlem kan hindre et slikt vedtak.",
+      "source_urls": [
+        "https://main.un.org/securitycouncil/content/voting-system",
+        "https://ask.un.org/faq/269232"
+      ],
+      "anchor": "UN Security Council Voting System, l.13–21; Ask DAG Permanent Members, l.54–61",
+      "assessment": "Negativ stemme fra fast medlem kan blokkere ikke-proseduralt vedtak; avståelse er ikke det samme som veto.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:arkivtilgang-og-rettigheter",
+      "claim_at_review": "At en avis er bevart i Nasjonalbibliotekets samling betyr ikke at den kan leses fritt på nettet. Tilgangen varierer blant annet med rettigheter og formålet med bruken.",
+      "source_urls": [
+        "https://www.nb.no/tilgang/rettigheter/"
+      ],
+      "anchor": "NB Hvem har tilgang til hva, Aviser, l.150–177 og 218–219",
+      "assessment": "Tilgang varierer etter alder og avtaler. Blant ordningene er 90-årsgrense og særskilte avtaler med ett- eller femtenårsfrister. Arkivbevaring er ikke fri gjenbruk.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:museum-statistikk-populasjon",
+      "claim_at_review": "SSBs museumstabell omfatter 102 museer i 2023 og 98 i 2025. Endringer i antall rapporterende enheter kan påvirke sammenligninger.",
+      "source_urls": [
+        "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/museum-og-samlingar"
+      ],
+      "anchor": "SSB Museum og samlingar, tabell 1, l.86–95",
+      "assessment": "102 museer i 2023, 101 i 2024 og 98 i 2025. Endret populasjon og spørreskjema krever forsiktighet ved sammenligning.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:nationaltheatret-forestillingsarkiv",
+      "claim_at_review": "Teatrets forestillingsarkiv dokumenterer oppsetninger fra 1899, med blant annet premieredatoer, medvirkende og rollefigurer.",
+      "source_urls": [
+        "https://www.nationaltheatret.no/om-oss/forestillingsarkiv"
+      ],
+      "anchor": "Forestillingsdatabasen, l.2–8",
+      "assessment": "Arkivet inneholder premieredatoer, medvirkende og rollefigurer fra 1899; opplysninger om gjestespill og festivaler inngår også.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:nb-privatarkiv-kulturpersoner",
+      "claim_at_review": "Nasjonalbiblioteket bevarer arkiver etter blant andre forfattere, kunstnere og forskere. Arkivene kan inneholde både manuskripter, korrespondanse og audiovisuelle kilder.",
+      "source_urls": [
+        "https://www.nb.no/samlingen/privatarkiv/"
+      ],
+      "anchor": "NB Privatarkiv, l.124–128",
+      "assessment": "Arkiver etter kulturpersoner omfatter blant annet brev, manus, digitale dokumenter, foto, film og lyd.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:nobelpris-oekonomipris-1968",
+      "claim_at_review": "Sveriges Riksbank opprettet økonomiprisen til minne om Alfred Nobel ved bankens 300-årsjubileum i 1968. Den har vært utdelt årlig siden 1969.",
+      "source_urls": [
+        "https://www.riksbank.se/en-gb/about-the-riksbank/the-tasks-of-the-riksbank/research/economics-prize"
+      ],
+      "anchor": "Sveriges Riksbank Economics prize, l.1489–1494",
+      "assessment": "Opprettet ved 300-årsjubileet i 1968; utdelt årlig fra 1969. Skill fra de fem opprinnelige nobelprisene.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:norsk-visearkiv",
+      "claim_at_review": "Norsk visearkiv ble etablert i november 1982 og ble i 2014 innlemmet i Nasjonalbibliotekets musikksamling.",
+      "source_urls": [
+        "https://www.nb.no/historier-fra-samlingen/kva-er-ei-vise/"
+      ],
+      "anchor": "NB Kva er ei vise?, l.224–225",
+      "assessment": "Formelt etablert november 1982; innlemmet i NB i 2014 sammen med jazzarkivet og folkemusikksamlingen.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:pliktavlevering-plakater",
+      "claim_at_review": "Nasjonalbibliotekets veiledning oppgir to eksemplarer av plakater og postkort. Slike trykksaker dokumenterer blant annet reklame, arrangementer og visuell kultur.",
+      "source_urls": [
+        "https://www.nb.no/tjenester/pliktavlevering/plakater-og-postkort/",
+        "https://www.nb.no/samlingen/plakater/"
+      ],
+      "anchor": "NB Plakater og postkort, l.133–143; Plakater i Nettbiblioteket, l.135–137",
+      "assessment": "To eksemplarer; også trykkgrunnlag. Særregel for identiske teaterplakater som bare varierer i sted/dato. Samlingen dokumenterer reklame og arrangementer.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:pliktavlevering-teatermateriale",
+      "claim_at_review": "Nasjonalbiblioteket oppgir tre eksemplarer av manus og programmer samt to av blant annet plakater. Teatret har hovedansvaret for avleveringen, også for opera-, revy- og dansegrupper.",
+      "source_urls": [
+        "https://www.nb.no/tjenester/pliktavlevering/teatermateriale/"
+      ],
+      "anchor": "NB Teatermateriale, l.133–145",
+      "assessment": "Tre manus og programmer, to plakater; teatret har hovedansvar også for opera-, revy- og dansegrupper.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:aku-normalarbeidstid",
+      "claim_at_review": "For personer uten avtalt arbeidstid bruker SSB den hyppigst forekommende faktiske ukearbeidstiden de siste tre månedene uten fraværsperioder.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen"
+      ],
+      "anchor": "AKU definisjon Normal arbeidstid, l.328",
+      "assessment": "Typetall for faktisk arbeidet uketid siste tre måneder uten fraværsperioder, brukt for respondenter uten definert kontraktsarbeidstid.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:aku-potensiell-arbeidsstyrke",
+      "claim_at_review": "Personer uten jobb som oppfyller enten søkekriteriet eller tilgjengelighetskriteriet, men ikke begge.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen"
+      ],
+      "anchor": "AKU Om statistikken, definisjoner av arbeidsledighet; l.311",
+      "assessment": "Den oppgitte nettsiden har ikke et gjenfunnet eksplisitt avsnitt med betegnelsen potensiell arbeidsstyrke. Søk- og tilgjengelighetskriteriene alene dokumenterer ikke hele kategorien; egen definisjonskilde må innhentes.",
+      "status": "partial",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:doedssannsynlighet",
+      "claim_at_review": "SSBs dødssannsynlighet ved alder x beskriver risikoen for å dø før neste fødselsdag. Den er ikke identisk med den aldersspesifikke dødsfallsraten, som har folkemengden som nevner.",
+      "source_urls": [
+        "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/dode",
+        "https://www.ssb.no/befolkning/artikler-og-publikasjoner/fortsatt-store-forskjeller-i-levealder-i-oslo"
+      ],
+      "anchor": "SSB Døde, l.362–367; Fortsatt store forskjeller i levealder i Oslo, l.57",
+      "assessment": "Dødssannsynlighet mellom alder x og x+1 skilles fra periodens dødsfallsrate med aldersgruppens folkemengde som nevner.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:handlingsregelen",
+      "claim_at_review": "Nasjonalbudsjettet 2026 beskriver en langsiktig rettesnor for bruk av fondsmidler tilsvarende forventet realavkastning av Statens pensjonsfond utland, anslått til tre prosent. Bruken i enkeltår kan avvike fra rettesnoren.",
+      "source_urls": [
+        "https://www.regjeringen.no/no/dokumenter/meld.-st.-1-20252026/id3123808/?ch=3"
+      ],
+      "anchor": "Nasjonalbudsjettet 2026, boks 3.2, l.390–392; l.222–223",
+      "assessment": "Langsiktig rettesnor på forventet realavkastning, anslått til tre prosent. Årlige uttak kan avvike; tre prosent er ikke et absolutt årlig tak.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    }
+  ]
+}
