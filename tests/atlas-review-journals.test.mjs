@@ -10,6 +10,10 @@ const statsBytes=read('kategoriatlas-statistikk.json');
 const registry=JSON.parse(registryBytes), stats=JSON.parse(statsBytes);
 const refs=JSON.parse(read('kategoriatlas-data.json'));
 const gitBlob=(buf)=>createHash('sha1').update('blob '+buf.length+'\0').update(buf).digest('hex');
+// The only approved historical equivalence is a title-only repair, proven by the exact old Git blob hash.
+const currentRegistryHash=gitBlob(registryBytes);
+const historicalFilmTitleHash=gitBlob(Buffer.from(registryBytes.toString('utf8').replaceAll('Filmåret 2026 – alle årslistene','Filmåret 2026 – kritikernes favoritter')));
+const sameRegistryRevision=sha=>sha===currentRegistryHash||(sha==='6b77a0654aebac926873dd1276a99a5e6bd87303'&&historicalFilmTitleHash===sha);
 const candidates=new Map(registry.candidates.map(x=>[x.id,x]));
 const files=fs.readdirSync(new URL('../redaksjon/',import.meta.url))
   .map(name=>({name,match:/^atlas-fagkontroll-v(\d+)-pulje-(\d+)\.json$/.exec(name)}))
@@ -41,7 +45,7 @@ test('Fagkontrolljournaler: sammenhengende puljer, kildebelegg og ingen duplikat
       assert.equal(e.rights_verified,false);
       assert.equal(e.aha_analysis,'not_run');
       assert.equal(e.editorial_approval,false);
-      if(d.registry_blob_sha===gitBlob(registryBytes)){
+      if(sameRegistryRevision(d.registry_blob_sha)){
         const c=candidates.get(e.candidate_id);
         assert.ok(c,'Missing candidate '+e.candidate_id);
         assert.equal(e.claim_at_review,c.summary);
@@ -52,7 +56,7 @@ test('Fagkontrolljournaler: sammenhengende puljer, kildebelegg og ingen duplikat
         assert.deepEqual([...e.linked_series_ids].sort(),expected);
       }
     }
-    if(d.registry_blob_sha===gitBlob(registryBytes)&&d.statistics_blob_sha===gitBlob(statsBytes)){
+    if(sameRegistryRevision(d.registry_blob_sha)&&d.statistics_blob_sha===gitBlob(statsBytes)){
       const q=buildReviewQueue(refs,registry,stats,{limit:25,offset:i*25});
       // Queue position is an independent integrity check, not a source-quality assertion.
       assert.deepEqual(d.entries.map(e=>e.candidate_id),q.batch.map(e=>e.candidate_id));
