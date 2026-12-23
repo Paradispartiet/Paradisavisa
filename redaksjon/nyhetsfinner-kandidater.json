@@ -15,6 +15,11 @@
       "id": "2026-12-23-kildegjennomgang",
       "date": "2026-12-23",
       "note": "Åtte offentlige kildespor. Originalomtale lest der tilgjengelig; uavhengig kontroll, aktualitet og eventuell tilsvarsgjennomgang gjenstår. Ingen publiseringsgodkjenning."
+    },
+    {
+      "id": "2026-12-23-oppfolging",
+      "date": "2026-12-23",
+      "note": "Nye kildespor til vurdering. Redaktøren valgte kun reklameforbudet og Navs boligskole til tekstproduksjon."
     }
   ],
   "candidates": [
@@ -810,6 +815,126 @@
       "relevance": "Praktisk informasjon om legevakt og fastlege.",
       "roundHistory": [
         "2026-12-23-kildegjennomgang"
+      ]
+    },
+    {
+      "id": "ssb-skatt-2025-20261222",
+      "title": "Skatten økte mer enn bruttoinntektene i 2025",
+      "category": "Økonomi",
+      "format": "nyhet",
+      "found": "2026-12-23",
+      "round": "2026-12-23-oppfolging",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Undersøk forskjeller mellom inntektsgrupper og nominell og reell vekst.",
+      "sources": [
+        "https://www.ssb.no/inntekt-og-forbruk/skatt-for-personer/statistikk/skatt-for-personer/artikler/skatten-okte-mer-enn-inntektene-i-2025"
+      ],
+      "sourceDate": "2026-12-22",
+      "publication": "ikke publisert",
+      "facts": "SSB viser at samlet bruttoinntekt økte 6,1 prosent i 2025 for bosatte skattepliktige fra 17 år.",
+      "roundHistory": [
+        "2026-12-23-oppfolging"
+      ]
+    },
+    {
+      "id": "ssb-aku-202611",
+      "title": "Arbeidsledigheten var 4,6 prosent i november",
+      "category": "Arbeid",
+      "format": "notis",
+      "found": "2026-12-23",
+      "round": "2026-12-23-oppfolging",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Kontroller sesongjustering og sammenlign med registrert ledighet hos Nav.",
+      "sources": [
+        "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen/artikler/arbeidsledigheten-pa-4-6-prosent"
+      ],
+      "sourceDate": "2026-12-22",
+      "publication": "ikke publisert",
+      "facts": "SSB oppgir 4,6 prosent arbeidsledighet i november etter arbeidskraftundersøkelsen.",
+      "roundHistory": [
+        "2026-12-23-oppfolging"
+      ]
+    },
+    {
+      "id": "ssb-livskvalitet-2026",
+      "title": "Slik målte SSB livskvaliteten i 2026",
+      "category": "Levekår",
+      "format": "feature",
+      "found": "2026-12-23",
+      "round": "2026-12-23-oppfolging",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Hent resultatserier og vurder frafall før en eventuell fordypning.",
+      "sources": [
+        "https://www.ssb.no/sosiale-forhold-og-kriminalitet/levekar/artikler/livskvalitetsundersokelsen-2026"
+      ],
+      "sourceDate": "2026-12-22",
+      "publication": "ikke publisert",
+      "facts": "Metodenotatet beskriver et tilfeldig utvalg på 40 000 voksne, med svar fra 40 prosent.",
+      "roundHistory": [
+        "2026-12-23-oppfolging"
+      ]
+    },
+    {
+      "id": "rme-tilknytning-sma-anlegg-20261221",
+      "title": "RME foreslår enklere tilknytning for små kraftanlegg",
+      "category": "Energi",
+      "format": "nyhet",
+      "found": "2026-12-23",
+      "round": "2026-12-23-oppfolging",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Les forskriftsforslaget og innhent nettselskapenes vurderinger.",
+      "sources": [
+        "https://www.nve.no/reguleringsmyndigheten/nytt-fra-rme/nyheter-reguleringsmyndigheten-for-energi/rme-vil-forenkle-tilknytning-av-smaa-produksjonsanlegg/"
+      ],
+      "sourceDate": "2026-12-21",
+      "publication": "ikke publisert",
+      "facts": "RME anbefaler en forenklet prosess for små fornybare produksjonsanlegg. Dette er et forslag.",
+      "roundHistory": [
+        "2026-12-23-oppfolging"
+      ]
+    },
+    {
+      "id": "norgespris-fjernvarme-2027-20261222",
+      "title": "Fjernvarmekunder kan bestille Norgespris fra 5. januar",
+      "category": "Energi",
+      "format": "notis",
+      "found": "2026-12-23",
+      "round": "2026-12-23-oppfolging",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Kontroller vilkår og bestillingsløsning hos Enova før eventuell notis.",
+      "sources": [
+        "https://www.nve.no/nytt-fra-nve/nyheter-energi/paamelding-for-norgespris-fjernvarme-aapner-5-januar/"
+      ],
+      "sourceDate": "2026-12-22",
+      "publication": "ikke publisert",
+      "facts": "NVE opplyser at fjernvarmekunder må bestille på nytt for 2027, også dersom de har ordningen i dag.",
+      "roundHistory": [
+        "2026-12-23-oppfolging"
+      ]
+    },
+    {
+      "id": "karbonprisbaner-2027-20261222",
+      "title": "Finansdepartementet oppdaterer karbonprisbanene",
+      "category": "Klima",
+      "format": "nyhet",
+      "found": "2026-12-23",
+      "round": "2026-12-23-oppfolging",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Undersøk endringer fra 2026 og skill kalkulasjonspriser fra faktiske avgifter.",
+      "sources": [
+        "https://www.regjeringen.no/no/tema/okonomi-og-budsjett/statlig-okonomistyring/samfunnsokonomiske-analyser/karbonprisbaner-for-bruk-i-samfunnsokonomiske-analyser/karbonprisbaner-for-bruk-i-samfunnsokonomiske-analyser-i-2027/id3198476/"
+      ],
+      "sourceDate": "2026-12-22",
+      "publication": "ikke publisert",
+      "facts": "Departementet har lagt ut karbonprisbaner til samfunnsøkonomiske analyser for 2027.",
+      "roundHistory": [
+        "2026-12-23-oppfolging"
       ]
     }
   ]
