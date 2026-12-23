@@ -1,0 +1,420 @@
+{
+  "schema": "paradisavisa.atlas-claim-review.v1",
+  "checked_at": "2026-12-23",
+  "base_commit": "99f7fb7b56012984f5b5b8f7e657caa7a3415175",
+  "registry_blob_sha": "3c9681596e0468d97d32ec35bcbaec134fe3f7c3",
+  "statistics_blob_sha": "fc8008811090f05aaaf8c22914f41811328314aa",
+  "scope": "queue_candidates_326_to_350",
+  "review_method": "Direkte tekstlesing av FHI, SSB, Norges Bank, regjeringen, Stortinget og ILOSTAT, med supplerende indikatormetadata. Tabellankere viser nettvisningen.",
+  "limitations": [
+    "Ingen originale nettresponsbytes eller SHA-256.",
+    "Ingen fullstendig cellekontroll av statistikkserier.",
+    "Ingen rettighetskontroll, AHA-motorkall eller redaksjonell godkjenning.",
+    "Tre påstander er delvis dokumentert og krever etterkontroll."
+  ],
+  "entries": [
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-daar-revisjon",
+      "claim_at_review": "FHI publiserte oppdatert 2025-årgang 29. oktober 2026; tidligere publisering i april var foreløpig. Særlig ytre dødsårsaker kan kreve lengre avklaring.",
+      "source_urls": [
+        "https://www.fhi.no/publ/2026/dodsarsaker-i-norge-2025/",
+        "https://www.fhi.no/op/dodsarsaksregisteret/om-forelopige-tall-i-dodsarsaksregisteret/"
+      ],
+      "anchor": "L8–10; FHI: Om foreløpige tall",
+      "assessment": "FHI daterer endelige tall til 29. oktober. Aprilpubliseringen var foreløpig. Særskilt omtale av ytre dødsårsaker må kontrolleres i rapporten.",
+      "status": "partial",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-daly",
+      "claim_at_review": "Samlemål for tapte friske leveår: YLL pluss YLD. Ikke et økonomisk produktivitetsmål.",
+      "source_urls": [
+        "https://www.fhi.no/helsestatistikk/sykdomsbyrde/hva-er-sykdomsbyrde"
+      ],
+      "anchor": "L16–27 og tabell 1",
+      "assessment": "FHI definerer DALY som YLL pluss YLD og avgrenser målet til helsetap fremfor produktivitet.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-dodsarsak-demens",
+      "claim_at_review": "Demens er blitt den tredje største dødsårsaksgruppen; utviklingen må tolkes i lys av en eldre befolkning.",
+      "source_urls": [
+        "https://www.fhi.no/publ/2026/dodsarsaker-i-norge-2025/"
+      ],
+      "anchor": "L16–17",
+      "assessment": "FHI omtaler demens som tredje største dødsårsak og økning blant eldre. Befolkningsalderens selvstendige bidrag er ikke dokumentert på siden.",
+      "status": "partial",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-hale",
+      "claim_at_review": "Forventet levetid justeres for helsetap i aldersgruppene; målet er ikke identisk med ordinær forventet levealder.",
+      "source_urls": [
+        "https://www.fhi.no/helsestatistikk/sykdomsbyrde/hva-er-sykdomsbyrde"
+      ],
+      "anchor": "L23–34",
+      "assessment": "HALE beregnes med fradrag for helsetap i aldersgruppene.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-mixed-mode",
+      "claim_at_review": "Fra 2024 kombineres nett- og telefonintervju, og tobakksdata samles inn om våren. Sammenligning over metodebruddet krever varsomhet.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/royk-alkohol-og-andre-rusmidler"
+      ],
+      "anchor": "L102 og L178",
+      "assessment": "SSB beskriver nett og telefon fra 2024 og innsamling om våren. Metodeendringen må tas med ved sammenligning.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-phq8",
+      "claim_at_review": "I 2015 og 2019 benyttet SSB åtte spørsmål om symptomer de siste 14 dagene. Dette er et symptommål, ikke en registrert diagnose.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen"
+      ],
+      "anchor": "L164",
+      "assessment": "SSB beskriver PHQ8 med åtte spørsmål om depressive symptomer de siste 14 dagene.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-varig-sykdom",
+      "claim_at_review": "SSB bruker varighet på minst seks måneder eller forventet lang varighet som kriterium i helseundersøkelsen.",
+      "source_urls": [
+        "https://www.ssb.no/helse/helseforhold-og-levevaner/statistikk/helseforhold-levekarsundersokelsen"
+      ],
+      "anchor": "L161",
+      "assessment": "Varig sykdom har vart minst seks måneder eller forventes å bli langvarig.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:folkehelse-yll",
+      "claim_at_review": "Dødsfall vektes med forventet gjenstående levetid etter en felles global referanse i GBD.",
+      "source_urls": [
+        "https://www.fhi.no/helsestatistikk/sykdomsbyrde/hva-er-sykdomsbyrde"
+      ],
+      "anchor": "L24 og tabell 1",
+      "assessment": "FHI beskriver en felles global referanse for gjenstående levetid ved beregning av YLL.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:helse-bnp-andel",
+      "claim_at_review": "Andelen av samlet BNP påvirkes av olje- og gassvirksomheten; fastlands-BNP gir et annet sammenligningsgrunnlag. Utgiftsandelen måler ikke kvaliteten på helsetjenestene.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/statistikk/helseregnskap/artikler/85845-kroner-til-helse-per-innbygger-i-2023"
+      ],
+      "anchor": "L116–119",
+      "assessment": "SSB viser ulike andeler for samlet BNP og Fastlands-BNP og sier at andelen ikke angir tjenestekvalitet.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:husholdning-rentebelastning",
+      "claim_at_review": "I SSBs analyse er stor rentebelastning renteutgifter på minst 15 prosent av samlet inntekt før skatt. Dette er ikke samme mål som samlet boutgiftsbelastning.",
+      "source_urls": [
+        "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/statistikk/inntekts-og-formuesstatistikk-for-husholdninger/artikler/sterk-inntektsvekst-og-hoye-renteutgifter"
+      ],
+      "anchor": "L138–143",
+      "assessment": "Stor rentebelastning betyr renteutgifter på minst 15 prosent av samlet inntekt før skatt.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:inflasjonsmaal",
+      "claim_at_review": "Bestemmelsen vedtatt 18. september 2026 viderefører et operativt mål om konsumprisvekst nær 2 prosent over tid. Målet er ikke en grense for hver enkelt måned.",
+      "source_urls": [
+        "https://www.norges-bank.no/aktuelt/nyheter/Pressemeldinger/2026/2026-09-18-mandat/"
+      ],
+      "anchor": "§ 2, L8–13",
+      "assessment": "Bestemmelsen angir konsumprisvekst nær 2 prosent over tid.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:kpi-2026-manglende-aarsverdi",
+      "claim_at_review": "Publiseringen 10. desember 2026 har observasjoner til november. Årsgjennomsnitt og desemberverdi for 2026 er ennå ikke oppgitt. Manglende verdier skal ikke erstattes med null eller novemberverdien.",
+      "source_urls": [
+        "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen"
+      ],
+      "anchor": "Tabell 3, L235–238",
+      "assessment": "November er siste oppgitte måned i tabell 3. Årsgjennomsnitt og desember er markert med punktum.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:kpi-november-2026",
+      "claim_at_review": "Tabell 1 publisert 10. desember 2026 angir totalindeks 104,2, månedsendring −0,1 prosent og tolvmånedersendring 3,3 prosent. KPI-JAE har tolvmånedersendring 3,0 prosent. Dette er en datert månedsobservasjon.",
+      "source_urls": [
+        "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen"
+      ],
+      "anchor": "Tabell 1, L85–107",
+      "assessment": "Novemberindeksen er 104,2, månedsendringen −0,1 prosent og tolvmånedersendringen 3,3 prosent. KPI-JAE er 3,0 prosent over tolv måneder.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:kritiske-raavarer-definisjon",
+      "claim_at_review": "Den norske mineralstrategien fra 2023 knytter kritikalitet til forsyningsrisiko, få erstatningsmaterialer og økonomiske eller strategiske følger ved svikt. Hvilke råvarer som anses kritiske, avhenger blant annet av landets behov.",
+      "source_urls": [
+        "https://www.regjeringen.no/no/dokumenter/norges-mineralstrategi/id2986278/?ch=4"
+      ],
+      "anchor": "L250–258",
+      "assessment": "Strategien viser til få substitutter, strategisk betydning og forsyningsrisiko. Vurderingen varierer med landets behov.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:lavinntekt-fast-grense",
+      "claim_at_review": "En terskel fra et valgt basisår videreføres med prisjustering i stedet for å følge samtidens median. Resultatet avhenger av basisåret.",
+      "source_urls": [
+        "https://www.ssb.no/inntekt-og-forbruk/inntekt-og-formue/artikler/flere-barn-med-vedvarende-lavinntekt-i-2024"
+      ],
+      "anchor": "L97–102",
+      "assessment": "SSB beskriver en alternativ grense fra et valgt år som deretter prisjusteres.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:loenn-desil",
+      "claim_at_review": "Ved å rangere heltidsekvivalentene etter lønn kan de deles i ti like store grupper. Desilgruppenes gjennomsnitt beskriver ulike deler av fordelingen.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn"
+      ],
+      "anchor": "L237–239",
+      "assessment": "SSB sorterer jobber etter lønn og deler dem i ti grupper målt i heltidsekvivalenter.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:mistillitsvotum",
+      "claim_at_review": "Dersom Stortinget vedtar mistillit til regjeringen eller en statsråd, må den mistilliten gjelder, fratre. Regjeringen kan velge å stille seg solidarisk med en statsråd.",
+      "source_urls": [
+        "https://www.stortinget.no/no/Stortinget-og-demokratiet/Storting-og-regjering/Parlamentarismen-i-dag/"
+      ],
+      "anchor": "L325–328",
+      "assessment": "Stortinget beskriver avgang etter vedtatt mistillit og regjeringens mulighet til å stille seg solidarisk med en statsråd.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:neet-internasjonal-aldersgrense",
+      "claim_at_review": "Bærekraftsmålindikator 8.6.1 gjelder 15–24-åringer. Norske NEET-tall for 15–29-åringer kan derfor ikke sammenlignes direkte med denne indikatoren.",
+      "source_urls": [
+        "https://ilostat.ilo.org/databases/lfs/description/",
+        "https://ods.ine.gov.py/ine-main/archivos/metadatos/Metadata-08-06-01.pdf",
+        "https://www.ssb.no/arbeid-og-lonn/faktaside/hva-er-neet"
+      ],
+      "anchor": "ILOSTAT metodeoversikt; SDG 8.6.1 metadata, s. 1",
+      "assessment": "Indikatormetadata angir 15–24 år. SSBs norske registermål bruker 15–29 år.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:neet-kvartal-oyeblikksbilde",
+      "claim_at_review": "SSBs registermål beskriver status i fjerde kvartal, ikke sammenhengende fravær fra aktivitet gjennom hele året.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/faktaside/hva-er-neet"
+      ],
+      "anchor": "L113",
+      "assessment": "SSB betegner tallene som et øyeblikksbilde per fjerde kvartal.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:neet-nye-utenfor",
+      "claim_at_review": "Omtrent halvparten av NEET-gruppen var ikke registrert utenfor året før i SSBs analyse. Ny status kan også skyldes innflytting.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/mange-unge-er-utenfor-arbeid-og-utdanning-men-de-fleste-i-bare-en-kort-periode"
+      ],
+      "anchor": "L118–121",
+      "assessment": "Omtrent halvparten var ikke utenfor året før. Innflytting kan forklare manglende registrering året før.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:nr-bni",
+      "claim_at_review": "BNP justert for netto lønns- og formuesinntekter overfor utlandet.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/metoder-og-dokumentasjon/begreper-i-nasjonalregnskapet"
+      ],
+      "anchor": "L129–131",
+      "assessment": "BNI er BNP fratrukket lønn og formuesinntekt til utlandet og tillagt tilsvarende inntekter fra utlandet.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:nr-kapitalintensitet",
+      "claim_at_review": "Kapitaltjenester per arbeidstime. Økning kan bidra til høyere arbeidsproduktivitet uten tilsvarende økning i total faktorproduktivitet.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer"
+      ],
+      "anchor": "L98–101",
+      "assessment": "SSB definerer kapitalintensitet som kapitaltjenester per timeverk.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:nr-lonnskostnad",
+      "claim_at_review": "Lønn pluss arbeidsgiverens trygde- og pensjonskostnader. Skiller seg fra arbeidstakerens bruttolønn.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/metoder-og-dokumentasjon/begreper-i-nasjonalregnskapet"
+      ],
+      "anchor": "L98–102, L158–162",
+      "assessment": "Nasjonalregnskapsbegrepene omfatter arbeidsgivers trygde- og pensjonskostnader. Full avgrensning krever egen definisjonskontroll.",
+      "status": "partial",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:nr-perioder-ap-industri",
+      "claim_at_review": "Gjennomsnittlige årlige vekstrater i avgrensede flerårsperioder: 1973–1983: 2,7 %; 1984–1991: 2,1 %; 1992–2003: 2,1 %; 2004–2011: 1,8 %; 2012–2016: 0,9 %; 2017–2024: 0,9 %. Dette er ikke seks enkeltårsverdier.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer/tabell-1.produktivitetsvekst-over-perioder-i-markedsrettede-fastlandsnaeringer.gjennomsnittlige-arlige-vekstrater.prosent"
+      ],
+      "anchor": "Tabell 1, L71 og L75",
+      "assessment": "De seks tallene samsvarer med industriraden. Kolonnene er flerårsperioder med gjennomsnittlig årlig vekst.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:nr-perioder-ap-marked",
+      "claim_at_review": "Gjennomsnittlige årlige vekstrater i avgrensede flerårsperioder: 1973–1983: 2,6 %; 1984–1991: 2,2 %; 1992–2003: 2,8 %; 2004–2011: 1,7 %; 2012–2016: 1,3 %; 2017–2024: 0,9 %. Dette er ikke seks enkeltårsverdier.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer/tabell-1.produktivitetsvekst-over-perioder-i-markedsrettede-fastlandsnaeringer.gjennomsnittlige-arlige-vekstrater.prosent"
+      ],
+      "anchor": "Tabell 1, L71 og L74",
+      "assessment": "De seks tallene samsvarer med raden for markedsrettet virksomhet i Fastlands-Norge utenom boligtjenester.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    }
+  ]
+}
