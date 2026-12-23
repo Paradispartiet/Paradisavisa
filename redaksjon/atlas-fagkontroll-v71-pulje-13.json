@@ -1,0 +1,430 @@
+{
+  "schema": "paradisavisa.atlas-claim-review.v1",
+  "checked_at": "2026-12-22",
+  "base_commit": "5049183c2e5f6aa33ee9b4781524fd2a2a9ebb04",
+  "registry_blob_sha": "3c9681596e0468d97d32ec35bcbaec134fe3f7c3",
+  "statistics_blob_sha": "fc8008811090f05aaaf8c22914f41811328314aa",
+  "scope": "queue_candidates_301_to_325",
+  "review_method": "Direkte lesing av de registrerte nettsidene fra NB, SSB, regjeringen, EU-kommisjonen og NVE, samt SSB JSON-stat metadata. Linjeankere gjelder den tilgjengelige tekstvisningen.",
+  "limitations": [
+    "Ingen originale nettresponsbytes eller SHA-256.",
+    "Ingen fullstendig cellekontroll av statistikkserier.",
+    "Ingen rettighetskontroll eller redaksjonell godkjenning.",
+    "Ingen endring av statistikkverdier eller kandidatpåstander. Fem relaterte artikkeltitler er synkronisert i separat commit.",
+    "Ingen AHA-motorkall."
+  ],
+  "follow_up_reviews": [
+    {
+      "candidate_id": "samfunnsatlas:aku-potensiell-arbeidsstyrke",
+      "prior_journal": "redaksjon/atlas-fagkontroll-v68-pulje-10.json",
+      "prior_status": "partial",
+      "reassessment": "supported",
+      "source_url": "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen",
+      "anchor": "Definisjoner l.316",
+      "assessment": "Eksplisitt definisjon funnet: personer uten jobb som har søkt, men ikke er tilgjengelige, eller som er tilgjengelige uten å ha søkt. Historisk journalstatus er beholdt; denne etterkontrollen endrer ikke opprinnelige opptellinger."
+    }
+  ],
+  "entries": [
+    {
+      "candidate_id": "kunstatlas:nb-bildesamling",
+      "claim_at_review": "Samlingen omfatter fotografier, illustrasjoner, grafiske trykk og postkort med tilknytning til Norge. Både publiserte bilder og enkelte upubliserte originaler bevares.",
+      "source_urls": [
+        "https://www.nb.no/samlingen/bilder/om-samlingen/"
+      ],
+      "anchor": "Om samlingen, l.124–130",
+      "assessment": "Fotografier, postkort, grafikk og illustrasjoner publisert i eller om Norge. Samlingen inneholder også upubliserte fotografier og forelegg.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:nb-privatarkiv-innsyn",
+      "claim_at_review": "Privatarkivene er i hovedsak tilgjengelige for bruk, men avtalte klausuler og sensitive personopplysninger kan begrense innsyn. I slike tilfeller kreves tillatelse.",
+      "source_urls": [
+        "https://www.nb.no/bruk-av-privatarkivmateriale/"
+      ],
+      "anchor": "Bruk av privatarkivmateriale, l.129–131",
+      "assessment": "Hovedregelen er tilgang, med unntak for klausulert materiale eller sensitive opplysninger om levende personer. NB må gi tillatelse i slike tilfeller.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:pliktavlevering-kart",
+      "claim_at_review": "Nasjonalbibliotekets kartspesifikke veiledning oppgir tre trykte eksemplarer av kart og atlas og ett eksemplar av digitale kart. Trykte kart omfattes også når grunnlagsfilen avleveres.",
+      "source_urls": [
+        "https://www.nb.no/tjenester/pliktavlevering/kart/"
+      ],
+      "anchor": "Kart, l.133–140",
+      "assessment": "Tre trykte kart eller atlas og ett digitalt kart. Digitalt trykkgrunnlag erstatter ikke trykte eksemplarer.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:pliktavlevering-notetrykk",
+      "claim_at_review": "Bibliotekets veiledning angir tre eksemplarer av noter og sangbøker som spres offentlig. Digitalt trykkegrunnlag erstatter ikke plikten til å levere trykte utgaver.",
+      "source_urls": [
+        "https://www.nb.no/tjenester/pliktavlevering/notetrykk/"
+      ],
+      "anchor": "Notetrykk, l.133–138",
+      "assessment": "Tre eksemplarer av offentlig spredte noter og sangbøker. Digitalt grunnlag opphever ikke den fysiske avleveringsplikten.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:pliktavlevering-smatrykk",
+      "claim_at_review": "Småtrykk omfatter blant annet brosjyrer, kataloger og programmer. Nasjonalbiblioteket ber om to eksemplarer: ett til sikringsmagasinet og ett til bruk på lesesal.",
+      "source_urls": [
+        "https://www.nb.no/tjenester/pliktavlevering/smatrykk/"
+      ],
+      "anchor": "Småtrykk, l.133–137",
+      "assessment": "To eksemplarer; ett for sikring i Mo i Rana og ett for lesesalsbruk i Oslo.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:pliktavlevering-tidsskrift",
+      "claim_at_review": "Nasjonalbibliotekets veiledning angir inntil tre trykte eksemplarer i tillegg til digital trykkefil. For trykte periodika ber biblioteket normalt om to eksemplarer, med mindre annet antall er avtalt.",
+      "source_urls": [
+        "https://www.nb.no/tjenester/pliktavlevering/tidsskrift/"
+      ],
+      "anchor": "Tidsskrift, l.133–145",
+      "assessment": "Inntil tre trykte eksemplarer og trykkefil. Veiledningen ber om to trykte periodika med mindre annet er avtalt.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:aarsloenn-tabell-14858",
+      "claim_at_review": "SSBs tabellmetadata identifiserer 56 år fra 1970 til 2025 med nominelt nivå, nominell vekst og realvekst. Datacellene er ikke hentet i denne runden; metadata dokumenterer kun seriens omfang og definisjon.",
+      "source_urls": [
+        "https://data.ssb.no/api/pxwebapi/v2/tables/14858/metadata?lang=no"
+      ],
+      "anchor": "JSON-stat metadata, l.0–5, updated og size/dimension",
+      "assessment": "Oppdatert 20.08.2026. Tre variabler, 56 år fra 1970 til 2025; value er tomt i metadataresponsen. Ingen tallceller er kontrollert.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:aku-delvis-arbeidsledig",
+      "claim_at_review": "Deltidssysselsatte som ønsker og har søkt mer arbeid, og kan øke arbeidstiden innen to uker. Før 5. november 2025 brukte SSB betegnelsen undersysselsatte om denne gruppen.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen"
+      ],
+      "anchor": "AKU definisjoner l.311–313",
+      "assessment": "Deltid, ønske og søking etter mer arbeid, tilgjengelig innen to uker. Navn endret 05.11.2025.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:aku-merarbeid",
+      "claim_at_review": "Arbeid i hovedjobben utover kontraktsfestet eller vanlig arbeidstid, inkludert overtid og positiv fleksitid.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen"
+      ],
+      "anchor": "AKU definisjoner l.326–327",
+      "assessment": "Ekstratimer i hovedjobben i referanseuken over avtalt eller vanlig arbeidstid, inkludert overtid og positiv fleksitid.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:aku-undersysselsatt",
+      "claim_at_review": "Deltidssysselsatte som ønsker og kan ta mer arbeid innen to uker, uten nødvendigvis å ha søkt. SSB endret betegnelsen fra ufrivillig deltid 5. november 2025.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen"
+      ],
+      "anchor": "AKU definisjoner l.312–313",
+      "assessment": "Ønske om mer arbeid og tilgjengelighet innen to uker, uten krav om faktisk søking. Ny betydning fra 05.11.2025.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:aku-urealisert-arbeidstilbud",
+      "claim_at_review": "Et samlet mål for ledige, undersysselsatte og den potensielle arbeidsstyrken.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen"
+      ],
+      "anchor": "AKU definisjoner l.316–320",
+      "assessment": "Summen av arbeidsledige, undersysselsatte og potensiell arbeidsstyrke.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:aku-utvidet-arbeidsstyrke",
+      "claim_at_review": "Den ordinære arbeidsstyrken pluss den potensielle arbeidsstyrken.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen"
+      ],
+      "anchor": "AKU definisjoner l.316–318",
+      "assessment": "Ordinær pluss potensiell arbeidsstyrke. Sistnevnte er uten jobb og oppfyller bare ett av søke- og tilgjengelighetskriteriene.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:barnekonvensjon-grunnprinsipper",
+      "claim_at_review": "Konvensjonens generelle prinsipper gjelder likebehandling, barnets beste, liv og utvikling, samt retten til å bli hørt.",
+      "source_urls": [
+        "https://www.regjeringen.no/no/tema/familie-og-barn/innsiktsartikler/fns-barnekonvensjon/fns-konvensjon-om-barnets-rettigheter/id2511390/"
+      ],
+      "anchor": "Departementets artikkel l.179–183",
+      "assessment": "De fire generelle prinsippene er eksplisitt listet. Skill fra sidens fire hovedområder for rettigheter.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:boutgifter-leiemarked-metode",
+      "claim_at_review": "Levekårsundersøkelsen spør om husholdningens egne utgifter, mens Leiemarkedsundersøkelsen måler leien for hele utleieboligen. Tallene kan derfor avvike, blant annet ved kollektiv.",
+      "source_urls": [
+        "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen/artikler/flat-utvikling-i-boutgifter-etter-flere-ar-med-sterk-vekst"
+      ],
+      "anchor": "SSB-artikkel l.107–113",
+      "assessment": "Husholdningens egen leie i levekårsundersøkelsen, hele boligens leie i leiemarkedsundersøkelsen; kollektiv kan telle forskjellig.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:boutgifter-prisjustering",
+      "claim_at_review": "SSBs analyse fra 2026 omregner eldre utgifter til prisnivået i april 2025. Statistikktabellen har derimot beløp i hvert års kroneverdi.",
+      "source_urls": [
+        "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen/artikler/flat-utvikling-i-boutgifter-etter-flere-ar-med-sterk-vekst",
+        "https://www.ssb.no/bygg-bolig-og-eiendom/bolig-og-boforhold/statistikk/boforhold-levekarsundersokelsen"
+      ],
+      "anchor": "SSB-artikkel l.98–102; statistikkoversikt tabell 2–3",
+      "assessment": "Artikkelen bekrefter omregning av 2011–2024 til april 2025-priser. Den åpne statistikkoversikten viser 2025-kroner, men presis dokumentasjon av prisgrunnlaget i den historiske tabellen krever egen metadataetterkontroll.",
+      "status": "partial",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:dem-framskriving-fruktbarhet-2026",
+      "claim_at_review": "For 2050 er SFT 1,63 i MMM, 1,19 i LMM og 1,87 i HMM. Alternativene endrer fruktbarhetsforutsetningen, ikke alle komponentene samtidig.",
+      "source_urls": [
+        "https://www.ssb.no/befolkning/befolkningsframskrivinger/statistikk/nasjonale-befolkningsframskrivinger"
+      ],
+      "anchor": "Tabell 3, l.157–164",
+      "assessment": "2050: MMM 1,63; LMM 1,19; HMM 1,87. Tallene er alternative fruktbarhetsforutsetninger, ikke observasjoner.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:dem-framskriving-levealder-2026",
+      "claim_at_review": "Middels alternativ for 2050 gir 85,8 år for menn og 88,5 år for kvinner. Dette er beregnede framtidige periodemål, ikke observerte levealdre.",
+      "source_urls": [
+        "https://www.ssb.no/befolkning/befolkningsframskrivinger/statistikk/nasjonale-befolkningsframskrivinger"
+      ],
+      "anchor": "Tabell 4, l.200–212",
+      "assessment": "2050 middels: 85,8 år menn og 88,5 kvinner ved fødselen. Beregnet framtidig periodelevealder.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:dem-framskriving-migrasjon-2026",
+      "claim_at_review": "I 2050 gir MMM 17 071, MML 6 741 og MMH 35 240 nettoinnvandringer. Forutsetningsbaserte tall, ikke registrerte flyttinger.",
+      "source_urls": [
+        "https://www.ssb.no/befolkning/befolkningsframskrivinger/statistikk/nasjonale-befolkningsframskrivinger"
+      ],
+      "anchor": "Tabell 5, l.265–270; hovedtabell l.92–94",
+      "assessment": "2050: MMM 17071, MML 6741, MMH 35240. Scenarioverdier for nettoinnvandring.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:dem-middelfolkemengde",
+      "claim_at_review": "Gjennomsnittet av folketallet ved begynnelsen og slutten av året; et befolkningsgrunnlag for rater.",
+      "source_urls": [
+        "https://www.ssb.no/befolkning/folketall/statistikk/befolkning"
+      ],
+      "anchor": "Definisjoner l.234–236",
+      "assessment": "Gjennomsnitt av folketallet ved årsskiftets to endepunkter.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:dem-reproduksjonstall",
+      "claim_at_review": "Bruttomålet gjelder gjennomsnittlig antall døtre under periodens fruktbarhetsforhold. Nettomålet tar i tillegg hensyn til dødelighet.",
+      "source_urls": [
+        "https://www.ssb.no/befolkning/fodte-og-dode/statistikk/fodte"
+      ],
+      "anchor": "Definisjoner l.417–421",
+      "assessment": "Brutto teller forventede levendefødte døtre ved periodens fruktbarhet uten dødelighetskorreksjon; netto tar også hensyn til dødelighet. Kildens aldersavgrensning er 15–44 år.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:eu-raavareforordning-2030-maal",
+      "claim_at_review": "EU-kommisjonen beskriver 2030-referansemål på 10 prosent av årlig behov for utvinning, 40 prosent for prosessering og 25 prosent for materialgjenvinning i EU. Målene gjelder strategiske råvarer og er ikke oppnådde produksjonsandeler.",
+      "source_urls": [
+        "https://commission.europa.eu/topics/competitiveness/critical-raw-materials_en?prefLang=pt"
+      ],
+      "anchor": "EU-kommisjonen, 2030 EU targets for strategic raw materials, l.101–113",
+      "assessment": "10 prosent utvinning, 40 prosessering og 25 materialgjenvinning; referansemål, ikke oppnådde andeler.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:eu-raavareforsyning-diversifisering",
+      "claim_at_review": "EU-kommisjonens oversikt angir et referansemål om at høyst 65 prosent av årlig forbruk skal komme fra ett tredjeland. Dette er et mål for diversifisering, ikke dokumentasjon på faktisk importandel.",
+      "source_urls": [
+        "https://commission.europa.eu/topics/competitiveness/critical-raw-materials_en?prefLang=pt"
+      ],
+      "anchor": "EU-kommisjonen, l.115–117",
+      "assessment": "Maksimalt 65 prosent fra ett tredjeland som 2030-referansemål. Ikke en observert importandel.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-husholdninger-stoette-2025",
+      "claim_at_review": "Fra 1. oktober 2025 kunne husholdningskunder velge Norgespris for fjernvarme. SSB beskriver hvordan støtteordninger påvirket husholdningenes rapporterte gjennomsnittspris i 2025.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/artikler/nedgang-i-bruk-av-fjernvarme-i-2025"
+      ],
+      "anchor": "SSB Norgespris på fjernvarme, l.128–130",
+      "assessment": "Valg av Norgespris fra 01.10.2025. SSB oppgir rundt 95 øre/kWh uten moms med støtte mot 104 uten støtte.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-konsesjonsplikt",
+      "claim_at_review": "NVE beskriver konsesjonsplikt etter energiloven for fjernvarmeanlegg som leverer til eksterne forbrukere og har en ytelse over 10 MW.",
+      "source_urls": [
+        "https://www.nve.no/konsesjon/konsesjonsbehandling-av-fjernvarme/"
+      ],
+      "anchor": "NVE Konsesjonsplikt for fjernvarmeanlegg, l.250–252",
+      "assessment": "Eksterne kunder og ytelse over 10 MW er NVEs angitte vilkår.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:fjernvarme-statistikkpopulasjon",
+      "claim_at_review": "SSB avgrenser i utgangspunktet statistikken til rørbasert varme- og kjøleleveranse fra sentraler med dimensjonerende effekt minst 1 MW. Mindre anlegg kan inngå i foretakets samlede rapportering. Dette må skilles fra konsesjonsplikten.",
+      "source_urls": [
+        "https://www.ssb.no/energi-og-industri/energi/statistikk/fjernvarme-og-fjernkjoling/"
+      ],
+      "anchor": "SSB Definisjoner l.237–254; Populasjon l.362–364",
+      "assessment": "Statistikkens terskel er minst 1 MW for eksterne rørbaserte leveranser; mindre anlegg kan inngå i samlet foretak. Ikke NVEs konsesjonsgrense.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    }
+  ]
+}
