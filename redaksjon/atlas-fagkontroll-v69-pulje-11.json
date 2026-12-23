@@ -1,0 +1,424 @@
+{
+  "schema": "paradisavisa.atlas-claim-review.v1",
+  "checked_at": "2026-12-22",
+  "base_commit": "bddcb0098f2caea87d8fd129d255aced9843a1d1",
+  "registry_blob_sha": "6b77a0654aebac926873dd1276a99a5e6bd87303",
+  "statistics_blob_sha": "fc8008811090f05aaaf8c22914f41811328314aa",
+  "scope": "queue_candidates_251_to_275",
+  "review_method": "Kontroll av lesbare nettsider og supplerende søkeutdrag. Linjeankere gjelder tilgjengelig nettvisning. EUR-Lex originaltekst blokkert, sekundær gjengivelse eksplisitt angitt.",
+  "limitations": [
+    "Ingen originale nettresponsbytes eller SHA-256.",
+    "Ingen fullstendig cellekontroll.",
+    "Ingen rettighetskontroll eller redaksjonell godkjenning.",
+    "Ingen endring av kandidatregister eller statistikkverdier.",
+    "Ingen AHA-motorkall."
+  ],
+  "entries": [
+    {
+      "candidate_id": "samfunnsatlas:helse-helseregnskap",
+      "claim_at_review": "Satellittregnskap til nasjonalregnskapet med OECDs klassifisering etter tjenestetype, produsent og finansiering.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/statistikk/helseregnskap"
+      ],
+      "anchor": "Omfang l.244–253",
+      "assessment": "OECD SHA 2011; satellittregnskap med fordeling av helseutgifter etter funksjon, produsent og finansieringskilde.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:kpi-basisaarsskifte-2026",
+      "claim_at_review": "Fra januar 2026 benytter SSB en oppdatert konsumklassifisering og endrer KPI-basisåret fra 2015 til 2025. Indeksserier med ulike basisår må ikke skjøtes sammen uten omregning.",
+      "source_urls": [
+        "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/artikler/endringer-i-konsumprisindeksen-kpi"
+      ],
+      "anchor": "Ny konsumklassifisering og endret basisår l.95–97",
+      "assessment": "Januar 2026 innfører COICOP 2018/ECOICOP v2 og 2025=100. Historiske indekser er tilbakeberegnet; uomregnede nivåer skal ikke skjøtes.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:kritiske-raavarer-verdikjede",
+      "claim_at_review": "Norges mineralstrategi peker på at forsyningsrisiko kan oppstå i utvinning, prosessering og senere industriell bearbeiding. Tilgang på en mineralforekomst er derfor ikke det samme som en sikker forsyning av bearbeidet materiale.",
+      "source_urls": [
+        "https://www.regjeringen.no/no/dokumenter/norges-mineralstrategi/id2986278/?ch=4"
+      ],
+      "anchor": "Mineralstrategien kapittel 3, l.231–237, 239–242",
+      "assessment": "Forsyningsrisiko gjelder flere ledd, inkludert mineralutvinning, prosessering og metallproduksjon. Dokumentet beskriver 2023-strategien, ikke dagens markedsandeler.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:neet-varighet-observasjon",
+      "claim_at_review": "SSBs analyse teller observerte år utenfor, normalt ved novembermålinger. Manglende observasjoner kan gi hull; målet er ikke kontinuerlig registrert fravær.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/mange-unge-er-utenfor-arbeid-og-utdanning-men-de-fleste-i-bare-en-kort-periode"
+      ],
+      "anchor": "Hvordan måler vi lengde på utenforskapet? l.138–146",
+      "assessment": "Observerte år, novemberstatus, eventuelle hull i observasjonsrekken. Samme person kan ha flere perioder; ikke kontinuerlig varighet.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:nettmarkedsplass-interne-prosesser",
+      "claim_at_review": "Artikkel 22 nr. 3 pålegger nettmarkedsplasser interne prosesser som skal muliggjøre etterlevelse av relevante sikkerhetskrav uten unødig opphold.",
+      "source_urls": [
+        "https://regelex.com/legislation/02023R0988-20260529/art_22",
+        "https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng"
+      ],
+      "anchor": "Regelex artikkel 22 nr. 3, l.79–80 og 98–100",
+      "assessment": "Lesbar konsolidert gjengivelse 29.05.2026 støtter ordlyden. EUR-Lex var blokkert av robotkontroll; uavhengig kontroll av offisiell original gjenstår.",
+      "status": "partial",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:nettmarkedsplass-kontaktpunkt",
+      "claim_at_review": "Artikkel 22 nr. 1 i forordning (EU) 2023/988 krever kontaktpunkt for elektronisk kontakt med markedstilsyn og registrering av kontaktopplysningene i Safety Gate-portalen. Kontrollert mot en lesbar gjengivelse av konsolidert tekst 29. mai 2026 og britisk myndighetsveiledning; ikke en vurdering av norsk gjennomføring.",
+      "source_urls": [
+        "https://regelex.com/legislation/02023R0988-20260529/art_22",
+        "https://www.gov.uk/government/publications/eu-regulation-2023988-on-general-product-safety/eu-regulation-on-general-product-safety-2023988"
+      ],
+      "anchor": "Regelex artikkel 22 nr. 1 l.78–79; GOV.UK Providers of online marketplaces l.137–142",
+      "assessment": "Kontaktpunkt for markedstilsyn og registrering i Safety Gate bekreftet i de to navngitte kildene. EUR-Lex utilgjengelig; ingen vurdering av norsk gjennomføring.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:nr-lopende-priser",
+      "claim_at_review": "Beløp verdsatt i periodens prisnivå. Endringer omfatter både priser og volum.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/metoder-og-dokumentasjon/begreper-i-nasjonalregnskapet"
+      ],
+      "anchor": "Begreper l.450–451, 690–692",
+      "assessment": "Verditall ved transaksjonsperiodens priser. Deflatering skiller volumendring fra prisendring.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:prisvekst-2025",
+      "claim_at_review": "Årsveksten i konsumprisindeksen var 3,1 prosent i 2025. Det samme gjaldt 2024. Dette er historiske årsverdier, ikke den siste månedsmålingen.",
+      "source_urls": [
+        "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/artikler/dyrere-tjenester-preget-prisveksten-i-2025"
+      ],
+      "anchor": "SSB-artikkel 09.01.2026 l.73–81",
+      "assessment": "Årsvekst 3,1 prosent både 2024 og 2025; ikke tolvmånedersvekst for en enkelt måned.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:safety-gate",
+      "claim_at_review": "Safety Gate er EUs hurtigvarslingssystem for farlige produkter utenom matvarer. Kommisjonens oversikt viser også til søk etter produkter som er forbudt eller tilbakekalt.",
+      "source_urls": [
+        "https://commission.europa.eu/topics/business-and-industry/product-safety_en"
+      ],
+      "anchor": "EU-kommisjonen Product safety l.32–38",
+      "assessment": "Hurtigvarsling av farlige produkter utenom mat; søk etter forbudte eller tilbakekalte produkter.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:spu-budsjettmekanisme",
+      "claim_at_review": "Statens netto kontantstrøm fra petroleumsvirksomheten tilføres fondet. Overføringer tilbake til statsbudsjettet krever stortingsvedtak og inngår i den ordinære budsjettprosessen, ikke et separat øremerket utgiftsbudsjett.",
+      "source_urls": [
+        "https://www.regjeringen.no/no/tema/okonomi-og-budsjett/norsk_okonomi/bruk-av-oljepenger-/id449281/"
+      ],
+      "anchor": "Finansdepartementet l.180–182",
+      "assessment": "Netto petroleumskontantstrøm til SPU; tilbakeføring krever stortingsvedtak og svarer til oljekorrigert budsjettunderskudd.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:utd-uh-kort",
+      "claim_at_review": "SSBs nivågruppe omfatter høyere utdanning til og med fire år; historisk serie har et brudd rundt 1998/99.",
+      "source_urls": [
+        "https://www.ssb.no/statbank/table/08921",
+        "https://www.ssb.no/utdanning/artikler-og-publikasjoner/hvordan-klassifiseres-en-persons-hoyeste-utdanningsniva"
+      ],
+      "anchor": "Statistikkbanken 08921, tidsseriebrudd; SSBs klassifikasjonsartikkel, UNIVERSITETS- OG HØGSKOLENIVÅ, kort",
+      "assessment": "Brudd 1998/99. Gruppen omfatter fullført høyere utdanning inntil fire år, men etter bruddet også personer med minst 120 studiepoeng uten fullført grad. Tilleggskilde dokumenterer presis avgrensning.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-offside-posisjon-2025-26",
+      "claim_at_review": "IFAB skiller plassering i offsideposisjon fra et straffbart offsidebrudd. Aktiv deltakelse i spillet er avgjørende; en spiller kan stå i offside uten at dommeren stopper spillet.",
+      "source_urls": [
+        "https://www.theifab.com/laws/2025-26/offside/"
+      ],
+      "anchor": "IFAB regel 11.1 l.690–698; eksempler l.965–978",
+      "assessment": "Posisjon alene er ikke regelbrudd; aktiv deltakelse er nødvendig. Behold historisk regelutgave 2025/26.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-straffesparkkonkurranse-2025-26",
+      "claim_at_review": "IFAB skiller straffesparkkonkurransen fra selve kampen: den avvikles etter kampslutt for å avgjøre vinneren når konkurransereglene krever det. Treff i konkurransen er dermed ikke ordinære kampmål.",
+      "source_urls": [
+        "https://theifab.com/laws/2025-26/determining-the-outcome-of-a-match/"
+      ],
+      "anchor": "IFAB regel 10; FAQ l.813–814",
+      "assessment": "Straffesparkkonkurransen er ikke del av kampen, men avgjør vinner. Treff føres separat fra ordinære kampmål.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-vm-2026-avancering",
+      "claim_at_review": "I 2026 gikk de to best plasserte lagene i hver av de tolv gruppene videre, sammen med de åtte beste treerne. Til sammen gikk 32 lag til utslagsrundene.",
+      "source_urls": [
+        "https://gpcustomersupportfwc2026.tickets.fifa.com/hc/en-gb/articles/28784798873117-10-What-is-the-format-for-the-FIFA-World-Cup-2026-tournament"
+      ],
+      "anchor": "FIFA format l.26–36",
+      "assessment": "12 grupper med fire lag; 24 første- og andreplasser og åtte beste treere til utslagsrunden.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-vm-kvinner-1991",
+      "claim_at_review": "Det første offisielle kvinne-VM ble arrangert i Kina i 1991. RSSSFs kampregister viser tolv lag i tre grupper og 26 kamper totalt (18 gruppespillkamper og åtte sluttspillkamper).",
+      "source_urls": [
+        "https://www.rsssf.org/tablesw/wwc91f.html",
+        "https://www.fifa.com/en/tournaments/womens/womensworldcup/articles/facts-history-launch-start"
+      ],
+      "anchor": "RSSSF Final Tournament; FIFA Women’s World Cup history – launch and growth",
+      "assessment": "FIFA bekrefter 12 lag, 26 kamper, Kina 1991. RSSSFs tre grupper og åtte utslagskamper understøtter opptellingen 18+8.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:idrett-egenaktivitet-2024",
+      "claim_at_review": "SSBs levekårsundersøkelse 2024 skiller trening med idrettslag fra trening alene, sammen med andre og på treningssenter. Kategoriene kan overlappe.",
+      "source_urls": [
+        "https://www.ssb.no/kultur-og-fritid/idrett-og-friluftsliv/statistikk/idrett-og-friluftsliv-levekarsundersokelsen"
+      ],
+      "anchor": "SSB tabell 6 l.257–266",
+      "assessment": "16 år og eldre; idrettslag 11,4 %, alene 80,0 %, venner/familie 66,5 %, treningsstudio 42,2 %. Overlappende kategorier.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:nif-idrettsraad",
+      "claim_at_review": "Idrettsråd samler lokale NIF-lag, representerer blant annet deres anleggsbehov overfor kommunen og fordeler lokale tilskuddsmidler. NIF beskriver krav om idrettsråd i kommuner med over tre lag.",
+      "source_urls": [
+        "https://www.idrettsforbundet.no/om-nif/organisering/"
+      ],
+      "anchor": "NIF Organisering l.60",
+      "assessment": "Alle lokale NIF-lag inngår; flere enn tre utløser krav om idrettsråd. Anleggsbehov og lokale tilskudd er oppgaver.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:nif-medlemskap-2024",
+      "claim_at_review": "NIF oppgir 1 887 644 medlemskap i ordinære lag ved utgangen av 2024. 95,5 prosent av lagene rapporterte medlemsdata. Medlemskap er ikke en opptelling av unike personer.",
+      "source_urls": [
+        "https://www.idrettsforbundet.no/om-nif/rapporter/aarsrapport-2025/medlemskap--nokkeltall/"
+      ],
+      "anchor": "NIF årsrapport, l.2–3 og 15",
+      "assessment": "1887644 medlemskap, 95,5 % rapporteringsdekning. 338 ordinære lag mangler rapportering. Fra 2025 overgang til løpende medlemsregistrering; bevare metodebrudd.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:uci-ranking-lisenskriterium",
+      "claim_at_review": "Ved tildelingen av herrelisenser for 2026–2028 ble lagenes poeng i UCI-verdensrankingen fra sesongene 2023, 2024 og 2025 brukt i vurderingen da antallet søkere oversteg antallet tilgjengelige lisenser. Sportslige resultater er ett av flere kriterier.",
+      "source_urls": [
+        "https://www.uci.org/pressrelease/allocation-of-the-14-uci-womens-worldtour-licences-and-18-uci-worldtour/6QRootu0WfaZVcXXJVQerE"
+      ],
+      "anchor": "UCI lisensmelding l.105 og 140",
+      "assessment": "Rankingpoeng 2023–2025 brukt ved oversøking. Andre kriterier inkluderer etikk, økonomi, administrasjon og organisering.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:uci-worldtour-lisenser-2026-2028",
+      "claim_at_review": "UCI tildelte 18 WorldTeam-lisenser for herreklassen og 14 WorldTour-lisenser for kvinneklassen ved inngangen til perioden 2026–2028. Lisenser er underlagt årlig registrering, og enkelte fikk begrenset varighet.",
+      "source_urls": [
+        "https://www.uci.org/pressrelease/allocation-of-the-14-uci-womens-worldtour-licences-and-18-uci-worldtour/6QRootu0WfaZVcXXJVQerE"
+      ],
+      "anchor": "UCI lisensmelding l.77, 95, 105 og 131",
+      "assessment": "14 kvinnelag og 18 herrelag; årlig registrering. Team Picnic PostNL fikk ettårig begrensning i begge klasser.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:diplomatiske-oppgaver",
+      "claim_at_review": "En diplomatisk representasjon skal blant annet representere hjemstaten, forhandle med vertslandets regjering og rapportere om forhold i vertslandet ved lovlige metoder.",
+      "source_urls": [
+        "https://legal.un.org/diplconf_records/1961_dipl_intercourse/",
+        "https://www.jus.uio.no/english/services/library/treaties/01/1-04/diplomatic-relations.html"
+      ],
+      "anchor": "Wienkonvensjonen artikkel 3 nr. 1 a,c,d, UiO traktatgjengivelse; FNs konferansearkiv",
+      "assessment": "Representasjon, forhandling og lovlig innhenting/rapportering er eksplisitte funksjoner. Registrert FN-side er arkivinngang; lesbar traktattekst supplert.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:fn-generalforsamling-budsjett-artikkel-17",
+      "claim_at_review": "Generalforsamlingen behandler og godkjenner FN-budsjettet og fordeler organisasjonens utgifter mellom medlemsstatene.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/united-nations-charter"
+      ],
+      "anchor": "FN-pakten artikkel 17 l.140–143",
+      "assessment": "Generalforsamlingen vedtar budsjettet og fordeler utgiftene på medlemsstatene.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:fn-generalsekretaer-initiativ-artikkel-99",
+      "claim_at_review": "Artikkel 99 åpner for at generalsekretæren kan forelegge Sikkerhetsrådet forhold som vedkommende mener kan true internasjonal fred og sikkerhet.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/united-nations-charter"
+      ],
+      "anchor": "FN-pakten artikkel 99 l.481–482",
+      "assessment": "Generalsekretæren kan forelegge rådet forhold som etter vedkommendes vurdering truer fred og sikkerhet.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:fn-generalsekretaer-valgprosess-2025",
+      "claim_at_review": "Generalforsamlingen vedtok resolusjon 79/327 den 5. september 2025. Punkt 42 beskriver en felles invitasjon fra presidentene i Generalforsamlingen og Sikkerhetsrådet; den ble sendt 25. november 2025.",
+      "source_urls": [
+        "https://mandates.un.org/mandate/A/RES/79/327?subject=Voting",
+        "https://indonesia.un.org/en/314094-selection-and-appointment-next-secretary-general-2005-2006"
+      ],
+      "anchor": "A/RES/79/327 punkt 42 a–b l.237–240; FN Indonesia l.76–80",
+      "assessment": "Felles brev og offentliggjøring 25.11.2025 bekreftet. Eksakt vedtaksdato 05.09.2025 ikke gjenfunnet i lesbar mandatvisning; sidetittel hos FN Indonesia har feil årstall.",
+      "status": "partial",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:fn-icj-artikkel-92",
+      "claim_at_review": "Den internasjonale domstolen er FNs hovedorgan for rettslig avgjørelse. Domstolens vedtekter er en del av FN-pakten.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/united-nations-charter"
+      ],
+      "anchor": "FN-pakten artikkel 92 l.459–460",
+      "assessment": "Domstolen er hovedorgan for rettslig avgjørelse; vedtektene er integrert del av pakten.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    }
+  ]
+}
