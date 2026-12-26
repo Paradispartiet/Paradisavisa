@@ -1814,7 +1814,7 @@ function tegnNotisDetalj(container, notis, historisk = true) {
   if (historisk) {
     const arkivMerknad = document.createElement("p");
     arkivMerknad.className = "notis-detalj-arkiv";
-    arkivMerknad.textContent = "Arkivnotis: Opplysningene er fra publiseringsdatoen og er ikke nødvendigvis oppdaterte.";
+    arkivMerknad.textContent = "Utdatert notis: Opplysningene er fra publiseringsdatoen og er ikke nødvendigvis oppdaterte.";
     container.appendChild(arkivMerknad);
   }
   container.append(lagNotisBilde(notis, true), innhold, kilder);
@@ -1859,7 +1859,7 @@ function loadNotisarkiv() {
       if (arkiv) {
         const merke = document.createElement("span");
         merke.className = "notis-arkivmerke";
-        merke.textContent = "Arkiv";
+        merke.textContent = "Utdatert";
         header.append(merke);
       }
 
@@ -1946,7 +1946,7 @@ function loadNotisarkiv() {
         if (!innenriks(gamle).length) gamleGrid.textContent = "Ingen arkivtreff.";
         if (!utenriks(gamle).length) gamleUtenriksGrid.textContent = "Ingen arkivtreff.";
         details.hidden = !gamle.length;
-        if (summary) summary.textContent = "Eldre notiser (" + gamle.length + ") – åpne arkivet";
+        if (summary) summary.textContent = "Utdaterte notiser (" + gamle.length + ") – åpne arkivet";
         if (arkivlenke) arkivlenke.hidden = !gamle.length;
         if (filtrert && gamle.length && !details.open) {
           details.open = true;
