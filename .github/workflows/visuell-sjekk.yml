@@ -29,6 +29,8 @@ jobs:
         run: npm install --no-save playwright@1.56.1
       - name: Installer Chromium og systembiblioteker
         run: npx playwright install --with-deps --only-shell chromium
+      - name: Test ny notisside på mobil, iPad og PC
+        run: node --test scripts/notisdesign-browser.cjs
       - name: Test faktiske nettsider på mobil og PC
         run: node scripts/visuell-sjekk.cjs
       - name: Test levende artikkel på mobil, iPad, PC og uten JavaScript

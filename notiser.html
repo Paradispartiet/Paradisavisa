@@ -7,7 +7,7 @@
 
   <meta name="description" content="Notisarkivet i Paradisavisa – korte saker med opprinnelige publiseringsdatoer.">
   <meta property="og:title" content="Notiser | Paradisavisa">
-  <meta property="og:description" content="Alle notiser fra Paradisavisa – korte nyheter i et levende grid.">
+  <meta property="og:description" content="Korte nyheter fra Norge og verden, med kilder og søkbart arkiv.">
   <meta property="og:image" content="https://paradispartiet.github.io/Paradisavisa/og-image.PNG">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Paradisavisa">
@@ -15,26 +15,49 @@
   <link rel="icon" href="ikon-paradis.png">
   <link rel="stylesheet" href="styles.css?v=43">
   <link rel="stylesheet" href="avisdesign.css?v=11">
+  <link rel="stylesheet" href="notisdesign.css?v=1">
 </head>
 <body class="notiser-side">
 
   <div id="header-placeholder"><a href="index.html" class="avis-fallback-link">← Til Paradisavisa</a></div>
   <main id="hovedinnhold" class="arkiv-hoved notis-arkiv-hoved">
     <section id="notis-oversikt" class="notis-oversikt" aria-label="Notisoversikt">
-      <p class="arkiv-kategori">Paradisavisa / Korte nyheter</p>
-      <h1>Notiser</h1>
-      <p class="arkiv-ingress">Korte nyheter fra Norge og verden, med egen side og klikkbar originalkilde. Eldre saker ligger i arkivet nedenfor.</p>
-      <nav class="notis-omrader" aria-label="Velg nyhetsområde">
-        <a href="#innenriks-notiser">Innenriks</a>
-        <a href="#utenriks-notiser">Utenriks</a>
-      </nav>
+      <header class="notis-sjefshode">
+        <div>
+          <p class="arkiv-kategori">Paradisavisa · Nyheter</p>
+          <h1>Notiser</h1>
+          <p class="arkiv-ingress">Korte nyheter fra Norge og verden.</p>
+        </div>
+        <div class="notis-status" id="notis-status" aria-live="polite">Henter notiser …</div>
+      </header>
+      <div class="notis-verktøy" id="notis-verktøy" hidden>
+        <nav class="notis-omrader" aria-label="Velg nyhetsområde">
+          <a href="#innenriks-notiser">Innenriks</a>
+          <a href="#utenriks-notiser">Utenriks</a>
+          <a href="#eldre-notiser" id="notis-arkivlenke">Arkiv</a>
+        </nav>
+        <div class="notis-søk">
+          <label for="notis-sok" class="notis-skjermleser">Søk i alle notiser</label>
+          <input id="notis-sok" type="search" placeholder="Søk i notisene …" autocomplete="off">
+          <label for="notis-kategorifilter" class="notis-skjermleser">Filtrer på emne</label>
+          <select id="notis-kategorifilter"><option value="">Alle emner</option></select>
+        </div>
+      </div>
+      <p id="notis-sokeresultat" role="status" hidden></p>
+      <section id="notis-arkivutvalg" class="notis-omrade" aria-labelledby="notis-arkivutvalg-tittel" hidden>
+        <div class="notis-seksjonshode">
+          <h2 id="notis-arkivutvalg-tittel">Sist fra arkivet</h2>
+          <span>Opprinnelige publiseringsdatoer</span>
+        </div>
+        <div id="notis-arkivutvalg-grid" class="notisgrid notisgrid-forside"></div>
+      </section>
       <section id="innenriks-notiser" class="notis-omrade" aria-labelledby="innenriks-notiser-tittel">
         <h2 id="innenriks-notiser-tittel">Innenriks</h2>
-        <div id="notisgrid" class="notisgrid" aria-label="Aktuelle innenriksnotiser"></div>
+        <div id="notisgrid" class="notisgrid notisgrid-forside" aria-label="Aktuelle innenriksnotiser"></div>
       </section>
       <section id="utenriks-notiser" class="notis-omrade" aria-labelledby="utenriks-notiser-tittel">
         <h2 id="utenriks-notiser-tittel">Utenriks</h2>
-        <div id="utenriks-notisgrid" class="notisgrid" aria-label="Aktuelle utenriksnotiser"></div>
+        <div id="utenriks-notisgrid" class="notisgrid notisgrid-forside" aria-label="Aktuelle utenriksnotiser"></div>
       </section>
       <details id="eldre-notiser" class="notis-arkiv-detaljer" hidden>
         <summary>Eldre notiser – åpne arkivet</summary>
@@ -62,7 +85,8 @@
 
   <div class="notisbånd"><div class="notisinnhold"></div></div>
 
-  <script defer src="script.js?v=49"></script>
+  <script defer src="script.js?v=50"></script>
 
 </body>
 </html>
+

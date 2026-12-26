@@ -1,0 +1,143 @@
+/* Paradisavisa – notiser. Kun denne undersiden, med avisens sorte/gule identitet. */
+.notiser-side {
+  --notis-tekst: #f4f2eb;
+  --notis-dempet: #bdb8ad;
+  --notis-linje: #39372f;
+  --notis-aksent: #ffd600;
+  --notis-serif: Georgia, "Times New Roman", serif;
+  --notis-sans: Inter, system-ui, -apple-system, sans-serif;
+  background: #090909;
+  color: var(--notis-tekst);
+}
+.notiser-side [hidden] { display:none !important; }
+.notiser-side .notis-arkiv-hoved {max-width:1250px;padding:clamp(1.5rem,3vw,3.1rem) clamp(1rem,3.6vw,2.8rem) 5rem;}
+.notiser-side .notis-sjefshode {
+  display:flex; align-items:end; justify-content:space-between; gap:1.5rem;
+  padding:0 0 1.5rem; border-bottom:2px solid var(--notis-aksent);
+}
+.notiser-side .notis-sjefshode .arkiv-kategori {
+  color:var(--notis-aksent); font:700 .72rem/1.4 var(--notis-sans);
+  letter-spacing:.13em; text-transform:uppercase; margin-bottom:.55rem;
+}
+.notiser-side .notis-sjefshode h1 {
+  margin:0; font:700 clamp(3.25rem,7.5vw,6.5rem)/.98 var(--notis-serif); letter-spacing:-.055em;
+}
+.notiser-side .notis-sjefshode h1::after {content:".";color:var(--notis-aksent);}
+.notiser-side .notis-sjefshode .arkiv-ingress {margin:.8rem 0 0;color:var(--notis-dempet);font:400 1rem/1.5 var(--notis-sans);}
+.notiser-side .notis-status {
+  flex:0 0 auto; text-align:right; color:var(--notis-dempet);font:500 .82rem/1.6 var(--notis-sans);
+}
+.notiser-side .notis-status strong {display:block;color:var(--notis-tekst);font-size:1rem;font-weight:650;}
+.notiser-side .notis-status span {display:block;}
+.notiser-side .notis-verktøy {
+  display:flex;justify-content:space-between;align-items:center;gap:1.4rem;flex-wrap:wrap;
+  padding:.7rem 0;border-bottom:1px solid var(--notis-linje);margin-bottom:2rem;
+}
+.notiser-side .notis-omrader {gap:clamp(.95rem,2.5vw,1.8rem);margin:0;border:0;}
+.notiser-side .notis-omrader a {
+  color:var(--notis-tekst);font-weight:700;padding:.65rem 0;
+}
+.notiser-side .notis-omrader a:hover {color:var(--notis-aksent);border-color:var(--notis-aksent);}
+.notiser-side .notis-søk {display:flex;gap:.55rem;flex:0 1 440px;min-width:0;}
+.notiser-side .notis-søk input,.notiser-side .notis-søk select {
+  min-height:42px;min-width:0;max-width:100%;padding:.6rem .8rem;
+  border:1px solid #514e44;border-radius:3px; background:#181714;color:var(--notis-tekst);font:500 .84rem/1.3 var(--notis-sans);
+}
+.notiser-side .notis-søk input {flex:1 1 55%;width:0;}
+.notiser-side .notis-søk select {flex:1 1 45%;width:0;}
+.notiser-side .notis-søk input::placeholder {color:var(--notis-dempet);}
+.notiser-side :is(a,button,input,select,summary):focus-visible {outline:2px solid var(--notis-aksent);outline-offset:4px;}
+.notiser-side .notis-skjermleser {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;}
+.notiser-side #notis-sokeresultat {margin:-.5rem 0 1.5rem;color:var(--notis-aksent);font:600 .9rem/1.5 var(--notis-sans);}
+.notiser-side .notis-seksjonshode {display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:.35rem 1rem;}
+.notiser-side .notis-seksjonshode span {color:var(--notis-dempet);font:500 .75rem/1.5 var(--notis-sans);}
+.notiser-side .notis-omrade {margin-bottom:2.8rem;}
+.notiser-side .notis-omrade h2 {font:700 clamp(1.6rem,3vw,2.45rem)/1.15 var(--notis-serif);letter-spacing:-.035em;margin:0 0 .85rem;}
+.notiser-side .notisgrid {
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.15rem,2.4vw,2rem);padding:0;border-top:1px solid var(--notis-linje);
+  color:var(--notis-dempet);font:500 .91rem/1.5 var(--notis-sans);
+}
+.notiser-side .notisgrid:not(:has(.notis-rute)) {display:block;padding:.9rem 0;}
+.notiser-side .notisgrid .notis-rute {
+  display:flex;flex-direction:column;gap:.65rem;min-width:0;margin:0;padding:1.1rem 0 1.45rem;
+  background:none;color:var(--notis-tekst);border:0;border-bottom:1px solid var(--notis-linje);box-shadow:none;
+}
+.notiser-side .notisgrid .notis-header {margin:0;gap:.3rem .7rem;}
+.notiser-side .notisgrid .notis-kategori {color:var(--notis-aksent);font:750 .71rem/1.5 var(--notis-sans);letter-spacing:.065em;text-transform:uppercase;}
+.notiser-side .notisgrid .notis-dato {color:var(--notis-dempet);font:500 .75rem/1.5 var(--notis-sans);}
+.notiser-side .notis-arkivmerke {color:#ddd6c5;border:1px solid #645f51;padding:.05rem .36rem;border-radius:2px;font-size:.66rem;letter-spacing:.025em;}
+.notiser-side .notisgrid .notis-korttittel {
+  margin:0;color:var(--notis-tekst);font:700 clamp(1.3rem,2vw,1.8rem)/1.15 var(--notis-serif);letter-spacing:-.025em;overflow-wrap:anywhere;
+}
+.notiser-side .notis-korttittel a {color:inherit;text-decoration:none;}
+.notiser-side .notis-korttittel a:hover {color:var(--notis-aksent);text-decoration:underline;text-underline-offset:3px;}
+.notiser-side .notisgrid .notis-rute .notis-bilde {margin:0;}
+.notiser-side .notisgrid .notis-bilde img {display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#171714;border-radius:2px;}
+.notiser-side .notisgrid .notis-bilde figcaption {
+  color:var(--notis-dempet);font:400 .68rem/1.4 var(--notis-sans);margin:.38rem 0 0;overflow-wrap:anywhere;
+}
+.notiser-side .notisgrid .notis-rute .notis-kortutdrag {
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden;color:#e3e0d7;font:400 .93rem/1.6 var(--notis-sans);
+}
+.notiser-side .notis-kortlenker {
+  margin:auto 0 0;padding:.35rem 0 0;gap:.4rem .8rem;align-items:baseline;
+  font:600 .76rem/1.5 var(--notis-sans);
+}
+.notiser-side .notis-kortlenker .notis-leslenke {color:var(--notis-aksent);font-weight:750;text-decoration:none;}
+.notiser-side .notis-kortlenker .notis-leslenke::after {content:"  →";}
+.notiser-side .notis-kortlenker .notis-kilde,.notiser-side .notis-kortlenker .notis-kilde a {color:var(--notis-dempet);font-weight:500;}
+.notiser-side .notis-kortlenker a:hover {color:#fff;text-decoration:underline;}
+.notiser-side .notis-arkiv-detaljer {border-top:2px solid var(--notis-aksent);border-bottom:1px solid var(--notis-linje);scroll-margin-top:5rem;}
+.notiser-side .notis-arkiv-detaljer summary {
+  list-style:none;cursor:pointer;padding:1.3rem .1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  font:700 clamp(1.15rem,2vw,1.55rem)/1.3 var(--notis-serif);color:var(--notis-tekst);
+}
+.notiser-side .notis-arkiv-detaljer summary::-webkit-details-marker {display:none;}
+.notiser-side .notis-arkiv-detaljer summary::after {content:"+";font:500 1.75rem/1 var(--notis-sans);color:var(--notis-aksent);}
+.notiser-side .notis-arkiv-detaljer[open] summary::after {content:"−";}
+.notiser-side .notis-arkiv-detaljer .arkiv-ingress {color:var(--notis-dempet);margin:.1rem 0 1.75rem;line-height:1.6;}
+.notiser-side .notis-arkiv-detaljer .notis-omrade > h3 {margin:0 0 .7rem;font:700 1.55rem/1.2 var(--notis-serif);}
+.notiser-side .notis-detalj {max-width:820px;padding:0 0 2rem;}
+.notiser-side .notis-detalj-tilbake {color:var(--notis-aksent);text-decoration:none;font-weight:700;margin-bottom:1.7rem;}
+.notiser-side .notis-detalj-meta {padding-top:1rem;border-top:2px solid var(--notis-aksent);margin-bottom:.9rem;}
+.notiser-side .notis-detalj h1 {font:700 clamp(2.15rem,5.5vw,4.2rem)/1.08 var(--notis-serif);letter-spacing:-.045em;margin-bottom:1.25rem;}
+.notiser-side .notis-detalj .notis-detalj-arkiv {
+  margin:0 0 1.2rem;padding:.65rem .85rem;border-left:3px solid var(--notis-aksent);background:#1e1c15;color:#e1d8bd;
+}
+.notiser-side .notis-detalj .notis-bilde img {aspect-ratio:auto;max-height:65vh;object-fit:contain;background:#151515;}
+.notiser-side .notis-detalj .notis-bilde figcaption {font-size:.8rem;line-height:1.55;}
+.notiser-side .notis-detalj .notis-detalj-tekst {font:400 clamp(1.08rem,2vw,1.25rem)/1.75 var(--notis-sans);margin-bottom:2.1rem;}
+.notiser-side .notis-detalj-kilder {display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;border-top:2px solid var(--notis-aksent);border-bottom:1px solid var(--notis-linje);padding:1.3rem 0;}
+.notiser-side .notis-detalj-kilder section {min-width:0;}
+.notiser-side .notis-detalj-kilder h2 {font:700 1.45rem/1.2 var(--notis-serif);margin:0 0 .7rem;}
+.notiser-side .notis-detalj-kilder ul {padding-left:1.2rem;list-style:disc;}
+.notiser-side .notis-detalj-kilder li+li {margin-top:.65rem;}
+.notiser-side .notis-detalj-kilder a {color:var(--notis-aksent);}
+.notiser-side .notis-detalj-kilder p {color:var(--notis-dempet);}
+@media (min-width:1001px) {
+  .notiser-side .notisgrid-forside:has(> .notis-rute:nth-child(3)) {grid-template-columns:1.4fr 1fr 1fr;}
+  .notiser-side .notisgrid-forside:has(> .notis-rute:nth-child(3)) > .notis-rute:first-child .notis-korttittel {font-size:clamp(1.85rem,2.65vw,2.5rem);}
+  .notiser-side .notisgrid-forside:has(> .notis-rute:nth-child(2)):not(:has(> .notis-rute:nth-child(3))) {grid-template-columns:1fr 1fr;}
+  .notiser-side .notisgrid-forside:has(> .notis-rute:only-child) {grid-template-columns:1fr 1fr;}
+  .notiser-side .notisgrid-forside .notis-rute:first-child .notis-kortutdrag {-webkit-line-clamp:5;}
+}
+@media (min-width:701px) and (max-width:1000px) {
+  .notiser-side .notisgrid {grid-template-columns:repeat(2,minmax(0,1fr));}
+  .notiser-side .notis-verktøy {gap:.4rem 1rem;}
+}
+@media (max-width:700px) {
+  .notiser-side .notis-sjefshode {align-items:flex-start;flex-direction:column;gap:.85rem;padding-bottom:1rem;}
+  .notiser-side .notis-status {text-align:left;display:flex;align-items:baseline;flex-wrap:wrap;gap:.3rem .9rem;}
+  .notiser-side .notis-status strong {font-size:.9rem;}
+  .notiser-side .notis-verktøy {gap:.35rem;margin-bottom:1.6rem;}
+  .notiser-side .notis-søk {flex:1 1 100%;padding-bottom:.25rem;}
+  .notiser-side .notisgrid {grid-template-columns:minmax(0,1fr);gap:0;}
+  .notiser-side .notisgrid .notis-rute {padding:1rem 0 1.35rem;}
+  .notiser-side .notisgrid .notis-korttittel {font-size:1.65rem;}
+  .notiser-side .notisgrid-forside .notis-rute:first-child .notis-korttittel {font-size:2rem;}
+  .notiser-side .notis-omrade {margin-bottom:2rem;}
+  .notiser-side .notis-detalj-kilder {grid-template-columns:minmax(0,1fr);gap:1.2rem;}
+  .notiser-side .notis-detalj-kilder section+section {padding-top:1rem;border-top:1px solid var(--notis-linje);}
+}
+.notiser-side .notis-bilde figcaption a {color:var(--notis-dempet);text-decoration:underline;text-underline-offset:2px;}
+.notiser-side .notis-bilde figcaption a:hover {color:var(--notis-aksent);}
