@@ -2,6 +2,51 @@
   "versjon": 1,
   "artikler": [
     {
+      "id": "hvem-bestemmer-rytmen-i-livet-ditt",
+      "tittel": "Hvem bestemmer rytmen i livet ditt?",
+      "kategori": "Forskning · Analyse",
+      "status": "publisert",
+      "faktasjekk": "godkjent",
+      "godkjent": true,
+      "publisert": true,
+      "artikkel": "artikler/2026-12-26-hvem-bestemmer-rytmen-i-livet-ditt.html",
+      "bilde": "Bilder/Artikler/2026-12-26-hvem-bestemmer-rytmen-i-livet-ditt.webp",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-26-hvem-bestemmer-rytmen-i-livet-ditt.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Viser gjentatte arbeidsbevegelser styrt av et samlebånd.",
+            "opphav": "Original KI-generert redaksjonell illustrasjon for Paradisavisa",
+            "sha256": "acc9a00eea74c801c48b0a0d5d60b79a531e6be8e40c5078551242265beefd10"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-26-hvem-bestemmer-rytmen-i-livet-ditt-illustrasjon-1.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Viser hverdagsarbeidet som må gjøres på nytt etter et måltid.",
+            "opphav": "Original KI-generert redaksjonell illustrasjon for Paradisavisa",
+            "sha256": "60c7babaf2b58007eec77effd520f799c50761a855ce17173d5f2e0af7e14fc2"
+          }
+        ],
+        "statistikk": {
+          "status": "dokumentert",
+          "anker": "jobbkontroll",
+          "begrunnelse": "STAMIs faktabok fra 2024 oppgir rundt 25 prosent med lav jobbkontroll, basert på 2022-data. Målet beskriver selvbestemmelse.",
+          "kilder": [
+            "https://noa.stami.no/wp-content/uploads/2024/09/Faktabok-om-arbeidsmiljo-og-helse-2024.pdf#page=76"
+          ]
+        }
+      },
+      "publisert_dato": "2026-12-26",
+      "publisert_url": "artikler/2026-12-26-hvem-bestemmer-rytmen-i-livet-ditt.html",
+      "geografi": "innenriks",
+      "strom": "Forskningshjul.json",
+      "ingress": "Den samme bevegelsen kan være en øvelse, en vane eller en belastning. Forskjellen ligger blant annet i hvem som velger tempoet, hva gjentakelsen fører til, og om det er mulig å stoppe."
+    },
+    {
       "id": "deichman-ytringsfrihet-20261221",
       "tittel": "Strid om politiske symboler på Deichman",
       "kategori": "Nyhet · Arbeidsliv",
