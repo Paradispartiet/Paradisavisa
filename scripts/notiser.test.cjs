@@ -56,12 +56,12 @@ test("Notissiden har to områder også i arkivet og beholder individuelle kildev
   assert.match(html, /id="eldre-notisgrid"/);
   assert.match(html, /id="eldre-utenriks-notisgrid"/);
   assert.match(html, /id="notis-detalj"/);
-  assert.match(html, /script\.js\?v=49/);
+  assert.match(html, /script\.js\?v=50/);
   assert.match(css, /\.notiser-side \.notis-omrader/);
-  assert.match(script, /tegn\(grid, innenriks\(ferske\)\)/);
-  assert.match(script, /tegn\(utenriksGrid, utenriks\(ferske\)\)/);
-  assert.match(script, /tegn\(gamleGrid, innenriks\(historiske\)\)/);
-  assert.match(script, /tegn\(gamleUtenriksGrid, utenriks\(historiske\)\)/);
+  assert.match(script, /tegn\(grid, innenriks\(nye\)\)/);
+  assert.match(script, /tegn\(utenriksGrid, utenriks\(nye\)\)/);
+  assert.match(script, /tegn\(gamleGrid, innenriks\(gamle\), true\)/);
+  assert.match(script, /tegn\(gamleUtenriksGrid, utenriks\(gamle\), true\)/);
   assert.match(script, /lagNotisKildelenke\(notis\)/);
   assert.match(script, /link\.href = notisSideLenke\(n\)/);
 });
@@ -115,13 +115,16 @@ test("Notisbåndet åpner interne notissider, med separat klikkbar og trygg orig
   assert.doesNotMatch(ticker, /link\.href = url\.href/,
     "Notisbåndet skal ikke sende lesere direkte til eksterne nettsteder");
   assert.match(script, /egenSide\.href = notisSideLenke\(item\)/);
-  assert.match(script, /kilder\.append\(kildeTittel, lagNotisKildelenke\(notis\)\)/);
+  assert.match(script, /kildegruppe\.append\(kildeTittel\)/);
+  assert.match(script, /visLenker\(kildegruppe, sources, seen\)/);
+  assert.match(script, /kildegruppe\.append\(lagNotisKildelenke\(notis\)\)/);
+  assert.match(script, /kilder\.append\(kildegruppe, mer\)/);
   assert.match(script, /lenker\.append\(egenSide, lagNotisKildelenke\(item\)\)/);
   assert.match(script, /link\.rel = "noopener noreferrer"/);
   assert.match(script, /document\.title = tittel \+ " \| Paradisavisa"/);
   assert.match(html, /id="notis-oversikt"/);
   assert.match(html, /id="notis-detalj"[^>]*hidden/);
-  assert.match(html, /src="script\.js\?v=49"/);
+  assert.match(html, /src="script\.js\?v=50"/);
   assert.match(css, /\.notiser-side \.notis-detalj-kilder a/);
 });
 
@@ -869,6 +872,7 @@ test("Notisbilder dekker også arkivet og skiller lokale bilder fra kategoriillu
   assert.equal(bilde({image}).src,image.src);
   assert.equal(bilde({image:{...image,src:"https://example.org/test.webp"}}).type,"illustrasjon");
   assert.equal(bilde({image:{...image,credit:""}}).type,"illustrasjon");
-  assert.match(script,/container\.append\(metadata, overskrift, lagNotisBilde\(notis, true\), innhold, kilder\)/);
-  assert.match(script,/card\.append\(lagNotisBilde\(item\), header, description, lenker\)/);
+  assert.match(script,/container\.append\(metadata, overskrift\)/);
+  assert.match(script,/container\.append\(lagNotisBilde\(notis, true\), innhold, kilder\)/);
+  assert.match(script,/card\.append\(header, heading, lagNotisBilde\(item\), description, lenker\)/);
 });

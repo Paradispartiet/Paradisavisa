@@ -1625,7 +1625,7 @@ function notisBildeData(notis) {
       typeof bilde.alt === "string" && bilde.alt.trim() &&
       typeof bilde.caption === "string" && bilde.caption.trim() &&
       typeof bilde.credit === "string" && bilde.credit.trim()) {
-    return {src:bilde.src, alt:bilde.alt, caption:bilde.caption, credit:bilde.credit, type:bilde.type};
+    return {src:bilde.src, alt:bilde.alt, caption:bilde.caption, credit:bilde.credit, type:bilde.type, source:bilde.source, licenseUrl:bilde.licenseUrl};
   }
   const tema = notisIllustrasjonKategori(notis);
   const motiv = {
@@ -1657,7 +1657,31 @@ function lagNotisBilde(notis, detalj = false) {
   img.decoding = "async";
   const vis = data => {
     img.alt = data.alt;
-    caption.textContent = (data.type === "foto" ? "Foto" : "Illustrasjon") + " · " + data.caption + " · " + data.credit;
+    caption.replaceChildren(document.createTextNode(
+      (data.type === "foto" ? "Foto" : "Illustrasjon") + " · " + data.caption + " · "
+    ));
+    // Behold krediteringen, men gjør lange original- og lisensadresser klikkbare.
+    const referanser = [[data.source, "Original"], [data.licenseUrl, "Lisens"]]
+      .filter(([value]) => typeof value === "string" && value)
+      .sort((a, b) => b[0].length - a[0].length);
+    let kreditering = data.credit;
+    const lenker = [];
+    for (const [raw, label] of referanser) {
+      try {
+        const url = new URL(raw);
+        if (url.protocol !== "https:" || lenker.some(link => link.href === url.href)) continue;
+        kreditering = kreditering.split(raw).join("");
+        const link = document.createElement("a");
+        link.href = url.href;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = label;
+        lenker.push(link);
+      } catch {}
+    }
+    kreditering = kreditering.replace(/\s*\(\s*\)/g, "").replace(/\s*·\s*Original:\s*$/i, "").trim();
+    caption.append(document.createTextNode(kreditering));
+    for (const link of lenker) caption.append(document.createTextNode(" · "), link);
     img.src = data.src;
   };
   const data = notisBildeData(notis);
@@ -1670,7 +1694,10 @@ function lagNotisBilde(notis, detalj = false) {
 function lagNotisKildelenke(notis) {
   const holder = document.createElement("span");
   holder.className = "notis-kilde";
-  const url = notisOriginalkilde(notis);
+  const alternativ = (Array.isArray(notis.sources) ? notis.sources : []).find(entry => {
+    try { return new URL(entry.url).protocol === "https:"; } catch { return false; }
+  });
+  const url = notisOriginalkilde(notis) || (alternativ ? new URL(alternativ.url) : null);
   if (!url) {
     holder.textContent = "Kilde ikke registrert i arkivet";
     return holder;
@@ -1684,7 +1711,21 @@ function lagNotisKildelenke(notis) {
   return holder;
 }
 
-function tegnNotisDetalj(container, notis) {
+function notisTittelOgTekst(notis) {
+  const fulltekst = String(notis.text || "").trim();
+  const setning = fulltekst.match(/^(.+?[.!?])(?=\s+[A-ZÆØÅ])/u);
+  const tittel = typeof notis.title === "string" && notis.title.trim()
+    ? notis.title.trim()
+    : setning && setning[1].length <= 180
+      ? setning[1].replace(/[.!?]$/, "")
+      : "Kort nytt: " + String(notis.category || "Nyheter");
+  const tekst = setning && tittel === setning[1].replace(/[.!?]$/, "")
+    ? fulltekst.slice(setning[1].length).trim() : fulltekst;
+
+  return {tittel, tekst: tekst || fulltekst};
+}
+
+function tegnNotisDetalj(container, notis, historisk = true) {
   container.replaceChildren();
   const tilbake = document.createElement("a");
   tilbake.className = "notis-detalj-tilbake";
@@ -1715,27 +1756,20 @@ function tegnNotisDetalj(container, notis) {
   geografisk.textContent = notis.geografi === "utenriks" ? "Utenriks" : "Innenriks";
   metadata.append(geografisk, kategori, dato);
 
-  const fulltekst = String(notis.text || "").trim();
-  const setning = fulltekst.match(/^(.+?[.!?])(?=\s+[A-ZÆØÅ])/u);
-  const tittel = typeof notis.title === "string" && notis.title.trim()
-    ? notis.title.trim()
-    : setning && setning[1].length <= 180
-      ? setning[1].replace(/[.!?]$/, "")
-      : "Kort nytt: " + String(notis.category || "Nyheter");
-  const tekst = setning && tittel === setning[1].replace(/[.!?]$/, "")
-    ? fulltekst.slice(setning[1].length).trim() : fulltekst;
+  const {tittel, tekst} = notisTittelOgTekst(notis);
 
   const overskrift = document.createElement("h1");
   overskrift.textContent = tittel;
   const innhold = document.createElement("p");
   innhold.className = "notis-detalj-tekst";
-  innhold.textContent = tekst || fulltekst;
+  innhold.textContent = tekst;
 
   const kilder = document.createElement("div");
   kilder.className = "notis-detalj-kilder";
-  const kildeTittel = document.createElement("strong");
+  const kildegruppe = document.createElement("section");
+  const kildeTittel = document.createElement("h2");
   kildeTittel.textContent = "Kilder";
-  kilder.append(kildeTittel);
+  kildegruppe.append(kildeTittel);
   const visLenker = (holder, entries, seen) => {
     const list = document.createElement("ul");
     for (const entry of entries) {
@@ -1759,14 +1793,14 @@ function tegnNotisDetalj(container, notis) {
   };
   const seen = new Set();
   const sources = Array.isArray(notis.sources) ? notis.sources : [];
-  visLenker(kilder, sources, seen);
+  const antallKilder = visLenker(kildegruppe, sources, seen);
   const original = notisOriginalkilde(notis);
-  if (!original || !seen.has(original.href)) {
-    kilder.append(lagNotisKildelenke(notis));
+  if ((original && !seen.has(original.href)) || (!original && !antallKilder)) {
+    kildegruppe.append(lagNotisKildelenke(notis));
     if (original) seen.add(original.href);
   }
-  const mer = document.createElement("div");
-  const merTittel = document.createElement("strong");
+  const mer = document.createElement("section");
+  const merTittel = document.createElement("h2");
   merTittel.textContent = "Les mer";
   mer.append(merTittel);
   if (!visLenker(mer, Array.isArray(notis.furtherReading) ? notis.furtherReading : [], seen)) {
@@ -1774,19 +1808,20 @@ function tegnNotisDetalj(container, notis) {
     melding.textContent = "Ingen ytterligere leselenker registrert.";
     mer.append(melding);
   }
-  kilder.append(mer);
+  kilder.append(kildegruppe, mer);
 
-  container.append(metadata, overskrift, lagNotisBilde(notis, true), innhold, kilder);
-  if (!isNotisAktuell(notis)) {
+  container.append(metadata, overskrift);
+  if (historisk) {
     const arkivMerknad = document.createElement("p");
     arkivMerknad.className = "notis-detalj-arkiv";
     arkivMerknad.textContent = "Arkivnotis: Opplysningene er fra publiseringsdatoen og er ikke nødvendigvis oppdaterte.";
     container.appendChild(arkivMerknad);
   }
+  container.append(lagNotisBilde(notis, true), innhold, kilder);
   document.title = tittel + " | Paradisavisa";
 }
 
-/* ---------- Notisarkiv: gamle notiser vises bare etter aktivt valg ---------- */
+/* ---------- Notisarkiv: ferske saker for seg, merket arkiv og søk ---------- */
 function loadNotisarkiv() {
   const grid = document.getElementById("notisgrid");
   const utenriksGrid = document.getElementById("utenriks-notisgrid");
@@ -1806,11 +1841,11 @@ function loadNotisarkiv() {
     if (!response.ok) throw new Error("Kunne ikke hente notiser: " + filename);
     return response.json();
   });
-  const tegn = (container, entries) => {
+  const tegn = (container, entries, arkiv = false) => {
     container.replaceChildren();
-    entries.forEach((item, i) => {
+    entries.forEach(item => {
       const card = document.createElement("article");
-      card.className = "notis-rute " + ["liten", "mellom", "stor"][i % 3];
+      card.className = "notis-rute";
       const header = document.createElement("div");
       header.className = "notis-header";
       const category = document.createElement("span");
@@ -1820,43 +1855,123 @@ function loadNotisarkiv() {
       date.className = "notis-dato";
       date.dateTime = String(item.date || "");
       date.textContent = formatArticleDate(item.date) || String(item.date || "Udatert");
+      header.append(category, date);
+      if (arkiv) {
+        const merke = document.createElement("span");
+        merke.className = "notis-arkivmerke";
+        merke.textContent = "Arkiv";
+        header.append(merke);
+      }
+
+      const {tittel, tekst} = notisTittelOgTekst(item);
+      const heading = document.createElement(container.closest("#eldre-notiser") ? "h4" : "h3");
+      heading.className = "notis-korttittel";
+      const tittellenke = document.createElement("a");
+      tittellenke.href = notisSideLenke(item);
+      tittellenke.textContent = tittel;
+      heading.append(tittellenke);
       const description = document.createElement("p");
-      description.textContent = String(item.text || "");
+      description.className = "notis-kortutdrag";
+      description.textContent = tekst;
       const lenker = document.createElement("div");
       lenker.className = "notis-kortlenker";
       const egenSide = document.createElement("a");
+      egenSide.className = "notis-leslenke";
       egenSide.href = notisSideLenke(item);
+      egenSide.setAttribute("aria-label", "Les notisen: " + tittel);
       egenSide.textContent = "Les notisen";
       lenker.append(egenSide, lagNotisKildelenke(item));
-      header.append(category, date);
-      card.append(lagNotisBilde(item), header, description, lenker);
+      card.append(header, heading, lagNotisBilde(item), description, lenker);
       container.appendChild(card);
     });
   };
   Promise.all([hent("notiser.json"), hent("arkiv/notiser-2025-10.json")])
     .then(([aktive, arkiverte]) => {
       if (!Array.isArray(aktive) || !Array.isArray(arkiverte)) throw new Error("Ugyldig notisliste");
+      const na = new Date();
+      const dagensDato = [na.getFullYear(), String(na.getMonth() + 1).padStart(2, "0"), String(na.getDate()).padStart(2, "0")].join("-");
+      const publisert = item => !formatArticleDate(item.date) || item.date <= dagensDato;
       if (valgtId !== null) {
-        const valgt = [...aktive, ...arkiverte].find(item => notisVisningsId(item) === valgtId);
-        tegnNotisDetalj(detalj, valgt);
+        const valgt = [...aktive, ...arkiverte].find(item => publisert(item) && notisVisningsId(item) === valgtId);
+        tegnNotisDetalj(detalj, valgt, arkiverte.includes(valgt) || !isNotisAktuell(valgt, na));
         return;
       }
       const sorter = entries => entries.sort((a, b) =>
         String(b.date || "").localeCompare(String(a.date || "")));
-      const na = new Date();
       const ferske = sorter(aktive.filter(item => isNotisAktuell(item, na)));
-      const historiske = sorter([...arkiverte, ...aktive.filter(item => !isNotisAktuell(item, na))]);
+      const historiske = sorter([...arkiverte, ...aktive.filter(item => !isNotisAktuell(item, na))])
+        .filter(publisert);
       const innenriks = notes => notes.filter(item => item.geografi === "innenriks");
       const utenriks = notes => notes.filter(item => item.geografi === "utenriks");
-      tegn(grid, innenriks(ferske));
-      tegn(utenriksGrid, utenriks(ferske));
-      if (!innenriks(ferske).length) grid.textContent = "Ingen aktuelle innenriksnotiser akkurat nå.";
-      if (!utenriks(ferske).length) utenriksGrid.textContent = "Ingen aktuelle utenriksnotiser akkurat nå.";
-      tegn(gamleGrid, innenriks(historiske));
-      tegn(gamleUtenriksGrid, utenriks(historiske));
-      details.hidden = !historiske.length;
+      const status = document.getElementById("notis-status");
+      const preview = document.getElementById("notis-arkivutvalg");
+      const previewGrid = document.getElementById("notis-arkivutvalg-grid");
+      const verktoy = document.getElementById("notis-verktøy");
+      const sok = document.getElementById("notis-sok");
+      const filter = document.getElementById("notis-kategorifilter");
+      const treff = document.getElementById("notis-sokeresultat");
+      const arkivlenke = document.getElementById("notis-arkivlenke");
       const summary = details.querySelector("summary");
-      if (summary) summary.textContent = "Eldre notiser (" + historiske.length + ") – åpne arkivet";
+      if (status) {
+        const antall = document.createElement("strong");
+        antall.textContent = ferske.length ? ferske.length + " aktuelle notiser" : "Ingen ferske notiser";
+        const arkivAntall = document.createElement("span");
+        arkivAntall.textContent = historiske.length + " notiser i arkivet";
+        status.replaceChildren(antall, arkivAntall);
+      }
+      const kategorier = [...new Set([...ferske, ...historiske].map(n => String(n.category || "Notis")))]
+        .sort((a, b) => a.localeCompare(b, "nb"));
+      if (filter) for (const kategori of kategorier) {
+        const valg = document.createElement("option");
+        valg.value = kategori;
+        valg.textContent = kategori;
+        filter.append(valg);
+      }
+      let automatiskAapnet = false;
+      const vis = () => {
+        const query = (sok?.value || "").trim().toLocaleLowerCase("nb");
+        const kategori = filter?.value || "";
+        const filtrert = !!(query || kategori);
+        const passer = item => (!kategori || String(item.category || "Notis") === kategori) &&
+          (!query || [item.title, item.text, item.category, item.geografi, item.date, item.url]
+            .map(x => String(x || "")).join(" ").toLocaleLowerCase("nb").includes(query));
+        const nye = ferske.filter(passer);
+        const gamle = historiske.filter(passer);
+        tegn(grid, innenriks(nye));
+        tegn(utenriksGrid, utenriks(nye));
+        if (!innenriks(nye).length) grid.textContent = filtrert ? "Ingen treff blant aktuelle innenriksnotiser." : "Ingen aktuelle innenriksnotiser akkurat nå.";
+        if (!utenriks(nye).length) utenriksGrid.textContent = filtrert ? "Ingen treff blant aktuelle utenriksnotiser." : "Ingen aktuelle utenriksnotiser akkurat nå.";
+        tegn(gamleGrid, innenriks(gamle), true);
+        tegn(gamleUtenriksGrid, utenriks(gamle), true);
+        if (!innenriks(gamle).length) gamleGrid.textContent = "Ingen arkivtreff.";
+        if (!utenriks(gamle).length) gamleUtenriksGrid.textContent = "Ingen arkivtreff.";
+        details.hidden = !gamle.length;
+        if (summary) summary.textContent = "Eldre notiser (" + gamle.length + ") – åpne arkivet";
+        if (arkivlenke) arkivlenke.hidden = !gamle.length;
+        if (filtrert && gamle.length && !details.open) {
+          details.open = true;
+          automatiskAapnet = true;
+        } else if (!filtrert && automatiskAapnet) {
+          details.open = false;
+          automatiskAapnet = false;
+        }
+        if (treff) {
+          treff.hidden = !filtrert;
+          treff.textContent = nye.length + " aktuelle treff · " + gamle.length + " arkivtreff";
+        }
+        if (preview && previewGrid) {
+          preview.hidden = filtrert || !!ferske.length || !historiske.length;
+          previewGrid.replaceChildren();
+          if (!preview.hidden) tegn(previewGrid, historiske.slice(0, 3), true);
+        }
+      };
+      vis();
+      if (verktoy) verktoy.hidden = false;
+      sok?.addEventListener("input", vis);
+      filter?.addEventListener("change", vis);
+      arkivlenke?.addEventListener("click", () => { details.open = true; });
+      if (location.hash === "#eldre-notiser" && !details.hidden) details.open = true;
+
     })
     .catch(error => {
       console.error(error);
@@ -1866,6 +1981,9 @@ function loadNotisarkiv() {
         grid.textContent = "Notisene kunne ikke lastes. Prøv igjen senere.";
         utenriksGrid.textContent = "Notisene kunne ikke lastes. Prøv igjen senere.";
         details.hidden = true;
+        const status = document.getElementById("notis-status");
+        if (status) status.textContent = "Notisene kunne ikke lastes.";
       }
     });
 }
+
