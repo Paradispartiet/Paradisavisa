@@ -1,0 +1,6962 @@
+{
+  "schema_version": 1,
+  "year": 2026,
+  "updated": "2026-12-22",
+  "status": "public_snapshot_preliminary_rankings",
+  "policy": {
+    "access": "Only openly accessible original sources. Do not bypass paywalls or use alternate copies of paywalled lists.",
+    "counts": "Each distinct list, not each web page, counts once. Unverified sizes are null. Separate geographic and genre scopes, editorial and audience selections; do not assign rank to unranked lists. Unranked selections are stored separately with no rank; store staff release selections are not used for scoring.",
+    "scoring": "Pilot, not final award. Top 10 globally/for audience, top 5 for Norway while a short critic list is included. Rank 1 receives N points, rank N one point. Each publisher family receives equal total weight; individual lists within one family are averaged. Audience and critics are separate. Grouped song ranks and genre or supplementary lists excluded. Different track versions remain separate when explicitly distinguished; only case, punctuation and documented aliases normalized. Equal points share rank. Lists with grouped album ranks are also excluded; regional scopes excluding a country are separate."
+  },
+  "lists": [
+    {
+      "id": "popklikk-amundsen",
+      "source": "Popklikk",
+      "author": "Espen A. Amundsen",
+      "category": "album",
+      "scope": "NO",
+      "kind": "critic",
+      "order": "ranked",
+      "url": "https://www.popklikk.no/musikk/musikkanmeldelser-musikk/popklikk-arets-beste-norske-plater/",
+      "main_list_size": 20,
+      "publication_date": "2026-12-17",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "verified_prefix",
+      "verified_first_place": {
+        "artist": "Sondre Lerche",
+        "title": "Acrobats"
+      },
+      "note": "Parentetisk samleplate på 21. plass utenfor hovedlisten.",
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Sondre Lerche",
+          "title": "Acrobats"
+        },
+        {
+          "rank": 2,
+          "artist": "Roar Nilssen og Pål Angelskår",
+          "title": "At My Best I Feel Bottomless"
+        },
+        {
+          "rank": 3,
+          "artist": "Stein Thorleif Bjella",
+          "title": "Velkommen skodde"
+        },
+        {
+          "rank": 4,
+          "artist": "Silver Lining",
+          "title": "Bygones"
+        },
+        {
+          "rank": 5,
+          "artist": "Bendik Brænne",
+          "title": "Banos"
+        },
+        {
+          "rank": 6,
+          "artist": "Hayeminol",
+          "title": "Ingen vår i år"
+        },
+        {
+          "rank": 7,
+          "artist": "Embla and the Karidotters",
+          "title": "The Fool"
+        },
+        {
+          "rank": 8,
+          "artist": "Sweden",
+          "title": "This We Only Say When The Moon Is Up"
+        },
+        {
+          "rank": 9,
+          "artist": "Odd Nordstoga",
+          "title": "Før du går"
+        },
+        {
+          "rank": 10,
+          "artist": "Ingvild Flottorp",
+          "title": "Makers"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "popklikk-eriksen",
+      "source": "Popklikk",
+      "author": "Jon Erik Eriksen",
+      "category": "album",
+      "scope": "NO",
+      "kind": "critic",
+      "order": "ranked",
+      "url": "https://www.popklikk.no/musikk/musikkanmeldelser-musikk/popklikk-arets-beste-norske-plater/",
+      "main_list_size": 20,
+      "publication_date": "2026-12-17",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "verified_prefix",
+      "verified_first_place": {
+        "artist": "Stein Torleif Bjella",
+        "title": "Velkommen skodde"
+      },
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Stein Torleif Bjella",
+          "title": "Velkommen skodde"
+        },
+        {
+          "rank": 2,
+          "artist": "Unnveig Aas",
+          "title": "Amused By A Muse/Salt Water Blues"
+        },
+        {
+          "rank": 3,
+          "artist": "Morten Abel",
+          "title": "Full Of Dreams"
+        },
+        {
+          "rank": 4,
+          "artist": "Marte Eberson",
+          "title": "Lights From The Ocean"
+        },
+        {
+          "rank": 5,
+          "artist": "Johanna Reine-Nilsen",
+          "title": "Another Joan"
+        },
+        {
+          "rank": 6,
+          "artist": "Misty Coast",
+          "title": "Always Sun"
+        },
+        {
+          "rank": 7,
+          "artist": "Sondre Lerche",
+          "title": "Acrobats"
+        },
+        {
+          "rank": 8,
+          "artist": "Ingrid Olava",
+          "title": "Trøst i taklampa"
+        },
+        {
+          "rank": 9,
+          "artist": "Konradsen",
+          "title": "Hunt, Gather"
+        },
+        {
+          "rank": 10,
+          "artist": "Juni Habel",
+          "title": "Evergreen In Your Mind"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "popklikk-sveinsson",
+      "source": "Popklikk",
+      "author": "Terje Sveinsson",
+      "category": "album",
+      "scope": "NO",
+      "kind": "critic",
+      "order": "ranked",
+      "url": "https://www.popklikk.no/musikk/musikkanmeldelser-musikk/popklikk-arets-beste-norske-plater/",
+      "main_list_size": 5,
+      "publication_date": "2026-12-17",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "complete_main_list",
+      "verified_first_place": {
+        "artist": "Reolô",
+        "title": "Følgefeil"
+      },
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Reolô",
+          "title": "Følgefeil"
+        },
+        {
+          "rank": 2,
+          "artist": "Embla and the Karidotters",
+          "title": "The Fool"
+        },
+        {
+          "rank": 3,
+          "artist": "Kanaan",
+          "title": "Kanaan"
+        },
+        {
+          "rank": 4,
+          "artist": "Norma",
+          "title": "Country Catering"
+        },
+        {
+          "rank": 5,
+          "artist": "Torgeir Waldemar og Abildsø Spelemannslag",
+          "title": "Live at Riksscena"
+        }
+      ],
+      "verified_prefix_length": 5,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "under-dusken-revolt",
+      "source": "Under Dusken / Radio Revolt",
+      "author": "Musikkredaksjonene",
+      "category": "album",
+      "scope": "global",
+      "kind": "editorial",
+      "order": "unranked",
+      "url": "https://www.underdusken.no/arets-album-2026/351454",
+      "main_list_size": 20,
+      "publication_date": "2026-12-06",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "not_transcribed"
+    },
+    {
+      "id": "leffes-oyvind-no",
+      "source": "Leffes Lab",
+      "author": "Øyvind Rønning",
+      "category": "album",
+      "scope": "NO",
+      "kind": "critic",
+      "order": "mixed",
+      "url": "https://leffeslab.com/arets-beste-norske-album-2025-oyvinds-liste/",
+      "main_list_size": 10,
+      "publication_date": "2026-12-10",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "complete_main_list",
+      "verified_first_place": {
+        "artist": "Stein Torleif Bjella",
+        "title": "Velkommen skodde"
+      },
+      "note": "20 ekstra titler utenfor topp ti. URL inneholder 2025, artikkelens overskrift og innhold oppgir 2026.",
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Stein Torleif Bjella",
+          "title": "Velkommen skodde"
+        },
+        {
+          "rank": 2,
+          "artist": "Sondre Lerche",
+          "title": "Acrobats"
+        },
+        {
+          "rank": 3,
+          "artist": "Silver Lining",
+          "title": "Bygones"
+        },
+        {
+          "rank": 4,
+          "artist": "Sigrid Moldestad",
+          "title": "Vegane vi vandrar"
+        },
+        {
+          "rank": 5,
+          "artist": "Martine Haugen",
+          "title": "Hardships and Hope"
+        },
+        {
+          "rank": 6,
+          "artist": "Tonje Unstad",
+          "title": "Fin fasade"
+        },
+        {
+          "rank": 7,
+          "artist": "Los Plantronics",
+          "title": "¡Maximum Mexican R’n’B!"
+        },
+        {
+          "rank": 8,
+          "artist": "Hannah Storm",
+          "title": "It Will Never Be The Right Time"
+        },
+        {
+          "rank": 9,
+          "artist": "Knut Reiersrud & Geir Sundstøl",
+          "title": "Purcell, sannhet, løgn og dårlig hukommelse"
+        },
+        {
+          "rank": 10,
+          "artist": "Torgeir Waldemar og Abildsø Spelemannslag",
+          "title": "Live at Riksscena"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "leffes-leffe-no",
+      "source": "Leffes Lab",
+      "author": "Leffe",
+      "category": "album",
+      "scope": "NO",
+      "kind": "critic",
+      "order": "unranked",
+      "url": "https://leffeslab.com/arets-beste-norske-album-2026-leffes-valg/",
+      "main_list_size": 10,
+      "publication_date": "2026-12-12",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "verified_unranked_selections",
+      "note": "Ekstra omtaler under streken holdes separat. Alfabetisk, ikke rangert.",
+      "selections": [
+        {
+          "artist": "Ary",
+          "title": "Darkstar"
+        },
+        {
+          "artist": "Stein Torleif Bjella",
+          "title": "Velkommen skodde"
+        },
+        {
+          "artist": "Ane Brun",
+          "title": "I Thought We Were The Same"
+        },
+        {
+          "artist": "Marte Eberson",
+          "title": "Lights from the Ocean"
+        },
+        {
+          "artist": "Embla & The Karidotters",
+          "title": "The Fool"
+        },
+        {
+          "artist": "Giske",
+          "title": "Ten Visits, Ten Songs"
+        },
+        {
+          "artist": "Levi Henriksen & Babylon Badlands",
+          "title": "Sverige"
+        },
+        {
+          "artist": "The Impossible Green",
+          "title": "In Search of Impossible Green"
+        },
+        {
+          "artist": "Sondre Lerche",
+          "title": "Acrobats"
+        },
+        {
+          "artist": "Silver Lining",
+          "title": "Bygones"
+        }
+      ],
+      "selections_verified_on": "2026-12-22"
+    },
+    {
+      "id": "leffes-oyvind-global",
+      "source": "Leffes Lab",
+      "author": "Øyvind Rønning",
+      "category": "album",
+      "scope": "non-NO",
+      "kind": "critic",
+      "order": "ranked",
+      "url": "https://leffeslab.com/arets-beste-internasjonale-album-2026-oyvinds-utvalgte/",
+      "main_list_size": null,
+      "publication_date": "2026-12-16",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "not_transcribed",
+      "verified_first_place": {
+        "artist": "Jay Buchanan",
+        "title": "Weapons of Beauty"
+      }
+    },
+    {
+      "id": "leffes-leffe-global",
+      "source": "Leffes Lab",
+      "author": "Leffe",
+      "category": "album",
+      "scope": "non-NO",
+      "kind": "critic",
+      "order": "unranked",
+      "url": "https://leffeslab.com/internasjonale-plater/",
+      "main_list_size": 10,
+      "publication_date": "2026-12-18",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "verified_unranked_selections",
+      "selections": [
+        {
+          "artist": "Beck",
+          "title": "Ride Lonesome"
+        },
+        {
+          "artist": "Phoebe Bridgers",
+          "title": "Lost Weekend"
+        },
+        {
+          "artist": "Fontaines D.C.",
+          "title": "Dopamine Chamber"
+        },
+        {
+          "artist": "Gorillaz",
+          "title": "The Mountain"
+        },
+        {
+          "artist": "Kevin Morby",
+          "title": "Little Wide Open"
+        },
+        {
+          "artist": "Kacey Musgraves",
+          "title": "Middle of Nowhere"
+        },
+        {
+          "artist": "Olivia Rodrigo",
+          "title": "you seem so sad for a girl so in love"
+        },
+        {
+          "artist": "Richard Thompson",
+          "title": "Hippies, Thugs and Heroes"
+        },
+        {
+          "artist": "Twisted Teens",
+          "title": "Florida Water Blues"
+        },
+        {
+          "artist": "Westside Cowboy",
+          "title": "It Goes On"
+        }
+      ],
+      "selections_verified_on": "2026-12-22",
+      "note": "Alfabetisk, ikke rangert."
+    },
+    {
+      "id": "leffes-leffe-se",
+      "source": "Leffes Lab",
+      "author": "Leffe",
+      "category": "album",
+      "scope": "SE",
+      "kind": "critic",
+      "order": "unranked",
+      "url": "https://leffeslab.com/arets-svenske-album-2026/",
+      "main_list_size": 11,
+      "publication_date": "2026-12-14",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "verified_unranked_selections",
+      "selections": [
+        {
+          "artist": "Joel Alme",
+          "title": "Gullmar Gospel"
+        },
+        {
+          "artist": "Joakim Berg",
+          "title": "Framtiden som aldrig blev av"
+        },
+        {
+          "artist": "Amanda Bergman",
+          "title": "Embraced for a second as we die"
+        },
+        {
+          "artist": "Dungen",
+          "title": "Vidrig vår"
+        },
+        {
+          "artist": "Hannes",
+          "title": "God Bless Sweden"
+        },
+        {
+          "artist": "H. Self",
+          "title": "Vet Hut"
+        },
+        {
+          "artist": "Jonas Lundqvist",
+          "title": "Noll personlig utveckling"
+        },
+        {
+          "artist": "Veronica Maggio",
+          "title": "Sciura"
+        },
+        {
+          "artist": "Valter Nilsson",
+          "title": "Högsbo Riviera"
+        },
+        {
+          "artist": "Terra",
+          "title": "Musik för alla"
+        },
+        {
+          "artist": "Thåström",
+          "title": "flytta isbergen, vattna svärmorstungan, ta med soporna ut"
+        }
+      ],
+      "selections_verified_on": "2026-12-22",
+      "note": "Originalens hovedutvalg har 11 titler, ikke 10."
+    },
+    {
+      "id": "pitchfork-album",
+      "source": "Pitchfork",
+      "author": "Redaksjon og frilansere",
+      "category": "album",
+      "scope": "global",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://pitchfork.com/story/best-albums-2026/",
+      "main_list_size": 50,
+      "publication_date": "2026-12-01",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "verified_prefix",
+      "verified_first_place": {
+        "artist": "Tinashe",
+        "title": "Popstar"
+      },
+      "note": "Utgivelsesvindu 2.12.2025–30.11.2026.",
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Tinashe",
+          "title": "Popstar"
+        },
+        {
+          "rank": 2,
+          "artist": "underscores",
+          "title": "U"
+        },
+        {
+          "rank": 3,
+          "artist": "Cameron Winter",
+          "title": "Live at Carnegie Hall"
+        },
+        {
+          "rank": 4,
+          "artist": "Wendy Eisenberg",
+          "title": "Wendy Eisenberg"
+        },
+        {
+          "rank": 5,
+          "artist": "Aldous Harding",
+          "title": "Train on the Island"
+        },
+        {
+          "rank": 6,
+          "artist": "Slayyyter",
+          "title": "WOR$T GIRL IN AMERICA"
+        },
+        {
+          "rank": 7,
+          "artist": "Fine",
+          "title": "Jazz dreams"
+        },
+        {
+          "rank": 8,
+          "artist": "Nirosta Steel",
+          "title": "MY SKYSCRAPER"
+        },
+        {
+          "rank": 9,
+          "artist": "Sideshow",
+          "title": "TIGRAY FUNK"
+        },
+        {
+          "rank": 10,
+          "artist": "Ana Roxanne",
+          "title": "Poem 1"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "pitchfork-song",
+      "source": "Pitchfork",
+      "author": "Redaksjon og frilansere",
+      "category": "song",
+      "scope": "global",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://pitchfork.com/story/best-songs-2026/",
+      "main_list_size": 100,
+      "publication_date": "2026-11-30",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "verified_prefix",
+      "note": "Utgivelsesvindu 2.12.2025–30.11.2026.",
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "@",
+          "title": "Autosmile"
+        },
+        {
+          "rank": 2,
+          "artist": "Cameron Winter",
+          "title": "Emperor XIII in Shades"
+        },
+        {
+          "rank": 3,
+          "artist": "Tinashe",
+          "title": "Melatonin"
+        },
+        {
+          "rank": 4,
+          "artist": "underscores",
+          "title": "The Peace"
+        },
+        {
+          "rank": 5,
+          "artist": "300SkullsAndCounting / Jenny Sparks",
+          "title": "The Ballad of St. Nick’s Park"
+        },
+        {
+          "rank": 6,
+          "artist": "My New Band Believe",
+          "title": "Love Story"
+        },
+        {
+          "rank": 7,
+          "artist": "Aldous Harding",
+          "title": "One Stop"
+        },
+        {
+          "rank": 8,
+          "artist": "Madonna",
+          "title": "Danceteria"
+        },
+        {
+          "rank": 9,
+          "artist": "Los Thuthanaka",
+          "title": "Quta (capo-kullawada)"
+        },
+        {
+          "rank": 10,
+          "artist": "Miimii KDS",
+          "title": "6 o’clock"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "guardian-album",
+      "source": "The Guardian",
+      "author": "Musikkredaksjonen",
+      "category": "album",
+      "scope": "global",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://www.theguardian.com/music/ng-interactive/2026/dec/07/50-best-albums-of-2026",
+      "main_list_size": 50,
+      "publication_date": "2026-12-07",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "verified_prefix",
+      "verified_first_place": {
+        "artist": "Tinashe",
+        "title": "Popstar"
+      },
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Tinashe",
+          "title": "Popstar"
+        },
+        {
+          "rank": 2,
+          "artist": "Olivia Rodrigo",
+          "title": "You Seem Pretty Sad for a Girl So in Love"
+        },
+        {
+          "rank": 3,
+          "artist": "Fontaines DC",
+          "title": "Dopamine Chamber"
+        },
+        {
+          "rank": 4,
+          "artist": "Robyn",
+          "title": "Sexistential"
+        },
+        {
+          "rank": 5,
+          "artist": "Charli xcx",
+          "title": "Music, Fashion, Film"
+        },
+        {
+          "rank": 6,
+          "artist": "Madonna",
+          "title": "Confessions II"
+        },
+        {
+          "rank": 7,
+          "artist": "Gilla Band",
+          "title": "Pugnello"
+        },
+        {
+          "rank": 8,
+          "artist": "Wendy Eisenberg",
+          "title": "Wendy Eisenberg"
+        },
+        {
+          "rank": 9,
+          "artist": "Phoebe Bridgers",
+          "title": "Lost Weekend"
+        },
+        {
+          "rank": 10,
+          "artist": "Grace Ives",
+          "title": "Girlfriend"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "guardian-song",
+      "source": "The Guardian",
+      "author": "34 skribenter",
+      "category": "song",
+      "scope": "global",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://www.theguardian.com/music/ng-interactive/2026/dec/02/the-20-best-songs-of-2026",
+      "main_list_size": 20,
+      "publication_date": "2026-12-02",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "verified_prefix",
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Olivia Rodrigo",
+          "title": "Expectations (ft Chappell Roan) / The Cure / Stupid Song"
+        },
+        {
+          "rank": 2,
+          "artist": "Tinashe",
+          "title": "Melatonin"
+        },
+        {
+          "rank": 3,
+          "artist": "Madonna",
+          "title": "Danceteria / Bring Your Love (ft Sabrina Carpenter)"
+        },
+        {
+          "rank": 4,
+          "artist": "Fontaines DC",
+          "title": "Where Is Gone? (ft Rosalía) / Marianne"
+        },
+        {
+          "rank": 5,
+          "artist": "Robyn",
+          "title": "Talk to Me"
+        },
+        {
+          "rank": 6,
+          "artist": "@",
+          "title": "Autosmile"
+        },
+        {
+          "rank": 7,
+          "artist": "Phoebe Bridgers",
+          "title": "Lost Boys"
+        },
+        {
+          "rank": 8,
+          "artist": "Adéla",
+          "title": "Nicole Kidman"
+        },
+        {
+          "rank": 9,
+          "artist": "Slayyyter",
+          "title": "Brand New Chanel$ / Dance"
+        },
+        {
+          "rank": 10,
+          "artist": "Grace Ives",
+          "title": "Stupid Bitches"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22",
+      "note": "Flere plasseringer omfatter flere låter. Gjengis som grupper, ikke medregnet i poengpiloten."
+    },
+    {
+      "id": "stereogum-album",
+      "source": "Stereogum",
+      "author": "Redaksjon og bidragsytere",
+      "category": "album",
+      "scope": "global",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://stereogum.com/2520250/the-50-best-albums-of-2026/lists/year-in-review/2026-in-review",
+      "main_list_size": 50,
+      "publication_date": "2026-12-01",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "verified_prefix",
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Tinashe",
+          "title": "Popstar"
+        },
+        {
+          "rank": 2,
+          "artist": "Slayyyter",
+          "title": "WOR$T GIRL IN AMERICA"
+        },
+        {
+          "rank": 3,
+          "artist": "Ratboys",
+          "title": "Singin’ To An Empty Chair"
+        },
+        {
+          "rank": 4,
+          "artist": "Phoebe Bridgers",
+          "title": "Lost Weekend"
+        },
+        {
+          "rank": 5,
+          "artist": "PISS",
+          "title": "you made me / skin on linen"
+        },
+        {
+          "rank": 6,
+          "artist": "underscores",
+          "title": "U"
+        },
+        {
+          "rank": 7,
+          "artist": "Olivia Rodrigo",
+          "title": "you seem pretty sad for a girl so in love"
+        },
+        {
+          "rank": 8,
+          "artist": "Armand Hammer",
+          "title": "Snakes & Ladders"
+        },
+        {
+          "rank": 9,
+          "artist": "Lambchop",
+          "title": "Punching The Clown"
+        },
+        {
+          "rank": 10,
+          "artist": "Kelela",
+          "title": "new avatar"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "stereogum-song",
+      "source": "Stereogum",
+      "author": "Redaksjonen",
+      "category": "song",
+      "scope": "global",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://stereogum.com/2523504/the-50-best-songs-of-2026/lists/year-in-review/2026-in-review",
+      "main_list_size": 50,
+      "publication_date": "2026-12-02",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "verified_prefix",
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "L'Rain",
+          "title": "soulless cycle"
+        },
+        {
+          "rank": 2,
+          "artist": "Charli XCX",
+          "title": "Rock Music"
+        },
+        {
+          "rank": 3,
+          "artist": "Jump Source",
+          "title": "Shattered",
+          "source_credit": "Feat. Helena Deland & Ross Meen"
+        },
+        {
+          "rank": 4,
+          "artist": "This Is Lorelei",
+          "title": "Oh No Now My"
+        },
+        {
+          "rank": 5,
+          "artist": "Tinashe",
+          "title": "Melatonin"
+        },
+        {
+          "rank": 6,
+          "artist": "DIIV",
+          "title": "Kid"
+        },
+        {
+          "rank": 7,
+          "artist": "Olivia Rodrigo",
+          "title": "expectations"
+        },
+        {
+          "rank": 8,
+          "artist": "@",
+          "title": "Autosmile"
+        },
+        {
+          "rank": 9,
+          "artist": "Yung Miami",
+          "title": "Spend Dat"
+        },
+        {
+          "rank": 10,
+          "artist": "Sophia Stel",
+          "title": "I Do"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "pitchfork-audience-album",
+      "source": "Pitchfork",
+      "author": "Leserne",
+      "category": "album",
+      "scope": "global",
+      "kind": "audience",
+      "order": "ranked",
+      "url": "https://pitchfork.com/story/2026-readers-poll-results/",
+      "main_list_size": 100,
+      "publication_date": "2026-12-04",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "verified_prefix",
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Olivia Rodrigo",
+          "title": "you seem pretty sad for a girl so in love"
+        },
+        {
+          "rank": 2,
+          "artist": "Tinashe",
+          "title": "Popstar"
+        },
+        {
+          "rank": 3,
+          "artist": "Phoebe Bridgers",
+          "title": "Lost Weekend"
+        },
+        {
+          "rank": 4,
+          "artist": "Slayyyter",
+          "title": "WOR$T GIRL IN AMERICA"
+        },
+        {
+          "rank": 5,
+          "artist": "underscores",
+          "title": "U"
+        },
+        {
+          "rank": 6,
+          "artist": "Charli xcx",
+          "title": "Music, Fashion, Film"
+        },
+        {
+          "rank": 7,
+          "artist": "Madonna",
+          "title": "CONFESSIONS II"
+        },
+        {
+          "rank": 8,
+          "artist": "Fontaines D.C.",
+          "title": "Dopamine Chamber"
+        },
+        {
+          "rank": 9,
+          "artist": "Cameron Winter",
+          "title": "Live at Carnegie Hall"
+        },
+        {
+          "rank": 10,
+          "artist": "Boards of Canada",
+          "title": "Inferno"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "pitchfork-audience-song",
+      "source": "Pitchfork",
+      "author": "Leserne",
+      "category": "song",
+      "scope": "global",
+      "kind": "audience",
+      "order": "ranked",
+      "url": "https://pitchfork.com/story/2026-readers-poll-results/",
+      "main_list_size": 100,
+      "publication_date": "2026-12-04",
+      "access": "open",
+      "verified_on": "2026-12-21",
+      "entry_status": "verified_prefix",
+      "verified_first_place": {
+        "artist": "Tinashe",
+        "title": "Melatonin"
+      },
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Tinashe",
+          "title": "Melatonin"
+        },
+        {
+          "rank": 2,
+          "artist": "Olivia Rodrigo",
+          "title": "the cure"
+        },
+        {
+          "rank": 3,
+          "artist": "Slayyyter",
+          "title": "brand new chanel$"
+        },
+        {
+          "rank": 4,
+          "artist": "Slayyyter",
+          "title": "DANCE..."
+        },
+        {
+          "rank": 5,
+          "artist": "Olivia Rodrigo",
+          "title": "stupid song"
+        },
+        {
+          "rank": 6,
+          "artist": "Charli xcx",
+          "title": "Camera"
+        },
+        {
+          "rank": 7,
+          "artist": "Madonna",
+          "title": "Danceteria"
+        },
+        {
+          "rank": 8,
+          "artist": "Phoebe Bridgers",
+          "title": "Lost Boys"
+        },
+        {
+          "rank": 9,
+          "artist": "underscores",
+          "title": "The Peace"
+        },
+        {
+          "rank": 10,
+          "artist": "Phoebe Bridgers",
+          "title": "Bobby"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "bestfit-album",
+      "source": "The Line of Best Fit",
+      "author": "Redaksjonen",
+      "category": "album",
+      "scope": "global",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked",
+      "main_list_size": 50,
+      "publication_date": "2026-12-01",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_prefix",
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "PISS",
+          "title": "You made me / skin on linen"
+        },
+        {
+          "rank": 2,
+          "artist": "Chanel Beads",
+          "title": "Your Day Will Come"
+        },
+        {
+          "rank": 3,
+          "artist": "Fine",
+          "title": "Jazz Dreams"
+        },
+        {
+          "rank": 4,
+          "artist": "Underscores",
+          "title": "U"
+        },
+        {
+          "rank": 5,
+          "artist": "Tinashe",
+          "title": "Popstar"
+        },
+        {
+          "rank": 6,
+          "artist": "Mandy, Indiana",
+          "title": "URGH"
+        },
+        {
+          "rank": 7,
+          "artist": "Kelela",
+          "title": "New Avatar"
+        },
+        {
+          "rank": 8,
+          "artist": "Tara Clerkin Trio",
+          "title": "Somewhere Good"
+        },
+        {
+          "rank": 9,
+          "artist": "Cameron Winter",
+          "title": "Live at Carnegie Hall"
+        },
+        {
+          "rank": 10,
+          "artist": "Amanda Bergman",
+          "title": "embraced for a second as we die"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "spotify-editor-song",
+      "source": "Spotify",
+      "author": "Musikkredaktører",
+      "category": "song",
+      "scope": "global",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://newsroom.spotify.com/2026-12-09/best-songs-of-the-year/",
+      "main_list_size": 100,
+      "publication_date": "2026-12-09",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_prefix",
+      "note": "Redaksjonelt utvalg, ikke mest strømmede låter.",
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Kelela",
+          "title": "linknb"
+        },
+        {
+          "rank": 2,
+          "artist": "Slayyyter",
+          "title": "brand new chanel$"
+        },
+        {
+          "rank": 3,
+          "artist": "Phoebe Bridgers",
+          "title": "Kill Me"
+        },
+        {
+          "rank": 4,
+          "artist": "Olivia Rodrigo",
+          "title": "the cure"
+        },
+        {
+          "rank": 5,
+          "artist": "underscores",
+          "title": "Tell Me (U Want It)"
+        },
+        {
+          "rank": 6,
+          "artist": "Drake",
+          "title": "National Treasures"
+        },
+        {
+          "rank": 7,
+          "artist": "Fontaines D.C.",
+          "title": "Marianne"
+        },
+        {
+          "rank": 8,
+          "artist": "KAROL G, Judeline, rusowsky",
+          "title": "BbY WOW"
+        },
+        {
+          "rank": 9,
+          "artist": "Remi Wolf",
+          "title": "Twiggy"
+        },
+        {
+          "rank": 10,
+          "artist": "AZ Chike",
+          "title": "Packed Up"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "gigantic-team-album",
+      "source": "Gigantic Tickets",
+      "author": "Ansatte",
+      "category": "album",
+      "scope": "global",
+      "kind": "staff",
+      "order": "unranked",
+      "url": "https://www.gigantic.com/news/album-of-the-year-2026-the-gigantic-team-s-best-albums",
+      "main_list_size": 11,
+      "publication_date": "2026-12-04",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "note": "Ulike ansattes valg; nummereringen brukes ikke som stemmerangering."
+    },
+    {
+      "id": "exclaim-album",
+      "source": "Exclaim!",
+      "author": "Redaksjonen",
+      "category": "album",
+      "scope": "global",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://exclaim.ca/music/article/exclaim-s-50-best-albums-of-2026",
+      "main_list_size": 50,
+      "publication_date": "2026-11-30",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_prefix",
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "PISS",
+          "title": "you made me / skin on linen"
+        },
+        {
+          "rank": 2,
+          "artist": "Phoebe Bridgers",
+          "title": "Lost Weekend"
+        },
+        {
+          "rank": 3,
+          "artist": "Angine de Poitrine",
+          "title": "Vol. II"
+        },
+        {
+          "rank": 4,
+          "artist": "underscores",
+          "title": "U"
+        },
+        {
+          "rank": 5,
+          "artist": "Olivia Rodrigo",
+          "title": "you seem pretty sad for a girl so in love"
+        },
+        {
+          "rank": 6,
+          "artist": "Slayyyter",
+          "title": "WOR$T GIRL IN AMERICA"
+        },
+        {
+          "rank": 7,
+          "artist": "Neurosis",
+          "title": "An Undying Love for a Burning World"
+        },
+        {
+          "rank": 8,
+          "artist": "Kiwi Jr.",
+          "title": "Blowin' Up"
+        },
+        {
+          "rank": 9,
+          "artist": "Boards of Canada",
+          "title": "Inferno"
+        },
+        {
+          "rank": 10,
+          "artist": "Tinashe",
+          "title": "Popstar"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "exclaim-song",
+      "source": "Exclaim!",
+      "author": "Redaksjonen",
+      "category": "song",
+      "scope": "global",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://exclaim.ca/music/article/exclaim-s-20-best-songs-of-2026",
+      "main_list_size": 20,
+      "publication_date": "2026-12-01",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_prefix",
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Angine de Poitrine",
+          "title": "Fabienk"
+        },
+        {
+          "rank": 2,
+          "artist": "Olivia Rodrigo feat. Chappell Roan",
+          "title": "expectations"
+        },
+        {
+          "rank": 3,
+          "artist": "PISS",
+          "title": "blocking a scene you can't remember"
+        },
+        {
+          "rank": 4,
+          "artist": "Tinashe",
+          "title": "Melatonin"
+        },
+        {
+          "rank": 5,
+          "artist": "Slayyyter",
+          "title": "brand new chanel$"
+        },
+        {
+          "rank": 6,
+          "artist": "Olivia Rodrigo",
+          "title": "the cure"
+        },
+        {
+          "rank": 7,
+          "artist": "Star Moles",
+          "title": "Born Again"
+        },
+        {
+          "rank": 8,
+          "artist": "Sophia Stel",
+          "title": "Molly in the Club"
+        },
+        {
+          "rank": 9,
+          "artist": "Charli xcx feat. David Cronenberg",
+          "title": "No One Last Forever featuring David Cronenberg"
+        },
+        {
+          "rank": 10,
+          "artist": "Knocked Loose feat. Denzel Curry",
+          "title": "Hive Mind"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "exclaim-canadian-missed",
+      "source": "Exclaim!",
+      "author": "Alex Hudson",
+      "category": "album",
+      "scope": "CA",
+      "kind": "critic",
+      "order": "unranked",
+      "url": "https://exclaim.ca/music/article/canadian-albums-you-might-have-missed-in-2026",
+      "main_list_size": 20,
+      "publication_date": "2026-12-09",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "selection": "supplementary"
+    },
+    {
+      "id": "stereogum-experimental",
+      "source": "Stereogum",
+      "author": "Christopher R. Weingarten",
+      "category": "album",
+      "scope": "global",
+      "kind": "critic",
+      "order": "ranked",
+      "url": "https://stereogum.com/2541078/the-10-best-experimental-albums-of-2026/lists/year-in-review/2026-in-review",
+      "main_list_size": 10,
+      "publication_date": "2026-12-16",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "genre": "experimental"
+    },
+    {
+      "id": "stereogum-country",
+      "source": "Stereogum",
+      "author": "Natalie Weiner",
+      "category": "album",
+      "scope": "global",
+      "kind": "critic",
+      "order": "mixed",
+      "url": "https://stereogum.com/2536594/the-10-best-country-albums-of-2026/lists/year-in-review/2026-in-review",
+      "main_list_size": 10,
+      "publication_date": "2026-12-15",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "genre": "country",
+      "note": "Én førsteplass, øvrige ni urangert."
+    },
+    {
+      "id": "stereogum-hardcore",
+      "source": "Stereogum",
+      "author": "Tom Breihan",
+      "category": "album",
+      "scope": "global",
+      "kind": "critic",
+      "order": "unconfirmed",
+      "url": "https://stereogum.com/2526246/the-10-best-hardcore-albums-of-2026/lists/year-in-review/2026-in-review",
+      "main_list_size": 10,
+      "publication_date": "2026-12-11",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "genre": "hardcore"
+    },
+    {
+      "id": "stereogum-jazz",
+      "source": "Stereogum",
+      "author": "Phil Freeman",
+      "category": "album",
+      "scope": "global",
+      "kind": "critic",
+      "order": "unconfirmed",
+      "url": "https://stereogum.com/2533137/the-10-best-jazz-albums-of-2026/lists/year-in-review/2026-in-review",
+      "main_list_size": 10,
+      "publication_date": "2026-12-10",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "genre": "jazz"
+    },
+    {
+      "id": "stereogum-rap",
+      "source": "Stereogum",
+      "author": "Peter A. Berry",
+      "category": "album",
+      "scope": "global",
+      "kind": "critic",
+      "order": "ranked",
+      "url": "https://stereogum.com/2530069/the-10-best-rap-albums-of-2026/lists/year-in-review/2026-in-review",
+      "main_list_size": 10,
+      "publication_date": "2026-12-09",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "genre": "rap"
+    },
+    {
+      "id": "stereogum-metal",
+      "source": "Stereogum",
+      "author": "Brad Sanders",
+      "category": "album",
+      "scope": "global",
+      "kind": "critic",
+      "order": "ranked",
+      "url": "https://stereogum.com/2526308/the-10-best-metal-albums-of-2026/lists/year-in-review/2026-in-review",
+      "main_list_size": 10,
+      "publication_date": "2026-12-08",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "genre": "metal"
+    },
+    {
+      "id": "stereogum-electronic",
+      "source": "Stereogum",
+      "author": "Ted Davis",
+      "category": "album",
+      "scope": "global",
+      "kind": "critic",
+      "order": "ranked",
+      "url": "https://stereogum.com/2525476/the-10-best-electronic-albums-of-2026/lists/year-in-review/2026-in-review",
+      "main_list_size": 10,
+      "publication_date": "2026-12-07",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "genre": "electronic"
+    },
+    {
+      "id": "stereogum-audience-album",
+      "source": "Stereogum",
+      "author": "Leserne",
+      "category": "album",
+      "scope": "global",
+      "kind": "audience",
+      "order": "ranked",
+      "url": "https://stereogum.com/2536665/the-gummy-awards-your-top-10-albums-and-songs-of-2026/lists/gummy-awards",
+      "main_list_size": 10,
+      "publication_date": "2026-12-14",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "complete_main_list",
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Olivia Rodrigo",
+          "title": "you seem pretty sad for a girl so in love"
+        },
+        {
+          "rank": 2,
+          "artist": "Slayyyter",
+          "title": "WOR$T GIRL IN AMERICA"
+        },
+        {
+          "rank": 3,
+          "artist": "Ratboys",
+          "title": "Singin’ To An Empty Chair"
+        },
+        {
+          "rank": 4,
+          "artist": "Boards Of Canada",
+          "title": "Inferno"
+        },
+        {
+          "rank": 5,
+          "artist": "Westside Cowboy",
+          "title": "It Goes On"
+        },
+        {
+          "rank": 6,
+          "artist": "Phoebe Bridgers",
+          "title": "Lost Weekend"
+        },
+        {
+          "rank": 7,
+          "artist": "underscores",
+          "title": "U"
+        },
+        {
+          "rank": 8,
+          "artist": "Madonna",
+          "title": "Confessions II"
+        },
+        {
+          "rank": 9,
+          "artist": "PISS",
+          "title": "you made me / skin on linen"
+        },
+        {
+          "rank": 10,
+          "artist": "This Is Lorelei",
+          "title": "The Singer In My Band"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "stereogum-audience-song",
+      "source": "Stereogum",
+      "author": "Leserne",
+      "category": "song",
+      "scope": "global",
+      "kind": "audience",
+      "order": "ranked",
+      "url": "https://stereogum.com/2536665/the-gummy-awards-your-top-10-albums-and-songs-of-2026/lists/gummy-awards",
+      "main_list_size": 10,
+      "publication_date": "2026-12-14",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "complete_main_list",
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Olivia Rodrigo",
+          "title": "The Cure"
+        },
+        {
+          "rank": 2,
+          "artist": "The War On Drugs",
+          "title": "Who's That"
+        },
+        {
+          "rank": 3,
+          "artist": "Westside Cowboy",
+          "title": "Kick Stones (The Boys)"
+        },
+        {
+          "rank": 4,
+          "artist": "Tinashe",
+          "title": "Melatonin"
+        },
+        {
+          "rank": 5,
+          "artist": "Man/Woman/Chainsaw",
+          "title": "Nosedive"
+        },
+        {
+          "rank": 6,
+          "artist": "Slayyyter",
+          "title": "Brand New Chanel$"
+        },
+        {
+          "rank": 7,
+          "artist": "PISS",
+          "title": "blocking a scene you can't remember"
+        },
+        {
+          "rank": 8,
+          "artist": "Grace Ives",
+          "title": "Stupid Bitches"
+        },
+        {
+          "rank": 9,
+          "artist": "@",
+          "title": "Autosmile"
+        },
+        {
+          "rank": 10,
+          "artist": "Kevin Morby",
+          "title": "Javelin"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "pitchfork-electronic",
+      "source": "Pitchfork",
+      "author": "Philip Sherburne",
+      "category": "album",
+      "scope": "global",
+      "kind": "critic",
+      "order": "ranked",
+      "url": "https://pitchfork.com/story/the-30-best-electronic-albums-of-2026/",
+      "main_list_size": 30,
+      "publication_date": "2026-12-08",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "genre": "electronic"
+    },
+    {
+      "id": "pitchfork-pop",
+      "source": "Pitchfork",
+      "author": "Redaksjonen",
+      "category": "album",
+      "scope": "global",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://pitchfork.com/story/the-30-best-pop-albums-of-2026/",
+      "main_list_size": 30,
+      "publication_date": "2026-12-04",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "genre": "pop"
+    },
+    {
+      "id": "torhenrik-no",
+      "source": "Tor Henrik",
+      "author": "Tor Henrik",
+      "category": "album",
+      "scope": "NO",
+      "kind": "critic",
+      "order": "unconfirmed",
+      "url": "https://torhenrik.com/arets-beste-utenlandske-plater-2026/",
+      "main_list_size": 5,
+      "publication_date": "2026-11-29",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_unranked_selections",
+      "selections": [
+        {
+          "artist": "Stein Torleif Bjella",
+          "title": "Velkomen skodde"
+        },
+        {
+          "artist": "The Impossible Green",
+          "title": "In Search of Impossible Green"
+        },
+        {
+          "artist": "Ole Kirkeng",
+          "title": "Cowboy Lie Detector Machine"
+        },
+        {
+          "artist": "Levi Henriksen & Babylon Badlands",
+          "title": "Sverige"
+        },
+        {
+          "artist": "Odd Nordstoga",
+          "title": "Før du går"
+        }
+      ],
+      "selections_verified_on": "2026-12-22",
+      "note": "Ingen eksplisitte rangeringer i originalen."
+    },
+    {
+      "id": "torhenrik-non-no",
+      "source": "Tor Henrik",
+      "author": "Tor Henrik",
+      "category": "album",
+      "scope": "non-NO",
+      "kind": "critic",
+      "order": "unconfirmed",
+      "url": "https://torhenrik.com/arets-beste-utenlandske-plater-2026/",
+      "main_list_size": 8,
+      "publication_date": "2026-11-29",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_unranked_selections",
+      "selections": [
+        {
+          "artist": "Beck",
+          "title": "Ride Lonesome"
+        },
+        {
+          "artist": "Phoebe Bridgers",
+          "title": "Lost Weekend"
+        },
+        {
+          "artist": "Zach Bryan",
+          "title": "With Heaven on Top"
+        },
+        {
+          "artist": "Kevin Morby",
+          "title": "Little Wide Open"
+        },
+        {
+          "artist": "Joe Pernice",
+          "title": "Sunny, I Was Wrong"
+        },
+        {
+          "artist": "Lucinda Williams",
+          "title": "World’s Gone Wrong"
+        },
+        {
+          "artist": "Diverse artister",
+          "title": "20th Century Paddy: The Songs of Shane MacGowan"
+        },
+        {
+          "artist": "Lars Winnerbäck",
+          "title": "Längtan till våren"
+        }
+      ],
+      "selections_verified_on": "2026-12-22",
+      "note": "Ingen eksplisitte rangeringer i originalen."
+    },
+    {
+      "id": "gubberock-no",
+      "source": "Gubberock",
+      "author": "Tormod Reiersen",
+      "category": "album",
+      "scope": "NO",
+      "kind": "critic",
+      "order": "mixed",
+      "url": "https://gubberock.com/2026/12/13/norske-favorittalbum-2026/",
+      "main_list_size": null,
+      "publication_date": "2026-12-13",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_prefix",
+      "verified_first_place": {
+        "artist": "Trond Granlund og Terje Norum",
+        "title": "Aleine i skauen"
+      },
+      "note": "15 rangerte, resten delt 16. plass.",
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Trond Granlund og Terje Norum",
+          "title": "Aleine i skauen"
+        },
+        {
+          "rank": 2,
+          "artist": "Stein Torleif Bjella",
+          "title": "Velkomen skodde"
+        },
+        {
+          "rank": 3,
+          "artist": "Yngve Fritjof Kristiansen",
+          "title": "Where A Thousand Rivers Meet"
+        },
+        {
+          "rank": 4,
+          "artist": "Martine Haugen",
+          "title": "Hardships and Hope"
+        },
+        {
+          "rank": 5,
+          "artist": "Trine Harbak",
+          "title": "Ulvetid"
+        },
+        {
+          "rank": 6,
+          "artist": "Silver Lining",
+          "title": "Bygones"
+        },
+        {
+          "rank": 7,
+          "artist": "Tore Sollien",
+          "title": "Ute på rømmen"
+        },
+        {
+          "rank": 8,
+          "artist": "Villskudd",
+          "title": "Ingenting er forgjeves"
+        },
+        {
+          "rank": 9,
+          "artist": "Maj Britt Andersen",
+          "title": "November"
+        },
+        {
+          "rank": 10,
+          "artist": "GISKE",
+          "title": "Ten Visits, Ten Songs"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "gubberock-non-no",
+      "source": "Gubberock",
+      "author": "Tormod Reiersen",
+      "category": "album",
+      "scope": "non-NO",
+      "kind": "critic",
+      "order": "ranked",
+      "url": "https://gubberock.com/2026/12/17/gubberocks-utlenandske-favorittalbum-2026/",
+      "main_list_size": null,
+      "publication_date": "2026-12-17",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "verified_tied_first_places": [
+        {
+          "artist": "Neil Young & The Chrome Hearts",
+          "title": "Second Song"
+        },
+        {
+          "artist": "Ian Noe",
+          "title": "Canyon Falls Trailer Band"
+        }
+      ],
+      "note": "Delt førsteplass."
+    },
+    {
+      "id": "pitchfork-personal-nina-corcoran",
+      "source": "Pitchfork",
+      "author": "Nina Corcoran",
+      "category": "album",
+      "scope": "global",
+      "kind": "critic",
+      "order": "unranked",
+      "url": "https://pitchfork.com/story/the-best-albums-of-2026-that-didnt-make-our-list/",
+      "main_list_size": 10,
+      "publication_date": "2026-12-09",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "selection": "supplementary",
+      "note": "Personlig utvalg utenfor hovedlisten; ikke en uavhengig redaksjonell avstemning."
+    },
+    {
+      "id": "pitchfork-personal-anna-gaca",
+      "source": "Pitchfork",
+      "author": "Anna Gaca",
+      "category": "album",
+      "scope": "global",
+      "kind": "critic",
+      "order": "unranked",
+      "url": "https://pitchfork.com/story/the-best-albums-of-2026-that-didnt-make-our-list/",
+      "main_list_size": 10,
+      "publication_date": "2026-12-09",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "selection": "supplementary",
+      "note": "Personlig utvalg utenfor hovedlisten; ikke en uavhengig redaksjonell avstemning."
+    },
+    {
+      "id": "pitchfork-personal-lily-goldberg",
+      "source": "Pitchfork",
+      "author": "Lily Goldberg",
+      "category": "album",
+      "scope": "global",
+      "kind": "critic",
+      "order": "unranked",
+      "url": "https://pitchfork.com/story/the-best-albums-of-2026-that-didnt-make-our-list/",
+      "main_list_size": 10,
+      "publication_date": "2026-12-09",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "selection": "supplementary",
+      "note": "Personlig utvalg utenfor hovedlisten; ikke en uavhengig redaksjonell avstemning."
+    },
+    {
+      "id": "pitchfork-personal-walden-green",
+      "source": "Pitchfork",
+      "author": "Walden Green",
+      "category": "album",
+      "scope": "global",
+      "kind": "critic",
+      "order": "unranked",
+      "url": "https://pitchfork.com/story/the-best-albums-of-2026-that-didnt-make-our-list/",
+      "main_list_size": 10,
+      "publication_date": "2026-12-09",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "selection": "supplementary",
+      "note": "Personlig utvalg utenfor hovedlisten; ikke en uavhengig redaksjonell avstemning."
+    },
+    {
+      "id": "pitchfork-personal-amy-haskour",
+      "source": "Pitchfork",
+      "author": "Amy Haskour",
+      "category": "album",
+      "scope": "global",
+      "kind": "critic",
+      "order": "unranked",
+      "url": "https://pitchfork.com/story/the-best-albums-of-2026-that-didnt-make-our-list/",
+      "main_list_size": 10,
+      "publication_date": "2026-12-09",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "selection": "supplementary",
+      "note": "Personlig utvalg utenfor hovedlisten; ikke en uavhengig redaksjonell avstemning."
+    },
+    {
+      "id": "pitchfork-personal-olivier-lafontant",
+      "source": "Pitchfork",
+      "author": "Olivier Lafontant",
+      "category": "album",
+      "scope": "global",
+      "kind": "critic",
+      "order": "unranked",
+      "url": "https://pitchfork.com/story/the-best-albums-of-2026-that-didnt-make-our-list/",
+      "main_list_size": 10,
+      "publication_date": "2026-12-09",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "selection": "supplementary",
+      "note": "Personlig utvalg utenfor hovedlisten; ikke en uavhengig redaksjonell avstemning."
+    },
+    {
+      "id": "pitchfork-personal-jeremy-d-larson",
+      "source": "Pitchfork",
+      "author": "Jeremy D. Larson",
+      "category": "album",
+      "scope": "global",
+      "kind": "critic",
+      "order": "unranked",
+      "url": "https://pitchfork.com/story/the-best-albums-of-2026-that-didnt-make-our-list/",
+      "main_list_size": 10,
+      "publication_date": "2026-12-09",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "selection": "supplementary",
+      "note": "Personlig utvalg utenfor hovedlisten; ikke en uavhengig redaksjonell avstemning."
+    },
+    {
+      "id": "pitchfork-personal-hattie-lindert",
+      "source": "Pitchfork",
+      "author": "Hattie Lindert",
+      "category": "album",
+      "scope": "global",
+      "kind": "critic",
+      "order": "unranked",
+      "url": "https://pitchfork.com/story/the-best-albums-of-2026-that-didnt-make-our-list/",
+      "main_list_size": 10,
+      "publication_date": "2026-12-09",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "selection": "supplementary",
+      "note": "Personlig utvalg utenfor hovedlisten; ikke en uavhengig redaksjonell avstemning."
+    },
+    {
+      "id": "pitchfork-personal-marissa-lorusso",
+      "source": "Pitchfork",
+      "author": "Marissa Lorusso",
+      "category": "album",
+      "scope": "global",
+      "kind": "critic",
+      "order": "unranked",
+      "url": "https://pitchfork.com/story/the-best-albums-of-2026-that-didnt-make-our-list/",
+      "main_list_size": 10,
+      "publication_date": "2026-12-09",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "selection": "supplementary",
+      "note": "Personlig utvalg utenfor hovedlisten; ikke en uavhengig redaksjonell avstemning."
+    },
+    {
+      "id": "pitchfork-personal-kiana-mickles",
+      "source": "Pitchfork",
+      "author": "Kiana Mickles",
+      "category": "album",
+      "scope": "global",
+      "kind": "critic",
+      "order": "unranked",
+      "url": "https://pitchfork.com/story/the-best-albums-of-2026-that-didnt-make-our-list/",
+      "main_list_size": 10,
+      "publication_date": "2026-12-09",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "selection": "supplementary",
+      "note": "Personlig utvalg utenfor hovedlisten; ikke en uavhengig redaksjonell avstemning."
+    },
+    {
+      "id": "pitchfork-personal-alphonse-pierre",
+      "source": "Pitchfork",
+      "author": "Alphonse Pierre",
+      "category": "album",
+      "scope": "global",
+      "kind": "critic",
+      "order": "unranked",
+      "url": "https://pitchfork.com/story/the-best-albums-of-2026-that-didnt-make-our-list/",
+      "main_list_size": 10,
+      "publication_date": "2026-12-09",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "selection": "supplementary",
+      "note": "Personlig utvalg utenfor hovedlisten; ikke en uavhengig redaksjonell avstemning."
+    },
+    {
+      "id": "pitchfork-personal-kieran-press-reynolds",
+      "source": "Pitchfork",
+      "author": "Kieran Press-Reynolds",
+      "category": "album",
+      "scope": "global",
+      "kind": "critic",
+      "order": "unranked",
+      "url": "https://pitchfork.com/story/the-best-albums-of-2026-that-didnt-make-our-list/",
+      "main_list_size": 10,
+      "publication_date": "2026-12-09",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "selection": "supplementary",
+      "note": "Personlig utvalg utenfor hovedlisten; ikke en uavhengig redaksjonell avstemning."
+    },
+    {
+      "id": "pitchfork-personal-philip-sherburne",
+      "source": "Pitchfork",
+      "author": "Philip Sherburne",
+      "category": "album",
+      "scope": "global",
+      "kind": "critic",
+      "order": "unranked",
+      "url": "https://pitchfork.com/story/the-best-albums-of-2026-that-didnt-make-our-list/",
+      "main_list_size": 10,
+      "publication_date": "2026-12-09",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "selection": "supplementary",
+      "note": "Personlig utvalg utenfor hovedlisten; ikke en uavhengig redaksjonell avstemning."
+    },
+    {
+      "id": "pitchfork-personal-sam-sodomsky",
+      "source": "Pitchfork",
+      "author": "Sam Sodomsky",
+      "category": "album",
+      "scope": "global",
+      "kind": "critic",
+      "order": "unranked",
+      "url": "https://pitchfork.com/story/the-best-albums-of-2026-that-didnt-make-our-list/",
+      "main_list_size": 10,
+      "publication_date": "2026-12-09",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "selection": "supplementary",
+      "note": "Personlig utvalg utenfor hovedlisten; ikke en uavhengig redaksjonell avstemning."
+    },
+    {
+      "id": "pitchfork-personal-mano-sundaresan",
+      "source": "Pitchfork",
+      "author": "Mano Sundaresan",
+      "category": "album",
+      "scope": "global",
+      "kind": "critic",
+      "order": "unranked",
+      "url": "https://pitchfork.com/story/the-best-albums-of-2026-that-didnt-make-our-list/",
+      "main_list_size": 10,
+      "publication_date": "2026-12-09",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "selection": "supplementary",
+      "note": "Personlig utvalg utenfor hovedlisten; ikke en uavhengig redaksjonell avstemning."
+    },
+    {
+      "id": "pitchfork-personal-alex-suskind",
+      "source": "Pitchfork",
+      "author": "Alex Suskind",
+      "category": "album",
+      "scope": "global",
+      "kind": "critic",
+      "order": "unranked",
+      "url": "https://pitchfork.com/story/the-best-albums-of-2026-that-didnt-make-our-list/",
+      "main_list_size": 10,
+      "publication_date": "2026-12-09",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "selection": "supplementary",
+      "note": "Personlig utvalg utenfor hovedlisten; ikke en uavhengig redaksjonell avstemning."
+    },
+    {
+      "id": "stereogum-personal-scott-lapatine",
+      "source": "Stereogum",
+      "author": "Scott Lapatine",
+      "category": "song",
+      "scope": "global",
+      "kind": "critic",
+      "order": "unconfirmed",
+      "url": "https://stereogum.com/2524650/staff-picks-our-other-favorite-songs-of-2026/lists/year-in-review/2026-in-review",
+      "main_list_size": 10,
+      "publication_date": "2026-12-03",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "selection": "supplementary",
+      "note": "Personlig spilleliste, rangering ikke bekreftet."
+    },
+    {
+      "id": "stereogum-personal-danielle-chelosky",
+      "source": "Stereogum",
+      "author": "Danielle Chelosky",
+      "category": "song",
+      "scope": "global",
+      "kind": "critic",
+      "order": "unconfirmed",
+      "url": "https://stereogum.com/2524650/staff-picks-our-other-favorite-songs-of-2026/lists/year-in-review/2026-in-review",
+      "main_list_size": 10,
+      "publication_date": "2026-12-03",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "selection": "supplementary",
+      "note": "Personlig spilleliste, rangering ikke bekreftet."
+    },
+    {
+      "id": "stereogum-personal-margaret-farrell",
+      "source": "Stereogum",
+      "author": "Margaret Farrell",
+      "category": "song",
+      "scope": "global",
+      "kind": "critic",
+      "order": "unconfirmed",
+      "url": "https://stereogum.com/2524650/staff-picks-our-other-favorite-songs-of-2026/lists/year-in-review/2026-in-review",
+      "main_list_size": 10,
+      "publication_date": "2026-12-03",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "not_transcribed",
+      "selection": "supplementary",
+      "note": "Personlig spilleliste, rangering ikke bekreftet."
+    },
+    {
+      "id": "fader-album",
+      "source": "The FADER",
+      "author": "Redaksjonen",
+      "category": "album",
+      "scope": "global",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://www.thefader.com/2026/12/08/the-50-best-albums-of-2026",
+      "main_list_size": 50,
+      "publication_date": "2026-12-08",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_prefix",
+      "verified_first_place": {
+        "artist": "Tinashe",
+        "title": "Popstar"
+      },
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Tinashe",
+          "title": "Popstar"
+        },
+        {
+          "rank": 2,
+          "artist": "Chxrry",
+          "title": "U, Me & My Ego"
+        },
+        {
+          "rank": 3,
+          "artist": "underscores",
+          "title": "U"
+        },
+        {
+          "rank": 4,
+          "artist": "Kelela",
+          "title": "new avatar"
+        },
+        {
+          "rank": 5,
+          "artist": "B0YG1RL",
+          "title": "B0YG1RL"
+        },
+        {
+          "rank": 6,
+          "artist": "Kim Petras",
+          "title": "Detour"
+        },
+        {
+          "rank": 7,
+          "artist": "Fred again.., LATIN MAFIA",
+          "title": "9 months & 50 hours"
+        },
+        {
+          "rank": 8,
+          "artist": "Chanel Beads",
+          "title": "Your Day Will Come"
+        },
+        {
+          "rank": 9,
+          "artist": "ST6 JodyBoof",
+          "title": "STRIKE CLUB"
+        },
+        {
+          "rank": 10,
+          "artist": "Cruel Santino",
+          "title": "K.O.T.B - The Bomberman Chronicles"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "fader-song",
+      "source": "The FADER",
+      "author": "Redaksjonen",
+      "category": "song",
+      "scope": "global",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://www.thefader.com/2026/12/07/the-50-best-songs-2026",
+      "main_list_size": 50,
+      "publication_date": "2026-12-07",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_prefix",
+      "verified_first_place": {
+        "artist": "Worldpeace DMT",
+        "title": "Stratocaster"
+      },
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Worldpeace DMT",
+          "title": "Stratocaster"
+        },
+        {
+          "rank": 2,
+          "artist": "Tinashe",
+          "title": "Melatonin"
+        },
+        {
+          "rank": 3,
+          "artist": "daine",
+          "title": "PQC"
+        },
+        {
+          "rank": 4,
+          "artist": "underscores",
+          "title": "Do it"
+        },
+        {
+          "rank": 5,
+          "artist": "Baby Osamaa",
+          "title": "UPTOWN BROAD"
+        },
+        {
+          "rank": 6,
+          "artist": "Rylo Rodriguez",
+          "title": "Low Top Vanz"
+        },
+        {
+          "rank": 7,
+          "artist": "Slayyyter",
+          "title": "brand new chanel$"
+        },
+        {
+          "rank": 8,
+          "artist": "Andry Kiddos",
+          "title": "por como me cuidas"
+        },
+        {
+          "rank": 9,
+          "artist": "xaviersobased",
+          "title": "Party At My Place"
+        },
+        {
+          "rank": 10,
+          "artist": "Tiffany Day",
+          "title": "EVERYTHING I'VE EVER WANTED"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "flood-album",
+      "source": "FLOOD",
+      "author": "Redaksjonen",
+      "category": "album",
+      "scope": "global",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://floodmagazine.com/237609/the-best-albums-of-2026/",
+      "main_list_size": 50,
+      "publication_date": "2026-12-08",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_prefix",
+      "verified_first_place": {
+        "artist": "Phoebe Bridgers",
+        "title": "Lost Weekend"
+      },
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Phoebe Bridgers",
+          "title": "Lost Weekend"
+        },
+        {
+          "rank": 2,
+          "artist": "Olivia Rodrigo",
+          "title": "You Seem Pretty Sad for a Girl So in Love"
+        },
+        {
+          "rank": 3,
+          "artist": "Gorillaz",
+          "title": "The Mountain"
+        },
+        {
+          "rank": 4,
+          "artist": "Fontaines D.C.",
+          "title": "Dopamine Chamber"
+        },
+        {
+          "rank": 5,
+          "artist": "Slayyyter",
+          "title": "Wor$t Girl in America"
+        },
+        {
+          "rank": 6,
+          "artist": "Westside Cowboy",
+          "title": "It Goes On"
+        },
+        {
+          "rank": 7,
+          "artist": "Kacey Musgraves",
+          "title": "Middle of Nowhere"
+        },
+        {
+          "rank": 8,
+          "artist": "Tinashe",
+          "title": "Popstar"
+        },
+        {
+          "rank": 9,
+          "artist": "Vince Staples",
+          "title": "Cry Baby"
+        },
+        {
+          "rank": 10,
+          "artist": "Erykah Badu & The Alchemist",
+          "title": "Before the World Blows"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "flood-song",
+      "source": "FLOOD",
+      "author": "Redaksjonen",
+      "category": "song",
+      "scope": "global",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://floodmagazine.com/237745/the-best-songs-of-2026/",
+      "main_list_size": 10,
+      "publication_date": "2026-12-10",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "complete_main_list",
+      "verified_first_place": {
+        "artist": "Slayyyter",
+        "title": "Dance…"
+      },
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Slayyyter",
+          "title": "Dance…"
+        },
+        {
+          "rank": 2,
+          "artist": "Tinashe",
+          "title": "Melatonin"
+        },
+        {
+          "rank": 3,
+          "artist": "Kim Gordon",
+          "title": "Not Today"
+        },
+        {
+          "rank": 4,
+          "artist": "Olivia Rodrigo",
+          "title": "The Cure"
+        },
+        {
+          "rank": 5,
+          "artist": "Fontaines D.C.",
+          "title": "Marianne"
+        },
+        {
+          "rank": 6,
+          "artist": "The Avalanches feat. Portraits of Tracy",
+          "title": "Can’t Get Over Losing You"
+        },
+        {
+          "rank": 7,
+          "artist": "D’Angelo & Slingbaum",
+          "title": "Kamikazi"
+        },
+        {
+          "rank": 8,
+          "artist": "A$AP Rocky",
+          "title": "Helicopter"
+        },
+        {
+          "rank": 9,
+          "artist": "Tom Waits & Massive Attack",
+          "title": "Boots on the Ground"
+        },
+        {
+          "rank": 10,
+          "artist": "Gelli Haha",
+          "title": "Klouds Will Carry Me to Sleep"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "slant-album",
+      "source": "Slant Magazine",
+      "author": "Redaksjonen",
+      "category": "album",
+      "scope": "global",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://www.slantmagazine.com/music/the-50-best-albums-of-2026/",
+      "main_list_size": 50,
+      "publication_date": "2026-12-04",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_prefix",
+      "verified_first_place": {
+        "artist": "Slayyyter",
+        "title": "Wor$t Girl in America"
+      },
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Slayyyter",
+          "title": "Wor$t Girl in America"
+        },
+        {
+          "rank": 2,
+          "artist": "Phoebe Bridgers",
+          "title": "Lost Weekend"
+        },
+        {
+          "rank": 3,
+          "artist": "Madonna",
+          "title": "Confessions II"
+        },
+        {
+          "rank": 4,
+          "artist": "Tinashe",
+          "title": "Popstar"
+        },
+        {
+          "rank": 5,
+          "artist": "Charli XCX",
+          "title": "Music, Fashion, Film"
+        },
+        {
+          "rank": 6,
+          "artist": "Olivia Rodrigo",
+          "title": "You Seem Pretty Sad for a Girl So In Love"
+        },
+        {
+          "rank": 7,
+          "artist": "Troye Sivan",
+          "title": "She’s the Best"
+        },
+        {
+          "rank": 8,
+          "artist": "Underscores",
+          "title": "U"
+        },
+        {
+          "rank": 9,
+          "artist": "Aldous Harding",
+          "title": "Train on the Island"
+        },
+        {
+          "rank": 10,
+          "artist": "Feeble Little Horse",
+          "title": "Bitknot"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "slant-song",
+      "source": "Slant Magazine",
+      "author": "Redaksjonen",
+      "category": "song",
+      "scope": "global",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://www.slantmagazine.com/music/the-50-best-songs-of-2026/",
+      "main_list_size": 50,
+      "publication_date": "2026-12-03",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_prefix",
+      "verified_first_place": {
+        "artist": "Tinashe",
+        "title": "Melatonin"
+      },
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Tinashe",
+          "title": "Melatonin"
+        },
+        {
+          "rank": 2,
+          "artist": "Slayyyter",
+          "title": "Brand New Chanel$"
+        },
+        {
+          "rank": 3,
+          "artist": "Lana Del Rey",
+          "title": "White Feather Hawk Tail Deer Hunter"
+        },
+        {
+          "rank": 4,
+          "artist": "Kim Petras",
+          "title": "Brutalist"
+        },
+        {
+          "rank": 5,
+          "artist": "Olivia Rodrigo",
+          "title": "The Cure"
+        },
+        {
+          "rank": 6,
+          "artist": "Phoebe Bridgers",
+          "title": "Lost Boys"
+        },
+        {
+          "rank": 7,
+          "artist": "Slayyyter",
+          "title": "Dance…"
+        },
+        {
+          "rank": 8,
+          "artist": "Underscores",
+          "title": "Innuendo (I Get U)"
+        },
+        {
+          "rank": 9,
+          "artist": "Madonna",
+          "title": "Danceteria"
+        },
+        {
+          "rank": 10,
+          "artist": "Troye Sivan",
+          "title": "Embarrassingly"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "ourculture-album",
+      "source": "Our Culture",
+      "author": "Konstantinos Pappis",
+      "category": "album",
+      "scope": "global",
+      "kind": "critic",
+      "order": "ranked",
+      "url": "https://ourculturemag.com/the-100-best-albums-of-2026/",
+      "main_list_size": 100,
+      "publication_date": "2026-12-02",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_prefix",
+      "verified_first_place": {
+        "artist": "Phoebe Bridgers",
+        "title": "Lost Weekend"
+      },
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Phoebe Bridgers",
+          "title": "Lost Weekend"
+        },
+        {
+          "rank": 2,
+          "artist": "Tinashe",
+          "title": "Popstar"
+        },
+        {
+          "rank": 3,
+          "artist": "underscores",
+          "title": "U"
+        },
+        {
+          "rank": 4,
+          "artist": "Cameron Winter",
+          "title": "Live at Carnegie Hall"
+        },
+        {
+          "rank": 5,
+          "artist": "Grace Ives",
+          "title": "Girlfriend"
+        },
+        {
+          "rank": 6,
+          "artist": "Ratboys",
+          "title": "Singin’ to an Empty Chair"
+        },
+        {
+          "rank": 7,
+          "artist": "Kelela",
+          "title": "new avatar"
+        },
+        {
+          "rank": 8,
+          "artist": "@",
+          "title": "Autosmile"
+        },
+        {
+          "rank": 9,
+          "artist": "Fine",
+          "title": "Jazz dreams"
+        },
+        {
+          "rank": 10,
+          "artist": "Aldous Harding",
+          "title": "Train on the Island"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "ourculture-song",
+      "source": "Our Culture",
+      "author": "Konstantinos Pappis",
+      "category": "song",
+      "scope": "global",
+      "kind": "critic",
+      "order": "ranked",
+      "url": "https://ourculturemag.com/the-50-best-songs-of-2026/",
+      "main_list_size": 50,
+      "publication_date": "2026-12-09",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_prefix",
+      "verified_first_place": {
+        "artist": "Grace Ives",
+        "title": "Stupid Bitches"
+      },
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Grace Ives",
+          "title": "Stupid Bitches"
+        },
+        {
+          "rank": 2,
+          "artist": "Tinashe",
+          "title": "Melatonin"
+        },
+        {
+          "rank": 3,
+          "artist": "Slayyyter",
+          "title": "brand new chanel$"
+        },
+        {
+          "rank": 4,
+          "artist": "Lana Del Rey",
+          "title": "White Feather Hawk Tail Deer Hunter"
+        },
+        {
+          "rank": 5,
+          "artist": "L’Rain",
+          "title": "soulless cycle"
+        },
+        {
+          "rank": 6,
+          "artist": "Charli XCX",
+          "title": "SS26"
+        },
+        {
+          "rank": 7,
+          "artist": "Kim Petras",
+          "title": "Jeep"
+        },
+        {
+          "rank": 8,
+          "artist": "Phoebe Bridges",
+          "title": "Bobby"
+        },
+        {
+          "rank": 9,
+          "artist": "underscores",
+          "title": "The Peace"
+        },
+        {
+          "rank": 10,
+          "artist": "Wild Pink",
+          "title": "Round of Applause at the End of the World"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22",
+      "note": "Artistnavnet Phoebe Bridges er skrevet slik i kilden."
+    },
+    {
+      "id": "soundvenue-world-album",
+      "source": "Soundvenue",
+      "author": "Malthe Hjort og Rasmus Weirup",
+      "category": "album",
+      "scope": "non-DK",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://soundvenue.com/musik/2026/12/de-20-bedste-internationale-album-i-2026-708020",
+      "main_list_size": 20,
+      "publication_date": "2026-12-13",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_prefix",
+      "verified_first_place": {
+        "artist": "Phoebe Bridgers",
+        "title": "Lost Weekend"
+      },
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Phoebe Bridgers",
+          "title": "Lost Weekend"
+        },
+        {
+          "rank": 2,
+          "artist": "Charli XCX",
+          "title": "Music, Fashion, Film"
+        },
+        {
+          "rank": 3,
+          "artist": "Slayyyter",
+          "title": "Worst Girl in America"
+        },
+        {
+          "rank": 4,
+          "artist": "Cameron Winter",
+          "title": "Live at Carnegie Hall"
+        },
+        {
+          "rank": 5,
+          "artist": "Olivia Rodrigo",
+          "title": "You Seem Pretty Sad for a Girl So in Love"
+        },
+        {
+          "rank": 6,
+          "artist": "Kacey Musgraves",
+          "title": "Middle of Nowhere"
+        },
+        {
+          "rank": 7,
+          "artist": "Fontaines D.C.",
+          "title": "Dopamine Chamber"
+        },
+        {
+          "rank": 8,
+          "artist": "Tinashe",
+          "title": "Popstar"
+        },
+        {
+          "rank": 9,
+          "artist": "Underscores",
+          "title": "U"
+        },
+        {
+          "rank": 10,
+          "artist": "Aldous Harding",
+          "title": "Train on the Island"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "sonic-album",
+      "source": "Sonic Magazine",
+      "author": "Sonic Magazine",
+      "category": "album",
+      "scope": "global",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://sonicmagazine.com/2026/12/15/2026-ars-basta-album/",
+      "main_list_size": 25,
+      "publication_date": "2026-12-15",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_prefix",
+      "verified_first_place": {
+        "artist": "Kacey Musgraves",
+        "title": "Middle of Nowhere"
+      },
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Kacey Musgraves",
+          "title": "Middle of Nowhere"
+        },
+        {
+          "rank": 2,
+          "artist": "Phoebe Bridgers",
+          "title": "Lost Weekend"
+        },
+        {
+          "rank": 3,
+          "artist": "Neurosis",
+          "title": "An Undying Love for a Burning World"
+        },
+        {
+          "rank": 4,
+          "artist": "Nirosta Steel",
+          "title": "MY SKYSCRAPER"
+        },
+        {
+          "rank": 5,
+          "artist": "Vince Staples",
+          "title": "Cry Baby"
+        },
+        {
+          "rank": 6,
+          "artist": "DAMEDAME*",
+          "title": "Dreams on the Passenger Seat"
+        },
+        {
+          "rank": 7,
+          "artist": "Michael Kiwanuka",
+          "title": "Fudge"
+        },
+        {
+          "rank": 8,
+          "artist": "Converge",
+          "title": "Love is Not Enough/Hum of Hurt"
+        },
+        {
+          "rank": 9,
+          "artist": "Ezra Collective",
+          "title": "Here Because of Hope"
+        },
+        {
+          "rank": 10,
+          "artist": "Hermanos Gutiérrez",
+          "title": "Los ojos del cóndor"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22",
+      "note": "To album deler plass 8; listen holdes utenfor samlerangeringen."
+    },
+    {
+      "id": "soundvenue-dk-album",
+      "source": "Soundvenue",
+      "author": "Malthe Hjort og Rasmus Weirup",
+      "category": "album",
+      "scope": "DK",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://soundvenue.com/musik/2026/12/de-20-bedste-danske-album-i-2026-708022",
+      "main_list_size": 20,
+      "publication_date": "2026-12-11",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_prefix",
+      "verified_first_place": {
+        "artist": "Fine",
+        "title": "Jazz Dreams"
+      },
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Fine",
+          "title": "Jazz Dreams"
+        },
+        {
+          "rank": 2,
+          "artist": "Søn",
+          "title": "Søn"
+        },
+        {
+          "rank": 3,
+          "artist": "Noah Carter",
+          "title": "Noahs ark II"
+        },
+        {
+          "rank": 4,
+          "artist": "Iceage",
+          "title": "For Love of Grace & the Hereafter"
+        },
+        {
+          "rank": 5,
+          "artist": "Eee Gee",
+          "title": "Eeelluminagee"
+        },
+        {
+          "rank": 6,
+          "artist": "Østen",
+          "title": "Når vi taler om solen"
+        },
+        {
+          "rank": 7,
+          "artist": "Artigeardit",
+          "title": "Den lange vej"
+        },
+        {
+          "rank": 8,
+          "artist": "Mercedess",
+          "title": "I’d Love to Be a Star, but I’m Tired as Fuck"
+        },
+        {
+          "rank": 9,
+          "artist": "Syl",
+          "title": "TL;DR"
+        },
+        {
+          "rank": 10,
+          "artist": "Lea Romea",
+          "title": "Sweetheart"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "soundvenue-world-song",
+      "source": "Soundvenue",
+      "author": "Malthe Hjort og Rasmus Weirup",
+      "category": "song",
+      "scope": "non-DK",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://soundvenue.com/musik/2026/12/de-20-bedste-internationale-sange-i-2026-708017",
+      "main_list_size": 20,
+      "publication_date": "2026-12-15",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_prefix",
+      "verified_first_place": {
+        "artist": "Slayyyter",
+        "title": "Brand New Chanels"
+      },
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Slayyyter",
+          "title": "Brand New Chanels"
+        },
+        {
+          "rank": 2,
+          "artist": "Sophial Stel",
+          "title": "Power"
+        },
+        {
+          "rank": 3,
+          "artist": "Charli XCX",
+          "title": "Camera"
+        },
+        {
+          "rank": 4,
+          "artist": "Raye feat. Hans Zimmer",
+          "title": "Click Clack Symphony"
+        },
+        {
+          "rank": 5,
+          "artist": "Zach Bryan",
+          "title": "Bad News"
+        },
+        {
+          "rank": 6,
+          "artist": "Olivia Rodrigo",
+          "title": "The Cure"
+        },
+        {
+          "rank": 7,
+          "artist": "Fakemink",
+          "title": "Blow the Speaker"
+        },
+        {
+          "rank": 8,
+          "artist": "Lana Del Rey",
+          "title": "White Feather Hawk Tail Deer Hunter"
+        },
+        {
+          "rank": 9,
+          "artist": "Fontaines D.C.",
+          "title": "Marianne"
+        },
+        {
+          "rank": 10,
+          "artist": "Grace Ives",
+          "title": "Stupid Bitches"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "soundvenue-dk-song",
+      "source": "Soundvenue",
+      "author": "Malthe Hjort og Rasmus Weirup",
+      "category": "song",
+      "scope": "DK",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://soundvenue.com/musik/2026/12/de-20-bedste-danske-sange-i-2026-708014",
+      "main_list_size": 20,
+      "publication_date": "2026-12-14",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_prefix",
+      "verified_first_place": {
+        "artist": "Erika de Casier",
+        "title": "Whispers"
+      },
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Erika de Casier",
+          "title": "Whispers"
+        },
+        {
+          "rank": 2,
+          "artist": "Eee Gee",
+          "title": "I Hear a String Quartet Playing Everywhere I Go"
+        },
+        {
+          "rank": 3,
+          "artist": "Papa E",
+          "title": "Kan ik tabe"
+        },
+        {
+          "rank": 4,
+          "artist": "Lea Romea feat. Mas",
+          "title": "Slip slip"
+        },
+        {
+          "rank": 5,
+          "artist": "Helena Gao",
+          "title": "Lao Shi"
+        },
+        {
+          "rank": 6,
+          "artist": "Karoline Mousing",
+          "title": "Sygt jeg stadig savner dig"
+        },
+        {
+          "rank": 7,
+          "artist": "D1ma feat. Gilli",
+          "title": "PPC"
+        },
+        {
+          "rank": 8,
+          "artist": "Miaw",
+          "title": "Sad Song"
+        },
+        {
+          "rank": 9,
+          "artist": "Mille",
+          "title": "Du må ik gå"
+        },
+        {
+          "rank": 10,
+          "artist": "Karoline Funder",
+          "title": "Røsnæs, 2017 (havet lyste dig op)"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22"
+    },
+    {
+      "id": "rollingstone-album",
+      "source": "Rolling Stone",
+      "author": "Redaksjonen",
+      "category": "album",
+      "scope": "global",
+      "kind": "editorial",
+      "order": "ranked",
+      "url": "https://ca.rollingstone.com/music/music-features/best-albums-of-2026/",
+      "main_list_size": 100,
+      "publication_date": "2026-12-07",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_prefix",
+      "verified_first_place": {
+        "artist": "Olivia Rodrigo",
+        "title": "You Seem Pretty Sad for a Girl So in Love"
+      },
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Olivia Rodrigo",
+          "title": "You Seem Pretty Sad for a Girl So in Love"
+        },
+        {
+          "rank": 2,
+          "artist": "Tinashe",
+          "title": "Popstar"
+        },
+        {
+          "rank": 3,
+          "artist": "Phoebe Bridgers",
+          "title": "Lost Weekend"
+        },
+        {
+          "rank": 4,
+          "artist": "Noah Kahan",
+          "title": "The Great Divide"
+        },
+        {
+          "rank": 5,
+          "artist": "Harry Styles",
+          "title": "Kiss All the Time. Disco, Occasionally."
+        },
+        {
+          "rank": 6,
+          "artist": "Karol G",
+          "title": "No Me Arrepiento de Sentir Tanto"
+        },
+        {
+          "rank": 7,
+          "artist": "Slayyyter",
+          "title": "Wor$t Girl in America"
+        },
+        {
+          "rank": 8,
+          "artist": "Drake",
+          "title": "Habibti"
+        },
+        {
+          "rank": 9,
+          "artist": "Madonna",
+          "title": "Confessions II"
+        },
+        {
+          "rank": 10,
+          "artist": "Ashley Monroe",
+          "title": "Dear Nashville"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22",
+      "note": "Offisiell canadisk utgave; ikke en ekstra stemme fra samme magasin."
+    },
+    {
+      "id": "valebrokk-album",
+      "source": "Mitt liv som Erik",
+      "author": "Erik Valebrokk",
+      "category": "album",
+      "scope": "global",
+      "kind": "critic",
+      "order": "ranked",
+      "url": "https://erikvalebrokk.no/arets-beste-album-2026/",
+      "main_list_size": 75,
+      "publication_date": "2026-12-18",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_prefix",
+      "verified_first_place": {
+        "artist": "Gorillaz",
+        "title": "The Mountain"
+      },
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Gorillaz",
+          "title": "The Mountain"
+        },
+        {
+          "rank": 2,
+          "artist": "Sondre Lerche",
+          "title": "Acrobats"
+        },
+        {
+          "rank": 3,
+          "artist": "Olivia Rodrigo",
+          "title": "you seem pretty sad for a girl so much in love"
+        },
+        {
+          "rank": 4,
+          "artist": "Stein Torleif Bjella",
+          "title": "Velkomen skodde"
+        },
+        {
+          "rank": 5,
+          "artist": "Trashcan Sinatras",
+          "title": "Ever The Optimist"
+        },
+        {
+          "rank": 6,
+          "artist": "Kacey Musgraves",
+          "title": "Middle Of Nowhere"
+        },
+        {
+          "rank": 7,
+          "artist": "Giske",
+          "title": "Ten Visits, Ten Songs"
+        },
+        {
+          "rank": 8,
+          "artist": "Vilde Bye",
+          "title": "Never Nothing"
+        },
+        {
+          "rank": 9,
+          "artist": "Martine Haugen",
+          "title": "Hardships And Hope"
+        },
+        {
+          "rank": 10,
+          "artist": "Levi Henriksen & Babylon Badlands",
+          "title": "Sverige"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22",
+      "note": "Tittelvariant ved tredjeplass bevart fra kilden."
+    },
+    {
+      "id": "valebrokk-song",
+      "source": "Mitt liv som Erik",
+      "author": "Erik Valebrokk",
+      "category": "song",
+      "scope": "global",
+      "kind": "critic",
+      "order": "ranked",
+      "url": "https://erikvalebrokk.no/arets-beste-later-2026/",
+      "main_list_size": 100,
+      "publication_date": "2026-12-17",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_prefix",
+      "verified_first_place": {
+        "artist": "Everything But The Girl",
+        "title": "Young And Dumb"
+      },
+      "entries": [
+        {
+          "rank": 1,
+          "artist": "Everything But The Girl",
+          "title": "Young And Dumb"
+        },
+        {
+          "rank": 2,
+          "artist": "Gorillaz feat. Black Thought, Johnny Marr & Anoushka Shankar",
+          "title": "The Empty Dream Machine"
+        },
+        {
+          "rank": 3,
+          "artist": "Sondre Lerche",
+          "title": "Little Kids"
+        },
+        {
+          "rank": 4,
+          "artist": "Stein Torleif Bjella med Daniel Lanois",
+          "title": "Skodde"
+        },
+        {
+          "rank": 5,
+          "artist": "Charlotte Cornfield feat. Feist",
+          "title": "Living With It"
+        },
+        {
+          "rank": 6,
+          "artist": "Roy Lønhøiden",
+          "title": "Harmonikk Kal"
+        },
+        {
+          "rank": 7,
+          "artist": "Olivia Rodrigo",
+          "title": "Drop Dead"
+        },
+        {
+          "rank": 8,
+          "artist": "Raye feat. Hans Zimmer",
+          "title": "Click Clack Symphony"
+        },
+        {
+          "rank": 9,
+          "artist": "Lysskår",
+          "title": "Det har ingenting å si"
+        },
+        {
+          "rank": 10,
+          "artist": "Kacey Musgraves",
+          "title": "Dry Spell"
+        }
+      ],
+      "verified_prefix_length": 10,
+      "entries_verified_on": "2026-12-22",
+      "note": "Kun én låt per artist etter kildens regel."
+    },
+    {
+      "id": "tiger-ida",
+      "source": "Tiger",
+      "author": "Ida",
+      "category": "album",
+      "scope": "global",
+      "kind": "staff",
+      "order": "unconfirmed",
+      "url": "https://tigernet.no/blog/tiger-sine-favoritter-i-2026",
+      "main_list_size": 5,
+      "publication_date": "2026-12-04",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_unranked_selections",
+      "selections": [
+        {
+          "artist": "Reolo",
+          "title": "Følgefeil"
+        },
+        {
+          "artist": "Møster",
+          "title": "Bolts"
+        },
+        {
+          "artist": "Kanaan",
+          "title": "Kanaan"
+        },
+        {
+          "artist": "Dogmode",
+          "title": "Dogmode"
+        },
+        {
+          "artist": "Rigla",
+          "title": "Sendebud fra sandkassa"
+        }
+      ],
+      "selections_verified_on": "2026-12-22",
+      "note": "Platebutikkens personlige utgivelsesfavoritter; kan omfatte EP-er eller andre formater. Ingen eksplisitt rangering. "
+    },
+    {
+      "id": "tiger-mode",
+      "source": "Tiger",
+      "author": "Mode",
+      "category": "album",
+      "scope": "global",
+      "kind": "staff",
+      "order": "unconfirmed",
+      "url": "https://tigernet.no/blog/tiger-sine-favoritter-i-2026",
+      "main_list_size": 5,
+      "publication_date": "2026-12-04",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_unranked_selections",
+      "selections": [
+        {
+          "artist": "Superføkk",
+          "title": "Superføkk!"
+        },
+        {
+          "artist": "Protomartyr",
+          "title": "Hotel Usona"
+        },
+        {
+          "artist": "Hebbex d'Expectatio Expectata",
+          "title": "Kva er vald?"
+        },
+        {
+          "artist": "Kid, Feral",
+          "title": "2019"
+        },
+        {
+          "artist": "JR Ewing",
+          "title": "Calling In Dead"
+        }
+      ],
+      "selections_verified_on": "2026-12-22",
+      "note": "Platebutikkens personlige utgivelsesfavoritter; kan omfatte EP-er eller andre formater. Ingen eksplisitt rangering. "
+    },
+    {
+      "id": "tiger-johannes",
+      "source": "Tiger",
+      "author": "Johannes",
+      "category": "album",
+      "scope": "global",
+      "kind": "staff",
+      "order": "unconfirmed",
+      "url": "https://tigernet.no/blog/tiger-sine-favoritter-i-2026",
+      "main_list_size": 4,
+      "publication_date": "2026-12-04",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_unranked_selections",
+      "selections": [
+        {
+          "artist": "Stine Janvin & Morten Joh",
+          "title": "Or Gare - funeral procession music from Ryfylke, Norway"
+        },
+        {
+          "artist": "Que Lindo",
+          "title": "Que Lindo LP"
+        },
+        {
+          "artist": "Odd Jr.",
+          "title": "Odd Jr A' Go-Go"
+        },
+        {
+          "artist": "Lasse Lokøy & The Roommates",
+          "title": "& The Roommates"
+        }
+      ],
+      "selections_verified_on": "2026-12-22",
+      "note": "Platebutikkens personlige utgivelsesfavoritter; kan omfatte EP-er eller andre formater. Ingen eksplisitt rangering. Fire titler faktisk oppført, selv om ingressen omtaler fem."
+    },
+    {
+      "id": "tiger-brix",
+      "source": "Tiger",
+      "author": "Brix",
+      "category": "album",
+      "scope": "global",
+      "kind": "staff",
+      "order": "unconfirmed",
+      "url": "https://tigernet.no/blog/tiger-sine-favoritter-i-2026",
+      "main_list_size": 5,
+      "publication_date": "2026-12-04",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_unranked_selections",
+      "selections": [
+        {
+          "artist": "Enok Monk",
+          "title": "Brødrene Løvemat"
+        },
+        {
+          "artist": "Frederich Bech",
+          "title": "Oskorei"
+        },
+        {
+          "artist": "Pil & Bue",
+          "title": "You Have Chosen Darkness"
+        },
+        {
+          "artist": "Martin Aune",
+          "title": "Programmed by the Heart"
+        },
+        {
+          "artist": "Why Kai",
+          "title": "Light & Mud"
+        }
+      ],
+      "selections_verified_on": "2026-12-22",
+      "note": "Platebutikkens personlige utgivelsesfavoritter; kan omfatte EP-er eller andre formater. Ingen eksplisitt rangering. "
+    },
+    {
+      "id": "tiger-jorgen",
+      "source": "Tiger",
+      "author": "Jørgen",
+      "category": "album",
+      "scope": "global",
+      "kind": "staff",
+      "order": "unconfirmed",
+      "url": "https://tigernet.no/blog/tiger-sine-favoritter-i-2026",
+      "main_list_size": 5,
+      "publication_date": "2026-12-04",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_unranked_selections",
+      "selections": [
+        {
+          "artist": "Babies On Airplanes",
+          "title": "Music for a noisy environment"
+        },
+        {
+          "artist": "Superføkk",
+          "title": "Superføkk!"
+        },
+        {
+          "artist": "Boylotion",
+          "title": "End Things"
+        },
+        {
+          "artist": "ALLVEI",
+          "title": "ALLVEI"
+        },
+        {
+          "artist": "Norma",
+          "title": "Country Catering"
+        }
+      ],
+      "selections_verified_on": "2026-12-22",
+      "note": "Platebutikkens personlige utgivelsesfavoritter; kan omfatte EP-er eller andre formater. Ingen eksplisitt rangering. "
+    },
+    {
+      "id": "tiger-kristian",
+      "source": "Tiger",
+      "author": "Kristian",
+      "category": "album",
+      "scope": "global",
+      "kind": "staff",
+      "order": "unconfirmed",
+      "url": "https://tigernet.no/blog/tiger-sine-favoritter-i-2026",
+      "main_list_size": 5,
+      "publication_date": "2026-12-04",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_unranked_selections",
+      "selections": [
+        {
+          "artist": "Hebbex d'Expectatio Expectata",
+          "title": "Kva er vald?"
+        },
+        {
+          "artist": "Helene Rickhard",
+          "title": "Unpredictable Express / Everlasting High"
+        },
+        {
+          "artist": "Christian Wallumrød Ensemble",
+          "title": "Non Sonett"
+        },
+        {
+          "artist": "Joggedress",
+          "title": "Super G"
+        },
+        {
+          "artist": "AkariZen",
+          "title": "Heiwa 平和"
+        }
+      ],
+      "selections_verified_on": "2026-12-22",
+      "note": "Platebutikkens personlige utgivelsesfavoritter; kan omfatte EP-er eller andre formater. Ingen eksplisitt rangering. "
+    },
+    {
+      "id": "tiger-akin",
+      "source": "Tiger",
+      "author": "Akin",
+      "category": "album",
+      "scope": "global",
+      "kind": "staff",
+      "order": "unconfirmed",
+      "url": "https://tigernet.no/blog/tiger-sine-favoritter-i-2026",
+      "main_list_size": 5,
+      "publication_date": "2026-12-04",
+      "access": "open",
+      "verified_on": "2026-12-22",
+      "entry_status": "verified_unranked_selections",
+      "selections": [
+        {
+          "artist": "Backengrillen",
+          "title": "Backengrillen."
+        },
+        {
+          "artist": "Rosa Faenskap",
+          "title": "Ingenting forblir"
+        },
+        {
+          "artist": "Hencklock",
+          "title": "Henchlock"
+        },
+        {
+          "artist": "Grant The Sun",
+          "title": "Biomes"
+        },
+        {
+          "artist": "Korrupt",
+          "title": "The Weight We Carry"
+        }
+      ],
+      "selections_verified_on": "2026-12-22",
+      "note": "Platebutikkens personlige utgivelsesfavoritter; kan omfatte EP-er eller andre formater. Ingen eksplisitt rangering. "
+    }
+  ],
+  "follow_up": [
+    {
+      "source": "Aftenposten",
+      "status": "access_unconfirmed",
+      "note": "Album- og låtelister identifisert i åpne søkeresultater; innhold ikke registrert."
+    },
+    {
+      "source": "Dagsavisen",
+      "status": "access_unconfirmed",
+      "note": "Albumliste omtalt på kulturforsiden. Ikke registrert."
+    },
+    {
+      "source": "Subjekt",
+      "status": "paywall_excluded",
+      "note": "Merket Pluss; utelatt."
+    },
+    {
+      "source": "Oddiks musikkblogg",
+      "status": "source_unavailable"
+    },
+    {
+      "source": "NPR",
+      "status": "source_unavailable"
+    },
+    {
+      "source": "GAFFA",
+      "status": "paywall_excluded",
+      "note": "Norsk og internasjonal nettartikkel begge bak GAFFA+. Ingen titler hentet."
+    },
+    {
+      "source": "VG, Dagbladet, Klassekampen, DN, Morgenbladet, NRK, Ballade, Musikknyheter, Rockman",
+      "status": "pending_open_source_check"
+    },
+    {
+      "source": "NME og Paste",
+      "status": "source_unavailable",
+      "note": "Originalsidene kunne ikke verifiseres åpne gjennom tilgjengelig innhenting. Ikke brukt."
+    },
+    {
+      "source": "Tor Henrik – låter",
+      "status": "source_unavailable",
+      "note": "Låtsiden kunne ikke åpnes ved ny kontroll."
+    }
+  ],
+  "pilots": [
+    {
+      "id": "world_album",
+      "title": "Beste album – internasjonal kritikerpilot",
+      "top": 10,
+      "source_lists": [
+        "pitchfork-album",
+        "guardian-album",
+        "stereogum-album",
+        "bestfit-album",
+        "exclaim-album",
+        "fader-album",
+        "flood-album",
+        "slant-album",
+        "ourculture-album",
+        "rollingstone-album",
+        "valebrokk-album"
+      ],
+      "source_families": 11,
+      "scale": 1,
+      "points_total": 605,
+      "rows": [
+        {
+          "artist": "Tinashe",
+          "title": "Popstar",
+          "points_scaled": 75,
+          "appearances": [
+            {
+              "list_id": "pitchfork-album",
+              "rank": 1,
+              "source_artist": "Tinashe",
+              "source_title": "Popstar"
+            },
+            {
+              "list_id": "guardian-album",
+              "rank": 1,
+              "source_artist": "Tinashe",
+              "source_title": "Popstar"
+            },
+            {
+              "list_id": "stereogum-album",
+              "rank": 1,
+              "source_artist": "Tinashe",
+              "source_title": "Popstar"
+            },
+            {
+              "list_id": "bestfit-album",
+              "rank": 5,
+              "source_artist": "Tinashe",
+              "source_title": "Popstar"
+            },
+            {
+              "list_id": "exclaim-album",
+              "rank": 10,
+              "source_artist": "Tinashe",
+              "source_title": "Popstar"
+            },
+            {
+              "list_id": "fader-album",
+              "rank": 1,
+              "source_artist": "Tinashe",
+              "source_title": "Popstar"
+            },
+            {
+              "list_id": "flood-album",
+              "rank": 8,
+              "source_artist": "Tinashe",
+              "source_title": "Popstar"
+            },
+            {
+              "list_id": "slant-album",
+              "rank": 4,
+              "source_artist": "Tinashe",
+              "source_title": "Popstar"
+            },
+            {
+              "list_id": "ourculture-album",
+              "rank": 2,
+              "source_artist": "Tinashe",
+              "source_title": "Popstar"
+            },
+            {
+              "list_id": "rollingstone-album",
+              "rank": 2,
+              "source_artist": "Tinashe",
+              "source_title": "Popstar"
+            }
+          ],
+          "points": 75,
+          "rank": 1
+        },
+        {
+          "artist": "Phoebe Bridgers",
+          "title": "Lost Weekend",
+          "points_scaled": 55,
+          "appearances": [
+            {
+              "list_id": "guardian-album",
+              "rank": 9,
+              "source_artist": "Phoebe Bridgers",
+              "source_title": "Lost Weekend"
+            },
+            {
+              "list_id": "stereogum-album",
+              "rank": 4,
+              "source_artist": "Phoebe Bridgers",
+              "source_title": "Lost Weekend"
+            },
+            {
+              "list_id": "exclaim-album",
+              "rank": 2,
+              "source_artist": "Phoebe Bridgers",
+              "source_title": "Lost Weekend"
+            },
+            {
+              "list_id": "flood-album",
+              "rank": 1,
+              "source_artist": "Phoebe Bridgers",
+              "source_title": "Lost Weekend"
+            },
+            {
+              "list_id": "slant-album",
+              "rank": 2,
+              "source_artist": "Phoebe Bridgers",
+              "source_title": "Lost Weekend"
+            },
+            {
+              "list_id": "ourculture-album",
+              "rank": 1,
+              "source_artist": "Phoebe Bridgers",
+              "source_title": "Lost Weekend"
+            },
+            {
+              "list_id": "rollingstone-album",
+              "rank": 3,
+              "source_artist": "Phoebe Bridgers",
+              "source_title": "Lost Weekend"
+            }
+          ],
+          "points": 55,
+          "rank": 2
+        },
+        {
+          "artist": "Olivia Rodrigo",
+          "title": "You Seem Pretty Sad for a Girl So in Love",
+          "points_scaled": 51,
+          "appearances": [
+            {
+              "list_id": "guardian-album",
+              "rank": 2,
+              "source_artist": "Olivia Rodrigo",
+              "source_title": "You Seem Pretty Sad for a Girl So in Love"
+            },
+            {
+              "list_id": "stereogum-album",
+              "rank": 7,
+              "source_artist": "Olivia Rodrigo",
+              "source_title": "you seem pretty sad for a girl so in love"
+            },
+            {
+              "list_id": "exclaim-album",
+              "rank": 5,
+              "source_artist": "Olivia Rodrigo",
+              "source_title": "you seem pretty sad for a girl so in love"
+            },
+            {
+              "list_id": "flood-album",
+              "rank": 2,
+              "source_artist": "Olivia Rodrigo",
+              "source_title": "You Seem Pretty Sad for a Girl So in Love"
+            },
+            {
+              "list_id": "slant-album",
+              "rank": 6,
+              "source_artist": "Olivia Rodrigo",
+              "source_title": "You Seem Pretty Sad for a Girl So In Love"
+            },
+            {
+              "list_id": "rollingstone-album",
+              "rank": 1,
+              "source_artist": "Olivia Rodrigo",
+              "source_title": "You Seem Pretty Sad for a Girl So in Love"
+            },
+            {
+              "list_id": "valebrokk-album",
+              "rank": 3,
+              "source_artist": "Olivia Rodrigo",
+              "source_title": "you seem pretty sad for a girl so much in love"
+            }
+          ],
+          "points": 51,
+          "rank": 3
+        },
+        {
+          "artist": "underscores",
+          "title": "U",
+          "points_scaled": 47,
+          "appearances": [
+            {
+              "list_id": "pitchfork-album",
+              "rank": 2,
+              "source_artist": "underscores",
+              "source_title": "U"
+            },
+            {
+              "list_id": "stereogum-album",
+              "rank": 6,
+              "source_artist": "underscores",
+              "source_title": "U"
+            },
+            {
+              "list_id": "bestfit-album",
+              "rank": 4,
+              "source_artist": "Underscores",
+              "source_title": "U"
+            },
+            {
+              "list_id": "exclaim-album",
+              "rank": 4,
+              "source_artist": "underscores",
+              "source_title": "U"
+            },
+            {
+              "list_id": "fader-album",
+              "rank": 3,
+              "source_artist": "underscores",
+              "source_title": "U"
+            },
+            {
+              "list_id": "slant-album",
+              "rank": 8,
+              "source_artist": "Underscores",
+              "source_title": "U"
+            },
+            {
+              "list_id": "ourculture-album",
+              "rank": 3,
+              "source_artist": "underscores",
+              "source_title": "U"
+            }
+          ],
+          "points": 47,
+          "rank": 4
+        },
+        {
+          "artist": "Slayyyter",
+          "title": "WOR$T GIRL IN AMERICA",
+          "points_scaled": 39,
+          "appearances": [
+            {
+              "list_id": "pitchfork-album",
+              "rank": 6,
+              "source_artist": "Slayyyter",
+              "source_title": "WOR$T GIRL IN AMERICA"
+            },
+            {
+              "list_id": "stereogum-album",
+              "rank": 2,
+              "source_artist": "Slayyyter",
+              "source_title": "WOR$T GIRL IN AMERICA"
+            },
+            {
+              "list_id": "exclaim-album",
+              "rank": 6,
+              "source_artist": "Slayyyter",
+              "source_title": "WOR$T GIRL IN AMERICA"
+            },
+            {
+              "list_id": "flood-album",
+              "rank": 5,
+              "source_artist": "Slayyyter",
+              "source_title": "Wor$t Girl in America"
+            },
+            {
+              "list_id": "slant-album",
+              "rank": 1,
+              "source_artist": "Slayyyter",
+              "source_title": "Wor$t Girl in America"
+            },
+            {
+              "list_id": "rollingstone-album",
+              "rank": 7,
+              "source_artist": "Slayyyter",
+              "source_title": "Wor$t Girl in America"
+            }
+          ],
+          "points": 39,
+          "rank": 5
+        },
+        {
+          "artist": "PISS",
+          "title": "you made me / skin on linen",
+          "points_scaled": 26,
+          "appearances": [
+            {
+              "list_id": "stereogum-album",
+              "rank": 5,
+              "source_artist": "PISS",
+              "source_title": "you made me / skin on linen"
+            },
+            {
+              "list_id": "bestfit-album",
+              "rank": 1,
+              "source_artist": "PISS",
+              "source_title": "You made me / skin on linen"
+            },
+            {
+              "list_id": "exclaim-album",
+              "rank": 1,
+              "source_artist": "PISS",
+              "source_title": "you made me / skin on linen"
+            }
+          ],
+          "points": 26,
+          "rank": 6
+        },
+        {
+          "artist": "Gorillaz",
+          "title": "The Mountain",
+          "points_scaled": 18,
+          "appearances": [
+            {
+              "list_id": "flood-album",
+              "rank": 3,
+              "source_artist": "Gorillaz",
+              "source_title": "The Mountain"
+            },
+            {
+              "list_id": "valebrokk-album",
+              "rank": 1,
+              "source_artist": "Gorillaz",
+              "source_title": "The Mountain"
+            }
+          ],
+          "points": 18,
+          "rank": 7
+        },
+        {
+          "artist": "Cameron Winter",
+          "title": "Live at Carnegie Hall",
+          "points_scaled": 17,
+          "appearances": [
+            {
+              "list_id": "pitchfork-album",
+              "rank": 3,
+              "source_artist": "Cameron Winter",
+              "source_title": "Live at Carnegie Hall"
+            },
+            {
+              "list_id": "bestfit-album",
+              "rank": 9,
+              "source_artist": "Cameron Winter",
+              "source_title": "Live at Carnegie Hall"
+            },
+            {
+              "list_id": "ourculture-album",
+              "rank": 4,
+              "source_artist": "Cameron Winter",
+              "source_title": "Live at Carnegie Hall"
+            }
+          ],
+          "points": 17,
+          "rank": 8
+        },
+        {
+          "artist": "Kelela",
+          "title": "new avatar",
+          "points_scaled": 16,
+          "appearances": [
+            {
+              "list_id": "stereogum-album",
+              "rank": 10,
+              "source_artist": "Kelela",
+              "source_title": "new avatar"
+            },
+            {
+              "list_id": "bestfit-album",
+              "rank": 7,
+              "source_artist": "Kelela",
+              "source_title": "New Avatar"
+            },
+            {
+              "list_id": "fader-album",
+              "rank": 4,
+              "source_artist": "Kelela",
+              "source_title": "new avatar"
+            },
+            {
+              "list_id": "ourculture-album",
+              "rank": 7,
+              "source_artist": "Kelela",
+              "source_title": "new avatar"
+            }
+          ],
+          "points": 16,
+          "rank": 9
+        },
+        {
+          "artist": "Madonna",
+          "title": "Confessions II",
+          "points_scaled": 15,
+          "appearances": [
+            {
+              "list_id": "guardian-album",
+              "rank": 6,
+              "source_artist": "Madonna",
+              "source_title": "Confessions II"
+            },
+            {
+              "list_id": "slant-album",
+              "rank": 3,
+              "source_artist": "Madonna",
+              "source_title": "Confessions II"
+            },
+            {
+              "list_id": "rollingstone-album",
+              "rank": 9,
+              "source_artist": "Madonna",
+              "source_title": "Confessions II"
+            }
+          ],
+          "points": 15,
+          "rank": 10
+        },
+        {
+          "artist": "Fontaines D.C.",
+          "title": "Dopamine Chamber",
+          "points_scaled": 15,
+          "appearances": [
+            {
+              "list_id": "guardian-album",
+              "rank": 3,
+              "source_artist": "Fontaines DC",
+              "source_title": "Dopamine Chamber"
+            },
+            {
+              "list_id": "flood-album",
+              "rank": 4,
+              "source_artist": "Fontaines D.C.",
+              "source_title": "Dopamine Chamber"
+            }
+          ],
+          "points": 15,
+          "rank": 10
+        },
+        {
+          "artist": "Fine",
+          "title": "Jazz dreams",
+          "points_scaled": 14,
+          "appearances": [
+            {
+              "list_id": "pitchfork-album",
+              "rank": 7,
+              "source_artist": "Fine",
+              "source_title": "Jazz dreams"
+            },
+            {
+              "list_id": "bestfit-album",
+              "rank": 3,
+              "source_artist": "Fine",
+              "source_title": "Jazz Dreams"
+            },
+            {
+              "list_id": "ourculture-album",
+              "rank": 9,
+              "source_artist": "Fine",
+              "source_title": "Jazz dreams"
+            }
+          ],
+          "points": 14,
+          "rank": 12
+        },
+        {
+          "artist": "Ratboys",
+          "title": "Singin’ To An Empty Chair",
+          "points_scaled": 13,
+          "appearances": [
+            {
+              "list_id": "stereogum-album",
+              "rank": 3,
+              "source_artist": "Ratboys",
+              "source_title": "Singin’ To An Empty Chair"
+            },
+            {
+              "list_id": "ourculture-album",
+              "rank": 6,
+              "source_artist": "Ratboys",
+              "source_title": "Singin’ to an Empty Chair"
+            }
+          ],
+          "points": 13,
+          "rank": 13
+        },
+        {
+          "artist": "Chanel Beads",
+          "title": "Your Day Will Come",
+          "points_scaled": 12,
+          "appearances": [
+            {
+              "list_id": "bestfit-album",
+              "rank": 2,
+              "source_artist": "Chanel Beads",
+              "source_title": "Your Day Will Come"
+            },
+            {
+              "list_id": "fader-album",
+              "rank": 8,
+              "source_artist": "Chanel Beads",
+              "source_title": "Your Day Will Come"
+            }
+          ],
+          "points": 12,
+          "rank": 14
+        },
+        {
+          "artist": "Charli xcx",
+          "title": "Music, Fashion, Film",
+          "points_scaled": 12,
+          "appearances": [
+            {
+              "list_id": "guardian-album",
+              "rank": 5,
+              "source_artist": "Charli xcx",
+              "source_title": "Music, Fashion, Film"
+            },
+            {
+              "list_id": "slant-album",
+              "rank": 5,
+              "source_artist": "Charli XCX",
+              "source_title": "Music, Fashion, Film"
+            }
+          ],
+          "points": 12,
+          "rank": 14
+        },
+        {
+          "artist": "Wendy Eisenberg",
+          "title": "Wendy Eisenberg",
+          "points_scaled": 10,
+          "appearances": [
+            {
+              "list_id": "pitchfork-album",
+              "rank": 4,
+              "source_artist": "Wendy Eisenberg",
+              "source_title": "Wendy Eisenberg"
+            },
+            {
+              "list_id": "guardian-album",
+              "rank": 8,
+              "source_artist": "Wendy Eisenberg",
+              "source_title": "Wendy Eisenberg"
+            }
+          ],
+          "points": 10,
+          "rank": 16
+        },
+        {
+          "artist": "Aldous Harding",
+          "title": "Train on the Island",
+          "points_scaled": 9,
+          "appearances": [
+            {
+              "list_id": "pitchfork-album",
+              "rank": 5,
+              "source_artist": "Aldous Harding",
+              "source_title": "Train on the Island"
+            },
+            {
+              "list_id": "slant-album",
+              "rank": 9,
+              "source_artist": "Aldous Harding",
+              "source_title": "Train on the Island"
+            },
+            {
+              "list_id": "ourculture-album",
+              "rank": 10,
+              "source_artist": "Aldous Harding",
+              "source_title": "Train on the Island"
+            }
+          ],
+          "points": 9,
+          "rank": 17
+        },
+        {
+          "artist": "Kacey Musgraves",
+          "title": "Middle of Nowhere",
+          "points_scaled": 9,
+          "appearances": [
+            {
+              "list_id": "flood-album",
+              "rank": 7,
+              "source_artist": "Kacey Musgraves",
+              "source_title": "Middle of Nowhere"
+            },
+            {
+              "list_id": "valebrokk-album",
+              "rank": 6,
+              "source_artist": "Kacey Musgraves",
+              "source_title": "Middle Of Nowhere"
+            }
+          ],
+          "points": 9,
+          "rank": 17
+        },
+        {
+          "artist": "Chxrry",
+          "title": "U, Me & My Ego",
+          "points_scaled": 9,
+          "appearances": [
+            {
+              "list_id": "fader-album",
+              "rank": 2,
+              "source_artist": "Chxrry",
+              "source_title": "U, Me & My Ego"
+            }
+          ],
+          "points": 9,
+          "rank": 17
+        },
+        {
+          "artist": "Sondre Lerche",
+          "title": "Acrobats",
+          "points_scaled": 9,
+          "points": 9,
+          "appearances": [
+            {
+              "list_id": "valebrokk-album",
+              "rank": 2,
+              "source_artist": "Sondre Lerche",
+              "source_title": "Acrobats"
+            }
+          ],
+          "rank": 17
+        },
+        {
+          "artist": "Angine de Poitrine",
+          "title": "Vol. II",
+          "points_scaled": 8,
+          "appearances": [
+            {
+              "list_id": "exclaim-album",
+              "rank": 3,
+              "source_artist": "Angine de Poitrine",
+              "source_title": "Vol. II"
+            }
+          ],
+          "points": 8,
+          "rank": 21
+        },
+        {
+          "artist": "Grace Ives",
+          "title": "Girlfriend",
+          "points_scaled": 7,
+          "appearances": [
+            {
+              "list_id": "guardian-album",
+              "rank": 10,
+              "source_artist": "Grace Ives",
+              "source_title": "Girlfriend"
+            },
+            {
+              "list_id": "ourculture-album",
+              "rank": 5,
+              "source_artist": "Grace Ives",
+              "source_title": "Girlfriend"
+            }
+          ],
+          "points": 7,
+          "rank": 22
+        },
+        {
+          "artist": "Noah Kahan",
+          "title": "The Great Divide",
+          "points_scaled": 7,
+          "appearances": [
+            {
+              "list_id": "rollingstone-album",
+              "rank": 4,
+              "source_artist": "Noah Kahan",
+              "source_title": "The Great Divide"
+            }
+          ],
+          "points": 7,
+          "rank": 22
+        },
+        {
+          "artist": "Robyn",
+          "title": "Sexistential",
+          "points_scaled": 7,
+          "appearances": [
+            {
+              "list_id": "guardian-album",
+              "rank": 4,
+              "source_artist": "Robyn",
+              "source_title": "Sexistential"
+            }
+          ],
+          "points": 7,
+          "rank": 22
+        },
+        {
+          "artist": "Stein Torleif Bjella",
+          "title": "Velkomen skodde",
+          "points_scaled": 7,
+          "points": 7,
+          "appearances": [
+            {
+              "list_id": "valebrokk-album",
+              "rank": 4,
+              "source_artist": "Stein Torleif Bjella",
+              "source_title": "Velkomen skodde"
+            }
+          ],
+          "rank": 22
+        },
+        {
+          "artist": "B0YG1RL",
+          "title": "B0YG1RL",
+          "points_scaled": 6,
+          "appearances": [
+            {
+              "list_id": "fader-album",
+              "rank": 5,
+              "source_artist": "B0YG1RL",
+              "source_title": "B0YG1RL"
+            }
+          ],
+          "points": 6,
+          "rank": 26
+        },
+        {
+          "artist": "Harry Styles",
+          "title": "Kiss All the Time. Disco, Occasionally.",
+          "points_scaled": 6,
+          "appearances": [
+            {
+              "list_id": "rollingstone-album",
+              "rank": 5,
+              "source_artist": "Harry Styles",
+              "source_title": "Kiss All the Time. Disco, Occasionally."
+            }
+          ],
+          "points": 6,
+          "rank": 26
+        },
+        {
+          "artist": "Trashcan Sinatras",
+          "title": "Ever The Optimist",
+          "points_scaled": 6,
+          "points": 6,
+          "appearances": [
+            {
+              "list_id": "valebrokk-album",
+              "rank": 5,
+              "source_artist": "Trashcan Sinatras",
+              "source_title": "Ever The Optimist"
+            }
+          ],
+          "rank": 26
+        },
+        {
+          "artist": "Karol G",
+          "title": "No Me Arrepiento de Sentir Tanto",
+          "points_scaled": 5,
+          "appearances": [
+            {
+              "list_id": "rollingstone-album",
+              "rank": 6,
+              "source_artist": "Karol G",
+              "source_title": "No Me Arrepiento de Sentir Tanto"
+            }
+          ],
+          "points": 5,
+          "rank": 29
+        },
+        {
+          "artist": "Kim Petras",
+          "title": "Detour",
+          "points_scaled": 5,
+          "appearances": [
+            {
+              "list_id": "fader-album",
+              "rank": 6,
+              "source_artist": "Kim Petras",
+              "source_title": "Detour"
+            }
+          ],
+          "points": 5,
+          "rank": 29
+        },
+        {
+          "artist": "Mandy, Indiana",
+          "title": "URGH",
+          "points_scaled": 5,
+          "appearances": [
+            {
+              "list_id": "bestfit-album",
+              "rank": 6,
+              "source_artist": "Mandy, Indiana",
+              "source_title": "URGH"
+            }
+          ],
+          "points": 5,
+          "rank": 29
+        },
+        {
+          "artist": "Westside Cowboy",
+          "title": "It Goes On",
+          "points_scaled": 5,
+          "appearances": [
+            {
+              "list_id": "flood-album",
+              "rank": 6,
+              "source_artist": "Westside Cowboy",
+              "source_title": "It Goes On"
+            }
+          ],
+          "points": 5,
+          "rank": 29
+        },
+        {
+          "artist": "Fred again.., LATIN MAFIA",
+          "title": "9 months & 50 hours",
+          "points_scaled": 4,
+          "appearances": [
+            {
+              "list_id": "fader-album",
+              "rank": 7,
+              "source_artist": "Fred again.., LATIN MAFIA",
+              "source_title": "9 months & 50 hours"
+            }
+          ],
+          "points": 4,
+          "rank": 33
+        },
+        {
+          "artist": "Gilla Band",
+          "title": "Pugnello",
+          "points_scaled": 4,
+          "appearances": [
+            {
+              "list_id": "guardian-album",
+              "rank": 7,
+              "source_artist": "Gilla Band",
+              "source_title": "Pugnello"
+            }
+          ],
+          "points": 4,
+          "rank": 33
+        },
+        {
+          "artist": "Giske",
+          "title": "Ten Visits, Ten Songs",
+          "points_scaled": 4,
+          "points": 4,
+          "appearances": [
+            {
+              "list_id": "valebrokk-album",
+              "rank": 7,
+              "source_artist": "Giske",
+              "source_title": "Ten Visits, Ten Songs"
+            }
+          ],
+          "rank": 33
+        },
+        {
+          "artist": "Neurosis",
+          "title": "An Undying Love for a Burning World",
+          "points_scaled": 4,
+          "appearances": [
+            {
+              "list_id": "exclaim-album",
+              "rank": 7,
+              "source_artist": "Neurosis",
+              "source_title": "An Undying Love for a Burning World"
+            }
+          ],
+          "points": 4,
+          "rank": 33
+        },
+        {
+          "artist": "Troye Sivan",
+          "title": "She’s the Best",
+          "points_scaled": 4,
+          "appearances": [
+            {
+              "list_id": "slant-album",
+              "rank": 7,
+              "source_artist": "Troye Sivan",
+              "source_title": "She’s the Best"
+            }
+          ],
+          "points": 4,
+          "rank": 33
+        },
+        {
+          "artist": "@",
+          "title": "Autosmile",
+          "points_scaled": 3,
+          "appearances": [
+            {
+              "list_id": "ourculture-album",
+              "rank": 8,
+              "source_artist": "@",
+              "source_title": "Autosmile"
+            }
+          ],
+          "points": 3,
+          "rank": 38
+        },
+        {
+          "artist": "Armand Hammer",
+          "title": "Snakes & Ladders",
+          "points_scaled": 3,
+          "appearances": [
+            {
+              "list_id": "stereogum-album",
+              "rank": 8,
+              "source_artist": "Armand Hammer",
+              "source_title": "Snakes & Ladders"
+            }
+          ],
+          "points": 3,
+          "rank": 38
+        },
+        {
+          "artist": "Drake",
+          "title": "Habibti",
+          "points_scaled": 3,
+          "appearances": [
+            {
+              "list_id": "rollingstone-album",
+              "rank": 8,
+              "source_artist": "Drake",
+              "source_title": "Habibti"
+            }
+          ],
+          "points": 3,
+          "rank": 38
+        },
+        {
+          "artist": "Kiwi Jr.",
+          "title": "Blowin' Up",
+          "points_scaled": 3,
+          "appearances": [
+            {
+              "list_id": "exclaim-album",
+              "rank": 8,
+              "source_artist": "Kiwi Jr.",
+              "source_title": "Blowin' Up"
+            }
+          ],
+          "points": 3,
+          "rank": 38
+        },
+        {
+          "artist": "Nirosta Steel",
+          "title": "MY SKYSCRAPER",
+          "points_scaled": 3,
+          "appearances": [
+            {
+              "list_id": "pitchfork-album",
+              "rank": 8,
+              "source_artist": "Nirosta Steel",
+              "source_title": "MY SKYSCRAPER"
+            }
+          ],
+          "points": 3,
+          "rank": 38
+        },
+        {
+          "artist": "Tara Clerkin Trio",
+          "title": "Somewhere Good",
+          "points_scaled": 3,
+          "appearances": [
+            {
+              "list_id": "bestfit-album",
+              "rank": 8,
+              "source_artist": "Tara Clerkin Trio",
+              "source_title": "Somewhere Good"
+            }
+          ],
+          "points": 3,
+          "rank": 38
+        },
+        {
+          "artist": "Vilde Bye",
+          "title": "Never Nothing",
+          "points_scaled": 3,
+          "points": 3,
+          "appearances": [
+            {
+              "list_id": "valebrokk-album",
+              "rank": 8,
+              "source_artist": "Vilde Bye",
+              "source_title": "Never Nothing"
+            }
+          ],
+          "rank": 38
+        },
+        {
+          "artist": "Boards of Canada",
+          "title": "Inferno",
+          "points_scaled": 2,
+          "appearances": [
+            {
+              "list_id": "exclaim-album",
+              "rank": 9,
+              "source_artist": "Boards of Canada",
+              "source_title": "Inferno"
+            }
+          ],
+          "points": 2,
+          "rank": 45
+        },
+        {
+          "artist": "Lambchop",
+          "title": "Punching The Clown",
+          "points_scaled": 2,
+          "appearances": [
+            {
+              "list_id": "stereogum-album",
+              "rank": 9,
+              "source_artist": "Lambchop",
+              "source_title": "Punching The Clown"
+            }
+          ],
+          "points": 2,
+          "rank": 45
+        },
+        {
+          "artist": "Martine Haugen",
+          "title": "Hardships And Hope",
+          "points_scaled": 2,
+          "points": 2,
+          "appearances": [
+            {
+              "list_id": "valebrokk-album",
+              "rank": 9,
+              "source_artist": "Martine Haugen",
+              "source_title": "Hardships And Hope"
+            }
+          ],
+          "rank": 45
+        },
+        {
+          "artist": "Sideshow",
+          "title": "TIGRAY FUNK",
+          "points_scaled": 2,
+          "appearances": [
+            {
+              "list_id": "pitchfork-album",
+              "rank": 9,
+              "source_artist": "Sideshow",
+              "source_title": "TIGRAY FUNK"
+            }
+          ],
+          "points": 2,
+          "rank": 45
+        },
+        {
+          "artist": "ST6 JodyBoof",
+          "title": "STRIKE CLUB",
+          "points_scaled": 2,
+          "appearances": [
+            {
+              "list_id": "fader-album",
+              "rank": 9,
+              "source_artist": "ST6 JodyBoof",
+              "source_title": "STRIKE CLUB"
+            }
+          ],
+          "points": 2,
+          "rank": 45
+        },
+        {
+          "artist": "Vince Staples",
+          "title": "Cry Baby",
+          "points_scaled": 2,
+          "appearances": [
+            {
+              "list_id": "flood-album",
+              "rank": 9,
+              "source_artist": "Vince Staples",
+              "source_title": "Cry Baby"
+            }
+          ],
+          "points": 2,
+          "rank": 45
+        },
+        {
+          "artist": "Amanda Bergman",
+          "title": "embraced for a second as we die",
+          "points_scaled": 1,
+          "appearances": [
+            {
+              "list_id": "bestfit-album",
+              "rank": 10,
+              "source_artist": "Amanda Bergman",
+              "source_title": "embraced for a second as we die"
+            }
+          ],
+          "points": 1,
+          "rank": 51
+        },
+        {
+          "artist": "Ana Roxanne",
+          "title": "Poem 1",
+          "points_scaled": 1,
+          "appearances": [
+            {
+              "list_id": "pitchfork-album",
+              "rank": 10,
+              "source_artist": "Ana Roxanne",
+              "source_title": "Poem 1"
+            }
+          ],
+          "points": 1,
+          "rank": 51
+        },
+        {
+          "artist": "Ashley Monroe",
+          "title": "Dear Nashville",
+          "points_scaled": 1,
+          "appearances": [
+            {
+              "list_id": "rollingstone-album",
+              "rank": 10,
+              "source_artist": "Ashley Monroe",
+              "source_title": "Dear Nashville"
+            }
+          ],
+          "points": 1,
+          "rank": 51
+        },
+        {
+          "artist": "Cruel Santino",
+          "title": "K.O.T.B - The Bomberman Chronicles",
+          "points_scaled": 1,
+          "appearances": [
+            {
+              "list_id": "fader-album",
+              "rank": 10,
+              "source_artist": "Cruel Santino",
+              "source_title": "K.O.T.B - The Bomberman Chronicles"
+            }
+          ],
+          "points": 1,
+          "rank": 51
+        },
+        {
+          "artist": "Erykah Badu & The Alchemist",
+          "title": "Before the World Blows",
+          "points_scaled": 1,
+          "appearances": [
+            {
+              "list_id": "flood-album",
+              "rank": 10,
+              "source_artist": "Erykah Badu & The Alchemist",
+              "source_title": "Before the World Blows"
+            }
+          ],
+          "points": 1,
+          "rank": 51
+        },
+        {
+          "artist": "Feeble Little Horse",
+          "title": "Bitknot",
+          "points_scaled": 1,
+          "appearances": [
+            {
+              "list_id": "slant-album",
+              "rank": 10,
+              "source_artist": "Feeble Little Horse",
+              "source_title": "Bitknot"
+            }
+          ],
+          "points": 1,
+          "rank": 51
+        },
+        {
+          "artist": "Levi Henriksen & Babylon Badlands",
+          "title": "Sverige",
+          "points_scaled": 1,
+          "points": 1,
+          "appearances": [
+            {
+              "list_id": "valebrokk-album",
+              "rank": 10,
+              "source_artist": "Levi Henriksen & Babylon Badlands",
+              "source_title": "Sverige"
+            }
+          ],
+          "rank": 51
+        }
+      ]
+    },
+    {
+      "id": "world_song",
+      "title": "Beste låter – internasjonal redaksjonspilot",
+      "top": 10,
+      "source_lists": [
+        "pitchfork-song",
+        "stereogum-song",
+        "exclaim-song",
+        "spotify-editor-song",
+        "fader-song",
+        "flood-song",
+        "slant-song",
+        "ourculture-song",
+        "valebrokk-song"
+      ],
+      "source_families": 9,
+      "scale": 1,
+      "points_total": 495,
+      "rows": [
+        {
+          "artist": "Tinashe",
+          "title": "Melatonin",
+          "points_scaled": 58,
+          "appearances": [
+            {
+              "list_id": "pitchfork-song",
+              "rank": 3,
+              "source_artist": "Tinashe",
+              "source_title": "Melatonin"
+            },
+            {
+              "list_id": "stereogum-song",
+              "rank": 5,
+              "source_artist": "Tinashe",
+              "source_title": "Melatonin"
+            },
+            {
+              "list_id": "exclaim-song",
+              "rank": 4,
+              "source_artist": "Tinashe",
+              "source_title": "Melatonin"
+            },
+            {
+              "list_id": "fader-song",
+              "rank": 2,
+              "source_artist": "Tinashe",
+              "source_title": "Melatonin"
+            },
+            {
+              "list_id": "flood-song",
+              "rank": 2,
+              "source_artist": "Tinashe",
+              "source_title": "Melatonin"
+            },
+            {
+              "list_id": "slant-song",
+              "rank": 1,
+              "source_artist": "Tinashe",
+              "source_title": "Melatonin"
+            },
+            {
+              "list_id": "ourculture-song",
+              "rank": 2,
+              "source_artist": "Tinashe",
+              "source_title": "Melatonin"
+            }
+          ],
+          "points": 58,
+          "rank": 1
+        },
+        {
+          "artist": "Slayyyter",
+          "title": "brand new chanel$",
+          "points_scaled": 36,
+          "appearances": [
+            {
+              "list_id": "exclaim-song",
+              "rank": 5,
+              "source_artist": "Slayyyter",
+              "source_title": "brand new chanel$"
+            },
+            {
+              "list_id": "spotify-editor-song",
+              "rank": 2,
+              "source_artist": "Slayyyter",
+              "source_title": "brand new chanel$"
+            },
+            {
+              "list_id": "fader-song",
+              "rank": 7,
+              "source_artist": "Slayyyter",
+              "source_title": "brand new chanel$"
+            },
+            {
+              "list_id": "slant-song",
+              "rank": 2,
+              "source_artist": "Slayyyter",
+              "source_title": "Brand New Chanel$"
+            },
+            {
+              "list_id": "ourculture-song",
+              "rank": 3,
+              "source_artist": "Slayyyter",
+              "source_title": "brand new chanel$"
+            }
+          ],
+          "points": 36,
+          "rank": 2
+        },
+        {
+          "artist": "Olivia Rodrigo",
+          "title": "the cure",
+          "points_scaled": 25,
+          "appearances": [
+            {
+              "list_id": "exclaim-song",
+              "rank": 6,
+              "source_artist": "Olivia Rodrigo",
+              "source_title": "the cure"
+            },
+            {
+              "list_id": "spotify-editor-song",
+              "rank": 4,
+              "source_artist": "Olivia Rodrigo",
+              "source_title": "the cure"
+            },
+            {
+              "list_id": "flood-song",
+              "rank": 4,
+              "source_artist": "Olivia Rodrigo",
+              "source_title": "The Cure"
+            },
+            {
+              "list_id": "slant-song",
+              "rank": 5,
+              "source_artist": "Olivia Rodrigo",
+              "source_title": "The Cure"
+            }
+          ],
+          "points": 25,
+          "rank": 3
+        },
+        {
+          "artist": "L'Rain",
+          "title": "soulless cycle",
+          "points_scaled": 16,
+          "appearances": [
+            {
+              "list_id": "stereogum-song",
+              "rank": 1,
+              "source_artist": "L'Rain",
+              "source_title": "soulless cycle"
+            },
+            {
+              "list_id": "ourculture-song",
+              "rank": 5,
+              "source_artist": "L’Rain",
+              "source_title": "soulless cycle"
+            }
+          ],
+          "points": 16,
+          "rank": 4
+        },
+        {
+          "artist": "Lana Del Rey",
+          "title": "White Feather Hawk Tail Deer Hunter",
+          "points_scaled": 15,
+          "appearances": [
+            {
+              "list_id": "slant-song",
+              "rank": 3,
+              "source_artist": "Lana Del Rey",
+              "source_title": "White Feather Hawk Tail Deer Hunter"
+            },
+            {
+              "list_id": "ourculture-song",
+              "rank": 4,
+              "source_artist": "Lana Del Rey",
+              "source_title": "White Feather Hawk Tail Deer Hunter"
+            }
+          ],
+          "points": 15,
+          "rank": 5
+        },
+        {
+          "artist": "Slayyyter",
+          "title": "Dance…",
+          "points_scaled": 14,
+          "appearances": [
+            {
+              "list_id": "flood-song",
+              "rank": 1,
+              "source_artist": "Slayyyter",
+              "source_title": "Dance…"
+            },
+            {
+              "list_id": "slant-song",
+              "rank": 7,
+              "source_artist": "Slayyyter",
+              "source_title": "Dance…"
+            }
+          ],
+          "points": 14,
+          "rank": 6
+        },
+        {
+          "artist": "@",
+          "title": "Autosmile",
+          "points_scaled": 13,
+          "appearances": [
+            {
+              "list_id": "pitchfork-song",
+              "rank": 1,
+              "source_artist": "@",
+              "source_title": "Autosmile"
+            },
+            {
+              "list_id": "stereogum-song",
+              "rank": 8,
+              "source_artist": "@",
+              "source_title": "Autosmile"
+            }
+          ],
+          "points": 13,
+          "rank": 7
+        },
+        {
+          "artist": "Fontaines D.C.",
+          "title": "Marianne",
+          "points_scaled": 10,
+          "appearances": [
+            {
+              "list_id": "spotify-editor-song",
+              "rank": 7,
+              "source_artist": "Fontaines D.C.",
+              "source_title": "Marianne"
+            },
+            {
+              "list_id": "flood-song",
+              "rank": 5,
+              "source_artist": "Fontaines D.C.",
+              "source_title": "Marianne"
+            }
+          ],
+          "points": 10,
+          "rank": 8
+        },
+        {
+          "artist": "Angine de Poitrine",
+          "title": "Fabienk",
+          "points_scaled": 10,
+          "appearances": [
+            {
+              "list_id": "exclaim-song",
+              "rank": 1,
+              "source_artist": "Angine de Poitrine",
+              "source_title": "Fabienk"
+            }
+          ],
+          "points": 10,
+          "rank": 8
+        },
+        {
+          "artist": "Everything But The Girl",
+          "title": "Young And Dumb",
+          "points_scaled": 10,
+          "points": 10,
+          "appearances": [
+            {
+              "list_id": "valebrokk-song",
+              "rank": 1,
+              "source_artist": "Everything But The Girl",
+              "source_title": "Young And Dumb"
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "artist": "Grace Ives",
+          "title": "Stupid Bitches",
+          "points_scaled": 10,
+          "appearances": [
+            {
+              "list_id": "ourculture-song",
+              "rank": 1,
+              "source_artist": "Grace Ives",
+              "source_title": "Stupid Bitches"
+            }
+          ],
+          "points": 10,
+          "rank": 8
+        },
+        {
+          "artist": "Kelela",
+          "title": "linknb",
+          "points_scaled": 10,
+          "appearances": [
+            {
+              "list_id": "spotify-editor-song",
+              "rank": 1,
+              "source_artist": "Kelela",
+              "source_title": "linknb"
+            }
+          ],
+          "points": 10,
+          "rank": 8
+        },
+        {
+          "artist": "Worldpeace DMT",
+          "title": "Stratocaster",
+          "points_scaled": 10,
+          "appearances": [
+            {
+              "list_id": "fader-song",
+              "rank": 1,
+              "source_artist": "Worldpeace DMT",
+              "source_title": "Stratocaster"
+            }
+          ],
+          "points": 10,
+          "rank": 8
+        },
+        {
+          "artist": "underscores",
+          "title": "The Peace",
+          "points_scaled": 9,
+          "appearances": [
+            {
+              "list_id": "pitchfork-song",
+              "rank": 4,
+              "source_artist": "underscores",
+              "source_title": "The Peace"
+            },
+            {
+              "list_id": "ourculture-song",
+              "rank": 9,
+              "source_artist": "underscores",
+              "source_title": "The Peace"
+            }
+          ],
+          "points": 9,
+          "rank": 14
+        },
+        {
+          "artist": "Cameron Winter",
+          "title": "Emperor XIII in Shades",
+          "points_scaled": 9,
+          "appearances": [
+            {
+              "list_id": "pitchfork-song",
+              "rank": 2,
+              "source_artist": "Cameron Winter",
+              "source_title": "Emperor XIII in Shades"
+            }
+          ],
+          "points": 9,
+          "rank": 14
+        },
+        {
+          "artist": "Charli XCX",
+          "title": "Rock Music",
+          "points_scaled": 9,
+          "appearances": [
+            {
+              "list_id": "stereogum-song",
+              "rank": 2,
+              "source_artist": "Charli XCX",
+              "source_title": "Rock Music"
+            }
+          ],
+          "points": 9,
+          "rank": 14
+        },
+        {
+          "artist": "Gorillaz feat. Black Thought, Johnny Marr & Anoushka Shankar",
+          "title": "The Empty Dream Machine",
+          "points_scaled": 9,
+          "points": 9,
+          "appearances": [
+            {
+              "list_id": "valebrokk-song",
+              "rank": 2,
+              "source_artist": "Gorillaz feat. Black Thought, Johnny Marr & Anoushka Shankar",
+              "source_title": "The Empty Dream Machine"
+            }
+          ],
+          "rank": 14
+        },
+        {
+          "artist": "Olivia Rodrigo feat. Chappell Roan",
+          "title": "expectations",
+          "points_scaled": 9,
+          "appearances": [
+            {
+              "list_id": "exclaim-song",
+              "rank": 2,
+              "source_artist": "Olivia Rodrigo feat. Chappell Roan",
+              "source_title": "expectations"
+            }
+          ],
+          "points": 9,
+          "rank": 14
+        },
+        {
+          "artist": "daine",
+          "title": "PQC",
+          "points_scaled": 8,
+          "appearances": [
+            {
+              "list_id": "fader-song",
+              "rank": 3,
+              "source_artist": "daine",
+              "source_title": "PQC"
+            }
+          ],
+          "points": 8,
+          "rank": 19
+        },
+        {
+          "artist": "Jump Source",
+          "title": "Shattered",
+          "points_scaled": 8,
+          "appearances": [
+            {
+              "list_id": "stereogum-song",
+              "rank": 3,
+              "source_artist": "Jump Source",
+              "source_title": "Shattered"
+            }
+          ],
+          "points": 8,
+          "rank": 19
+        },
+        {
+          "artist": "Kim Gordon",
+          "title": "Not Today",
+          "points_scaled": 8,
+          "appearances": [
+            {
+              "list_id": "flood-song",
+              "rank": 3,
+              "source_artist": "Kim Gordon",
+              "source_title": "Not Today"
+            }
+          ],
+          "points": 8,
+          "rank": 19
+        },
+        {
+          "artist": "Phoebe Bridgers",
+          "title": "Kill Me",
+          "points_scaled": 8,
+          "appearances": [
+            {
+              "list_id": "spotify-editor-song",
+              "rank": 3,
+              "source_artist": "Phoebe Bridgers",
+              "source_title": "Kill Me"
+            }
+          ],
+          "points": 8,
+          "rank": 19
+        },
+        {
+          "artist": "PISS",
+          "title": "blocking a scene you can't remember",
+          "points_scaled": 8,
+          "appearances": [
+            {
+              "list_id": "exclaim-song",
+              "rank": 3,
+              "source_artist": "PISS",
+              "source_title": "blocking a scene you can't remember"
+            }
+          ],
+          "points": 8,
+          "rank": 19
+        },
+        {
+          "artist": "Sondre Lerche",
+          "title": "Little Kids",
+          "points_scaled": 8,
+          "points": 8,
+          "appearances": [
+            {
+              "list_id": "valebrokk-song",
+              "rank": 3,
+              "source_artist": "Sondre Lerche",
+              "source_title": "Little Kids"
+            }
+          ],
+          "rank": 19
+        },
+        {
+          "artist": "Kim Petras",
+          "title": "Brutalist",
+          "points_scaled": 7,
+          "appearances": [
+            {
+              "list_id": "slant-song",
+              "rank": 4,
+              "source_artist": "Kim Petras",
+              "source_title": "Brutalist"
+            }
+          ],
+          "points": 7,
+          "rank": 25
+        },
+        {
+          "artist": "Stein Torleif Bjella med Daniel Lanois",
+          "title": "Skodde",
+          "points_scaled": 7,
+          "points": 7,
+          "appearances": [
+            {
+              "list_id": "valebrokk-song",
+              "rank": 4,
+              "source_artist": "Stein Torleif Bjella med Daniel Lanois",
+              "source_title": "Skodde"
+            }
+          ],
+          "rank": 25
+        },
+        {
+          "artist": "This Is Lorelei",
+          "title": "Oh No Now My",
+          "points_scaled": 7,
+          "appearances": [
+            {
+              "list_id": "stereogum-song",
+              "rank": 4,
+              "source_artist": "This Is Lorelei",
+              "source_title": "Oh No Now My"
+            }
+          ],
+          "points": 7,
+          "rank": 25
+        },
+        {
+          "artist": "underscores",
+          "title": "Do it",
+          "points_scaled": 7,
+          "appearances": [
+            {
+              "list_id": "fader-song",
+              "rank": 4,
+              "source_artist": "underscores",
+              "source_title": "Do it"
+            }
+          ],
+          "points": 7,
+          "rank": 25
+        },
+        {
+          "artist": "300SkullsAndCounting / Jenny Sparks",
+          "title": "The Ballad of St. Nick’s Park",
+          "points_scaled": 6,
+          "appearances": [
+            {
+              "list_id": "pitchfork-song",
+              "rank": 5,
+              "source_artist": "300SkullsAndCounting / Jenny Sparks",
+              "source_title": "The Ballad of St. Nick’s Park"
+            }
+          ],
+          "points": 6,
+          "rank": 29
+        },
+        {
+          "artist": "Baby Osamaa",
+          "title": "UPTOWN BROAD",
+          "points_scaled": 6,
+          "appearances": [
+            {
+              "list_id": "fader-song",
+              "rank": 5,
+              "source_artist": "Baby Osamaa",
+              "source_title": "UPTOWN BROAD"
+            }
+          ],
+          "points": 6,
+          "rank": 29
+        },
+        {
+          "artist": "Charlotte Cornfield feat. Feist",
+          "title": "Living With It",
+          "points_scaled": 6,
+          "points": 6,
+          "appearances": [
+            {
+              "list_id": "valebrokk-song",
+              "rank": 5,
+              "source_artist": "Charlotte Cornfield feat. Feist",
+              "source_title": "Living With It"
+            }
+          ],
+          "rank": 29
+        },
+        {
+          "artist": "underscores",
+          "title": "Tell Me (U Want It)",
+          "points_scaled": 6,
+          "appearances": [
+            {
+              "list_id": "spotify-editor-song",
+              "rank": 5,
+              "source_artist": "underscores",
+              "source_title": "Tell Me (U Want It)"
+            }
+          ],
+          "points": 6,
+          "rank": 29
+        },
+        {
+          "artist": "Madonna",
+          "title": "Danceteria",
+          "points_scaled": 5,
+          "appearances": [
+            {
+              "list_id": "pitchfork-song",
+              "rank": 8,
+              "source_artist": "Madonna",
+              "source_title": "Danceteria"
+            },
+            {
+              "list_id": "slant-song",
+              "rank": 9,
+              "source_artist": "Madonna",
+              "source_title": "Danceteria"
+            }
+          ],
+          "points": 5,
+          "rank": 33
+        },
+        {
+          "artist": "Charli XCX",
+          "title": "SS26",
+          "points_scaled": 5,
+          "appearances": [
+            {
+              "list_id": "ourculture-song",
+              "rank": 6,
+              "source_artist": "Charli XCX",
+              "source_title": "SS26"
+            }
+          ],
+          "points": 5,
+          "rank": 33
+        },
+        {
+          "artist": "DIIV",
+          "title": "Kid",
+          "points_scaled": 5,
+          "appearances": [
+            {
+              "list_id": "stereogum-song",
+              "rank": 6,
+              "source_artist": "DIIV",
+              "source_title": "Kid"
+            }
+          ],
+          "points": 5,
+          "rank": 33
+        },
+        {
+          "artist": "Drake",
+          "title": "National Treasures",
+          "points_scaled": 5,
+          "appearances": [
+            {
+              "list_id": "spotify-editor-song",
+              "rank": 6,
+              "source_artist": "Drake",
+              "source_title": "National Treasures"
+            }
+          ],
+          "points": 5,
+          "rank": 33
+        },
+        {
+          "artist": "My New Band Believe",
+          "title": "Love Story",
+          "points_scaled": 5,
+          "appearances": [
+            {
+              "list_id": "pitchfork-song",
+              "rank": 6,
+              "source_artist": "My New Band Believe",
+              "source_title": "Love Story"
+            }
+          ],
+          "points": 5,
+          "rank": 33
+        },
+        {
+          "artist": "Phoebe Bridgers",
+          "title": "Lost Boys",
+          "points_scaled": 5,
+          "appearances": [
+            {
+              "list_id": "slant-song",
+              "rank": 6,
+              "source_artist": "Phoebe Bridgers",
+              "source_title": "Lost Boys"
+            }
+          ],
+          "points": 5,
+          "rank": 33
+        },
+        {
+          "artist": "Roy Lønhøiden",
+          "title": "Harmonikk Kal",
+          "points_scaled": 5,
+          "points": 5,
+          "appearances": [
+            {
+              "list_id": "valebrokk-song",
+              "rank": 6,
+              "source_artist": "Roy Lønhøiden",
+              "source_title": "Harmonikk Kal"
+            }
+          ],
+          "rank": 33
+        },
+        {
+          "artist": "Rylo Rodriguez",
+          "title": "Low Top Vanz",
+          "points_scaled": 5,
+          "appearances": [
+            {
+              "list_id": "fader-song",
+              "rank": 6,
+              "source_artist": "Rylo Rodriguez",
+              "source_title": "Low Top Vanz"
+            }
+          ],
+          "points": 5,
+          "rank": 33
+        },
+        {
+          "artist": "The Avalanches feat. Portraits of Tracy",
+          "title": "Can’t Get Over Losing You",
+          "points_scaled": 5,
+          "appearances": [
+            {
+              "list_id": "flood-song",
+              "rank": 6,
+              "source_artist": "The Avalanches feat. Portraits of Tracy",
+              "source_title": "Can’t Get Over Losing You"
+            }
+          ],
+          "points": 5,
+          "rank": 33
+        },
+        {
+          "artist": "Aldous Harding",
+          "title": "One Stop",
+          "points_scaled": 4,
+          "appearances": [
+            {
+              "list_id": "pitchfork-song",
+              "rank": 7,
+              "source_artist": "Aldous Harding",
+              "source_title": "One Stop"
+            }
+          ],
+          "points": 4,
+          "rank": 42
+        },
+        {
+          "artist": "D’Angelo & Slingbaum",
+          "title": "Kamikazi",
+          "points_scaled": 4,
+          "appearances": [
+            {
+              "list_id": "flood-song",
+              "rank": 7,
+              "source_artist": "D’Angelo & Slingbaum",
+              "source_title": "Kamikazi"
+            }
+          ],
+          "points": 4,
+          "rank": 42
+        },
+        {
+          "artist": "Kim Petras",
+          "title": "Jeep",
+          "points_scaled": 4,
+          "appearances": [
+            {
+              "list_id": "ourculture-song",
+              "rank": 7,
+              "source_artist": "Kim Petras",
+              "source_title": "Jeep"
+            }
+          ],
+          "points": 4,
+          "rank": 42
+        },
+        {
+          "artist": "Olivia Rodrigo",
+          "title": "expectations",
+          "points_scaled": 4,
+          "appearances": [
+            {
+              "list_id": "stereogum-song",
+              "rank": 7,
+              "source_artist": "Olivia Rodrigo",
+              "source_title": "expectations"
+            }
+          ],
+          "points": 4,
+          "rank": 42
+        },
+        {
+          "artist": "Olivia Rodrigo",
+          "title": "Drop Dead",
+          "points_scaled": 4,
+          "points": 4,
+          "appearances": [
+            {
+              "list_id": "valebrokk-song",
+              "rank": 7,
+              "source_artist": "Olivia Rodrigo",
+              "source_title": "Drop Dead"
+            }
+          ],
+          "rank": 42
+        },
+        {
+          "artist": "Star Moles",
+          "title": "Born Again",
+          "points_scaled": 4,
+          "appearances": [
+            {
+              "list_id": "exclaim-song",
+              "rank": 7,
+              "source_artist": "Star Moles",
+              "source_title": "Born Again"
+            }
+          ],
+          "points": 4,
+          "rank": 42
+        },
+        {
+          "artist": "A$AP Rocky",
+          "title": "Helicopter",
+          "points_scaled": 3,
+          "appearances": [
+            {
+              "list_id": "flood-song",
+              "rank": 8,
+              "source_artist": "A$AP Rocky",
+              "source_title": "Helicopter"
+            }
+          ],
+          "points": 3,
+          "rank": 48
+        },
+        {
+          "artist": "Andry Kiddos",
+          "title": "por como me cuidas",
+          "points_scaled": 3,
+          "appearances": [
+            {
+              "list_id": "fader-song",
+              "rank": 8,
+              "source_artist": "Andry Kiddos",
+              "source_title": "por como me cuidas"
+            }
+          ],
+          "points": 3,
+          "rank": 48
+        },
+        {
+          "artist": "KAROL G, Judeline, rusowsky",
+          "title": "BbY WOW",
+          "points_scaled": 3,
+          "appearances": [
+            {
+              "list_id": "spotify-editor-song",
+              "rank": 8,
+              "source_artist": "KAROL G, Judeline, rusowsky",
+              "source_title": "BbY WOW"
+            }
+          ],
+          "points": 3,
+          "rank": 48
+        },
+        {
+          "artist": "Phoebe Bridges",
+          "title": "Bobby",
+          "points_scaled": 3,
+          "appearances": [
+            {
+              "list_id": "ourculture-song",
+              "rank": 8,
+              "source_artist": "Phoebe Bridges",
+              "source_title": "Bobby"
+            }
+          ],
+          "points": 3,
+          "rank": 48
+        },
+        {
+          "artist": "Raye feat. Hans Zimmer",
+          "title": "Click Clack Symphony",
+          "points_scaled": 3,
+          "points": 3,
+          "appearances": [
+            {
+              "list_id": "valebrokk-song",
+              "rank": 8,
+              "source_artist": "Raye feat. Hans Zimmer",
+              "source_title": "Click Clack Symphony"
+            }
+          ],
+          "rank": 48
+        },
+        {
+          "artist": "Sophia Stel",
+          "title": "Molly in the Club",
+          "points_scaled": 3,
+          "appearances": [
+            {
+              "list_id": "exclaim-song",
+              "rank": 8,
+              "source_artist": "Sophia Stel",
+              "source_title": "Molly in the Club"
+            }
+          ],
+          "points": 3,
+          "rank": 48
+        },
+        {
+          "artist": "Underscores",
+          "title": "Innuendo (I Get U)",
+          "points_scaled": 3,
+          "appearances": [
+            {
+              "list_id": "slant-song",
+              "rank": 8,
+              "source_artist": "Underscores",
+              "source_title": "Innuendo (I Get U)"
+            }
+          ],
+          "points": 3,
+          "rank": 48
+        },
+        {
+          "artist": "Charli xcx feat. David Cronenberg",
+          "title": "No One Last Forever featuring David Cronenberg",
+          "points_scaled": 2,
+          "appearances": [
+            {
+              "list_id": "exclaim-song",
+              "rank": 9,
+              "source_artist": "Charli xcx feat. David Cronenberg",
+              "source_title": "No One Last Forever featuring David Cronenberg"
+            }
+          ],
+          "points": 2,
+          "rank": 55
+        },
+        {
+          "artist": "Los Thuthanaka",
+          "title": "Quta (capo-kullawada)",
+          "points_scaled": 2,
+          "appearances": [
+            {
+              "list_id": "pitchfork-song",
+              "rank": 9,
+              "source_artist": "Los Thuthanaka",
+              "source_title": "Quta (capo-kullawada)"
+            }
+          ],
+          "points": 2,
+          "rank": 55
+        },
+        {
+          "artist": "Lysskår",
+          "title": "Det har ingenting å si",
+          "points_scaled": 2,
+          "points": 2,
+          "appearances": [
+            {
+              "list_id": "valebrokk-song",
+              "rank": 9,
+              "source_artist": "Lysskår",
+              "source_title": "Det har ingenting å si"
+            }
+          ],
+          "rank": 55
+        },
+        {
+          "artist": "Remi Wolf",
+          "title": "Twiggy",
+          "points_scaled": 2,
+          "appearances": [
+            {
+              "list_id": "spotify-editor-song",
+              "rank": 9,
+              "source_artist": "Remi Wolf",
+              "source_title": "Twiggy"
+            }
+          ],
+          "points": 2,
+          "rank": 55
+        },
+        {
+          "artist": "Tom Waits & Massive Attack",
+          "title": "Boots on the Ground",
+          "points_scaled": 2,
+          "appearances": [
+            {
+              "list_id": "flood-song",
+              "rank": 9,
+              "source_artist": "Tom Waits & Massive Attack",
+              "source_title": "Boots on the Ground"
+            }
+          ],
+          "points": 2,
+          "rank": 55
+        },
+        {
+          "artist": "xaviersobased",
+          "title": "Party At My Place",
+          "points_scaled": 2,
+          "appearances": [
+            {
+              "list_id": "fader-song",
+              "rank": 9,
+              "source_artist": "xaviersobased",
+              "source_title": "Party At My Place"
+            }
+          ],
+          "points": 2,
+          "rank": 55
+        },
+        {
+          "artist": "Yung Miami",
+          "title": "Spend Dat",
+          "points_scaled": 2,
+          "appearances": [
+            {
+              "list_id": "stereogum-song",
+              "rank": 9,
+              "source_artist": "Yung Miami",
+              "source_title": "Spend Dat"
+            }
+          ],
+          "points": 2,
+          "rank": 55
+        },
+        {
+          "artist": "AZ Chike",
+          "title": "Packed Up",
+          "points_scaled": 1,
+          "appearances": [
+            {
+              "list_id": "spotify-editor-song",
+              "rank": 10,
+              "source_artist": "AZ Chike",
+              "source_title": "Packed Up"
+            }
+          ],
+          "points": 1,
+          "rank": 62
+        },
+        {
+          "artist": "Gelli Haha",
+          "title": "Klouds Will Carry Me to Sleep",
+          "points_scaled": 1,
+          "appearances": [
+            {
+              "list_id": "flood-song",
+              "rank": 10,
+              "source_artist": "Gelli Haha",
+              "source_title": "Klouds Will Carry Me to Sleep"
+            }
+          ],
+          "points": 1,
+          "rank": 62
+        },
+        {
+          "artist": "Kacey Musgraves",
+          "title": "Dry Spell",
+          "points_scaled": 1,
+          "points": 1,
+          "appearances": [
+            {
+              "list_id": "valebrokk-song",
+              "rank": 10,
+              "source_artist": "Kacey Musgraves",
+              "source_title": "Dry Spell"
+            }
+          ],
+          "rank": 62
+        },
+        {
+          "artist": "Knocked Loose feat. Denzel Curry",
+          "title": "Hive Mind",
+          "points_scaled": 1,
+          "appearances": [
+            {
+              "list_id": "exclaim-song",
+              "rank": 10,
+              "source_artist": "Knocked Loose feat. Denzel Curry",
+              "source_title": "Hive Mind"
+            }
+          ],
+          "points": 1,
+          "rank": 62
+        },
+        {
+          "artist": "Miimii KDS",
+          "title": "6 o’clock",
+          "points_scaled": 1,
+          "appearances": [
+            {
+              "list_id": "pitchfork-song",
+              "rank": 10,
+              "source_artist": "Miimii KDS",
+              "source_title": "6 o’clock"
+            }
+          ],
+          "points": 1,
+          "rank": 62
+        },
+        {
+          "artist": "Sophia Stel",
+          "title": "I Do",
+          "points_scaled": 1,
+          "appearances": [
+            {
+              "list_id": "stereogum-song",
+              "rank": 10,
+              "source_artist": "Sophia Stel",
+              "source_title": "I Do"
+            }
+          ],
+          "points": 1,
+          "rank": 62
+        },
+        {
+          "artist": "Tiffany Day",
+          "title": "EVERYTHING I'VE EVER WANTED",
+          "points_scaled": 1,
+          "appearances": [
+            {
+              "list_id": "fader-song",
+              "rank": 10,
+              "source_artist": "Tiffany Day",
+              "source_title": "EVERYTHING I'VE EVER WANTED"
+            }
+          ],
+          "points": 1,
+          "rank": 62
+        },
+        {
+          "artist": "Troye Sivan",
+          "title": "Embarrassingly",
+          "points_scaled": 1,
+          "appearances": [
+            {
+              "list_id": "slant-song",
+              "rank": 10,
+              "source_artist": "Troye Sivan",
+              "source_title": "Embarrassingly"
+            }
+          ],
+          "points": 1,
+          "rank": 62
+        },
+        {
+          "artist": "Wild Pink",
+          "title": "Round of Applause at the End of the World",
+          "points_scaled": 1,
+          "appearances": [
+            {
+              "list_id": "ourculture-song",
+              "rank": 10,
+              "source_artist": "Wild Pink",
+              "source_title": "Round of Applause at the End of the World"
+            }
+          ],
+          "points": 1,
+          "rank": 62
+        }
+      ]
+    },
+    {
+      "id": "norway_album",
+      "title": "Beste norske album – kritikerpilot",
+      "top": 5,
+      "source_lists": [
+        "popklikk-amundsen",
+        "popklikk-eriksen",
+        "popklikk-sveinsson",
+        "leffes-oyvind-no",
+        "gubberock-no"
+      ],
+      "source_families": 3,
+      "scale": 3,
+      "points_total": 45,
+      "rows": [
+        {
+          "artist": "Stein Torleif Bjella",
+          "title": "Velkomen skodde",
+          "points_scaled": 35,
+          "appearances": [
+            {
+              "list_id": "popklikk-amundsen",
+              "rank": 3,
+              "source_artist": "Stein Thorleif Bjella",
+              "source_title": "Velkommen skodde"
+            },
+            {
+              "list_id": "popklikk-eriksen",
+              "rank": 1,
+              "source_artist": "Stein Torleif Bjella",
+              "source_title": "Velkommen skodde"
+            },
+            {
+              "list_id": "leffes-oyvind-no",
+              "rank": 1,
+              "source_artist": "Stein Torleif Bjella",
+              "source_title": "Velkommen skodde"
+            },
+            {
+              "list_id": "gubberock-no",
+              "rank": 2,
+              "source_artist": "Stein Torleif Bjella",
+              "source_title": "Velkomen skodde"
+            }
+          ],
+          "points": 11.666666666666666,
+          "rank": 1
+        },
+        {
+          "artist": "Sondre Lerche",
+          "title": "Acrobats",
+          "points_scaled": 17,
+          "appearances": [
+            {
+              "list_id": "popklikk-amundsen",
+              "rank": 1,
+              "source_artist": "Sondre Lerche",
+              "source_title": "Acrobats"
+            },
+            {
+              "list_id": "leffes-oyvind-no",
+              "rank": 2,
+              "source_artist": "Sondre Lerche",
+              "source_title": "Acrobats"
+            }
+          ],
+          "points": 5.666666666666667,
+          "rank": 2
+        },
+        {
+          "artist": "Trond Granlund og Terje Norum",
+          "title": "Aleine i skauen",
+          "points_scaled": 15,
+          "appearances": [
+            {
+              "list_id": "gubberock-no",
+              "rank": 1,
+              "source_artist": "Trond Granlund og Terje Norum",
+              "source_title": "Aleine i skauen"
+            }
+          ],
+          "points": 5,
+          "rank": 3
+        },
+        {
+          "artist": "Silver Lining",
+          "title": "Bygones",
+          "points_scaled": 11,
+          "appearances": [
+            {
+              "list_id": "popklikk-amundsen",
+              "rank": 4,
+              "source_artist": "Silver Lining",
+              "source_title": "Bygones"
+            },
+            {
+              "list_id": "leffes-oyvind-no",
+              "rank": 3,
+              "source_artist": "Silver Lining",
+              "source_title": "Bygones"
+            }
+          ],
+          "points": 3.6666666666666665,
+          "rank": 4
+        },
+        {
+          "artist": "Martine Haugen",
+          "title": "Hardships and Hope",
+          "points_scaled": 9,
+          "appearances": [
+            {
+              "list_id": "leffes-oyvind-no",
+              "rank": 5,
+              "source_artist": "Martine Haugen",
+              "source_title": "Hardships and Hope"
+            },
+            {
+              "list_id": "gubberock-no",
+              "rank": 4,
+              "source_artist": "Martine Haugen",
+              "source_title": "Hardships and Hope"
+            }
+          ],
+          "points": 3,
+          "rank": 5
+        },
+        {
+          "artist": "Yngve Fritjof Kristiansen",
+          "title": "Where A Thousand Rivers Meet",
+          "points_scaled": 9,
+          "appearances": [
+            {
+              "list_id": "gubberock-no",
+              "rank": 3,
+              "source_artist": "Yngve Fritjof Kristiansen",
+              "source_title": "Where A Thousand Rivers Meet"
+            }
+          ],
+          "points": 3,
+          "rank": 5
+        },
+        {
+          "artist": "Sigrid Moldestad",
+          "title": "Vegane vi vandrar",
+          "points_scaled": 6,
+          "appearances": [
+            {
+              "list_id": "leffes-oyvind-no",
+              "rank": 4,
+              "source_artist": "Sigrid Moldestad",
+              "source_title": "Vegane vi vandrar"
+            }
+          ],
+          "points": 2,
+          "rank": 7
+        },
+        {
+          "artist": "Reolô",
+          "title": "Følgefeil",
+          "points_scaled": 5,
+          "appearances": [
+            {
+              "list_id": "popklikk-sveinsson",
+              "rank": 1,
+              "source_artist": "Reolô",
+              "source_title": "Følgefeil"
+            }
+          ],
+          "points": 1.6666666666666667,
+          "rank": 8
+        },
+        {
+          "artist": "Embla and the Karidotters",
+          "title": "The Fool",
+          "points_scaled": 4,
+          "appearances": [
+            {
+              "list_id": "popklikk-sveinsson",
+              "rank": 2,
+              "source_artist": "Embla and the Karidotters",
+              "source_title": "The Fool"
+            }
+          ],
+          "points": 1.3333333333333333,
+          "rank": 9
+        },
+        {
+          "artist": "Roar Nilssen og Pål Angelskår",
+          "title": "At My Best I Feel Bottomless",
+          "points_scaled": 4,
+          "appearances": [
+            {
+              "list_id": "popklikk-amundsen",
+              "rank": 2,
+              "source_artist": "Roar Nilssen og Pål Angelskår",
+              "source_title": "At My Best I Feel Bottomless"
+            }
+          ],
+          "points": 1.3333333333333333,
+          "rank": 9
+        },
+        {
+          "artist": "Unnveig Aas",
+          "title": "Amused By A Muse/Salt Water Blues",
+          "points_scaled": 4,
+          "appearances": [
+            {
+              "list_id": "popklikk-eriksen",
+              "rank": 2,
+              "source_artist": "Unnveig Aas",
+              "source_title": "Amused By A Muse/Salt Water Blues"
+            }
+          ],
+          "points": 1.3333333333333333,
+          "rank": 9
+        },
+        {
+          "artist": "Kanaan",
+          "title": "Kanaan",
+          "points_scaled": 3,
+          "appearances": [
+            {
+              "list_id": "popklikk-sveinsson",
+              "rank": 3,
+              "source_artist": "Kanaan",
+              "source_title": "Kanaan"
+            }
+          ],
+          "points": 1,
+          "rank": 12
+        },
+        {
+          "artist": "Morten Abel",
+          "title": "Full Of Dreams",
+          "points_scaled": 3,
+          "appearances": [
+            {
+              "list_id": "popklikk-eriksen",
+              "rank": 3,
+              "source_artist": "Morten Abel",
+              "source_title": "Full Of Dreams"
+            }
+          ],
+          "points": 1,
+          "rank": 12
+        },
+        {
+          "artist": "Trine Harbak",
+          "title": "Ulvetid",
+          "points_scaled": 3,
+          "appearances": [
+            {
+              "list_id": "gubberock-no",
+              "rank": 5,
+              "source_artist": "Trine Harbak",
+              "source_title": "Ulvetid"
+            }
+          ],
+          "points": 1,
+          "rank": 12
+        },
+        {
+          "artist": "Marte Eberson",
+          "title": "Lights From The Ocean",
+          "points_scaled": 2,
+          "appearances": [
+            {
+              "list_id": "popklikk-eriksen",
+              "rank": 4,
+              "source_artist": "Marte Eberson",
+              "source_title": "Lights From The Ocean"
+            }
+          ],
+          "points": 0.6666666666666666,
+          "rank": 15
+        },
+        {
+          "artist": "Norma",
+          "title": "Country Catering",
+          "points_scaled": 2,
+          "appearances": [
+            {
+              "list_id": "popklikk-sveinsson",
+              "rank": 4,
+              "source_artist": "Norma",
+              "source_title": "Country Catering"
+            }
+          ],
+          "points": 0.6666666666666666,
+          "rank": 15
+        },
+        {
+          "artist": "Bendik Brænne",
+          "title": "Banos",
+          "points_scaled": 1,
+          "appearances": [
+            {
+              "list_id": "popklikk-amundsen",
+              "rank": 5,
+              "source_artist": "Bendik Brænne",
+              "source_title": "Banos"
+            }
+          ],
+          "points": 0.3333333333333333,
+          "rank": 17
+        },
+        {
+          "artist": "Johanna Reine-Nilsen",
+          "title": "Another Joan",
+          "points_scaled": 1,
+          "appearances": [
+            {
+              "list_id": "popklikk-eriksen",
+              "rank": 5,
+              "source_artist": "Johanna Reine-Nilsen",
+              "source_title": "Another Joan"
+            }
+          ],
+          "points": 0.3333333333333333,
+          "rank": 17
+        },
+        {
+          "artist": "Torgeir Waldemar og Abildsø Spelemannslag",
+          "title": "Live at Riksscena",
+          "points_scaled": 1,
+          "appearances": [
+            {
+              "list_id": "popklikk-sveinsson",
+              "rank": 5,
+              "source_artist": "Torgeir Waldemar og Abildsø Spelemannslag",
+              "source_title": "Live at Riksscena"
+            }
+          ],
+          "points": 0.3333333333333333,
+          "rank": 17
+        }
+      ]
+    },
+    {
+      "id": "audience_album",
+      "title": "Beste album – leseravstemninger",
+      "top": 10,
+      "source_lists": [
+        "pitchfork-audience-album",
+        "stereogum-audience-album"
+      ],
+      "source_families": 2,
+      "scale": 1,
+      "points_total": 110,
+      "rows": [
+        {
+          "artist": "Olivia Rodrigo",
+          "title": "you seem pretty sad for a girl so in love",
+          "points_scaled": 20,
+          "appearances": [
+            {
+              "list_id": "pitchfork-audience-album",
+              "rank": 1,
+              "source_artist": "Olivia Rodrigo",
+              "source_title": "you seem pretty sad for a girl so in love"
+            },
+            {
+              "list_id": "stereogum-audience-album",
+              "rank": 1,
+              "source_artist": "Olivia Rodrigo",
+              "source_title": "you seem pretty sad for a girl so in love"
+            }
+          ],
+          "points": 20,
+          "rank": 1
+        },
+        {
+          "artist": "Slayyyter",
+          "title": "WOR$T GIRL IN AMERICA",
+          "points_scaled": 16,
+          "appearances": [
+            {
+              "list_id": "pitchfork-audience-album",
+              "rank": 4,
+              "source_artist": "Slayyyter",
+              "source_title": "WOR$T GIRL IN AMERICA"
+            },
+            {
+              "list_id": "stereogum-audience-album",
+              "rank": 2,
+              "source_artist": "Slayyyter",
+              "source_title": "WOR$T GIRL IN AMERICA"
+            }
+          ],
+          "points": 16,
+          "rank": 2
+        },
+        {
+          "artist": "Phoebe Bridgers",
+          "title": "Lost Weekend",
+          "points_scaled": 13,
+          "appearances": [
+            {
+              "list_id": "pitchfork-audience-album",
+              "rank": 3,
+              "source_artist": "Phoebe Bridgers",
+              "source_title": "Lost Weekend"
+            },
+            {
+              "list_id": "stereogum-audience-album",
+              "rank": 6,
+              "source_artist": "Phoebe Bridgers",
+              "source_title": "Lost Weekend"
+            }
+          ],
+          "points": 13,
+          "rank": 3
+        },
+        {
+          "artist": "underscores",
+          "title": "U",
+          "points_scaled": 10,
+          "appearances": [
+            {
+              "list_id": "pitchfork-audience-album",
+              "rank": 5,
+              "source_artist": "underscores",
+              "source_title": "U"
+            },
+            {
+              "list_id": "stereogum-audience-album",
+              "rank": 7,
+              "source_artist": "underscores",
+              "source_title": "U"
+            }
+          ],
+          "points": 10,
+          "rank": 4
+        },
+        {
+          "artist": "Tinashe",
+          "title": "Popstar",
+          "points_scaled": 9,
+          "appearances": [
+            {
+              "list_id": "pitchfork-audience-album",
+              "rank": 2,
+              "source_artist": "Tinashe",
+              "source_title": "Popstar"
+            }
+          ],
+          "points": 9,
+          "rank": 5
+        },
+        {
+          "artist": "Boards of Canada",
+          "title": "Inferno",
+          "points_scaled": 8,
+          "appearances": [
+            {
+              "list_id": "pitchfork-audience-album",
+              "rank": 10,
+              "source_artist": "Boards of Canada",
+              "source_title": "Inferno"
+            },
+            {
+              "list_id": "stereogum-audience-album",
+              "rank": 4,
+              "source_artist": "Boards Of Canada",
+              "source_title": "Inferno"
+            }
+          ],
+          "points": 8,
+          "rank": 6
+        },
+        {
+          "artist": "Ratboys",
+          "title": "Singin’ To An Empty Chair",
+          "points_scaled": 8,
+          "appearances": [
+            {
+              "list_id": "stereogum-audience-album",
+              "rank": 3,
+              "source_artist": "Ratboys",
+              "source_title": "Singin’ To An Empty Chair"
+            }
+          ],
+          "points": 8,
+          "rank": 6
+        },
+        {
+          "artist": "Madonna",
+          "title": "CONFESSIONS II",
+          "points_scaled": 7,
+          "appearances": [
+            {
+              "list_id": "pitchfork-audience-album",
+              "rank": 7,
+              "source_artist": "Madonna",
+              "source_title": "CONFESSIONS II"
+            },
+            {
+              "list_id": "stereogum-audience-album",
+              "rank": 8,
+              "source_artist": "Madonna",
+              "source_title": "Confessions II"
+            }
+          ],
+          "points": 7,
+          "rank": 8
+        },
+        {
+          "artist": "Westside Cowboy",
+          "title": "It Goes On",
+          "points_scaled": 6,
+          "appearances": [
+            {
+              "list_id": "stereogum-audience-album",
+              "rank": 5,
+              "source_artist": "Westside Cowboy",
+              "source_title": "It Goes On"
+            }
+          ],
+          "points": 6,
+          "rank": 9
+        },
+        {
+          "artist": "Charli xcx",
+          "title": "Music, Fashion, Film",
+          "points_scaled": 5,
+          "appearances": [
+            {
+              "list_id": "pitchfork-audience-album",
+              "rank": 6,
+              "source_artist": "Charli xcx",
+              "source_title": "Music, Fashion, Film"
+            }
+          ],
+          "points": 5,
+          "rank": 10
+        },
+        {
+          "artist": "Fontaines D.C.",
+          "title": "Dopamine Chamber",
+          "points_scaled": 3,
+          "appearances": [
+            {
+              "list_id": "pitchfork-audience-album",
+              "rank": 8,
+              "source_artist": "Fontaines D.C.",
+              "source_title": "Dopamine Chamber"
+            }
+          ],
+          "points": 3,
+          "rank": 11
+        },
+        {
+          "artist": "Cameron Winter",
+          "title": "Live at Carnegie Hall",
+          "points_scaled": 2,
+          "appearances": [
+            {
+              "list_id": "pitchfork-audience-album",
+              "rank": 9,
+              "source_artist": "Cameron Winter",
+              "source_title": "Live at Carnegie Hall"
+            }
+          ],
+          "points": 2,
+          "rank": 12
+        },
+        {
+          "artist": "PISS",
+          "title": "you made me / skin on linen",
+          "points_scaled": 2,
+          "appearances": [
+            {
+              "list_id": "stereogum-audience-album",
+              "rank": 9,
+              "source_artist": "PISS",
+              "source_title": "you made me / skin on linen"
+            }
+          ],
+          "points": 2,
+          "rank": 12
+        },
+        {
+          "artist": "This Is Lorelei",
+          "title": "The Singer In My Band",
+          "points_scaled": 1,
+          "appearances": [
+            {
+              "list_id": "stereogum-audience-album",
+              "rank": 10,
+              "source_artist": "This Is Lorelei",
+              "source_title": "The Singer In My Band"
+            }
+          ],
+          "points": 1,
+          "rank": 14
+        }
+      ]
+    },
+    {
+      "id": "audience_song",
+      "title": "Beste låter – leseravstemninger",
+      "top": 10,
+      "source_lists": [
+        "pitchfork-audience-song",
+        "stereogum-audience-song"
+      ],
+      "source_families": 2,
+      "scale": 1,
+      "points_total": 110,
+      "rows": [
+        {
+          "artist": "Olivia Rodrigo",
+          "title": "the cure",
+          "points_scaled": 19,
+          "appearances": [
+            {
+              "list_id": "pitchfork-audience-song",
+              "rank": 2,
+              "source_artist": "Olivia Rodrigo",
+              "source_title": "the cure"
+            },
+            {
+              "list_id": "stereogum-audience-song",
+              "rank": 1,
+              "source_artist": "Olivia Rodrigo",
+              "source_title": "The Cure"
+            }
+          ],
+          "points": 19,
+          "rank": 1
+        },
+        {
+          "artist": "Tinashe",
+          "title": "Melatonin",
+          "points_scaled": 17,
+          "appearances": [
+            {
+              "list_id": "pitchfork-audience-song",
+              "rank": 1,
+              "source_artist": "Tinashe",
+              "source_title": "Melatonin"
+            },
+            {
+              "list_id": "stereogum-audience-song",
+              "rank": 4,
+              "source_artist": "Tinashe",
+              "source_title": "Melatonin"
+            }
+          ],
+          "points": 17,
+          "rank": 2
+        },
+        {
+          "artist": "Slayyyter",
+          "title": "brand new chanel$",
+          "points_scaled": 13,
+          "appearances": [
+            {
+              "list_id": "pitchfork-audience-song",
+              "rank": 3,
+              "source_artist": "Slayyyter",
+              "source_title": "brand new chanel$"
+            },
+            {
+              "list_id": "stereogum-audience-song",
+              "rank": 6,
+              "source_artist": "Slayyyter",
+              "source_title": "Brand New Chanel$"
+            }
+          ],
+          "points": 13,
+          "rank": 3
+        },
+        {
+          "artist": "The War On Drugs",
+          "title": "Who's That",
+          "points_scaled": 9,
+          "appearances": [
+            {
+              "list_id": "stereogum-audience-song",
+              "rank": 2,
+              "source_artist": "The War On Drugs",
+              "source_title": "Who's That"
+            }
+          ],
+          "points": 9,
+          "rank": 4
+        },
+        {
+          "artist": "Westside Cowboy",
+          "title": "Kick Stones (The Boys)",
+          "points_scaled": 8,
+          "appearances": [
+            {
+              "list_id": "stereogum-audience-song",
+              "rank": 3,
+              "source_artist": "Westside Cowboy",
+              "source_title": "Kick Stones (The Boys)"
+            }
+          ],
+          "points": 8,
+          "rank": 5
+        },
+        {
+          "artist": "Slayyyter",
+          "title": "DANCE...",
+          "points_scaled": 7,
+          "appearances": [
+            {
+              "list_id": "pitchfork-audience-song",
+              "rank": 4,
+              "source_artist": "Slayyyter",
+              "source_title": "DANCE..."
+            }
+          ],
+          "points": 7,
+          "rank": 6
+        },
+        {
+          "artist": "Man/Woman/Chainsaw",
+          "title": "Nosedive",
+          "points_scaled": 6,
+          "appearances": [
+            {
+              "list_id": "stereogum-audience-song",
+              "rank": 5,
+              "source_artist": "Man/Woman/Chainsaw",
+              "source_title": "Nosedive"
+            }
+          ],
+          "points": 6,
+          "rank": 7
+        },
+        {
+          "artist": "Olivia Rodrigo",
+          "title": "stupid song",
+          "points_scaled": 6,
+          "appearances": [
+            {
+              "list_id": "pitchfork-audience-song",
+              "rank": 5,
+              "source_artist": "Olivia Rodrigo",
+              "source_title": "stupid song"
+            }
+          ],
+          "points": 6,
+          "rank": 7
+        },
+        {
+          "artist": "Charli xcx",
+          "title": "Camera",
+          "points_scaled": 5,
+          "appearances": [
+            {
+              "list_id": "pitchfork-audience-song",
+              "rank": 6,
+              "source_artist": "Charli xcx",
+              "source_title": "Camera"
+            }
+          ],
+          "points": 5,
+          "rank": 9
+        },
+        {
+          "artist": "Madonna",
+          "title": "Danceteria",
+          "points_scaled": 4,
+          "appearances": [
+            {
+              "list_id": "pitchfork-audience-song",
+              "rank": 7,
+              "source_artist": "Madonna",
+              "source_title": "Danceteria"
+            }
+          ],
+          "points": 4,
+          "rank": 10
+        },
+        {
+          "artist": "PISS",
+          "title": "blocking a scene you can't remember",
+          "points_scaled": 4,
+          "appearances": [
+            {
+              "list_id": "stereogum-audience-song",
+              "rank": 7,
+              "source_artist": "PISS",
+              "source_title": "blocking a scene you can't remember"
+            }
+          ],
+          "points": 4,
+          "rank": 10
+        },
+        {
+          "artist": "Grace Ives",
+          "title": "Stupid Bitches",
+          "points_scaled": 3,
+          "appearances": [
+            {
+              "list_id": "stereogum-audience-song",
+              "rank": 8,
+              "source_artist": "Grace Ives",
+              "source_title": "Stupid Bitches"
+            }
+          ],
+          "points": 3,
+          "rank": 12
+        },
+        {
+          "artist": "Phoebe Bridgers",
+          "title": "Lost Boys",
+          "points_scaled": 3,
+          "appearances": [
+            {
+              "list_id": "pitchfork-audience-song",
+              "rank": 8,
+              "source_artist": "Phoebe Bridgers",
+              "source_title": "Lost Boys"
+            }
+          ],
+          "points": 3,
+          "rank": 12
+        },
+        {
+          "artist": "@",
+          "title": "Autosmile",
+          "points_scaled": 2,
+          "appearances": [
+            {
+              "list_id": "stereogum-audience-song",
+              "rank": 9,
+              "source_artist": "@",
+              "source_title": "Autosmile"
+            }
+          ],
+          "points": 2,
+          "rank": 14
+        },
+        {
+          "artist": "underscores",
+          "title": "The Peace",
+          "points_scaled": 2,
+          "appearances": [
+            {
+              "list_id": "pitchfork-audience-song",
+              "rank": 9,
+              "source_artist": "underscores",
+              "source_title": "The Peace"
+            }
+          ],
+          "points": 2,
+          "rank": 14
+        },
+        {
+          "artist": "Kevin Morby",
+          "title": "Javelin",
+          "points_scaled": 1,
+          "appearances": [
+            {
+              "list_id": "stereogum-audience-song",
+              "rank": 10,
+              "source_artist": "Kevin Morby",
+              "source_title": "Javelin"
+            }
+          ],
+          "points": 1,
+          "rank": 16
+        },
+        {
+          "artist": "Phoebe Bridgers",
+          "title": "Bobby",
+          "points_scaled": 1,
+          "appearances": [
+            {
+              "list_id": "pitchfork-audience-song",
+              "rank": 10,
+              "source_artist": "Phoebe Bridgers",
+              "source_title": "Bobby"
+            }
+          ],
+          "points": 1,
+          "rank": 16
+        }
+      ]
+    }
+  ],
+  "canonical_aliases": [
+    {
+      "source": [
+        "Stein Thorleif Bjella – Velkommen skodde",
+        "Stein Torleif Bjella – Velkommen skodde"
+      ],
+      "canonical": "Stein Torleif Bjella – Velkomen skodde",
+      "evidence": "https://www.steintorleifbjella.no/skodda-tidende/sleppdato-27-3-2026"
+    },
+    {
+      "source": [
+        "Fontaines DC",
+        "Fontaines D.C."
+      ],
+      "canonical": "Fontaines D.C.",
+      "note": "Punktumvariant."
+    },
+    {
+      "source": [
+        "Olivia Rodrigo – you seem pretty sad for a girl so much in love"
+      ],
+      "canonical": "Olivia Rodrigo – You Seem Pretty Sad for a Girl So in Love",
+      "evidence": "https://erikvalebrokk.no/arets-beste-later-2026/",
+      "note": "Samme tredjealbum omtalt med korrekt tittel i låtlisten."
+    }
+  ],
+  "publication_date": "2026-12-26",
+  "data_cutoff": "2026-12-22",
+  "cover": {
+    "path": "Bilder/Artikler/2026-12-22-musikkaaret-2026.webp",
+    "credit": "KI-generert illustrasjon for Paradisavisa"
+  }
+}
