@@ -34,6 +34,19 @@ Kildelisten er et startpunkt, ikke en uttømmende liste. Loggfør utilgjengelige
 - [ ] Registrer alle reelle kandidater og oppfølgingsspor i kandidatregisteret, også når de ikke er blant de 8–15 prioriterte. Behold stabil ID ved oppdatering.
 - [ ] Redaktøren velger hvilke saker som skal videre til hovedavisa. Utvalg er ikke godkjenning. Ikke endre offentlig feed eller publiseringsstatus automatisk.
 
+## Obligatorisk notisbånd i hver nyhetsrunde
+
+Morgen- og ettermiddagsrunden, også i helger, skal alltid inkludere notisbåndet. Følg [notisrutinen](NOTISRUTINE.md) og bruk eksisterende notiser.json og sport-notiser.json der relevant, ikke et parallelt register.
+
+- Kontroller aktive notiser, kilder, aktualitet, utløp og duplikater.
+- Finn nye korte, dokumenterte nyheter i alle kildeområder, særlig Oslo, Norge og verden.
+- Oppdater eksisterende notiser ved nye fakta; arkiver eller ta ut utdaterte notiser etter gjeldende rutine.
+- Klargjør og publiser individuelt kontrollerte og godkjente notiser uavhengig av hovedartiklene.
+- Kontroller offentlig notisbånd etter utrulling.
+- Rapportér antall nye, oppdaterte, utløpte og aktive notiser, siste kontrolltid og eventuelle kilde- eller publiseringsfeil. Hvis ingen nye saker kvalifiserer, rapportér dette eksplisitt; ikke konstruer nyheter.
+
+En nyhetsrunde er ikke ferdig før notisbåndet er kontrollert og resultatet rapportert. Ved blokkert oppdatering skal runden merkes ufullstendig.
+
 ## Rapportformat
 For hver kandidat: stabil hendelsesnøkkel, foreslått tittel, kategori, sjanger, hendelsesdato, kildedato, fakta, hvorfor saken angår leseren, direkte kildelenker, status (bekreftet / delvis / uavklart), prioritet og neste journalistiske steg. Rapporter dessuten hvilke kildeområder som ble sjekket, hva som ikke kunne kontrolleres, og hva som følges opp neste gang.
 
