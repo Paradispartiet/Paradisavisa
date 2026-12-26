@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-12-22",
+  "policy": "Konservativ prosjektport, ikke en juridisk konklusjon: offentlig metadata kan registreres, men systematisk måling avventer tilgangs- og rettighetsavklaring når vilkår er uklare. Ingen bruk av stage, cache som alternativ til påvist sperre, innlogging eller omgåelse. Alle kilder nedenfor er utenfor det aktive måleutvalget.",
+  "outlets": [
+    {
+      "medium": "VG",
+      "status": "permission_pending",
+      "source": "https://support.vg.no/s/abonnementsvilkar",
+      "evidence": "Felles vilkår gyldige fra mai 2026 inkluderer VG og har restriksjon på TDM for abonnement.",
+      "next": "Avklar uttrykkelig tillatelse til avgrenset analyse av åpne meningsartikler."
+    },
+    {
+      "medium": "Aftenposten",
+      "status": "permission_pending",
+      "source": "https://kundeservice.aftenposten.no/s/abonnementsvilkar?x_domain_id=f2d65410-9d37-4a6c-9b4c-bea0f61b2086",
+      "evidence": "Punkt 7 avgrenser abonnementsbruk til ordinær lesning og forbeholder TDM og teknisk utnyttelse.",
+      "next": "Avklar anvendelse på åpne artikler og eventuell tillatelse."
+    },
+    {
+      "medium": "Bergens Tidende",
+      "status": "permission_pending",
+      "source": "https://support.vg.no/s/abonnementsvilkar",
+      "evidence": "Felles Schibsted-vilkår navngir Bergens Tidende; anvendelse på åpent innhold uavklart.",
+      "next": "Avklar uttrykkelig tillatelse før systematisk måling."
+    },
+    {
+      "medium": "Dagbladet",
+      "status": "source_access_unverified",
+      "source": "https://www.dagbladet.no/meninger/",
+      "evidence": "Originaldomene blokkert for webinnhenting (robots.txt); søkeresultater fra stage-domene er ikke verifiserte originalkilder.",
+      "next": "Avklar originaltilgang og relevante bruksvilkår; ikke bruk stage som erstatning."
+    }
+  ],
+  "measured": 0
+}
