@@ -2,6 +2,51 @@
   "versjon": 1,
   "artikler": [
     {
+      "id": "nar-kunnskapen-blir-underholdning",
+      "tittel": "Når kunnskapen blir underholdning",
+      "kategori": "Forskning · Analyse",
+      "status": "publisert",
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "publisert": true,
+      "artikkel": "artikler/2026-12-26-nar-kunnskapen-blir-underholdning.html",
+      "bilde": "Bilder/Artikler/2026-12-26-nar-kunnskapen-blir-underholdning.webp",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-26-nar-kunnskapen-blir-underholdning.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Viser en seer som følger en overbevisende skjermforklaring.",
+            "opphav": "Original KI-generert redaksjonell illustrasjon for Paradisavisa",
+            "sha256": "549243e76627435450c8cf30713bcb66ebbbf6390186f8b8dbe1226fdc562426"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-26-nar-kunnskapen-blir-underholdning-illustrasjon-1.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Viser arbeidet med å prøve og revidere forklaringer selv.",
+            "opphav": "Original KI-generert redaksjonell illustrasjon for Paradisavisa",
+            "sha256": "b88615b89fb65eeaeed05dab2bec1d5e61d3e3195ee8ffde17ccdc11dee90d20"
+          }
+        ],
+        "statistikk": {
+          "status": "dokumentert",
+          "anker": "studiegrunnlag",
+          "begrunnelse": "Originalstudien fra 2019 oppgir 149 deltakere i hovedforsøket over to fysikkurs. Tabellen sammenligner studienes spørsmål og avgrensninger.",
+          "kilder": [
+            "https://www.saltise.ca/wp-content/uploads/2019/09/Kelly-Miller_Measuring-actual-learning-versus-feeling-of-learning-in-response-to-being-actively-engaged-in-the-classroom.pdf"
+          ]
+        }
+      },
+      "publisert_dato": "2026-12-26",
+      "publisert_url": "artikler/2026-12-26-nar-kunnskapen-blir-underholdning.html",
+      "geografi": "utenriks",
+      "strom": "Forskningshjul.json",
+      "ingress": "Forklaringen er elegant. Eksemplene sitter. Vi nikker mens vi ser på. Men hva klarer vi å forklare når skjermen blir svart?"
+    },
+    {
       "id": "hvem-bestemmer-rytmen-i-livet-ditt",
       "tittel": "Hvem bestemmer rytmen i livet ditt?",
       "kategori": "Forskning · Analyse",
