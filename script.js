@@ -1734,8 +1734,47 @@ function tegnNotisDetalj(container, notis) {
   const kilder = document.createElement("div");
   kilder.className = "notis-detalj-kilder";
   const kildeTittel = document.createElement("strong");
-  kildeTittel.textContent = "Kilde";
-  kilder.append(kildeTittel, lagNotisKildelenke(notis));
+  kildeTittel.textContent = "Kilder";
+  kilder.append(kildeTittel);
+  const visLenker = (holder, entries, seen) => {
+    const list = document.createElement("ul");
+    for (const entry of entries) {
+      try {
+        const url = new URL(entry.url);
+        if (url.protocol !== "https:" || seen.has(url.href)) continue;
+        seen.add(url.href);
+        const li = document.createElement("li");
+        const link = document.createElement("a");
+        link.href = url.href;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = String(entry.name || url.hostname);
+        li.append(link);
+        if (entry.date) li.append(document.createTextNode(" · " + String(entry.date)));
+        list.append(li);
+      } catch {}
+    }
+    if (list.children.length) holder.append(list);
+    return list.children.length;
+  };
+  const seen = new Set();
+  const sources = Array.isArray(notis.sources) ? notis.sources : [];
+  visLenker(kilder, sources, seen);
+  const original = notisOriginalkilde(notis);
+  if (!original || !seen.has(original.href)) {
+    kilder.append(lagNotisKildelenke(notis));
+    if (original) seen.add(original.href);
+  }
+  const mer = document.createElement("div");
+  const merTittel = document.createElement("strong");
+  merTittel.textContent = "Les mer";
+  mer.append(merTittel);
+  if (!visLenker(mer, Array.isArray(notis.furtherReading) ? notis.furtherReading : [], seen)) {
+    const melding = document.createElement("p");
+    melding.textContent = "Ingen ytterligere leselenker registrert.";
+    mer.append(melding);
+  }
+  kilder.append(mer);
 
   container.append(metadata, overskrift, lagNotisBilde(notis, true), innhold, kilder);
   if (!isNotisAktuell(notis)) {
