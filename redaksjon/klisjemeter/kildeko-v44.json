@@ -1,0 +1,43 @@
+{
+  "version": 44,
+  "date": "2026-12-26",
+  "status": "discovery_only",
+  "measured": 0,
+  "access_policy": "open_only",
+  "blockers": {
+    "VG": "Fullstendighet og analysetillatelse for åpne artikler ikke avklart.",
+    "Dagbladet": "Originaldomene blokkert av robots.txt; ingen omgåelse."
+  },
+  "candidates": [
+    {
+      "url": "https://www.vg.no/nyheter/i/n1qQkB/noedvendig-aa-sette-en-grense",
+      "title": "Nødvendig å sette en grense",
+      "genre": "Leder",
+      "status": "pending_verification"
+    },
+    {
+      "url": "https://www.vg.no/nyheter/i/zO0R9q/helt-uakseptabelt",
+      "title": "Helt uakseptabelt",
+      "genre": "Leder",
+      "status": "pending_verification"
+    },
+    {
+      "url": "https://www.vg.no/nyheter/i/QJgyAq/leder-partiene-maa-ta-dette-paa-alvor",
+      "title": "Trusler og fyllekjøring? Skjerpings!",
+      "genre": "Leder",
+      "status": "pending_verification"
+    },
+    {
+      "url": "https://www.vg.no/nyheter/i/63L9o0/vg-mener-et-tungt-ansvar-hviler-paa-vinneren",
+      "title": "Et tungt ansvar hviler på vinneren",
+      "genre": "Leder",
+      "status": "pending_verification"
+    },
+    {
+      "url": "https://www.vg.no/nyheter/i/8qzO2w/hans-petter-sjoeli-mer-sannsynlig-at-stoere-overlever-som-partileder-og-statsminister",
+      "title": "Opprøret som møtte virkeligheten",
+      "genre": "Kommentar",
+      "status": "pending_verification"
+    }
+  ]
+}
