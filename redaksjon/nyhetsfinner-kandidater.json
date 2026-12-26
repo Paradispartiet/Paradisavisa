@@ -25,6 +25,11 @@
       "id": "2026-12-23-bredere-sok",
       "date": "2026-12-23",
       "note": "Tolv nye tips etter bredere søk i flere fagfelt. Kildene er foreløpige, uavhengig kontroll gjenstår. Ingen nye tekstutkast eller publisering."
+    },
+    {
+      "id": "2026-12-26-kildeoppfolging",
+      "date": "2026-12-26",
+      "note": "Lagt til originalstudier og faglig bakgrunn for tre kandidater. Uavhengig redaksjonell kontroll gjenstår."
     }
   ],
   "candidates": [
@@ -951,14 +956,17 @@
       "round": "2026-12-23-bredere-sok",
       "kind": "kandidat",
       "verification": "delvis",
-      "next": "Sjekk forskriftsteksten og innhent faglig vurdering av vilkårene.",
+      "next": "IARC og STAMI gir faglig bakgrunn. Kontroller forskriftsordlyd og erstatningsvilkår før skriving.",
       "sources": [
-        "https://www.regjeringen.no/no/aktuelt/kreft-i-brann-og-feieryrkene-tas-som-et-hurtigspor-inn-pa-dagens-yrkessykdomsliste/id3198346/"
+        "https://www.regjeringen.no/no/aktuelt/kreft-i-brann-og-feieryrkene-tas-som-et-hurtigspor-inn-pa-dagens-yrkessykdomsliste/id3198346/",
+        "https://www.iarc.who.int/faq/iarc-monographs-evaluate-the-carcinogenicity-of-occupational-exposure-as-a-firefighter/",
+        "https://stami.no/prosjekt/kreftrisiko-blant-brannmenn/"
       ],
       "publication": "ikke publisert",
       "facts": "Regjeringen opplyser at sju diagnoser tas inn fra 1. januar 2027. Årsakssammenheng med yrkeseksponering er et vilkår.",
       "roundHistory": [
-        "2026-12-23-bredere-sok"
+        "2026-12-23-bredere-sok",
+        "2026-12-26-kildeoppfolging"
       ],
       "sourceDate": "2026-12-21"
     },
@@ -971,14 +979,16 @@
       "round": "2026-12-23-bredere-sok",
       "kind": "kandidat",
       "verification": "delvis",
-      "next": "Les originalstudien og intervju forskere og tradisjonsbryggere.",
+      "next": "Studien ble publisert 27. august 2026. Desemberomtalen er oppfølging. Innhent uavhengig fagvurdering og intervju tradisjonsbryggere.",
       "sources": [
-        "https://cbu.w.uib.no/2026/12/14/study-norwegian-farmhouse-yeast-may-be-among-the-worlds-oldest-domesticated-yeast-lineages/"
+        "https://cbu.w.uib.no/2026/12/14/study-norwegian-farmhouse-yeast-may-be-among-the-worlds-oldest-domesticated-yeast-lineages/",
+        "https://doi.org/10.1093/gbe/evag220"
       ],
       "publication": "ikke publisert",
       "facts": "Genomanalyse av 64 gjærisolater fra 25 tradisjonelle kulturer tyder på tidlig avvikende slektslinjer. Dagens kulturer er ikke dokumentert flere tusen år gamle.",
       "roundHistory": [
-        "2026-12-23-bredere-sok"
+        "2026-12-23-bredere-sok",
+        "2026-12-26-kildeoppfolging"
       ],
       "sourceDate": "2026-12-14"
     },
@@ -991,14 +1001,16 @@
       "round": "2026-12-23-bredere-sok",
       "kind": "kandidat",
       "verification": "delvis",
-      "next": "Kontroller dateringen og tolkningen mot originalartikkelen og en uavhengig arkeolog.",
+      "next": "Max Planck omtaler samme studie, ikke en uavhengig bekreftelse. Innhent uavhengig arkeologisk vurdering.",
       "sources": [
-        "https://pubmed.ncbi.nlm.nih.gov/43148031/"
+        "https://pubmed.ncbi.nlm.nih.gov/43148031/",
+        "https://www.gea.mpg.de/258279/oldest-known-incense"
       ],
       "publication": "ikke publisert",
       "facts": "En studie identifiserer rester av aromatiske planter i et monumentalt steinbygg i Arabia, knyttet til trekull datert til 4938–4728 f.Kr.",
       "roundHistory": [
-        "2026-12-23-bredere-sok"
+        "2026-12-23-bredere-sok",
+        "2026-12-26-kildeoppfolging"
       ],
       "sourceDate": "2026-12-22"
     },
