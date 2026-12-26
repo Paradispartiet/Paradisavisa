@@ -143,3 +143,7 @@ og kontrollert offentlig visning etter merge.
 ## 6. Illustrasjonsbilder for notiser
 
 Alle notiser skal ha bilde i oversikten og på sin egen notisside, ikke i det rullende notisbåndet. Bruk helst et særskilt motiv for saken, med avklarte rettigheter og korrekt beskrivelse. Lokale bilder legges i `bilder/notiser/` og registreres i `image` med feltene `src`, `type` (foto eller illustrasjon), `alt`, `caption` og `credit`. Merk genererte motiver som illustrasjoner, aldri dokumentarfoto. Ikke fremstille hypotetiske hendelser som faktiske bilder. Eldre saker og saker uten ferdig motiv får en tydelig merket symbolsk kategoriillustrasjon. Denne er en reserve, ikke en erstatning for individuell bildeproduksjon. Behold originalkilde og publiseringsdato.
+
+## 7. Obligatoriske kilder og videre lesing
+
+Alle notiser skal ha navngitte kilder med direkte HTTPS-lenker til dokumentasjonen, samt relevante lenker til videre lesing. Bruk `url` for hovedkilden og `sources` for navngitte dokumentasjonskilder. Registrer videre lesing separat i `furtherReading` som en liste med `name` og `url`. Oppgi kildedato der den er kjent. Prioriter originalkilder og uavhengig bekreftelse der det er relevant. Ikke konstruer lenker eller fyll inn irrelevante lenker. Manglende dokumentasjon må utbedres før ny publisering. Gjennomgå eldre notiser uten å endre opprinnelig publiseringsdato. På notissiden skal kilder og videre lesing være tydelig atskilt og klikkbare; selve notisbåndet skal fortsatt være kompakt.
