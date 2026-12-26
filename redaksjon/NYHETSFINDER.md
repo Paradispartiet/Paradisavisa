@@ -64,3 +64,7 @@ Arbeidsutkast inneholder tomme skrivefelt, separat kildegrunnlag og avkryssing f
 ### Utkast direkte i Nyhetsfinner (2.5.1)
 
 Velg saker, åpne arbeidskøen og trykk «Kontroller og klargjør utkast». Nettleseren leser ferske versjoner av de tre offentlige registrene uten å sende valg eller utkast til serveren. Forhåndsvisningen skiller klargjorte utkast fra oppfølgingssaker. «Last ned utkastspakke» gir det samme private JSON-skjemaet som kommandolinjeverktøyet, inkludert årsaker til sperrede, endrede og fjernede kandidater. Endres utvalget, må kontrollen kjøres på nytt. Ved nett- eller registerfeil klargjøres ingen utkast. Dette er ikke et sikkert delt redaksjonsrom: arbeidsfilen må oppbevares privat, og redaksjonell kildekontroll og godkjenning er fortsatt nødvendig.
+
+### Obligatorisk notisrunde (2.6)
+
+Ved hver morgen- og ettermiddagsrunde, også i helgene, skal redaksjonen kontrollere det eksisterende `notiser.json`, finne nye notiskandidater, kontrollere kilder og dubletter, oppdatere eksisterende notiser og vurdere utdaterte oppføringer etter notisrutinen. Ferdige notiser behandles uavhengig av hovedartiklene, med individuell kildekontroll og redaksjonell godkjenning. Kontroller deretter notisbåndet på forsiden. Rapporten skal angi nye, oppdaterte, utgåtte og publiserte notiser samt tidspunkt for kontroll og eventuelle blokkeringer. Ingen runde regnes som fullført uten dokumentert notiskontroll, også når ingen endringer er nødvendige. Ikke opprett et parallelt register eller publiser uverifiserte kandidater.
