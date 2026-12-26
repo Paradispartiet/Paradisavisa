@@ -1,0 +1,420 @@
+{
+  "schema": "paradisavisa.atlas-claim-review.v1",
+  "checked_at": "2026-12-23",
+  "base_commit": "75f7009363e3f2ac512adbac5d58bd9be935357b",
+  "registry_blob_sha": "3c9681596e0468d97d32ec35bcbaec134fe3f7c3",
+  "statistics_blob_sha": "fc8008811090f05aaaf8c22914f41811328314aa",
+  "scope": "queue_candidates_476_to_500",
+  "review_method": "Direkte tekstlesing av SSB, regjeringen, NVE, RSF, IFAB, RSSSF og EU-kommisjonen. EU-forordningen er også kontrollert mot EUR-Lex.",
+  "limitations": [
+    "Ingen originale nettresponsbytes eller SHA-256.",
+    "Ingen fullstendig cellekontroll av statistikkserier.",
+    "Ingen rettighetskontroll, AHA-motorkall eller redaksjonell godkjenning.",
+    "Datering av petroleumsskattesatsene krever egen kontroll."
+  ],
+  "entries": [
+    {
+      "candidate_id": "samfunnsatlas:nettmarkedsplass-forbrukerkontakt",
+      "claim_at_review": "Artikkel 22 nr. 2 krever et kontaktpunkt for rask, direkte kommunikasjon med forbrukere om produktsikkerhet, adskilt som plikt fra myndighetskontakt etter nr. 1.",
+      "source_urls": [
+        "https://regelex.com/legislation/02023R0988-20260529/art_22",
+        "https://eur-lex.europa.eu/eli/reg/2023/988"
+      ],
+      "anchor": "Art. 22 nr. 2",
+      "assessment": "Kontaktpunktet for forbrukere er en egen plikt fra kontaktpunktet for myndigheter.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:nettmarkedsplass-produktinformasjon",
+      "claim_at_review": "Artikkel 22 nr. 9 krever en løsning som lar selgere angi produsentopplysninger, eventuell ansvarlig person i EU, produktidentifikasjon og relevant sikkerhetsinformasjon.",
+      "source_urls": [
+        "https://regelex.com/legislation/02023R0988-20260529/art_22",
+        "https://eur-lex.europa.eu/eli/reg/2023/988"
+      ],
+      "anchor": "Art. 22 nr. 9",
+      "assessment": "Bestemmelsen angir informasjon som skal kunne oppgis i tilbudet.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:nr-produktivitet-boligtjenester",
+      "claim_at_review": "Beregnet produksjon fra selveide boliger har per definisjon ingen arbeidsinnsats. Manglende produktivitetsrater i arkivtabellene er ikke nullvekst.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer"
+      ],
+      "anchor": "SSB L87 og L94",
+      "assessment": "Beregnet boligproduksjon har ingen arbeidsinnsats. Fravær av rate kan ikke tolkes som nullvekst.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:nr-produktivitet-grunnrente",
+      "claim_at_review": "Utvinning av olje og gass påvirkes av verdien av naturressursene. SSBs særberegninger av produktivitet utelater derfor denne aktiviteten.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer"
+      ],
+      "anchor": "SSB L86",
+      "assessment": "SSB utelater olje- og gassutvinning fra særberegningene på grunn av grunnrente.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:nr-produktivitet-indeksmetode",
+      "claim_at_review": "Særberegningene bruker logaritmiske vekstrater og Törnquist-indekser. De kan derfor avvike fra ordinære nasjonalregnskapstall.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer"
+      ],
+      "anchor": "SSB L94",
+      "assessment": "Logaritmiske vekstrater og Törnquist-indekser gir avvik fra ordinære tabeller.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:nr-produktivitet-usikkerhet",
+      "claim_at_review": "Produktivitetsratene arver måleusikkerhet i produksjons- og innsatsmålene; særlig oppdeling av tjenesteproduksjon i pris og volum er krevende.",
+      "source_urls": [
+        "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/artikler/produktivitetsberegninger-for-naeringer"
+      ],
+      "anchor": "SSB L105–106",
+      "assessment": "Måleusikkerhet i grunnlaget påvirker produktivitetstall. Tjenesters pris og volum er krevende å skille.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:nr-timeverk-kalender",
+      "claim_at_review": "Antall faktisk utførte timer påvirkes av skuddår og hvordan helligdager faller. En årlig endring er derfor ikke nødvendigvis en endring i normal arbeidstid.",
+      "source_urls": [
+        "https://www.ssb.no/a/metadata/conceptvariable/vardok/1794/nb"
+      ],
+      "anchor": "SSB metadata L134",
+      "assessment": "Skuddår og bevegelige helligdager påvirker utførte timeverk.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:petroleumsskatt-2026",
+      "claim_at_review": "Norskpetroleum.no oppgir per 4. desember 2026 en ordinær skattesats på 22 prosent, særskattesats på 71,8 prosent og samlet sats på 78 prosent etter fradrag for ordinær skatt i særskattegrunnlaget. Satsene kan ikke summeres direkte.",
+      "source_urls": [
+        "https://www.norskpetroleum.no/okonomi/statens-inntekter/"
+      ],
+      "anchor": "Norsk petroleum L154–155",
+      "assessment": "Ordinær sats er 22 prosent og særskatt 71,8 prosent. Fradraget gir samlet 78 prosent.",
+      "status": "partial",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:rsf-pressefrihet-indikatorer",
+      "claim_at_review": "RSFs metodebeskrivelse for 2026 skiller mellom politiske forhold, juridiske rammer, økonomiske forhold, sosiokulturelle forhold og sikkerhet. Indikatorene er forskjellige dimensjoner og må ikke forveksles med separate tellinger av drepte journalister.",
+      "source_urls": [
+        "https://rsf.org/en/methodology-used-compiling-world-press-freedom-index-2026"
+      ],
+      "anchor": "RSF metode L38 og L76",
+      "assessment": "Fem kontekstindikatorer beskrives i 2026-metoden.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:rsf-pressefrihetsindeks",
+      "claim_at_review": "Reportere uten grenser oppgir at organisasjonens pressefrihetsindeks har vært publisert årlig siden 2002. Indeksen er et sammenlignings- og påvirkningsverktøy, ikke en direkte opptelling av alle krenkelser av pressefriheten.",
+      "source_urls": [
+        "https://rsf.org/en/world-press-freedom-index"
+      ],
+      "anchor": "RSF indeks L300",
+      "assessment": "RSF oppgir årlig publisering siden 2002 og beskriver indeksen som et påvirkningsverktøy.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:safety-gate-markedstilsyn",
+      "claim_at_review": "Safety Gate gjør det mulig for EU-kommisjonen og nasjonale myndigheter å dele varsler raskt om farlige produkter på markedet.",
+      "source_urls": [
+        "https://commission.europa.eu/topics/business-and-industry/product-safety_en"
+      ],
+      "anchor": "EU-kommisjonen L34–38",
+      "assessment": "Safety Gate lar Kommisjonen og nasjonale myndigheter dele varsler raskt.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:spotpris-stroem",
+      "claim_at_review": "Spotprisen er markedsprisen på elektrisk kraft. Den bestemmes av tilbud og etterspørsel, og det er én slik pris innen hvert budområde for samme markedsperiode.",
+      "source_urls": [
+        "https://www.nve.no/energi/analyser-og-statistikk/kraftpriser-og-kraftsystemdata/",
+        "https://www.nve.no/reguleringsmyndigheten/kunde/stroem/dette-er-norgespris/forklaring-av-begreper/"
+      ],
+      "anchor": "NVE L253 og L259",
+      "assessment": "Spotpris er markedspris. Prisområder har en felles spotpris per periode.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:stroemprisomraader",
+      "claim_at_review": "Norge er delt inn i NO1 (Østlandet), NO2 (Sørlandet), NO3 (Midt-Norge), NO4 (Nord-Norge) og NO5 (Vestlandet). Markedsprisen kan variere mellom områdene.",
+      "source_urls": [
+        "https://www.nve.no/reguleringsmyndigheten/kunde/stroem/dette-er-norgespris/forklaring-av-begreper/"
+      ],
+      "anchor": "NVE L253",
+      "assessment": "NVE lister NO1–NO5 og beskriver mulige prisforskjeller.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:strukturelt-oljekorrigert-underskudd",
+      "claim_at_review": "Det strukturelle oljekorrigerte underskuddet er målet som vanligvis benyttes for bruk av oljepenger i statsbudsjettet. Det må skilles fra det faktiske oljekorrigerte underskuddet.",
+      "source_urls": [
+        "https://www.regjeringen.no/no/tema/okonomi-og-budsjett/statsbudsjett/ord-og-begreper-i-statsbudsjettet/strukturelt-oljekorrigert-budsjettunderskudd/id2860071/"
+      ],
+      "anchor": "Regjeringen L154–156",
+      "assessment": "Strukturelt underskudd er korrigert for konjunkturer og andre svingninger. Faktisk underskudd er et annet mål.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:utd-republisering-2025",
+      "claim_at_review": "SSB republiserte tall 1. juli 2026 etter at manglende fagprøver hadde ført til for lavt registrert utdanningsnivå for enkelte personer.",
+      "source_urls": [
+        "https://www.ssb.no/utdanning/utdanningsniva/statistikk/befolkningens-utdanningsniva"
+      ],
+      "anchor": "SSB L77",
+      "assessment": "Tall for 2025 ble republisert 1. juli 2026 etter korrigering av manglende fagprøver.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:utd-student-deduplisering",
+      "claim_at_review": "SSB teller studenten én gang selv ved flere registrerte aktiviteter. Høyere nivå og heltidsaktivitet er blant prioriteringskriteriene.",
+      "source_urls": [
+        "https://www.ssb.no/utdanning/hoyere-utdanning/statistikk/studenter-i-universitets-og-hogskoleutdanning"
+      ],
+      "anchor": "SSB L423–424",
+      "assessment": "Studenten registreres én gang, med blant annet nivå som prioriteringskriterium.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:utd-student-personvern",
+      "claim_at_review": "Fra 2025 kan små celler med én eller to personer avrundes til null eller tre når identifisering ellers er mulig. Det publiserte tallet bevares og skal ikke brukes til å utlede individuelle opplysninger.",
+      "source_urls": [
+        "https://www.ssb.no/utdanning/hoyere-utdanning/statistikk/studenter-i-universitets-og-hogskoleutdanning"
+      ],
+      "anchor": "SSB L452",
+      "assessment": "Fra 2025 avrundes enkelte celler med én eller to personer til null eller tre for personvern.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:utd-uh-lang",
+      "claim_at_review": "Nivågruppen omfatter utdanninger på mer enn fire år og forskerutdanning. Det er ikke et mål på antall studenter i utdanning nå.",
+      "source_urls": [
+        "https://www.ssb.no/utdanning/utdanningsniva/statistikk/befolkningens-utdanningsniva"
+      ],
+      "anchor": "SSB L300",
+      "assessment": "Lang universitets- og høgskoleutdanning omfatter mer enn fire år og forskerutdanning.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:utd-vgo-revidert",
+      "claim_at_review": "SSB har i 2026 endret produksjonsopplegget og publisert nye sammenlignbare serier for startkull 2014–2019. Eldre avsluttede serier skal ikke skjøtes ukritisk med disse.",
+      "source_urls": [
+        "https://www.ssb.no/utdanning/videregaende-utdanning/statistikk/gjennomforing-i-videregaende-opplaering/artikler/utvikling-i-gjennomforing-i-videregaende-opplaering"
+      ],
+      "anchor": "SSB L73–79",
+      "assessment": "Nye sammenlignbare serier dekker startkullene 2014–2019 etter gjennomgang i 2026.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:utd-vgo-skolefylke",
+      "claim_at_review": "Fylkesgrupperingen i tabell 3 gjelder skolefylke for gjennomføringskullet, med historiske fylkesnavn. Den er ikke uten videre sammenlignbar med nåværende bostedsfylke.",
+      "source_urls": [
+        "https://www.ssb.no/utdanning/videregaende-utdanning/statistikk/gjennomforing-i-videregaende-opplaering"
+      ],
+      "anchor": "SSB tabell 3 og L260",
+      "assessment": "Tabellen grupperer etter skolefylke. Historiske fylkesnavn vises for dette kullet.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-avspark-2025-26",
+      "claim_at_review": "Laget som slipper inn mål, tar avsparket. Bortsett fra spilleren som tar avsparket skal spillerne befinne seg på egen banehalvdel ved igangsetting.",
+      "source_urls": [
+        "https://www.theifab.com/laws/2025-26/the-start-and-restart-of-play/"
+      ],
+      "anchor": "IFAB Law 8 L693–710",
+      "assessment": "Laget som slipper inn mål tar avspark. Øvrige spillere skal være på egen halvdel.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-direkte-maal-dropp-2025-26",
+      "claim_at_review": "Etter dropp må ballen ha berørt minst to spillere for at scoring skal kunne godkjennes. Ellers blir igangsettingen målspark eller hjørnespark, avhengig av hvilket mål ballen går inn i.",
+      "source_urls": [
+        "https://www.theifab.com/laws/2025-26/the-start-and-restart-of-play/"
+      ],
+      "anchor": "IFAB Law 8 L743–755",
+      "assessment": "Etter dropp må ballen berøre to spillere før scoring kan godkjennes.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-hjoernespark-2025-26",
+      "claim_at_review": "Når ballen passerer mållinjen uten scoring etter siste berøring av forsvarende lag, er hjørnespark ordinær igangsetting. Regelutgaven har også særtilfeller for hjørnespark.",
+      "source_urls": [
+        "https://theifab.com/laws/2025-26/the-corner-kick/"
+      ],
+      "anchor": "IFAB Law 17 L693–695",
+      "assessment": "Hjørnespark følger siste berøring av forsvarende lag ved passering av mållinjen uten mål.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-vm-kvinner-1991-norge",
+      "claim_at_review": "Norge gikk videre fra gruppe A, slo Italia i kvartfinalen og Sverige i semifinalen. USA vant finalen 2–1.",
+      "source_urls": [
+        "https://www.rsssf.org/tablesw/wwc91f.html"
+      ],
+      "anchor": "RSSSF 1991, gruppe A og sluttspill",
+      "assessment": "Kampregisteret viser Norges vei til finalen og USAs seier 2–1.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-vm-kvinner-2023-gruppespill",
+      "claim_at_review": "Åtte firelagsgrupper ga 48 gruppekamper; de to beste lagene i hver gruppe gikk til åttedelsfinalene.",
+      "source_urls": [
+        "https://www.rsssf.org/tablesw/wwc2023f.html"
+      ],
+      "anchor": "RSSSF 2023, gruppene A–H",
+      "assessment": "Åtte grupper med fire lag gir 48 kamper. To lag fra hver gruppe går videre.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    }
+  ]
+}

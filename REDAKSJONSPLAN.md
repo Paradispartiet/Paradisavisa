@@ -52,7 +52,7 @@ For kortnyheter bruker vi samme redaksjonelle prinsipp: hver notis blir kontroll
 
 ## Redaksjonell arbeidskø
 
-- `utkast/artikler.json` er **den ene oversikten** over de individuelle utkastene. Den inneholder tittel, kategori, filbane, bilde, arbeidsmappens dato, status, faktasjekk og godkjenning.
+- `utkast/artikler.json` er **oversikten over eksisterende individuelle utkast**. Den inneholder tittel, kategori, filbane, bilde, arbeidsmappens dato, status, faktasjekk og godkjenning.
 - `utkast/index.html` viser denne artikkelkøen med søk, aktive og arkiverte tekster og kontrollstatus. Den er `noindex` og er **ikke** en offentlig avisforside eller en publiseringsknapp.
 - Eksisterende arbeidsmapper `utkast/2026-10-28/`, `utkast/2026-10-30/` og `utkast/2026-11-02/` beholdes fordi de inneholder artikler, illustrasjoner og kilder. **Dato i mappen er ikke en utgave- eller publiseringsdato.**
 - Den eldre Ibsen-teksten er merket arkivert, men ikke slettet. Andre artikler står som aktive utkast. Ingen av dem har automatisk publiseringsgodkjenning. Fra 19. desember 2026 er to selvstendige bilder og statistikk-/omfangsarbeid del av godkjenningsporten for nye fullartikler. Notiser har egen rutine; tidligere publiserte artikler masseendres ikke.
@@ -90,3 +90,8 @@ Skriptet `scripts/publiser-artikkel.cjs` klargjør **én** artikkel i en lokal a
 - Inntil den enkelte sak er godkjent skal artikkelen ligge som tydelig merket utkast med `noindex`.
 
 Det er aldri nødvendig å vente til en bestemt ukedag for å publisere en ferdig, kontrollert artikkel.
+
+
+## Separat offentlig utgivelsesløp
+
+Redaksjonens arbeidsmateriale holdes atskilt fra den offentlige utgivelsen. Når én nyhet er ferdig individuelt godkjent, legges bare den offentlige artikkelen (HTML), godkjente offentlige bilder, et offentlig kvalitetskort i `redaksjon/publisert.json` og oppføringen i riktig nyhetsstrøm inn i publiseringsendringen. Ingen kopier av hele utkastkøen, ikke-godkjente artikler eller interne notater følger med. For nye nyheter kan `scripts/registrer-publisert.cjs` brukes med et separat offentlig kvalitetskort. Kvalitetskrav, kildekontroll og eksplisitt redaksjonell godkjenning gjelder like fullt. Eksisterende købaserte saker bruker fortsatt det etablerte løpet; ingen historisk køoppføring blir flyttet automatisk. Kontroller begge registertyper og alle strømmer i CI før publisering.

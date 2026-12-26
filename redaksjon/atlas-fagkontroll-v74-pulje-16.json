@@ -1,0 +1,424 @@
+{
+  "schema": "paradisavisa.atlas-claim-review.v1",
+  "checked_at": "2026-12-23",
+  "base_commit": "28daec99541ef0c89c06625753fc5e4477b49864",
+  "registry_blob_sha": "3c9681596e0468d97d32ec35bcbaec134fe3f7c3",
+  "statistics_blob_sha": "fc8008811090f05aaaf8c22914f41811328314aa",
+  "scope": "queue_candidates_376_to_400",
+  "review_method": "Direkte tekstlesing av IFAB, RSSSF, SSB, NIF, UCI, ICRC, FN-pakten, UNESCO og supplerende resolusjonstekst. SIPRI-metoden ble kontrollert i søkeutdrag.",
+  "limitations": [
+    "Ingen originale nettresponsbytes eller SHA-256.",
+    "Ingen fullstendig cellekontroll av statistikkserier.",
+    "Ingen rettighetskontroll, AHA-motorkall eller redaksjonell godkjenning.",
+    "NIFs lov og organisasjonsside oppgir ulik møtefrekvens. Kandidaten krever retting.",
+    "Offentliggjøring av finansieringskilder og økonomihjelp fra idrettskretsene krever etterkontroll."
+  ],
+  "entries": [
+    {
+      "candidate_id": "sportsstatistikk:fotball-spillerantall-2025-26",
+      "claim_at_review": "IFABs regel 3.1 for 2025/26 angir maksimalt elleve spillere per lag, inkludert keeper, og som hovedregel minst sju for å starte eller fortsette en kamp. Dette er en historisk avgrenset regelutgave, ikke en kontroll av 2026/27-utgaven.",
+      "source_urls": [
+        "https://www.theifab.com/laws/2025-26/the-players/"
+      ],
+      "anchor": "Law 3, L692–693",
+      "assessment": "IFAB angir elleve som maksimum og sju som minimum, med særregel ved bevisst utgang fra banen.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-straffespark-2025-26",
+      "claim_at_review": "Et regelbrudd som normalt gir direkte frispark, kan gi straffespark når det begås av en spiller i eget straffefelt. Straffespark i kamp må holdes atskilt fra en straffesparkkonkurranse.",
+      "source_urls": [
+        "https://www.theifab.com/laws/2025-26/the-penalty-kick/"
+      ],
+      "anchor": "Law 14, L693",
+      "assessment": "IFAB beskriver straffespark ved et direkte frisparkbrudd i eget straffefelt.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-tilleggstid-2025-26",
+      "claim_at_review": "Dommeren kompenserer for tapt spilletid i hver omgang, blant annet ved skader, spillerbytter og videokontroll. Oppgitt tilleggstid er en minstetid.",
+      "source_urls": [
+        "https://www.theifab.com/laws/2025-26/the-duration-of-the-match/"
+      ],
+      "anchor": "Law 7, L699–715",
+      "assessment": "IFAB angir kompensasjon for tapt tid og minimumstid for tillegg.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:fotball-vm-kvinner-1991-gruppespill",
+      "claim_at_review": "De tolv lagene var fordelt på tre firelagsgrupper. Lagene spilte tre gruppekamper hver, og kampregisteret gir 18 kamper i gruppespillet.",
+      "source_urls": [
+        "https://www.rsssf.org/tablesw/wwc91f.html"
+      ],
+      "anchor": "Gruppene A–C i RSSSFs kampregister",
+      "assessment": "Tre grupper med fire lag gir 18 gruppekamper, tre per lag.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:idrett-trening-konkurranse-2024",
+      "claim_at_review": "I samme levekårsundersøkelse rapporterte 9,9 prosent av personer fra 16 år deltakelse i idrettskonkurranse. Det må ikke forveksles med å være tilskuer.",
+      "source_urls": [
+        "https://www.ssb.no/kultur-og-fritid/idrett-og-friluftsliv/statistikk/idrett-og-friluftsliv-levekarsundersokelsen"
+      ],
+      "anchor": "Tabell 1, L88–106",
+      "assessment": "SSB oppgir 9,9 prosent for deltakelse i idrettskonkurranse blant personer fra 16 år.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:nif-idrettskretser",
+      "claim_at_review": "Idrettskretsene samordner idretten regionalt og gir lagene hjelp med organisasjon, administrasjon og økonomi. De har en annen funksjon enn særforbundene.",
+      "source_urls": [
+        "https://www.idrettsforbundet.no/om-nif/organisering/"
+      ],
+      "anchor": "NIF Organisering, L54–57",
+      "assessment": "NIF beskriver kretsenes regionale samordning og særforbundenes ansvar for idrettsgrenene. Økonomihjelp er ikke uttrykkelig dokumentert her.",
+      "status": "partial",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:nif-idrettstinget",
+      "claim_at_review": "Idrettstinget er NIFs øverste myndighet og samles annethvert år. Idrettsstyret ivaretar den øverste myndigheten mellom tingene og gjennomfører vedtakene.",
+      "source_urls": [
+        "https://www.idrettsforbundet.no/om-nif/organisering/",
+        "https://www.idrettsforbundet.no/tema/juss/nifs-lov/kapittel-3-idrettstinget/"
+      ],
+      "anchor": "NIFs lov § 3-1; Organisering L50",
+      "assessment": "Påstanden om annethvert år må rettes. NIFs lov angir hvert fjerde år, mens organisasjonssiden oppgir hvert andre år.",
+      "status": "revision_required",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:nif-saerforbund",
+      "claim_at_review": "Særforbundene leder hver sin idrett eller idrettsgruppe og utvikler konkurranseaktiviteten. De inngår i NIF og tilhørende internasjonale særforbund.",
+      "source_urls": [
+        "https://www.idrettsforbundet.no/om-nif/organisering/"
+      ],
+      "anchor": "NIF Organisering, L54",
+      "assessment": "Særforbundene leder idrettsgrenene og utvikler konkurransevirksomheten.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:uci-registrering-2027",
+      "claim_at_review": "UCI beskriver 2027 som andre år i lisensperioden 2026–2028. Årlig registrering vurderer etiske, økonomiske, administrative og organisatoriske vilkår, også for lag som allerede har lisens.",
+      "source_urls": [
+        "https://www.uci.org/pressrelease/road-cycling-registration-of-uci-professional-teams-for-the-2027-season/6kHhKJ0M2vAEBCe5O0y1HA"
+      ],
+      "anchor": "UCI L73–81 og L131",
+      "assessment": "UCI beskriver 2027 som andre år i syklusen og angir registreringskriteriene.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:uno-x-worldteam-2026",
+      "claim_at_review": "Uno-X Mobility ble oppført blant lagene som fikk WorldTour-lisens i begge klasser ved starten av lisensperioden 2026–2028.",
+      "source_urls": [
+        "https://www.uci.org/pressrelease/allocation-of-the-14-uci-womens-worldtour-licences-and-18-uci-worldtour/6QRootu0WfaZVcXXJVQerE",
+        "https://www.uci.org/article/uci-womens-worldtour-established-stars-new-faces-and-rider-transfers/7436b3cWOd9b7rXAzIGmiR"
+      ],
+      "anchor": "UCI lisensfordeling 2026–2028; UCI Women’s WorldTour 15. januar 2026",
+      "assessment": "UCI oppfører Uno-X Mobility i begge WorldTour-klassene.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:felles-artikkel-3",
+      "claim_at_review": "Artikkel 3 er felles for de fire Genèvekonvensjonene og fastsetter et minimumsvern for mennesker som rammes av ikke-internasjonale væpnede konflikter.",
+      "source_urls": [
+        "https://www.icrc.org/en/publication/0173-geneva-conventions-august-12-1949",
+        "https://www.icrc.org/en/document/FAQ-rules-of-war-ihl?language=en"
+      ],
+      "anchor": "Genèvekonvensjonene, felles artikkel 3; ICRC FAQ L212",
+      "assessment": "ICRC identifiserer felles artikkel 3 som en del av grunnlaget for ikke-internasjonale konflikter.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:fn-generalforsamling-stemmerett-artikkel-19",
+      "claim_at_review": "Betydelige bidragsrestanser kan føre til tap av stemmerett i Generalforsamlingen. Unntak er mulig når årsaken ligger utenfor medlemsstatens kontroll.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/united-nations-charter"
+      ],
+      "anchor": "Artikkel 19, L152–153",
+      "assessment": "FN-pakten angir vilkåret for tap av stemmerett og muligheten for unntak.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:fn-generalsekretaer-rapport-artikkel-98",
+      "claim_at_review": "Generalsekretæren rapporterer årlig til Generalforsamlingen om organisasjonens arbeid.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/united-nations-charter"
+      ],
+      "anchor": "Artikkel 98, L479–480",
+      "assessment": "Pakten angir årlig rapport fra generalsekretæren.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:fn-hovedorganer-artikkel-7",
+      "claim_at_review": "FN-pakten etablerer Generalforsamlingen, Sikkerhetsrådet, ECOSOC, Tilsynsrådet, Den internasjonale domstolen og Sekretariatet.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/united-nations-charter"
+      ],
+      "anchor": "Artikkel 7, L98–100",
+      "assessment": "Pakten lister seks hovedorganer.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:fn-medlemsopptak-artikkel-4",
+      "claim_at_review": "Generalforsamlingen avgjør medlemsopptak etter anbefaling fra Sikkerhetsrådet.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/united-nations-charter"
+      ],
+      "anchor": "Artikkel 4, L87–90",
+      "assessment": "Opptak avgjøres av Generalforsamlingen etter anbefaling fra Sikkerhetsrådet.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:fn-paktendring-artikkel-108",
+      "claim_at_review": "Endringer krever to tredjedels flertall i Generalforsamlingen og ratifikasjon fra to tredjedeler av medlemslandene, inkludert alle faste rådsmedlemmer.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/united-nations-charter"
+      ],
+      "anchor": "Artikkel 108, L515–516",
+      "assessment": "Pakten angir flertallskrav og ratifikasjon fra alle faste rådsmedlemmer.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:fn-rapportering-artikkel-24-3",
+      "claim_at_review": "Sikkerhetsrådet legger årsrapporter og ved behov særskilte rapporter fram for Generalforsamlingen.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/united-nations-charter"
+      ],
+      "anchor": "Artikkel 24 nr. 3, L176",
+      "assessment": "Sikkerhetsrådet skal legge fram årsrapporter og ved behov særskilte rapporter.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:fn-sekretariat-rekruttering-artikkel-101",
+      "claim_at_review": "Pakten prioriterer effektivitet, kompetanse og integritet, samtidig som bred geografisk rekruttering skal tillegges vekt.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/united-nations-charter"
+      ],
+      "anchor": "Artikkel 101 nr. 3, L487–490",
+      "assessment": "Pakten angir krav til effektivitet, kompetanse og integritet samt geografisk bredde.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:fn-sg-finansiering-79-327",
+      "claim_at_review": "Kandidater skal opplyse om finansieringskildene ved nominasjon. Resolusjonen legger opp til offentliggjøring sammen med kandidatoversikten.",
+      "source_urls": [
+        "https://mandates.un.org/mandate/A/RES/79/327?subject=Voting",
+        "https://www.un.org/pga/wp-content/uploads/sites/110/2025/11/A_RES_79_327-EN-1.pdf"
+      ],
+      "anchor": "A/RES/79/327, L436–437",
+      "assessment": "Resolusjonen omtaler opplysning om finansieringskilder ved nominasjon. Offentliggjøringsdelen må kontrolleres særskilt.",
+      "status": "partial",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:fn-sg-tilbaketrekking-79-327",
+      "claim_at_review": "En nominerende stat kan trekke kandidaten under prosessen og deretter nominere en annen. Presidentene for de to FN-organene skal varsles.",
+      "source_urls": [
+        "https://mandates.un.org/mandate/A/RES/79/327?subject=Voting",
+        "https://www.un.org/pga/wp-content/uploads/sites/110/2025/11/A_RES_79_327-EN-1.pdf"
+      ],
+      "anchor": "A/RES/79/327, L419–424",
+      "assessment": "Resolusjonen beskriver tilbaketrekking, varsling og mulighet for ny nominasjon.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:fn-sikkerhetsraad-deltakelse-artikkel-31",
+      "claim_at_review": "Medlemmer uten rådsplass kan delta uten stemmerett dersom rådet vurderer deres interesser som særlig berørt.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/united-nations-charter"
+      ],
+      "anchor": "Artikkel 31, L200–201",
+      "assessment": "Et medlem uten rådsplass kan delta uten stemmerett når rådet vurderer interessene som særlig berørt.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:fn-traktatregistrering-artikkel-102",
+      "claim_at_review": "Avtaler inngått av FN-medlemmer etter paktens ikrafttredelse skal registreres. Uregistrerte avtaler kan ikke påberopes overfor FN-organer.",
+      "source_urls": [
+        "https://www.archives.gov/milestone-documents/united-nations-charter"
+      ],
+      "anchor": "Artikkel 102, L493–496",
+      "assessment": "Pakten angir registrering og begrensningen på å påberope uregistrerte avtaler.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:haag-andre-protokoll",
+      "claim_at_review": "Protokollen fra 1999 styrket kulturvernet med en ordning for forsterket beskyttelse, straffebestemmelser og en mellomstatlig komité.",
+      "source_urls": [
+        "https://www.unesco.org/en/heritage-armed-conflicts/about",
+        "https://www.unesco.org/en/legal-affairs/second-protocol-hague-convention-1954-protection-cultural-property-event-armed-conflict?hub=180145"
+      ],
+      "anchor": "UNESCO, General Information L58; protokollen av 1999",
+      "assessment": "UNESCO beskriver forsterket beskyttelse, straffebestemmelser og en komité.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:sipri-bnp-andel",
+      "claim_at_review": "Militærutgifter som andel av BNP gir en omtrentlig indikator på hvor stor del av samfunnets økonomiske ressurser som brukes på militær virksomhet. Andelen må skilles fra utgiftsnivå i kroner eller dollar.",
+      "source_urls": [
+        "https://www.sipri.org/databases/milex/sources-and-methods"
+      ],
+      "anchor": "SIPRI Sources and methods, formål med data",
+      "assessment": "SIPRI beskriver BNP-andelen som en omtrentlig ressursindikator og skiller den fra beløp.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:sipri-revisjoner",
+      "claim_at_review": "SIPRI reviderer historiske tall når bedre kilder blir tilgjengelige. Sammenligninger bør derfor bruke én dokumentert databaseutgave i stedet for å kombinere tidligere pressemeldinger ukritisk.",
+      "source_urls": [
+        "https://www.sipri.org/databases/milex"
+      ],
+      "anchor": "SIPRI Sources and methods, innledning",
+      "assessment": "SIPRI opplyser at historiske data revideres ved bedre kilder. Bruk samme databaseutgave ved sammenligning.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    }
+  ]
+}

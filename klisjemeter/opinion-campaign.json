@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_date": "2026-12-21",
+  "checked_date": "2026-12-22",
   "target": 100,
-  "selection": "Kun åpne artikler med tilgjengelig brødtekst og dokumentert redaksjonell avsender. Tidligere lukkede eller uavklarte kilder er tatt ut; historiske målinger beholdt. Arkivartikler fra ulike perioder, ikke representativt utvalg. Hovedutvalget beholder fem aviser og ti åpne artikler per sjanger; overskytende og øvrige åpne medier vises separat.",
+  "selection": "Kun åpne artikler med tilgjengelig brødtekst og dokumentert redaksjonell avsender. Tidligere lukkede eller uavklarte kilder er tatt ut; historiske målinger beholdt. Arkivartikler fra ulike perioder, ikke representativt utvalg. Hovedutvalget beholder fem aviser og ti åpne artikler per sjanger; overskytende og øvrige åpne medier vises separat. V35: fire åpne arkivkommentarer fra Medier24, samme dokumenterte redaktør. Ikke fortløpende utvalg. V40: én eldre Dagsavisen-kommentar med ny åpen tilgangskontroll. V41: én ny åpen arkivkommentar fra Dagsavisen og ny tilgangskontroll av allerede målt kommentar.",
   "method": "Åpen fulltekst uten abonnement eller innlogging, ingen omgåelse eller systematisk innhenting uten nødvendig tillatelse. Leder og signert redaksjonell kommentar måles separat; sitater skilles ut. Dokumenter rolle, dato, kilde og registerrevisjon. Lønnsforhold er ikke dokumentert av byline. Ingen rangering før sammenlignbart utvalg.",
   "outlets": [
     {
@@ -68,6 +68,13 @@
       "role_source": "https://www.forskning.no/forskningsetikk-kommentar/derfor-skriver-vi-om-forskning-finansiert-av-naeringsliv-og-industri/2734162",
       "status": "pilot",
       "note": "Supplerende fagmediepilot, to signerte redaksjonelle kommentarer; ikke representativt utvalg."
+    },
+    {
+      "name": "Medier24",
+      "source": "https://www.m24.no/meninger",
+      "role_source": "https://www.m24.no/alexandra-beverfjord-amedia-anders-opdahl/kan-du-ikke-kjope-avisa-sa-kjop-sjefene/903120",
+      "status": "pilot",
+      "note": "Fire åpne signerte redaktørkommentarer fra arkivet; supplement, ikke representativt utvalg."
     }
   ],
   "articles": [
@@ -160,7 +167,9 @@
       "role": "Debattredaktør",
       "role_source": "https://www.dagsavisen.no/kommentar/min-fiendes-fiende/10667742",
       "access": "open_manual",
-      "status": "unmeasured"
+      "status": "unmeasured",
+      "checked_date": "2026-12-22",
+      "access_note": "Ny originalsideuttrekk crawled today med komplett brødtekst uten abonnementsindikator. Tidligere måling reprodusert med kildeidentisk motor; ikke dokumentasjon av lønn."
     },
     {
       "medium": "ABC Nyheter",
@@ -407,6 +416,92 @@
       "access": "open_manual",
       "status": "unmeasured",
       "checked_date": "2026-12-21"
+    },
+    {
+      "medium": "Medier24",
+      "genre": "Kommentar",
+      "rank": 1,
+      "title": "Kan du ikke kjøpe avisa, så kjøp sjefene",
+      "url": "https://www.m24.no/alexandra-beverfjord-amedia-anders-opdahl/kan-du-ikke-kjope-avisa-sa-kjop-sjefene/903120",
+      "published": "2026-03-17",
+      "author": "Hanne McBride",
+      "role": "Redaktør",
+      "role_source": "https://www.m24.no/alexandra-beverfjord-amedia-anders-opdahl/kan-du-ikke-kjope-avisa-sa-kjop-sjefene/903120",
+      "access": "open_manual",
+      "status": "unmeasured",
+      "checked_date": "2026-12-22"
+    },
+    {
+      "medium": "Medier24",
+      "genre": "Kommentar",
+      "rank": 2,
+      "title": "Falske innlegg er ikke bare flaut for Aftenposten – det rammer hele bransjen",
+      "url": "https://www.m24.no/aftenposten-aschehoug-debatt/falske-innlegg-er-ikke-bare-flaut-for-aftenposten-det-rammer-hele-bransjen/883466",
+      "published": "2026-01-09",
+      "author": "Hanne McBride",
+      "role": "Ansvarlig redaktør",
+      "role_source": "https://www.m24.no/aftenposten-aschehoug-debatt/falske-innlegg-er-ikke-bare-flaut-for-aftenposten-det-rammer-hele-bransjen/883466",
+      "access": "open_manual",
+      "status": "unmeasured",
+      "checked_date": "2026-12-22"
+    },
+    {
+      "medium": "Medier24",
+      "genre": "Kommentar",
+      "rank": 3,
+      "title": "Dette bør bli Dagbladets nye sjefredaktør",
+      "url": "https://www.m24.no/aller-media-dagbladet-debatt/dette-bor-bli-dagbladets-nye-sjefredaktor/889986",
+      "published": "2026-02-02",
+      "author": "Hanne McBride",
+      "role": "Ansvarlig redaktør",
+      "role_source": "https://www.m24.no/aller-media-dagbladet-debatt/dette-bor-bli-dagbladets-nye-sjefredaktor/889986",
+      "access": "open_manual",
+      "status": "unmeasured",
+      "checked_date": "2026-12-22"
+    },
+    {
+      "medium": "Medier24",
+      "genre": "Kommentar",
+      "rank": 4,
+      "title": "Ny mann – mer slanking, sex og porno?",
+      "url": "https://www.m24.no/aller-media-dagbladet-debatt/ny-mann-mer-slanking-sex-og-porno/897807",
+      "published": "2026-03-02",
+      "author": "Hanne McBride",
+      "role": "Redaktør",
+      "role_source": "https://www.m24.no/aller-media-dagbladet-debatt/ny-mann-mer-slanking-sex-og-porno/897807",
+      "access": "open_manual",
+      "status": "unmeasured",
+      "checked_date": "2026-12-22"
+    },
+    {
+      "medium": "Dagsavisen",
+      "genre": "Kommentar",
+      "rank": 2,
+      "title": "Så ble de enige til slutt",
+      "url": "https://www.dagsavisen.no/kommentar/sa-ble-de-enige-til-slutt/10088867",
+      "published": "2025-12-03",
+      "author": "Jo Moen Bredeveien",
+      "role": "Kommentator",
+      "role_source": "https://www.dagsavisen.no/kommentar/sa-ble-de-enige-til-slutt/10088867",
+      "access": "open_manual",
+      "status": "unmeasured",
+      "checked_date": "2026-12-22",
+      "access_note": "Ferskt originalsideuttrekk med komplett brødtekst uten abonnementsindikator, manuelt avgrenset; arkivkandidat V39. Ikke dokumentasjon av lønn."
+    },
+    {
+      "medium": "Dagsavisen",
+      "genre": "Kommentar",
+      "rank": 3,
+      "title": "Siste dans med Audun",
+      "url": "https://www.dagsavisen.no/kommentar/siste-dans-med-audun/5388137",
+      "published": "2023-01-14",
+      "author": "Jo Moen Bredeveien",
+      "role": "Kommentator",
+      "role_source": "https://www.dagsavisen.no/kommentar/siste-dans-med-audun/5388137",
+      "access": "open_manual",
+      "status": "unmeasured",
+      "checked_date": "2026-12-22",
+      "access_note": "Originalsideuttrekk crawled today med komplett brødtekst uten abonnementsindikator; manuelt avgrenset. Ikke dokumentasjon av lønn."
     }
   ],
   "balanced_design": {

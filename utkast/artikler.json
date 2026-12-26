@@ -1210,6 +1210,48 @@
       },
       "publisert_dato": "2026-12-21",
       "publisert_url": "artikler/2026-12-21-fattighuset-fattigdom-oslo-20261221.html"
+    },
+    {
+      "id": "juletretyven-adamstuen-20261221",
+      "tittel": "Tolv år som juletretyv på Adamstuen",
+      "kategori": "Feature · Oslo",
+      "geografi": "innenriks",
+      "artikkel": "utkast/2026-12-21/juletretyven-adamstuen.html",
+      "bilde": "utkast/2026-12-21/bilder/juletretyven-forsmadde-traer.webp",
+      "registrert": "2026-12-21",
+      "status": "publisert",
+      "faktasjekk": "godkjent",
+      "godkjent": true,
+      "publisert": true,
+      "publisert_dato": "2026-12-21",
+      "publisert_url": "artikler/2026-12-21-juletretyven-adamstuen-20261221.html",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "bilder/juletretyven-forsmadde-traer.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Synliggjør resttrærnes synkende verdi og kontrasten mellom vare og julegave.",
+            "opphav": "Paradisavisa, KI-assistert redaksjonell illustrasjon; original WebP 95."
+          },
+          {
+            "src": "bilder/juletretyven-ekte-og-plast.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Kontrasterer det levende treets uregelmessighet med plasttreets mekaniske uttrykk.",
+            "opphav": "Paradisavisa, KI-assistert redaksjonell illustrasjon; original WebP 95."
+          }
+        ],
+        "statistikk": {
+          "status": "dokumentert",
+          "anker": "sosialhjelp-oslo",
+          "begrunnelse": "Oslo kommunes VEL-DAP-tabell 2023–2025; 26 304 mottakerhusholdninger i 2025, om lag 6 500 barn i månedlig gjennomsnitt. Ikke tall for Adamstuen eller julehjelp.",
+          "kilder": [
+            "https://www.oslo.kommune.no/statistikk/inntekt-sosiale-tjenester-og-barnevern/sosiale-tjenester/"
+          ]
+        }
+      }
     }
   ]
 }

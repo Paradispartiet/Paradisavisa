@@ -174,7 +174,7 @@ Kontrollen for valgt sjanger nedenfor:
 
 ### Maskinlesbart kvalitetskort
 
-Alle nye fullartikler må ha `kvalitetskontroll` i sin oppføring i `utkast/artikler.json` før individuell godkjenning. Bruk samme arbeidskort i utkastfasen; godkjenningsstatus endres ikke av kontrollen.
+Alle nye fullartikler må ha `kvalitetskontroll` før individuell godkjenning. I den eksisterende utkastkøen ligger dette i `utkast/artikler.json`; bruk samme arbeidskort i utkastfasen. For nye saker som redaksjonen utgir direkte fra separat arbeidsområde, registreres bare ferdig godkjente, offentlige opplysninger i `redaksjon/publisert.json`. Ingen utkast, private notater eller øvrige køoppføringer skal overføres dit. Godkjenningsstatus endres ikke av kontrollen.
 
 - `versjon: 1`.
 - `bilder`: minst to registreringer, hver med `src` (lokal filbane fra artikkelen), `rolle` (hovedbilde eller mellombilde), `type` (foto eller illustrasjon), `funksjon` (hva motivet tilfører) og `opphav` (kreditering/lisens eller egen KI-illustrasjon). Minst to ulike filer med forskjellige alt-tekster og bildetekster i egne figure-elementer; hovedbildet må stemme med køens bilde. Datagrafikk er et separat tillegg.
@@ -183,3 +183,9 @@ Alle nye fullartikler må ha `kvalitetskontroll` i sin oppføring i `utkast/arti
 - Historiske publiserte køartikler og strømoppføringer er låst i `redaksjon/artikkelstandard-historikk.json` fra innføringen. Dette gjelder ikke upubliserte gamle utkast som senere skal godkjennes. Ikke bruk historikklisten for å unnta nye artikler.
 
 Kontrollen er strukturell. Den kan ikke vurdere om motivene er journalistisk gode, om ulike bildefiler viser samme motiv, om kildeopplysningene er sanne, om statistikk er relevant eller om tolkningen er forsvarlig. Det må redaksjonen kontrollere manuelt. Ingen test endrer godkjenning eller publiserer en artikkel.
+
+### Separat offentlig publiseringsregister
+
+Nye ferdig godkjente saker kan registreres i `redaksjon/publisert.json` med endelig offentlig HTML, offentlig hovedbilde, dato, tittel, ingress og riktig strøm. Kvalitetskortet har samme krav som før. Bildebanene er nå offentlige rot-relative filbaner under `Bilder/Artikler/`, med SHA-256 for hver godkjente bildefil. Registeret krever samsvar mellom publisert HTML, bildene, publiseringsdatoen og strømmen. Det kan aldri inneholde en ikke-godkjent sak. Den eksisterende utkastkøen og historikklisten forblir uendret og underlagt samme kontroller. Kun den konkrete ferdige saken registreres, ikke resten av arbeidskøen.
+
+Kjør `node scripts/test-publiseringsregister.cjs` og `node scripts/valider-artikler.cjs` før utgivelse. For nyheter finnes lokal klargjøring med `node scripts/registrer-publisert.cjs <offentlig-godkjent-post.json>` (prøvekjøring) og `--publiser` for å skrive register og strøm. Dette forutsetter allerede individuelt godkjent HTML, bilder og innhold. Ingen automatisk faktasjekk eller fjernpublisering skjer i skriptet.

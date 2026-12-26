@@ -1,0 +1,420 @@
+{
+  "schema": "paradisavisa.atlas-claim-review.v1",
+  "checked_at": "2026-12-23",
+  "base_commit": "a435f35eda223e3e34ae67d2a08abb1d2c9b085e",
+  "registry_blob_sha": "3c9681596e0468d97d32ec35bcbaec134fe3f7c3",
+  "statistics_blob_sha": "fc8008811090f05aaaf8c22914f41811328314aa",
+  "scope": "queue_candidates_401_to_425",
+  "review_method": "Direkte tekstlesing av UCDP, UNHCR, institusjonenes samlings- og historiesider, Nobel-dokumentasjon og SSB.",
+  "limitations": [
+    "Ingen originale nettresponsbytes eller SHA-256.",
+    "Ingen fullstendig cellekontroll av statistikkserier.",
+    "Ingen rettighetskontroll, AHA-motorkall eller redaksjonell godkjenning."
+  ],
+  "entries": [
+    {
+      "candidate_id": "konfliktatlas:ucdp-versjonering",
+      "claim_at_review": "UCDP tilbyr nummererte utgaver av sine datasett, blant annet versjon 26.1 for ikke-statlige konflikter og ensidig vold. En statistikkserie må registrere datasettnavn og versjon.",
+      "source_urls": [
+        "https://ucdp.uu.se/downloads/"
+      ],
+      "anchor": "UCDP Download Center, L27–37",
+      "assessment": "UCDP lister separate datasett med versjonsnummer 26.1. Registrer både navn og versjon.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:ucdp-voldskategorier",
+      "claim_at_review": "UCDP publiserer separate datasett for statlig væpnet konflikt, ikke-statlig konflikt og ensidig vold. Kategoriene har egne definisjoner og måleenheter; konfliktantall er ikke det samme som hendelsesantall.",
+      "source_urls": [
+        "https://ucdp.uu.se/downloads/"
+      ],
+      "anchor": "UCDP Download Center, L32–37 og L207",
+      "assessment": "UCDP skiller statlig konflikt, ikke-statlig konflikt og ensidig vold. Måleenheten avhenger av datasettet.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:unhcr-gjenbosetting",
+      "claim_at_review": "Gjenbosetting innebærer overføring til et annet land som kan gi beskyttelse. UNHCR beskriver ordningen som særlig viktig ved spesifikke beskyttelsesbehov.",
+      "source_urls": [
+        "https://www.unhcr.org/refugee-statistics/insights/explainers/forcibly-displaced-faq.html"
+      ],
+      "anchor": "UNHCR FAQ, L105–107",
+      "assessment": "UNHCR beskriver gjenbosetting til et tredjeland som et beskyttelses- og løsningsalternativ.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "konfliktatlas:unhcr-lokal-integrasjon",
+      "claim_at_review": "Ervervet statsborgerskap brukes av UNHCR som en ufullstendig indikator på lokal integrasjon. Manglende data og ulike nasjonale regler begrenser sammenlignbarheten.",
+      "source_urls": [
+        "https://www.unhcr.org/refugee-statistics/methodology/definition",
+        "https://www.unhcr.org/refugee-statistics/insights/explainers/forcibly-displaced-faq.html"
+      ],
+      "anchor": "UNHCR definisjoner, L78–80",
+      "assessment": "UNHCR bruker naturalisering som en indikativ og ufullstendig indikator, med databegrensninger.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:christiania-theater",
+      "claim_at_review": "Christiania Theater på Bankplassen stengte i juni 1899. Nationaltheatret åpnet i september samme år og videreførte store deler av det tidligere teatrets virksomhet.",
+      "source_urls": [
+        "https://www.nationaltheatret.no/om-oss/organisasjon/historie/historien-bak-nationaltheatret"
+      ],
+      "anchor": "Nationaltheatret, L2–6 og L33",
+      "assessment": "Teateret daterer stengningen til 14. juni 1899 og åpningen av Nationaltheatret til september.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:guggenheim-abu-dhabi",
+      "claim_at_review": "Museumsbygningen på Saadiyat Island er tegnet av arkitekten Frank Gehry. Her registreres institusjon og arkitektur uten å bruke avisens åpningsdato som uavhengig verifisert fakta.",
+      "source_urls": [
+        "https://www.guggenheimabudhabi.ae/en/press",
+        "https://www.mediaoffice.abudhabi/en/arts-culture/department-of-culture-and-tourism-abu-dhabi-reveals-guggenheim-abu-dhabis-architectural-vision-ahead-of-11-december-opening/"
+      ],
+      "anchor": "Guggenheim L317; Abu Dhabi Media Office L83",
+      "assessment": "Begge institusjonene tilskriver bygningen Frank Gehry og plasserer den på Saadiyat.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:guggenheim-bilbao",
+      "claim_at_review": "Frank Gehry tegnet også Guggenheim-museet i Bilbao, som åpnet i 1997. Museet er kjent for sin skulpturelle arkitektur med titanflater.",
+      "source_urls": [
+        "https://www.guggenheim-bilbao.eus/en/the-building/the-construction",
+        "https://www.guggenheim-bilbao.eus/en/exhibitions/architecture-effects"
+      ],
+      "anchor": "Guggenheim Bilbao L38–42 og L41 i Architecture Effects",
+      "assessment": "Museet beskriver Gehrys arkitektur, titanflatene og åpningen i 1997.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:henrik-bull-nationaltheatret",
+      "claim_at_review": "Henrik Bull tegnet teaterbygningen etter å ha vunnet arkitektkonkurransen i 1891. Den opprinnelige salen er utformet i nyrokokko.",
+      "source_urls": [
+        "https://sceneweb.no/nb/organisation/2667/Nationaltheatret"
+      ],
+      "anchor": "Sceneweb L75",
+      "assessment": "Sceneweb oppgir Henrik Bull, konkurransen i 1891 og nyrokokko i den opprinnelige salen.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:kulturbarometer-metodeskifte",
+      "claim_at_review": "Fra 2021 er kulturbruksundersøkelsen selvstendig og gjennomføres annethvert år med telefon eller web. Til og med 2016 ble telefonintervjuene fordelt på fire måneder i undersøkelsesåret.",
+      "source_urls": [
+        "https://www.ssb.no/kultur-og-fritid/kultur/statistikk/norsk-kulturbarometer/"
+      ],
+      "anchor": "SSB L321 og L386–388",
+      "assessment": "SSB beskriver selvstendig undersøkelse fra 2021, telefon/nett og tidligere innsamling i fire måneder.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:nationaltheatret-brann-og-gjenaapning",
+      "claim_at_review": "En brann i 1980 ødela sceneområdet. Hovedscenen ble tatt i bruk igjen i 1985, med Peer Gynt som åpningsproduksjon.",
+      "source_urls": [
+        "https://sceneweb.no/nb/organisation/2667/Nationaltheatret"
+      ],
+      "anchor": "Sceneweb L79",
+      "assessment": "Sceneweb daterer brannen til 1980 og gjenåpningen med Peer Gynt til 1985.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:nb-fotobevaring",
+      "claim_at_review": "Nasjonalbiblioteket har en nasjonal fotobevaringsfunksjon og bistår også andre institusjoner med bevaring av bildesamlinger.",
+      "source_urls": [
+        "https://www.nb.no/samlingen/bilder/om-samlingen/"
+      ],
+      "anchor": "Nasjonalbiblioteket L130",
+      "assessment": "Biblioteket beskriver sin nasjonale fotobevaringsfunksjon og bistand til andre institusjoner.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:nb-privatarkiv-institusjoner",
+      "claim_at_review": "Nasjonalbibliotekets privatarkiver omfatter også foretak, institusjoner og foreninger innen norsk kultur og akademia. De kan belyse institusjonell historie utover det enkelte verket.",
+      "source_urls": [
+        "https://www.nb.no/samlingen/privatarkiv/"
+      ],
+      "anchor": "Nasjonalbiblioteket L124–128",
+      "assessment": "Privatarkivene omfatter kulturpersoner, institusjoner, bedrifter og foreninger.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:nobel-testament-prisutdelere",
+      "claim_at_review": "Testamentet fordeler utvelgelsen mellom svenske fagorganer og et fempersoners organ valgt av Stortinget for fredsprisen. Dette er testamentets opprinnelige institusjonelle ordning.",
+      "source_urls": [
+        "https://www.nobelpeaceprize.org/nobel-peace-prize/history/alfred-nobel-s-will"
+      ],
+      "anchor": "Nobels testament, L10–12",
+      "assessment": "Testamentet angir svenske fagorganer og en fempersoners komité valgt av Stortinget.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:nobelpris-delingsmodell",
+      "claim_at_review": "Nobelprisens offisielle datamodell skiller en pris fra den enkelte tildelingen til en mottaker. En pris kan ha flere mottakere, og en mottaker kan få flere priser. Dette er viktig når man teller priser og prisvinnere.",
+      "source_urls": [
+        "https://data.nobelprize.org/specification/"
+      ],
+      "anchor": "Nobel Linked Data, L19–23",
+      "assessment": "Modellen skiller NobelPrize, LaureateAward og Laureate og støtter deling og flere priser.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:nobelpris-forste-utdeling-1901",
+      "claim_at_review": "En samtidig amerikansk diplomatisk rapport dokumenterer at de første prisene ble delt ut 10. desember 1901, med fire prisområder i Stockholm og fredsprisen i Kristiania.",
+      "source_urls": [
+        "https://history.state.gov/historicaldocuments/frus1901/d442"
+      ],
+      "anchor": "FRUS 1901, L344–355",
+      "assessment": "Diplomatrapporten omtaler de første utdelingene 10. desember i Stockholm og Kristiania.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:norsk-folkemusikksamling",
+      "claim_at_review": "Folkemusikksamlingen ble del av Nasjonalbiblioteket i 2014. Bibliotekets samlingsbeskrivelse oppgir om lag 47 000 lydopptak, hvor feltopptak og intervjuer utgjør viktige kilder.",
+      "source_urls": [
+        "https://www.nb.no/samlingen/musikk/folkemusikk/"
+      ],
+      "anchor": "Nasjonalbiblioteket L134–137",
+      "assessment": "Samlingen ble del av musikkseksjonen i 2014 og omfatter om lag 47 000 enkeltopptak.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:norsk-jazzarkiv",
+      "claim_at_review": "Arkivet ble opprettet i 1981 og overført til Nasjonalbiblioteket i 2014. Samlingen dokumenterer norsk jazz gjennom blant annet innspillinger, bilder og organisasjonsarkiver fra 1920-årene og senere.",
+      "source_urls": [
+        "https://www.nb.no/samlingen/musikk/jazz/"
+      ],
+      "anchor": "Nasjonalbiblioteket L140–145",
+      "assessment": "Jazzarkivet startet i 1981 og ble overført i 2014. Samlingen omfatter opptak, bilder og arkiver.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:norsk-nasjonaldiskografi",
+      "claim_at_review": "Nordisko katalogiserer musikk utgitt i Norge og utenlandske utgivelser av norske utøvere eller komponister. Nasjonalbiblioteket opplyser at katalogen foreløpig i hovedsak dekker utgivelser etter 1990.",
+      "source_urls": [
+        "https://www.nb.no/tjenester/pliktavlevering/musikk/"
+      ],
+      "anchor": "Nasjonalbiblioteket L149",
+      "assessment": "Nordisko dekker norske utgivelser og utenlandske utgivelser av norske utøvere eller komponister, hovedsakelig etter 1990.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:oekonomipris-finansiering",
+      "claim_at_review": "Riksbanken finansierer økonomiprisens prissum. Beløpet tilsvarer nobelprisenes prissum og deles dersom flere mottakere tildeles prisen.",
+      "source_urls": [
+        "https://www.riksbank.se/en-gb/about-the-riksbank/the-tasks-of-the-riksbank/research/economics-prize"
+      ],
+      "anchor": "Riksbanken, Economics prize",
+      "assessment": "Riksbanken betaler samme prissum som Nobelprisene, delt ved flere vinnere.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:oekonomipris-utvelgelse",
+      "claim_at_review": "Kungliga Vetenskapsakademien utpeker mottakerne av økonomiprisen etter de samme prinsippene som nobelprisene, ifølge Riksbankens oversikt.",
+      "source_urls": [
+        "https://www.riksbank.se/en-gb/about-the-riksbank/the-tasks-of-the-riksbank/research/economics-prize"
+      ],
+      "anchor": "Riksbanken, Economics prize",
+      "assessment": "Kungliga Vetenskapsakademien utpeker mottakerne etter samme prinsipper som Nobelprisene.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "kunstatlas:pliktavlevering-eboker",
+      "claim_at_review": "Allment tilgjengelige e-bøker omfattes av avleveringsplikten uavhengig av e-bokformat. Utgiveren har ansvar for avlevering, eventuelt gjennom avtale med distributør.",
+      "source_urls": [
+        "https://www.nb.no/tjenester/pliktavlevering/digitale-dokument/"
+      ],
+      "anchor": "Nasjonalbiblioteket L145–147",
+      "assessment": "Allment tilgjengelige e-bøker skal avleveres uansett format. Utgiver kan avtale avlevering med distributør.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:aarsloenn-utbetalt-2025",
+      "claim_at_review": "SSBs faktaside angir beregnet utbetalt årslønn på 741 300 kroner. Etterbetalinger følger utbetalingsåret; målet er derfor ikke identisk med nasjonalregnskapets påløpte årslønn.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/faktaside/arslonn",
+        "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn"
+      ],
+      "anchor": "SSB Årslønn L75–98; Lønn L235",
+      "assessment": "SSB oppgir 741 300 kroner for 2025 og inkluderer etterbetalinger i utbetalingsåret. Nasjonalregnskapet korrigerer for periodisering.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:aku-arbeidstidsordning",
+      "claim_at_review": "SSB skiller skift- og turnusarbeid fra øvrig arbeid utenfor ordinær dagtid, blant annet kveld, natt og helg.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen"
+      ],
+      "anchor": "SSB AKU L334–335",
+      "assessment": "SSB skiller skift og turnus fra annet arbeid utenom ordinær dagtid.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:aku-yrkesstatus",
+      "claim_at_review": "Sysselsatte klassifiseres blant annet som ansatte, selvstendig næringsdrivende eller familiearbeidere uten fast avtalt lønn.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen"
+      ],
+      "anchor": "SSB AKU L307",
+      "assessment": "Yrkesstatus omfatter ansatte, selvstendige og familiearbeidere uten fast avtalt lønn.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    },
+    {
+      "candidate_id": "samfunnsatlas:avtalt-maanedsloenn",
+      "claim_at_review": "Fast lønn og faste personlige tillegg omregnes til månedslønn. Dette er et smalere mål enn samlet månedslønn.",
+      "source_urls": [
+        "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/statistikk/lonn"
+      ],
+      "anchor": "SSB Lønn L213",
+      "assessment": "Avtalt månedslønn inkluderer fast lønn og faste personlige tillegg.",
+      "status": "supported",
+      "linked_series_ids": [],
+      "series_values_verified": false,
+      "source_snapshot_sha256": null,
+      "rights_verified": false,
+      "aha_analysis": "not_run",
+      "editorial_approval": false
+    }
+  ]
+}
