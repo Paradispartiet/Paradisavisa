@@ -8,8 +8,8 @@ test("reject cross-revision review and allow incomplete future review",()=>{asse
 const {opinionAuthorStats}=require("../klisjemeter/measure.js"),data=require("../klisjemeter/opinion-campaign.json");
 test("commentator aggregates exclude institutional editorials and keep blocked authors",()=>{
  const rows=opinionAuthorStats(data,sample,review);
- assert.equal(rows.reduce((n,r)=>n+r.measured,0),23);
- assert.equal(rows.reduce((n,r)=>n+r.words,0),19177);
+ assert.equal(rows.reduce((n,r)=>n+r.measured,0),27);
+ assert.equal(rows.reduce((n,r)=>n+r.words,0),22866);
  assert.equal(rows.reduce((n,r)=>n+r.candidates,0),14);
  assert.equal(rows.reduce((n,r)=>n+r.confirmed,0),3);
  assert.equal(rows.reduce((n,r)=>n+r.excluded,0),11);
@@ -38,3 +38,5 @@ test("preparation rejects unsafe URLs and unsupported genre",()=>{
 });
 
 test("preparation rejects closed and uncertain access",()=>{for(const access of ["paywall","permission_pending","available_authorized"])assert.throws(()=>opinionMeasurementPreparation({...data.articles[0],access}));});
+
+test("V43 no candidates leaves all historical context decisions intact",()=>{const r=opinionContextReview(sample,review);assert.equal(r.total,17);assert.equal(r.reviewed,17);assert.equal(review.checked_date,"2026-12-26");assert.equal(review.sample_blob,"6a57806d19b82aec2d305b0ac0c9e8342fe40396");});
