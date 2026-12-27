@@ -2,6 +2,51 @@
   "versjon": 1,
   "artikler": [
     {
+      "id": "koen-ved-aker-brygge-20261227",
+      "tittel": "To køer med 137 års mellomrom",
+      "artikkel": "artikler/2026-12-27-to-koer-ved-aker-brygge.html",
+      "bilde": "Bilder/Artikler/2026-12-27-to-koer-ved-aker-brygge.webp",
+      "status": "publisert",
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-27-to-koer-ved-aker-brygge.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Presenterer motivet – Vinterkø ved havna, en fri tolkning av temaet i utstillingen",
+            "opphav": "Paradisavisa, KI-illustrasjon",
+            "sha256": "bf06cf7a379a4cf4b92fe3aac45d29a6d2479a6aae67fb90ad7de253608f0eff"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-27-to-koer-ved-aker-brygge-detalj.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Utdyper saken – Et brød skifter hender",
+            "opphav": "Paradisavisa, KI-illustrasjon",
+            "sha256": "5d96fda905b77d2da25e7c9e4e994d3de075b275dbd7dfa322e90090eaf9145f"
+          }
+        ],
+        "statistikk": {
+          "anker": "omfang",
+          "status": "dokumentert",
+          "begrunnelse": "Her kan du se bildene – Frelsesarmeen oppgir at installasjonen på Brynjulf Bulls plass står fra 12. desember 2026 til 8. januar 2027. Det gir 28 kalenderdager med begge datoene medregnet.",
+          "kilder": [
+            "https://frelsesarmeen.no/aktuelt/the-salvation-army-brings-the-fight-against-poverty-to-the-heart-of-oslo"
+          ]
+        }
+      },
+      "publisert_url": "artikler/2026-12-27-to-koer-ved-aker-brygge.html",
+      "publisert_dato": "2026-12-27",
+      "publisert": true,
+      "strom": "Kulturhjul.json",
+      "geografi": "innenriks",
+      "kategori": "Kultur · Kommentar",
+      "ingress": "Ved Aker Brygge står en kopi av Christian Krohgs brødkø ved siden av Oliver Crowthers kø fra dagens Oslo. Hvordan maler man at husleia er betalt og at det er slutt på pengene til mat?"
+    },
+    {
       "id": "det-standardiserte-livet",
       "tittel": "Det standardiserte livet",
       "kategori": "Forskning · Analyse",
