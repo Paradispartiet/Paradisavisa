@@ -466,3 +466,8 @@ Tre nye tekstetterkontroller: to direkte digitale originaltekster (Dagbladet 199
 ## Klisjétidslinjen – V89: synlig kontrollstatus
 
 V88 og V89 samles i PR #624. Tidslinjen viser en samlet, databeregnet status: 984 tekstetterkontroller og 16 særskilte merknader, ikke 1000 godkjente tekstbelegg. Kontrollstatusfilter kan kombineres med epoke, temafamilie, kildegrunnlag og søk. Hvert avvik har egen tydelig merket kontrollmerknad med kildehenvisning, og samme informasjon vises i betydningsvandringene. Søk inkluderer kontrollmerknad og tekststed. Ingen historiske data endret i V89. Artikkelkontrollen i V88 rapporterte en separat forskningsartikkel uten kvalitetskontroll og to ulike bilder; ingen publiseringsport er endret.
+
+
+## Klisjétidslinjen – V90: uavhengige alternative belegg
+
+Fem av de 16 særskilte kontrollmerknadene har nå et kontrollert, separat belegg fra samme år: Rushprint 2014 (gjengitt intervju), Standpunkt 2/2018 s. 23 (negert formulering), ARK 2020 (utgave/tittel, ikke bokinnhold), Aftenposten 16.09.2022 (åpen ingress om en annen hendelse), Finansavisen 19.06.2026 (negert overskrift). Disse ligger i review_disposition.alternative_review og gjør ikke den opprinnelige kilden godkjent. Kontrollfilter, fritekstsøk og kildevisning inkluderer alternative belegg. 984 tekstetterkontroller, 16 særskilte merknader, derav fem med separat alternativ; 1000 punkter, 187 vandringer og 20 familier uendret. Ingen fysisk originalkollasjon eller opptakskontroll.

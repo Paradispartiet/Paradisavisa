@@ -157,7 +157,7 @@ function renderSelf(data){
 function initTimeline(data){
  const filter=$("km-era"),family=$("km-family"),root=$("km-timeline"),search=$("km-timeline-search"),provenance=$("km-provenance"),reviewStatus=$("km-review-status");
  const reviewSummary=window.Klisjemeter.timelineReviewSummary(data);
- $("km-review-summary").textContent=(reviewSummary.reviewed+reviewSummary.dispositions)+" av "+reviewSummary.total+" punkter har registrert kontrollutfall · "+reviewSummary.reviewed+" tekstetterkontroller · "+reviewSummary.dispositions+" med særskilt kontrollmerknad"+(reviewSummary.unreviewed?" · "+reviewSummary.unreviewed+" uten kontrollutfall":"")+".";
+ $("km-review-summary").textContent=(reviewSummary.reviewed+reviewSummary.dispositions)+" av "+reviewSummary.total+" punkter har registrert kontrollutfall · "+reviewSummary.reviewed+" tekstetterkontroller · "+reviewSummary.dispositions+" med særskilt kontrollmerknad"+(reviewSummary.alternatives?" · "+reviewSummary.alternatives+" av merknadene har uavhengig alternativt belegg fra samme år":"")+(reviewSummary.unreviewed?" · "+reviewSummary.unreviewed+" uten kontrollutfall":"")+".";
 
  const families=data.families||[];
  for(const f of families){const opt=node("option",f.label);opt.value=f.id;family.append(opt);}
@@ -172,8 +172,10 @@ function initTimeline(data){
   }
   if(!point.text_review&&point.review_disposition){
    const review=point.review_disposition,details=node("details","");details.className="km-source-evidence km-review-disposition";
-   details.append(node("summary","Kontrollmerknad: "+review.status+" · "+review.checked_at),node("p","Ikke godkjent som tekstbelegg."),node("p",review.evidence));
+   details.append(node("summary","Kontrollmerknad: "+review.status+" · "+review.checked_at),node("p","Opprinnelig kilde ikke godkjent som tekstbelegg."),node("p",review.evidence));
    for(const [raw,label] of [[review.url,"Opprinnelig kildehenvisning"],[review.support_url,"Støttebelegg / alternativ kilde"]]){const safe=window.Klisjemeter.safeHttps(raw);if(safe){const link=node("a",label);link.href=safe;link.target="_blank";link.rel="noopener noreferrer";const line=node("p","");line.append(link);details.append(line);}}
+   const alt=review.alternative_review;
+   if(alt){details.append(node("h4","Uavhengig alternativt belegg fra samme år"),node("p",alt.location+" · "+alt.date+" · "+alt.type),node("p","Tekstanker: "+alt.anchor),node("p",alt.evidence),node("p","Kontrollert "+alt.checked_at+"; dette bekrefter ikke den opprinnelige kilden."));const safe=window.Klisjemeter.safeHttps(alt.url);if(safe){const link=node("a","Kontrollert alternativt belegg");link.href=safe;link.target="_blank";link.rel="noopener noreferrer";const line=node("p","");line.append(link);details.append(line);}}
    item.append(details);
   }
   if(point.date_review){

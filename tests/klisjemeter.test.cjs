@@ -603,12 +603,22 @@ assert.ok(timeline.entries.every(e=>Boolean(e.text_review)!==Boolean(e.review_di
 // V89: review status is an orthogonal timeline filter, never a provenance or approval upgrade.
 {
  const {paginateTimeline,timelineReviewSummary}=require("../klisjemeter/measure.js");
- assert.deepEqual(timelineReviewSummary(timeline),{total:1000,reviewed:984,dispositions:16,unreviewed:0});
+ assert.deepEqual(timelineReviewSummary(timeline),{total:1000,reviewed:984,dispositions:16,unreviewed:0,alternatives:5});
  const view=(status,query="",era="",family="",provenance="")=>paginateTimeline(timeline,era,family,0,query,provenance,undefined,status);
  assert.equal(view("reviewed").total,984);assert.equal(view("disposition").total,16);assert.equal(view("unreviewed").total,0);
  for(const [status,count] of [["indeksert tekst",9],["kildeavvik",2],["duplikat",1],["utilgjengelig",2],["uavklart datering",1],["alternativt belegg",1]]){const result=view(status);assert.equal(result.total,count);assert.ok(result.items.every(e=>!e.text_review&&e.review_disposition.status===status));}
  assert.equal(view("kildeavvik","Hørbye").total,1);assert.equal(view("duplikat","Kjerulf").items[0].id,"time-672");assert.equal(view("duplikat","","present").total,0);
  assert.equal(view("reviewed","", "", "", "research").total+view("reviewed","","","","aha").total,984);
  assert.equal(view("disposition").pageCount,1);
- const fixture={entries:[{id:"x"},{id:"y",text_review:{}},{id:"z",review_disposition:{status:"kildeavvik"}}]};assert.deepEqual(timelineReviewSummary(fixture),{total:3,reviewed:1,dispositions:1,unreviewed:1});
+ const fixture={entries:[{id:"x"},{id:"y",text_review:{}},{id:"z",review_disposition:{status:"kildeavvik"}}]};assert.deepEqual(timelineReviewSummary(fixture),{total:3,reviewed:1,dispositions:1,unreviewed:1,alternatives:0});
+}
+
+// V90: separately reviewed same-year alternatives do not upgrade the original evidence.
+{
+ const {paginateTimeline}=require("../klisjemeter/measure.js");
+ const expected=[["time-839",2014,"16.12.2014","sitat i sekundærkilde","Oda Bhar, Rushprint, Når helten svikter, intervju med Ruben Östlund","https://rushprint.no/2014/12/nar-helten-svikter/","instinktet tar over"],["time-938",2018,"nr. 2/2018","originalspråk i digital utgave","Standpunkt 2/2018, trykt s. 23, Stikk i siden","https://neitileu.no/aktuelt/standpunkt-2-2018/Standpunkt%202-2018%20skjerm.pdf/_/attachment/inline/38045ea8-d16e-4555-b1d5-82be6bf9f8cf%3A2310af4958afd1433ace94736a307279974ee0c0/Standpunkt%202-2018%20skjerm.pdf#page=23","ikke å lytte til grasrota"],["time-837",2020,"20.01.2020","bibliografisk tittelbelegg","ARK, Harald Eia og Ole-Martin Ihle, Gyldendal, e-bok ISBN 9788205419728","https://www.ark.no/produkt/fodt-sann-eller-blitt-sann-9788205419728","Født sånn eller blitt sånn"],["time-491",2022,"16.09.2022","originalspråk i digital utgave","Nicholas Bergh, Aftenposten, åpen ingress","https://www.aftenposten.no/sport/fotball/i/pQAK4j/jeg-ville-ikke-ha-noe-mer-med-nff-aa-gjoere","slår tilbake"],["time-538",2026,"19.06.2026","originalspråk i digital utgave","Finansavisen, Kraftig inntektsfall: Vi jager ikke vekst for enhver pris, åpen overskrift","https://www.finansavisen.no/handel/2026/06/19/8360013/kraftig-inntektsfall-vi-jager-ikke-vekst-for-enhver-pris","vekst for enhver pris"]];
+ const results=paginateTimeline(timeline,"","",0,"","",undefined,"alternative-reviewed");
+ assert.equal(results.total,expected.length);
+ for(const [id,year,date,type,location,url,anchor] of expected){const p=points.get(id),a=p.review_disposition.alternative_review;assert.ok(!p.text_review);assert.equal(p.year,year);assert.equal(a.year,year);assert.equal(a.date,date);assert.equal(a.type,type);assert.equal(a.location,location);assert.equal(a.url,url);assert.notEqual(a.url,p.review_disposition.url);assert.equal(a.anchor,anchor);assert.equal(a.checked_at,"2026-12-27");assert.ok(a.evidence.length>30);assert.ok(results.items.some(e=>e.id===id));}
+ assert.equal(paginateTimeline(timeline,"","",0,"Standpunkt","",undefined,"alternative-reviewed").total,1);
 }
