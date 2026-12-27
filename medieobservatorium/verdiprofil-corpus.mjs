@@ -6,7 +6,8 @@ const SOURCES={
  legacy:["ideology-external-pilot-2026-12-14","a4384fe95af0bb07b986ba0f0c1e25ffa897894b"],
  expansion:["ideology-expansion-2026-12-15","293b9c1514d283fdd3a8d170a2fe25917e6e3bcb"],
  access:["ideology-expansion-access-2026-12-15","0522c05c179a9bdcdc34e47859e82fe69d28a33f"],
- sample:["verdiatlas-external-source-sample-v1","1f6b6739d65fdddf71dec1f5e2520b005c52ce57"]
+ sample:["verdiatlas-external-source-sample-v1","1f6b6739d65fdddf71dec1f5e2520b005c52ce57"],
+ intakeV63:["verdiprofil-corpus-intake-v63","99371c8d62e6436148dd6cc93d40819ed40ae8b9"]
 };
 const ok=(v,m)=>{if(!v)throw Error(m);};
 const hex=b=>Array.from(new Uint8Array(b),x=>x.toString(16).padStart(2,"0")).join("");
@@ -35,6 +36,15 @@ export function buildCorpus(data,profiles){
  for(const key of ["pilot","supplement","calibration","legacy","expansion","access","sample"]){
   const rows=key==="sample"?data[key].sources:key==="access"?data[key].entries:data[key].articles;
   ok(Array.isArray(rows),"Ugyldig register");for(const a of rows)register(a,key);
+ }
+ // New intake is an additive, independently pinned source register.
+ if(Object.hasOwn(data,"intakeV63")){
+  const d=data.intakeV63;
+  ok(d?.schema===1&&d.kind==="value-profile-corpus-intake"&&d.version==="v63"&&d.policy?.fulltext_stored===false&&d.policy.source_hash_verified===false&&d.policy.representative===false&&Array.isArray(d.articles)&&d.articles.length>0,"Ugyldig nytt kilderegister");
+  for(const a of d.articles){
+   ok(!articles.has(a.url)&&["Leder","Kommentar","Fagkommentar"].includes(a.genre)&&a.access==="open_manual"&&/^\d{4}-\d{2}-\d{2}$/.test(a.date)&&/^\d{4}-\d{2}-\d{2}$/.test(a.checked)&&typeof a.author==="string"&&a.author.trim()&&typeof a.role==="string"&&a.role.length>=20,"Ugyldig eller duplisert ny kilde");
+   register(a,"intakeV63");
+  }
  }
  for(const s of data.sample.records){const a=articles.get(s.url);ok(a&&a.registers.includes("sample"),"Kildeprøve uten kilde");a.samples++;}
  for(const p of profiles){const a=articles.get(p.profile.source.url);ok(a&&!a.v2,"Uregistrert eller gjentatt V2-profil");a.v2={reviewed:p.summary.counts.reviewed,positions:p.summary.counts.positions,unresolved:p.summary.counts.unresolved,units:p.profile.source.units};}

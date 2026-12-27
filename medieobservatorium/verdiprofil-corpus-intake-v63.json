@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "kind": "value-profile-corpus-intake",
+  "version": "v63",
+  "policy": {
+    "fulltext_stored": false,
+    "source_hash_verified": false,
+    "representative": false
+  },
+  "articles": [
+    {
+      "title": "Tenk på et tall",
+      "url": "https://www.dagsavisen.no/kommentar/tenk-pa-et-tall/5606721",
+      "medium": "Dagsavisen",
+      "genre": "Leder",
+      "date": "2023-06-19",
+      "author": "Dagsavisen mener",
+      "role": "Redaksjonell leder, uttrykker avisens standpunkt (originalside linje 50 og 62).",
+      "access": "open_manual",
+      "checked": "2026-12-27"
+    },
+    {
+      "title": "En julehilsen og en ode til arkitekturdebatten",
+      "url": "https://www.arkitektur.no/meninger/kommentar/en-julehilsen-og-en-ode-til-arkitekturdebatten/",
+      "medium": "Arkitektur",
+      "genre": "Fagkommentar",
+      "date": "2026-12-17",
+      "author": "Elin Delmar",
+      "role": "Arkitekt hos Asplan Viak og fast spaltist i Arkitektur, dokumentert i originalen linje 15 og 20.",
+      "access": "open_manual",
+      "checked": "2026-12-27"
+    },
+    {
+      "title": "Alle jakter på ungdommen. Men er det noen som har funnet dem?",
+      "url": "https://www.journalisten.no/alle-jakter-pa-ungdommen-men-er-det-noen-som-har-funnet-dem/691948",
+      "medium": "Journalisten",
+      "genre": "Kommentar",
+      "date": "2026-12-17",
+      "author": "Roger Aarli-Grøndalen",
+      "role": "Ansvarlig redaktør; personlig analyse i fast nyhetsbrev, originalside linje 26 og 32.",
+      "access": "open_manual",
+      "checked": "2026-12-27"
+    }
+  ]
+}
