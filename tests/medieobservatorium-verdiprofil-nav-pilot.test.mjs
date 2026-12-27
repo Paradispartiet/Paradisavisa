@@ -261,3 +261,17 @@ assert.deepEqual(ext56Summary.articles.slice(13).map(a=>a.positions),[240,360,24
 assert.ok(ext56Summary.articles.slice(13).every(a=>a.medium==="Dagsavisen"&&a.genre==="Leder"));
 assert.equal(ext56Summary.source_hash_verified,false);
 console.log("V56: 1080 nye posisjoner i fire lederartikler; V55 bevart.");
+
+const ext58=JSON.parse(fs.readFileSync("medieobservatorium/verdiprofil-external-v58.json","utf8"));
+const previous58=JSON.parse(fs.readFileSync("medieobservatorium/verdiprofil-external-v57.json","utf8"));
+assert.deepEqual(ext58.articles.slice(0,previous58.articles.length),previous58.articles);
+assert.deepEqual(previous58.articles.slice(0,ext56.articles.length),ext56.articles);
+const summary58=summarizeExternal(ext58,r6.atlas,corpus);
+assert.equal(summary58.articles.length,23);
+assert.equal(summary58.units,479);
+assert.equal(summary58.positions,14370);
+assert.deepEqual(summary58.counts,{support:95,critique:6,mixed:0,none:13942,unresolved:327});
+assert.deepEqual(summary58.articles.slice(-3).map(a=>a.positions),[570,1020,840]);
+assert.ok(summary58.articles.slice(-3).every(a=>a.source_checked==="2026-12-16"));
+assert.equal(summary58.source_hash_verified,false);
+console.log("V58: 2430 nye posisjoner; tidligere register bevart.");
