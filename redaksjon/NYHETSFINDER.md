@@ -21,6 +21,12 @@ Vedtaksgrunnlag: redaksjonens bestilling 18. desember 2026. Supplerer [redaksjon
 
 Kildelisten er et startpunkt, ikke en uttømmende liste. Loggfør utilgjengelige kilder og søk etter alternativer. Ikke kopier redaksjonelle tekster eller betalingssperret materiale.
 
+## Variasjon i artikkelutvalget
+
+Let i hver runde også i lokalarkiver, museer, forskningsmiljøer og kulturmedier. Ta med minst én overraskende Oslo-historie, én person med et uvanlig arbeid eller prosjekt og ett funn fra kunst, natur eller vitenskap når kildene holder. Sammenlign med forrige runde og bytt ut gjentatte vinkler.
+
+Vis nummer og avkryssing for produksjon, arbeidstittel, sjanger, konkret inngang, kilde med dato og lenke til videre lesing. Skill nye hendelser fra historisk stoff. Merk hva som krever egen rapportering. Vurder notisbåndet separat i hver runde.
+
 ## Sjekkliste for hver runde
 - [ ] Fastslå norsk dato/tid og tidsvindu siden sist; bruk siste sju dager som reserve.
 - [ ] Søk i alle åtte områder, inkludert lokale og regionale saker utenfor Oslo.
