@@ -10,6 +10,31 @@
       "id": "2026-12-21-nattrunde",
       "date": "2026-12-21",
       "note": "Kildegjennomgang 14.–20. desember; 8 eksisterende spor oppdatert, 4 nye. Primærkilder og uavhengig dekning der tilgjengelig. Status gjelder dokumentert hendelse, ikke publiseringsgodkjenning. NRK utilgjengelig; ingen komplett dekning av alle kilder. Ingen offentlig nyhetsstrøm endret."
+    },
+    {
+      "id": "2026-12-23-kildegjennomgang",
+      "date": "2026-12-23",
+      "note": "Åtte offentlige kildespor. Originalomtale lest der tilgjengelig; uavhengig kontroll, aktualitet og eventuell tilsvarsgjennomgang gjenstår. Ingen publiseringsgodkjenning."
+    },
+    {
+      "id": "2026-12-23-oppfolging",
+      "date": "2026-12-23",
+      "note": "Nye kildespor til vurdering. Redaktøren valgte kun reklameforbudet og Navs boligskole til tekstproduksjon."
+    },
+    {
+      "id": "2026-12-23-bredere-sok",
+      "date": "2026-12-23",
+      "note": "Tolv nye tips etter bredere søk i flere fagfelt. Kildene er foreløpige, uavhengig kontroll gjenstår. Ingen nye tekstutkast eller publisering."
+    },
+    {
+      "id": "2026-12-26-kildeoppfolging",
+      "date": "2026-12-26",
+      "note": "Lagt til originalstudier og faglig bakgrunn for tre kandidater. Uavhengig redaksjonell kontroll gjenstår."
+    },
+    {
+      "id": "2026-12-26-dokumentkontroll",
+      "date": "2026-12-26",
+      "note": "Fire kandidater fulgt opp mot kildesidene. Rettet feilstavet regjeringslenke. Kommunens planlenke er merket utkast, endelig vedtatt tekst gjenstår. Udirs rapporteringsforbehold videreført. Ingen tekstproduksjon eller publisering."
     }
   ],
   "candidates": [
@@ -638,6 +663,544 @@
       "relevance": "Aktuelle verdenscupresultater med norsk tilknytning.",
       "roundHistory": [
         "2026-12-21-nattrunde"
+      ]
+    },
+    {
+      "id": "vefsn-gondol-20261222",
+      "title": "Gondolplan i Vefsn godkjent med vilkår for reindriften",
+      "category": "Samferdsel",
+      "format": "nyhet",
+      "found": "2026-12-23",
+      "round": "2026-12-23-kildegjennomgang",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Les vedtaksbrevet og innhent Sametingets og kommunens vurderinger.",
+      "sources": [
+        "https://www.regjeringen.no/no/aktuelt/godkjenner-plan-for-gondol-i-vefsn-kommune/id3198417/"
+      ],
+      "publication": "ikke publisert",
+      "sourceDate": "2026-12-22",
+      "facts": "Departementet godkjente detaljreguleringen med vilkår om blant annet stenging når rein flytter gjennom eller øst for vindkraftverket.",
+      "relevance": "Avveiingen mellom reiseliv og reindrift berører lokalsamfunnet.",
+      "roundHistory": [
+        "2026-12-23-kildegjennomgang"
+      ]
+    },
+    {
+      "id": "svalbard-naeringslover-20261221",
+      "title": "Foreslår tydeligere regnskapsregler på Svalbard",
+      "category": "Økonomi",
+      "format": "nyhet",
+      "found": "2026-12-23",
+      "round": "2026-12-23-kildegjennomgang",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Les høringsnotatet og spør næringslivet om praktiske følger.",
+      "sources": [
+        "https://www.regjeringen.no/no/aktuelt/tydeligere-regler-for-naringslivet-pa-svalbard/id3198119/"
+      ],
+      "publication": "ikke publisert",
+      "sourceDate": "2026-12-21",
+      "facts": "Regjeringen sendte forslag om å gjøre flere selskaps- og regnskapslover gjeldende på Svalbard på høring med frist 22. mars 2027.",
+      "relevance": "Reglene berører virksomheters plikter og offentlig kontroll.",
+      "roundHistory": [
+        "2026-12-23-kildegjennomgang"
+      ]
+    },
+    {
+      "id": "mst-halogaland-20261222",
+      "title": "Nytt MST-team planlegges i Hålogaland",
+      "category": "Helse",
+      "format": "nyhet",
+      "found": "2026-12-23",
+      "round": "2026-12-23-kildegjennomgang",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Kontroller bevilgning, oppstart og kapasitet med Bufetat; finn uavhengig evaluering.",
+      "sources": [
+        "https://www.regjeringen.no/no/aktuelt/regjeringa-styrkjer-innsatsen-mot-ungdomskriminalitet-i-nord-noreg/id3197962/"
+      ],
+      "publication": "ikke publisert",
+      "sourceDate": "2026-12-22",
+      "facts": "Regjeringen opplyser at 8,5 millioner kroner skal gå til et nytt team for multisystemisk terapi i 2027.",
+      "relevance": "Tilgang til familiebaserte tiltak i Nord-Norge.",
+      "roundHistory": [
+        "2026-12-23-kildegjennomgang"
+      ]
+    },
+    {
+      "id": "kolmule-kvote-2027",
+      "title": "Norsk kolmulekvote blir 296 173 tonn i 2027",
+      "category": "Fiskeri",
+      "format": "notis",
+      "found": "2026-12-23",
+      "round": "2026-12-23-kildegjennomgang",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Kontroller forskriften og sammenlign med ICES-rådet.",
+      "sources": [
+        "https://www.regjeringen.no/no/aktuelt/regulering-av-fisket-etter-kolmule-i-2027/id3198455/"
+      ],
+      "publication": "ikke publisert",
+      "sourceDate": "2026-12-22",
+      "facts": "Departementet oppgir en norsk kvote på 296 173 tonn for 2027.",
+      "relevance": "Kvotegrunnlag for fiskeri og industri.",
+      "roundHistory": [
+        "2026-12-23-kildegjennomgang"
+      ]
+    },
+    {
+      "id": "torsk-hyse-sei-2027",
+      "title": "Torskekvoten øker, seikvoten faller i 2027",
+      "category": "Fiskeri",
+      "format": "nyhet",
+      "found": "2026-12-23",
+      "round": "2026-12-23-kildegjennomgang",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Kontroller endelige kvoter og innhent fiskernes vurdering.",
+      "sources": [
+        "https://www.regjeringen.no/no/aktuelt/regulering-av-torsk-hyse-og-sei-i-nord-i-2027/id3198458/"
+      ],
+      "publication": "ikke publisert",
+      "sourceDate": "2026-12-22",
+      "facts": "Departementet oppgir en norsk torskekvote på 156 997 tonn, opp 12 prosent, og en foreløpig norsk seikvote på 114 521 tonn, ned 24 prosent.",
+      "relevance": "Endringen påvirker kystfiske og mottak.",
+      "roundHistory": [
+        "2026-12-23-kildegjennomgang"
+      ]
+    },
+    {
+      "id": "medietilsynet-jul-reklame-20261223",
+      "title": "Reklameforbudet på radio og TV gjelder hele første juledag",
+      "category": "Medier",
+      "format": "notis",
+      "found": "2026-12-23",
+      "round": "2026-12-23-kildegjennomgang",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Kontroller publiseringsdato og klagestatus før eventuell notis.",
+      "sources": [
+        "https://www.medietilsynet.no/nyheter/aktuelt/medietilsynet-minner-om-at-det-er-forbudt-med-radio--og-tv-reklame-1.-juledag"
+      ],
+      "publication": "ikke publisert",
+      "facts": "Medietilsynet presiserer at forbudet gjelder hele 25. desember. TV 2 har klaget på en tidligere sanksjon.",
+      "relevance": "Praktisk informasjon om medieregulering i julen.",
+      "roundHistory": [
+        "2026-12-23-kildegjennomgang"
+      ]
+    },
+    {
+      "id": "nav-boligskole-grunerlokka-20261222",
+      "title": "Boligskole på Grünerløkka følger opp folk i midlertidig bolig",
+      "category": "Bolig",
+      "format": "nyhet",
+      "found": "2026-12-23",
+      "round": "2026-12-23-kildegjennomgang",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Innhent tall fra Nav og kommunen om resultater og sammenligningsgrunnlag.",
+      "sources": [
+        "https://www.frifagbevegelse.no/nyheter/irene-41-skrekkelig-a-ikke-vite-om-jeg-har-et-sted-a-bo-neste-maned/2747631"
+      ],
+      "publication": "ikke publisert",
+      "sourceDate": "2026-12-22",
+      "facts": "FriFagbevegelse omtaler boligskolen ved Nav Grünerløkka og en person som har fått tilslag på leiebolig.",
+      "relevance": "Boligoppfølging og veien fra midlertidig til varig bolig.",
+      "roundHistory": [
+        "2026-12-23-kildegjennomgang"
+      ]
+    },
+    {
+      "id": "oslo-legevakt-pagang-20261217",
+      "title": "Oslo melder om økt pågang på allmennlegevakten",
+      "category": "Helse",
+      "format": "notis",
+      "found": "2026-12-23",
+      "round": "2026-12-23-kildegjennomgang",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Kontroller om pågangen fortsatt er høy før publisering; bruk oppdatert helseinformasjon.",
+      "sources": [
+        "https://aktuelt.oslo.kommune.no/stor-pagang-pa-allmennlegevakten-i-oslo"
+      ],
+      "publication": "ikke publisert",
+      "sourceDate": "2026-12-17",
+      "facts": "Helseetaten meldte 17. desember om økt pågang ved oppmøte og telefon i infeksjonssesongen.",
+      "relevance": "Praktisk informasjon om legevakt og fastlege.",
+      "roundHistory": [
+        "2026-12-23-kildegjennomgang"
+      ]
+    },
+    {
+      "id": "ssb-skatt-2025-20261222",
+      "title": "Skatten økte mer enn bruttoinntektene i 2025",
+      "category": "Økonomi",
+      "format": "nyhet",
+      "found": "2026-12-23",
+      "round": "2026-12-23-oppfolging",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Undersøk forskjeller mellom inntektsgrupper og nominell og reell vekst.",
+      "sources": [
+        "https://www.ssb.no/inntekt-og-forbruk/skatt-for-personer/statistikk/skatt-for-personer/artikler/skatten-okte-mer-enn-inntektene-i-2025"
+      ],
+      "sourceDate": "2026-12-22",
+      "publication": "ikke publisert",
+      "facts": "SSB viser at samlet bruttoinntekt økte 6,1 prosent i 2025 for bosatte skattepliktige fra 17 år.",
+      "roundHistory": [
+        "2026-12-23-oppfolging"
+      ]
+    },
+    {
+      "id": "ssb-aku-202611",
+      "title": "Arbeidsledigheten var 4,6 prosent i november",
+      "category": "Arbeid",
+      "format": "notis",
+      "found": "2026-12-23",
+      "round": "2026-12-23-oppfolging",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Kontroller sesongjustering og sammenlign med registrert ledighet hos Nav.",
+      "sources": [
+        "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen/artikler/arbeidsledigheten-pa-4-6-prosent"
+      ],
+      "sourceDate": "2026-12-22",
+      "publication": "ikke publisert",
+      "facts": "SSB oppgir 4,6 prosent arbeidsledighet i november etter arbeidskraftundersøkelsen.",
+      "roundHistory": [
+        "2026-12-23-oppfolging"
+      ]
+    },
+    {
+      "id": "ssb-livskvalitet-2026",
+      "title": "Slik målte SSB livskvaliteten i 2026",
+      "category": "Levekår",
+      "format": "feature",
+      "found": "2026-12-23",
+      "round": "2026-12-23-oppfolging",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Hent resultatserier og vurder frafall før en eventuell fordypning.",
+      "sources": [
+        "https://www.ssb.no/sosiale-forhold-og-kriminalitet/levekar/artikler/livskvalitetsundersokelsen-2026"
+      ],
+      "sourceDate": "2026-12-22",
+      "publication": "ikke publisert",
+      "facts": "Metodenotatet beskriver et tilfeldig utvalg på 40 000 voksne, med svar fra 40 prosent.",
+      "roundHistory": [
+        "2026-12-23-oppfolging"
+      ]
+    },
+    {
+      "id": "rme-tilknytning-sma-anlegg-20261221",
+      "title": "RME foreslår enklere tilknytning for små kraftanlegg",
+      "category": "Energi",
+      "format": "nyhet",
+      "found": "2026-12-23",
+      "round": "2026-12-23-oppfolging",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Les forskriftsforslaget og innhent nettselskapenes vurderinger.",
+      "sources": [
+        "https://www.nve.no/reguleringsmyndigheten/nytt-fra-rme/nyheter-reguleringsmyndigheten-for-energi/rme-vil-forenkle-tilknytning-av-smaa-produksjonsanlegg/"
+      ],
+      "sourceDate": "2026-12-21",
+      "publication": "ikke publisert",
+      "facts": "RME anbefaler en forenklet prosess for små fornybare produksjonsanlegg. Dette er et forslag.",
+      "roundHistory": [
+        "2026-12-23-oppfolging"
+      ]
+    },
+    {
+      "id": "norgespris-fjernvarme-2027-20261222",
+      "title": "Fjernvarmekunder kan bestille Norgespris fra 5. januar",
+      "category": "Energi",
+      "format": "notis",
+      "found": "2026-12-23",
+      "round": "2026-12-23-oppfolging",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Kontroller vilkår og bestillingsløsning hos Enova før eventuell notis.",
+      "sources": [
+        "https://www.nve.no/nytt-fra-nve/nyheter-energi/paamelding-for-norgespris-fjernvarme-aapner-5-januar/"
+      ],
+      "sourceDate": "2026-12-22",
+      "publication": "ikke publisert",
+      "facts": "NVE opplyser at fjernvarmekunder må bestille på nytt for 2027, også dersom de har ordningen i dag.",
+      "roundHistory": [
+        "2026-12-23-oppfolging"
+      ]
+    },
+    {
+      "id": "karbonprisbaner-2027-20261222",
+      "title": "Finansdepartementet oppdaterer karbonprisbanene",
+      "category": "Klima",
+      "format": "nyhet",
+      "found": "2026-12-23",
+      "round": "2026-12-23-oppfolging",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Undersøk endringer fra 2026 og skill kalkulasjonspriser fra faktiske avgifter.",
+      "sources": [
+        "https://www.regjeringen.no/no/tema/okonomi-og-budsjett/statlig-okonomistyring/samfunnsokonomiske-analyser/karbonprisbaner-for-bruk-i-samfunnsokonomiske-analyser/karbonprisbaner-for-bruk-i-samfunnsokonomiske-analyser-i-2027/id3198476/"
+      ],
+      "sourceDate": "2026-12-22",
+      "publication": "ikke publisert",
+      "facts": "Departementet har lagt ut karbonprisbaner til samfunnsøkonomiske analyser for 2027.",
+      "roundHistory": [
+        "2026-12-23-oppfolging"
+      ]
+    },
+    {
+      "id": "yrkeskreft-20261223",
+      "title": "Sju kreftdiagnoser inn på yrkessykdomslista for brannfolk og feiere",
+      "category": "Arbeidsliv/velferd",
+      "format": "nyhet",
+      "found": "2026-12-23",
+      "round": "2026-12-23-bredere-sok",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "IARC og STAMI gir faglig bakgrunn. Kontroller forskriftsordlyd og erstatningsvilkår før skriving.",
+      "sources": [
+        "https://www.regjeringen.no/no/aktuelt/kreft-i-brann-og-feieryrkene-tas-som-et-hurtigspor-inn-pa-dagens-yrkessykdomsliste/id3198346/",
+        "https://www.iarc.who.int/faq/iarc-monographs-evaluate-the-carcinogenicity-of-occupational-exposure-as-a-firefighter/",
+        "https://stami.no/prosjekt/kreftrisiko-blant-brannmenn/"
+      ],
+      "publication": "ikke publisert",
+      "facts": "Regjeringen opplyser at sju diagnoser tas inn fra 1. januar 2027. Årsakssammenheng med yrkeseksponering er et vilkår.",
+      "roundHistory": [
+        "2026-12-23-bredere-sok",
+        "2026-12-26-kildeoppfolging"
+      ],
+      "sourceDate": "2026-12-21"
+    },
+    {
+      "id": "kveik-20261223",
+      "title": "Norsk kveik har genetiske røtter flere tusen år tilbake",
+      "category": "Forskning/kultur",
+      "format": "feature",
+      "found": "2026-12-23",
+      "round": "2026-12-23-bredere-sok",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Studien ble publisert 27. august 2026. Desemberomtalen er oppfølging. Innhent uavhengig fagvurdering og intervju tradisjonsbryggere.",
+      "sources": [
+        "https://cbu.w.uib.no/2026/12/14/study-norwegian-farmhouse-yeast-may-be-among-the-worlds-oldest-domesticated-yeast-lineages/",
+        "https://doi.org/10.1093/gbe/evag220"
+      ],
+      "publication": "ikke publisert",
+      "facts": "Genomanalyse av 64 gjærisolater fra 25 tradisjonelle kulturer tyder på tidlig avvikende slektslinjer. Dagens kulturer er ikke dokumentert flere tusen år gamle.",
+      "roundHistory": [
+        "2026-12-23-bredere-sok",
+        "2026-12-26-kildeoppfolging"
+      ],
+      "sourceDate": "2026-12-14"
+    },
+    {
+      "id": "oldtid-rokelse-20261223",
+      "title": "Rester av duftstoffer gir nytt spor om røkelse i steinalderen",
+      "category": "Forskning/kultur",
+      "format": "notis",
+      "found": "2026-12-23",
+      "round": "2026-12-23-bredere-sok",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Max Planck omtaler samme studie, ikke en uavhengig bekreftelse. Innhent uavhengig arkeologisk vurdering.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/43148031/",
+        "https://www.gea.mpg.de/258279/oldest-known-incense"
+      ],
+      "publication": "ikke publisert",
+      "facts": "En studie identifiserer rester av aromatiske planter i et monumentalt steinbygg i Arabia, knyttet til trekull datert til 4938–4728 f.Kr.",
+      "roundHistory": [
+        "2026-12-23-bredere-sok",
+        "2026-12-26-kildeoppfolging"
+      ],
+      "sourceDate": "2026-12-22"
+    },
+    {
+      "id": "roman-koronagraf-20261223",
+      "title": "NASA melder om milepæl for Romanteleskopets koronagraf",
+      "category": "Teknologi/forskning",
+      "format": "notis",
+      "found": "2026-12-23",
+      "round": "2026-12-23-bredere-sok",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Kontroller hvilke observasjoner som er gjort og hva instrumentet kan demonstrere.",
+      "sources": [
+        "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/"
+      ],
+      "publication": "ikke publisert",
+      "facts": "NASA melder at koronagrafen har nådd et mål for undertrykking av stjernelys. Avklar testens kontekst før omtale.",
+      "roundHistory": [
+        "2026-12-23-bredere-sok"
+      ],
+      "sourceDate": "2026-12-22"
+    },
+    {
+      "id": "sfo-digitale-enheter-20261223",
+      "title": "Færre førsteklassinger har egen digital enhet",
+      "category": "Utdanning",
+      "format": "feature",
+      "found": "2026-12-23",
+      "round": "2026-12-23-bredere-sok",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Undersøk om færre egne enheter også betyr mindre skjermbruk. Udir må avklare virkningen av nytt rapporteringssystem før tidsserien brukes som sikkert mål på endret praksis.",
+      "sources": [
+        "https://www.udir.no/presse/pressemeldinger/fleire-barn-skolefritidsordning-farre-digitale-einingar-forsteklassingar/",
+        "https://www.udir.no/tall-og-forskning/statistikk/statistikk-grunnskole/analyser/2026/fakta-grunnskolen/"
+      ],
+      "publication": "ikke publisert",
+      "facts": "Udir oppgir at 63 prosent har tilgang til egen digital enhet, 18 prosentpoeng mindre enn for to år siden. Nytt rapporteringssystem kan påvirke sammenligningen.",
+      "roundHistory": [
+        "2026-12-23-bredere-sok",
+        "2026-12-26-dokumentkontroll"
+      ],
+      "sourceDate": "2026-12-17"
+    },
+    {
+      "id": "ideelle-register-20261223",
+      "title": "Regjeringen foreslår register for ideelle velferdsaktører",
+      "category": "Politikk",
+      "format": "notis",
+      "found": "2026-12-23",
+      "round": "2026-12-23-bredere-sok",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Les lovutkast og vurder praktiske følger for kommunale innkjøp med uavhengig anskaffelsesjurist.",
+      "sources": [
+        "https://www.regjeringen.no/no/aktuelt/registreringsloysing-for-ideelle-velferdsaktorar-skal-gi-ideell-sektor-meir-foreseielege-rammer/id3198019/"
+      ],
+      "publication": "ikke publisert",
+      "facts": "Høring sendt 22. desember med frist 21. mars 2027. Den foreslåtte loven gir ikke i seg selv generell adgang til å særbehandle ideelle leverandører.",
+      "roundHistory": [
+        "2026-12-23-bredere-sok",
+        "2026-12-26-dokumentkontroll"
+      ],
+      "sourceDate": "2026-12-22"
+    },
+    {
+      "id": "oslo-funksjonsnedsettelse-20261223",
+      "title": "Oslo vedtar temaplan for personer med funksjonsnedsettelse",
+      "category": "ParadisOslo",
+      "format": "feature",
+      "found": "2026-12-23",
+      "round": "2026-12-23-bredere-sok",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Kommunens lenke fører til PDF merket høringsnotat/utkast til byrådssak. Finn endelig vedtatt tekst og budsjett før tiltak omtales som bindende. Innhent brukerorganisasjonenes vurderinger.",
+      "sources": [
+        "https://aktuelt.oslo.kommune.no/oslo-skal-bli-en-bedre-by-for-personer-med-funksjonsnedsettelse",
+        "https://einnsyn-fillager-api.api.oslo.kommune.no/fil?filnavn=29eda367213d4d1dbe87305edc8fabca_5a25d9dc2df1f624994caa52883f7b89.pdf&virksomhet=976819837"
+      ],
+      "publication": "ikke publisert",
+      "facts": "Byrådet har vedtatt en tverrsektoriell plan for 2026–2036.",
+      "roundHistory": [
+        "2026-12-23-bredere-sok",
+        "2026-12-26-dokumentkontroll"
+      ],
+      "sourceDate": "2026-12-17"
+    },
+    {
+      "id": "eu-hydrogen-20261223",
+      "title": "EU ber om innspill til reviderte hydrogenregler",
+      "category": "EU",
+      "format": "notis",
+      "found": "2026-12-23",
+      "round": "2026-12-23-bredere-sok",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Kontroller høringsfrist og foreslåtte endringer i utkastene.",
+      "sources": [
+        "https://energy.ec.europa.eu/news/hydrogen-delegated-regulations-commission-launches-call-feedback-revised-rules-2026-12-22_en"
+      ],
+      "publication": "ikke publisert",
+      "facts": "Kommisjonen har åpnet for tilbakemeldinger på reviderte tekster om fornybart hydrogen og utslippsberegning.",
+      "roundHistory": [
+        "2026-12-23-bredere-sok"
+      ],
+      "sourceDate": "2026-12-22"
+    },
+    {
+      "id": "avlop-finansiering-20261223",
+      "title": "Frp-representanter foreslår statlig spleiselag om renseanlegg",
+      "category": "Politikk/miljø",
+      "format": "feature",
+      "found": "2026-12-23",
+      "round": "2026-12-23-bredere-sok",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Sjekk saksstatus, kommunale gebyrvedtak og rapportgrunnlaget.",
+      "sources": [
+        "https://www.stortinget.no/no/saker-og-publikasjoner/publikasjoner/representantforslag/2026-2027/dok8-202627-040s/"
+      ],
+      "publication": "ikke publisert",
+      "facts": "Representantforslag 40 S foreslår statlig medfinansiering for å redusere husholdningenes gebyrer. Behandling og dato må kontrolleres.",
+      "roundHistory": [
+        "2026-12-23-bredere-sok"
+      ]
+    },
+    {
+      "id": "kunstnernes-hus-20261223",
+      "title": "Kunstnernes Hus planlegger dugnadsutstilling og rehabilitering",
+      "category": "Kultur",
+      "format": "feature",
+      "found": "2026-12-23",
+      "round": "2026-12-23-bredere-sok",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Programomtalen er fra 7. desember. Kontroller rehabiliteringens finansiering og tidsplan. Undersøk forbindelsen mellom byggets tilgjengelighet og innsamlingen.",
+      "sources": [
+        "https://kunstnerneshus.no/artikler/utstillingsaret-2027"
+      ],
+      "publication": "ikke publisert",
+      "facts": "Huset planlegger dugnadsutstilling høsten 2027 og sikter mot byggestart mot slutten av året.",
+      "roundHistory": [
+        "2026-12-23-bredere-sok",
+        "2026-12-26-dokumentkontroll"
+      ],
+      "sourceDate": "2026-12-07"
+    },
+    {
+      "id": "sor-sudan-dialog-20261223",
+      "title": "Innbyggere i Duk Padiet lager plan for forsoning",
+      "category": "Verden",
+      "format": "notis",
+      "found": "2026-12-23",
+      "round": "2026-12-23-bredere-sok",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Søk lokal uavhengig dekning og avklar oppfølgingen.",
+      "sources": [
+        "https://unmiss.unmissions.org/en/news/duk-padiet-residents-develop-action-plan-for-reconciliation-and-peace-at-unmiss-hosted-forum"
+      ],
+      "publication": "ikke publisert",
+      "facts": "UNMISS opplyser at 80 innbyggere deltok i et dialogforum. Planen er et forslag til handling.",
+      "roundHistory": [
+        "2026-12-23-bredere-sok"
+      ],
+      "sourceDate": "2026-12-23"
+    },
+    {
+      "id": "overskuddsvarme-20261223",
+      "title": "Flere anlegg omfattes av regler om overskuddsvarme",
+      "category": "Teknologi/miljø",
+      "format": "notis",
+      "found": "2026-12-23",
+      "round": "2026-12-23-bredere-sok",
+      "kind": "kandidat",
+      "verification": "delvis",
+      "next": "Kontroller forskriftens terskler og NVEs veiledning.",
+      "sources": [
+        "https://www.regjeringen.no/no/aktuelt/endrer-forskriften-om-utnyttelse-av-overskuddsvarme/id3198412/"
+      ],
+      "publication": "ikke publisert",
+      "facts": "Regjeringen opplyser at endret forskrift trer i kraft 1. juli 2027. Pliktene avhenger av anlegg og lønnsomhet.",
+      "roundHistory": [
+        "2026-12-23-bredere-sok"
       ]
     }
   ]
