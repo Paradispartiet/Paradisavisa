@@ -2,6 +2,54 @@
   "versjon": 1,
   "artikler": [
     {
+      "id": "litteraturaaret-2026",
+      "tittel": "Litteraturåret 2026 – årets beste bøker",
+      "kategori": "Kultur · Litteratur",
+      "geografi": "innenriks",
+      "status": "publisert",
+      "faktasjekk": "godkjent",
+      "godkjent": true,
+      "publisert": true,
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-27-litteraturaaret-2026.png",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Setter lesing og bibliotek som ramme for årsoversikten.",
+            "opphav": "KI-generert bibliotekillustrasjon for Paradisavisa, 27. desember 2026.",
+            "sha256": "f92bb3824957fd5ec4df38e8429bcba3f5b0e525c4bdbff6fc18f4b82db2cebb"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-27-litteraturaaret-2026-dekning.png",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Viser antall transkriberte hovedvalg per kilde og avgrenser datagrunnlaget.",
+            "opphav": "Datagrafikk: Paradisavisa. 21 VG, 17 Bærum, 9 NPR og 11 Forskerforum; NPR har ett bonusvalg.",
+            "sha256": "a0082e7a4c63694c74289c6b489425950fdd53d8674284a4ede81ce82d7e4e53"
+          }
+        ],
+        "statistikk": {
+          "status": "dokumentert",
+          "anker": "bokdekning",
+          "begrunnelse": "Tallene er opptelling av hovedvalg i fire kontrollerte årsutvalg; internasjonal portal inngår bare i kildeantallet. Ingen unik boktelling eller markedsstatistikk.",
+          "kilder": [
+            "https://www.vg.no/rampelys/i/bknORk/aarets-beste-boeker-2026-21-boktips-fra-vgs-anmeldere",
+            "https://barum.folkebibl.no/disse-bokene-likte-vi-aller-best-i-ar/",
+            "https://www.wvxu.org/news-from-npr/2026-12-09/maureen-corrigan-picks-the-10-best-books-of-2026",
+            "https://www.forskerforum.no/kritikernes-favorittboker-fra-2026/"
+          ]
+        }
+      },
+      "publisert_url": "artikler/2026-12-27-litteraturaaret-2026.html",
+      "artikkel": "artikler/2026-12-27-litteraturaaret-2026.html",
+      "bilde": "Bilder/Artikler/2026-12-27-litteraturaaret-2026.png",
+      "publisert_dato": "2026-12-27",
+      "strom": "Kulturhjul.json",
+      "ingress": "Årets bokfavoritter fra VG, bibliotekarer og norske og internasjonale kritikere. Åpne originalkilder, urangerte valg og tydelig kildekart."
+    },
+    {
       "id": "nar-kunnskapen-blir-underholdning",
       "tittel": "Når kunnskapen blir underholdning",
       "kategori": "Forskning · Analyse",

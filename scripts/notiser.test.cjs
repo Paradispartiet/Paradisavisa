@@ -56,7 +56,7 @@ test("Notissiden har to områder også i arkivet og beholder individuelle kildev
   assert.match(html, /id="eldre-notisgrid"/);
   assert.match(html, /id="eldre-utenriks-notisgrid"/);
   assert.match(html, /id="notis-detalj"/);
-  assert.match(html, /script\.js\?v=50/);
+  assert.match(html, /script\.js\?v=51/);
   assert.match(css, /\.notiser-side \.notis-omrader/);
   assert.match(script, /tegn\(grid, innenriks\(nye\)\)/);
   assert.match(script, /tegn\(utenriksGrid, utenriks\(nye\)\)/);
@@ -124,7 +124,7 @@ test("Notisbåndet åpner interne notissider, med separat klikkbar og trygg orig
   assert.match(script, /document\.title = tittel \+ " \| Paradisavisa"/);
   assert.match(html, /id="notis-oversikt"/);
   assert.match(html, /id="notis-detalj"[^>]*hidden/);
-  assert.match(html, /src="script\.js\?v=50"/);
+  assert.match(html, /src="script\.js\?v=51"/);
   assert.match(css, /\.notiser-side \.notis-detalj-kilder a/);
 });
 

@@ -107,13 +107,28 @@ test("Notisdesign: ekte DOM på mobil, iPad og PC; ferskhet, kilde, søk og arki
           }
           await page.goto(base+"/notiser.html?id=test-arkivnotis");
           await page.locator(".notis-detalj-arkiv").waitFor();
-          assert.match(await page.locator(".notis-detalj-arkiv").textContent(),/Arkivnotis/);
+          assert.match(await page.locator(".notis-detalj-arkiv").textContent(),/^Utdatert notis:/);
           await page.goto(base+"/notiser.html?id=test-fremtid");
           await page.locator("#notis-detalj h1").waitFor();
           assert.equal(await page.locator("#notis-detalj h1").textContent(),"Notisen ble ikke funnet");
           await page.goto(base+"/notiser.html?id=ukjent");
           await page.locator("#notis-detalj h1").waitFor();
           assert.equal(await page.locator("#notis-detalj h1").textContent(),"Notisen ble ikke funnet");
+        
+          await page.goto(base+"/artikler/2026-12-27-litteraturaaret-2026.html");
+          await page.locator("#book-search").waitFor();
+          assert.equal(await page.locator(".book-source:visible").count(),5);
+          await page.locator("#book-search").fill("Kjærstad");
+          assert.equal(await page.locator(".book-source:visible").count(),2);
+          await page.locator("#book-search").fill("");
+          await page.locator("#book-type").selectOption("Internasjonalt");
+          assert.equal(await page.locator(".book-source:visible").count(),2);
+          await page.locator("#book-type").selectOption("");
+          assert.equal(await page.locator("#book-count").textContent(),"5 av 5 kilder vises.");
+          const images=await page.locator("article figure img").evaluateAll(imgs=>imgs.map(i=>({loaded:i.complete&&i.naturalWidth>0})));
+          assert.equal(images.length,2);assert.ok(images.every(i=>i.loaded));
+          assert.ok(await noOverflow(page));
+          if(process.env.NOTIS_SCREENSHOTS)await page.screenshot({path:path.join(process.env.NOTIS_SCREENSHOTS,"litteraturaaret-"+size.width+".png"),fullPage:true});
         } finally {await page.close();}
       });
     }
