@@ -2,6 +2,51 @@
   "versjon": 1,
   "artikler": [
     {
+      "id": "det-standardiserte-livet",
+      "tittel": "Det standardiserte livet",
+      "kategori": "Forskning · Analyse",
+      "status": "publisert",
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "publisert": true,
+      "artikkel": "artikler/2026-12-27-det-standardiserte-livet.html",
+      "bilde": "Bilder/Artikler/2026-12-27-det-standardiserte-livet.webp",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-27-det-standardiserte-livet.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Like balkonger viser spor av ulike hverdagsvaner.",
+            "opphav": "Original KI-generert redaksjonell illustrasjon for Paradisavisa",
+            "sha256": "176ed2fe9f27730cd3301b0bd01ef1a0d3997575a0efae31582659cbd9bf27a5"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-27-det-standardiserte-livet-illustrasjon-1.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Kjøkkenbordet deles mellom arbeid og måltider.",
+            "opphav": "Original KI-generert redaksjonell illustrasjon for Paradisavisa",
+            "sha256": "15e289bd4441875b0bf8fe44871e7620c8c611b158e859b92d491491b6e7e21e"
+          }
+        ],
+        "statistikk": {
+          "status": "dokumentert",
+          "anker": "studiegrunnlag",
+          "begrunnelse": "Salganik mfl. oppgir 14 341 deltakere i musikkeksperimentet.",
+          "kilder": [
+            "https://pubmed.ncbi.nlm.nih.gov/16469928/"
+          ]
+        }
+      },
+      "publisert_dato": "2026-12-27",
+      "publisert_url": "artikler/2026-12-27-det-standardiserte-livet.html",
+      "geografi": "innenriks",
+      "strom": "Forskningshjul.json",
+      "ingress": "En tirsdag formiddag har du endelig fri. Du har lyst til å treffe noen. Du går gjennom navnene på telefonen og legger den fra deg igjen. Alle du kunne tenke deg å være sammen med, er på jobb."
+    },
+    {
       "id": "litteraturaaret-2026",
       "tittel": "Litteraturåret 2026 – årets beste bøker",
       "kategori": "Kultur · Litteratur",
