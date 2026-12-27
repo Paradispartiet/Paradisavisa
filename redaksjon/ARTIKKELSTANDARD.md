@@ -14,6 +14,13 @@ Eldre filer som article.html, Maler/mal-nyhet.html, Maler/mal-sport.html, Maler/
 - Unngå oppblåste ingressser, kunstig dramaturgi, gjentakelser, spekulative sitater og generisk KI-språk.
 - Navngitte personer skal ikke få motiver tillagt uten dokumentasjon. Alvorlige anklager krever presis kilde, kontekst og relevant tilsvarsarbeid.
 
+### Forfatterens egne formuleringer har forrang (21. desember 2026)
+
+- Bevar forfatterens og redaktørens egne tekstbidrag så nær ordrett som mulig. Alle poenger skal med. Rett skrivefeil, grammatikk, tegnsetting og åpenbare feil uten å endre meningen.
+- Behold temperament, humor, ordvalg, rytme og samfunnskritikk. Ikke mildne, erstatte eller utelate formuleringer unødvendig. Berik teksten rundt dem, og gjør bare mer omfattende omskriving når forfatteren ber om det.
+- Ved revisjon: sammenlign med forfatterens opprinnelige bidrag og siste redigerte tekst; kontroller at formuleringer og poenger er bevart. Synliggjør nødvendige faktakorreksjoner, avklar tvetydigheter og marker udokumenterte opplysninger før publisering. Ikke gjør forfatterens formuleringer til oppdiktede intervjusitater.
+- Regelen gjelder alle sjangre, både menneskelig og KI-assistert skriving. Den erstatter ikke kildekontroll, tilsvarsarbeid, personvern eller redaktørens godkjenning. Felles metodegrunnlag: Skrivekunstakademiets M15 (Revisjonsmetoden).
+
 ## 2. Fast lesestruktur
 
 1. **Sjanger/kategori:** Nyhet, Kultur, Sport, Kommentar, Analyse, Debatt eller Feature. Vises tydelig.
