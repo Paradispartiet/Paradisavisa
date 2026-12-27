@@ -599,3 +599,16 @@ assert.equal(timeline.entries.filter(e=>e.review_disposition).length,16);
 assert.equal(timeline.entries.filter(e=>e.text_review||e.review_disposition).length,1000);
 for(const [id,status] of unresolvedV88){const p=points.get(id);assert.ok(!p.text_review);assert.equal(p.review_disposition.status,status);assert.equal(p.review_disposition.checked_at,"2026-12-27");assert.equal(p.review_disposition.url,p.sources[0].url);assert.ok(p.review_disposition.evidence.length>30);}
 assert.ok(timeline.entries.every(e=>Boolean(e.text_review)!==Boolean(e.review_disposition)));
+
+// V89: review status is an orthogonal timeline filter, never a provenance or approval upgrade.
+{
+ const {paginateTimeline,timelineReviewSummary}=require("../klisjemeter/measure.js");
+ assert.deepEqual(timelineReviewSummary(timeline),{total:1000,reviewed:984,dispositions:16,unreviewed:0});
+ const view=(status,query="",era="",family="",provenance="")=>paginateTimeline(timeline,era,family,0,query,provenance,undefined,status);
+ assert.equal(view("reviewed").total,984);assert.equal(view("disposition").total,16);assert.equal(view("unreviewed").total,0);
+ for(const [status,count] of [["indeksert tekst",9],["kildeavvik",2],["duplikat",1],["utilgjengelig",2],["uavklart datering",1],["alternativt belegg",1]]){const result=view(status);assert.equal(result.total,count);assert.ok(result.items.every(e=>!e.text_review&&e.review_disposition.status===status));}
+ assert.equal(view("kildeavvik","Hørbye").total,1);assert.equal(view("duplikat","Kjerulf").items[0].id,"time-672");assert.equal(view("duplikat","","present").total,0);
+ assert.equal(view("reviewed","", "", "", "research").total+view("reviewed","","","","aha").total,984);
+ assert.equal(view("disposition").pageCount,1);
+ const fixture={entries:[{id:"x"},{id:"y",text_review:{}},{id:"z",review_disposition:{status:"kildeavvik"}}]};assert.deepEqual(timelineReviewSummary(fixture),{total:3,reviewed:1,dispositions:1,unreviewed:1});
+}

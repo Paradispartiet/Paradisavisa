@@ -155,7 +155,10 @@ function renderSelf(data){
  root.append(node("p","AHA "+data.revision.slice(0,12)+" · kildeversjon "+data.source_revision.slice(0,12)));
 }
 function initTimeline(data){
- const filter=$("km-era"),family=$("km-family"),root=$("km-timeline"),search=$("km-timeline-search"),provenance=$("km-provenance");
+ const filter=$("km-era"),family=$("km-family"),root=$("km-timeline"),search=$("km-timeline-search"),provenance=$("km-provenance"),reviewStatus=$("km-review-status");
+ const reviewSummary=window.Klisjemeter.timelineReviewSummary(data);
+ $("km-review-summary").textContent=(reviewSummary.reviewed+reviewSummary.dispositions)+" av "+reviewSummary.total+" punkter har registrert kontrollutfall · "+reviewSummary.reviewed+" tekstetterkontroller · "+reviewSummary.dispositions+" med særskilt kontrollmerknad"+(reviewSummary.unreviewed?" · "+reviewSummary.unreviewed+" uten kontrollutfall":"")+".";
+
  const families=data.families||[];
  for(const f of families){const opt=node("option",f.label);opt.value=f.id;family.append(opt);}
  let page=0;
@@ -165,6 +168,12 @@ function initTimeline(data){
    const review=point.text_review,details=node("details","");details.className="km-source-evidence";
    details.append(node("summary","Tekststed etterkontrollert · "+review.checked_at),node("p",review.location+" · "+review.type),node("p",review.evidence));
    for(const [url,label] of [[review.url,"Kontrollert tekststed"],[review.edition_url,"Digital utgave"]]){const safe=window.Klisjemeter.safeHttps(url);if(safe){const link=node("a",label);link.href=safe;link.target="_blank";link.rel="noopener noreferrer";const line=node("p","");line.append(link);details.append(line);}}
+   item.append(details);
+  }
+  if(!point.text_review&&point.review_disposition){
+   const review=point.review_disposition,details=node("details","");details.className="km-source-evidence km-review-disposition";
+   details.append(node("summary","Kontrollmerknad: "+review.status+" · "+review.checked_at),node("p","Ikke godkjent som tekstbelegg."),node("p",review.evidence));
+   for(const [raw,label] of [[review.url,"Opprinnelig kildehenvisning"],[review.support_url,"Støttebelegg / alternativ kilde"]]){const safe=window.Klisjemeter.safeHttps(raw);if(safe){const link=node("a",label);link.href=safe;link.target="_blank";link.rel="noopener noreferrer";const line=node("p","");line.append(link);details.append(line);}}
    item.append(details);
   }
   if(point.date_review){
@@ -183,7 +192,7 @@ function initTimeline(data){
   root.replaceChildren(node("p",data.method));
   const selected=families.find(f=>f.id===family.value);
   $("km-family-description").textContent=selected?selected.description:family.value==="untagged"?"Uttrykk som ennå ikke er tematisk sortert.": "Familiene viser billedområder, ikke sikkert felles opphav.";
-  const result=window.Klisjemeter.paginateTimeline(data,filter.value,family.value,page,search.value,provenance.value,byId),visible=result.items;page=result.index;
+  const result=window.Klisjemeter.paginateTimeline(data,filter.value,family.value,page,search.value,provenance.value,byId,reviewStatus.value),visible=result.items;page=result.index;
   $("km-time-prev").disabled=page===0;$("km-time-next").disabled=page>=result.pageCount-1;
   $("km-time-page").textContent="Side "+(page+1)+" av "+result.pageCount;
   root.append(node("p",result.total+" historiske punkter · "+result.unique+" unike uttrykk"+(result.total?" · Viser "+(page*20+1)+"–"+(page*20+visible.length):"")));
@@ -205,8 +214,8 @@ function initTimeline(data){
   root.append(node("p","AHA-register: "+data.revision.slice(0,12)));
  }
  const reset=()=>{page=0;draw();};
- filter.addEventListener("change",reset);family.addEventListener("change",reset);provenance.addEventListener("change",reset);search.addEventListener("input",reset);
- $("km-timeline-reset").addEventListener("click",()=>{filter.value="";family.value="";search.value="";provenance.value="";reset();});
+ filter.addEventListener("change",reset);family.addEventListener("change",reset);provenance.addEventListener("change",reset);reviewStatus.addEventListener("change",reset);search.addEventListener("input",reset);
+ $("km-timeline-reset").addEventListener("click",()=>{filter.value="";family.value="";search.value="";provenance.value="";reviewStatus.value="";reset();});
  $("km-time-prev").addEventListener("click",()=>{page--;draw();});
  $("km-time-next").addEventListener("click",()=>{page++;draw();});draw();
  const journeySelect=$("km-journey-select"),journeyRoot=$("km-journeys"),journeySearch=$("km-journey-search");

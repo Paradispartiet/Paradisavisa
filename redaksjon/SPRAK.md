@@ -461,3 +461,8 @@ Tre nye tekstetterkontroller: to direkte digitale originaltekster (Dagbladet 199
 | time-471 | indeksert tekst | Søkeindeksen viser eksakt ordtak i Den norske kirkes konferanseomtale, publisert 28.02.2023. Direkte adresse videresender til 404. |
 | time-403 | indeksert tekst | Nyhetsindeksen viser datert BT-artikkel 10.09.2025 og gjengitt politiuttalelse «det er bare et spørsmål om tid». Direkte artikkel utilgjengelig; originaluttalelse ikke kontrollert. |
 | time-538 | indeksert tekst | Søkeindeksen viser Netthandel.no-overskrift med «vekst for enhver pris», 30.09.2026. Direkte artikkel utilgjengelig; mediekatalogens aktive side mangler treff. |
+
+
+## Klisjétidslinjen – V89: synlig kontrollstatus
+
+V88 og V89 samles i PR #624. Tidslinjen viser en samlet, databeregnet status: 984 tekstetterkontroller og 16 særskilte merknader, ikke 1000 godkjente tekstbelegg. Kontrollstatusfilter kan kombineres med epoke, temafamilie, kildegrunnlag og søk. Hvert avvik har egen tydelig merket kontrollmerknad med kildehenvisning, og samme informasjon vises i betydningsvandringene. Søk inkluderer kontrollmerknad og tekststed. Ingen historiske data endret i V89. Artikkelkontrollen i V88 rapporterte en separat forskningsartikkel uten kvalitetskontroll og to ulike bilder; ingen publiseringsport er endret.
