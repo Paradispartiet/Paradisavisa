@@ -275,3 +275,17 @@ assert.deepEqual(summary58.articles.slice(-3).map(a=>a.positions),[570,1020,840]
 assert.ok(summary58.articles.slice(-3).every(a=>a.source_checked==="2026-12-16"));
 assert.equal(summary58.source_hash_verified,false);
 console.log("V58: 2430 nye posisjoner; tidligere register bevart.");
+
+const ext61=JSON.parse(fs.readFileSync("medieobservatorium/verdiprofil-external-v61.json","utf8"));
+assert.deepEqual(ext61.articles.slice(0,ext58.articles.length),ext58.articles);
+assert.equal(ext61.previous_blob,"cc5097dbf4540b1db2f59df4784745c64918d6a2");
+const summary61=summarizeExternal(ext61,r6.atlas,corpus);
+assert.equal(summary61.articles.length,26);
+assert.equal(summary61.units,507);
+assert.equal(summary61.positions,15210);
+assert.deepEqual(summary61.counts,{"support":107,"critique":6,"mixed":0,"none":14706,"unresolved":391});
+assert.deepEqual(summary61.articles.slice(-3).map(a=>a.positions),[180,240,420]);
+assert.ok(summary61.articles.slice(-3).every(a=>a.source_checked==="2026-12-27"));
+assert.equal(summary61.source_hash_verified,false);
+assert.equal(summary61.score,null);
+console.log("V61: 840 nye posisjoner; tidligere register bevart.");
