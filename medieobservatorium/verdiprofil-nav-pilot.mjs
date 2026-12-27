@@ -1,3 +1,4 @@
+import {verifiedSourceText} from "./verified-source-revision.mjs";
 import {renderExternal} from "./verdiprofil-external-review.mjs";
 import {renderCorpus,loadCorpusSources,buildCorpus} from "./verdiprofil-corpus.mjs";
 import {renderSharedSource} from "./verdiprofil-shared-source.mjs";
@@ -7,14 +8,13 @@ import {renderReview} from "./verdiprofil-review.mjs";
 import {renderAtlas} from "./verdiprofil-atlas-view.mjs";
 import {ATLAS_BLOB,METHOD,loadAtlas,createProfile,summarize} from "./verdiprofil-v2.mjs";
 const ok=(v,m)=>{if(!v)throw Error(m);};
-const hex=b=>Array.from(new Uint8Array(b),x=>x.toString(16).padStart(2,"0")).join("");
 export async function verifyNavPilot(d,loadBytes,cryptoImpl=globalThis.crypto){
  ok(d?.schema===1&&d.kind==="paradisavisa.value-profile-source-pilot"&&["nav-v2-pilot-v1","nav-v2-pilot-v2","nav-v2-pilot-v3","nav-v2-pilot-v4","nav-v2-pilot-v5","nav-v2-pilot-v6"].includes(d.version)&&d.method===METHOD&&d.atlas_blob===ATLAS_BLOB&&d.status==="single_review_provisional"&&d.policy?.auto_score===false&&d.policy.legacy_reclassification===false&&d.policy.independence_verified===false,"Ukjent pilot");
  const version=Number(d.version.slice(-1)),expanded=version>=2,latest=version>=3;
  const expectedAxes=["freedom","rule_of_law",...(expanded?["individual","solidarity","equality","public"]:[]),...(latest?["technology","dignity","security","professional_integrity","competence","material_capacity"]:[]),...(version>=4?["market","labor","growth","consumption","ecology","long_term"]:[]),...(version>=5?["truth","source_criticism","self_correction","authenticity","editorial_independence","democracy"]:[]),...(version>=6?["nation","religion","historical_memory","restitution","cultural_continuity","maintenance"]:[])];
  ok(JSON.stringify(d.axes)===JSON.stringify(expectedAxes)&&Array.isArray(d.articles)&&d.articles.length===2,"Ukjent utvalg");
  const atlas=await loadAtlas(await loadBytes("medieobservatorium/verdiatlas-v1.json"),cryptoImpl);
- async function verified(path,blob){const bytes=new Uint8Array(await loadBytes(path)),prefix=new TextEncoder().encode("blob "+bytes.length+"\0"),joined=new Uint8Array(prefix.length+bytes.length);joined.set(prefix);joined.set(bytes,prefix.length);ok(hex(await cryptoImpl.subtle.digest("SHA-1",joined))===blob,"Kildens Git-blob er endret: "+path);return new TextDecoder("utf-8",{fatal:true}).decode(bytes);}
+ async function verified(path,blob){return verifiedSourceText(path,await loadBytes(path),blob,cryptoImpl);}
  const prior=JSON.parse(await verified("medieobservatorium/ideology-pilot-2026-12-14.json",d.pilot_blob));
  let earlier=null;
  if(expanded){

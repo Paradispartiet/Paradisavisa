@@ -1,3 +1,4 @@
+import {verifiedSourceText} from "./verified-source-revision.mjs";
 import {validateTrialImport,reviewItems,reviewCandidate,validateReviews} from "./aha-ideologi-etterkontroll.mjs";
 const assert=(v,m)=>{if(!v)throw Error(m);};
 const hex=b=>Array.from(new Uint8Array(b),x=>x.toString(16).padStart(2,"0")).join("");
@@ -7,9 +8,7 @@ export async function prepareTrial(pilot,loadBytes,cryptoImpl=globalThis.crypto)
  const chunks=[],seen=new Set();
  for(const a of pilot.articles){
   assert(/^artikler\/[a-z0-9-]+\.html$/.test(a.source_path)&&/^[a-f0-9]{40}$/.test(a.source_blob)&&!seen.has(a.url),"Ugyldig kilde");seen.add(a.url);
-  const bytes=new Uint8Array(await loadBytes(a.source_path)),prefix=new TextEncoder().encode("blob "+bytes.length+"\0"),git=new Uint8Array(prefix.length+bytes.length);git.set(prefix);git.set(bytes,prefix.length);
-  assert(await digest("SHA-1",git,cryptoImpl)===a.source_blob,"Originalfilen er endret; ny kildekontroll kreves.");
-  const h=new TextDecoder("utf-8",{fatal:true}).decode(bytes),main=h.slice(h.indexOf("<main"),h.lastIndexOf("</main>"));
+  const h=await verifiedSourceText(a.source_path,await loadBytes(a.source_path),a.source_blob,cryptoImpl),main=h.slice(h.indexOf("<main"),h.lastIndexOf("</main>"));
   const ps=[...main.matchAll(/<p\b([^>]*)>([\s\S]*?)<\/p>/g)].map(x=>x[2].replace(/<[^>]+>/g,"").replace(/&nbsp;/g," ").replace(/&amp;/g,"&").replace(/&quot;/g,'"').trim());
   const rows=a.annotations.map((r,i)=>{const text=ps[r.source_paragraph-1];assert(r.id===i+1&&text&&!/[\r\n]/.test(text)&&text.length<=8000,"Ugyldig avsnitt");return {id:r.id,source_paragraph:r.source_paragraph,text,manual_status:r.status};});
   for(let i=0;i<rows.length;i+=8){

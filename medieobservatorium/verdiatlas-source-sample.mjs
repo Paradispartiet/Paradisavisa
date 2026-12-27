@@ -1,8 +1,8 @@
+import {verifiedSourceText} from "./verified-source-revision.mjs";
 const ok=(v,m)=>{if(!v)throw Error(m);};
-const hex=b=>Array.from(new Uint8Array(b),x=>x.toString(16).padStart(2,"0")).join("");
 export async function validateSourceSample(d,loadBytes,cryptoImpl=globalThis.crypto){
  ok(d?.schema===1&&d.kind==="value-atlas-source-sample"&&d.version==="value-atlas-source-sample-v1"&&d.status==="single_review_provisional"&&d.policy?.auto_score===false&&d.policy.legacy_reclassification===false&&d.policy.unreviewed_is_absence===false&&d.policy.independent_review===false&&d.policy.article_profile_complete===false,"Ukjent metode");
- async function verified(path,blob){const bytes=new Uint8Array(await loadBytes(path)),prefix=new TextEncoder().encode("blob "+bytes.length+"\0"),joined=new Uint8Array(prefix.length+bytes.length);joined.set(prefix);joined.set(bytes,prefix.length);ok(hex(await cryptoImpl.subtle.digest("SHA-1",joined))===blob,"Kildens Git-blob er endret: "+path);return new TextDecoder("utf-8",{fatal:true}).decode(bytes);}
+ async function verified(path,blob){return verifiedSourceText(path,await loadBytes(path),blob,cryptoImpl);}
  ok(d.atlas?.path==="medieobservatorium/verdiatlas-v1.json"&&/^[a-f0-9]{40}$/.test(d.atlas.blob),"Ugyldig atlas");
  const atlas=JSON.parse(await verified(d.atlas.path,d.atlas.blob)),axes=new Map(atlas.axes.filter(a=>a.origin==="value-atlas-v1").map(a=>[a.id,{id:a.id,name:a.name,support:0,not_supported:0}]));
  ok(axes.size===16&&Array.isArray(d.sources)&&Array.isArray(d.records)&&d.records.length>0,"Ugyldig register");

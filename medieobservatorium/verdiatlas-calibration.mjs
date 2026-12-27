@@ -1,12 +1,9 @@
+import {verifiedSourceText} from "./verified-source-revision.mjs";
 const ok=(v,m)=>{if(!v)throw Error(m);};
-const hex=b=>Array.from(new Uint8Array(b),x=>x.toString(16).padStart(2,"0")).join("");
 export async function validateCalibration(d,atlas,pilot,loadBytes,cryptoImpl=globalThis.crypto){
  ok(d?.schema===1&&d.kind==="value-atlas-calibration"&&d.version==="value-atlas-calibration-v1"&&d.status==="single_review_provisional"&&d.policy?.auto_score===false&&d.policy.legacy_reclassification===false&&d.policy.unreviewed_is_absence===false&&d.policy.independent_review===false,"Ukjent kalibreringsmetode");
  ok(atlas?.version==="value-atlas-v1"&&pilot?.method==="ideology-paragraph-v1"&&d.atlas?.path==="medieobservatorium/verdiatlas-v1.json"&&d.pilot?.path==="medieobservatorium/ideology-pilot-2026-12-14.json","Ukjent grunnlag");
- async function verified(path,blob){
-  const bytes=new Uint8Array(await loadBytes(path)),prefix=new TextEncoder().encode("blob "+bytes.length+"\0"),joined=new Uint8Array(prefix.length+bytes.length);joined.set(prefix);joined.set(bytes,prefix.length);
-  ok(hex(await cryptoImpl.subtle.digest("SHA-1",joined))===blob,"Kildens Git-blob er endret: "+path);return new TextDecoder("utf-8",{fatal:true}).decode(bytes);
- }
+ async function verified(path,blob){return verifiedSourceText(path,await loadBytes(path),blob,cryptoImpl);}
  const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
  ok(same(JSON.parse(await verified(d.atlas.path,d.atlas.blob)),atlas)&&same(JSON.parse(await verified(d.pilot.path,d.pilot.blob)),pilot),"Ulikt registergrunnlag");
  const axes=atlas.axes.filter(a=>a.origin==="value-atlas-v1"),byAxis=new Map(axes.map(a=>[a.id,{id:a.id,name:a.name,support:0,not_supported:0}])),sources=new Map();

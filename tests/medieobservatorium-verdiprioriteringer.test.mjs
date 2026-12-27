@@ -1,3 +1,4 @@
+import {verifiedSourceText} from "../medieobservatorium/verified-source-revision.mjs";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import crypto from "node:crypto";
@@ -9,8 +10,7 @@ const blob=path=>{const b=fs.readFileSync(path);return crypto.createHash("sha1")
 for(const s of d.source_registers)assert.equal(blob(s.path),s.blob);
 assert.deepEqual(validateRelationPilot(d,reg,own,external),{articles:18,relations:14,positions:252,reviewed:11,both_prior_axes:1,one_prior_axis:47,no_prior_axis:193});
 for(const a of own.articles){
- assert.equal(blob(a.source_path),a.source_blob);
- const html=fs.readFileSync(a.source_path,"utf8"),main=html.slice(html.indexOf("<main"),html.lastIndexOf("</main>"));
+ const html=await verifiedSourceText(a.source_path,fs.readFileSync(a.source_path),a.source_blob,crypto.webcrypto),main=html.slice(html.indexOf("<main"),html.lastIndexOf("</main>"));
  const p=[...main.matchAll(/<p\b([^>]*)>([\s\S]*?)<\/p>/g)].map(x=>x[2].replace(/<[^>]+>/g,"").replace(/&nbsp;/g," ").replace(/&amp;/g,"&").replace(/&quot;/g,'"').trim());
  const text=a.annotations.map(r=>p[r.source_paragraph-1]).join("\n");
  for(const r of d.reviews.filter(r=>r.url===a.url)){
