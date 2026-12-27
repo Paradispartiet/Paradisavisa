@@ -10,6 +10,11 @@
       "id": "2026-12-21-nattrunde",
       "date": "2026-12-21",
       "note": "Kildegjennomgang 14.–20. desember; 8 eksisterende spor oppdatert, 4 nye. Primærkilder og uavhengig dekning der tilgjengelig. Status gjelder dokumentert hendelse, ikke publiseringsgodkjenning. NRK utilgjengelig; ingen komplett dekning av alle kilder. Ingen offentlig nyhetsstrøm endret."
+    },
+    {
+      "id": "2026-12-27-notis-morgen",
+      "date": "2026-12-27",
+      "note": "To kildesjekkede oppfølgingsspor; ingen publiseringsgodkjenning. Tidligere forsøkt lagring ble ikke gjennomført."
     }
   ],
   "candidates": [
@@ -638,6 +643,51 @@
       "relevance": "Aktuelle verdenscupresultater med norsk tilknytning.",
       "roundHistory": [
         "2026-12-21-nattrunde"
+      ]
+    },
+    {
+      "id": "alpint-uttak-bormio-gosau-20261226",
+      "title": "Ni norske alpinister tatt ut til verdenscuprenn",
+      "category": "Sport",
+      "format": "notis",
+      "found": "2026-12-27",
+      "round": "2026-12-27-notis-morgen",
+      "kind": "ny",
+      "verification": "bekreftet",
+      "next": "Kontroller endelig startliste og aktuell status før eventuell publisering.",
+      "sources": [
+        "https://www.skiforbundet.no/alpint/nyhetsarkiv/2026/12/uttak-bormio--gosau/",
+        "https://kommunikasjon.ntb.no/pressemelding/19187609/alpint-uttak-bormio-and-gosau?lang=no&publisherId=17848135"
+      ],
+      "publication": "ikke publisert",
+      "eventDate": "2026-12-26",
+      "sourceDate": "2026-12-26",
+      "facts": "Norges Skiforbund offentliggjorde uttak av ni utøvere til renn i Bormio og Gosau 28. og 29. desember.",
+      "relevance": "Norske utøvere og kommende verdenscuprenn.",
+      "roundHistory": [
+        "2026-12-27-notis-morgen"
+      ]
+    },
+    {
+      "id": "nb8-finland-fellesuttalelse-20261225",
+      "title": "Nordiske og baltiske ledere uttrykker solidaritet med Finland",
+      "category": "Utenriks",
+      "format": "notis",
+      "found": "2026-12-27",
+      "round": "2026-12-27-notis-morgen",
+      "kind": "ny",
+      "verification": "delvis",
+      "next": "Kontroller finske myndigheters originaluttalelse og eventuell ny utvikling før publisering.",
+      "sources": [
+        "https://www.regjeringen.no/no/aktuelt/fellesuttalelse-fra-lederne-i-de-nordiske-og-baltiske-landene/id3198537/"
+      ],
+      "publication": "ikke publisert",
+      "eventDate": "2026-12-25",
+      "sourceDate": "2026-12-25",
+      "facts": "Nordiske og baltiske ledere uttrykte 25. desember solidaritet med Finland etter luftromshendelsen 23. desember. Fellesuttalelsen sier at et russisk kryssermissil svært sannsynlig var involvert.",
+      "relevance": "Nordisk og baltisk sikkerhetspolitikk.",
+      "roundHistory": [
+        "2026-12-27-notis-morgen"
       ]
     }
   ]
