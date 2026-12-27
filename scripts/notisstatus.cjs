@@ -83,9 +83,10 @@ function analyseNotiser(notiser, dato = lokalDato()) {
       url:lenke, status, dagerIgjen, alder});
   }
   const tell = status => saker.filter(s => s.status === status).length;
+  const utenVidereLesing = notiser.filter(n => n && (!Array.isArray(n.furtherReading) || !n.furtherReading.length)).length;
   const aktive = saker.filter(s => ["aktuell","utløper snart"].includes(s.status));
   return {
-    dato, totalt:saker.length, aktive:aktive.length,
+    dato, totalt:saker.length, aktive:aktive.length, utenVidereLesing,
     utlopSnart:tell("utløper snart"), utlopte:tell("utløpt"),
     fremtidige:tell("framtidig"), ugyldige:tell("ugyldig"),
     publisertIDag:aktive.filter(s => s.alder === 0).length,
@@ -131,6 +132,9 @@ function lagRapport(r) {
       linjer.push("  | " + rensCell(s.kategori + ": " + s.text.slice(0,88)) +
         " | " + rensCell(s.date) + " | " + s.dagerIgjen + " |");
   }
+  if (r.utenVidereLesing)
+    linjer.push("- **Videre lesing:** " + r.utenVidereLesing +
+      " notiser mangler kontrollert leselenke. Prioriter kildearbeid i arkivet.");
   if (r.feil.length)
     linjer.push("- **Tekniske feil:** " + r.feil.join(" "));
   if (r.advarsler.length)
