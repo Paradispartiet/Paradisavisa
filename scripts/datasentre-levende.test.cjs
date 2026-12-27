@@ -54,5 +54,7 @@ test("Samme modulbibliotek brukes med poll, zoom, tidslinje, forklaring og fakta
  assert.match(html,/id="av-zoom-dialog"/);
  const strips=(html.match(/<figure class="av-tegneseriestripe"/g)||[]).length;
  assert.equal(strips,3);
- assert.equal((html.match(/<figure\b/g)||[]).length-strips,3);
+ assert.equal((html.match(/<figure\b/g)||[]).length-strips,4);
+ assert.match(html,/<figure class="av-figur av-mellombilde"[^>]*><a href="[^"]*datasentre-ekspresjonisme\.webp"/);
+ for(const n of ["01","02","03"]) assert.ok(html.includes(`datasentre-illustrasjon-${n}.webp`));
 });
