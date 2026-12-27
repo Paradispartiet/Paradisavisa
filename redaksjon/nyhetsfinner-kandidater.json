@@ -10,6 +10,11 @@
       "id": "2026-12-21-nattrunde",
       "date": "2026-12-21",
       "note": "Kildegjennomgang 14.–20. desember; 8 eksisterende spor oppdatert, 4 nye. Primærkilder og uavhengig dekning der tilgjengelig. Status gjelder dokumentert hendelse, ikke publiseringsgodkjenning. NRK utilgjengelig; ingen komplett dekning av alle kilder. Ingen offentlig nyhetsstrøm endret."
+    },
+    {
+      "id": "2026-12-27-notiskandidater",
+      "date": "2026-12-27",
+      "note": "Fire oppfølgingsspor undersøkt mot tilgjengelige kilder og notisregister; ingen publiseringsgodkjenning. Kryssjekk særlig OSSEs endelige beslutning og værvarslets utvikling."
     }
   ],
   "candidates": [
@@ -638,6 +643,97 @@
       "relevance": "Aktuelle verdenscupresultater med norsk tilknytning.",
       "roundHistory": [
         "2026-12-21-nattrunde"
+      ]
+    },
+    {
+      "format": "notis",
+      "found": "2026-12-27",
+      "round": "2026-12-27-notiskandidater",
+      "publication": "ikke publisert",
+      "roundHistory": [
+        "2026-12-27-notiskandidater"
+      ],
+      "id": "oslo-cruiseavgift-horing-20261226",
+      "title": "Oslo sender cruiseavgiften på høring",
+      "category": "ParadisOslo",
+      "kind": "mulig oppdatering",
+      "verification": "bekreftet",
+      "eventDate": "2026-12-26",
+      "sourceDate": "2026-12-26",
+      "facts": "Oslo kommune har lagt forslag til lokal forskrift og plan for bruken av inntektene på høring. Frist 7. januar 2027; planlagt ikrafttredelse 1. april.",
+      "relevance": "Berører cruisenæring, infrastruktur og bymiljø.",
+      "next": "Kontroller kunngjøringens publiseringsdato; følg opp avisens eksisterende artikkel om cruiseavgift.",
+      "sources": [
+        "https://www.oslo.kommune.no/kunngjoringer/horing-innforing-av-cruiseavgift-i-oslo/"
+      ]
+    },
+    {
+      "format": "notis",
+      "found": "2026-12-27",
+      "round": "2026-12-27-notiskandidater",
+      "publication": "ikke publisert",
+      "roundHistory": [
+        "2026-12-27-notiskandidater"
+      ],
+      "id": "unge-neet-hkdir-20261223",
+      "title": "49 400 unge uten jobb og utdanning manglet fullført videregående",
+      "category": "Arbeidsliv/velferd",
+      "kind": "ny",
+      "verification": "bekreftet",
+      "eventDate": "2026-12-23",
+      "sourceDate": "2026-12-23",
+      "facts": "HK-dir oppgir at 103 000 personer mellom 15 og 29 år sto utenfor arbeid og utdanning i 2024. Av disse hadde 49 400 ikke fullført videregående.",
+      "relevance": "Utdanning, arbeid og unges levekår.",
+      "next": "Les fullrapportens definisjoner og kontroller dekning i øvrige artikkelregistre før publisering.",
+      "sources": [
+        "https://hkdir.no/rapporter-undersokelser-og-statistikk/unge-neet-i-norge-et-utdanningsperspektiv-pa-kjennetegnene",
+        "https://www.regjeringen.no/no/aktuelt/utenforskap-rammer-oftere-de-uten-fullfort-videregaende/id3197859/"
+      ]
+    },
+    {
+      "format": "notis",
+      "found": "2026-12-27",
+      "round": "2026-12-27-notiskandidater",
+      "publication": "ikke publisert",
+      "roundHistory": [
+        "2026-12-27-notiskandidater"
+      ],
+      "id": "queensland-syklonvarsel-20261227",
+      "title": "Tropisk lavtrykk kan bli syklon ved Queensland",
+      "category": "Klima/natur",
+      "kind": "ny",
+      "verification": "delvis",
+      "eventDate": "2026-12-27",
+      "sourceDate": "2026-12-27",
+      "facts": "Australias meteorologiske institutt varslet 27. desember at et tropisk lavtrykk ventes å utvikle seg til syklon før det når nordlige Queensland mandag.",
+      "relevance": "Sikkerhet og beredskap i utsatte områder.",
+      "next": "Kontroller oppdatert varsel umiddelbart før eventuell publisering; raskt skiftende hendelse.",
+      "sources": [
+        "https://www.bom.gov.au/qld/forecasts/cairns-coast.shtml",
+        "https://www.thestar.com.my/News/World"
+      ]
+    },
+    {
+      "format": "notis",
+      "found": "2026-12-27",
+      "round": "2026-12-27-notiskandidater",
+      "publication": "ikke publisert",
+      "roundHistory": [
+        "2026-12-27-notiskandidater"
+      ],
+      "id": "osse-formannskap-norge-20261226",
+      "title": "Norge foreslått som OSSE-leder i 2027",
+      "category": "Utenriks",
+      "kind": "ny",
+      "verification": "delvis",
+      "eventDate": "2026-12-26",
+      "sourceDate": "2026-12-26",
+      "facts": "AP og Reuters omtaler en anbefaling om Norge i 2027 som del av en fireårig lederplan. Beslutningen er underlagt innsigelsesfrist og er ikke endelig vedtatt.",
+      "relevance": "Norges rolle i europeisk sikkerhetssamarbeid.",
+      "next": "Finn direkte, oppdatert uttalelse fra OSSE eller sveitsisk leder og kontroller innsigelsesprosessen.",
+      "sources": [
+        "https://apnews.com/article/osce-security-georgia-chairmanship-blockade-vacuum-75d385b707df81de4d461bf59956687d",
+        "https://malaysia.news.yahoo.com/osce-agrees-four-plan-future-213456914.html"
       ]
     }
   ]
