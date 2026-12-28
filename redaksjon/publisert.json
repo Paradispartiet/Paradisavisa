@@ -2,6 +2,51 @@
   "versjon": 1,
   "artikler": [
     {
+      "id": "politiblikket-20261227",
+      "tittel": "Hvem får politiet øye på?",
+      "artikkel": "artikler/2026-12-28-politiblikket.html",
+      "bilde": "Bilder/Artikler/2026-12-28-politiblikket.webp",
+      "status": "publisert",
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-28-politiblikket.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Presenterer motivet – To mennesker ved et stengt butikklokale i det tenkte eksemplet",
+            "opphav": "Paradisavisa, KI-illustrasjon",
+            "sha256": "846c51885505ed4ff84b685ee2f72a9ada746cf1455b16c942432c58060393ad"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-28-politiblikket-detalj.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Utdyper saken – En vintergate sett fra en patruljebil",
+            "opphav": "Paradisavisa, KI-illustrasjon",
+            "sha256": "16ba1c86379e15a44370598f46e77da96795f546a7bd72ad0f05c0a9588ad347"
+          }
+        ],
+        "statistikk": {
+          "anker": "omfang",
+          "status": "dokumentert",
+          "begrunnelse": "Om boka – Pax utga Politiblikket i 2000. Boka er på 366 sider. Eksemplet ved butikken er konstruert av Paradisavisa.",
+          "kilder": [
+            "https://pax.no/produkt/politiblikket/"
+          ]
+        }
+      },
+      "publisert_url": "artikler/2026-12-28-politiblikket.html",
+      "publisert_dato": "2026-12-28",
+      "publisert": true,
+      "strom": "Nyhetshjul.json",
+      "geografi": "innenriks",
+      "kategori": "Forskerportrett",
+      "ingress": "To mennesker står utenfor en stengt butikk. Den ene ser på klokka. Den andre kikker inn gjennom ruta. Hvor lenge skal de stå slik før du begynner å lure på hva de holder på med?"
+    },
+    {
       "id": "bobby-klutz-20261227",
       "tittel": "Hvem slapp Bobby Klutz inn i musikkhistorien?",
       "artikkel": "artikler/2026-12-28-bobby-klutz.html",
