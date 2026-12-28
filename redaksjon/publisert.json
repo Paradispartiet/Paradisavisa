@@ -2,6 +2,51 @@
   "versjon": 1,
   "artikler": [
     {
+      "id": "satpura-20261227",
+      "tittel": "Hun lærte å kjøre i en safaribil",
+      "artikkel": "artikler/2026-12-28-satpura.html",
+      "bilde": "Bilder/Artikler/2026-12-28-satpura.webp",
+      "status": "publisert",
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-28-satpura.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Presenterer motivet – En safarisjåfør på en skogsvei i India",
+            "opphav": "Paradisavisa, KI-illustrasjon",
+            "sha256": "dad5d4dde54cb37470fc16c0974ffbad80edf7efeac6949092e90dd9993efdae"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-28-satpura-detalj.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Utdyper saken – Et dyrespor i skogbunnen",
+            "opphav": "Paradisavisa, KI-illustrasjon",
+            "sha256": "b109b1a62db23da8d8fe791c6d14faf6ced2e28a01b17c4ff0c95a3b5266a606"
+          }
+        ],
+        "statistikk": {
+          "anker": "omfang",
+          "status": "dokumentert",
+          "begrunnelse": "Bak rattet – Siden 2022 har Solanki kjørt turister i reservatet. Hennes erfaring gir ingen oversikt over hvor mange kvinner som kjører safari i hele India.",
+          "kilder": [
+            "https://www.theguardian.com/global-development/2026/dec/26/women-india-tiger-safaris-guides-drivers-naturalists"
+          ]
+        }
+      },
+      "publisert_url": "artikler/2026-12-28-satpura.html",
+      "publisert_dato": "2026-12-28",
+      "publisert": true,
+      "strom": "Nyhetshjul.json",
+      "geografi": "utenriks",
+      "kategori": "Arbeidsliv",
+      "ingress": "Da Sangeetha Solanki begynte på opplæringen som safarisjåfør, hadde hun aldri sittet bak rattet. Nå tar hun turister gjennom Satpura-reservatet i India."
+    },
+    {
       "id": "politiblikket-20261227",
       "tittel": "Hvem får politiet øye på?",
       "artikkel": "artikler/2026-12-28-politiblikket.html",
