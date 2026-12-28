@@ -2,6 +2,51 @@
   "versjon": 1,
   "artikler": [
     {
+      "id": "apophis-20261227",
+      "tittel": "Forbannelsen som overlevde flammene i Luxor",
+      "artikkel": "artikler/2026-12-28-apophis.html",
+      "bilde": "Bilder/Artikler/2026-12-28-apophis.webp",
+      "status": "publisert",
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-28-apophis.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Presenterer motivet – En tenkt utgravning ved et egyptisk tempel",
+            "opphav": "Paradisavisa, KI-illustrasjon",
+            "sha256": "c4dc9c77f5f2e3ea5e17df3251ff9a275b69737e2c335bd9b13a1f7d393bdf3b"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-28-apophis-detalj.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Utdyper saken – Slangen Apophis på forkullet papyrus, med strekene forsterket for å vise motivet",
+            "opphav": "Paradisavisa, KI-illustrasjon",
+            "sha256": "d94fadbefcc9245e622fb0a58331802e662a4778954e4e5583caaa2e23f45564"
+          }
+        ],
+        "statistikk": {
+          "anker": "omfang",
+          "status": "dokumentert",
+          "begrunnelse": "Hva kan telles? – 40 fragmenter kan stamme fra færre enn 40 ark. Funnet gir derfor ingen sikker opptelling av ritualer.",
+          "kilder": [
+            "https://www.forskning.no/arkeologi-egypt-videnskabdk/fredrik-fant-urgammel-egyptisk-magi-i-arkeologisk-soppel/2751764"
+          ]
+        }
+      },
+      "publisert_url": "artikler/2026-12-28-apophis.html",
+      "publisert_dato": "2026-12-28",
+      "publisert": true,
+      "strom": "Nyhetshjul.json",
+      "geografi": "utenriks",
+      "kategori": "Arkeologi",
+      "ingress": "Noen av de røde strekene er knapt synlige. Det er det som er igjen av et forsøk på å uskadeliggjøre den mytiske slangen Apophis for 3400 år siden."
+    },
+    {
       "id": "theodore-major-20261227",
       "tittel": "Han leide en reklameplakat for å finne malerier av Theodore Major",
       "artikkel": "artikler/2026-12-28-theodore-major.html",
