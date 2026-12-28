@@ -2,6 +2,52 @@
   "versjon": 1,
   "artikler": [
     {
+      "id": "da-natten-forsvant",
+      "tittel": "Da natten forsvant",
+      "kategori": "Kommentar",
+      "geografi": "innenriks",
+      "status": "publisert",
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "publisert": true,
+      "artikkel": "artikler/2026-12-28-da-natten-forsvant.html",
+      "bilde": "Bilder/Artikler/2026-12-28-da-natten-forsvant.webp",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-28-da-natten-forsvant.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Langs Akerselva får flammene én kveld i året bestemme hvor langt vi ser.",
+            "opphav": "Original KI-generert redaksjonell illustrasjon for Paradisavisa",
+            "sha256": "f5284f0bc7fd6048d016fe4b816857a1efb0729b99004f34c398e06b1d74a9d8"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-28-da-natten-forsvant-illustrasjon-1.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Annonsøren leier plass på én vegg. Lyset når langt inn i leiligheten over gata.",
+            "opphav": "Original KI-generert redaksjonell illustrasjon for Paradisavisa",
+            "sha256": "4735c15658ae7c1a7277587d2ace1a44820789b52e77b59b7eaf4ec3ceb5c6c3"
+          }
+        ],
+        "statistikk": {
+          "status": "dokumentert",
+          "anker": "nattstudier",
+          "begrunnelse": "Feltstudien måler larveforekomst og himmelstudien anslår endring i lysstyrke ved observasjonsstedene.",
+          "kilder": [
+            "https://pubmed.ncbi.nlm.nih.gov/34433571/",
+            "https://pubmed.ncbi.nlm.nih.gov/36656932/"
+          ]
+        }
+      },
+      "publisert_dato": "2026-12-28",
+      "publisert_url": "artikler/2026-12-28-da-natten-forsvant.html",
+      "strom": "kommentarer.json",
+      "ingress": "Én kveld i året må Oslo kommune organisere mørket. Resten av året kommer lyset av seg selv."
+    },
+    {
       "id": "elefantspor-20261227",
       "tittel": "Hvem bar steinene fram til elefanten?",
       "artikkel": "artikler/2026-12-28-elefantspor.html",
