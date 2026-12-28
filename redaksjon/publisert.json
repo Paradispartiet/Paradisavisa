@@ -2,6 +2,51 @@
   "versjon": 1,
   "artikler": [
     {
+      "id": "theodore-major-20261227",
+      "tittel": "Han leide en reklameplakat for å finne malerier av Theodore Major",
+      "artikkel": "artikler/2026-12-28-theodore-major.html",
+      "bilde": "Bilder/Artikler/2026-12-28-theodore-major.webp",
+      "status": "publisert",
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-28-theodore-major.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Presenterer motivet – Telefonstolper og fabrikker under en gul himmel, inspirert av Wigans industrilandskap",
+            "opphav": "Paradisavisa, KI-illustrasjon",
+            "sha256": "23060a22404efb126b9d8925e7a4c3c8129ae14750dd17cc44eb9cab0eea84bf"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-28-theodore-major-detalj.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Utdyper saken – Lerreter står tett i et tenkt maleratelier",
+            "opphav": "Paradisavisa, KI-illustrasjon",
+            "sha256": "61800f1bbbbc2de561d2a790925291a44fb8d5870309c4c3b79e422a7ee6ab5b"
+          }
+        ],
+        "statistikk": {
+          "anker": "omfang",
+          "status": "dokumentert",
+          "begrunnelse": "Prisen på oppmerksomhet – En måned med plakaten kostet 650 pund. Et helt år til samme pris ville kostet 7 800 pund. Det er et regneeksempel. Hvor lenge plakaten hang, er uvisst.",
+          "kilder": [
+            "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master"
+          ]
+        }
+      },
+      "publisert_url": "artikler/2026-12-28-theodore-major.html",
+      "publisert_dato": "2026-12-28",
+      "publisert": true,
+      "strom": "Kulturhjul.json",
+      "geografi": "utenriks",
+      "kategori": "Kunstportrett",
+      "ingress": "En samler betalte 650 pund i måneden for å etterlyse bilder i Wigan. Maleren selv hadde brukt store deler av livet på å beholde dem."
+    },
+    {
       "id": "frogner-kino-20261227",
       "tittel": "Den første julen under stjernene på Frogner kino",
       "artikkel": "artikler/2026-12-28-frogner-kino.html",
