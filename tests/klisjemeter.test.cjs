@@ -603,7 +603,7 @@ assert.ok(timeline.entries.every(e=>Boolean(e.text_review)!==Boolean(e.review_di
 // V89: review status is an orthogonal timeline filter, never a provenance or approval upgrade.
 {
  const {paginateTimeline,timelineReviewSummary}=require("../klisjemeter/measure.js");
- assert.deepEqual(timelineReviewSummary(timeline),{total:1000,reviewed:984,dispositions:16,unreviewed:0,alternatives:5});
+ assert.deepEqual(timelineReviewSummary(timeline),{total:1000,reviewed:984,dispositions:16,unreviewed:0,alternatives:10});
  const view=(status,query="",era="",family="",provenance="")=>paginateTimeline(timeline,era,family,0,query,provenance,undefined,status);
  assert.equal(view("reviewed").total,984);assert.equal(view("disposition").total,16);assert.equal(view("unreviewed").total,0);
  for(const [status,count] of [["indeksert tekst",9],["kildeavvik",2],["duplikat",1],["utilgjengelig",2],["uavklart datering",1],["alternativt belegg",1]]){const result=view(status);assert.equal(result.total,count);assert.ok(result.items.every(e=>!e.text_review&&e.review_disposition.status===status));}
@@ -618,7 +618,18 @@ assert.ok(timeline.entries.every(e=>Boolean(e.text_review)!==Boolean(e.review_di
  const {paginateTimeline}=require("../klisjemeter/measure.js");
  const expected=[["time-839",2014,"16.12.2014","sitat i sekundærkilde","Oda Bhar, Rushprint, Når helten svikter, intervju med Ruben Östlund","https://rushprint.no/2014/12/nar-helten-svikter/","instinktet tar over"],["time-938",2018,"nr. 2/2018","originalspråk i digital utgave","Standpunkt 2/2018, trykt s. 23, Stikk i siden","https://neitileu.no/aktuelt/standpunkt-2-2018/Standpunkt%202-2018%20skjerm.pdf/_/attachment/inline/38045ea8-d16e-4555-b1d5-82be6bf9f8cf%3A2310af4958afd1433ace94736a307279974ee0c0/Standpunkt%202-2018%20skjerm.pdf#page=23","ikke å lytte til grasrota"],["time-837",2020,"20.01.2020","bibliografisk tittelbelegg","ARK, Harald Eia og Ole-Martin Ihle, Gyldendal, e-bok ISBN 9788205419728","https://www.ark.no/produkt/fodt-sann-eller-blitt-sann-9788205419728","Født sånn eller blitt sånn"],["time-491",2022,"16.09.2022","originalspråk i digital utgave","Nicholas Bergh, Aftenposten, åpen ingress","https://www.aftenposten.no/sport/fotball/i/pQAK4j/jeg-ville-ikke-ha-noe-mer-med-nff-aa-gjoere","slår tilbake"],["time-538",2026,"19.06.2026","originalspråk i digital utgave","Finansavisen, Kraftig inntektsfall: Vi jager ikke vekst for enhver pris, åpen overskrift","https://www.finansavisen.no/handel/2026/06/19/8360013/kraftig-inntektsfall-vi-jager-ikke-vekst-for-enhver-pris","vekst for enhver pris"]];
  const results=paginateTimeline(timeline,"","",0,"","",undefined,"alternative-reviewed");
- assert.equal(results.total,expected.length);
+ assert.ok(results.total>=expected.length);
  for(const [id,year,date,type,location,url,anchor] of expected){const p=points.get(id),a=p.review_disposition.alternative_review;assert.ok(!p.text_review);assert.equal(p.year,year);assert.equal(a.year,year);assert.equal(a.date,date);assert.equal(a.type,type);assert.equal(a.location,location);assert.equal(a.url,url);assert.notEqual(a.url,p.review_disposition.url);assert.equal(a.anchor,anchor);assert.equal(a.checked_at,"2026-12-27");assert.ok(a.evidence.length>30);assert.ok(results.items.some(e=>e.id===id));}
  assert.equal(paginateTimeline(timeline,"","",0,"Standpunkt","",undefined,"alternative-reviewed").total,1);
+}
+
+// V91: five additional alternatives; previous source outcomes remain unchanged.
+{
+ const {paginateTimeline,timelineReviewSummary}=require("../klisjemeter/measure.js");
+ const expected=[["time-182",2016,"29.02.2016","originalspråk i digital utgave","Rana Næringsforening, Vår digitale hverdag, leder i Mono 1/2016","https://www.rananf.no/var-digitale-hverdag","alt som kan digitaliseres, vil bli digitalisert"],["time-189",2022,"2022-03","norsk markedsføringstekst (oversettelsesstatus uavklart)","Hella Gutmann, mega macs X, s. 2, utgavekode på siste side","https://hella-gutmann.no/CustomerData/Files/Folders/49-mega-macs-x/1570_hgs102203-bro-mmx-mthv-no-20220401.pdf#page=2","Fremtiden er her"],["time-858",2022,"mai–juni 2022","originalspråk i digital utgave","Vidar Petterson, Gruppetto Sykkelsport nr. 43, Ett ekstra gir, s. 15","https://online.flippingbook.com/view/725403869","gå tom for krutt"],["time-471",2023,"2023","oversettelse","Werner G. Jeanrond, Håpet i dag, SEGL 2023, s. 59; oversetter Sebastian Eberk oppgitt s. 64","https://segl.no/wp-content/uploads/2024/05/TEXT_SEGL_2023_WEB.pdf#page=59","håpet er det siste som dør"],["time-403",2025,"13.10.2025","offentlig primærtekst","Stortinget, Trontaledebatt (første dag), Arild Hermstad (MDG), trykt s. 57","https://www.stortinget.no/globalassets/pdf/referater/stortinget/2025-2026/refs-202526-10-13-14.pdf#page=29","det er bare et spørsmål om tid"]];
+ const results=paginateTimeline(timeline,"","",0,"","",undefined,"alternative-reviewed");
+ assert.equal(results.total,10);
+ for(const [id,year,date,type,location,url,anchor] of expected){const p=points.get(id),a=p.review_disposition.alternative_review;assert.ok(!p.text_review);assert.equal(p.year,year);assert.equal(a.year,year);assert.equal(a.date,date);assert.equal(a.type,type);assert.equal(a.location,location);assert.equal(a.url,url);assert.notEqual(a.url,p.review_disposition.url);assert.equal(a.anchor,anchor);assert.equal(a.checked_at,"2026-12-28");assert.ok(a.evidence.length>30);assert.ok(results.items.some(e=>e.id===id));}
+ assert.equal(paginateTimeline(timeline,"","",0,"Gruppetto","",undefined,"alternative-reviewed").total,1);
+ assert.deepEqual(timelineReviewSummary(timeline),{total:1000,reviewed:984,dispositions:16,unreviewed:0,alternatives:10});
 }
