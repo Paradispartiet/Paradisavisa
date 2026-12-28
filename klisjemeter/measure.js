@@ -31,7 +31,7 @@ function matchesTerms(parts,terms){
 }
 function pointSearchParts(e,register){
  const entry=register?.get(e.entry_id);
- return [e.display,e.entry_id,e.date,e.year,e.kind,e.note,e.review_disposition?.status,e.review_disposition?.evidence,e.review_disposition?.alternative_review?.location,e.review_disposition?.alternative_review?.anchor,e.review_disposition?.alternative_review?.evidence,e.text_review?.location,entry?.expression,...(entry?.variants||[]),...e.sources.flatMap(s=>[s.title,s.evidence])];
+ return [e.display,e.entry_id,e.date,e.year,e.kind,e.note,e.review_disposition?.status,e.review_disposition?.evidence,e.review_disposition?.alternative_review?.location,e.review_disposition?.alternative_review?.anchor,e.review_disposition?.alternative_review?.evidence,e.review_disposition?.context_review?.location,e.review_disposition?.context_review?.year,e.review_disposition?.context_review?.anchor,e.review_disposition?.context_review?.evidence,e.text_review?.location,entry?.expression,...(entry?.variants||[]),...e.sources.flatMap(s=>[s.title,s.evidence])];
 }
 function filterJourneys(data,query="",register){
  const terms=searchTerms(query),points=new Map(data.entries.map(e=>[e.id,e]));
@@ -40,13 +40,15 @@ function filterJourneys(data,query="",register){
 function timelineReviewSummary(data){
  const entries=data.entries||[],reviewed=entries.filter(e=>e.text_review).length,dispositions=entries.filter(e=>!e.text_review&&e.review_disposition).length;
  const alternatives=entries.filter(e=>!e.text_review&&e.review_disposition?.alternative_review).length;
- return {total:entries.length,reviewed,dispositions,unreviewed:entries.length-reviewed-dispositions,alternatives};
+ const contextual=entries.filter(e=>!e.text_review&&!e.review_disposition?.alternative_review&&e.review_disposition?.context_review).length;
+ return {total:entries.length,reviewed,dispositions,unreviewed:entries.length-reviewed-dispositions,alternatives,contextual};
 }
 function matchesTimelineReview(e,status){
  if(!status)return true;
  if(status==="reviewed")return Boolean(e.text_review);
  if(status==="disposition")return !e.text_review&&Boolean(e.review_disposition);
  if(status==="alternative-reviewed")return !e.text_review&&Boolean(e.review_disposition?.alternative_review);
+ if(status==="context-reviewed")return !e.text_review&&!e.review_disposition?.alternative_review&&Boolean(e.review_disposition?.context_review);
  if(status==="unreviewed")return !e.text_review&&!e.review_disposition;
  return !e.text_review&&e.review_disposition?.status===status;
 }

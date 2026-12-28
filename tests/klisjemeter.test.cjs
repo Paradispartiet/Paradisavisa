@@ -603,14 +603,14 @@ assert.ok(timeline.entries.every(e=>Boolean(e.text_review)!==Boolean(e.review_di
 // V89: review status is an orthogonal timeline filter, never a provenance or approval upgrade.
 {
  const {paginateTimeline,timelineReviewSummary}=require("../klisjemeter/measure.js");
- assert.deepEqual(timelineReviewSummary(timeline),{total:1000,reviewed:984,dispositions:16,unreviewed:0,alternatives:10});
+ assert.deepEqual(timelineReviewSummary(timeline),{total:1000,reviewed:984,dispositions:16,unreviewed:0,alternatives:10,contextual:6});
  const view=(status,query="",era="",family="",provenance="")=>paginateTimeline(timeline,era,family,0,query,provenance,undefined,status);
  assert.equal(view("reviewed").total,984);assert.equal(view("disposition").total,16);assert.equal(view("unreviewed").total,0);
  for(const [status,count] of [["indeksert tekst",9],["kildeavvik",2],["duplikat",1],["utilgjengelig",2],["uavklart datering",1],["alternativt belegg",1]]){const result=view(status);assert.equal(result.total,count);assert.ok(result.items.every(e=>!e.text_review&&e.review_disposition.status===status));}
  assert.equal(view("kildeavvik","Hørbye").total,1);assert.equal(view("duplikat","Kjerulf").items[0].id,"time-672");assert.equal(view("duplikat","","present").total,0);
  assert.equal(view("reviewed","", "", "", "research").total+view("reviewed","","","","aha").total,984);
  assert.equal(view("disposition").pageCount,1);
- const fixture={entries:[{id:"x"},{id:"y",text_review:{}},{id:"z",review_disposition:{status:"kildeavvik"}}]};assert.deepEqual(timelineReviewSummary(fixture),{total:3,reviewed:1,dispositions:1,unreviewed:1,alternatives:0});
+ const fixture={entries:[{id:"x"},{id:"y",text_review:{}},{id:"z",review_disposition:{status:"kildeavvik"}}]};assert.deepEqual(timelineReviewSummary(fixture),{total:3,reviewed:1,dispositions:1,unreviewed:1,alternatives:0,contextual:0});
 }
 
 // V90: separately reviewed same-year alternatives do not upgrade the original evidence.
@@ -631,5 +631,17 @@ assert.ok(timeline.entries.every(e=>Boolean(e.text_review)!==Boolean(e.review_di
  assert.equal(results.total,10);
  for(const [id,year,date,type,location,url,anchor] of expected){const p=points.get(id),a=p.review_disposition.alternative_review;assert.ok(!p.text_review);assert.equal(p.year,year);assert.equal(a.year,year);assert.equal(a.date,date);assert.equal(a.type,type);assert.equal(a.location,location);assert.equal(a.url,url);assert.notEqual(a.url,p.review_disposition.url);assert.equal(a.anchor,anchor);assert.equal(a.checked_at,"2026-12-28");assert.ok(a.evidence.length>30);assert.ok(results.items.some(e=>e.id===id));}
  assert.equal(paginateTimeline(timeline,"","",0,"Gruppetto","",undefined,"alternative-reviewed").total,1);
- assert.deepEqual(timelineReviewSummary(timeline),{total:1000,reviewed:984,dispositions:16,unreviewed:0,alternatives:10});
+ assert.deepEqual(timelineReviewSummary(timeline),{total:1000,reviewed:984,dispositions:16,unreviewed:0,alternatives:10,contextual:6});
+}
+
+// V92: different-year contextual evidence must never count as same-year alternative or verified original.
+{
+ const {paginateTimeline,timelineReviewSummary}=require("../klisjemeter/measure.js");
+ const expected=[["time-672",1841,"1841","sitat i sekundærkilde","Henrich Steffens, Hvad jeg oplevede, bind 3, s. 133, sitert av Hans Tvedt 08.08.2017","https://klisjeer.wordpress.com/2017/08/08/lese-mellom-linjene-sta-mellom-linjene/","læsde deres Tanker mellem Linierne"],["time-024",1845,"1845","originalspråk i digital utgave","N. F. S. Grundtvig, Danske Ordsprog og Mundheld, nr. 2420, digital lesetekst etter førstetrykket","https://www.xn--grundtvigsvrker-7lb.dk/pdf/1845_808A_txt.pdf#page=81","Smaa Gryder har ogsaa Øren"],["time-273",1991,"nr. 1/1991","bibliografisk tittelbelegg","Nina S. Hansen, Løvetann nr. 1/1991, s. 16–17, Skeivt arkiv","https://katalog.skeivtarkiv.no/instance/article/ubb-ska-lovetann-4289.html","Øvelse gjør mester"],["time-894",2011,"23.08.2011","tematisk formulering","Geir W. Jacobsen, Tidsskrift for Den norske legeforening, 131:1581, overskrift","https://tidsskriftet.no/2011/08/anmeldelser/undervise-er-laere-ganger","Å undervise er å lære to ganger"],["time-982",2023,"2023","digital presentasjon","Hafslund Eco, Hvordan kan vi temme effekten?, lysbilde 3, Smartgrid 2023","https://smartgrids.no/app/uploads/2023/05/Hafslund-Eco-Presentasjon-SmartGrid-2023-Temme-effekten-i-det-framtidige-energisystemet-med-digitale-losninger-FOR-DELING.pdf#page=3","Vi må redde planeten"],["time-537",2020,"rapport 5/2020","originalspråk i digital utgave","Egil Petter Stræte, Ruralis, Jordleie – bonde og jordeier i samspill i et marked, avsnitt 8.2.1","https://ruralis.no/wp-content/uploads/2020/11/rapport-5_20-jordleie--bonde-og-jordeier-i-samspill-i-et-marked-egil-petter-strte.pdf#page=97","markedet ordner opp"]];
+ const results=paginateTimeline(timeline,"","",0,"","",undefined,"context-reviewed");
+ assert.equal(results.total,6);
+ for(const [id,year,date,type,location,url,anchor] of expected){const p=points.get(id),a=p.review_disposition.context_review;assert.ok(!p.text_review&&!p.review_disposition.alternative_review);assert.notEqual(p.year,year);assert.equal(a.year,year);assert.equal(a.date,date);assert.equal(a.type,type);assert.equal(a.location,location);assert.equal(a.url,url);assert.notEqual(a.url,p.review_disposition.url);assert.equal(a.anchor,anchor);assert.equal(a.checked_at,"2026-12-28");assert.ok(a.evidence.length>30);assert.ok(results.items.some(e=>e.id===id));}
+ assert.equal(paginateTimeline(timeline,"","",0,"Grundtvig","",undefined,"context-reviewed").total,1);
+ assert.equal(paginateTimeline(timeline,"","",0,"","",undefined,"alternative-reviewed").total,10);
+ assert.deepEqual(timelineReviewSummary(timeline),{total:1000,reviewed:984,dispositions:16,unreviewed:0,alternatives:10,contextual:6});
 }
