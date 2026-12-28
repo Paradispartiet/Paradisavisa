@@ -177,7 +177,8 @@ console.log("V49: to identiske kildefiler, 26 propagandakriterier, tre dikotomik
 
 const {loadCorpusSources,buildCorpus}=await import("../medieobservatorium/verdiprofil-corpus.mjs");
 const corpusSources=await loadCorpusSources(async path=>fs.readFileSync(path),webcrypto);
-const {intakeV63,...historicalCorpusSources}=corpusSources;
+const {intakeV63,intakeV64,...historicalCorpusSources}=corpusSources;
+const corpusSources63={...historicalCorpusSources,intakeV63};
 const corpus=buildCorpus(historicalCorpusSources,r6.profiles);
 assert.deepEqual(corpus.counts,{registered:62,v2:2,legacy:26,legacyBlocks:609,sampleArticles:5,samples:12,calibrated:18});
 assert.equal(new Set(corpus.rows.map(a=>a.medium)).size,13);
@@ -305,7 +306,7 @@ assert.equal(summary62.source_hash_verified,false);
 assert.equal(summary62.score,null);
 console.log("V62: 1290 nye posisjoner; tidligere register bevart.");
 
-const expandedCorpus63=buildCorpus(corpusSources,r6.profiles);
+const expandedCorpus63=buildCorpus(corpusSources63,r6.profiles);
 assert.deepEqual(expandedCorpus63.rows.slice(0,corpus.rows.length),corpus.rows);
 assert.deepEqual(expandedCorpus63.counts,{...corpus.counts,registered:65});
 assert.equal(expandedCorpus63.rows.filter(a=>a.registers.includes("intakeV63")).length,3);
@@ -326,3 +327,25 @@ assert.ok(summary63.articles.slice(-3).every(a=>a.source_checked==="2026-12-27")
 assert.equal(summary63.score,null);assert.equal(summary63.source_hash_verified,false);
 assert.throws(()=>summarizeExternal(ext63,r6.atlas,corpus));
 console.log("V63: nytt separat kilderegister, 1110 akseposisjoner; tidligere kilder og vurderinger er bevart.");
+
+const expandedCorpus64=buildCorpus(corpusSources,r6.profiles);
+assert.deepEqual(expandedCorpus64.rows.slice(0,65),expandedCorpus63.rows);
+assert.deepEqual(expandedCorpus64.counts,{...expandedCorpus63.counts,registered:67});
+assert.equal(expandedCorpus64.rows.filter(a=>a.registers.includes("intakeV64")).length,2);
+assert.ok(expandedCorpus64.rows.slice(-2).every(a=>a.access==="open_manual"));
+for(const mutate of [x=>x.intakeV64.articles.push(x.intakeV63.articles[0]),x=>x.intakeV64.articles[0].access="paywall",x=>x.intakeV64.version="v63"]){
+ const bad=structuredClone(corpusSources);mutate(bad);assert.throws(()=>buildCorpus(bad,r6.profiles));
+}
+const ext64=JSON.parse(fs.readFileSync("medieobservatorium/verdiprofil-external-v64.json","utf8"));
+assert.deepEqual(ext64.articles.slice(0,ext63.articles.length),ext63.articles);
+assert.equal(ext64.previous_blob,"545fe8abcff930594a17ea669b69ac19b39fb106");
+const summary64=summarizeExternal(ext64,r6.atlas,expandedCorpus64);
+assert.equal(summary64.articles.length,33);
+assert.equal(summary64.units,613);
+assert.equal(summary64.positions,18390);
+assert.deepEqual(summary64.counts,{"support":129,"critique":6,"mixed":0,"none":17733,"unresolved":522});
+assert.deepEqual(summary64.articles.slice(-2).map(a=>a.positions),[180,600]);
+assert.ok(summary64.articles.slice(-2).every(a=>a.source_checked==="2026-12-28"));
+assert.equal(summary64.score,null);assert.equal(summary64.source_hash_verified,false);
+assert.throws(()=>summarizeExternal(ext64,r6.atlas,expandedCorpus63));
+console.log("V64: 780 nye akseposisjoner; alle tidligere vurderinger er bevart.");
