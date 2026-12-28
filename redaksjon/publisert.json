@@ -2,6 +2,51 @@
   "versjon": 1,
   "artikler": [
     {
+      "id": "elefantspor-20261227",
+      "tittel": "Hvem bar steinene fram til elefanten?",
+      "artikkel": "artikler/2026-12-28-elefantspor.html",
+      "bilde": "Bilder/Artikler/2026-12-28-elefantspor.webp",
+      "status": "publisert",
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-28-elefantspor.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Presenterer motivet – En fortidselefant i et åpent landskap",
+            "opphav": "Paradisavisa, KI-illustrasjon",
+            "sha256": "036cd8ecabb31b1fb8dc93f2f95708998e105256ae0ae85cacd9f58e9e9f9df5"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-28-elefantspor-detalj.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Utdyper saken – Steinflak og en rund stein illustrerer råmaterialet til redskapene",
+            "opphav": "Paradisavisa, KI-illustrasjon",
+            "sha256": "37e34617fc8edea02d21df58de2d4ad1b06c80a9698b92b317fa8b5325bb042b"
+          }
+        ],
+        "statistikk": {
+          "anker": "omfang",
+          "status": "dokumentert",
+          "begrunnelse": "Hvor stor var elefanten? – Forskerne anslår at elefanten veide rundt 10,4 tonn. De beregnet vekten ut fra størrelsen på lemmene.",
+          "kilder": [
+            "https://www.nature.com/articles/s41586-026-11386-7"
+          ]
+        }
+      },
+      "publisert_url": "artikler/2026-12-28-elefantspor.html",
+      "publisert_dato": "2026-12-28",
+      "publisert": true,
+      "strom": "Nyhetshjul.json",
+      "geografi": "utenriks",
+      "kategori": "Forskningsfeature",
+      "ingress": "Ved et elefantskjelett i Etiopia lå hundrevis av steinredskaper. Da forskerne satte bitene sammen igjen, fikk de et spørsmål om transport å bryne seg på."
+    },
+    {
       "id": "gamlebyen-20261227",
       "tittel": "I Gamlebyen måtte du gå ut for å åpne julekalenderen",
       "artikkel": "artikler/2026-12-28-gamlebyen.html",
