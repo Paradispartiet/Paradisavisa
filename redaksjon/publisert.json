@@ -2,6 +2,51 @@
   "versjon": 1,
   "artikler": [
     {
+      "id": "grotte-17-20261227",
+      "tittel": "Da forskerne daterte døra til grotte 17",
+      "artikkel": "artikler/2026-12-28-grotte-17.html",
+      "bilde": "Bilder/Artikler/2026-12-28-grotte-17.webp",
+      "status": "publisert",
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-28-grotte-17.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Presenterer motivet – Grotter i en klippe ved en oase langs Silkeveien",
+            "opphav": "Paradisavisa, KI-illustrasjon",
+            "sha256": "f1859d6e64474a56716085870efa28e28c822c46887fa6f154578aec7eaae305"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-28-grotte-17-detalj.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Utdyper saken – Manuskriptruller i et tenkt bibliotekrom",
+            "opphav": "Paradisavisa, KI-illustrasjon",
+            "sha256": "a7509cad4aaf6443d4eb526967a53cf7ce3d2b978bdfb3005dff2bee41a8305e"
+          }
+        ],
+        "statistikk": {
+          "anker": "omfang",
+          "status": "dokumentert",
+          "begrunnelse": "Hva dateringen gjelder – Forskerne tidfester stengingen til perioden 1002–1022. Anslaget gjelder forseglingen, uavhengig av alderen på hver enkelt bok.",
+          "kilder": [
+            "https://www.forskning.no/arkeologi-kina-religion/tusen-ar-gammelt-mysterium-et-av-verdens-flotteste-funn/2756853"
+          ]
+        }
+      },
+      "publisert_url": "artikler/2026-12-28-grotte-17.html",
+      "publisert_dato": "2026-12-28",
+      "publisert": true,
+      "strom": "Nyhetshjul.json",
+      "geografi": "utenriks",
+      "kategori": "Vitenskap",
+      "ingress": "I nesten tusen år lå tusenvis av tekster bak en forseglet åpning i Kina. For å finne ut når noen stengte biblioteket, undersøkte forskerne det de hadde tettet døra med."
+    },
+    {
       "id": "apophis-20261227",
       "tittel": "Forbannelsen som overlevde flammene i Luxor",
       "artikkel": "artikler/2026-12-28-apophis.html",
