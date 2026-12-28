@@ -2,6 +2,51 @@
   "versjon": 1,
   "artikler": [
     {
+      "id": "bobby-klutz-20261227",
+      "tittel": "Hvem slapp Bobby Klutz inn i musikkhistorien?",
+      "artikkel": "artikler/2026-12-28-bobby-klutz.html",
+      "bilde": "Bilder/Artikler/2026-12-28-bobby-klutz.webp",
+      "status": "publisert",
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-28-bobby-klutz.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Presenterer motivet – En scenekabel setter en stopper for en konsert i denne oppdiktede scenen",
+            "opphav": "Paradisavisa, KI-illustrasjon",
+            "sha256": "a53e93bbcf175857b2a7c3339a3aa04dca03613090a970f82bf959babb8a6028"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-28-bobby-klutz-detalj.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Utdyper saken – Tegneserie og vinyl møtes på tegnebordet",
+            "opphav": "Paradisavisa, KI-illustrasjon",
+            "sha256": "991b9daab249bea3d041b312814d2d0a8e3631db75c8a47895cb5dd6e028bad5"
+          }
+        ],
+        "statistikk": {
+          "anker": "omfang",
+          "status": "dokumentert",
+          "begrunnelse": "Reiseruta – Boka har 10 kapitler. Historien går blant annet via Mississippi, Chicago og Berlin.",
+          "kilder": [
+            "https://www.craterecords.be/blog/the-pool-guys-present-the-ballad-of-bobby-klutz"
+          ]
+        }
+      },
+      "publisert_url": "artikler/2026-12-28-bobby-klutz.html",
+      "publisert_dato": "2026-12-28",
+      "publisert": true,
+      "strom": "Kulturhjul.json",
+      "geografi": "utenriks",
+      "kategori": "Humor og tegneserier",
+      "ingress": "Et band er på nippet til å få kontrakt. En sanger står foran gjennombruddet. Det siste de trenger nå, er at Bobby Klutz kommer inn døra."
+    },
+    {
       "id": "grotte-17-20261227",
       "tittel": "Da forskerne daterte døra til grotte 17",
       "artikkel": "artikler/2026-12-28-grotte-17.html",
