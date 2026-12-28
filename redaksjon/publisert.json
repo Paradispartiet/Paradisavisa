@@ -2,6 +2,52 @@
   "versjon": 1,
   "artikler": [
     {
+      "id": "gamlebyen-20261227",
+      "tittel": "I Gamlebyen måtte du gå ut for å åpne julekalenderen",
+      "artikkel": "artikler/2026-12-28-gamlebyen.html",
+      "bilde": "Bilder/Artikler/2026-12-28-gamlebyen.webp",
+      "status": "publisert",
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-28-gamlebyen.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Presenterer motivet – En tenkt desemberkonsert i en bakgård i Oslo",
+            "opphav": "Paradisavisa, KI-illustrasjon",
+            "sha256": "dba61f6f011e35ac7adc5e13ed85924c39bfb0692603602114edd748c304fe7a"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-28-gamlebyen-detalj.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Utdyper saken – En lyslenke festes til et rekkverk",
+            "opphav": "Paradisavisa, KI-illustrasjon",
+            "sha256": "515cafcce5ceb3b0cd2eb21d81d35e7934b03454da6cbca327af45f27d44cced"
+          }
+        ],
+        "statistikk": {
+          "anker": "omfang",
+          "status": "dokumentert",
+          "begrunnelse": "To førjulstider – Lokalavisa omtalte kalenderen både i 2025 og 2026. Hvor mange forskjellige naboer som kom i løpet av desember, framgår ikke av omtalen vi har sett.",
+          "kilder": [
+            "https://www.vartoslo.no/anbefalt-bydel-gamle-oslo-gamlebyen/gamlebyen-lanserer-levende-julekalender-helt-fantastisk-at-sa-mange-vil-spille-for-naboene-sine-sier-initiativtaker-nora/1047250",
+            "https://www.vartoslo.no/anbefalt-bydel-gamle-oslo-gamlebyen/nora-31-og-geir-31-savnet-en-julekalender-i-gamlebyen-hver-dag-i-desember-har-de-overrasket-naboene/1347470"
+          ]
+        }
+      },
+      "publisert_url": "artikler/2026-12-28-gamlebyen.html",
+      "publisert_dato": "2026-12-28",
+      "publisert": true,
+      "strom": "Kulturhjul.json",
+      "geografi": "innenriks",
+      "kategori": "Nabolagskommentar",
+      "ingress": "Nora Hannisdal og Geir Strande Syrrist savnet en julekalender i Gamlebyen. Så fikk musikerparet naboene til å fylle den."
+    },
+    {
       "id": "satpura-20261227",
       "tittel": "Hun lærte å kjøre i en safaribil",
       "artikkel": "artikler/2026-12-28-satpura.html",
