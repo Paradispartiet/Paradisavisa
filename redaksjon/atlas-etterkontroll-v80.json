@@ -1,0 +1,44 @@
+{
+  "schema": "paradisavisa.atlas-follow-up.v1",
+  "checked_at": "2026-12-28",
+  "scope": "two_revision_required_claims",
+  "entries": [
+    {
+      "candidate_id": "samfunnsatlas:nr-09174-omfang",
+      "original_status": "revision_required",
+      "revised_claim": "SSBs tabell 09174 viser lønn, sysselsetting og produktivitet etter næring for perioden 1970–2025. Tabellen ble oppdatert 26. november 2026. Beskrivelsen gjelder tabellens innhold, og ingen statistikkobservasjoner er importert.",
+      "sources": [
+        {
+          "url": "https://www.ssb.no/en/statbank1/table/09174",
+          "anchor": "09174: heading, Updated, Unit; productivity measures per hour worked"
+        }
+      ],
+      "assessment": "Tidligere påstand om basisår og foreløpige tall er utelatt. Antall næringsvalg er ikke bekreftet i denne kontrollen.",
+      "follow_up_status": "revised_claim_supported",
+      "series_values_verified": false
+    },
+    {
+      "candidate_id": "sportsstatistikk:nif-idrettstinget",
+      "original_status": "revision_required",
+      "revised_claim": "Idrettstinget er NIFs høyeste myndighet og holdes hvert fjerde år innen utgangen av juni, ifølge NIFs lov § 3-1. Idrettsstyret er høyeste myndighet mellom tingene og gjennomfører tingets vedtak.",
+      "sources": [
+        {
+          "url": "https://www.idrettsforbundet.no/tema/juss/nifs-lov/kapittel-3-idrettstinget/",
+          "anchor": "§ 3-1"
+        },
+        {
+          "url": "https://www.idrettsforbundet.no/om-nif/organisering/",
+          "anchor": "Idrettsstyret avsnitt"
+        }
+      ],
+      "assessment": "Organisasjonssiden oppgir hvert andre år. Lovteksten er lagt til grunn for møteintervallet. Motstriden er bevart i kontrollnotatet.",
+      "follow_up_status": "revised_claim_supported",
+      "series_values_verified": false
+    }
+  ],
+  "limitations": [
+    "Ingen rårespons eller kildehash lagret.",
+    "Ingen rettighetskontroll eller redaksjonell godkjenning.",
+    "Historiske kontrolljournaler og kandidatregister er uendret."
+  ]
+}
