@@ -2,6 +2,141 @@
   "versjon": 1,
   "artikler": [
     {
+      "id": "2026-12-28-det-historielose-individet",
+      "tittel": "Det historieløse individet",
+      "kategori": "Forskning · Analyse",
+      "geografi": "innenriks",
+      "status": "publisert",
+      "publisert": true,
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "artikkel": "artikler/2026-12-28-det-historielose-individet.html",
+      "publisert_url": "artikler/2026-12-28-det-historielose-individet.html",
+      "publisert_dato": "2026-12-28",
+      "bilde": "Bilder/Artikler/det-historielose-individet.webp",
+      "strom": "Forskningshjul.json",
+      "ingress": "Vi får høre at vi kan bli den vi vil. Men hvem er vi når historien vi har fortalt om oss selv, ikke lenger holder?",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "src": "Bilder/Artikler/det-historielose-individet.webp",
+            "sha256": "8a1b40cff4070d86ca0294ce89cba7abd17609b653a50fb80583d42727805794",
+            "funksjon": "Tre generasjoner rundt et bord med familiealbum og gamle fotografier",
+            "opphav": "Paradisavisa, illustrasjon"
+          },
+          {
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "src": "Bilder/Artikler/det-historielose-individet-tall.svg",
+            "sha256": "01499b5631aea1f0160253753a686742affb9fb7329239024daaab24b8502171",
+            "funksjon": "Variasjon i psykisk helse. Forklart 19 prosent, Øvrig 81 prosent",
+            "opphav": "Paradisavisa, grafikk etter Frontiers in Psychology"
+          }
+        ],
+        "statistikk": {
+          "anker": "omfang",
+          "status": "dokumentert",
+          "begrunnelse": "I metaanalysen forklarte de seks funksjonene ved arbeid til sammen 19 prosent av variasjonen i psykisk helse. Tallet sier ingenting om hvor stor del av én persons plager som skyldes jobben.",
+          "kilder": [
+            "https://doi.org/10.3389/fpsyg.2023.1017358"
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-28-tingenes-sosiale-kapasitet",
+      "tittel": "Tingenes sosiale kapasitet",
+      "kategori": "Forskning · Analyse",
+      "geografi": "innenriks",
+      "status": "publisert",
+      "publisert": true,
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "artikkel": "artikler/2026-12-28-tingenes-sosiale-kapasitet.html",
+      "publisert_url": "artikler/2026-12-28-tingenes-sosiale-kapasitet.html",
+      "publisert_dato": "2026-12-28",
+      "bilde": "Bilder/Artikler/tingenes-sosiale-kapasitet.webp",
+      "strom": "Forskningshjul.json",
+      "ingress": "Vi spør gjerne hva en ting kan gjøre for oss. Sjeldnere spør vi hva den kan gjøre mellom oss.",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "src": "Bilder/Artikler/tingenes-sosiale-kapasitet.webp",
+            "sha256": "c6a535d1f3dbeb722fefe27c5ca58e79dc9d5fb9e2c61a757a737987773626be",
+            "funksjon": "To naboer samarbeider om å reparere en stol i et felles verksted",
+            "opphav": "Paradisavisa, illustrasjon"
+          },
+          {
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "src": "Bilder/Artikler/tingenes-sosiale-kapasitet-tall.svg",
+            "sha256": "e866c77ad52a760414a2b5de8ddb065c0aa84731c98b44125a52366be4c49205",
+            "funksjon": "Fritid per døgn. 1971 310 minutter, 1980 362 minutter, 2022 371 minutter",
+            "opphav": "Paradisavisa, grafikk etter SSB"
+          }
+        ],
+        "statistikk": {
+          "anker": "omfang",
+          "status": "dokumentert",
+          "begrunnelse": "Fra 1971 til 1980 fikk folk i snitt 52 minutter mer fritid per dag. De neste 42 årene økte snittet med ytterligere ni minutter. Hvor mye av tiden som falt sammen med vennenes fritid, går ikke fram av tallene.",
+          "kilder": [
+            "https://www.ssb.no/kultur-og-fritid/tids-og-mediebruk/artikler/tid-brukt-til-friluftslivsaktiviteter"
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-28-kapitalismen-og-familien",
+      "tittel": "Kapitalismen og familien",
+      "kategori": "Forskning · Analyse",
+      "geografi": "innenriks",
+      "status": "publisert",
+      "publisert": true,
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "artikkel": "artikler/2026-12-28-kapitalismen-og-familien.html",
+      "publisert_url": "artikler/2026-12-28-kapitalismen-og-familien.html",
+      "publisert_dato": "2026-12-28",
+      "bilde": "Bilder/Artikler/kapitalismen-og-familien.webp",
+      "strom": "Forskningshjul.json",
+      "ingress": "Vi har fått større frihet til å velge menneskene vi vil dele livet med. Men vi må fremdeles finne tid, penger og krefter til å leve sammen.",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "src": "Bilder/Artikler/kapitalismen-og-familien.webp",
+            "sha256": "716784c9f0895f12b9b11aaa871179638c68da57a52e8c488164c36541397a32",
+            "funksjon": "Familie samles hjemme rundt et dekket middagsbord",
+            "opphav": "Paradisavisa, illustrasjon"
+          },
+          {
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "src": "Bilder/Artikler/kapitalismen-og-familien-tall.svg",
+            "sha256": "100e5d9f5250d181a5b0f2371976e09fc0bcd471af76301421865caa2f3c07aa",
+            "funksjon": "Husarbeid per døgn. 1971 150 minutter, 2022 67 minutter",
+            "opphav": "Paradisavisa, grafikk etter SSB"
+          }
+        ],
+        "statistikk": {
+          "anker": "omfang",
+          "status": "dokumentert",
+          "begrunnelse": "I 2022 brukte personer mellom 16 og 74 år i snitt 83 minutter mindre på husarbeid per døgn enn i 1971. Omsorgsarbeid er en egen kategori hos SSB.",
+          "kilder": [
+            "https://www.ssb.no/kultur-og-fritid/tids-og-mediebruk/statistikk/tidsbruksundersokelsen/artikler/vi-bruker-stadig-mindre-tid-pa-husarbeid"
+          ]
+        }
+      }
+    },
+    {
       "id": "byen-som-butikk",
       "tittel": "Byen som butikk",
       "kategori": "Kommentar",
@@ -1223,141 +1358,6 @@
           "begrunnelse": "Studien av hjertesykdom og slag i EPIC-Oxford omfattet 48 188 personer. Forskerne fulgte deltakernes egne kostvalg. Det gjør det vanskelig å skille virkningen av maten fra andre forskjeller mellom gruppene.",
           "kilder": [
             "https://www.bmj.com/content/366/bmj.l4897"
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-12-28-det-historielose-individet",
-      "tittel": "Det historieløse individet",
-      "kategori": "Forskning · Analyse",
-      "geografi": "innenriks",
-      "status": "publisert",
-      "publisert": true,
-      "godkjent": true,
-      "faktasjekk": "godkjent",
-      "artikkel": "artikler/2026-12-28-det-historielose-individet.html",
-      "publisert_url": "artikler/2026-12-28-det-historielose-individet.html",
-      "publisert_dato": "2026-12-28",
-      "bilde": "Bilder/Artikler/det-historielose-individet.webp",
-      "strom": "Forskningshjul.json",
-      "ingress": "Vi får høre at vi kan bli den vi vil. Men hvem er vi når historien vi har fortalt om oss selv, ikke lenger holder?",
-      "kvalitetskontroll": {
-        "versjon": 1,
-        "bilder": [
-          {
-            "rolle": "hovedbilde",
-            "type": "illustrasjon",
-            "src": "Bilder/Artikler/det-historielose-individet.webp",
-            "sha256": "8a1b40cff4070d86ca0294ce89cba7abd17609b653a50fb80583d42727805794",
-            "funksjon": "Tre generasjoner rundt et bord med familiealbum og gamle fotografier",
-            "opphav": "Paradisavisa, illustrasjon"
-          },
-          {
-            "rolle": "mellombilde",
-            "type": "illustrasjon",
-            "src": "Bilder/Artikler/det-historielose-individet-tall.svg",
-            "sha256": "01499b5631aea1f0160253753a686742affb9fb7329239024daaab24b8502171",
-            "funksjon": "Variasjon i psykisk helse. Forklart 19 prosent, Øvrig 81 prosent",
-            "opphav": "Paradisavisa, grafikk etter Frontiers in Psychology"
-          }
-        ],
-        "statistikk": {
-          "anker": "omfang",
-          "status": "dokumentert",
-          "begrunnelse": "I metaanalysen forklarte de seks funksjonene ved arbeid til sammen 19 prosent av variasjonen i psykisk helse. Tallet sier ingenting om hvor stor del av én persons plager som skyldes jobben.",
-          "kilder": [
-            "https://doi.org/10.3389/fpsyg.2023.1017358"
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-12-28-tingenes-sosiale-kapasitet",
-      "tittel": "Tingenes sosiale kapasitet",
-      "kategori": "Forskning · Analyse",
-      "geografi": "innenriks",
-      "status": "publisert",
-      "publisert": true,
-      "godkjent": true,
-      "faktasjekk": "godkjent",
-      "artikkel": "artikler/2026-12-28-tingenes-sosiale-kapasitet.html",
-      "publisert_url": "artikler/2026-12-28-tingenes-sosiale-kapasitet.html",
-      "publisert_dato": "2026-12-28",
-      "bilde": "Bilder/Artikler/tingenes-sosiale-kapasitet.webp",
-      "strom": "Forskningshjul.json",
-      "ingress": "Vi spør gjerne hva en ting kan gjøre for oss. Sjeldnere spør vi hva den kan gjøre mellom oss.",
-      "kvalitetskontroll": {
-        "versjon": 1,
-        "bilder": [
-          {
-            "rolle": "hovedbilde",
-            "type": "illustrasjon",
-            "src": "Bilder/Artikler/tingenes-sosiale-kapasitet.webp",
-            "sha256": "c6a535d1f3dbeb722fefe27c5ca58e79dc9d5fb9e2c61a757a737987773626be",
-            "funksjon": "To naboer samarbeider om å reparere en stol i et felles verksted",
-            "opphav": "Paradisavisa, illustrasjon"
-          },
-          {
-            "rolle": "mellombilde",
-            "type": "illustrasjon",
-            "src": "Bilder/Artikler/tingenes-sosiale-kapasitet-tall.svg",
-            "sha256": "e866c77ad52a760414a2b5de8ddb065c0aa84731c98b44125a52366be4c49205",
-            "funksjon": "Fritid per døgn. 1971 310 minutter, 1980 362 minutter, 2022 371 minutter",
-            "opphav": "Paradisavisa, grafikk etter SSB"
-          }
-        ],
-        "statistikk": {
-          "anker": "omfang",
-          "status": "dokumentert",
-          "begrunnelse": "Fra 1971 til 1980 fikk folk i snitt 52 minutter mer fritid per dag. De neste 42 årene økte snittet med ytterligere ni minutter. Hvor mye av tiden som falt sammen med vennenes fritid, går ikke fram av tallene.",
-          "kilder": [
-            "https://www.ssb.no/kultur-og-fritid/tids-og-mediebruk/artikler/tid-brukt-til-friluftslivsaktiviteter"
-          ]
-        }
-      }
-    },
-    {
-      "id": "2026-12-28-kapitalismen-og-familien",
-      "tittel": "Kapitalismen og familien",
-      "kategori": "Forskning · Analyse",
-      "geografi": "innenriks",
-      "status": "publisert",
-      "publisert": true,
-      "godkjent": true,
-      "faktasjekk": "godkjent",
-      "artikkel": "artikler/2026-12-28-kapitalismen-og-familien.html",
-      "publisert_url": "artikler/2026-12-28-kapitalismen-og-familien.html",
-      "publisert_dato": "2026-12-28",
-      "bilde": "Bilder/Artikler/kapitalismen-og-familien.webp",
-      "strom": "Forskningshjul.json",
-      "ingress": "Vi har fått større frihet til å velge menneskene vi vil dele livet med. Men vi må fremdeles finne tid, penger og krefter til å leve sammen.",
-      "kvalitetskontroll": {
-        "versjon": 1,
-        "bilder": [
-          {
-            "rolle": "hovedbilde",
-            "type": "illustrasjon",
-            "src": "Bilder/Artikler/kapitalismen-og-familien.webp",
-            "sha256": "716784c9f0895f12b9b11aaa871179638c68da57a52e8c488164c36541397a32",
-            "funksjon": "Familie samles hjemme rundt et dekket middagsbord",
-            "opphav": "Paradisavisa, illustrasjon"
-          },
-          {
-            "rolle": "mellombilde",
-            "type": "illustrasjon",
-            "src": "Bilder/Artikler/kapitalismen-og-familien-tall.svg",
-            "sha256": "100e5d9f5250d181a5b0f2371976e09fc0bcd471af76301421865caa2f3c07aa",
-            "funksjon": "Husarbeid per døgn. 1971 150 minutter, 2022 67 minutter",
-            "opphav": "Paradisavisa, grafikk etter SSB"
-          }
-        ],
-        "statistikk": {
-          "anker": "omfang",
-          "status": "dokumentert",
-          "begrunnelse": "I 2022 brukte personer mellom 16 og 74 år i snitt 83 minutter mindre på husarbeid per døgn enn i 1971. Omsorgsarbeid er en egen kategori hos SSB.",
-          "kilder": [
-            "https://www.ssb.no/kultur-og-fritid/tids-og-mediebruk/statistikk/tidsbruksundersokelsen/artikler/vi-bruker-stadig-mindre-tid-pa-husarbeid"
           ]
         }
       }
