@@ -1,5 +1,7 @@
 # Paradisavisa – Nyhetsfinner 2.0
 
+**Før hver artikkel, revisjon og publisering** skal redaksjonen lese [den gjeldende artikkelveilederen](ARTIKKELSTANDARD.md), velge sjangeroppskrift og kontrollere siden mot [produksjonsmalen](../Maler/mal-artikkel.html). Kontroller mørk artikkelstil, fordypning, kildenoter, bilder og plassering på forsiden. Feature går i Nyhetshjul2.json uansett geografi. Kontroller at saken ikke samtidig ligger i Nyhetshjul.json.
+
 Vedtaksgrunnlag: redaksjonens bestilling 18. desember 2026. Supplerer [redaksjonsplanen](../REDAKSJONSPLAN.md) og [notisrutinen](NOTISRUTINE.md). Nyhetsfinner finner og prioriterer saker; den godkjenner eller publiserer ikke automatisk.
 
 ## Rytme

@@ -177,7 +177,8 @@ console.log("V49: to identiske kildefiler, 26 propagandakriterier, tre dikotomik
 
 const {loadCorpusSources,buildCorpus}=await import("../medieobservatorium/verdiprofil-corpus.mjs");
 const corpusSources=await loadCorpusSources(async path=>fs.readFileSync(path),webcrypto);
-const corpus=buildCorpus(corpusSources,r6.profiles);
+const {intakeV63,...historicalCorpusSources}=corpusSources;
+const corpus=buildCorpus(historicalCorpusSources,r6.profiles);
 assert.deepEqual(corpus.counts,{registered:62,v2:2,legacy:26,legacyBlocks:609,sampleArticles:5,samples:12,calibrated:18});
 assert.equal(new Set(corpus.rows.map(a=>a.medium)).size,13);
 assert.equal(corpus.rows.filter(a=>a.genre==="Leder").length,21);
@@ -303,3 +304,25 @@ assert.ok(summary62.articles.slice(-2).every(a=>a.source_checked==="2026-12-27")
 assert.equal(summary62.source_hash_verified,false);
 assert.equal(summary62.score,null);
 console.log("V62: 1290 nye posisjoner; tidligere register bevart.");
+
+const expandedCorpus63=buildCorpus(corpusSources,r6.profiles);
+assert.deepEqual(expandedCorpus63.rows.slice(0,corpus.rows.length),corpus.rows);
+assert.deepEqual(expandedCorpus63.counts,{...corpus.counts,registered:65});
+assert.equal(expandedCorpus63.rows.filter(a=>a.registers.includes("intakeV63")).length,3);
+assert.ok(expandedCorpus63.rows.slice(-3).every(a=>a.access==="open_manual"&&a.status==="registered_only"));
+for(const mutate of [x=>x.intakeV63.articles.push(x.intakeV63.articles[0]),x=>x.intakeV63.articles[0].access="paywall",x=>x.intakeV63.articles[0].url=corpus.rows[0].url,x=>x.intakeV63.policy.fulltext_stored=true,x=>x.intakeV63.articles[0].role=""]){
+ const bad=structuredClone(corpusSources);mutate(bad);assert.throws(()=>buildCorpus(bad,r6.profiles));
+}
+const ext63=JSON.parse(fs.readFileSync("medieobservatorium/verdiprofil-external-v63.json","utf8"));
+assert.deepEqual(ext63.articles.slice(0,ext62.articles.length),ext62.articles);
+assert.equal(ext63.previous_blob,"7405f97b73f4fc48b60f9c38d1b84fe70a21e06a");
+const summary63=summarizeExternal(ext63,r6.atlas,expandedCorpus63);
+assert.equal(summary63.articles.length,31);
+assert.equal(summary63.units,587);
+assert.equal(summary63.positions,17610);
+assert.deepEqual(summary63.counts,{"support":126,"critique":6,"mixed":0,"none":16976,"unresolved":502});
+assert.deepEqual(summary63.articles.slice(-3).map(a=>a.positions),[270,390,450]);
+assert.ok(summary63.articles.slice(-3).every(a=>a.source_checked==="2026-12-27"));
+assert.equal(summary63.score,null);assert.equal(summary63.source_hash_verified,false);
+assert.throws(()=>summarizeExternal(ext63,r6.atlas,corpus));
+console.log("V63: nytt separat kilderegister, 1110 akseposisjoner; tidligere kilder og vurderinger er bevart.");
