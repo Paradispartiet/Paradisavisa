@@ -2,6 +2,51 @@
   "versjon": 1,
   "artikler": [
     {
+      "id": "byen-som-butikk",
+      "tittel": "Byen som butikk",
+      "kategori": "Kommentar",
+      "geografi": "innenriks",
+      "status": "publisert",
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "publisert": true,
+      "artikkel": "artikler/2026-12-28-byen-som-butikk.html",
+      "bilde": "Bilder/Artikler/2026-12-28-byen-som-butikk.webp",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-28-byen-som-butikk.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "To venner trenger et tørt sted å være. Hvor kan de sitte uten å handle?",
+            "opphav": "Original KI-generert redaksjonell illustrasjon for Paradisavisa",
+            "sha256": "5553cac42928b4873214f1af36e2c5fcdfc45840595293909de92607ed96e09c"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-28-byen-som-butikk-illustrasjon-1.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Et tenkt byrom med plass til både handel og gratis opphold.",
+            "opphav": "Original KI-generert redaksjonell illustrasjon for Paradisavisa",
+            "sha256": "2a2fb9f230250eaad255ac29cc62424199a803fde72d83dc5877f0bf8046190d"
+          }
+        ],
+        "statistikk": {
+          "status": "dokumentert",
+          "anker": "bibliotekstatistikk",
+          "begrunnelse": "SSB dokumenterer fysiske besøk og arrangementer i folkebibliotek i 2025, både i Oslo og nasjonalt. Artikkelen presiserer hva statistikken ikke måler.",
+          "kilder": [
+            "https://www.ssb.no/kultur-og-fritid/kultur/kulturstatistikk/bibliotek/tabeller/tabell-5-aktivitet-i-folkebibliotek.besok-arrangement-og-antall-deltakere-pa-arrangement-etter-fylke"
+          ]
+        }
+      },
+      "publisert_dato": "2026-12-28",
+      "publisert_url": "artikler/2026-12-28-byen-som-butikk.html",
+      "strom": "kommentarer.json",
+      "ingress": "Et sted å møtes, et sted å vente, et sted å være. Hvorfor er så mange av byens varme rom også steder der vi forventes å kjøpe noe?"
+    },
+    {
       "id": "da-natten-forsvant",
       "tittel": "Da natten forsvant",
       "kategori": "Kommentar",
