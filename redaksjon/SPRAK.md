@@ -437,3 +437,47 @@ V86: 21 nye kildeetterkontroller (13 originalspråklige digitale tekststeder, sj
 ## Klisjétidslinjen – V87: 981 etterkontroller
 
 Ni nye tekstetterkontroller: fire originalspråklige digitale tekststeder (tre visuelt kontrollerte tidsskriftsider), fire sekundærbelegg og én offentlig primærtekst. Den latinske fugleparallellen er datert til 1200-tallet i faglitteraturen; sorteringsåret 1250 er ikke eksakt. Stortingsreferatet for time-536 viser en beslektet formulering, ikke identisk visningsform. Oppdateringsåret 2024 hos Utforsk Sinnet er skilt fra publisering 2018, og originalspråk ikke bekreftet. Digi-artikkelen har ny fungerende adresse; opprinnelig kildehistorikk beholdt. Indekserte pressepassasjer uten tilgjengelig direkte tekst, registeravvik og uklare dateringer er fortsatt uavklart. 981 etterkontroller: 398 originalspråklige digitale utgaver, 449 sekundærbelegg, 116 offentlige primærtekster, 12 oversettelser, tre historiske gjenfortellinger og tre moderniserte gjengivelser. V86 integrert via PR #621 etter 3/3 CI. Alle 1000 punkter, 187 vandringer, 20 familier og tidligere kilder bevart ved strukturell reverseringskontroll.
+
+
+## Klisjétidslinjen – V88: 1000 vurderte registerpunkter, 984 tekstetterkontroller
+
+Tre nye tekstetterkontroller: to direkte digitale originaltekster (Dagbladet 1998 og Bedre Skole 2018) og ett sekundært lenketittelbelegg (Dagbladet 2025). Alle 16 gjenstående punkter har fått separat, maskinlesbar `review_disposition`, som **ikke** teller som godkjent tekstetterkontroll. Status: ni indekserte tekststeder, to feilaktige kildehenvisninger, ett duplikat, to utilgjengelige kilder, én uavklart datering og ett alternativt bibliografisk treff. Historiske oppføringer, opprinnelige kilder og tidligere kontroller beholdes uten omskriving. Ingen originaltrykk kollasjonert. V87 integrert via PR #623 etter 3/3 CI. 984 tekstetterkontroller: 400 originalspråklige digitale utgaver, 450 sekundærbelegg, 116 offentlige primærtekster, 12 oversettelser, tre historiske gjenfortellinger og tre moderniserte gjengivelser. 1000 av 1000 har registrert kontrollutfall, men bare 984 er registrert som tekstetterkontroll. Kildeavvik må ikke behandles som bekreftede forekomster.
+
+| Punkt | Status | Kontrollmerknad |
+|---|---|---|
+| time-672 | duplikat | Kjerulf-sitatet s. 131 har intervallet 1831–1847 og er allerede kontrollert under time-209. Søkeindeksen bekrefter samme sitat; 1847 er ikke et uavhengig tekstår. |
+| time-024 | kildeavvik | NAOBs betydning 4 siterer Hørbye 1894, s. 70, om hinkeleken paradis. Dette er ikke ordtaket om små gryter. Året beholdes som historisk registerpost, ikke bekreftet belegg. |
+| time-273 | kildeavvik | NAOBs Wiese-sitat 1990, s. 27, gjelder en malers teknikk, ikke ordtaket. Det foreliggende belegget avvises; det avviser ikke muligheten for et annet 1990-belegg. |
+| time-839 | indeksert tekst | Mama Afrika Travel, 11.04.2014: «instinktet tar over» i gjengitt uttalelse. Søkeindeks viser datert tekstpassasje, men direkte tilgang til kilden mislyktes. |
+| time-182 | indeksert tekst | Søkeindeksen gjengir Kreutzers eksakte formulering «alt som kan digitaliseres, vil bli digitalisert». Tidsskriftets åpne forfatterarkiv bekrefter Alf Asklund og 04.11.2016. Artikkelen lot seg ikke åpne direkte. |
+| time-938 | indeksert tekst | Søkeindeksen gjengir «å lytte til grasrota» i Lars Kolbeinstveits debattinnlegg. Direkte sidevisning mangler den aktuelle passasjen, så fulltekstkontroll er ikke godkjent. |
+| time-837 | alternativt belegg | NDLA-kilden lot seg ikke åpne. Bibliografisk treff på Eia og Ihles e-bokutgave 2020 med eksakt tittel er et mulig alternativt bruksbelegg, men dokumenterer ikke NDLA-oppgaven. |
+| time-894 | utilgjengelig | NDLA-kilden lot seg ikke åpne; søk ga ingen identifiserbar passasje. Omvendt formulering og oppdateringsdato forblir uavklart. |
+| time-982 | indeksert tekst | Søkeindeks viser den daterte brukerkommentaren 08.03.2020 «Vi må redde planeten!» (og frase i oppropstekst). Direkte kilde utilgjengelig; brukerkommentar er ikke offentlig myndighetsstandpunkt. |
+| time-537 | indeksert tekst | Søkeindeksen viser undertittelen «Markedet ordner opp for Investinor», datert 12.02.2021; direkte artikkel utilgjengelig. |
+| time-189 | uavklart datering | Åpen annonse fra Schibsted Partnerstudio viser eksakt overskrift «Fremtiden er her». Teksten omtaler nylig utgitt Fjord Trends 2022 og søkeindeksen støtter omtrentlig 2022-datering, men publiseringsdato fremgår ikke av siden. |
+| time-491 | utilgjengelig | Dagbladet-adressen kunne ikke åpnes; søk ga ingen pålitelig passasje fra den registrerte artikkelen. |
+| time-858 | indeksert tekst | Søkeindeks viser overskrift «gått tom for krutt» og bøyd form i gjengitt sitat, 07.06.2022. Direkte artikkel utilgjengelig; markedsprognosen er ikke kontrollert. |
+| time-471 | indeksert tekst | Søkeindeksen viser eksakt ordtak i Den norske kirkes konferanseomtale, publisert 28.02.2023. Direkte adresse videresender til 404. |
+| time-403 | indeksert tekst | Nyhetsindeksen viser datert BT-artikkel 10.09.2025 og gjengitt politiuttalelse «det er bare et spørsmål om tid». Direkte artikkel utilgjengelig; originaluttalelse ikke kontrollert. |
+| time-538 | indeksert tekst | Søkeindeksen viser Netthandel.no-overskrift med «vekst for enhver pris», 30.09.2026. Direkte artikkel utilgjengelig; mediekatalogens aktive side mangler treff. |
+
+
+## Klisjétidslinjen – V89: synlig kontrollstatus
+
+V88 og V89 samles i PR #624. Tidslinjen viser en samlet, databeregnet status: 984 tekstetterkontroller og 16 særskilte merknader, ikke 1000 godkjente tekstbelegg. Kontrollstatusfilter kan kombineres med epoke, temafamilie, kildegrunnlag og søk. Hvert avvik har egen tydelig merket kontrollmerknad med kildehenvisning, og samme informasjon vises i betydningsvandringene. Søk inkluderer kontrollmerknad og tekststed. Ingen historiske data endret i V89. Artikkelkontrollen i V88 rapporterte en separat forskningsartikkel uten kvalitetskontroll og to ulike bilder; ingen publiseringsport er endret.
+
+
+## Klisjétidslinjen – V90: uavhengige alternative belegg
+
+Fem av de 16 særskilte kontrollmerknadene har nå et kontrollert, separat belegg fra samme år: Rushprint 2014 (gjengitt intervju), Standpunkt 2/2018 s. 23 (negert formulering), ARK 2020 (utgave/tittel, ikke bokinnhold), Aftenposten 16.09.2022 (åpen ingress om en annen hendelse), Finansavisen 19.06.2026 (negert overskrift). Disse ligger i review_disposition.alternative_review og gjør ikke den opprinnelige kilden godkjent. Kontrollfilter, fritekstsøk og kildevisning inkluderer alternative belegg. 984 tekstetterkontroller, 16 særskilte merknader, derav fem med separat alternativ; 1000 punkter, 187 vandringer og 20 familier uendret. Ingen fysisk originalkollasjon eller opptakskontroll.
+
+
+## Klisjétidslinjen – V91: fem nye alternative tekststeder
+
+Kontroll 28.12.2026: Rana Næringsforening 2016 (datert leder), Hella Gutmann 2022 (norsk produktbrosjyre med utgavekode, ukjent oversettelsesstatus), Gruppetto Sykkelsport 43/2022 (metaforisk sportsbruk), SEGL 2023 (norsk oversettelse fra engelsk bok 2020), Stortinget 13.10.2025 (offentlig referat). Alle er separat kontrollert på åpen side eller digital utgave; originalkildenes kontrollmerknader er uendret. Finansavisens åpne temaliste bekrefter i tillegg 07.06.2022 og overskriften for time-858, men artikkelen i seg selv er utilgjengelig. Et bibliografisk treff på Øvelse gjør mester ble forkastet som 1990-belegg fordi Skeivt arkivs katalog viser Løvetann nr. 1/1991. De øvrige seks punktene uten alternativ er time-672, time-024, time-273, time-894, time-982 og time-537; ingen sikker datert erstatning registrert. 984 tekstetterkontroller, 16 særskilte merknader hvorav 10 med alternativ, 1000 punkter, 187 vandringer og 20 familier. V90 besto regresjons- og nettlesertesten, men ikke artikkelkontrollen. Ingen publiseringsport endret.
+
+
+## Klisjétidslinjen – V92: avsluttende støttebelegg
+
+Seks resterende kontrollmerknader har fått separat kontekstbelegg fra andre år: Steffens 1841 (sekundærkilde, dansk oversettelse), Grundtvig 1845 (dansk førstetrykk i digital utgave), Løvetann 1991 (bibliografisk tittel), Tidsskrift for Den norske legeforening 2011 (tematisk formulering), Smartgrid 2023 (lysbilde), Ruralis 2020 (rapport). Ingen av dem bekrefter opprinnelig dato. Feltet context_review vises og filtreres separat, med tydelig årstall og begrensning. Alle 16 merknader har nå egne supplerende belegg, men bare ti fra samme år. 984 tekstetterkontroller, 16 merknader, 1000 historiske punkter, 187 vandringer og 20 familier uendret. Videre originalkollasjon og kildeavvik gjenstår; ikke oppgradert for å nå et måltall.
