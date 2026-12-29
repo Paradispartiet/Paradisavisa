@@ -219,6 +219,33 @@ let publicRegister={versjon:1,artikler:[]};
 try{publicRegister=JSON.parse(read("redaksjon/publisert.json"))}catch(e){errors.push("Ugyldig offentlig register: "+e.message);}
 errors.push(...validerPubliseringsregister(publicRegister,root,catalog.artikler||[],legacy.stromurl));
 const publicArticles=Array.isArray(publicRegister?.artikler)?publicRegister.artikler.filter(x=>x&&typeof x==="object"):[];
+const forskningsIder=new Set();
+for(const a of publicArticles){
+  const kategori=String(a.kategori||"").split(/[·/]/)[0].trim().toLowerCase();
+  const seksjon=new Map([["feature","Nyhetshjul2.json"],["kommentar","kommentarer.json"],["forskning","Forskningshjul.json"],["sport","Sportshjul.json"],["kultur","Kulturhjul.json"],["nyhet","Nyhetshjul.json"]]).get(kategori);
+  if(seksjon)expect(a.strom===seksjon,"Feil seksjon for "+a.artikkel+" – forventet "+seksjon);
+  if(a.strom==="Forskningshjul.json")expect(kategori==="forskning","Feil sjanger i forskning: "+a.artikkel);
+  if(/^artikler\/[a-z0-9-]+\.html$/.test(a.artikkel)){
+    const side=read(a.artikkel);
+    const markup=side.replace(/<!--[\s\S]*?-->|<script\b[^>]*>[\s\S]*?<\/script>/gi,"");
+    const tag=name=>markup.match(new RegExp("<"+name+"\\b[^>]*>","i"))?.[0]||"";
+    const attr=(el,name)=>el.match(new RegExp("\\s"+name+"\\s*=\\s*([\"'])(.*?)\\1","i"))?.[2]||"";
+    const hasClass=(el,name)=>attr(el,"class").split(/\s+/).includes(name);
+    const css=[...markup.matchAll(/<link\b[^>]*>/gi)].some(([el])=>
+      attr(el,"rel").toLowerCase().split(/\s+/).includes("stylesheet") &&
+      /^(?:\.\.\/)?artikkel\.css(?:\?[^"']*)?$/.test(attr(el,"href")));
+    expect(css&&hasClass(tag("html"),"av-artikkelside")&&hasClass(tag("article"),"av-artikkel"),"Mangler felles artikkelmal: "+a.artikkel);
+    const white=/(?:^|[;{])\s*background(?:-color)?\s*:\s*(?:white\b|#fff(?:fff)?\b|rgb\(\s*255\s*[, ]\s*255\s*[, ]\s*255\s*\))/i;
+    const inline=["html","body","main","article"].some(name=>white.test(attr(tag(name),"style")));
+    const styles=[...markup.matchAll(/<style\b[^>]*>([\s\S]*?)<\/style>/gi)].map(m=>m[1]).join("\n").replace(/\/\*[\s\S]*?\*\//g,"");
+    const override=[...styles.matchAll(/([^{}]+)\{([^{}]*)\}/g)].some(([,selector,rules])=>
+      /(?:^|[\s,>])(?:html|body|main|article|\.av-artikkelside|\.av-artikkel)\s*(?:,|$)/i.test(selector)&&white.test(rules));
+    expect(!inline&&!override,"Hvit bakgrunn overstyrer artikkelmal: "+a.artikkel);
+    const label=[...markup.matchAll(/<p\b[^>]*>([^<]*)<\/p>/gi)].find(([el])=>hasClass(el,"av-kategori"))?.[1]?.trim()||"";
+    if(kategori==="feature"||/^feature\b/i.test(label))
+      expect(kategori==="feature"&&/^feature\b/i.test(label),"Feature må samsvare med synlig sjanger: "+a.artikkel);
+  }
+}
 const allPublished=[...(catalog.artikler||[]),...publicArticles],strommer={};
 for(const name of ["Nyhetshjul.json","Nyhetshjul2.json","Kulturhjul.json","Sportshjul.json","kommentarer.json","Forskningshjul.json"]){
   const src=read(name);
@@ -231,6 +258,8 @@ for(const name of ["Nyhetshjul.json","Nyhetshjul2.json","Kulturhjul.json","Sport
       for(const error of kontrollerNyStrompost(legacy,allPublished,item))errors.push(error);
     }
     if(name==="Forskningshjul.json"){
+      expect(!forskningsIder.has(item.forskningsid),"Duplisert forsknings-ID: "+item.forskningsid);
+      forskningsIder.add(item.forskningsid);
       const valid=typeof item.title==="string"&&item.title.trim()&&typeof item.excerpt==="string"&&item.excerpt.trim()&&
         /^artikler\/[a-z0-9-]+\.html$/.test(item.url||"")&&/^Bilder\/Artikler\/[a-zA-Z0-9_-]+\.(?:webp|png|jpe?g|svg|avif)$/.test(item.image||"")&&
         /^\d{4}-\d{2}-\d{2}$/.test(item.date||"")&&Number.isFinite(Date.parse(item.date))&&new Date(item.date).toISOString().slice(0,10)===item.date&&
