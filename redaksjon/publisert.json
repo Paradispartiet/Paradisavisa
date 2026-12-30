@@ -2,6 +2,52 @@
   "versjon": 1,
   "artikler": [
     {
+      "id": "mennesket-som-maales",
+      "tittel": "Mennesket som måles",
+      "kategori": "Kommentar",
+      "geografi": "innenriks",
+      "status": "publisert",
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "publisert": true,
+      "artikkel": "artikler/2026-12-30-mennesket-som-maales.html",
+      "bilde": "Bilder/Artikler/2026-12-30-mennesket-som-maales.webp",
+      "publisert_dato": "2026-12-30",
+      "publisert_url": "artikler/2026-12-30-mennesket-som-maales.html",
+      "strom": "kommentarer.json",
+      "ingress": "Vi teller skritt, søvn, arbeidstimer, karakterer og likes. Hva skjer når målingen ikke lenger bare beskriver livet vi lever, men bestemmer hvordan vi skal leve det?",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-30-mennesket-som-maales.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Når et mål avgjør når turen er ferdig.",
+            "opphav": "Original redaksjonell illustrasjon, generert for Paradisavisa",
+            "sha256": "9a6ab7c88f37cd9f9fd02610220ea0792b4282e485296d6542c4f8ca32eebc1f"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-30-mennesket-som-maales-illustrasjon-1.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "En vanlig dag kan huskes uten å bedømmes.",
+            "opphav": "Original redaksjonell illustrasjon, generert for Paradisavisa",
+            "sha256": "da1999e1ad2b237de28283900372e8e1787cf350d6d23d479589904521af8360"
+          }
+        ],
+        "statistikk": {
+          "status": "dokumentert",
+          "anker": "maalingstatistikk",
+          "begrunnelse": "Etkin 2016, forsøk 2: gjennomsnittlig rapportert glede av gåing på syvpunktsskala, med tydelig forbehold om selvseleksjon.",
+          "kilder": [
+            "https://doi.org/10.1093/jcr/ucv095",
+            "https://marketing.wharton.upenn.edu/wp-content/uploads/2016/10/Etkin-Jordan-11-12-15-Hidden-Cost.pdf"
+          ]
+        }
+      }
+    },
+    {
       "id": "oslo-gaagate-20261230",
       "tittel": "Fra Grünerløkka til Kvadraturen til fots",
       "ingress": "Byrådet ser for seg en sammenhengende gåforbindelse gjennom Oslo sentrum. I Markveien er veien dit langt mer konkret: en sykkelgate med mindre biltrafikk og mer plass til handel og byliv.",
