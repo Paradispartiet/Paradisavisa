@@ -2,6 +2,51 @@
   "versjon": 1,
   "artikler": [
     {
+      "id": "boteco-lisboa-20261230",
+      "tittel": "Brasiliansk barkultur møter Lisboa",
+      "ingress": "På et lite spisested i Bica kombinerer Thiago Barbosa og Nuno Alves brasilianske småretter med portugisiske klassikere. I Brasil har den uformelle boteco-tradisjonen til og med fått plass i kulturminnevernet.",
+      "artikkel": "artikler/2026-12-30-boteco-lisboa.html",
+      "bilde": "Bilder/Artikler/2026-12-30-boteco-lisboa.webp",
+      "kategori": "Kultur / Mat og byliv",
+      "geografi": "utenriks",
+      "status": "publisert",
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "strom": "Kulturhjul.json",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-30-boteco-lisboa.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Visualiserer botecoens sosiale rom i et tenkt bymiljø inspirert av Bica.",
+            "opphav": "Original KI-assistert redaksjonell illustrasjon for Paradisavisa, ikke dokumentarfoto.",
+            "sha256": "4cf586d139efded62a3da9c529c8d4c52364cf9725d16efdd45dfa6c722e018b"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-30-boteco-lisboa-mat.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Viser tre konkrete retter fra de to mattradisjonene.",
+            "opphav": "Original KI-assistert redaksjonell illustrasjon for Paradisavisa, ikke dokumentarfoto.",
+            "sha256": "70f5a2ebcbf558ff4b8cf200bdb9bb6aab19d063fcc99c376afe355a79dafff2"
+          }
+        ],
+        "statistikk": {
+          "status": "dokumentert",
+          "anker": "boteco-omfang",
+          "begrunnelse": "21 sitteplasser og oppgitt investering ca. 63 000 euro ved oppstart av Bora høsten 2026; beskriver én virksomhet.",
+          "kilder": [
+            "https://dnbrasil.dn.pt/portugal-de-oportunidades/brasileiro-investe-63-mil-euros-para-levar-o-esprito-dos-botecos-bica-em-lisboa"
+          ]
+        }
+      },
+      "publisert": true,
+      "publisert_dato": "2026-12-30",
+      "publisert_url": "artikler/2026-12-30-boteco-lisboa.html"
+    },
+    {
       "id": "perlemorskyer-munch-20261230",
       "tittel": "Himmelen som Munch kan ha sett",
       "ingress": "Fjerde juledag lyste perlemorskyer over store deler av Norge. Fargespillet oppstår langt høyere enn vanlige skyer – og kan ha gitt Edvard Munch himmelen i «Skrik».",
