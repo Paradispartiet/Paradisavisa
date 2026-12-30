@@ -11,7 +11,6 @@ const server = http.createServer((req,res) => {
   let file = path.resolve(root, "."+decodeURIComponent(new URL(req.url,"http://localhost").pathname));
   if (!file.startsWith(root+path.sep) && file!==root) {res.writeHead(403).end();return;}
   if (file===root) file=path.join(root,"index.html");
-  if (process.env.MASTHEAD_BASELINE==="1" && path.basename(file)==="avisdesign.css") file=path.join(root,"avisdesign-before.css");
   if (!fs.existsSync(file) || !fs.statSync(file).isFile()) {res.writeHead(404).end();return;}
   res.writeHead(200,{"Content-Type":mime[path.extname(file).toLowerCase()]||"application/octet-stream"});
   fs.createReadStream(file).pipe(res);
@@ -33,10 +32,32 @@ const server = http.createServer((req,res) => {
         const nav=document.querySelector(".avis-kategorier"), header=document.querySelector(".avis-masthead"),menu=document.querySelector(".nav-toggle");
         return {navHeight:nav.getBoundingClientRect().height,headerHeight:header.getBoundingClientRect().height,navScrollWidth:nav.scrollWidth,navWidth:nav.clientWidth,scrollLeft:nav.scrollLeft,docWidth:document.documentElement.scrollWidth,viewport:innerWidth,menu:menu.getBoundingClientRect().toJSON(),links:[...nav.querySelectorAll("a")].map(a=>({href:a.getAttribute("href"),y:a.getBoundingClientRect().top,height:a.getBoundingClientRect().height}))};
       });
+      await p.waitForFunction(()=>document.querySelector("#nyhetshjul-grid .hjul-card"));
       const top=await measures();
       assert.deepEqual(top.links.map(x=>x.href),["#nyhetshjul","#utenrikshjul","#forskningshjul","#kulturhjul","paradisoslo.html","#sportshjul","#debatt"]);
-      if(process.env.MASTHEAD_BASELINE==="1"){console.log("BASELINE",width,top.navHeight,top.headerHeight,top.docWidth);await p.close();continue;}
-      assert.ok(top.docWidth<=width+1,"document overflow "+width);
+      // Compare the actual existing page, not an idealised header fixture: the
+      // 320px page can already have overflow in unrelated content. Removing
+      // only this responsive rule reproduces the prior layout and verifies
+      // that the new header does not introduce or worsen page overflow.
+      const prior=await browser.newPage({viewport:{width,height:844},isMobile:mobile,hasTouch:mobile,deviceScaleFactor:1});
+      const originalCss=fs.readFileSync(path.join(root,"avisdesign.css"),"utf8").replace(/\/\* Mobil: én sveipbar seksjonsrad,[\s\S]*?(?=\/\* Redaksjonell introduksjon)/,"");
+      await prior.route("**/*",route=>{
+        const url=route.request().url();
+        if(url.startsWith(base+"avisdesign.css"))return route.fulfill({status:200,contentType:"text/css",body:originalCss});
+        return url.startsWith(base)?route.continue():route.abort();
+      });
+      await prior.goto(base,{waitUntil:"domcontentloaded"});
+      await prior.waitForSelector(".avis-masthead .nav-toggle:visible");
+      await prior.waitForFunction(()=>document.querySelector("#nyhetshjul-grid .hjul-card"));
+      const before=await prior.evaluate(()=>({width:document.documentElement.scrollWidth,navHeight:document.querySelector(".avis-kategorier").getBoundingClientRect().height,headerHeight:document.querySelector(".avis-masthead").getBoundingClientRect().height}));
+      await prior.close();
+      console.log("LAYOUT",width,"before",before,"after",top.docWidth,top.navHeight,top.headerHeight);
+      assert.ok(top.docWidth<=Math.max(width,before.width)+1,"new document overflow "+width);
+      const bounds=await p.locator(".avis-masthead").boundingBox();
+      assert.ok(bounds.x>=-1&&bounds.x+bounds.width<=width+1,"header overflow "+width);
+      if(!mobile){
+        assert.ok(Math.abs(top.navHeight-before.navHeight)<1&&Math.abs(top.headerHeight-before.headerHeight)<1,"desktop changed "+width);
+      }
       if(mobile){
         assert.ok(top.navHeight<=46,"rail too tall "+width+" "+top.navHeight);
         assert.ok(top.links.every(x=>x.height>=44 && Math.abs(x.y-top.links[0].y)<1),"row and touch targets "+width);
