@@ -51,6 +51,63 @@
   background:#131313;
 }
 
+/* Mobil: én sveipbar seksjonsrad, med Meny fast til høyre.
+   Alle seksjonslenker beholdes; bare raden ruller, ikke siden. */
+@media (max-width:700px) {
+  .avis-forside .avis-masthead .avis-topp-inner {
+    padding: .25rem .85rem .65rem;
+  }
+  .avis-forside .avis-masthead-rail {
+    min-height: 44px;
+    gap: .4rem;
+  }
+  .avis-forside .avis-masthead .avis-kategorier {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    min-width: 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    white-space: nowrap;
+    font-size: .72rem;
+    letter-spacing: .065em;
+  }
+  .avis-forside .avis-masthead .avis-kategorier::-webkit-scrollbar {
+    display: none;
+  }
+  .avis-forside .avis-masthead .avis-kategorier a {
+    flex: 0 0 auto;
+    min-height: 44px;
+    padding: 0 .12rem;
+    white-space: nowrap;
+  }
+  .avis-forside .avis-masthead .avis-kategorier a:focus-visible {
+    outline-offset: -2px;
+  }
+  .avis-forside .avis-masthead .avis-kategorier span {
+    flex: 0 0 auto;
+    margin: 0 .25rem;
+  }
+  .avis-forside .avis-masthead .nav-toggle {
+    min-height: 44px;
+    padding-block: 0;
+    font-size: .72rem;
+  }
+  .avis-forside .avis-masthead .avis-identitet {
+    margin-top: .2rem;
+  }
+  html.avis-meny-klar .avis-forside .avis-masthead .avisa-menu:not([hidden]) {
+    top: calc(44px + .25rem);
+  }
+  .avis-forside #hovedinnhold,
+  .avis-forside #hovedinnhold section[id] {
+    scroll-margin-top: clamp(6.8rem, calc(4rem + 10vw), 8.8rem);
+  }
+}
+
 /* Redaksjonell introduksjon og seksjonsoverskrifter. */
 .avis-forside .avis-redaksjonell-forside {
   display:block;
