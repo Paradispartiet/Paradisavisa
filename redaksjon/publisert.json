@@ -2,6 +2,96 @@
   "versjon": 1,
   "artikler": [
     {
+      "id": "perlemorskyer-munch-20261230",
+      "tittel": "Himmelen som Munch kan ha sett",
+      "ingress": "Fjerde juledag lyste perlemorskyer over store deler av Norge. Fargespillet oppstår langt høyere enn vanlige skyer – og kan ha gitt Edvard Munch himmelen i «Skrik».",
+      "artikkel": "artikler/2026-12-30-perlemorskyer-munch.html",
+      "bilde": "Bilder/Artikler/2026-12-30-perlemorskyer-munch.webp",
+      "kategori": "Feature / Natur og kunst",
+      "geografi": "innenriks",
+      "status": "publisert",
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "strom": "Nyhetshjul2.json",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-30-perlemorskyer-munch.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Viser perlemorskyenes bølgende fargestruktur i et norsk vinterlandskap.",
+            "opphav": "Original KI-assistert redaksjonell illustrasjon for Paradisavisa, ikke dokumentarfoto.",
+            "sha256": "4bfae3a79e955d7f27a50b582020026142804b8ccf11fa0d262ca80083b3b577"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-30-perlemorskyer-lys.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Forklarer lysets vei til et høyt skylag etter lokal solnedgang.",
+            "opphav": "Original KI-assistert redaksjonell illustrasjon for Paradisavisa, ikke dokumentarfoto.",
+            "sha256": "30cbf48d3a6365dd1f15280e315a8034b9d43b2f5ac43b20f6f86eb8f376ae79"
+          }
+        ],
+        "statistikk": {
+          "status": "dokumentert",
+          "anker": "skyhoyde",
+          "begrunnelse": "Originalstudien oppgir stratosfæriske skyers typiske høyde 20–30 km over jordoverflaten, ikke et direkte høydemål av romjulsskyene.",
+          "kilder": [
+            "https://onlinelibrary.wiley.com/doi/abs/10.1002/wea.2786"
+          ]
+        }
+      },
+      "publisert": true,
+      "publisert_dato": "2026-12-30",
+      "publisert_url": "artikler/2026-12-30-perlemorskyer-munch.html"
+    },
+    {
+      "id": "schjelderup-benfica-hoyrekant-20261230",
+      "tittel": "Schjelderup fant en ny vei inn på Benfica-laget",
+      "ingress": "Andreas Schjelderup er tilbake i startelleveren, men på motsatt fløy av den han spilte på forrige sesong. Tirsdag var han med da Benfica vant Lisboa-derbyet mot Sporting 3–1.",
+      "artikkel": "artikler/2026-12-30-schjelderup-benfica-hoyrekant.html",
+      "bilde": "Bilder/Artikler/2026-12-30-schjelderup-benfica.webp",
+      "kategori": "Sport / Fotball",
+      "geografi": "utenriks",
+      "status": "publisert",
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "strom": "Sportshjul.json",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-30-schjelderup-benfica.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Viser Schjelderup i relevant fotballmiljø, ikke en oppdiktet dokumentarscene.",
+            "opphav": "Original KI-assistert redaksjonell illustrasjon for Paradisavisa, ikke dokumentarfoto.",
+            "sha256": "74c616b0f8fbb53483c875c3e7ecd791d38d27998a670ad45107c4fa8ddce286"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-30-schjelderup-taktikk.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Viser de tre angrepsrollene bak spissen skjematisk.",
+            "opphav": "Original KI-assistert redaksjonell illustrasjon for Paradisavisa, ikke dokumentarfoto.",
+            "sha256": "62792ebbc14758b7ce0c200aa7e96689d6071af6a2a28b5b6f5eed26104c02a4"
+          }
+        ],
+        "statistikk": {
+          "status": "dokumentert",
+          "anker": "ligatall",
+          "begrunnelse": "Sesongtall før kamp 16: 2 mål, 5 målgivende på 770 minutter i 15 kamper; 0,82 målpoeng per 90 er beregnet, uten posisjonssplitt.",
+          "kilder": [
+            "https://www.vg.no/sport/i/Lo1VLp/derfor-byttet-schjelderup-posisjon"
+          ]
+        }
+      },
+      "publisert": true,
+      "publisert_dato": "2026-12-30",
+      "publisert_url": "artikler/2026-12-30-schjelderup-benfica-hoyrekant.html"
+    },
+    {
       "id": "cor-dekker-dart-vm-20261229",
       "tittel": "Fra Askim til åttedelsfinalen – nå venter verdenseneren",
       "ingress": "Cor Dekker har vunnet tre kamper i dart-VM. Etter 4–1 mot Kevin Doets står den regjerende verdensmesteren Luke Littler mellom nordmannen og en plass i kvartfinalen.",
