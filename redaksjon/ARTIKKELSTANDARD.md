@@ -189,3 +189,7 @@ Kontrollen er strukturell. Den kan ikke vurdere om motivene er journalistisk god
 Nye ferdig godkjente saker kan registreres i `redaksjon/publisert.json` med endelig offentlig HTML, offentlig hovedbilde, dato, tittel, ingress og riktig strøm. Kvalitetskortet har samme krav som før. Bildebanene er nå offentlige rot-relative filbaner under `Bilder/Artikler/`, med SHA-256 for hver godkjente bildefil. Registeret krever samsvar mellom publisert HTML, bildene, publiseringsdatoen og strømmen. Det kan aldri inneholde en ikke-godkjent sak. Den eksisterende utkastkøen og historikklisten forblir uendret og underlagt samme kontroller. Kun den konkrete ferdige saken registreres, ikke resten av arbeidskøen.
 
 Kjør `node scripts/test-publiseringsregister.cjs` og `node scripts/valider-artikler.cjs` før utgivelse. For nyheter finnes lokal klargjøring med `node scripts/registrer-publisert.cjs <offentlig-godkjent-post.json>` (prøvekjøring) og `--publiser` for å skrive register og strøm. Dette forutsetter allerede individuelt godkjent HTML, bilder og innhold. Ingen automatisk faktasjekk eller fjernpublisering skjer i skriptet.
+
+### Forsideutvalg og arkiv
+
+Redaktøren kan ta en publisert artikkel ut av forsidehjulene uten å trekke den tilbake. Sett `forside: false` på oppføringen i den eksisterende JSON-strømmen. Artikkelen skal fortsatt ha sin opprinnelige publiseringsdato, direkte lenke og oppføring i publiseringsregisteret og kategoriarkivet. Feltet påvirker bare forsiden; dersom det mangler, vises saken som før.

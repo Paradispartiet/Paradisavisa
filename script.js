@@ -1500,6 +1500,8 @@ function loadArticleFeed(filename, gridId, geografi = null, section = null) {
       if (!Array.isArray(raw)) throw new Error("Uventet format i "+filename);
       const items=raw
         .filter(item=>item && item.url && item.title)
+        // Arkivartikler beholdes i strøm og register, men utelates fra forsiden.
+        .filter(item => !document.body.classList.contains("avis-forside") || item.forside !== false)
         .filter(item => filename !== "Forskningshjul.json" || isResearchArticle(item))
         .filter(item => !geografi || item.geografi === geografi)
         .filter(item => !section || (item.seksjon === section && /^artikler\/[a-z0-9-]+\.html$/.test(item.url)))
