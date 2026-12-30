@@ -2,6 +2,51 @@
   "versjon": 1,
   "artikler": [
     {
+      "id": "det-organiserte-mennesket",
+      "tittel": "Det organiserte mennesket",
+      "kategori": "Kommentar",
+      "geografi": "innenriks",
+      "status": "publisert",
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "publisert": true,
+      "artikkel": "artikler/2026-12-30-det-organiserte-mennesket.html",
+      "bilde": "Bilder/Artikler/2026-12-30-det-organiserte-mennesket.webp",
+      "publisert_dato": "2026-12-30",
+      "publisert_url": "artikler/2026-12-30-det-organiserte-mennesket.html",
+      "strom": "kommentarer.json",
+      "ingress": "Arbeidet har sin timeplan, fritiden sine avtaler, byen sine regulerte rom. Når stadig flere av livets aktiviteter må planlegges, bestilles og tilpasses et system, hva blir da igjen av det spontane livet?",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-30-det-organiserte-mennesket.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Hverdagsmorgen. Barnets oppmerksomhet og den voksnes tidsskjema.",
+            "opphav": "Original redaksjonell illustrasjon, generert for Paradisavisa",
+            "sha256": "243c03b6da91d3cb9cb0b4bff5f061defb31009250dd46247475a0906e1264b8"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-30-det-organiserte-mennesket-illustrasjon-1.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Rom for et uplanlagt møte.",
+            "opphav": "Original redaksjonell illustrasjon, generert for Paradisavisa",
+            "sha256": "72d2b393c332cfbc833845dfcbffbac72762fccc9641d8d6c17662229b971da7"
+          }
+        ],
+        "statistikk": {
+          "status": "dokumentert",
+          "anker": "tidsbrukstatistikk",
+          "begrunnelse": "SSB tidsbruksundersøkelsen 2022, gjennomsnitt på tvers av hele aldersgruppen 9–79 år, med forbehold om hva målet kan si om disponibel tid.",
+          "kilder": [
+            "https://www.ssb.no/statbank/table/14324"
+          ]
+        }
+      }
+    },
+    {
       "id": "colosseum-kuppelkino-20261230",
       "tittel": "På Colosseum fortsetter filmen opp i taket",
       "ingress": "Den nye Bukkene Bruse-filmen vises med animasjoner i den store kinokuppelen på Majorstua. En nær hundre år gammel kinobygning får en ny rolle i filmfortellingen.",
