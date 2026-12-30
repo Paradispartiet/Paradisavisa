@@ -2,6 +2,97 @@
   "versjon": 1,
   "artikler": [
     {
+      "id": "oslo-gaagate-20261230",
+      "tittel": "Fra Grünerløkka til Kvadraturen til fots",
+      "ingress": "Byrådet ser for seg en sammenhengende gåforbindelse gjennom Oslo sentrum. I Markveien er veien dit langt mer konkret: en sykkelgate med mindre biltrafikk og mer plass til handel og byliv.",
+      "artikkel": "artikler/2026-12-30-oslo-gaagate.html",
+      "bilde": "Bilder/Artikler/2026-12-30-oslo-gaagate.webp",
+      "kategori": "Nyhet / ParadisOslo / Byutvikling",
+      "geografi": "innenriks",
+      "status": "publisert",
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "strom": "Nyhetshjul.json",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-30-oslo-gaagate.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Viser den eksisterende typen handelsgate der ulike trafikanter deler plassen.",
+            "opphav": "Original KI-assistert redaksjonell illustrasjon for Paradisavisa, ikke dokumentarfoto.",
+            "sha256": "bc84bf2b7e4c50e53bf6f0538bb8f688d0fa09735193d01311ef249c0f0503fa"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-30-oslo-gaagate-mellom.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Visualiserer et gateprinsipp med handel, gange, sykkel og opphold.",
+            "opphav": "Original KI-assistert redaksjonell illustrasjon for Paradisavisa, ikke dokumentarfoto.",
+            "sha256": "22c22f7fb2a80464872ada8312027700197777642ed21cb58c84c7afc3bffc82"
+          }
+        ],
+        "statistikk": {
+          "status": "dokumentert",
+          "anker": "omfang-markveien",
+          "begrunnelse": "Dokumentert planlagt kjørebanebredde på 4,5 meter og konkret prosjektavgrensning. Ingen dokumentert total lengde for den langsiktige gågaten.",
+          "kilder": [
+            "https://aktuelt.oslo.kommune.no/saker-i-byrad-17-desember",
+            "https://www.oslo.kommune.no/slik-bygger-vi-oslo/oppgradering-av-markveien-olaf-ryes-plass-til-ankerbrua"
+          ]
+        }
+      },
+      "publisert": true,
+      "publisert_dato": "2026-12-30",
+      "publisert_url": "artikler/2026-12-30-oslo-gaagate.html"
+    },
+    {
+      "id": "politibevapning-20261230",
+      "tittel": "Fra nyttår står bevæpnet politi i loven",
+      "ingress": "Norsk politi har vært generelt bevæpnet siden sommeren 2025. Den 1. januar 2027 blir dette hovedregelen i politiloven. Samtidig skal enkelte oppdrag fortsatt kunne utføres uten våpen.",
+      "artikkel": "artikler/2026-12-30-politibevapning.html",
+      "bilde": "Bilder/Artikler/2026-12-30-politibevapning.webp",
+      "kategori": "Nyhet / Innenriks / Politikk",
+      "geografi": "innenriks",
+      "status": "publisert",
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "strom": "Nyhetshjul.json",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-30-politibevapning.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Illustrerer den hverdagslige polititjenesten som lovendringen gjelder.",
+            "opphav": "Original KI-assistert redaksjonell illustrasjon for Paradisavisa, ikke dokumentarfoto.",
+            "sha256": "d6f4083f499bd2d26f16d9ee69e507ed8f5d4cb7453c4bf28b9c877de22d2551"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-30-politibevapning-mellom.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Setter lovendringen i sammenheng med parlamentarisk behandling.",
+            "opphav": "Original KI-assistert redaksjonell illustrasjon for Paradisavisa, ikke dokumentarfoto.",
+            "sha256": "1315b143531166b8ff24349adc34be8a910022db7eadd5a0319004c02d11f0ef"
+          }
+        ],
+        "statistikk": {
+          "status": "dokumentert",
+          "anker": "vapenstatistikk",
+          "begrunnelse": "Historiske nasjonale oppdragstall fra Politidirektoratet før den generelle ordningen, med uttrykkelig skille mellom trussel og avfyring og forbehold om rapporteringsdekning.",
+          "kilder": [
+            "https://www.politiet.no/globalassets/tall-og-fakta/bevapning/trussel-om-bruk-eller-bruk-av-skytevapen--2023-2024.pdf"
+          ]
+        }
+      },
+      "publisert": true,
+      "publisert_dato": "2026-12-30",
+      "publisert_url": "artikler/2026-12-30-politibevapning.html"
+    },
+    {
       "id": "boteco-lisboa-20261230",
       "tittel": "Brasiliansk barkultur møter Lisboa",
       "ingress": "På et lite spisested i Bica kombinerer Thiago Barbosa og Nuno Alves brasilianske småretter med portugisiske klassikere. I Brasil har den uformelle boteco-tradisjonen til og med fått plass i kulturminnevernet.",
