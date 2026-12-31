@@ -1494,13 +1494,18 @@ function renderFourFrontPageCards(grid, cards) {
 function loadArticleFeed(filename, gridId, geografi = null, section = null) {
   const grid = document.getElementById(gridId);
   if (!grid) return;
-  return fetch(filename, {cache:"no-store"})
+  const sources = Array.isArray(filename) ? filename : [filename];
+  return Promise.all(sources.map(source => fetch(source, {cache:"no-store"})
     .then(response=>{
-      if (!response.ok) throw new Error("Kunne ikke hente "+filename);
+      if (!response.ok) throw new Error("Kunne ikke hente "+source);
       return response.json();
     })
     .then(raw=>{
-      if (!Array.isArray(raw)) throw new Error("Uventet format i "+filename);
+      if (!Array.isArray(raw)) throw new Error("Uventet format i "+source);
+      return source === "Forskningshjul.json" ? raw.filter(isResearchArticle) : raw;
+    })))
+    .then(feeds=>{
+      const raw = feeds.flat();
       const items=raw
         .filter(item=>item && item.url && item.title)
         // Arkivartikler beholdes i strøm og register, men utelates fra forsiden.
@@ -1511,7 +1516,8 @@ function loadArticleFeed(filename, gridId, geografi = null, section = null) {
         .filter(item => !geografi || item.geografi === geografi)
         .filter(item => !section || (item.seksjon === section && /^artikler\/[a-z0-9-]+\.html$/.test(item.url)))
         .sort((a,b)=>String(b.date||"").localeCompare(String(a.date||"")));
-      const cards = items.map(buildArticleCard).filter(Boolean);
+      const uniqueItems = sources.length > 1 ? items.filter((item, index) => items.findIndex(other => other.url === item.url) === index) : items;
+      const cards = uniqueItems.map(buildArticleCard).filter(Boolean);
       if (document.body.classList.contains("avis-forside")) {
         renderFourFrontPageCards(grid, cards);
       } else {
@@ -1552,7 +1558,7 @@ function loadSportshjul() { return loadArticleFeed("Sportshjul.json","sportshjul
 function loadKulturhjul() { return loadArticleFeed("Kulturhjul.json","kulturhjul-grid"); }
 function loadForskningshjul() { return loadArticleFeed("Forskningshjul.json","forskningshjul-grid"); }
 function loadPsykoartikler() { return loadArticleFeed("Psykohjul.json","psykoartikler-grid"); }
-function loadSprakartikler() { return loadArticleFeed("Kulturhjul.json","sprakartikler-grid",null,"sprak"); }
+function loadSprakartikler() { return loadArticleFeed(["Kulturhjul.json","kommentarer.json","Nyhetshjul.json","Nyhetshjul2.json","Forskningshjul.json","Psykohjul.json","Sportshjul.json"],"sprakartikler-grid",null,"sprak"); }
 function loadKommentarer() { return loadArticleFeed("kommentarer.json","kommentarhjul-grid"); }
 
 /* ---------- Debatt ---------- */
