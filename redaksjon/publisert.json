@@ -2,6 +2,53 @@
   "versjon": 1,
   "artikler": [
     {
+      "id": "byen-uten-stillhet",
+      "tittel": "Byen uten stillhet",
+      "kategori": "Kommentar",
+      "geografi": "innenriks",
+      "status": "publisert",
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "publisert": true,
+      "artikkel": "artikler/2026-12-31-byen-uten-stillhet.html",
+      "bilde": "Bilder/Artikler/2026-12-31-byen-uten-stillhet.webp",
+      "publisert_dato": "2026-12-31",
+      "publisert_url": "artikler/2026-12-31-byen-uten-stillhet.html",
+      "strom": "kommentarer.json",
+      "ingress": "Trafikken fyller gatene, musikken fyller butikkene, varsler fyller pausene. Hvordan skal vi høre hverandre, eller våre egne tanker, når så mange av omgivelsenes lyder er bestemt av andre?",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-31-byen-uten-stillhet.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Byens lydmiljø består av mange samtidige aktiviteter.",
+            "opphav": "Original redaksjonell illustrasjon, generert for Paradisavisa",
+            "sha256": "266f304a0cb6415c5806d35ce742e6a6a7efdd256d76d91c55b4ec080100565c"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-31-byen-uten-stillhet-illustrasjon-1.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "I et roligere byrom kan de svakere lydene få plass.",
+            "opphav": "Original redaksjonell illustrasjon, generert for Paradisavisa",
+            "sha256": "d87f675b3f687cb61fe91355088aacb4b961b8d6c3ba9d1a7518cf4d21af4d47"
+          }
+        ],
+        "statistikk": {
+          "status": "dokumentert",
+          "anker": "stoystatistikk",
+          "begrunnelse": "Historiske beregninger fra SSB, FHI og EEAs oppdaterte oversikter. Måledefinisjoner og begrensninger fremgår av teksten.",
+          "kilder": [
+            "https://www.ssb.no/natur-og-miljo/artikler-og-publikasjoner/flere-utsatt-for-stoy-ved-boligen",
+            "https://www.fhi.no/he/fr/folkehelserapporten/miljo/stoy/",
+            "https://www.eea.europa.eu/en/analysis/publications/environmental-noise-in-europe-2025"
+          ]
+        }
+      }
+    },
+    {
       "id": "det-organiserte-mennesket",
       "tittel": "Det organiserte mennesket",
       "kategori": "Kommentar",
