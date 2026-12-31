@@ -1,7 +1,7 @@
 {
-  "version": 3,
+  "version": 4,
   "updated": "2026-12-31",
-  "coverage": "21 dokumenterte hendelser i Oslo, 1858–2026. Brann, transport, forgiftning, drukning, fall og arbeid er påbegynt. Store hull gjenstår; utvalget er ikke ulykkesstatistikk.",
+  "coverage": "26 dokumenterte hendelser i Oslo, 1858–2026. Utvalget omfatter også alvorlige hendelser uten personskade. Store hull i tid, geografi og ulykkestyper gjenstår; dette er ikke fullstendig ulykkesstatistikk.",
   "categories": [
     "Trafikk og transport",
     "Brann",
@@ -206,6 +206,42 @@
       }
     },
     {
+      "id": "nationaltheatret-lokomotiv-2002",
+      "date": "2002-08-09",
+      "title": "Eksplosjon i lokomotiv i Oslotunnelen",
+      "category": "Brann",
+      "place": "Oslotunnelen ved Nationaltheatret stasjon",
+      "lat": 59.915,
+      "lng": 10.731,
+      "summary": "Havarikommisjonen dokumenterer en eksplosjon i et godstoglokomotiv ved Nationaltheatret. Hendelsen er en annen enn flytogbrannen i 2009.",
+      "followup": "Rapport 2004/05 har syv sikkerhetstilrådinger, blant annet om sikkerhetsstyring og lokomotivets spenningsregulator. Personskader er ikke avklart fra nettsiden i denne registreringen.",
+      "source": {
+        "title": "Statens havarikommisjon · Bane 2004/05",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2004-05",
+        "type": "offentlig granskningsrapport",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Statens havarikommisjon · Bane 2004/05",
+          "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2004-05",
+          "type": "offentlig granskningsrapport",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": null,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør basert på rapportens stedsbeskrivelse, ikke oppmålt åsted.",
+      "classification": "Dokumentert banehendelse",
+      "tags": [
+        "Trafikk og transport"
+      ],
+      "casualtyNote": "Manglende skadetall er ikke en bekreftelse på at ingen ble skadet."
+    },
+    {
       "id": "sjursoya-2003",
       "date": "2003-02-17",
       "title": "Tankbil og skiftetog kolliderte på Sjursøya",
@@ -237,6 +273,48 @@
       "hospitalTreated": null
     },
     {
+      "id": "skullerud-avstigning-2003",
+      "date": "2003-06-09",
+      "title": "Avstigningsulykke på Skullerud T-banestasjon",
+      "category": "Trafikk og transport",
+      "place": "Skullerud T-banestasjon",
+      "lat": 59.866,
+      "lng": 10.839,
+      "summary": "En reisende ble truffet av dørene og falt på plattformen. Reisefølgets hånd ble sittende fast til toget kom til neste stasjon.",
+      "followup": "Rapport 2004/04 dokumenterer skade hos mannen og anbefaler bedre avgangsprosedyrer, stasjonsopphold og dørsystem. Samlet antall skadde er ikke fastsatt her.",
+      "source": {
+        "title": "Statens havarikommisjon · Bane 2004/04",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2004-04",
+        "type": "offentlig granskningsrapport",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Statens havarikommisjon · Bane 2004/04",
+          "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2004-04",
+          "type": "offentlig granskningsrapport",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "title": "SHK · Bane 2004/04, PDF side 1–2",
+          "url": "https://havarikommisjonen.no/skullerud_090603-pdf?attach=1&pid=Native-ContentFile-File",
+          "type": "granskningsrapport, PDF",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": null,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør basert på rapportens stedsbeskrivelse, ikke oppmålt åsted.",
+      "classification": "Dokumentert banehendelse",
+      "tags": [
+        "Fall"
+      ],
+      "casualtyNote": "PDF-rapporten beskriver én skadd mann. Det er ikke fastsatt om andre involverte fikk fysiske skader; samlet skadetall står derfor ukjent."
+    },
+    {
       "id": "okern-2003",
       "date": "2003-09-10",
       "title": "Brann i T-banevogn på Økern",
@@ -266,6 +344,94 @@
       "classification": "Ulykke",
       "seriouslyInjured": null,
       "hospitalTreated": null
+    },
+    {
+      "id": "rosenhoff-trikk-2004",
+      "date": "2004-07-08",
+      "title": "Løpsk trikk og sviktende nødåpning",
+      "category": "Trafikk og transport",
+      "place": "Trondheimsveien / Rosenhoffgata, ifølge PDF-rapporten",
+      "lat": 59.928,
+      "lng": 10.775,
+      "summary": "Trikken trillet bakover ved teknisk svikt. Passasjerene kunne først ikke åpne dørene. PDF-rapporten oppgir ingen personskader.",
+      "followup": "Dette er en alvorlig jernbanehendelse, ikke en registrert personskadeulykke. Rapport 2004/15 tar opp uavhengig nødåpning. PDF-faktadelen og nettsidens stedstabell peker på ulike kryss.",
+      "source": {
+        "title": "Statens havarikommisjon · Bane 2004/15",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2004-15",
+        "type": "offentlig granskningsrapport",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Statens havarikommisjon · Bane 2004/15",
+          "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2004-15",
+          "type": "offentlig granskningsrapport",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "title": "SHK · Bane 2004/15, PDF side 1–2",
+          "url": "https://havarikommisjonen.no/trikk_trondheimsvn-pdf?attach=1&pid=Native-ContentFile-File",
+          "type": "granskningsrapport, PDF",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": 0,
+      "injured": 0,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Områdemarkøren følger PDF-rapportens Rosenhoffgata. Nettsidens faktatabell oppgir Hausmannsgate; stedsavviket er bevart som kildeavvik.",
+      "classification": "Alvorlig jernbanehendelse uten personskade",
+      "casualtyNote": "Null personskader er uttrykkelig oppgitt i PDF-rapportens faktadel. Det er ikke utledet fra manglende nyhetsomtale.",
+      "locationConflict": {
+        "preferredSourceUrl": "https://havarikommisjonen.no/trikk_trondheimsvn-pdf?attach=1&pid=Native-ContentFile-File",
+        "observations": [
+          {
+            "label": "Trondheimsveien ved Rosenhoffgata",
+            "sourceUrl": "https://havarikommisjonen.no/trikk_trondheimsvn-pdf?attach=1&pid=Native-ContentFile-File"
+          },
+          {
+            "label": "Hausmannsgate / Trondheimsveien",
+            "sourceUrl": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2004-15"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nationaltheatret-flytogbrann-2009",
+      "date": "2009-06-07",
+      "title": "Brann i flytog på Nationaltheatret",
+      "category": "Brann",
+      "place": "Nationaltheatret stasjon",
+      "lat": 59.915,
+      "lng": 10.731,
+      "summary": "Et flytog var tømt for reisende da en brann ble oppdaget. Rapportens sammendrag oppgir at hendelsen ikke førte til personskader.",
+      "followup": "Rapport 2010/02 knytter brannstarten til en monitor og beskriver røykspredning via ventilasjonen. Fire tilrådinger gjelder fareidentifikasjon, varsling og opplæring.",
+      "source": {
+        "title": "Statens havarikommisjon · Bane 2010/02",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2010-02",
+        "type": "offentlig granskningsrapport",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Statens havarikommisjon · Bane 2010/02",
+          "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2010-02",
+          "type": "offentlig granskningsrapport",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": 0,
+      "injured": 0,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør basert på rapportens stedsbeskrivelse, ikke oppmålt åsted.",
+      "classification": "Dokumentert banehendelse",
+      "tags": [
+        "Trafikk og transport"
+      ],
+      "casualtyNote": "Ingen personskader er uttrykkelig oppgitt i rapportens nettsammendrag."
     },
     {
       "id": "sydhavna-2010",
@@ -434,6 +600,48 @@
       "classification": "Ulykke",
       "countStatus": "Kildebelagte enkelthendelser; ikke fullstendig statistikk.",
       "causeStatus": "Mest sannsynlig årsak ifølge granskning"
+    },
+    {
+      "id": "brynsbakken-lokomotiv-2018",
+      "date": "2018-05-29",
+      "title": "Lokomotivbrann i Brynsbakken",
+      "category": "Brann",
+      "place": "Brynsbakken, innkjøringsområde til Oslo S",
+      "lat": 59.906,
+      "lng": 10.786,
+      "summary": "En eksplosjon i spenningsregulatoren førte til brann i godstoglokomotivet. Toget sto på åpen linje i Brynsbakken.",
+      "followup": "Rapport 2019/03 avklarte ikke den utløsende årsaken og anbefaler forebyggende tiltak. Tittel, sammendrag og faktadel daterer hendelsen til 29. mai; en tilrådingstekst oppgir 21. mai.",
+      "source": {
+        "title": "Statens havarikommisjon · Bane 2019/03",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2019-03",
+        "type": "offentlig granskningsrapport",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Statens havarikommisjon · Bane 2019/03",
+          "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2019-03",
+          "type": "offentlig granskningsrapport",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": null,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør basert på rapportens stedsbeskrivelse, ikke oppmålt åsted.",
+      "classification": "Dokumentert banehendelse",
+      "tags": [
+        "Trafikk og transport"
+      ],
+      "causeStatus": "Utløsende årsak ikke fastslått i granskningen",
+      "casualtyNote": "Nettsammendraget gir ikke et samlet personskadetall. Null er derfor ikke registrert.",
+      "dateConflict": {
+        "preferred": "2018-05-29",
+        "note": "Tittel, sammendrag og faktadel sier 29. mai 2018; en tilrådingstekst sier 21. mai.",
+        "sourceUrl": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2019-03"
+      }
     },
     {
       "id": "lilleaker-feiebil-2020",
@@ -783,9 +991,9 @@
   "riskSeries": [],
   "mapping": {
     "scope": "Dagens Oslo kommune; historiske by- og stedsnavn beholdes.",
-    "method": "Målrettede søk i åpne granskningsrapporter, museumshistorikk, oppslagsverk og nyhetsmeldinger. Ingen fullstendig gjennomgang av kildesamlingene er utført.",
-    "session": "2026-12-31-b",
-    "added": 7,
+    "method": "Målrettede søk i åpne granskningsrapporter, museumshistorikk, oppslagsverk og nyhetsmeldinger. Ingen fullstendig gjennomgang av kildesamlingene er utført. Baneulykker og alvorlige banehendelser skilles i beskrivelsene; rapportregistrering er ikke en bekreftelse på personskade.",
+    "session": "2026-12-31-c",
+    "added": 5,
     "coverageByCategory": {
       "Trafikk og transport": {
         "status": "Påbegynt, ufullstendig"
@@ -828,6 +1036,11 @@
         "id": "2026-12-31-b",
         "added": 7,
         "total": 21
+      },
+      {
+        "id": "2026-12-31-c",
+        "added": 5,
+        "total": 26
       }
     ]
   }

@@ -1,6 +1,6 @@
 # Ulykkesatlas under Oslo U
 
-Gjeldende status: 21 hendelser etter runde 2026-12-31-b. Tidligere runder nedenfor beholdes som historikk.
+Gjeldende status: 26 hendelser etter runde 2026-12-31-c. Tidligere runder nedenfor beholdes som historikk.
 
 Kartleggingsrunde 2026-12-31-a. 11 nye hendelser; 14 totalt. Tidsrom i utvalget: 1858–2024. Publisert register: data/ulykkesatlas.json.
 
@@ -72,3 +72,28 @@ Oppdater registeret først. Kjør deretter node scripts/build-ulykkesatlas.mjs f
 - Dødsulykken på Snarøya i Bærum ble holdt utenfor Oslo-registeret. Oslo politidistrikt er ikke det samme som Oslo kommune.
 
 Neste arbeid: flere hverdagsulykker og historiske arbeidsulykker; avklare kandidatene; gjennomgå åpne Oslo-rapporter systematisk; bygge separate statistikkserier med dokumentert dekning før risikoberegning.
+
+
+## Kartleggingsrunde 2026-12-31-c
+
+Fem nye banehendelser; 26 hendelser totalt. Tolv SHK-rapporter er nå knyttet til registeret i data/ulykkesatlas-kilder.json. Oversikten er avgrenset til rapporter som allerede er knyttet til registrerte hendelser, ikke en fullstendig inventarliste over SHKs Oslo-materiale.
+
+| Hendelse | Dato | Kilde |
+| --- | --- | --- |
+| Eksplosjon i lokomotiv i Oslotunnelen | 2002-08-09 | [Statens havarikommisjon · Bane 2004/05](https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2004-05) |
+| Avstigningsulykke på Skullerud T-banestasjon | 2003-06-09 | [Statens havarikommisjon · Bane 2004/04](https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2004-04) · [SHK · Bane 2004/04, PDF side 1–2](https://havarikommisjonen.no/skullerud_090603-pdf?attach=1&pid=Native-ContentFile-File) |
+| Løpsk trikk og sviktende nødåpning | 2004-07-08 | [Statens havarikommisjon · Bane 2004/15](https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2004-15) · [SHK · Bane 2004/15, PDF side 1–2](https://havarikommisjonen.no/trikk_trondheimsvn-pdf?attach=1&pid=Native-ContentFile-File) |
+| Brann i flytog på Nationaltheatret | 2009-06-07 | [Statens havarikommisjon · Bane 2010/02](https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2010-02) |
+| Lokomotivbrann i Brynsbakken | 2018-05-29 | [Statens havarikommisjon · Bane 2019/03](https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2019-03) |
+
+Gjennomgangsnivået er registrert per rapport. For Skullerud og trikken i Trondheimsveien er også PDF-faktadel og hendelsesforløp lest. For de tre andre nye rapportene bygger registreringen på nettsider, sammendrag og tilrådinger. Kildeoversikten oppgraderer ikke eldre rapporter til fullstendig gjennomgått.
+
+- Trikk 2004: PDF-rapporten beskriver en alvorlig hendelse uten personskade ved Rosenhoffgata. Nettsidens faktatabell sier Hausmannsgate. Kartpunktet følger PDF-en; begge kildeutsagn er bevart. Hendelsen skal ikke regnes som en personskadeulykke.
+- Nationaltheatret: eksplosjonen i et godstoglokomotiv i 2002 og flytogbrannen i 2009 er forskjellige hendelser, selv om de får samme omtrentlige områdemarkør.
+- Flytogbrannen 2009: null personskader er eksplisitt oppgitt i nettsammendraget. Her er null en dokumentert verdi, ikke en antagelse ved manglende data.
+- Skullerud 2003: minst én reisende er dokumentert skadd, mens skade på andre involverte ikke er fastslått. Samlet skadetall beholdes som ukjent.
+- Brynsbakken 2018: tittel, sammendrag og faktadel oppgir 29. mai. En tilrådingstekst oppgir 21. mai. Registeret bruker 29. mai og beholder avviket.
+- Temarapporter over flere års hendelser blir ikke lagt inn som én oppdiktet ulykkeshendelse med startdatoen for perioden.
+- Søk på «Oslo» kan gi hendelser utenfor kommunen, for eksempel fartøyet Oslo Wave 3 i Finland. Slike treff inngår ikke i Oslo-atlaset.
+
+Videre: kartlegg resten av rapportarkivet etter geografisk relevans; skill hver faktiske hendelse fra temarapporter og rapportpubliseringer; kontroller skadeopplysninger i vedlegg der nettsiden ikke er tilstrekkelig.

@@ -3,6 +3,7 @@ import {fileURLToPath} from 'node:url';
 import {casualtyText} from '../ulykkesatlas-core.mjs';
 const root=new URL('../',import.meta.url);
 const data=JSON.parse(fs.readFileSync(new URL('data/ulykkesatlas.json',root),'utf8'));
+const ledger=JSON.parse(fs.readFileSync(new URL('data/ulykkesatlas-kilder.json',root),'utf8'));
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const p=s=>'<p>'+esc(s)+'</p>';
 const timeline=e=>!e.timeline?.length?'':'<h4>Hendelse og oppfølging</h4><ol>'+e.timeline.map(step=>'<li>'+esc(step.date)+' · '+esc(step.label)+' <a href="'+esc(step.sourceUrl)+'">Kilde</a></li>').join('')+'</ol>';
@@ -13,5 +14,8 @@ html=html.replace(/<p data-ua-coverage>[\s\S]*?<\/p>/, '<p data-ua-coverage>'+es
 html=html.replace(/(<p id="ua-status"[^>]*>)[\s\S]*?(<\/p>)/,'$1'+data.events.length+' dokumenterte hendelser i utvalget.$2');
 html=html.replace(/(<div id="ua-events" class="ua-grid">)[\s\S]*?(<\/div>\s*<section id="ua-map")/,'$1'+cards+'$2');
 if(!html.includes(cards))throw Error('Fant ikke plasseringen for hendelsesregisteret');
+const coverage='<section class="ka-method" aria-labelledby="ua-sources-title"><h2 id="ua-sources-title">Hvor langt er kildearbeidet kommet?</h2>'+p(ledger.scope)+'<details><summary>'+ledger.reports.length+' granskningsrapporter registrert – se hva som er lest</summary><div style="overflow-x:auto"><table><thead><tr><th scope="col">Rapport</th><th scope="col">Gjennomgang</th></tr></thead><tbody>'+ledger.reports.map(r=>'<tr><td style="padding:12px;vertical-align:top"><a href="'+esc(r.url)+'">'+esc(r.title)+'</a></td><td style="padding:12px;vertical-align:top">'+esc(r.readLevel)+'</td></tr>').join('')+'</tbody></table></div></details>'+p(ledger.remaining)+'</section>';
+if(!html.includes('<!--ua-report-coverage:start-->'))throw Error('Mangler plass for kildeoversikt');
+html=html.replace(/<!--ua-report-coverage:start-->[\s\S]*?<!--ua-report-coverage:end-->/,'<!--ua-report-coverage:start-->'+coverage+'<!--ua-report-coverage:end-->');
 fs.writeFileSync(path,html);
 console.log(data.events.length+' statiske hendelser oppdatert fra JSON');
