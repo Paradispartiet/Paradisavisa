@@ -1,10 +1,10 @@
 # De stive ansiktene
 
-**Psykoseksjonen · Kommentar / essay · Tekstutkast, ikke til publisering**
+**Psykoseksjonen · Kommentar / essay · Til tekstgodkjenning, ikke til publisering**
 
 **Når ansiktet ellers ligger stille, blir selv de minste krusningene synlige. Det paradoksale ved å forsøke å skjule sine reaksjoner er at de kanskje blir lettere å få øye på.**
 
-Folk er så stive i maska. Et lite drag rundt munnen, en kortvarig stramming i kinnet, en nesten umerkelig bevegelse i øyenbrynene. Små utslag som i et mer levende ansikt ville forsvunnet blant alle de andre bevegelsene.
+Folk er så stive i maska. Et lite drag rundt munnen, en kortvarig stramming i kinnet, en nesten umerkelig bevegelse i øyenbrynene. Små utslag som i et mer levende ansikt kanskje ville forsvunnet blant alle de andre bevegelsene.
 
 På stille vann er selv de minste krusningene synlige.
 
@@ -16,7 +16,7 @@ I mange sosiale sammenhenger forventes det at vi administrerer våre egne reaksj
 
 Ansiktet blir en del av selvpresentasjonen. Det er ikke nødvendigvis uærlighet. Det kan være høflighet, selvbeskyttelse, konfliktskyhet eller en tilpasning til omgivelsenes forventninger. Et ubevegelig ansikt kan også være et naturlig uttrykksmønster, uten noen bevisst kontroll.
 
-Men hva skjer med samværet dersom det spontane uttrykket oppleves som noe som må kontrolleres?
+Beherskelse kan selvsagt gjøre et samvær bedre. Vi trenger ikke gjøre enhver irritasjon til andres anliggende. Det er først når selve reaksjonen blir oppfattet som uakseptabel, at et annet spørsmål melder seg: Hva skjer med samværet dersom det spontane uttrykket oppleves som noe som må kontrolleres?
 
 ## Når tilbakeholdenhet tiltrekker oppmerksomhet
 
@@ -46,7 +46,13 @@ En samtale kan da bli to parallelle aktiviteter. Det foregår en utveksling av o
 
 Hvordan reagerte hun på det jeg sa? La han merke til at jeg reagerte? Burde jeg ha smilt? Var det smilet litt for påfallende?
 
-Oppmerksomheten flyttes fra samtalens innhold til samtalens psykologi. Det som kunne vært et naturlig samvær, blir en oppgave i selvregulering og fortolkning.
+Oppmerksomheten kan flyttes fra samtalens innhold til samtalens psykologi. Det som kunne vært et naturlig samvær, blir en oppgave i selvregulering og fortolkning.
+
+I [to forsøk fra 2003](https://pubmed.ncbi.nlm.nih.gov/12899316/) lot forskere kvinner som ikke kjente hverandre, snakke sammen om et opprivende emne. Når den ene ble bedt om å holde tilbake følelsesuttrykkene sine, fant forskerne blant annet vanskeligere kommunikasjon og svakere opplevd kontakt. I en [annen studie av par](https://doi.org/10.1177/02654075030205002) husket deltakerne mindre av samtalens ord når de ble bedt om å skjule reaksjonene sine.
+
+Kilder: Butler mfl. (2003), Emotion, 3(1), 48–67; Richards, Butler og Gross (2003), Journal of Social and Personal Relationships, 20(5).
+
+Forsøkene undersøkte bevisst tilbakeholdelse i bestemte situasjoner. De forteller ikke hvor utbredt dette er i hverdagen, eller hvor lett små ansiktsbevegelser faktisk kan avleses. Men de belyser en mulig kostnad: Når vi bruker krefter på å beherske oss, kan det gå ut over det vi er sammen for å gjøre.
 
 ## Retten til et levende ansikt
 
@@ -61,3 +67,5 @@ Og hvor de minste krusningene til slutt får større betydning enn det som fakti
 ## Kilder og videre lesning
 - [Barrett mfl. (2019), Emotional Expressions Reconsidered](https://pmc.ncbi.nlm.nih.gov/articles/PMC6640856/).
 - [Aviezer mfl. (2012), Body Cues, Not Facial Expressions, Discriminate Between Intense Positive and Negative Emotions](https://pubmed.ncbi.nlm.nih.gov/23197536/).
+- [Butler mfl. (2003), The Social Consequences of Expressive Suppression](https://pubmed.ncbi.nlm.nih.gov/12899316/).
+- [Richards, Butler og Gross (2003), Emotion Regulation in Romantic Relationships: The Cognitive Consequences of Concealing Feelings](https://doi.org/10.1177/02654075030205002).
