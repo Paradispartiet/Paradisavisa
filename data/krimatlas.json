@@ -1,0 +1,536 @@
+{
+  "schemaVersion": 1,
+  "title": "Oslo U – Krimatlas",
+  "coverage": {
+    "from": 1827,
+    "to": 2026,
+    "area": "Dagens Oslo kommune, inkludert historiske Kristiania og Aker"
+  },
+  "reviewedAt": "2026-12-31",
+  "coordinatePolicy": "Redaksjonelle områdepunkter etter sted oppgitt i kildene. Alle punkter er omtrentlige; ingen markør skal leses som en bestemt privat inngang.",
+  "events": [
+    {
+      "id": "hoiland-1834",
+      "caseId": "hoiland-1834",
+      "title": "Ole Høilands innbrudd i Norges Bank",
+      "year": 1834,
+      "endYear": 1835,
+      "date": "Nyttårsnatten 1834–1835",
+      "datePrecision": "natt",
+      "category": "Tyveri og ran",
+      "location": {
+        "label": "Bankplassen, Kvadraturen",
+        "lat": 59.908,
+        "lng": 10.742,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt, redaksjonelt plassert etter sted oppgitt i kilden. Ikke et presist åsted."
+      },
+      "summary": "Ole Høiland tok seg inn i Norges Banks Christiania-avdeling og stjal sedler for 64 100 speciedaler. Norges Banks egen historikk daterer innbruddet til nyttårsnatten mellom 1834 og 1835.",
+      "status": "Historisk dom",
+      "legal": {
+        "note": "Norges Banks historikk omtaler pågripelse etter tre uker og dom til pisking og festningsarbeid på livstid.",
+        "asOf": "1836"
+      },
+      "sources": [
+        {
+          "title": "Norges Bank: Ole Høilands innbrudd",
+          "url": "https://www.norges-bank.no/tema/Om-Norges-Bank/historie/norges-banks-historie/e2-artikkel2/1816-/1816-utdyping-ole-hoiland/",
+          "role": "Hendelse og bakgrunn",
+          "readAt": "2026-12-31"
+        },
+        {
+          "title": "Oslo byleksikon: Bankplassen",
+          "url": "https://oslobyleksikon.no/side/Bankplassen",
+          "role": "Plassering; avvikende årstall i teksten",
+          "readAt": "2026-12-31"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1834–1835",
+          "text": "Innbruddet i bankens Christiania-avdeling."
+        },
+        {
+          "date": "1839",
+          "text": "Norges Banks historikk forteller at Høiland rømte fra Akershus festning."
+        }
+      ],
+      "sourceNote": "Kildene har ulike årstall: Oslo byleksikon skriver 1835/36. Atlaset følger Norges Banks egen historikk: 1834/35.",
+      "tags": [],
+      "reviewedAt": "2026-12-31"
+    },
+    {
+      "id": "etterstad-1864",
+      "caseId": "etterstad-1864",
+      "title": "De siste sivile henrettelsene ved Kristiania",
+      "year": 1864,
+      "endYear": 1864,
+      "date": "19. april 1864",
+      "datePrecision": "dag",
+      "category": "Rettsoppgjør",
+      "location": {
+        "label": "Etterstadsletta ved Helsfyr",
+        "lat": 59.911,
+        "lng": 10.802,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt, redaksjonelt plassert etter sted oppgitt i kilden. Ikke et presist åsted."
+      },
+      "summary": "Friedrich Wilhelm Priess og Knud Fredrik Christian Simonsen ble henrettet på Etterstadsletta etter en rovmordsdom. Oppføringen viser rettsoppgjørets sted, ikke stedet der drapet ble begått.",
+      "status": "Historisk dom",
+      "legal": {
+        "note": "Historiske kilder omtaler dødsdom og fullbyrdelse i 1864. Dette er en hendelse i straffehistorien.",
+        "asOf": "1864"
+      },
+      "sources": [
+        {
+          "title": "Lokalhistoriewiki: Etterstadsletta som rettersted",
+          "url": "https://lokalhistoriewiki.no/wiki/Etterstadsletta_(retterstedet)",
+          "role": "Hendelse og bakgrunn",
+          "readAt": "2026-12-31"
+        },
+        {
+          "title": "Store norske leksikon: Samson Isberg",
+          "url": "https://snl.no/Samson_Isberg",
+          "role": "Hendelse og bakgrunn",
+          "readAt": "2026-12-31"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1864-04-19",
+          "text": "De siste sivile henrettelsene ved Kristiania ble gjennomført her."
+        }
+      ],
+      "sourceNote": "",
+      "tags": [
+        "Straffehistorie"
+      ],
+      "reviewedAt": "2026-12-31"
+    },
+    {
+      "id": "donau-1942",
+      "caseId": "donau-1942",
+      "title": "Deportasjonen med Donau",
+      "year": 1942,
+      "endYear": 1942,
+      "date": "26. november 1942",
+      "datePrecision": "dag",
+      "category": "Forfølgelse under okkupasjonen",
+      "location": {
+        "label": "Akershuskaia",
+        "lat": 59.904,
+        "lng": 10.739,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt, redaksjonelt plassert etter sted oppgitt i kilden. Ikke et presist åsted."
+      },
+      "summary": "Jøder fra Norge ble tvunget om bord i Donau og deportert til Auschwitz. HL-senterets dokumentasjon knytter avreisen til Akershuskaia. Hendelsen inngår i Holocaust i Norge.",
+      "status": "Historisk dokumentert",
+      "legal": {
+        "note": "Oppføringen dokumenterer deportasjonen og forfølgelsen. De enkelte etterkrigsoppgjørene er ikke registrert her.",
+        "asOf": "1942"
+      },
+      "sources": [
+        {
+          "title": "HL-senteret: Minnesmerket for deporterte norske jøder",
+          "url": "https://www.hlsenteret.no/gormley/",
+          "role": "Hendelse og bakgrunn",
+          "readAt": "2026-12-31"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1942-11-26",
+          "text": "Deportasjonen fra Akershuskaia."
+        },
+        {
+          "date": "2000",
+          "text": "Et minnesmerke med åtte tomme stoler ble reist ved kaia."
+        }
+      ],
+      "sourceNote": "",
+      "tags": [
+        "Okkupasjon",
+        "Holocaust"
+      ],
+      "reviewedAt": "2026-12-31"
+    },
+    {
+      "id": "skippergata-1957",
+      "caseId": "skippergata-1957",
+      "title": "Skippergatadrapet og Torgersen-saken",
+      "year": 1957,
+      "endYear": 1957,
+      "date": "7. desember 1957",
+      "datePrecision": "dag",
+      "category": "Drap og vold",
+      "location": {
+        "label": "Skippergata, Kvadraturen",
+        "lat": 59.91,
+        "lng": 10.748,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt, redaksjonelt plassert etter sted oppgitt i kilden. Ikke et presist åsted."
+      },
+      "summary": "En 16-årig jente ble funnet drept i Skippergata. Fredrik Fasting Torgersen ble dømt i 1958, men fastholdt sin uskyld. Saken har utløst langvarig strid om bevisene.",
+      "status": "Omstridt dom",
+      "legal": {
+        "note": "Dom i 1958. Gjenopptakelseskommisjonen avslo ny gjenåpning 17. juni 2021. Dommens omstridte karakter må følge all omtale.",
+        "asOf": "2021-06-17"
+      },
+      "sources": [
+        {
+          "title": "Gjenopptakelseskommisjonen: Avgjørelse 17.06.2021",
+          "url": "https://www.gjenopptakelse.no/nn/pressemeldingar/article/17062021",
+          "role": "Dom og gjenåpningsbehandling",
+          "readAt": "2026-12-31"
+        },
+        {
+          "title": "Store norske leksikon: Torgersen-saken",
+          "url": "https://snl.no/Torgersen-saken",
+          "role": "Hendelsesdato og den offentlige striden",
+          "readAt": "2026-12-31"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1957-12-07",
+          "text": "Drapet i Skippergata."
+        },
+        {
+          "date": "1958-06-16",
+          "text": "Torgersen ble domfelt i Eidsivating lagmannsrett."
+        },
+        {
+          "date": "2021-06-17",
+          "text": "Ny begjæring om gjenåpning ble avslått."
+        }
+      ],
+      "sourceNote": "",
+      "tags": [],
+      "reviewedAt": "2026-12-31"
+    },
+    {
+      "id": "vampyr-1988",
+      "caseId": "vampyr-1988",
+      "title": "Tyveriet av Vampyr",
+      "year": 1988,
+      "endYear": 1988,
+      "date": "23. februar 1988",
+      "datePrecision": "dag",
+      "category": "Tyveri og ran",
+      "location": {
+        "label": "Det tidligere Munchmuseet, Tøyen",
+        "lat": 59.917,
+        "lng": 10.774,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt, redaksjonelt plassert etter sted oppgitt i kilden. Ikke et presist åsted."
+      },
+      "summary": "Edvard Munchs Vampyr ble stjålet fra museet på Tøyen. Maleriet ble funnet igjen 22. august samme år, men hadde fått en synlig ripe.",
+      "status": "Gjenfunnet kunstverk",
+      "legal": {
+        "note": "Gjenfunnet i 1988. Dommer og straff for tyveriet er ikke registrert i denne oppføringen.",
+        "asOf": "1988-08-22"
+      },
+      "sources": [
+        {
+          "title": "MUNCH: Edvard Munchs Vampyr gjenoppstår",
+          "url": "https://www.munch.no/se-lytt-les/video/se-lytt-les-vampyr-restaurering/",
+          "role": "Hendelse og bakgrunn",
+          "readAt": "2026-12-31"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1988-02-23",
+          "text": "Maleriet ble stjålet."
+        },
+        {
+          "date": "1988-08-22",
+          "text": "Maleriet kom til rette igjen."
+        }
+      ],
+      "sourceNote": "",
+      "tags": [
+        "Kunst"
+      ],
+      "reviewedAt": "2026-12-31"
+    },
+    {
+      "id": "skrik-1994",
+      "caseId": "skrik-1994",
+      "title": "Tyveriet av Skrik fra Nasjonalgalleriet",
+      "year": 1994,
+      "endYear": 1994,
+      "date": "1994, før OL-åpningen på Lillehammer",
+      "datePrecision": "år",
+      "category": "Tyveri og ran",
+      "location": {
+        "label": "Det tidligere Nasjonalgalleriet, Universitetsgata",
+        "lat": 59.916,
+        "lng": 10.737,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt, redaksjonelt plassert etter sted oppgitt i kilden. Ikke et presist åsted."
+      },
+      "summary": "Nasjonalgalleriets versjon av Skrik ble stjålet i 1994. MUNCHs gjennomgang beskriver hvordan tyvene kom inn gjennom et vindu, og at verket kom tilbake etter tre måneder. Dette var et annet verk og en annen sak enn ranet på Tøyen i 2004.",
+      "status": "Gjenfunnet kunstverk",
+      "legal": {
+        "note": "Verket ble gjenfunnet. De enkelte straffesakene er ikke oppsummert her.",
+        "asOf": "1994"
+      },
+      "sources": [
+        {
+          "title": "MUNCH: Et Skrik gjennom kulturen",
+          "url": "https://www.munch.no/om-samlingen/et-skrik-gjennom-kulturen",
+          "role": "Hendelse og bakgrunn",
+          "readAt": "2026-12-31"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1994",
+          "text": "Tyveriet fra Nasjonalgalleriet og senere gjenfinning."
+        }
+      ],
+      "sourceNote": "",
+      "tags": [
+        "Kunst"
+      ],
+      "reviewedAt": "2026-12-31"
+    },
+    {
+      "id": "munch-ranet-2004",
+      "caseId": "munch-ranet-2004",
+      "title": "Ranet av Skrik og Madonna",
+      "year": 2004,
+      "endYear": 2004,
+      "date": "22. august 2004",
+      "datePrecision": "dag",
+      "category": "Tyveri og ran",
+      "location": {
+        "label": "Det tidligere Munchmuseet, Tøyen",
+        "lat": 59.917,
+        "lng": 10.774,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt, redaksjonelt plassert etter sted oppgitt i kilden. Ikke et presist åsted."
+      },
+      "summary": "Bevæpnede ranere tok Skrik og Madonna fra Munchmuseet på Tøyen. Begge verkene kom til rette i 2006. Kartpunktet viser det gamle museet, ikke dagens MUNCH i Bjørvika.",
+      "status": "Gjenfunnet kunstverk",
+      "legal": {
+        "note": "Begge verkene ble gjenfunnet. Dommer mot enkeltpersoner er ikke registrert i denne oppføringen.",
+        "asOf": "2006-08-31"
+      },
+      "sources": [
+        {
+          "title": "MUNCH: Kunstranet som skapte et ikon",
+          "url": "https://www.munch.no/om-samlingen/kunstranet-som-skapte-et-ikon/",
+          "role": "Hendelse og bakgrunn",
+          "readAt": "2026-12-31"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2004-08-22",
+          "text": "Skrik og Madonna ble ranet fra museet."
+        },
+        {
+          "date": "2006-08-31",
+          "text": "Politiet kunngjorde at begge verkene var kommet til rette."
+        }
+      ],
+      "sourceNote": "",
+      "tags": [
+        "Kunst"
+      ],
+      "reviewedAt": "2026-12-31"
+    },
+    {
+      "id": "regjeringskvartalet-2011",
+      "caseId": "regjeringskvartalet-2011",
+      "title": "Bombeangrepet i Regjeringskvartalet",
+      "year": 2011,
+      "endYear": 2011,
+      "date": "22. juli 2011",
+      "datePrecision": "dag",
+      "category": "Terror",
+      "location": {
+        "label": "Regjeringskvartalet",
+        "lat": 59.915,
+        "lng": 10.746,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt, redaksjonelt plassert etter sted oppgitt i kilden. Ikke et presist åsted."
+      },
+      "summary": "Åtte mennesker ble drept i bombeangrepet i Regjeringskvartalet. Oppføringen gjelder Oslo-delen av terrorangrepet 22. juli; Utøya ligger utenfor atlasets geografiske område.",
+      "status": "Historisk dokumentert",
+      "legal": {
+        "note": "Hendelsen dokumenteres av 22. juli-senteret. Rettsoppgjøret har foreløpig ingen egen oppføring i atlaset.",
+        "asOf": "2011"
+      },
+      "sources": [
+        {
+          "title": "22. juli-senteret: Hva vet vi om de berørte?",
+          "url": "https://www.22julisenteret.no/no/fordyp-deg/fagartikler/hva-vet-vi-om-de-berorte-etter-22-juli",
+          "role": "Hendelse og bakgrunn",
+          "readAt": "2026-12-31"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2011-07-22",
+          "text": "Bombeangrepet i Regjeringskvartalet."
+        }
+      ],
+      "sourceNote": "",
+      "tags": [
+        "Minnested"
+      ],
+      "reviewedAt": "2026-12-31"
+    },
+    {
+      "id": "grottefest-2020",
+      "caseId": "grottefest-2020",
+      "title": "Kullosforgiftningen under grottefesten",
+      "year": 2020,
+      "endYear": 2020,
+      "date": "30. august 2020",
+      "datePrecision": "dag",
+      "category": "Natteliv og sikkerhet",
+      "location": {
+        "label": "St. Hanshaugen, område ved Uelands gate og Colletts gate",
+        "lat": 59.931,
+        "lng": 10.746,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt, redaksjonelt plassert etter sted oppgitt i kilden. Ikke et presist åsted."
+      },
+      "summary": "Flere festdeltakere ble kullosforgiftet under en ravefest i et avstengt tilfluktsrom. Saken ble fulgt av straffesak mot to arrangører. Kartet viser bare et omtrentlig område.",
+      "status": "Dom omtalt",
+      "legal": {
+        "note": "P4 omtalte 27. mai 2024 en lagmannsrettsdom på to år og seks måneders fengsel for to personer. Senere ankeutfall er ikke kontrollert her.",
+        "asOf": "2024-05-27"
+      },
+      "sources": [
+        {
+          "title": "VG/NTB: Straffesaken etter grottefesten",
+          "url": "https://www.vg.no/nyheter/i/EQlBra/deltakerne-paa-grottefesten-var-i-livsfare-arrangoerene-nekter-skyld-for-forgiftning",
+          "role": "Hendelsesdato og område",
+          "readAt": "2026-12-31"
+        },
+        {
+          "title": "P4: Skjerper dom etter grottefest",
+          "url": "https://www.lydenavradio.no/p4/nyheter/skjerper-dom-etter-grottefest/artikkel/936809/",
+          "role": "Dom omtalt 27.05.2024",
+          "readAt": "2026-12-31"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2020-08-30",
+          "text": "Kullosforgiftningen under festen."
+        },
+        {
+          "date": "2024-05-27",
+          "text": "Lagmannsrettens dom ble omtalt av P4."
+        }
+      ],
+      "sourceNote": "",
+      "tags": [
+        "Natteliv",
+        "Musikk"
+      ],
+      "reviewedAt": "2026-12-31"
+    },
+    {
+      "id": "rosenkrantz-2022",
+      "caseId": "rosenkrantz-2022",
+      "title": "Terrorangrepet ved London Pub og Per på Hjørnet",
+      "year": 2022,
+      "endYear": 2022,
+      "date": "25. juni 2022",
+      "datePrecision": "dag",
+      "category": "Terror",
+      "location": {
+        "label": "Rosenkrantz’ gate ved C. J. Hambros plass",
+        "lat": 59.915,
+        "lng": 10.738,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt, redaksjonelt plassert etter sted oppgitt i kilden. Ikke et presist åsted."
+      },
+      "summary": "To mennesker ble drept og flere skadet i angrepet mot utelivet ved London Pub og Per på Hjørnet. Sivile overmannet gjerningspersonen. Angrepet rammet det skeive miljøet før den planlagte prideparaden.",
+      "status": "Dom omtalt",
+      "legal": {
+        "note": "SNL dokumenterer at Zaniar Matapour ble dømt til 30 års forvaring 4. juli 2024. Andre tilknyttede straffesaker er ikke samlet her.",
+        "asOf": "2024-07-04"
+      },
+      "sources": [
+        {
+          "title": "Store norske leksikon: Terrorangrepet i Oslo 25. juni 2022",
+          "url": "https://snl.no/Terrorangrepet_i_Oslo_25._juni_2022",
+          "role": "Hendelse og bakgrunn",
+          "readAt": "2026-12-31"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2022-06-25",
+          "text": "Angrepet ved de to utestedene."
+        },
+        {
+          "date": "2024-07-04",
+          "text": "Matapour ble idømt 30 års forvaring."
+        }
+      ],
+      "sourceNote": "",
+      "tags": [
+        "Natteliv",
+        "Skeivt uteliv"
+      ],
+      "reviewedAt": "2026-12-31"
+    },
+    {
+      "id": "ila-2026",
+      "caseId": "ila-2026",
+      "title": "Skytingen på Ila",
+      "year": 2026,
+      "endYear": 2026,
+      "date": "6. desember 2026",
+      "datePrecision": "dag",
+      "category": "Drap og vold",
+      "location": {
+        "label": "Ila, omtrentlig område",
+        "lat": 59.93,
+        "lng": 10.75,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt, redaksjonelt plassert etter sted oppgitt i kilden. Ikke et presist åsted."
+      },
+      "summary": "Politiet etterforsker en skyting på Ila. Oppdateringene 11. og 16. desember omtaler siktelser for drapsforsøk og grove trusler med skytevåpen. Siktelsene gjelder ulike påståtte handlinger.",
+      "status": "Etterforskning",
+      "legal": {
+        "note": "Politiets melding 16. desember skiller mellom siktelse for drapsforsøk og siktelser for grove trusler. Siktelse er ikke dom. Senere rettsavgjørelser er ikke registrert.",
+        "asOf": "2026-12-16"
+      },
+      "sources": [
+        {
+          "title": "Oslo politidistrikt: Skyting og drapsforsøk på Ila",
+          "url": "https://www.politiet.no/siste-nytt/oslo/nyhet/2026-12-11/skyting-og-drapsforsok-pa-ila-06122026",
+          "role": "Hendelse og bakgrunn",
+          "readAt": "2026-12-31"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-06",
+          "text": "Skytingen på Ila."
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Politiet meldte om en ny pågripelse og siktelse for drapsforsøk."
+        },
+        {
+          "date": "2026-12-16",
+          "text": "To ytterligere pågripelser og siktelser for grove trusler ble omtalt."
+        }
+      ],
+      "sourceNote": "",
+      "tags": [],
+      "reviewedAt": "2026-12-31"
+    }
+  ]
+}

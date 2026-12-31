@@ -1,0 +1,11 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {validateData,parseState,filterEvents,stateQuery,groupLocations} from '../krimatlas-core.mjs';
+const data=JSON.parse(await readFile(new URL('../data/krimatlas.json',import.meta.url)));
+test('Alle oppføringer har gyldige ID-er, kilder og Oslo-steder',()=>assert.equal(validateData(data).events.length,11));
+test('Nyttårsnatten finnes på begge sider av årsskiftet',()=>{for(const year of [1834,1835])assert.equal(filterEvents(data.events,{from:year,to:year})[0].id,'hoiland-1834');});
+test('Filtre kombinerer periode, kategori og søk',()=>{const s={from:1900,to:2026,category:'Tyveri og ran',query:'skrik'};assert.equal(filterEvents(data.events,s).length,2);assert.equal(filterEvents(data.events,{...s,status:'Etterforskning'}).length,0);});
+test('Samme museumssted samler hendelser uten å miste noen',()=>{const groups=groupLocations(data.events);assert.equal(groups.flat().length,11);assert.equal(groups.find(g=>g.length===2).length,2);});
+test('Delbare lenker valideres og kan leses tilbake',()=>{const s=parseState('?from=2026&to=1950&event=skippergata-1957&category=ugyldig',data.events);assert.equal(s.from,1950);assert.equal(s.to,2026);assert.equal(s.category,'');assert.deepEqual(parseState(stateQuery(s),data.events),s);assert.equal(parseState('?event=javascript:alert(1)',data.events).event,'');});
+test('Duplikater og usikre kildelenker avvises',()=>{const d=structuredClone(data);d.events.push(d.events[0]);assert.throws(()=>validateData(d));const x=structuredClone(data);x.events[0].sources[0].url='javascript:alert(1)';assert.throws(()=>validateData(x));});
