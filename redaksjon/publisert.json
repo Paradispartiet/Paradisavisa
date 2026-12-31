@@ -2,6 +2,66 @@
   "versjon": 1,
   "artikler": [
     {
+      "id": "de-stive-ansiktene-20261231",
+      "tittel": "De stive ansiktene",
+      "kategori": "Psyko · Kommentar",
+      "geografi": "innenriks",
+      "status": "publisert",
+      "faktasjekk": "godkjent",
+      "godkjent": true,
+      "publisert": true,
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2026-12-31-de-stive-ansiktene-hoved.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Illustrerer kontrasten mellom et stille ansikt og den lille bevegelsen, uten å identifisere en faktisk følelse.",
+            "opphav": "Paradisavisa, KI-assistert redaksjonell illustrasjon, godkjent 31. desember 2026; WebP 95 uten beskjæring.",
+            "sha256": "17e54c67c7f1d59c531f9588cbb9ece7e7b725118d6ae7d9211aaa11512e6fd5"
+          },
+          {
+            "src": "Bilder/Artikler/2026-12-31-de-stive-ansiktene-samtale.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Viser gjensidig fortolkning gjennom stoler, kryssede skygger og flere perspektiver på samtalen.",
+            "opphav": "Paradisavisa, KI-assistert redaksjonell illustrasjon, godkjent 31. desember 2026; WebP 95 uten beskjæring.",
+            "sha256": "2e780af2de150f69b961c21b7b4629377cd532f5c5094be7f82ec917578b5234"
+          }
+        ],
+        "statistikk": {
+          "status": "ikke_funnet",
+          "anker": "omfang",
+          "begrunnelse": "Avgrenset litteratursøk ga ingen direkte måling av utviklingen i ansiktsbevegelser i norsk samtid. Artikkelen presenterer derfor observasjonen som hypotese og avgrenser de dokumenterte eksperimentene.",
+          "undersokt": [
+            {
+              "kilde": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6640856/",
+              "resultat": "Forskningsgjennomgangen belyser emosjonsfortolkning, men måler ikke historisk utvikling i ansiktsuttrykk."
+            },
+            {
+              "kilde": "https://pubmed.ncbi.nlm.nih.gov/23197536/",
+              "resultat": "Forsøk med intense uttrykk og kroppskontekst, ikke forekomst eller utvikling i befolkningen."
+            },
+            {
+              "kilde": "https://pubmed.ncbi.nlm.nih.gov/12899316/",
+              "resultat": "Laboratorieforsøk om undertrykking og samtale, ikke omfangsmål for samtidens ansiktsuttrykk."
+            },
+            {
+              "kilde": "https://doi.org/10.1177/02654075030205002",
+              "resultat": "Avgrenset forsøk om hukommelse i samtale, ikke en tidsserie om ansiktsuttrykk."
+            }
+          ]
+        }
+      },
+      "publisert_url": "artikler/2026-12-31-de-stive-ansiktene.html",
+      "artikkel": "artikler/2026-12-31-de-stive-ansiktene.html",
+      "bilde": "Bilder/Artikler/2026-12-31-de-stive-ansiktene-hoved.webp",
+      "publisert_dato": "2026-12-31",
+      "strom": "Psykohjul.json",
+      "ingress": "Når ansiktet ellers ligger stille, blir selv de minste krusningene synlige. Det paradoksale ved å forsøke å skjule sine reaksjoner er at de kanskje blir lettere å få øye på."
+    },
+    {
       "id": "det-organiserte-mennesket",
       "tittel": "Det organiserte mennesket",
       "kategori": "Kommentar",
