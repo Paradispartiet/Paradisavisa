@@ -26,3 +26,7 @@ Brukerens formulering er gjengitt på seksjonssiden som et sitat fra bestillinge
 ## Vedlikehold
 
 `oslo-u.html` inneholder fullstendig statisk innhold slik at det fungerer uten JavaScript. `oslo-u.js` legger til kildefilter og skjuler passerte arrangementsdager i Europe/Oslo. Ved oppdatering må JSON-registeret og HTML-innholdet endres sammen; kontroller samsvar før publisering. Behold faktiske kontrolldatoer. Følg kildeprogrammer på nytt før nye oppføringer legges til.
+
+## Arkivfortellinger, 31.12.2026
+
+Fire korte, kildebaserte arkivfortellinger er lagt øverst på seksjonssiden. Ingen nye intervjuer er foretatt. Ute-notatet bygger på grunnleggernes intervju til Minimal Collective (11.10.2022); arrangørnotatet på Eli Tengas intervju i Hausmanias egen redaksjon (12.07.2025); Metropol-notatet på Skeivt arkivs artikkel med livsminner (28.10.2019); SLM-notatet på klubbens egen jubileumsside og egenpresentasjon. Alle fem nettsider er åpnet og lest. Anonyme opplysninger og ubekreftet klubbhistorie er merket i teksten. Ingen nye lovbrudd tilskrives navngitte personer. Gjenfortellingene inneholder ikke nye direkte sitater. Hver tekst er kortere enn 200 ord. JSON-registeret inneholder identiske avsnitt og kildelenker.
