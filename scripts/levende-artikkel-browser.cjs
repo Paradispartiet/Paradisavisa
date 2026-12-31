@@ -702,21 +702,35 @@ async function run(){
         assert.equal(await page.locator("h1").textContent(),"Språk",label);
       }
       console.log("OK: "+sprakUtkast.length+" språkutkast med bilder, kilder og navigasjon på "+name);
-      // Test språkfilteret med fiktive kort, aldri med offentliggjøring av reelle utkast.
-      const kulturUrl=base+"/Kulturhjul.json";
-      await context.route(kulturUrl,route=>route.fulfill({json:[
-        {title:"QA publisert språk",url:"artikler/qa-sprak.html",seksjon:"sprak",date:"2026-01-01"},
-        {title:"QA annen kultur",url:"artikler/qa-kultur.html",date:"2026-01-01"},
-        {title:"QA internt utkast",url:"utkast/2026-12-04/qa.html",seksjon:"sprak",date:"2026-01-01"}
-      ]}));
+      // Isoler alle sju strømmer, slik at reelle språkkommentarer ikke blandes
+      // inn i den syntetiske testen. Test tverrgående utvalg og deduplisering.
+      const sprakStreams=["Kulturhjul.json","kommentarer.json","Nyhetshjul.json","Nyhetshjul2.json","Forskningshjul.json","Psykohjul.json","Sportshjul.json"];
+      const synthetic=sprakStreams.map((name,i)=>({
+        title:"QA språk "+i,url:"artikler/qa-sprak-"+i+".html",seksjon:"sprak",
+        excerpt:"Syntetisk test, ikke en publisert artikkel",image:"Bilder/Artikler/qa.webp",
+        date:"2026-01-01",forskningstype:"analyse",forskningsid:"qa-sprak-"+i
+      }));
+      for(let i=0;i<sprakStreams.length;i++){
+        const valid=synthetic[i];
+        const fixture=[valid,
+          {...valid,title:"QA uten språkmerking",url:"artikler/qa-uten-"+i+".html",seksjon:""},
+          {...valid,title:"QA internt utkast",url:"utkast/2026-12-04/qa-"+i+".html"},
+          ...(i===1?[synthetic[0]]:[]),
+          ...(i===4?[{...valid,title:"QA ugyldig forskning",url:"artikler/qa-ugyldig.html",forskningstype:""}]:[])
+        ];
+        await context.route(base+"/"+sprakStreams[i],route=>route.fulfill({json:fixture}));
+      }
       try{
         await page.goto(base+"/sprak.html",{waitUntil:"load"});
         const cards=page.locator("#sprakartikler-grid .hjul-card");
         await cards.first().waitFor();
-        assert.equal(await cards.count(),1,name+": språkfilter");
-        assert.equal(await cards.locator("h3").textContent(),"QA publisert språk",name+": feil språkinnhold");
-        assert.equal(await cards.evaluate(el=>new URL(el.href).pathname),"/artikler/qa-sprak.html");
-      }finally{await context.unroute(kulturUrl);}
+        const actual=await cards.evaluateAll(elements=>elements.map(el=>({
+          title:el.querySelector("h3").textContent, url:new URL(el.href).pathname
+        })));
+        assert.deepEqual(actual,synthetic.map(a=>({title:a.title,url:"/"+a.url})),name+": språkfilter, sortering og deduplisering");
+      }finally{
+        for(const stream of sprakStreams)await context.unroute(base+"/"+stream);
+      }
 
 
       await context.close();

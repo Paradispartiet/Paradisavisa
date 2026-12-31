@@ -14,3 +14,7 @@ Arbeidsliste, ikke en godkjenning. Åtte eksisterende poster i Forskningshjul ma
 | [Meritokratiets dom](../artikler/2026-12-30-meritokratiets-dom.html) | 1 | `essay` | Selvstendig mellombilde; Sjanger og seksjon må avklares; Individuelt kvalitetskort |
 
 Fem poster bruker `essay`, som ikke er en gyldig forskningstype i gjeldende maskinelle kontrakt. Det er ikke grunnlag for å ommerke dem til forskningsresultater. «Oslos utsikter» er dessuten merket historisk guide i selve artikkelen. Avklar sjanger primært, temaseksjon sekundært. Bruk Psyko-flyttemotoren først når individuell redaksjonell beslutning og kontrollert kvalitetskort foreligger. Ingen automatisk etterregistrering.
+
+## Etterkontroll 01.01.2027
+
+- [Oslos utsikter – kilde- og bildekontroll](etterkontroll/oslos-utsikter-20270101.md): faglig kandidat; sjangerbeslutning og sluttkontroll gjenstår.
