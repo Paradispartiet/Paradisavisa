@@ -1,0 +1,225 @@
+{
+  "title": "Oslo U",
+  "checkedAt": "2026-12-31",
+  "quote": {
+    "text": "Dessverre skal denne handle om en del ting som faller under kriminalitet og uvettig livsførsel, og gjerne mange crazy stories, forsøksvis bundet sammen av musikk, alkohol og sex.",
+    "note": "Brukerens formulering om seksjonen, med skrivefeil rettet."
+  },
+  "sources": [
+    {
+      "id": "haerverk",
+      "name": "Kafé Hærverk",
+      "category": "Musikk og klubb",
+      "area": "Hausmanns gate 34",
+      "summary": "Eksperimentell og uavhengig musikk, konserter og DJ-kvelder. Stedet har også plateselskapet Hærverk Industrier.",
+      "url": "https://www.kafe-haerverk.com/",
+      "evidenceLabel": "Program og stedets egen presentasjon",
+      "evidenceUrl": "https://www.kafe-haerverk.com/om",
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "hausmania",
+      "name": "Hausmania",
+      "category": "Kunst og fellesskap",
+      "area": "Hauskvartalet",
+      "summary": "Kunstnerdrevet kulturhus med atelierer, scenekunst og fellesprosjekter. Husets egne intervjuer går inn i hvordan kunstnerne arbeider.",
+      "url": "https://www.hausmania.org/velkommen-til-hausmania",
+      "evidenceLabel": "Husets egen redaksjon og presentasjon",
+      "evidenceUrl": "https://www.hausmania.org/velkommen-til-hausmania",
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "blitz",
+      "name": "Blitz",
+      "category": "Punk og gjør det selv",
+      "area": "Pilestredet 30C",
+      "summary": "Selvstyrt ungdomshus med punk- og hardcorekonserter, øvingsrom, kafé og politisk litteratur. Gjør det selv-prinsippet står sentralt i husets egen beskrivelse.",
+      "url": "https://blitz.no/",
+      "evidenceLabel": "Husets egen presentasjon og program",
+      "evidenceUrl": "https://blitz.no/about.html",
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "mir",
+      "name": "MIR / Grünerløkka Lufthavn",
+      "category": "Musikk og klubb",
+      "area": "Toftes gate 69",
+      "summary": "Grünerløkka Lufthavns ikke-kommersielle scene presenterer band, DJ-er og andre kulturarrangementer. Et utgangspunkt for å oppdage mindre navn og lokale arrangører.",
+      "url": "https://www.lufthavna.no/",
+      "evidenceLabel": "Scenens egen presentasjon",
+      "evidenceUrl": "https://www.lufthavna.no/om-mir",
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "radiorakel",
+      "name": "radiOrakel",
+      "category": "Radio og fortellinger",
+      "area": "Blitzhuset",
+      "summary": "Feministisk radio med musikk, intervjuer og eksperimentell journalistikk. Programmene og redaksjonens egne saker gir innganger til stemmer som sjelden slipper til andre steder.",
+      "url": "https://radiorakel.no/",
+      "evidenceLabel": "Radioens nettside og egenpresentasjon",
+      "evidenceUrl": "https://radiorakel.no/om-oss/",
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "streetart",
+      "name": "Street Art Oslo",
+      "category": "Kunst og fellesskap",
+      "area": "Oslo / H46 Project Space",
+      "summary": "Utstillinger som knytter gatekunst, graffiti og outsiderkunst til arbeid i atelieret. Programmet omfatter også blant annet trykk og ziner.",
+      "url": "https://streetartoslo.no/exhibitions/",
+      "evidenceLabel": "Aktørens egen utstillingsoversikt",
+      "evidenceUrl": "https://streetartoslo.no/exhibitions/",
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "hackeriet",
+      "name": "Hackeriet",
+      "category": "Teknologi og gjør det selv",
+      "area": "Hausmanns gate 34",
+      "summary": "Frivillig hackerspace der folk møtes for å utforske teknologi, lære av hverandre og arbeide med egne prosjekter. Kalenderen er en inngang til åpne aktiviteter.",
+      "url": "https://hackeriet.no/",
+      "evidenceLabel": "Miljøets egen nettside",
+      "evidenceUrl": "https://hackeriet.no/",
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "filter",
+      "name": "Filter Musikk",
+      "category": "Plater og utgivelser",
+      "area": "Skippergata 33",
+      "summary": "Uavhengig butikk for elektronisk musikkutstyr og vinyl. Egenpresentasjonen og plateutvalget gir spor til lokale utgivelser og klubbmusikk.",
+      "url": "https://filtermusikk.no/",
+      "evidenceLabel": "Butikkens egen presentasjon",
+      "evidenceUrl": "https://filtermusikk.no/om-oss",
+      "checkedAt": "2026-12-31"
+    }
+  ],
+  "events": [
+    {
+      "id": "oslou-2027-01-07",
+      "date": "2027-01-07",
+      "title": "Obelisque & Kjip Trikk",
+      "summary": "Jazzrock møter visepop, elektronikk og rock. To nye trioer deler kvelden.",
+      "url": "https://tikkio.com/events/68285-obelisque-kjip-trikk",
+      "venue": "Kafé Hærverk",
+      "doors": "20:00",
+      "ageLimit": 20,
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "oslou-2027-01-13",
+      "date": "2027-01-13",
+      "title": "Hederos & Hellberg",
+      "summary": "Martin Hederos og Mattias Hellberg kommer til den lille scenen med piano og vokal.",
+      "url": "https://tikkio.com/events/67276-hederos-hellberg-kafe-haerverk",
+      "venue": "Kafé Hærverk",
+      "doors": "20:00",
+      "ageLimit": 20,
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "oslou-2027-01-16",
+      "date": "2027-01-16",
+      "title": "Gunerius & Verdensveven",
+      "summary": "Trioen kombinerer psykedelisk musikk, rytmer og hjemmelagde instrumenter.",
+      "url": "https://tikkio.com/events/67618-gunierus-verdensveven",
+      "venue": "Kafé Hærverk",
+      "doors": "20:00",
+      "ageLimit": 20,
+      "checkedAt": "2026-12-31"
+    }
+  ],
+  "stories": [
+    {
+      "id": "ute-parken",
+      "title": "Festen som vokste ut av parken",
+      "period": "Tilbakeblikk / intervju fra 2022",
+      "paragraphs": [
+        "Før skogen kom en park. I Minimal Collectives intervju fra 2022 forteller Marius Bø at Utes første fester var små og løst organiserte, med musikk som sprikte. Så vokste de. Politiet begynte å dukke opp, og arrangørene flyttet lenger ut.",
+        "Filip Storsveen peker i samme intervju på Oslos stengetider som en drivkraft: De ville ha et sted å fortsette etter at klubbene stengte. Teo Bachs Larsen forteller at plateselskapet Ute.Rec startet i 2018, da de hadde egen musikk de ønsket å gi ut.",
+        "Fortellingen handler dermed om mer enn å finne en lysning. En fest ga behov for en ny fest, og et miljø av produsenter fikk sin egen utgivelseskanal. Opplysningene er grunnleggernes tilbakeblikk, publisert av et kollektiv som også hadde arrangert fest med dem."
+      ],
+      "sources": [
+        {
+          "name": "Laura Krabbe / Minimal Collective",
+          "title": "Ute.Rec: Reinventing '90s trance aesthetics in the north",
+          "date": "2022-10-11",
+          "url": "https://www.minimalcollective.digital/editorial/ute-rec"
+        }
+      ],
+      "publishedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "type": "archive-summary"
+    },
+    {
+      "id": "geir-stanset-festen",
+      "title": "Han sier han stanset sin egen fest",
+      "period": "Tilbakeblikk / intervju fra 2025",
+      "paragraphs": [
+        "Midt i en diskusjon om skogsfester forteller en anonym arrangør om en kveld da han selv valgte å stoppe. Ifølge intervjuet Hausmania publiserte i juli 2025, stanset han og de andre arrangørene en fest etter en overdose og ringte politiet.",
+        "Kilden omtales som «Geir». Han beskriver regler før festen, samtaler ved inngangen og frivillige som følger med på hvordan gjestene har det. Samtidig vedgår han at tiltrekningen også ligger i å bevege seg utenfor de etablerte rammene.",
+        "Her møter ønsket om frihet ansvaret for menneskene på dansegulvet. Dette er arrangørens egen framstilling til Hausmanias journalist Eli Tenga. Hendelsen er ikke uavhengig bekreftet av Oslo U; intervjuet oppgir verken dato eller sted for den omtalte overdosen."
+      ],
+      "sources": [
+        {
+          "name": "Eli Tenga / Hausmania",
+          "title": "Intervju med en anonym skogsfestarrangør",
+          "date": "2025-07-12",
+          "url": "https://www.hausmania.org/nyheter/det-a-kommersialisere-noe-sa-vakkert-som-rave-er-pyton"
+        }
+      ],
+      "publishedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "type": "archive-summary"
+    },
+    {
+      "id": "metropol-gardisten",
+      "title": "Gardisten uten hotellrom",
+      "period": "Oslo 1977 / livsminne",
+      "paragraphs": [
+        "Arild Mæhle Waksvik hadde permisjon fra Garden og skulle tilbringe helgen i Oslo. Men hotellet hadde ikke rommet han trodde han hadde bestilt. Da han spurte etter et billig sted å overnatte, pekte resepsjonisten mot Metropol.",
+        "I livsminnet gjengitt av Skeivt arkiv forteller han at han tok tipset alvorlig og gikk dit i uniform. Dørvakten spurte om han visste hva slags sted han var på vei inn på. Det gjorde han ikke. Kvelden ble inngangen til et miljø han siden skulle arbeide i.",
+        "Etter militærtjenesten fikk han jobb i spiseavdelingen og meldte seg inn i DNF-48. Historien viser hvor mye en uventet dør kan bety. Dette er Waksviks tilbakeblikk, formidlet av Bjørn André Widvey i Skeivt arkivs artikkel om Metropol fra 2019."
+      ],
+      "sources": [
+        {
+          "name": "Bjørn André Widvey / Skeivt arkiv",
+          "title": "Metropol",
+          "date": "2019-10-28",
+          "url": "https://skeivtarkiv.no/metropol"
+        }
+      ],
+      "publishedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "type": "archive-summary"
+    },
+    {
+      "id": "slm-medlemslisten",
+      "title": "Klubben som forteller at den brente medlemslisten",
+      "period": "Klubbhistorie / jubileum i 2026",
+      "paragraphs": [
+        "På jubileumssiden for sine første femti år forteller SLM Oslo at medlemslisten ble brent da hiv-epidemien var på sitt verste. Begrunnelsen klubben selv oppgir, er frykt for at myndighetene skulle komme og hente den.",
+        "Den korte opplysningen åpner en større historie om tilhørighet og behovet for å beskytte hvem som hørte til. Klubben gir ikke dato, navn eller en nærmere beskrivelse av hendelsen på jubileumssiden. Oslo U har ikke bekreftet den gjennom andre kilder.",
+        "SLM beskriver sin oppstart i 1976 som inspirert av lærmiljøene i Sverige og Danmark. I mai 2026 annonserte klubben femtiårsjubileum med blant annet byvandring og DJ-fest. Mellom de to tidspunktene ligger en historie der seksualitet, vennskap, fest og frykt møtes."
+      ],
+      "sources": [
+        {
+          "name": "SLM Oslo",
+          "title": "50 år med brorskap",
+          "date": null,
+          "url": "https://slmoslo.no/50-2/"
+        },
+        {
+          "name": "SLM Oslo",
+          "title": "Om klubben",
+          "date": null,
+          "url": "https://slmoslo.no/om-klubben/"
+        }
+      ],
+      "publishedAt": "2026-12-31",
+      "checkedAt": "2026-12-31",
+      "type": "archive-summary"
+    }
+  ]
+}

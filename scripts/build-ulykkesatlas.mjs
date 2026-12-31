@@ -1,0 +1,16 @@
+import fs from 'node:fs';
+import {fileURLToPath} from 'node:url';
+import {casualtyText} from '../ulykkesatlas-core.mjs';
+const root=new URL('../',import.meta.url);
+const data=JSON.parse(fs.readFileSync(new URL('data/ulykkesatlas.json',root),'utf8'));
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const p=s=>'<p>'+esc(s)+'</p>';
+const cards=data.events.map(e=>'<article class="ua-card" id="'+esc(e.id)+'">'+p(e.date+' · '+e.category)+'<h3>'+esc(e.title)+'</h3>'+p(e.place)+p(e.summary)+p(e.followup)+p(casualtyText(e))+(e.casualtyNote?p(e.casualtyNote):'')+p('Kilder kontrollert '+e.reviewedAt+'.')+(e.sources||[e.source]).map(s=>'<p><a href="'+esc(s.url)+'">'+esc(s.title)+'</a></p>').join('')+'<a href="#'+esc(e.id)+'">Lenke til hendelsen</a>'+(e.relatedAtlasUrl?'<p><a href="'+esc(e.relatedAtlasUrl)+'">Se også krimatlaset</a></p>':'')+'</article>').join('\n');
+const path=fileURLToPath(new URL('ulykkesatlas.html',root));
+let html=fs.readFileSync(path,'utf8');
+html=html.replace(/<p data-ua-coverage>[\s\S]*?<\/p>/, '<p data-ua-coverage>'+esc(data.coverage)+'</p>');
+html=html.replace(/(<p id="ua-status"[^>]*>)[\s\S]*?(<\/p>)/,'$1'+data.events.length+' dokumenterte hendelser i utvalget.$2');
+html=html.replace(/(<div id="ua-events" class="ua-grid">)[\s\S]*?(<\/div>\s*<section id="ua-map")/,'$1'+cards+'$2');
+if(!html.includes(cards))throw Error('Fant ikke plasseringen for hendelsesregisteret');
+fs.writeFileSync(path,html);
+console.log(data.events.length+' statiske hendelser oppdatert fra JSON');

@@ -34,7 +34,7 @@ const server = http.createServer((req,res) => {
       });
       await p.waitForFunction(()=>document.querySelector("#nyhetshjul-grid .hjul-card"));
       const top=await measures();
-      assert.deepEqual(top.links.map(x=>x.href),["#nyhetshjul","#utenrikshjul","#forskningshjul","#kulturhjul","paradisoslo.html","#sportshjul","#debatt"]);
+      assert.deepEqual(top.links.map(x=>x.href),["#nyhetshjul","#utenrikshjul","#forskningshjul","#kulturhjul","paradisoslo.html","oslo-u.html","#sportshjul","#debatt"]);
       // Compare the actual existing page, not an idealised header fixture: the
       // 320px page can already have overflow in unrelated content. Removing
       // only this responsive rule reproduces the prior layout and verifies
