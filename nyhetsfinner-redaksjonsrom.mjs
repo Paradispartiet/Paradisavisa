@@ -1,3 +1,4 @@
+import {importJournalistPlan} from './nyhetsfinner-saksplan.mjs';
 import {makeWorkspace,validateWorkspace,workspaceSchema,WorkspaceConflictError} from "./nyhetsfinner-hvelv.mjs";
 const copy=x=>structuredClone(x);
 export const reviewLabels=Object.freeze({
@@ -125,6 +126,7 @@ export function manuscript(d){
 }
 const draftSchema="paradisavisa.nyhetsfinner.privat-utkast.v1";
 export function importWorkspace(data){
+ if(data?.schema==='aha.journalistlinje.case-plan.v1')return importJournalistPlan(data);
  if(data?.schema===workspaceSchema)return copy(validateWorkspace(data));
  if(data?.schema!==draftSchema||!Array.isArray(data.drafts)||data.publicationChanges!==0)throw Error("Ugyldig utkastspakke");
  const decisions=Object.fromEntries(data.drafts.map(d=>[d.id,"selected"]));
