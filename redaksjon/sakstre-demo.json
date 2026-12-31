@@ -1,0 +1,19 @@
+{
+  "schema": "paradisavisa.saksregister.v1",
+  "demo": true,
+  "cases": [{
+    "id": "moteplassen", "title": "Hva skjedde med møteplassen?",
+    "type": "ongoing", "status": "waiting",
+    "summary": "Et oppdiktet eksempel: Ett byrå avdekker kortere åpningstider. Andre følger innbyggernes erfaringer og kommunens svar. Sporene møtes i en oppfølging.",
+    "questions": ["Blir åpningstidene endret tilbake?", "Hvilke tilbud finnes på kveldstid?"],
+    "followUp": {"action": "Undersøk om vedtaket blir gjennomført", "owner": "Eksempelredaksjonen", "due": null},
+    "events": [],
+    "articles": [
+      {"id":"forste-sak", "title":"Møteplassen stenger tidligere", "agency":"Eksempelbyrå A", "published":"2026-12-01", "url":"https://example.org/forste-sak", "parents":[], "contribution":"Dokumenterer endringen i åpningstidene.", "revisions":[{"date":"2026-12-02","type":"correction","note":"Rettet hvilken ukedag eksempelet gjaldt."}]},
+      {"id":"kommunens-svar", "title":"Kommunen forklarer kuttet", "agency":"Eksempelbyrå B", "published":"2026-12-02", "url":"https://example.org/kommunens-svar", "parents":["forste-sak"], "contribution":"Tilfører kommunens begrunnelse og svar på spørsmålene.", "revisions":[]},
+      {"id":"brukernes-erfaring", "title":"Hvor skal vi møtes nå?", "agency":"Eksempelbyrå A", "published":"2026-12-03", "url":"https://example.org/brukernes-erfaring", "parents":["forste-sak"], "contribution":"Undersøker konsekvensene for dem som brukte tilbudet.", "revisions":[]},
+      {"id":"ny-vurdering", "title":"Åpningstidene vurderes på nytt", "agency":"Eksempelbyrå C", "published":"2026-12-04", "url":"https://example.org/ny-vurdering", "parents":["kommunens-svar","brukernes-erfaring"], "contribution":"Følger opp både begrunnelsen og konsekvensene med en ny vurdering.", "revisions":[]}
+    ]
+  }],
+  "standalone": []
+}

@@ -1,0 +1,21 @@
+.sakshistorie { max-width: 58rem; margin: 0 auto; padding: 1.25rem; color: #eee8da; font: 1.05rem/1.65 system-ui, sans-serif; overflow-wrap: anywhere; }
+.sakshistorie a { color: #ffdf72; text-decoration: underline; }
+.sakshistorie a:focus-visible, .sakshistorie summary:focus-visible { outline: 3px solid #ffdf72; outline-offset: 4px; }
+.sakshistorie h1, .sakshistorie h2 { line-height: 1.2; font-family: Georgia, serif; }
+.sakshistorie h1 { font-size: clamp(2rem, 6vw, 3.4rem); }
+.sakshistorie .sak-demo { padding: 1rem; border: 2px solid #ffdf72; }
+.sakshistorie .sak-meta { color: #c9c2b4; font-size: .92rem; }
+.sakshistorie section { margin-block: 2rem; }
+.sakshistorie .sak-graph { overflow-x: auto; border: 1px solid #514a3d; border-radius: .5rem; }
+.sakshistorie svg { width: 100%; min-width: 34rem; display: block; }
+.sakshistorie svg text { fill: #eee8da; font: 14px system-ui, sans-serif; }
+.sakshistorie svg rect { fill: #211e18; stroke: #93866c; }
+.sakshistorie svg path { stroke: #ffdf72; fill: none; stroke-width: 2; }
+.sakshistorie svg polygon { fill: #ffdf72; }
+.sakshistorie svg a:focus rect, .sakshistorie svg a:hover rect { stroke: #ffdf72; stroke-width: 3; }
+.sakshistorie .sak-articles { padding-left: 1.5rem; }
+.sakshistorie .sak-articles > li { padding: .8rem 0; border-bottom: 1px solid #514a3d; scroll-margin-top: 2rem; }
+.sakshistorie .sak-articles > li:target { border-left: 3px solid #ffdf72; padding-left: 1rem; }
+.sakshistorie summary { cursor: pointer; padding-block: .6rem; }
+.sakshistorie .sak-link { display: inline-block; padding-block: .5rem; }
+.sakshistorie .sak-context { border-block: 1px solid #514a3d; padding: 1rem 0; }
