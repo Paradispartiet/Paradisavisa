@@ -1,6 +1,6 @@
 # Ulykkesatlas under Oslo U
 
-Gjeldende status: 26 hendelser etter runde 2026-12-31-c. Tidligere runder nedenfor beholdes som historikk.
+Gjeldende status: 35 hendelser etter runde 2026-12-31-d. Tidligere runder nedenfor beholdes som historikk.
 
 Kartleggingsrunde 2026-12-31-a. 11 nye hendelser; 14 totalt. Tidsrom i utvalget: 1858–2024. Publisert register: data/ulykkesatlas.json.
 
@@ -97,3 +97,31 @@ Gjennomgangsnivået er registrert per rapport. For Skullerud og trikken i Trondh
 - Søk på «Oslo» kan gi hendelser utenfor kommunen, for eksempel fartøyet Oslo Wave 3 i Finland. Slike treff inngår ikke i Oslo-atlaset.
 
 Videre: kartlegg resten av rapportarkivet etter geografisk relevans; skill hver faktiske hendelse fra temarapporter og rapportpubliseringer; kontroller skadeopplysninger i vedlegg der nettsiden ikke er tilstrekkelig.
+
+
+## Kartleggingsrunde 2026-12-31-d
+
+Ni eldre hendelser lagt til; 35 hendelser totalt. Alle nye oppføringer er fra før 2000. Skred har fått fire oppføringer, slik at Naturhendelser nå er påbegynt. De to Lodalen-skredene er separate hendelser i 1925 og 1927, ikke én hendelse med to kilder.
+
+| Hendelse | Dato | Dokumentasjon |
+| --- | --- | --- |
+| Bygårdsbrann ved Ruseløkkveien | 1888-01-09 | [Oslo byleksikon · Branner](https://oslobyleksikon.no/side/Branner) |
+| Brann i Kongens gate 20 | 1903-09-15 | [Oslo byleksikon · Branner](https://oslobyleksikon.no/side/Branner) |
+| Boligbrann i Eilert Sundts gate | 1922-06-16 | [Oslo byleksikon · Branner](https://oslobyleksikon.no/side/Branner) |
+| Leirskred i Lodalen i 1925 | 1925-01-29 | [Oslo byleksikon · Kvikkleireskred](https://oslobyleksikon.no/side/Kvikkleireskred) |
+| Leirskred i Lodalen i 1927 | 1927-04-28 | [Oslo byleksikon · Kvikkleireskred](https://oslobyleksikon.no/side/Kvikkleireskred) |
+| Bekkelagsskredet rammet vei og jernbane | 1953-10-07 | [Oslo byleksikon · Bekkelagsskredet](https://oslobyleksikon.no/side/Bekkelagsskredet) · [Store norske leksikon · Bekkelagsraset](https://snl.no/Bekkelagsraset) |
+| Leirskred ved Ulvenveien og Hovinbekken | 1957-06-04 | [Oslo byleksikon · Kvikkleireskred](https://oslobyleksikon.no/side/Kvikkleireskred) |
+| Togulykken ved Nordstrand stasjon | 1993-10-03 | [Store norske leksikon · Jernbaneulykke](https://snl.no/jernbaneulykke) |
+| Tog kjørte inn i stillestående tog på Skøyen | 1999-01-27 | [VG · Togkollisjon på Skøyen 27.01.1999](https://www.vg.no/nyheter/i/wEPMzn/togkollisjon-paa-skoeyen-i-oslo) |
+
+Kildenivå: historiske oppslagsverk og én åpen avisnotis. Opprinnelige brannrapporter, geotekniske undersøkelser og jernbanegranskninger er ikke gjennomlest i denne runden. Den særskilte SHK-oversikten har fortsatt tolv rapporter; oppslagsverk blir ikke telt som granskningsrapporter.
+
+- Bekkelagsskredet: kildene oppgir fem døde totalt, fordelt på fire i bussen og en togpassasjer som døde av hjertestans. Fordelingen følger hendelsen og er ikke fem direkte skredskadde. Ingen ny medisinsk årsaksvurdering er foretatt.
+- Naturhendelser brukes her som en kategori for skred, også der fylling eller utgraving kan ha medvirket. Den innebærer ikke at hendelsen hadde en naturlig utløsning. Historisk registrering er ikke en vurdering av dagens fare ved kartpunktet.
+- Lodalen 1927: løpende tekst peker på elveerosjon, mens tabellen oppgir usikker årsak. Årsaken er derfor ikke fastslått i registeret.
+- Skøyen 1999: meldingen omtaler samme dags hendelse og ble opprinnelig publisert 27. januar 1999. Oppdateringsdato 25. februar 2003 brukes ikke som ulykkesdato. To lettere skadde er registrert; manglende senere utfallskontroll brukes ikke til å sette dødstallet til null.
+- De nye historiske brannene har dokumentert hendelsesdato og skadeopplysninger, men utløsende årsak er ikke innarbeidet.
+- Kandidat til videre geografisk kontroll: togkollisjonen omtalt som Lysakerulykken 16. april 1990. Kildene sier mellom Skøyen og Lysaker, og registreringen avventer tydeligere stedfesting innenfor kommuneavgrensningen.
+
+Arbeidsmåte: innhold og kildehenvisninger samlet først; register-, dublett- og visningskontroller kjøres etter at kartleggingsrunden er lagt inn. Ingen nye risikorater beregnes fra dette historiske utvalget.

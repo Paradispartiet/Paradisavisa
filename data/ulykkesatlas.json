@@ -1,7 +1,7 @@
 {
-  "version": 4,
+  "version": 5,
   "updated": "2026-12-31",
-  "coverage": "26 dokumenterte hendelser i Oslo, 1858–2026. Utvalget omfatter også alvorlige hendelser uten personskade. Store hull i tid, geografi og ulykkestyper gjenstår; dette er ikke fullstendig ulykkesstatistikk.",
+  "coverage": "35 dokumenterte hendelser i Oslo, 1858–2026. Historiske branner, skred, transport, forgiftning, drukning, fall og arbeid. Også alvorlige hendelser uten personskade er med. Store hull gjenstår; utvalget er ikke fullstendig ulykkesstatistikk.",
   "categories": [
     "Trafikk og transport",
     "Brann",
@@ -81,6 +81,172 @@
       "casualtyNote": "Dødstallet følger byleksikonets oversikt. Skadetall er ikke registrert."
     },
     {
+      "id": "enga-brann-1888",
+      "date": "1888-01-09",
+      "title": "Bygårdsbrann ved Ruseløkkveien",
+      "category": "Brann",
+      "place": "Tidligere Engens gate / Ruseløkkveien",
+      "lat": 59.914,
+      "lng": 10.728,
+      "summary": "Byleksikonet omtaler en brann i en bygård med tre omkomne og ti skadde.",
+      "followup": "Brannårsaken og senere oppfølging er ikke avklart i denne registreringen. Oppføringen fastslår ikke om brannen var utilsiktet.",
+      "source": {
+        "title": "Oslo byleksikon · Branner",
+        "url": "https://oslobyleksikon.no/side/Branner",
+        "type": "historisk oppslagsverk",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Oslo byleksikon · Branner",
+          "url": "https://oslobyleksikon.no/side/Branner",
+          "type": "historisk oppslagsverk",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": 3,
+      "injured": 10,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør etter kildens stedsnavn, ikke oppmålt åsted.",
+      "classification": "Historisk hendelse dokumentert i åpen kilde",
+      "casualtyNote": "Tallene er fra byleksikonets historiske oversikt. Skadegrad er ikke oppgitt."
+    },
+    {
+      "id": "kongens-gate-brann-1903",
+      "date": "1903-09-15",
+      "title": "Brann i Kongens gate 20",
+      "category": "Brann",
+      "place": "Kongens gate 20, Kvadraturen",
+      "lat": 59.911,
+      "lng": 10.743,
+      "summary": "En brann som startet i en skotøybutikk krevde ifølge byleksikonet ti liv.",
+      "followup": "Brannårsaken og senere oppfølging er ikke avklart i denne registreringen. Oppføringen fastslår ikke om brannen var utilsiktet.",
+      "source": {
+        "title": "Oslo byleksikon · Branner",
+        "url": "https://oslobyleksikon.no/side/Branner",
+        "type": "historisk oppslagsverk",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Oslo byleksikon · Branner",
+          "url": "https://oslobyleksikon.no/side/Branner",
+          "type": "historisk oppslagsverk",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": 10,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør etter kildens stedsnavn, ikke oppmålt åsted.",
+      "classification": "Historisk hendelse dokumentert i åpen kilde"
+    },
+    {
+      "id": "eilert-sundts-brann-1922",
+      "date": "1922-06-16",
+      "title": "Boligbrann i Eilert Sundts gate",
+      "category": "Brann",
+      "place": "Eilert Sundts gate 31, omtrentlig område",
+      "lat": 59.924,
+      "lng": 10.715,
+      "summary": "Byleksikonet registrerer fem døde og én skadd etter boligbrannen.",
+      "followup": "Brannårsaken og senere oppfølging er ikke avklart i denne registreringen. Oppføringen fastslår ikke om brannen var utilsiktet.",
+      "source": {
+        "title": "Oslo byleksikon · Branner",
+        "url": "https://oslobyleksikon.no/side/Branner",
+        "type": "historisk oppslagsverk",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Oslo byleksikon · Branner",
+          "url": "https://oslobyleksikon.no/side/Branner",
+          "type": "historisk oppslagsverk",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": 5,
+      "injured": 1,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør etter kildens stedsnavn, ikke oppmålt åsted.",
+      "classification": "Historisk hendelse dokumentert i åpen kilde",
+      "casualtyNote": "Historiske skadeopplysninger; alvorlighetsgraden for den skadde er ikke spesifisert."
+    },
+    {
+      "id": "lodalen-skred-1925",
+      "date": "1925-01-29",
+      "title": "Leirskred i Lodalen i 1925",
+      "category": "Naturhendelser",
+      "place": "Lodalen langs Alna, omtrentlig område",
+      "lat": 59.902,
+      "lng": 10.787,
+      "summary": "Byleksikonets skredoversikt daterer et skred i Lodalen til 29. januar 1925.",
+      "followup": "Kilden knytter skredet til utgraving for jernbanen. Denne runden har ikke kontrollert opprinnelige undersøkelser eller personskader.",
+      "source": {
+        "title": "Oslo byleksikon · Kvikkleireskred",
+        "url": "https://oslobyleksikon.no/side/Kvikkleireskred",
+        "type": "historisk oppslagsverk",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Oslo byleksikon · Kvikkleireskred",
+          "url": "https://oslobyleksikon.no/side/Kvikkleireskred",
+          "type": "historisk oppslagsverk",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": null,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør etter kildens stedsnavn, ikke oppmålt åsted.",
+      "classification": "Historisk hendelse dokumentert i åpen kilde",
+      "casualtyNote": "Manglende personskadetall betyr ukjent, ikke null.",
+      "causeStatus": "Utgraving omtalt i historisk oversikt; primærundersøkelse ikke kontrollert"
+    },
+    {
+      "id": "lodalen-skred-1927",
+      "date": "1927-04-28",
+      "title": "Leirskred i Lodalen i 1927",
+      "category": "Naturhendelser",
+      "place": "Lodalen langs Alna, omtrentlig område",
+      "lat": 59.902,
+      "lng": 10.787,
+      "summary": "En egen skredhendelse er datert til 28. april 1927 i byleksikonet.",
+      "followup": "Løpende tekst peker på elveerosjon, mens tabellen omtaler årsaken som usikker. Årsaken beholdes derfor som uavklart i registeret.",
+      "source": {
+        "title": "Oslo byleksikon · Kvikkleireskred",
+        "url": "https://oslobyleksikon.no/side/Kvikkleireskred",
+        "type": "historisk oppslagsverk",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Oslo byleksikon · Kvikkleireskred",
+          "url": "https://oslobyleksikon.no/side/Kvikkleireskred",
+          "type": "historisk oppslagsverk",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": null,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør etter kildens stedsnavn, ikke oppmålt åsted.",
+      "classification": "Historisk hendelse dokumentert i åpen kilde",
+      "casualtyNote": "Personskader er ikke oppgitt i det gjennomgåtte kildegrunnlaget.",
+      "causeStatus": "Ulik årsaksformulering i kildens tekst og tabell"
+    },
+    {
       "id": "hegdehaugsveien-1938",
       "date": "1938-11-06",
       "title": "Brannkatastrofen i Hegdehaugsveien 32",
@@ -148,6 +314,94 @@
       "countStatus": "Kildebelagte enkelthendelser; ikke fullstendig statistikk."
     },
     {
+      "id": "bekkelaget-skred-1953",
+      "date": "1953-10-07",
+      "title": "Bekkelagsskredet rammet vei og jernbane",
+      "category": "Naturhendelser",
+      "place": "Mosseveien sør for tidligere Bekkelaget stasjon",
+      "lat": 59.88,
+      "lng": 10.775,
+      "summary": "Et leirskred rammet både Mosseveien og Østfoldbanen. Oppslagsverkene oppgir fem døde.",
+      "followup": "Byleksikonet beskriver fire dødsfall i bussen og én togpassasjer som døde av hjertestans. Kilden peker på belastningen fra vei- og jernbanefyllingen; registreringen er ikke en vurdering av dagens skredfare.",
+      "source": {
+        "title": "Oslo byleksikon · Bekkelagsskredet",
+        "url": "https://oslobyleksikon.no/side/Bekkelagsskredet",
+        "type": "historisk oppslagsverk",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Oslo byleksikon · Bekkelagsskredet",
+          "url": "https://oslobyleksikon.no/side/Bekkelagsskredet",
+          "type": "historisk oppslagsverk",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "title": "Store norske leksikon · Bekkelagsraset",
+          "url": "https://snl.no/Bekkelagsraset",
+          "type": "fagredigert oppslagsverk",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": 5,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør etter kildens stedsnavn, ikke oppmålt åsted.",
+      "classification": "Historisk hendelse dokumentert i åpen kilde",
+      "tags": [
+        "Trafikk og transport"
+      ],
+      "casualtyNote": "Fem er kildenes samlede dødstall: fire i bussen og én togpassasjer. Dette skal ikke fremstilles som fem direkte skredskadde. Samlet antall øvrige skadde er ukjent.",
+      "casualtyBreakdown": [
+        {
+          "count": 4,
+          "description": "Omkom i bussen",
+          "sourceUrl": "https://oslobyleksikon.no/side/Bekkelagsskredet"
+        },
+        {
+          "count": 1,
+          "description": "Togpassasjer med hjertestans, ifølge kilden",
+          "sourceUrl": "https://oslobyleksikon.no/side/Bekkelagsskredet"
+        }
+      ],
+      "causeStatus": "Historisk kildevurdering; ikke en ny geoteknisk analyse"
+    },
+    {
+      "id": "ulven-hovinbekken-skred-1957",
+      "date": "1957-06-04",
+      "title": "Leirskred ved Ulvenveien og Hovinbekken",
+      "category": "Naturhendelser",
+      "place": "Ulvenveien / Hovinbekken, område mot Brobekkveien",
+      "lat": 59.932,
+      "lng": 10.82,
+      "summary": "Et skred ødela blant annet høyspentmaster og ledninger nær Hovinbekken, ifølge byleksikonet.",
+      "followup": "Hendelsen er datert 4. juni 1957. Personskader og senere sikringstiltak er ikke fastslått i denne registreringen.",
+      "source": {
+        "title": "Oslo byleksikon · Kvikkleireskred",
+        "url": "https://oslobyleksikon.no/side/Kvikkleireskred",
+        "type": "historisk oppslagsverk",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Oslo byleksikon · Kvikkleireskred",
+          "url": "https://oslobyleksikon.no/side/Kvikkleireskred",
+          "type": "historisk oppslagsverk",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": null,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør etter kildens stedsnavn, ikke oppmålt åsted.",
+      "classification": "Historisk hendelse dokumentert i åpen kilde",
+      "casualtyNote": "Materielle skader er dokumentert. Det er ikke grunnlag for å sette personskadetallet til null."
+    },
+    {
       "id": "stromsveien-1958",
       "date": "1958-08-02",
       "title": "Trikkebrannen i Strømsveien",
@@ -204,6 +458,73 @@
           }
         ]
       }
+    },
+    {
+      "id": "nordstrand-togulykke-1993",
+      "date": "1993-10-03",
+      "title": "Togulykken ved Nordstrand stasjon",
+      "category": "Trafikk og transport",
+      "place": "Nordstrand stasjon, omtrentlig område",
+      "lat": 59.863,
+      "lng": 10.785,
+      "summary": "Et lokaltog og et lokomotiv kolliderte ved Nordstrand stasjon. SNL oppgir fem omkomne.",
+      "followup": "Denne oppføringen dokumenterer sted, dato og dødstall fra den åpne oversikten. Samlet skadetall, årsaksutredning og rettsoppfølging gjenstår å kontrollere.",
+      "source": {
+        "title": "Store norske leksikon · Jernbaneulykke",
+        "url": "https://snl.no/jernbaneulykke",
+        "type": "fagredigert oppslagsverk",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Store norske leksikon · Jernbaneulykke",
+          "url": "https://snl.no/jernbaneulykke",
+          "type": "fagredigert oppslagsverk",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": 5,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør etter kildens stedsnavn, ikke oppmålt åsted.",
+      "classification": "Historisk hendelse dokumentert i åpen kilde",
+      "casualtyNote": "Fem omkomne er dokumentert i oppslagsverket. Skadetall er ikke innarbeidet."
+    },
+    {
+      "id": "skoyen-togkollisjon-1999",
+      "date": "1999-01-27",
+      "title": "Tog kjørte inn i stillestående tog på Skøyen",
+      "category": "Trafikk og transport",
+      "place": "Skøyen stasjon, omtrentlig område",
+      "lat": 59.922,
+      "lng": 10.679,
+      "summary": "VG meldte om en kollisjon ved Skøyen stasjon der to personer ble lettere skadet.",
+      "followup": "Hendelsesdatoen følger artikkelens opprinnelige publisering 27. januar 1999 og omtalen av «i dag». Den tekniske oppdateringsdatoen i 2003 er ikke brukt som ulykkesdato.",
+      "source": {
+        "title": "VG · Togkollisjon på Skøyen 27.01.1999",
+        "url": "https://www.vg.no/nyheter/i/wEPMzn/togkollisjon-paa-skoeyen-i-oslo",
+        "type": "åpent nyhetsreferat",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "VG · Togkollisjon på Skøyen 27.01.1999",
+          "url": "https://www.vg.no/nyheter/i/wEPMzn/togkollisjon-paa-skoeyen-i-oslo",
+          "type": "åpent nyhetsreferat",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": null,
+      "injured": 2,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør etter kildens stedsnavn, ikke oppmålt åsted.",
+      "classification": "Historisk hendelse dokumentert i åpen kilde",
+      "casualtyNote": "To lettere skadde er oppgitt i meldingen. Endelig oppfølging og samlet dødstall er ikke kontrollert her.",
+      "dateBasis": "Opprinnelig publisering 27.01.1999 med omtale av samme dags hendelse, ikke oppdateringsdato 25.02.2003."
     },
     {
       "id": "nationaltheatret-lokomotiv-2002",
@@ -992,8 +1313,8 @@
   "mapping": {
     "scope": "Dagens Oslo kommune; historiske by- og stedsnavn beholdes.",
     "method": "Målrettede søk i åpne granskningsrapporter, museumshistorikk, oppslagsverk og nyhetsmeldinger. Ingen fullstendig gjennomgang av kildesamlingene er utført. Baneulykker og alvorlige banehendelser skilles i beskrivelsene; rapportregistrering er ikke en bekreftelse på personskade.",
-    "session": "2026-12-31-c",
-    "added": 5,
+    "session": "2026-12-31-d",
+    "added": 9,
     "coverageByCategory": {
       "Trafikk og transport": {
         "status": "Påbegynt, ufullstendig"
@@ -1014,7 +1335,7 @@
         "status": "Påbegynt, ufullstendig"
       },
       "Naturhendelser": {
-        "status": "Ikke systematisk kartlagt"
+        "status": "Påbegynt, ufullstendig"
       },
       "Andre ulykker": {
         "status": "Ikke systematisk kartlagt"
@@ -1041,6 +1362,11 @@
         "id": "2026-12-31-c",
         "added": 5,
         "total": 26
+      },
+      {
+        "id": "2026-12-31-d",
+        "added": 9,
+        "total": 35
       }
     ]
   }
