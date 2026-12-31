@@ -1,5 +1,7 @@
 # Ulykkesatlas under Oslo U
 
+Gjeldende status: 21 hendelser etter runde 2026-12-31-b. Tidligere runder nedenfor beholdes som historikk.
+
 Kartleggingsrunde 2026-12-31-a. 11 nye hendelser; 14 totalt. Tidsrom i utvalget: 1858–2024. Publisert register: data/ulykkesatlas.json.
 
 ## Avgrensning og metode
@@ -44,3 +46,29 @@ Målrettede søk og lesing av rapportenes nettsammendrag gir et første kildeutv
 ## Vedlikehold
 
 Oppdater registeret først. Kjør deretter node scripts/build-ulykkesatlas.mjs for å oppdatere den lesbare HTML-versjonen uten JavaScript. Interaktiv visning og statisk visning bruker samme skadetallsformatering fra ulykkesatlas-core.mjs. Oslo U-introduksjonen oppdateres når omfanget endres.
+
+
+## Kartleggingsrunde 2026-12-31-b
+
+7 nye hendelser, 21 totalt. Registerets utvalg går nå fra 1858 til 2026. Fall og arbeid har fått egne oppføringer. Hendelser med flere kategorier beholder én identitet. Nye opplysninger i denne runden bygger på daterte, åpne nyhetsmeldinger og en videreformidlet politilogg; det er ikke gjort en fullstendig gjennomgang av offentlige registre.
+
+| Hendelse | Dato | Kilde |
+| --- | --- | --- |
+| Feiebil veltet under arbeid i Lilleakerveien | 2020-05-06 | [NTB / Dagsavisen · Arbeidsulykke i Lilleakerveien 06.05.2020](https://www.dagsavisen.no/nyheter/mann-omkom-i-arbeidsulykke-i-oslo/4595396) |
+| Mann reddet etter å ha vært under vann i Sognsvann | 2021-07-04 | [VårtOslo · Redning i Sognsvann 04.07.2021](https://www.vartoslo.no/bydel-nordre-aker-eirik-sandnes-oslo-politidistrikt/mann-i-slutten-av-20-arene-reddet-fra-a-drukne-i-sognsvann/312093) |
+| To personer falt fra stillas ved Bestum skole | 2024-08-17 | [VårtOslo · Arbeidsulykke på Bestum skole 17.08.2024](https://www.vartoslo.no/bydel-ullern/arbeidsulykke-pa-bestum-skole-falt-fire-meter-ned-fra-stilas/601442) |
+| Klemulykke under lastebil på Furuset | 2024-12-03 | [Politipuls · Politiets meldinger fra Furuset 03.12.2024](https://politipuls.no/hendelse/24dlml/) |
+| Dødsulykke under gulvarbeid på balkong | 2026-05-07 | [Aftenposten · Fallulykke på St. Hanshaugen 07.05.2026](https://www.aftenposten.no/oslo/i/m05BPL/person-doed-etter-fallulykke-i-oslo) |
+| Dødsfall etter fall fra vindu på Bislett | 2026-06-06 | [Aftenposten · Fallulykke på Bislett 06.06.2026](https://www.aftenposten.no/norge/i/wrKOr4/mann-i-20-aarene-doed-etter-fall-fra-fjerde-etasje-i-oslo) |
+| Drukningshendelse i Sognsvann med senere bekreftet dødsfall | 2026-06-27 | [VG · Hendelsen i Sognsvann 27.06.2026](https://www.vg.no/nyheter/i/JOvwGR/mulig-drukningsulykke-paa-sognsvann-redningshelikopter-paa-vei) · [NTB / VG · Dødsfall bekreftet 02.07.2026](https://www.vg.no/nyheter/i/n1mz7L/mannen-fra-sognsvann-er-doed) |
+
+- Sognsvann 2021: livstegn er dokumentert i meldingen. Endelig medisinsk utfall og samlet skadetall er ukjent. Ingen nullverdi for dødsfall er utledet fra manglende senere omtale.
+- Sognsvann 2026: hendelse 27. juni og publisert bekreftelse på dødsfall 2. juli er samlet i én oppføring med datert oppfølging. Bekreftelsesdatoen brukes ikke som dødsdato. Den tidlige kritiske skaden telles ikke som en ekstra person ved siden av den omkomne.
+- Bestum: de to skadde og de to sykehuspasientene er samme personer. Mulige indre skader i den tidlige meldingen brukes ikke som bekreftet alvorlig skadegrad.
+- Furuset: Politipuls gjengir politiets operative meldinger. Direktekilden lot seg ikke åpne ved kontroll. Dette kildetrinnet er synlig i hendelsen. «Avsluttet» i loggen brukes ikke som konklusjon om medisinsk utfall eller etterforskning.
+- Balkongulykken: mulig konstruksjonssvikt er en hypotese. Ingen fastslått ulykkesårsak eller rettslig ansvar er registrert.
+- Bislett: bare offentlig ingress og innledning er brukt. Det er ikke hentet tekst bak betalingsmur. Fallhendelsen er datert 6. juni; dødsfallet fremgår av oppdateringen 7. juni, uten sikkert dødstidspunkt i registeret.
+- Avventet kandidat: sjaktulykke ved Construction City i august 2024. Heismontørenes nettartikkel retter både sjakttype og fallhøyde, men bruker ulike ukedager. Et separat magasintreff peker på 14. august; magasinkilden lot seg ikke åpne. Kandidaten er ikke publisert som ferdig hendelse.
+- Dødsulykken på Snarøya i Bærum ble holdt utenfor Oslo-registeret. Oslo politidistrikt er ikke det samme som Oslo kommune.
+
+Neste arbeid: flere hverdagsulykker og historiske arbeidsulykker; avklare kandidatene; gjennomgå åpne Oslo-rapporter systematisk; bygge separate statistikkserier med dokumentert dekning før risikoberegning.

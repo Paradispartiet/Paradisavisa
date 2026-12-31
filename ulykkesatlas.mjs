@@ -11,8 +11,13 @@ status.textContent=rows.length+' hendelser i utvalget. '+(rows.length?'':'Ingen 
 for(const e of rows){
 const card=el('article');card.className='ua-card';
 card.id=e.id;
-card.append(el('p',e.date+' · '+e.category),el('h3',e.title),el('p',e.place),el('p',e.summary),el('p',e.followup),el('p',casualtyText(e)));
+card.append(el('p',e.date+' · '+[e.category,...(e.tags||[])].join(' · ')),el('h3',e.title),el('p',e.place),el('p',e.summary),el('p',e.followup),el('p',casualtyText(e)));
 if(e.casualtyNote)card.append(el('p',e.casualtyNote));
+if(e.timeline?.length){
+const heading=el('h4','Hendelse og oppfølging'),timeline=el('ol');
+for(const step of e.timeline){const li=el('li',step.date+' · '+step.label+' '),link=el('a','Kilde');link.href=step.sourceUrl;li.append(link);timeline.append(li);}
+card.append(heading,timeline);
+}
 card.append(el('p','Kilder kontrollert '+e.reviewedAt+'.'));
 for(const source of e.sources||[e.source]){const p=el('p'),link=el('a',source.title);link.href=source.url;p.append(link);card.append(p);}
 const self=el('a','Lenke til hendelsen');self.href='#'+e.id;card.append(self);
