@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "updated": "2026-12-31",
+  "coverage": "Første utvalg: tre banehendelser i Oslo, 2003–2010. Andre perioder og ulykkestyper er ikke kartlagt. Utvalget er ikke ulykkesstatistikk.",
+  "categories": [
+    "Trafikk og transport",
+    "Brann",
+    "Drukning",
+    "Fall",
+    "Arbeid",
+    "Forgiftning",
+    "Naturhendelser",
+    "Andre ulykker"
+  ],
+  "events": [
+    {
+      "id": "sjursoya-2003",
+      "date": "2003-02-17",
+      "title": "Tankbil og skiftetog kolliderte på Sjursøya",
+      "category": "Trafikk og transport",
+      "place": "Sjursøya oljeterminal",
+      "lat": 59.886,
+      "lng": 10.758,
+      "summary": "Havarikommisjonen dokumenterer et sammenstøt mellom en tankbil og et skiftetog på oljeterminalen.",
+      "followup": "Rapport 2004/10. Årsaksforhold og personskader er ikke innarbeidet i denne første registreringen.",
+      "report": "2004-10",
+      "killed": null,
+      "injured": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør, ikke oppmålt ulykkessted.",
+      "source": {
+        "title": "Statens havarikommisjon · 2004/10",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2004-10"
+      }
+    },
+    {
+      "id": "okern-2003",
+      "date": "2003-09-10",
+      "title": "Brann i T-banevogn på Økern",
+      "category": "Brann",
+      "place": "Økern stasjon",
+      "lat": 59.928,
+      "lng": 10.809,
+      "summary": "En T-banevogn brant på Økern stasjon på Grorudbanen.",
+      "followup": "Rapport 2004/07 anbefaler bedre varsling av brann og røyk, tydeligere kommunikasjon og gjennomgang av opplæringen. Tilrådingene er ikke en bekreftelse på gjennomførte tiltak.",
+      "report": "2004-07",
+      "killed": null,
+      "injured": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør, ikke oppmålt ulykkessted.",
+      "source": {
+        "title": "Statens havarikommisjon · 2004/07",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2004-07"
+      }
+    },
+    {
+      "id": "sydhavna-2010",
+      "date": "2010-03-24",
+      "title": "Vogner rullet ukontrollert fra Alnabru til Sydhavna",
+      "category": "Trafikk og transport",
+      "place": "Sydhavna / Sjursøya",
+      "lat": 59.883,
+      "lng": 10.758,
+      "summary": "Tomme containervogner rullet fra Alnabru til havna. Undersøkelsen fant svakheter i kommunikasjon og sikkerhetsbarrierer.",
+      "followup": "Rapport 2011/03 fremmet syv sikkerhetstilrådinger. Hendelsen gir alene ingen beregning av risiko ved å reise med tog.",
+      "report": "2011-03",
+      "killed": null,
+      "injured": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør, ikke oppmålt ulykkessted.",
+      "source": {
+        "title": "Statens havarikommisjon · 2011/03",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2011-03"
+      }
+    }
+  ],
+  "riskSeries": []
+}
