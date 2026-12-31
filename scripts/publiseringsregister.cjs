@@ -3,7 +3,7 @@
 const fs=require("node:fs"),path=require("node:path");
 const {kontrollerArtikkelkvalitet}=require("./artikkelkvalitet.cjs");
 const {finnLenkerTilUtkast}=require("./redaksjonelle-sperrer.cjs");
-const feeds=["Nyhetshjul.json","Nyhetshjul2.json","Kulturhjul.json","Sportshjul.json","kommentarer.json","Forskningshjul.json"];
+const feeds=["Nyhetshjul.json","Nyhetshjul2.json","Kulturhjul.json","Sportshjul.json","kommentarer.json","Forskningshjul.json","Psykohjul.json"];
 const keys=(o,allowed)=>o&&typeof o==="object"&&!Array.isArray(o)&&Object.keys(o).every(k=>allowed.includes(k));
 const date=s=>typeof s==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s;
 const str=s=>typeof s==="string"&&s.trim().length>0;

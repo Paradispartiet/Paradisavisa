@@ -14,6 +14,7 @@ const FEEDS = [
   ["Sportshjul.json", "Sport"],
   ["Kulturhjul.json", "Kultur"],
   ["Forskningshjul.json", "Forskning"],
+  ["Psykohjul.json", "Psyko"],
   ["Nyhetshjul.json", "Nyheter"],
   ["Nyhetshjul2.json", "Nyheter"],
   ["posts.json", "Artikkel"]
@@ -48,7 +49,7 @@ function oldList(filename, before, cwd = ROOT) {
     throw new Error("Mangler gyldig forrige commit – kan ikke identifisere nye saker sikkert");
   // Forskningsstrømmen ble innført etter at flere eksisterende commits var publisert.
   // Godta kun fraværet av akkurat den nye filen i en gyldig tidligere commit.
-  if(filename==="Forskningshjul.json"){
+  if(["Forskningshjul.json","Psykohjul.json"].includes(filename)){
     const found=cp.execFileSync("git",["ls-tree",before,"--",filename],{cwd,encoding:"utf8",stdio:["ignore","pipe","pipe"]}).trim();
     if(!found)return [];
   }

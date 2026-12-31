@@ -21,9 +21,9 @@
   <title>Paradisavisa</title>
   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,700;6..96,800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=44">
-<link rel="stylesheet" href="avisdesign.css?v=12">
+<link rel="stylesheet" href="avisdesign.css?v=13">
 <link rel="stylesheet" href="sprak.css">
-<script defer src="script.js?v=49"></script>
+<script defer src="script.js?v=50"></script>
 <link rel="stylesheet" href="kategoriatlas.css?v=2">
 </head>
 
@@ -67,6 +67,8 @@
         <a href="kultur.html">Kulturarkiv</a>
         <a href="sport.html">Sportsarkiv</a>
         <a href="forskning.html">Forskningsarkiv</a>
+        <a href="psyko.html">Forskning / Psyko</a>
+        <a href="sprak.html">Forskning / Språk</a>
         <a href="kulturkalender.html">Kulturkalender</a>
       </section>
       <section class="avis-menygruppe" aria-label="Atlasene">
@@ -90,7 +92,6 @@
         <h2 class="avis-menygruppe-tittel">Meninger</h2>
         <a href="index.html#kommentarer">Kommentarer</a>
         <a href="index.html#debatt">Debatt</a>
-        <a href="sprak.html">Språk og kommentar</a>
       </section>
       <section class="avis-menygruppe" aria-label="Redaksjonen">
         <h2 class="avis-menygruppe-tittel">Redaksjonen</h2>
@@ -156,6 +157,27 @@
     <p class="seksjonsinfo">Kildebelagte analyser, forskningsformidling og undersøkelser fra AHA Research og andre forskningsmiljøer.</p>
     <p class="seksjonsinfo" data-nyhetsstatus aria-live="polite">Henter publiseringsdatoer …</p>
     <div id="forskningshjul-grid"></div>
+    <section id="psyko" aria-labelledby="psyko-tittel" class="sprak-forside">
+      <div class="avis-seksjonshode">
+        <div class="avis-seksjonsidentitet">
+          <h3 id="psyko-tittel">Psyko</h3>
+        </div>
+        <a class="avis-seksjonslenke" href="psyko.html">Til Psykoseksjonen <span aria-hidden="true">→</span></a>
+      </div>
+      <p class="seksjonsinfo">Samtidens psykologiske dilemmaer – fra individ og relasjoner til kultur, institusjoner og samfunn.</p>
+      <div id="psykoartikler-grid"></div>
+    </section>
+    <section id="sprak" aria-labelledby="sprak-tittel" class="sprak-forside">
+      <div class="avis-seksjonshode">
+        <div class="avis-seksjonsidentitet">
+          <span class="avis-seksjonsmerke">Forskning / Språk</span>
+          <h3 id="sprak-tittel">Språk og kommentar</h3>
+        </div>
+        <a class="avis-seksjonslenke" href="sprak.html">Til språkseksjonen <span aria-hidden="true">→</span></a>
+      </div>
+      <p class="seksjonsinfo">Språkartikler, kommentarer, klisjeer og språklige avdekkinger av samtiden. <a href="nyhetsstats.html">Nyhetsstats – statistikk og presseanalyse</a>.</p>
+      <div id="sprakartikler-grid"></div>
+    </section>
   </section>
 
   <section id="kulturhjul" class="avis-seksjon" aria-labelledby="kultur-tittel">
@@ -172,16 +194,7 @@
     <p class="seksjonsinfo" data-nyhetsstatus>Henter publiseringsdatoer …</p>
 <p class="seksjonsinfo">Årslister: <a href="artikler/2026-12-08-filmaaret-2026-20261204.html">Film</a> · <a href="artikler/2026-12-22-musikkaaret-2026.html">Musikk – album og låter</a> · <a href="artikler/2026-12-27-litteraturaaret-2026.html">Litteraturåret 2026 – boklister</a></p>
 <div id="kulturhjul-grid"></div>
-    <section id="sprak" aria-labelledby="sprak-tittel" class="sprak-forside">
-      <div class="avis-seksjonshode">
-        <div class="avis-seksjonsidentitet">
-          <span class="avis-seksjonsmerke">Kultur / Språk</span>
-          <h3 id="sprak-tittel">Språk og kommentar</h3>
-        </div>
-        <a class="avis-seksjonslenke" href="sprak.html">Til språkseksjonen <span aria-hidden="true">→</span></a>
-      </div>
-      <p class="seksjonsinfo">Språkartikler, kommentarer, klisjeer og språklige avdekkinger av samtiden. <a href="nyhetsstats.html">Nyhetsstats – statistikk og presseanalyse</a>.</p>
-    </section>
+
   </section>
 
   <section class="avis-seksjon" id="oslo-og-kalender" aria-labelledby="oslo-kalender-tittel">

@@ -14,6 +14,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if (document.getElementById("sportshjul-grid")) loadSportshjul();
   if (document.getElementById("kulturhjul-grid")) loadKulturhjul();
   if (document.getElementById("forskningshjul-grid")) loadForskningshjul();
+  if (document.getElementById("psykoartikler-grid")) loadPsykoartikler();
   if (document.getElementById("sprakartikler-grid")) loadSprakartikler();
   if (document.getElementById("kommentarhjul-grid")) loadKommentarer();
   if (document.querySelector(".debatt-innlegg")) loadDebatt();
@@ -132,11 +133,11 @@ function loadCategoryArchive() {
   const containers = Array.from(document.querySelectorAll("[data-artikkelkategori]"));
   if (!containers.length) return;
   const type = containers[0].dataset.artikkelkategori;
-  if (!["nyheter", "kultur", "forskning"].includes(type)) return;
+  if (!["nyheter", "kultur", "forskning", "psyko"].includes(type)) return;
 
   const sources = type === "kultur"
     ? ["Kulturhjul.json"]
-    : type === "forskning" ? ["Forskningshjul.json"] : ["Nyhetshjul.json", "Nyhetshjul2.json"];
+    : type === "forskning" ? ["Forskningshjul.json"] : type === "psyko" ? ["Psykohjul.json"] : ["Nyhetshjul.json", "Nyhetshjul2.json"];
 
   Promise.all(sources.map(path =>
     fetch(path, { cache: "no-store" }).then(response => {
@@ -148,6 +149,8 @@ function loadCategoryArchive() {
     const items = groups.flat()
       .filter(x => x && x.url && x.title)
       .filter(x => type !== "forskning" || isResearchArticle(x))
+      .filter(x => type !== "kultur" || x.seksjon !== "sprak")
+      .filter(x => type !== "psyko" || /^artikler\/[a-z0-9-]+\.html$/.test(x.url))
       .filter(x => {
         if (seen.has(x.url)) return false;
         seen.add(x.url);
@@ -1503,6 +1506,8 @@ function loadArticleFeed(filename, gridId, geografi = null, section = null) {
         // Arkivartikler beholdes i strøm og register, men utelates fra forsiden.
         .filter(item => !document.body.classList.contains("avis-forside") || item.forside !== false)
         .filter(item => filename !== "Forskningshjul.json" || isResearchArticle(item))
+        .filter(item => gridId !== "kulturhjul-grid" || item.seksjon !== "sprak")
+        .filter(item => filename !== "Psykohjul.json" || /^artikler\/[a-z0-9-]+\.html$/.test(item.url))
         .filter(item => !geografi || item.geografi === geografi)
         .filter(item => !section || (item.seksjon === section && /^artikler\/[a-z0-9-]+\.html$/.test(item.url)))
         .sort((a,b)=>String(b.date||"").localeCompare(String(a.date||"")));
@@ -1546,6 +1551,7 @@ function loadNyhetshjul2() { return loadArticleFeed("Nyhetshjul2.json","nyhetshj
 function loadSportshjul() { return loadArticleFeed("Sportshjul.json","sportshjul-grid"); }
 function loadKulturhjul() { return loadArticleFeed("Kulturhjul.json","kulturhjul-grid"); }
 function loadForskningshjul() { return loadArticleFeed("Forskningshjul.json","forskningshjul-grid"); }
+function loadPsykoartikler() { return loadArticleFeed("Psykohjul.json","psykoartikler-grid"); }
 function loadSprakartikler() { return loadArticleFeed("Kulturhjul.json","sprakartikler-grid",null,"sprak"); }
 function loadKommentarer() { return loadArticleFeed("kommentarer.json","kommentarhjul-grid"); }
 

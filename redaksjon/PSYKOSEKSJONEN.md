@@ -1,6 +1,6 @@
 # Psykoseksjonen – redaksjonelt mandat (forslag V1)
 
-En selvstendig seksjon i Paradisavisa om samtidens psykologiske dilemmaer. Den undersøker hvordan menneskers tanker, følelser, handlinger og samvær formes av individuelle erfaringer, mellommenneskelige forhold, kultur, institusjoner, teknologier og tilfeldigheter.
+En underseksjon av Forskning i Paradisavisa om samtidens psykologiske dilemmaer. Den undersøker hvordan menneskers tanker, følelser, handlinger og samvær formes av individuelle erfaringer, mellommenneskelige forhold, kultur, institusjoner, teknologier og tilfeldigheter.
 
 ## Redaksjonell metode
 - Reelle: dokumenterte belastninger, konflikter og behov.
@@ -30,5 +30,5 @@ Bruk samme [artikkelstandard](ARTIKKELSTANDARD.md), [bildehåndbok](BILDEHANDBOK
 
 Første [tekstutkast](../utkast/2026-12-31/de-stive-ansiktene.md) er ikke publisert eller godkjent.
 
-## Teknisk plan (ikke aktivert)
-En egen seksjon, ikke en underseksjon av Kultur eller Forskning. Følg mønsteret til forskning.html og Forskningshjul.json: seksjonsside, arkiv, egen JSON-strøm, forsidehjul og entydig menyinngang. Før aktivering kontrolleres alle strømforbrukere i script.js, artikkelvalidering, publiseringsregister, cache, sitemap, radio og SoMe, slik at nye artikler ikke faller utenfor eksisterende kvalitetsporter. Ikke opprett offentlig tomt hjul før første individuelt godkjente artikkel er klar. Ingen endring av eksisterende artikler eller kategorier uten særskilt beslutning.
+## Teknisk plan (utviklingsgren, ikke publisert)
+Psyko og Språk ligger begge under Forskning. Psyko har egen underside, eget arkiv og JSON-strøm, og inngang fra Forskningsdelen på forsiden og menyen. Språk beholder historisk datakilde og artikkellenker, men vises under Forskning. Før aktivering kontrolleres alle strømforbrukere i script.js, artikkelvalidering, publiseringsregister, cache, sitemap, radio og SoMe, slik at nye artikler ikke faller utenfor eksisterende kvalitetsporter. Ikke opprett offentlig tomt hjul før første individuelt godkjente artikkel er klar. Ingen endring av eksisterende artikler eller kategorier uten særskilt beslutning.

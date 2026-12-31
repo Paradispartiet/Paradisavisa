@@ -55,6 +55,31 @@ const server=http.createServer((req,res)=>{
 });
 const check=(ok,what)=>{if(!ok){errors.push(what);console.error("AVVIK: "+what);}};
 // Språk er en offentlig underseksjon, men utkast skal ikke lekke inn i den.
+async function checkPsyko(page,base,label){
+  await page.goto(base+"/index.html",{waitUntil:"domcontentloaded"});
+  check(await page.locator("#forskningshjul #psyko").count()===1,label+": Psyko ligger ikke under Forskning");
+  check(await page.locator("#forskningshjul #sprak").count()===1,label+": Språk ligger ikke under Forskning");
+  check(await page.locator("#kulturhjul #sprak").count()===0,label+": Språk ligger fortsatt under Kultur");
+  await page.goto(base+"/forskning.html",{waitUntil:"domcontentloaded"});
+  check(await page.locator('main a[href="psyko.html"]').count()===1,label+": Forskning mangler Psyko-inngang");
+  check(await page.locator('main a[href="sprak.html"]').count()===1,label+": Forskning mangler Språk-inngang");
+  // Syntetiske kort brukes bare i en midlertidig nettleserrute. Utkast skal filtreres bort.
+  const feedURL="**/Psykohjul.json";
+  await page.route(feedURL,route=>route.fulfill({json:[
+    {title:"Syntetisk Psyko-test",url:"artikler/qa-psyko.html",excerpt:"Kun syntetisk nettlesertest",date:"2026-12-31"},
+    {title:"Ikke vis",url:"utkast/qa-psyko.html",date:"2026-12-31"}
+  ]}));
+  try {
+    await page.goto(base+"/psyko.html",{waitUntil:"domcontentloaded"});
+    const grid=page.locator('[data-artikkelkategori="psyko"]');
+    await grid.locator(".hjul-card").first().waitFor({timeout:12000});
+    check(await grid.locator(".hjul-card").count()===1,label+": Psyko filtrerer ikke utkast");
+    check(await grid.locator('a[href*="utkast/"]').count()===0,label+": utkastlekkasje fra Psyko");
+    check(await page.locator("main h1").textContent()==="Psyko",label+": feil Psyko-tittel");
+    const width=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth}));
+    check(width.width<=width.viewport+4,label+": horisontalt overløp i Psyko");
+  } finally { await page.unroute(feedURL); }
+}
 async function checkSprak(page,base,label){
   const culture=JSON.parse(fs.readFileSync(path.join(root,"Kulturhjul.json"),"utf8"));
   const published=culture.filter(x=>x?.seksjon==="sprak"&&/^artikler\/[a-z0-9-]+\.html$/.test(x.url||"")&&x.title);
@@ -1169,6 +1194,7 @@ async function run(){
         check((await page.locator("figure.av-hovedbilde figcaption").innerText()).includes("Peter Mydske/Stortinget"),label+": kreditering");
       }
       await checkSprak(page,base,label);
+      await checkPsyko(page,base,label);
       // Én løpende artikkelkø. Ingen mandag/onsdag/fredag-utgaver.
       await page.goto(base+"/utkast/index.html",{waitUntil:"domcontentloaded"});
       await page.locator(".katalog .sak").first().waitFor({timeout:12000});
@@ -1204,6 +1230,7 @@ async function run(){
     await ipad.route("https://fonts.googleapis.com/**",route=>route.abort());
     await ipad.route("https://fonts.gstatic.com/**",route=>route.abort());
     await checkSprak(ipadPage,base,"ipad");
+    await checkPsyko(ipadPage,base,"ipad");
     await ipad.close();
 
     const nojs=await browser.newContext({viewport:{width:390,height:844},javaScriptEnabled:false});

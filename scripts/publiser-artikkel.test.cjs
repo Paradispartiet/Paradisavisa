@@ -55,6 +55,7 @@ function fixture(options={}) {
   write(feedFile,"[]");
   write("Nyhetshjul2.json","[]");
   write("Kulturhjul.json","[]");
+  write("Psykohjul.json","[]");
   const webp=Buffer.from("UklGRjwAAABXRUJQVlA4IDAAAADQAQCdASoCAAIAAgA0JaACdLoB+AADsAD+8MQL/yC5YXXI1/8gP+QH/ID/+PIAAAA=","base64");
   const second=Buffer.from("UklGRjgAAABXRUJQVlA4ICwAAACQAQCdASoCAAIAAgA0JaACdLoAA5gA/vmTb/+QH/+QH/+QH/8gP+IXeyAwAA==","base64");
   if(options.webp)write(article.bilde,options.invalid?Buffer.from("invalid"):webp);
@@ -366,4 +367,14 @@ test("Historisk unntak gjelder bare dokumentert identitet, nye strømoppføringe
  const fresh={...old,id:"new",publisert_url:"artikler/new.html",publisert:true,godkjent:true,faktasjekk:"godkjent",kvalitetskontroll:{versjon:1}};
  assert.deepEqual(kontrollerNyStrompost(legacy,[fresh],{url:fresh.publisert_url}),[]);
  assert.equal(kontrollerNyStrompost(legacy,[{...fresh,godkjent:false}],{url:fresh.publisert_url}).length,1);
+});
+
+ test("Psyko-kommentar går til egen strøm, ikke kommentarhjulet",()=>{
+ const f=fixture({kategori:"Psyko · Kommentar"});
+ try{
+  const result=f.run(true);
+  assert.equal(result.status,0,result.stderr);
+  assert.equal(f.json("Psykohjul.json")[0].url,filename);
+  assert.deepEqual(f.json(feedFile),[]);
+ }finally{f.cleanup();}
 });
