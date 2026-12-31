@@ -1,10 +1,10 @@
 # Oslo U – Krimatlas
 
-Eget løpende arbeidsspor under Oslo U i Paradisavisa. Første versjon 31. desember 2026.
+Eget løpende arbeidsspor under Oslo U i Paradisavisa. Første versjon og andre innholdsbolk 31. desember 2026.
 
 ## Formål og ramme
 
-Kart og tidslinje over dokumenterte hendelser innenfor dagens Oslo, inkludert historiske Kristiania og Aker. Rammen er 1827–2026. Første datasett har 11 oppføringer; det er ikke full dekning av perioden. Første hendelse er fra nyttårsnatten 1834–1835.
+Kart og tidslinje over dokumenterte hendelser innenfor dagens Oslo, inkludert historiske Kristiania og Aker. Rammen er 1827–2026. Registeret har nå 17 oppføringer (11 i første bolk og 6 i andre bolk); det er ikke full dekning av perioden. Første hendelse er fra nyttårsnatten 1834–1835.
 
 Hendelser har varig ID og caseId. Hendelsestid holdes adskilt fra rettsoppfølging i timeline og legal. Fremtidige artikler skal kobles til samme caseId, slik at en sak kan følges gjennom flere artikler uten å registrere hovedhendelsen på nytt.
 
@@ -29,3 +29,9 @@ Kontroller senere rettsoppfølging før status endres. Legg artikler, kildeavvik
 ## Kontroll
 
 Kjør `node --test tests/krimatlas.test.mjs`. Kontroller også virkelig nettleser: tidslinje, søk, tomt resultat, tilbakeknapp, delbar lenke og kartlasting.
+
+## Bolk 2
+
+Seks nye oppføringer: Hans Jægers fengsling 1886, Albertine-beslaget 1886, spritslaget på Bygdøy 1923, Høyesteretts avgjørelse om Uten en tråd 1967, bankbokstyveriet 1978 og kunsttyveriet 1982. Kategorien Ytringsfrihet og sensur skiller kriminalisering av litteratur fra vold og tyveri. Jæger-markøren gjelder soning; Uten en tråd gjelder rettsoppgjøret. Albertine har bare byområdepunkt, fordi enkeltbeslag ikke er stedfestet.
+
+Kildeavvik: Nasjonalarkivet skiller mellom Jægers 80 dager i byretten og 60 i Høyesterett; dette er ikke motstridende tall. For kunsttyveriet 1982 angir Journalen gjenfinning etter to år og VG etter tre; ikke fastsett eksakt gjenfinningsår uten ytterligere kontroll. Unngå å slå fast individuelle gjerningspersoner eller gruppetilknytning ut fra et senere intervju. Bankbokssaken har bare delvis registrert rettsoppfølging. Ingen verdianslag eller påstander om eiernes penger tas med.
