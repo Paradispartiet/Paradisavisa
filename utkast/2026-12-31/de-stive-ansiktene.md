@@ -1,6 +1,6 @@
 # De stive ansiktene
 
-**Psykoseksjonen · Kommentar / essay · Til tekstgodkjenning, ikke til publisering**
+**Psykoseksjonen · Kommentar / essay · Tekst godkjent 31.12.2026 · Bildene til vurdering, ikke til publisering**
 
 **Når ansiktet ellers ligger stille, blir selv de minste krusningene synlige. Det paradoksale ved å forsøke å skjule sine reaksjoner er at de kanskje blir lettere å få øye på.**
 
