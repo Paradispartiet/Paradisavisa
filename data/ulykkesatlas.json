@@ -1,7 +1,7 @@
 {
-  "version": 2,
+  "version": 5,
   "updated": "2026-12-31",
-  "coverage": "14 dokumenterte hendelser i Oslo, 1858–2024: brann, transport, forgiftning og drukning. Store hull i tid, geografi og ulykkestyper. Utvalget er ikke ulykkesstatistikk.",
+  "coverage": "35 dokumenterte hendelser i Oslo, 1858–2026. Historiske branner, skred, transport, forgiftning, drukning, fall og arbeid. Også alvorlige hendelser uten personskade er med. Store hull gjenstår; utvalget er ikke fullstendig ulykkesstatistikk.",
   "categories": [
     "Trafikk og transport",
     "Brann",
@@ -81,6 +81,172 @@
       "casualtyNote": "Dødstallet følger byleksikonets oversikt. Skadetall er ikke registrert."
     },
     {
+      "id": "enga-brann-1888",
+      "date": "1888-01-09",
+      "title": "Bygårdsbrann ved Ruseløkkveien",
+      "category": "Brann",
+      "place": "Tidligere Engens gate / Ruseløkkveien",
+      "lat": 59.914,
+      "lng": 10.728,
+      "summary": "Byleksikonet omtaler en brann i en bygård med tre omkomne og ti skadde.",
+      "followup": "Brannårsaken og senere oppfølging er ikke avklart i denne registreringen. Oppføringen fastslår ikke om brannen var utilsiktet.",
+      "source": {
+        "title": "Oslo byleksikon · Branner",
+        "url": "https://oslobyleksikon.no/side/Branner",
+        "type": "historisk oppslagsverk",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Oslo byleksikon · Branner",
+          "url": "https://oslobyleksikon.no/side/Branner",
+          "type": "historisk oppslagsverk",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": 3,
+      "injured": 10,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør etter kildens stedsnavn, ikke oppmålt åsted.",
+      "classification": "Historisk hendelse dokumentert i åpen kilde",
+      "casualtyNote": "Tallene er fra byleksikonets historiske oversikt. Skadegrad er ikke oppgitt."
+    },
+    {
+      "id": "kongens-gate-brann-1903",
+      "date": "1903-09-15",
+      "title": "Brann i Kongens gate 20",
+      "category": "Brann",
+      "place": "Kongens gate 20, Kvadraturen",
+      "lat": 59.911,
+      "lng": 10.743,
+      "summary": "En brann som startet i en skotøybutikk krevde ifølge byleksikonet ti liv.",
+      "followup": "Brannårsaken og senere oppfølging er ikke avklart i denne registreringen. Oppføringen fastslår ikke om brannen var utilsiktet.",
+      "source": {
+        "title": "Oslo byleksikon · Branner",
+        "url": "https://oslobyleksikon.no/side/Branner",
+        "type": "historisk oppslagsverk",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Oslo byleksikon · Branner",
+          "url": "https://oslobyleksikon.no/side/Branner",
+          "type": "historisk oppslagsverk",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": 10,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør etter kildens stedsnavn, ikke oppmålt åsted.",
+      "classification": "Historisk hendelse dokumentert i åpen kilde"
+    },
+    {
+      "id": "eilert-sundts-brann-1922",
+      "date": "1922-06-16",
+      "title": "Boligbrann i Eilert Sundts gate",
+      "category": "Brann",
+      "place": "Eilert Sundts gate 31, omtrentlig område",
+      "lat": 59.924,
+      "lng": 10.715,
+      "summary": "Byleksikonet registrerer fem døde og én skadd etter boligbrannen.",
+      "followup": "Brannårsaken og senere oppfølging er ikke avklart i denne registreringen. Oppføringen fastslår ikke om brannen var utilsiktet.",
+      "source": {
+        "title": "Oslo byleksikon · Branner",
+        "url": "https://oslobyleksikon.no/side/Branner",
+        "type": "historisk oppslagsverk",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Oslo byleksikon · Branner",
+          "url": "https://oslobyleksikon.no/side/Branner",
+          "type": "historisk oppslagsverk",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": 5,
+      "injured": 1,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør etter kildens stedsnavn, ikke oppmålt åsted.",
+      "classification": "Historisk hendelse dokumentert i åpen kilde",
+      "casualtyNote": "Historiske skadeopplysninger; alvorlighetsgraden for den skadde er ikke spesifisert."
+    },
+    {
+      "id": "lodalen-skred-1925",
+      "date": "1925-01-29",
+      "title": "Leirskred i Lodalen i 1925",
+      "category": "Naturhendelser",
+      "place": "Lodalen langs Alna, omtrentlig område",
+      "lat": 59.902,
+      "lng": 10.787,
+      "summary": "Byleksikonets skredoversikt daterer et skred i Lodalen til 29. januar 1925.",
+      "followup": "Kilden knytter skredet til utgraving for jernbanen. Denne runden har ikke kontrollert opprinnelige undersøkelser eller personskader.",
+      "source": {
+        "title": "Oslo byleksikon · Kvikkleireskred",
+        "url": "https://oslobyleksikon.no/side/Kvikkleireskred",
+        "type": "historisk oppslagsverk",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Oslo byleksikon · Kvikkleireskred",
+          "url": "https://oslobyleksikon.no/side/Kvikkleireskred",
+          "type": "historisk oppslagsverk",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": null,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør etter kildens stedsnavn, ikke oppmålt åsted.",
+      "classification": "Historisk hendelse dokumentert i åpen kilde",
+      "casualtyNote": "Manglende personskadetall betyr ukjent, ikke null.",
+      "causeStatus": "Utgraving omtalt i historisk oversikt; primærundersøkelse ikke kontrollert"
+    },
+    {
+      "id": "lodalen-skred-1927",
+      "date": "1927-04-28",
+      "title": "Leirskred i Lodalen i 1927",
+      "category": "Naturhendelser",
+      "place": "Lodalen langs Alna, omtrentlig område",
+      "lat": 59.902,
+      "lng": 10.787,
+      "summary": "En egen skredhendelse er datert til 28. april 1927 i byleksikonet.",
+      "followup": "Løpende tekst peker på elveerosjon, mens tabellen omtaler årsaken som usikker. Årsaken beholdes derfor som uavklart i registeret.",
+      "source": {
+        "title": "Oslo byleksikon · Kvikkleireskred",
+        "url": "https://oslobyleksikon.no/side/Kvikkleireskred",
+        "type": "historisk oppslagsverk",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Oslo byleksikon · Kvikkleireskred",
+          "url": "https://oslobyleksikon.no/side/Kvikkleireskred",
+          "type": "historisk oppslagsverk",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": null,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør etter kildens stedsnavn, ikke oppmålt åsted.",
+      "classification": "Historisk hendelse dokumentert i åpen kilde",
+      "casualtyNote": "Personskader er ikke oppgitt i det gjennomgåtte kildegrunnlaget.",
+      "causeStatus": "Ulik årsaksformulering i kildens tekst og tabell"
+    },
+    {
       "id": "hegdehaugsveien-1938",
       "date": "1938-11-06",
       "title": "Brannkatastrofen i Hegdehaugsveien 32",
@@ -148,6 +314,94 @@
       "countStatus": "Kildebelagte enkelthendelser; ikke fullstendig statistikk."
     },
     {
+      "id": "bekkelaget-skred-1953",
+      "date": "1953-10-07",
+      "title": "Bekkelagsskredet rammet vei og jernbane",
+      "category": "Naturhendelser",
+      "place": "Mosseveien sør for tidligere Bekkelaget stasjon",
+      "lat": 59.88,
+      "lng": 10.775,
+      "summary": "Et leirskred rammet både Mosseveien og Østfoldbanen. Oppslagsverkene oppgir fem døde.",
+      "followup": "Byleksikonet beskriver fire dødsfall i bussen og én togpassasjer som døde av hjertestans. Kilden peker på belastningen fra vei- og jernbanefyllingen; registreringen er ikke en vurdering av dagens skredfare.",
+      "source": {
+        "title": "Oslo byleksikon · Bekkelagsskredet",
+        "url": "https://oslobyleksikon.no/side/Bekkelagsskredet",
+        "type": "historisk oppslagsverk",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Oslo byleksikon · Bekkelagsskredet",
+          "url": "https://oslobyleksikon.no/side/Bekkelagsskredet",
+          "type": "historisk oppslagsverk",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "title": "Store norske leksikon · Bekkelagsraset",
+          "url": "https://snl.no/Bekkelagsraset",
+          "type": "fagredigert oppslagsverk",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": 5,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør etter kildens stedsnavn, ikke oppmålt åsted.",
+      "classification": "Historisk hendelse dokumentert i åpen kilde",
+      "tags": [
+        "Trafikk og transport"
+      ],
+      "casualtyNote": "Fem er kildenes samlede dødstall: fire i bussen og én togpassasjer. Dette skal ikke fremstilles som fem direkte skredskadde. Samlet antall øvrige skadde er ukjent.",
+      "casualtyBreakdown": [
+        {
+          "count": 4,
+          "description": "Omkom i bussen",
+          "sourceUrl": "https://oslobyleksikon.no/side/Bekkelagsskredet"
+        },
+        {
+          "count": 1,
+          "description": "Togpassasjer med hjertestans, ifølge kilden",
+          "sourceUrl": "https://oslobyleksikon.no/side/Bekkelagsskredet"
+        }
+      ],
+      "causeStatus": "Historisk kildevurdering; ikke en ny geoteknisk analyse"
+    },
+    {
+      "id": "ulven-hovinbekken-skred-1957",
+      "date": "1957-06-04",
+      "title": "Leirskred ved Ulvenveien og Hovinbekken",
+      "category": "Naturhendelser",
+      "place": "Ulvenveien / Hovinbekken, område mot Brobekkveien",
+      "lat": 59.932,
+      "lng": 10.82,
+      "summary": "Et skred ødela blant annet høyspentmaster og ledninger nær Hovinbekken, ifølge byleksikonet.",
+      "followup": "Hendelsen er datert 4. juni 1957. Personskader og senere sikringstiltak er ikke fastslått i denne registreringen.",
+      "source": {
+        "title": "Oslo byleksikon · Kvikkleireskred",
+        "url": "https://oslobyleksikon.no/side/Kvikkleireskred",
+        "type": "historisk oppslagsverk",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Oslo byleksikon · Kvikkleireskred",
+          "url": "https://oslobyleksikon.no/side/Kvikkleireskred",
+          "type": "historisk oppslagsverk",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": null,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør etter kildens stedsnavn, ikke oppmålt åsted.",
+      "classification": "Historisk hendelse dokumentert i åpen kilde",
+      "casualtyNote": "Materielle skader er dokumentert. Det er ikke grunnlag for å sette personskadetallet til null."
+    },
+    {
       "id": "stromsveien-1958",
       "date": "1958-08-02",
       "title": "Trikkebrannen i Strømsveien",
@@ -206,6 +460,109 @@
       }
     },
     {
+      "id": "nordstrand-togulykke-1993",
+      "date": "1993-10-03",
+      "title": "Togulykken ved Nordstrand stasjon",
+      "category": "Trafikk og transport",
+      "place": "Nordstrand stasjon, omtrentlig område",
+      "lat": 59.863,
+      "lng": 10.785,
+      "summary": "Et lokaltog og et lokomotiv kolliderte ved Nordstrand stasjon. SNL oppgir fem omkomne.",
+      "followup": "Denne oppføringen dokumenterer sted, dato og dødstall fra den åpne oversikten. Samlet skadetall, årsaksutredning og rettsoppfølging gjenstår å kontrollere.",
+      "source": {
+        "title": "Store norske leksikon · Jernbaneulykke",
+        "url": "https://snl.no/jernbaneulykke",
+        "type": "fagredigert oppslagsverk",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Store norske leksikon · Jernbaneulykke",
+          "url": "https://snl.no/jernbaneulykke",
+          "type": "fagredigert oppslagsverk",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": 5,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør etter kildens stedsnavn, ikke oppmålt åsted.",
+      "classification": "Historisk hendelse dokumentert i åpen kilde",
+      "casualtyNote": "Fem omkomne er dokumentert i oppslagsverket. Skadetall er ikke innarbeidet."
+    },
+    {
+      "id": "skoyen-togkollisjon-1999",
+      "date": "1999-01-27",
+      "title": "Tog kjørte inn i stillestående tog på Skøyen",
+      "category": "Trafikk og transport",
+      "place": "Skøyen stasjon, omtrentlig område",
+      "lat": 59.922,
+      "lng": 10.679,
+      "summary": "VG meldte om en kollisjon ved Skøyen stasjon der to personer ble lettere skadet.",
+      "followup": "Hendelsesdatoen følger artikkelens opprinnelige publisering 27. januar 1999 og omtalen av «i dag». Den tekniske oppdateringsdatoen i 2003 er ikke brukt som ulykkesdato.",
+      "source": {
+        "title": "VG · Togkollisjon på Skøyen 27.01.1999",
+        "url": "https://www.vg.no/nyheter/i/wEPMzn/togkollisjon-paa-skoeyen-i-oslo",
+        "type": "åpent nyhetsreferat",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "VG · Togkollisjon på Skøyen 27.01.1999",
+          "url": "https://www.vg.no/nyheter/i/wEPMzn/togkollisjon-paa-skoeyen-i-oslo",
+          "type": "åpent nyhetsreferat",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": null,
+      "injured": 2,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør etter kildens stedsnavn, ikke oppmålt åsted.",
+      "classification": "Historisk hendelse dokumentert i åpen kilde",
+      "casualtyNote": "To lettere skadde er oppgitt i meldingen. Endelig oppfølging og samlet dødstall er ikke kontrollert her.",
+      "dateBasis": "Opprinnelig publisering 27.01.1999 med omtale av samme dags hendelse, ikke oppdateringsdato 25.02.2003."
+    },
+    {
+      "id": "nationaltheatret-lokomotiv-2002",
+      "date": "2002-08-09",
+      "title": "Eksplosjon i lokomotiv i Oslotunnelen",
+      "category": "Brann",
+      "place": "Oslotunnelen ved Nationaltheatret stasjon",
+      "lat": 59.915,
+      "lng": 10.731,
+      "summary": "Havarikommisjonen dokumenterer en eksplosjon i et godstoglokomotiv ved Nationaltheatret. Hendelsen er en annen enn flytogbrannen i 2009.",
+      "followup": "Rapport 2004/05 har syv sikkerhetstilrådinger, blant annet om sikkerhetsstyring og lokomotivets spenningsregulator. Personskader er ikke avklart fra nettsiden i denne registreringen.",
+      "source": {
+        "title": "Statens havarikommisjon · Bane 2004/05",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2004-05",
+        "type": "offentlig granskningsrapport",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Statens havarikommisjon · Bane 2004/05",
+          "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2004-05",
+          "type": "offentlig granskningsrapport",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": null,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør basert på rapportens stedsbeskrivelse, ikke oppmålt åsted.",
+      "classification": "Dokumentert banehendelse",
+      "tags": [
+        "Trafikk og transport"
+      ],
+      "casualtyNote": "Manglende skadetall er ikke en bekreftelse på at ingen ble skadet."
+    },
+    {
       "id": "sjursoya-2003",
       "date": "2003-02-17",
       "title": "Tankbil og skiftetog kolliderte på Sjursøya",
@@ -237,6 +594,48 @@
       "hospitalTreated": null
     },
     {
+      "id": "skullerud-avstigning-2003",
+      "date": "2003-06-09",
+      "title": "Avstigningsulykke på Skullerud T-banestasjon",
+      "category": "Trafikk og transport",
+      "place": "Skullerud T-banestasjon",
+      "lat": 59.866,
+      "lng": 10.839,
+      "summary": "En reisende ble truffet av dørene og falt på plattformen. Reisefølgets hånd ble sittende fast til toget kom til neste stasjon.",
+      "followup": "Rapport 2004/04 dokumenterer skade hos mannen og anbefaler bedre avgangsprosedyrer, stasjonsopphold og dørsystem. Samlet antall skadde er ikke fastsatt her.",
+      "source": {
+        "title": "Statens havarikommisjon · Bane 2004/04",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2004-04",
+        "type": "offentlig granskningsrapport",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Statens havarikommisjon · Bane 2004/04",
+          "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2004-04",
+          "type": "offentlig granskningsrapport",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "title": "SHK · Bane 2004/04, PDF side 1–2",
+          "url": "https://havarikommisjonen.no/skullerud_090603-pdf?attach=1&pid=Native-ContentFile-File",
+          "type": "granskningsrapport, PDF",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": null,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør basert på rapportens stedsbeskrivelse, ikke oppmålt åsted.",
+      "classification": "Dokumentert banehendelse",
+      "tags": [
+        "Fall"
+      ],
+      "casualtyNote": "PDF-rapporten beskriver én skadd mann. Det er ikke fastsatt om andre involverte fikk fysiske skader; samlet skadetall står derfor ukjent."
+    },
+    {
       "id": "okern-2003",
       "date": "2003-09-10",
       "title": "Brann i T-banevogn på Økern",
@@ -266,6 +665,94 @@
       "classification": "Ulykke",
       "seriouslyInjured": null,
       "hospitalTreated": null
+    },
+    {
+      "id": "rosenhoff-trikk-2004",
+      "date": "2004-07-08",
+      "title": "Løpsk trikk og sviktende nødåpning",
+      "category": "Trafikk og transport",
+      "place": "Trondheimsveien / Rosenhoffgata, ifølge PDF-rapporten",
+      "lat": 59.928,
+      "lng": 10.775,
+      "summary": "Trikken trillet bakover ved teknisk svikt. Passasjerene kunne først ikke åpne dørene. PDF-rapporten oppgir ingen personskader.",
+      "followup": "Dette er en alvorlig jernbanehendelse, ikke en registrert personskadeulykke. Rapport 2004/15 tar opp uavhengig nødåpning. PDF-faktadelen og nettsidens stedstabell peker på ulike kryss.",
+      "source": {
+        "title": "Statens havarikommisjon · Bane 2004/15",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2004-15",
+        "type": "offentlig granskningsrapport",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Statens havarikommisjon · Bane 2004/15",
+          "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2004-15",
+          "type": "offentlig granskningsrapport",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "title": "SHK · Bane 2004/15, PDF side 1–2",
+          "url": "https://havarikommisjonen.no/trikk_trondheimsvn-pdf?attach=1&pid=Native-ContentFile-File",
+          "type": "granskningsrapport, PDF",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": 0,
+      "injured": 0,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Områdemarkøren følger PDF-rapportens Rosenhoffgata. Nettsidens faktatabell oppgir Hausmannsgate; stedsavviket er bevart som kildeavvik.",
+      "classification": "Alvorlig jernbanehendelse uten personskade",
+      "casualtyNote": "Null personskader er uttrykkelig oppgitt i PDF-rapportens faktadel. Det er ikke utledet fra manglende nyhetsomtale.",
+      "locationConflict": {
+        "preferredSourceUrl": "https://havarikommisjonen.no/trikk_trondheimsvn-pdf?attach=1&pid=Native-ContentFile-File",
+        "observations": [
+          {
+            "label": "Trondheimsveien ved Rosenhoffgata",
+            "sourceUrl": "https://havarikommisjonen.no/trikk_trondheimsvn-pdf?attach=1&pid=Native-ContentFile-File"
+          },
+          {
+            "label": "Hausmannsgate / Trondheimsveien",
+            "sourceUrl": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2004-15"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nationaltheatret-flytogbrann-2009",
+      "date": "2009-06-07",
+      "title": "Brann i flytog på Nationaltheatret",
+      "category": "Brann",
+      "place": "Nationaltheatret stasjon",
+      "lat": 59.915,
+      "lng": 10.731,
+      "summary": "Et flytog var tømt for reisende da en brann ble oppdaget. Rapportens sammendrag oppgir at hendelsen ikke førte til personskader.",
+      "followup": "Rapport 2010/02 knytter brannstarten til en monitor og beskriver røykspredning via ventilasjonen. Fire tilrådinger gjelder fareidentifikasjon, varsling og opplæring.",
+      "source": {
+        "title": "Statens havarikommisjon · Bane 2010/02",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2010-02",
+        "type": "offentlig granskningsrapport",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Statens havarikommisjon · Bane 2010/02",
+          "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2010-02",
+          "type": "offentlig granskningsrapport",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": 0,
+      "injured": 0,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør basert på rapportens stedsbeskrivelse, ikke oppmålt åsted.",
+      "classification": "Dokumentert banehendelse",
+      "tags": [
+        "Trafikk og transport"
+      ],
+      "casualtyNote": "Ingen personskader er uttrykkelig oppgitt i rapportens nettsammendrag."
     },
     {
       "id": "sydhavna-2010",
@@ -436,6 +923,86 @@
       "causeStatus": "Mest sannsynlig årsak ifølge granskning"
     },
     {
+      "id": "brynsbakken-lokomotiv-2018",
+      "date": "2018-05-29",
+      "title": "Lokomotivbrann i Brynsbakken",
+      "category": "Brann",
+      "place": "Brynsbakken, innkjøringsområde til Oslo S",
+      "lat": 59.906,
+      "lng": 10.786,
+      "summary": "En eksplosjon i spenningsregulatoren førte til brann i godstoglokomotivet. Toget sto på åpen linje i Brynsbakken.",
+      "followup": "Rapport 2019/03 avklarte ikke den utløsende årsaken og anbefaler forebyggende tiltak. Tittel, sammendrag og faktadel daterer hendelsen til 29. mai; en tilrådingstekst oppgir 21. mai.",
+      "source": {
+        "title": "Statens havarikommisjon · Bane 2019/03",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2019-03",
+        "type": "offentlig granskningsrapport",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Statens havarikommisjon · Bane 2019/03",
+          "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2019-03",
+          "type": "offentlig granskningsrapport",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": null,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Omtrentlig områdemarkør basert på rapportens stedsbeskrivelse, ikke oppmålt åsted.",
+      "classification": "Dokumentert banehendelse",
+      "tags": [
+        "Trafikk og transport"
+      ],
+      "causeStatus": "Utløsende årsak ikke fastslått i granskningen",
+      "casualtyNote": "Nettsammendraget gir ikke et samlet personskadetall. Null er derfor ikke registrert.",
+      "dateConflict": {
+        "preferred": "2018-05-29",
+        "note": "Tittel, sammendrag og faktadel sier 29. mai 2018; en tilrådingstekst sier 21. mai.",
+        "sourceUrl": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2019-03"
+      }
+    },
+    {
+      "id": "lilleaker-feiebil-2020",
+      "date": "2020-05-06",
+      "title": "Feiebil veltet under arbeid i Lilleakerveien",
+      "category": "Arbeid",
+      "place": "Lilleakerveien, omtrentlig område",
+      "lat": 59.922,
+      "lng": 10.636,
+      "summary": "Føreren kom i klem under en veltet feiebil og omkom. Politiet opplyste at omstendighetene var uklare.",
+      "followup": "Kildemeldingen dokumenterer dødsfallet. Senere granskning, årsaksavklaring og rettslig oppfølging er ikke innarbeidet.",
+      "source": {
+        "title": "NTB / Dagsavisen · Arbeidsulykke i Lilleakerveien 06.05.2020",
+        "url": "https://www.dagsavisen.no/nyheter/mann-omkom-i-arbeidsulykke-i-oslo/4595396",
+        "type": "åpent nyhetsreferat",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "NTB / Dagsavisen · Arbeidsulykke i Lilleakerveien 06.05.2020",
+          "url": "https://www.dagsavisen.no/nyheter/mann-omkom-i-arbeidsulykke-i-oslo/4595396",
+          "type": "åpent nyhetsreferat",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": 1,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Redaksjonell områdemarkør basert på kildens stedsnavn. Ikke oppmålt ulykkessted eller privat inngang.",
+      "classification": "Ulykke ifølge tilgjengelig kildemelding",
+      "countStatus": "Kildebelagt enkelthendelse; ikke fullstendig statistikk.",
+      "tags": [
+        "Trafikk og transport"
+      ],
+      "causeStatus": "Ikke avklart i kilden",
+      "casualtyNote": "Dødsfallet ble bekreftet på stedet. Samlet skadetall er ikke oppgitt i registreringen."
+    },
+    {
       "id": "grottefest-2020",
       "date": "2020-08-30",
       "title": "Kullosforgiftning under grottefesten",
@@ -472,6 +1039,40 @@
       "relatedEventKey": "grottefest-2020"
     },
     {
+      "id": "sognsvann-redning-2021",
+      "date": "2021-07-04",
+      "title": "Mann reddet etter å ha vært under vann i Sognsvann",
+      "category": "Drukning",
+      "place": "Sørenden av Sognsvann, område ved badeplassen",
+      "lat": 59.97,
+      "lng": 10.728,
+      "summary": "En person ble hentet opp fra vannet og fikk gjenopplivning. Politiets siste opplysning til VårtOslo var at han pustet og var bevisst.",
+      "followup": "Kilden beskriver tilstanden samme kveld. Senere medisinsk utfall er ikke kontrollert; hendelsen skal ikke regnes som et dokumentert dødsfall.",
+      "source": {
+        "title": "VårtOslo · Redning i Sognsvann 04.07.2021",
+        "url": "https://www.vartoslo.no/bydel-nordre-aker-eirik-sandnes-oslo-politidistrikt/mann-i-slutten-av-20-arene-reddet-fra-a-drukne-i-sognsvann/312093",
+        "type": "åpent nyhetsreferat",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "VårtOslo · Redning i Sognsvann 04.07.2021",
+          "url": "https://www.vartoslo.no/bydel-nordre-aker-eirik-sandnes-oslo-politidistrikt/mann-i-slutten-av-20-arene-reddet-fra-a-drukne-i-sognsvann/312093",
+          "type": "åpent nyhetsreferat",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": null,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Redaksjonell områdemarkør basert på kildens stedsnavn. Ikke oppmålt ulykkessted eller privat inngang.",
+      "classification": "Ulykke ifølge tilgjengelig kildemelding",
+      "countStatus": "Kildebelagt enkelthendelse; ikke fullstendig statistikk.",
+      "casualtyNote": "Redning med kjent livstegn i meldingen. Verken samlet skadetall, sykehusinnleggelse eller endelig utfall er dokumentert her."
+    },
+    {
       "id": "sognsvann-2024",
       "date": "2024-08-01",
       "title": "Dødsulykke i Sognsvann",
@@ -503,14 +1104,217 @@
       "locationPrecision": "Redaksjonell områdemarkør ut fra stedsnavnet; ikke oppmålt ulykkessted.",
       "classification": "Ulykke",
       "countStatus": "Kildebelagte enkelthendelser; ikke fullstendig statistikk."
+    },
+    {
+      "id": "bestum-stillas-2024",
+      "date": "2024-08-17",
+      "title": "To personer falt fra stillas ved Bestum skole",
+      "category": "Fall",
+      "place": "Bestum skole, omtrentlig område",
+      "lat": 59.925,
+      "lng": 10.654,
+      "summary": "To personer falt under arbeid ved skolen. Politiet opplyste at begge var skadet og ble kjørt til sykehus.",
+      "followup": "Opplysningene gjelder hendelsesdagen. Mulige indre skader var en mistanke, ikke bekreftede diagnoser; endelig skadegrad er ikke registrert.",
+      "source": {
+        "title": "VårtOslo · Arbeidsulykke på Bestum skole 17.08.2024",
+        "url": "https://www.vartoslo.no/bydel-ullern/arbeidsulykke-pa-bestum-skole-falt-fire-meter-ned-fra-stilas/601442",
+        "type": "åpent nyhetsreferat",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "VårtOslo · Arbeidsulykke på Bestum skole 17.08.2024",
+          "url": "https://www.vartoslo.no/bydel-ullern/arbeidsulykke-pa-bestum-skole-falt-fire-meter-ned-fra-stilas/601442",
+          "type": "åpent nyhetsreferat",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": null,
+      "injured": 2,
+      "seriouslyInjured": null,
+      "hospitalTreated": 2,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Redaksjonell områdemarkør basert på kildens stedsnavn. Ikke oppmålt ulykkessted eller privat inngang.",
+      "classification": "Ulykke ifølge tilgjengelig kildemelding",
+      "countStatus": "Kildebelagt enkelthendelse; ikke fullstendig statistikk.",
+      "tags": [
+        "Arbeid"
+      ],
+      "casualtyNote": "De samme to personene inngår både i skadetallet og behandlingsantallet. Tallene skal ikke summeres.",
+      "timeline": [
+        {
+          "date": "2024-08-17",
+          "label": "To skadde brakt til sykehus; politiet oppretter sak.",
+          "sourceUrl": "https://www.vartoslo.no/bydel-ullern/arbeidsulykke-pa-bestum-skole-falt-fire-meter-ned-fra-stilas/601442"
+        }
+      ]
+    },
+    {
+      "id": "furuset-klemulykke-2024",
+      "date": "2024-12-03",
+      "title": "Klemulykke under lastebil på Furuset",
+      "category": "Arbeid",
+      "place": "Furuset, bydel Alna",
+      "lat": 59.94,
+      "lng": 10.898,
+      "summary": "Politiet meldte at en person var frigjort etter en arbeidsulykke under en lastebil. Personen ble kjørt til sykehus med skader.",
+      "followup": "Politiets meldinger er lest via Politipuls. Direktekilden var utilgjengelig ved kontroll. Loggens status «avsluttet» gjelder det operative oppdraget, ikke etterforskning eller medisinsk sluttstatus.",
+      "source": {
+        "title": "Politipuls · Politiets meldinger fra Furuset 03.12.2024",
+        "url": "https://politipuls.no/hendelse/24dlml/",
+        "type": "videreformidlet politilogg",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Politipuls · Politiets meldinger fra Furuset 03.12.2024",
+          "url": "https://politipuls.no/hendelse/24dlml/",
+          "type": "videreformidlet politilogg",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": null,
+      "injured": 1,
+      "seriouslyInjured": null,
+      "hospitalTreated": 1,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Redaksjonell områdemarkør basert på kildens stedsnavn. Ikke oppmålt ulykkessted eller privat inngang.",
+      "classification": "Ulykke ifølge tilgjengelig kildemelding",
+      "countStatus": "Kildebelagt enkelthendelse; ikke fullstendig statistikk.",
+      "casualtyNote": "Skadegrad og senere utfall er ikke bekreftet. Personen er den samme i skade- og behandlingsantallet.",
+      "sourceAccess": "Politipuls gjengir politiets logg under NLOD; direkte Politiloggen-side var utilgjengelig ved kontroll."
+    },
+    {
+      "id": "st-hanshaugen-balkong-2026",
+      "date": "2026-05-07",
+      "title": "Dødsulykke under gulvarbeid på balkong",
+      "category": "Fall",
+      "place": "St. Hanshaugen, omtrentlig område",
+      "lat": 59.927,
+      "lng": 10.74,
+      "summary": "En person falt fra en balkong under gulvarbeid og omkom. Politiet ba om at andre balkonger i sameiet ble stengt.",
+      "followup": "Konstruksjonssvikt var omtalt som en hypotese. Årsaken er ikke fastslått i registeret, og senere undersøkelser er ikke innarbeidet.",
+      "source": {
+        "title": "Aftenposten · Fallulykke på St. Hanshaugen 07.05.2026",
+        "url": "https://www.aftenposten.no/oslo/i/m05BPL/person-doed-etter-fallulykke-i-oslo",
+        "type": "åpent nyhetsreferat",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Aftenposten · Fallulykke på St. Hanshaugen 07.05.2026",
+          "url": "https://www.aftenposten.no/oslo/i/m05BPL/person-doed-etter-fallulykke-i-oslo",
+          "type": "åpent nyhetsreferat",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": 1,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Redaksjonell områdemarkør basert på kildens stedsnavn. Ikke oppmålt ulykkessted eller privat inngang.",
+      "classification": "Ulykke ifølge tilgjengelig kildemelding",
+      "countStatus": "Kildebelagt enkelthendelse; ikke fullstendig statistikk.",
+      "tags": [
+        "Arbeid"
+      ],
+      "causeStatus": "Hypotese omtalt, ikke fastslått årsak",
+      "casualtyNote": "Én omkommet ifølge meldingen. Privat adresse vises ikke."
+    },
+    {
+      "id": "bislett-fall-2026",
+      "date": "2026-06-06",
+      "title": "Dødsfall etter fall fra vindu på Bislett",
+      "category": "Fall",
+      "place": "Bislett, omtrentlig område",
+      "lat": 59.925,
+      "lng": 10.734,
+      "summary": "En person døde etter fall fra et vindu. Politiet beskrev hendelsen som en ulykke.",
+      "followup": "Registreringen bygger bare på åpent tilgjengelig ingress og innledning. Senere etterforskningsopplysninger er ikke kontrollert; privat adresse vises ikke.",
+      "source": {
+        "title": "Aftenposten · Fallulykke på Bislett 06.06.2026",
+        "url": "https://www.aftenposten.no/norge/i/wrKOr4/mann-i-20-aarene-doed-etter-fall-fra-fjerde-etasje-i-oslo",
+        "type": "åpen ingress",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "Aftenposten · Fallulykke på Bislett 06.06.2026",
+          "url": "https://www.aftenposten.no/norge/i/wrKOr4/mann-i-20-aarene-doed-etter-fall-fra-fjerde-etasje-i-oslo",
+          "type": "åpen ingress",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": 1,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Redaksjonell områdemarkør basert på kildens stedsnavn. Ikke oppmålt ulykkessted eller privat inngang.",
+      "classification": "Ulykke ifølge tilgjengelig kildemelding",
+      "countStatus": "Kildebelagt enkelthendelse; ikke fullstendig statistikk.",
+      "casualtyNote": "Dødsfallet fremgår av oppdateringen 07.06.2026. Nøyaktig dødstidspunkt er ikke oppgitt her."
+    },
+    {
+      "id": "sognsvann-2026",
+      "date": "2026-06-27",
+      "title": "Drukningshendelse i Sognsvann med senere bekreftet dødsfall",
+      "category": "Drukning",
+      "place": "Sognsvann, omtrentlig innsjøområde",
+      "lat": 59.974,
+      "lng": 10.725,
+      "summary": "En person ble hentet opp av vannet og brakt til sykehus. I en senere melding bekreftet politiet at personen var død.",
+      "followup": "Hendelsesdatoen er 27. juni. Bekreftelsen på dødsfallet ble publisert 2. juli; dette er ikke nødvendigvis selve dødsdatoen. De to meldingene er samlet i én oppføring.",
+      "source": {
+        "title": "VG · Hendelsen i Sognsvann 27.06.2026",
+        "url": "https://www.vg.no/nyheter/i/JOvwGR/mulig-drukningsulykke-paa-sognsvann-redningshelikopter-paa-vei",
+        "type": "åpent nyhetsreferat",
+        "reviewedAt": "2026-12-31"
+      },
+      "sources": [
+        {
+          "title": "VG · Hendelsen i Sognsvann 27.06.2026",
+          "url": "https://www.vg.no/nyheter/i/JOvwGR/mulig-drukningsulykke-paa-sognsvann-redningshelikopter-paa-vei",
+          "type": "åpent nyhetsreferat",
+          "reviewedAt": "2026-12-31"
+        },
+        {
+          "title": "NTB / VG · Dødsfall bekreftet 02.07.2026",
+          "url": "https://www.vg.no/nyheter/i/n1mz7L/mannen-fra-sognsvann-er-doed",
+          "type": "åpent nyhetsreferat",
+          "reviewedAt": "2026-12-31"
+        }
+      ],
+      "killed": 1,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2026-12-31",
+      "locationPrecision": "Redaksjonell områdemarkør basert på kildens stedsnavn. Ikke oppmålt ulykkessted eller privat inngang.",
+      "classification": "Ulykke ifølge tilgjengelig kildemelding",
+      "countStatus": "Kildebelagt enkelthendelse; ikke fullstendig statistikk.",
+      "casualtyNote": "Én omkommet. Den tidlige opplysningen om kritisk skade legges ikke til som en ekstra skadd person.",
+      "timeline": [
+        {
+          "date": "2026-06-27",
+          "label": "Funnet under vann og brakt til sykehus, ifølge første melding.",
+          "sourceUrl": "https://www.vg.no/nyheter/i/JOvwGR/mulig-drukningsulykke-paa-sognsvann-redningshelikopter-paa-vei"
+        },
+        {
+          "date": "2026-07-02",
+          "label": "Politiets bekreftelse på dødsfallet publisert. Dødsdato er ikke fastsatt her.",
+          "sourceUrl": "https://www.vg.no/nyheter/i/n1mz7L/mannen-fra-sognsvann-er-doed"
+        }
+      ]
     }
   ],
   "riskSeries": [],
   "mapping": {
     "scope": "Dagens Oslo kommune; historiske by- og stedsnavn beholdes.",
-    "method": "Målrettede søk i åpne granskningsrapporter, museumshistorikk, oppslagsverk og nyhetsmeldinger. Ingen fullstendig gjennomgang av kildesamlingene er utført.",
-    "session": "2026-12-31-a",
-    "added": 11,
+    "method": "Målrettede søk i åpne granskningsrapporter, museumshistorikk, oppslagsverk og nyhetsmeldinger. Ingen fullstendig gjennomgang av kildesamlingene er utført. Baneulykker og alvorlige banehendelser skilles i beskrivelsene; rapportregistrering er ikke en bekreftelse på personskade.",
+    "session": "2026-12-31-d",
+    "added": 9,
     "coverageByCategory": {
       "Trafikk og transport": {
         "status": "Påbegynt, ufullstendig"
@@ -522,16 +1326,16 @@
         "status": "Påbegynt, ufullstendig"
       },
       "Fall": {
-        "status": "Ikke systematisk kartlagt"
+        "status": "Påbegynt, ufullstendig"
       },
       "Arbeid": {
-        "status": "Ikke systematisk kartlagt"
+        "status": "Påbegynt, ufullstendig"
       },
       "Forgiftning": {
         "status": "Påbegynt, ufullstendig"
       },
       "Naturhendelser": {
-        "status": "Ikke systematisk kartlagt"
+        "status": "Påbegynt, ufullstendig"
       },
       "Andre ulykker": {
         "status": "Ikke systematisk kartlagt"
@@ -542,6 +1346,28 @@
       "Flere druknings- og arbeidsulykker, med datert hendelsesdokumentasjon",
       "Historiske avissøk i Nasjonalbibliotekets åpne materiale",
       "Separate aggregerte statistikkserier med definisjoner og dekningsmål"
+    ],
+    "sessions": [
+      {
+        "id": "2026-12-31-a",
+        "added": 11,
+        "total": 14
+      },
+      {
+        "id": "2026-12-31-b",
+        "added": 7,
+        "total": 21
+      },
+      {
+        "id": "2026-12-31-c",
+        "added": 5,
+        "total": 26
+      },
+      {
+        "id": "2026-12-31-d",
+        "added": 9,
+        "total": 35
+      }
     ]
   }
 }

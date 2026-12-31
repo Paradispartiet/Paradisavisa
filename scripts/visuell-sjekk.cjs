@@ -132,7 +132,8 @@ async function checkSprak(page,base,label){
     await page.unroute(articleUrl);
   }
 
-  const drafts=artikkelkatalog.artikler.filter(a=>/^Kultur\s*·\s*Språk(?:\s*·|$)/i.test(a.kategori||"")&&a.status==="utkast");
+  const isLanguageEntry=a=>String(a.kategori||"").split(/[·/]/).some(part=>part.trim().toLowerCase()==="språk")||a.seksjon==="sprak";
+  const drafts=artikkelkatalog.artikler.filter(a=>isLanguageEntry(a)&&a.status==="utkast");
   for(const a of drafts){
     const response=await page.goto(base+"/"+a.artikkel,{waitUntil:"domcontentloaded"});
     check(response?.ok(),label+": utkast returnerte feil: "+a.id);
@@ -153,10 +154,13 @@ async function checkSprak(page,base,label){
     if(a===drafts[drafts.length-1])await page.screenshot({path:path.join(output,"sprak-siste-utkast-"+label+".png"),fullPage:true});
   }
   // Publiseringsstatus skal ikke føre til at artikkelen faller ut av testen.
-  // Bruk både artikkelkøen og den offentlige kulturstrømmen som fasit.
-  const publicEntries=artikkelkatalog.artikler.filter(a=>/^Kultur\s*·\s*Språk(?:\s*·|$)/i.test(a.kategori||"")&&a.status==="publisert");
-  check(new Set(published.map(a=>a.url)).size===published.length,label+": duplisert språklenke i Kulturhjul");
-  check(publicEntries.length===published.length,label+": artikkelkø og språkstrøm har ulikt antall publiserte saker");
+  // Både eldre artikkelkø og nytt offentlig register er autoritative for språkstoff,
+  // uavhengig av primærsjanger (Kultur, Kommentar, Psyko osv.).
+  const publicRegister=JSON.parse(fs.readFileSync(path.join(root,"redaksjon/publisert.json"),"utf8"));
+  const publicEntries=[...artikkelkatalog.artikler,...publicRegister.artikler].filter(a=>isLanguageEntry(a)&&a.status==="publisert");
+  const registeredUrls=publicEntries.map(a=>a.publisert_url).sort();
+  check(new Set(registeredUrls).size===registeredUrls.length,label+": duplisert språklenke i publiseringsregistrene");
+  check(JSON.stringify(registeredUrls)===JSON.stringify(published.map(a=>a.url).sort()),label+": publiseringsregistrene og språkstrømmene har ulike artikkel-URL-er");
   for(const a of publicEntries){
     check(a.publisert===true&&a.godkjent===true&&a.faktasjekk==="godkjent",label+": ugyldig publiseringsstatus: "+a.id);
     check(published.some(x=>x.url===a.publisert_url&&x.title===a.tittel),label+": språkartikkel mangler i offentlig strøm: "+a.id);
