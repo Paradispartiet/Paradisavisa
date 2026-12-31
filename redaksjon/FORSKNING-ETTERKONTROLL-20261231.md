@@ -1,0 +1,16 @@
+# Etterkontroll av forskningsartikler – 31.12.2026
+
+Arbeidsliste, ikke en godkjenning. Åtte eksisterende poster i Forskningshjul mangler individuell godkjenning i publiseringsregistrene. Teknisk HTML er klargjort: canonical, delingsmetadata, dato, felles meny, synlig kategori og returlenke. Artikkelprosa, eksisterende bilder og kildehenvisninger er beholdt. Ingen strøm, sjanger eller godkjenningsstatus er endret.
+
+| Artikkel | Bilder i HTML | Registrert forskningstype | Videre arbeid |
+|---|---:|---|---|
+| [Kulden som sosial barriere](../artikler/2026-12-31-kulden-som-sosial-barriere.html) | 1 | `analyse` | Selvstendig mellombilde; Faglig etterkontroll; Individuelt kvalitetskort |
+| [Oslos utsikter](../artikler/2026-12-31-oslos-utsikter.html) | 2 | `essay` | Kontroller begge bilders opphav og funksjon; Sjanger og seksjon må avklares; Individuelt kvalitetskort |
+| [Tap av persepsjoner](../artikler/2026-12-31-tap-av-persepsjoner.html) | 1 | `essay` | Selvstendig mellombilde; Sjanger og seksjon må avklares; Individuelt kvalitetskort |
+| [Monopoliserte sosiale rom](../artikler/2026-12-31-monopoliserte-sosiale-rom.html) | 1 | `analyse` | Selvstendig mellombilde; Faglig etterkontroll; Individuelt kvalitetskort |
+| [Kjedsomhetens forsvinning](../artikler/2026-12-30-kjedsomhetens-forsvinning.html) | 1 | `essay` | Selvstendig mellombilde; Sjanger og seksjon må avklares; Individuelt kvalitetskort |
+| [Musikk som følelsesmessig stabilisator](../artikler/2026-12-30-musikk-som-folelsesmessig-stabilisator.html) | 1 | `forskningsformidling` | Selvstendig mellombilde; Faglig etterkontroll; Individuelt kvalitetskort |
+| [Monokultur og amerikanisering](../artikler/2026-12-30-monokultur-og-amerikanisering.html) | 1 | `essay` | Selvstendig mellombilde; Sjanger og seksjon må avklares; Individuelt kvalitetskort |
+| [Meritokratiets dom](../artikler/2026-12-30-meritokratiets-dom.html) | 1 | `essay` | Selvstendig mellombilde; Sjanger og seksjon må avklares; Individuelt kvalitetskort |
+
+Fem poster bruker `essay`, som ikke er en gyldig forskningstype i gjeldende maskinelle kontrakt. Det er ikke grunnlag for å ommerke dem til forskningsresultater. «Oslos utsikter» er dessuten merket historisk guide i selve artikkelen. Avklar sjanger primært, temaseksjon sekundært. Bruk Psyko-flyttemotoren først når individuell redaksjonell beslutning og kontrollert kvalitetskort foreligger. Ingen automatisk etterregistrering.
