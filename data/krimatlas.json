@@ -10,6 +10,60 @@
   "coordinatePolicy": "Redaksjonelle områdepunkter etter sted oppgitt i kildene. Alle punkter er omtrentlige; ingen markør skal leses som en bestemt privat inngang.",
   "events": [
     {
+      "id": "torvslaget-1829",
+      "caseId": "torvslaget-1829",
+      "title": "Torvslaget: Militæret ryddet Stortorvet",
+      "year": 1829,
+      "endYear": 1829,
+      "date": "17. mai 1829",
+      "datePrecision": "dag",
+      "category": "Myndighetsinngrep og politisk uro",
+      "location": {
+        "label": "Stortorvet, Kristiania",
+        "lat": 59.913,
+        "lng": 10.747,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt, redaksjonelt plassert etter sted oppgitt i kilden. Ikke et presist åsted."
+      },
+      "summary": "Kavaleri og infanteri ble satt inn mot folkemengden på Stortorvet etter en 17. mai-markering. Hendelsen utløste strid om myndighetenes maktbruk og borgernes sikkerhet.",
+      "status": "Historisk dokumentert",
+      "legal": {
+        "note": "En undersøkelseskommisjon ble nedsatt, og saken fikk etterspill på Stortinget i 1830. Ingen individuell straffedom er registrert her.",
+        "asOf": "1830"
+      },
+      "sources": [
+        {
+          "title": "Stortinget: Torgslaget og etterspill på Stortinget",
+          "url": "https://www.stortinget.no/no/Stortinget-og-demokratiet/Historikk/historisk-dokumentasjon/torgslaget-1829/",
+          "role": "Hendelse og bakgrunn",
+          "readAt": "2026-12-31"
+        },
+        {
+          "title": "Oslo byleksikon: Torvslaget",
+          "url": "https://oslobyleksikon.no/side/Torvslaget",
+          "role": "Hendelse og bakgrunn",
+          "readAt": "2026-12-31"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "17.05.1829",
+          "text": "Militæret ryddet torget."
+        },
+        {
+          "date": "1830",
+          "text": "Etterspillet ble behandlet på Stortinget."
+        }
+      ],
+      "sourceNote": "Oppføringen gjelder myndighetenes inngrep. Den innebærer ikke at de fremmøtte var dømt for lovbrudd. Skadetall fastsettes ikke her.",
+      "tags": [
+        "17. mai",
+        "forsamlingsfrihet",
+        "rettshistorie"
+      ],
+      "reviewedAt": "2026-12-31"
+    },
+    {
       "id": "hoiland-1834",
       "caseId": "hoiland-1834",
       "title": "Ole Høilands innbrudd i Norges Bank",
@@ -57,6 +111,64 @@
       ],
       "sourceNote": "Kildene har ulike årstall: Oslo byleksikon skriver 1835/36. Atlaset følger Norges Banks egen historikk: 1834/35.",
       "tags": [],
+      "reviewedAt": "2026-12-31"
+    },
+    {
+      "id": "hoiland-romning-1839",
+      "caseId": "hoiland-1834",
+      "title": "Ole Høiland rømte fra Akershus",
+      "year": 1839,
+      "endYear": 1839,
+      "date": "Natt til 17. september 1839",
+      "datePrecision": "natt",
+      "category": "Rømning og soning",
+      "location": {
+        "label": "Akershus festning",
+        "lat": 59.907,
+        "lng": 10.737,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt, redaksjonelt plassert etter sted oppgitt i kilden. Ikke et presist åsted."
+      },
+      "summary": "Ole Høiland rømte fra straffarbeidet på Akershus. Telemark museum har bevart etterlysningen, datert tre dager etter flukten. Dokumentet oppgir natten mellom 16. og 17. september.",
+      "status": "Historisk dokumentert",
+      "legal": {
+        "note": "Etterlysningen tilbød 300 speciedaler for pågripelsen. Norges Banks historikk opplyser at han ble pågrepet igjen etter tre år.",
+        "asOf": "1842"
+      },
+      "sources": [
+        {
+          "title": "Telemark museum: Etterlysning av berømt mestertyv",
+          "url": "https://www.telemarkmuseum.no/kulturarv/etterlysning-av-beromt-mestertyv/",
+          "role": "Hendelse og bakgrunn",
+          "readAt": "2026-12-31"
+        },
+        {
+          "title": "Norges Bank: Ole Høilands innbrudd",
+          "url": "https://www.norges-bank.no/tema/Om-Norges-Bank/historie/norges-banks-historie/e2-artikkel2/1816-/1816-utdyping-ole-hoiland/",
+          "role": "Sammenheng med dom og senere pågripelse",
+          "readAt": "2026-12-31"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "17.09.1839",
+          "text": "Rømningen fra Akershus."
+        },
+        {
+          "date": "20.09.1839",
+          "text": "Den bevarte etterlysningen er datert."
+        },
+        {
+          "date": "1842",
+          "text": "Høiland ble pågrepet igjen."
+        }
+      ],
+      "sourceNote": "Et eget fluktpunkt i samme saksforløp som bankinnbruddet 1834–1835. Bankinnbruddet telles ikke som en ny hendelse her.",
+      "tags": [
+        "rømning",
+        "fengsel",
+        "Ole Høiland"
+      ],
       "reviewedAt": "2026-12-31"
     },
     {
@@ -216,6 +328,59 @@
       "reviewedAt": "2026-12-31"
     },
     {
+      "id": "borgenstjerne-1910",
+      "caseId": "borgenstjerne-1910",
+      "title": "Kjærlighetssvindleren fra Akersgata",
+      "year": 1910,
+      "endYear": 1911,
+      "date": "1910–1911",
+      "datePrecision": "år",
+      "category": "Bedrageri og svindel",
+      "location": {
+        "label": "Akersgata, ved den historiske frukthandelen",
+        "lat": 59.915,
+        "lng": 10.743,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt, redaksjonelt plassert etter sted oppgitt i kilden. Ikke et presist åsted."
+      },
+      "summary": "Nasjonalbiblioteket forteller om en frukthandler i Akersgata som ble lurt av en mann kjent som Borgenstjerne. Ekteskapsløfter og oppdiktet rikdom førte til tap av sparepenger og butikk.",
+      "status": "Dom omtalt",
+      "legal": {
+        "note": "Nasjonalbibliotekets gjennomgang omtaler fire års fengsel i januar 1912. Kilden gjengir også at han ikke vedtok dommen; senere ankeutfall er ikke kontrollert.",
+        "asOf": "1912-01"
+      },
+      "sources": [
+        {
+          "title": "Nasjonalbiblioteket: Kjærlighetssvindleren",
+          "url": "https://www.nb.no/historier-fra-samlingen/kjaerlighetssvindleren/",
+          "role": "Hendelse og bakgrunn",
+          "readAt": "2026-12-31"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "Høsten 1910",
+          "text": "Kontakten startet i frukthandelen."
+        },
+        {
+          "date": "1911",
+          "text": "Svindelen ble avslørt."
+        },
+        {
+          "date": "Januar 1912",
+          "text": "Fengselsdom omtalt i samtidspressen."
+        }
+      ],
+      "sourceNote": "Kartpunktet viser butikkens område, der historien begynte. Ikke hele seilreisen eller pågripelsesstedet. Kilden varierer stavemåten på den fornærmedes navn.",
+      "tags": [
+        "bedrageri",
+        "ekteskap",
+        "penger",
+        "Akersgata"
+      ],
+      "reviewedAt": "2026-12-31"
+    },
+    {
       "id": "spritslaget-1923",
       "caseId": "spritslaget-1923",
       "title": "Spritslaget på Bygdøy",
@@ -363,6 +528,67 @@
       ],
       "sourceNote": "",
       "tags": [],
+      "reviewedAt": "2026-12-31"
+    },
+    {
+      "id": "mykle-1958",
+      "caseId": "mykle-1958",
+      "title": "Myklesaken: Inndragningen ble stanset",
+      "year": 1958,
+      "endYear": 1958,
+      "date": "9. mai 1958",
+      "datePrecision": "dag",
+      "category": "Ytringsfrihet og sensur",
+      "location": {
+        "label": "Høyesteretts hus, ved dagens Høyesteretts plass",
+        "lat": 59.915,
+        "lng": 10.745,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt, redaksjonelt plassert etter sted oppgitt i kilden. Ikke et presist åsted."
+      },
+      "summary": "Høyesterett fant at Sangen om den røde rubin ikke skulle regnes som et utuktig skrift, og frifant forlaget i inndragningssaken. Myklesaken ble et sentralt oppgjør om litteratur og seksualmoral.",
+      "status": "Frifinnelse",
+      "legal": {
+        "note": "Mykle og Harald Grieg var allerede frifunnet for straff i byretten i 1957. Høyesterett behandlet forlagets anke over inndragningen i 1958 og frifant forlaget.",
+        "asOf": "1958-05-09"
+      },
+      "sources": [
+        {
+          "title": "Rettspraksis.no: Høyesteretts dom Rt-1958-479",
+          "url": "https://rettspraksis.no/wiki/Rt-1958-479",
+          "role": "Gjengivelse av dommen",
+          "readAt": "2026-12-31"
+        },
+        {
+          "title": "Lokalhistoriewiki: Myklesaken i det norske rettssystemet",
+          "url": "https://lokalhistoriewiki.no/wiki/Myklesaken_i_det_norske_rettssystemet",
+          "role": "Arkivbasert sakshistorie",
+          "readAt": "2026-12-31"
+        },
+        {
+          "title": "Oslo byleksikon: Høyesteretts hus",
+          "url": "https://oslobyleksikon.no/side/H%C3%B8yesteretts_hus",
+          "role": "Historisk domstolsbygning",
+          "readAt": "2026-12-31"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "10.10.1957",
+          "text": "Byretten frifant de to tiltalte, men besluttet inndragning."
+        },
+        {
+          "date": "09.05.1958",
+          "text": "Høyesterett frifant forlaget i inndragningssaken."
+        }
+      ],
+      "sourceNote": "Kartet viser rettsavgjørelsen i Oslo, ikke romanens fiktive hendelser. Frifinnelsen er en del av sakens faste omtale.",
+      "tags": [
+        "litteratur",
+        "sensur",
+        "seksualmoral",
+        "Mykle"
+      ],
       "reviewedAt": "2026-12-31"
     },
     {
@@ -569,6 +795,55 @@
       "sourceNote": "",
       "tags": [
         "Kunst"
+      ],
+      "reviewedAt": "2026-12-31"
+    },
+    {
+      "id": "sinnataggen-1992",
+      "caseId": "sinnataggen-1992",
+      "title": "Da Sinnataggen ble stjålet",
+      "year": 1992,
+      "endYear": 1992,
+      "date": "Natt til 1. januar 1992",
+      "datePrecision": "natt",
+      "category": "Tyveri og ran",
+      "location": {
+        "label": "Broen i Vigelandsparken",
+        "lat": 59.928,
+        "lng": 10.703,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt, redaksjonelt plassert etter sted oppgitt i kilden. Ikke et presist åsted."
+      },
+      "summary": "Sinnataggen ble stjålet fra broen i Vigelandsparken. Skulpturen ble senere funnet igjen og satt tilbake, med en ekstra bolt i foten for å hindre nye tyverier.",
+      "status": "Gjenfunnet kunstverk",
+      "legal": {
+        "note": "Gjenfinning og tilbakeføring er dokumentert i NTBs tilbakeblikk. Gjerningspersoner og eventuelle dommer er ikke registrert her.",
+        "asOf": "1992"
+      },
+      "sources": [
+        {
+          "title": "Aftenposten / NTB: Sinnataggen utsatt for hærverk",
+          "url": "https://www.aftenposten.no/kultur/i/aP9M75/sinnataggen-utsatt-for-haerverk-fjernes-midlertidig",
+          "role": "Tilbakeblikk på tyveriet i 1992",
+          "readAt": "2026-12-31"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "01.01.1992",
+          "text": "Skulpturen ble stjålet."
+        },
+        {
+          "date": "1992",
+          "text": "Skulpturen ble funnet igjen og satt tilbake."
+        }
+      ],
+      "sourceNote": "Oppføringen gjelder tyveriet i 1992. Skadeverket i 2021, som er hovedsaken i kildeartikkelen, er en annen hendelse.",
+      "tags": [
+        "kunst",
+        "skulptur",
+        "Frognerparken",
+        "Sinnataggen"
       ],
       "reviewedAt": "2026-12-31"
     },
