@@ -1,0 +1,133 @@
+{
+  "title": "Oslo U",
+  "checkedAt": "2026-12-31",
+  "quote": {
+    "text": "Dessverre skal denne handle om en del ting som faller under kriminalitet og uvettig livsførsel, og gjerne mange crazy stories, forsøksvis bundet sammen av musikk, alkohol og sex.",
+    "note": "Brukerens formulering om seksjonen, med skrivefeil rettet."
+  },
+  "sources": [
+    {
+      "id": "haerverk",
+      "name": "Kafé Hærverk",
+      "category": "Musikk og klubb",
+      "area": "Hausmanns gate 34",
+      "summary": "Eksperimentell og uavhengig musikk, konserter og DJ-kvelder. Stedet har også plateselskapet Hærverk Industrier.",
+      "url": "https://www.kafe-haerverk.com/",
+      "evidenceLabel": "Program og stedets egen presentasjon",
+      "evidenceUrl": "https://www.kafe-haerverk.com/om",
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "hausmania",
+      "name": "Hausmania",
+      "category": "Kunst og fellesskap",
+      "area": "Hauskvartalet",
+      "summary": "Kunstnerdrevet kulturhus med atelierer, scenekunst og fellesprosjekter. Husets egne intervjuer går inn i hvordan kunstnerne arbeider.",
+      "url": "https://www.hausmania.org/velkommen-til-hausmania",
+      "evidenceLabel": "Husets egen redaksjon og presentasjon",
+      "evidenceUrl": "https://www.hausmania.org/velkommen-til-hausmania",
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "blitz",
+      "name": "Blitz",
+      "category": "Punk og gjør det selv",
+      "area": "Pilestredet 30C",
+      "summary": "Selvstyrt ungdomshus med punk- og hardcorekonserter, øvingsrom, kafé og politisk litteratur. Gjør det selv-prinsippet står sentralt i husets egen beskrivelse.",
+      "url": "https://blitz.no/",
+      "evidenceLabel": "Husets egen presentasjon og program",
+      "evidenceUrl": "https://blitz.no/about.html",
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "mir",
+      "name": "MIR / Grünerløkka Lufthavn",
+      "category": "Musikk og klubb",
+      "area": "Toftes gate 69",
+      "summary": "Grünerløkka Lufthavns ikke-kommersielle scene presenterer band, DJ-er og andre kulturarrangementer. Et utgangspunkt for å oppdage mindre navn og lokale arrangører.",
+      "url": "https://www.lufthavna.no/",
+      "evidenceLabel": "Scenens egen presentasjon",
+      "evidenceUrl": "https://www.lufthavna.no/om-mir",
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "radiorakel",
+      "name": "radiOrakel",
+      "category": "Radio og fortellinger",
+      "area": "Blitzhuset",
+      "summary": "Feministisk radio med musikk, intervjuer og eksperimentell journalistikk. Programmene og redaksjonens egne saker gir innganger til stemmer som sjelden slipper til andre steder.",
+      "url": "https://radiorakel.no/",
+      "evidenceLabel": "Radioens nettside og egenpresentasjon",
+      "evidenceUrl": "https://radiorakel.no/om-oss/",
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "streetart",
+      "name": "Street Art Oslo",
+      "category": "Kunst og fellesskap",
+      "area": "Oslo / H46 Project Space",
+      "summary": "Utstillinger som knytter gatekunst, graffiti og outsiderkunst til arbeid i atelieret. Programmet omfatter også blant annet trykk og ziner.",
+      "url": "https://streetartoslo.no/exhibitions/",
+      "evidenceLabel": "Aktørens egen utstillingsoversikt",
+      "evidenceUrl": "https://streetartoslo.no/exhibitions/",
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "hackeriet",
+      "name": "Hackeriet",
+      "category": "Teknologi og gjør det selv",
+      "area": "Hausmanns gate 34",
+      "summary": "Frivillig hackerspace der folk møtes for å utforske teknologi, lære av hverandre og arbeide med egne prosjekter. Kalenderen er en inngang til åpne aktiviteter.",
+      "url": "https://hackeriet.no/",
+      "evidenceLabel": "Miljøets egen nettside",
+      "evidenceUrl": "https://hackeriet.no/",
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "filter",
+      "name": "Filter Musikk",
+      "category": "Plater og utgivelser",
+      "area": "Skippergata 33",
+      "summary": "Uavhengig butikk for elektronisk musikkutstyr og vinyl. Egenpresentasjonen og plateutvalget gir spor til lokale utgivelser og klubbmusikk.",
+      "url": "https://filtermusikk.no/",
+      "evidenceLabel": "Butikkens egen presentasjon",
+      "evidenceUrl": "https://filtermusikk.no/om-oss",
+      "checkedAt": "2026-12-31"
+    }
+  ],
+  "events": [
+    {
+      "id": "oslou-2027-01-07",
+      "date": "2027-01-07",
+      "title": "Obelisque & Kjip Trikk",
+      "summary": "Jazzrock møter visepop, elektronikk og rock. To nye trioer deler kvelden.",
+      "url": "https://tikkio.com/events/68285-obelisque-kjip-trikk",
+      "venue": "Kafé Hærverk",
+      "doors": "20:00",
+      "ageLimit": 20,
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "oslou-2027-01-13",
+      "date": "2027-01-13",
+      "title": "Hederos & Hellberg",
+      "summary": "Martin Hederos og Mattias Hellberg kommer til den lille scenen med piano og vokal.",
+      "url": "https://tikkio.com/events/67276-hederos-hellberg-kafe-haerverk",
+      "venue": "Kafé Hærverk",
+      "doors": "20:00",
+      "ageLimit": 20,
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "oslou-2027-01-16",
+      "date": "2027-01-16",
+      "title": "Gunerius & Verdensveven",
+      "summary": "Trioen kombinerer psykedelisk musikk, rytmer og hjemmelagde instrumenter.",
+      "url": "https://tikkio.com/events/67618-gunierus-verdensveven",
+      "venue": "Kafé Hærverk",
+      "doors": "20:00",
+      "ageLimit": 20,
+      "checkedAt": "2026-12-31"
+    }
+  ]
+}
