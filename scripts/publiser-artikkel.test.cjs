@@ -415,3 +415,55 @@ test("Separat offentlig register: Psyko krever godkjenning, to bilder, riktig ka
   assert.notEqual(run(true).status,0);assert.equal(json("Psykohjul.json").length,1);
  }finally{fs.rmSync(folder,{recursive:true,force:true});}
 });
+
+test("Flytting fra Forskning til Psyko krever godkjenning og bevarer URL, dato og forskningsidentitet",()=>{
+ const folder=fs.mkdtempSync(path.join(os.tmpdir(),"paradisavisa-psyko-register-"));
+ const crypto=require("node:crypto");
+ const write=(p,value)=>{const dst=path.join(folder,p);fs.mkdirSync(path.dirname(dst),{recursive:true});fs.writeFileSync(dst,value)};
+ const read=p=>fs.readFileSync(path.join(folder,p),"utf8");
+ const json=p=>JSON.parse(read(p));
+ const run=(apply=false)=>spawnSync(process.execPath,[path.join(folder,"scripts/flytt-forskning-til-psyko.cjs"),path.join(folder,"post.json"),...(apply?["--oppdater"]:[])],{encoding:"utf8",cwd:folder});
+ try {
+  for(const name of ["flytt-forskning-til-psyko.cjs","publiseringsregister.cjs","artikkelkvalitet.cjs","redaksjonelle-sperrer.cjs"])
+   write("scripts/"+name,fs.readFileSync(path.join(root,"scripts",name),"utf8"));
+  const date="2026-12-31",url="artikler/qa-psyko.html",image="Bilder/Artikler/qa-psyko-1.svg",second="Bilder/Artikler/qa-psyko-2.svg",base="https://paradispartiet.github.io/Paradisavisa/";
+  const title="Syntetisk Psyko-test",intro="Syntetisk test av publiseringsregisteret.";
+  const svg1='<svg xmlns="http://www.w3.org/2000/svg"><rect width="10" height="10"/></svg>';
+  const svg2='<svg xmlns="http://www.w3.org/2000/svg"><circle r="5"/></svg>';
+  write(image,svg1);write(second,svg2);
+  const hash=value=>crypto.createHash("sha256").update(value).digest("hex");
+  const source="https://example.org/rapport";
+  write(url,'<!doctype html><html><head><meta name="robots" content="index, follow"><meta property="article:published_time" content="'+date+'"><link rel="canonical" href="'+base+url+'"><meta property="og:image" content="'+base+image+'"><meta name="twitter:image" content="'+base+image+'"></head><body><p>Objektivt sett, fra vår synsvinkel.</p><main><article><p class="av-kategori">Psyko · Kommentar</p><h1>'+title+'</h1><time datetime="'+date+'">'+date+'</time><figure><img src="../'+image+'" alt="Første testmotiv"><figcaption>Første testbildetekst.</figcaption></figure><section id="omfang"><p>12 simulerte deltakere i en fiktiv test. <a href="'+source+'">Syntetisk kilde</a>.</p></section><figure><img src="../'+second+'" alt="Andre testmotiv"><figcaption>Andre testbildetekst.</figcaption></figure><h2>Kilder og dokumentasjon</h2></article></main></body></html>');
+  const a={id:"qa-psyko",tittel:title,kategori:"Psyko · Kommentar",geografi:"innenriks",status:"publisert",faktasjekk:"godkjent",godkjent:true,publisert:true,publisert_url:url,artikkel:url,bilde:image,publisert_dato:date,strom:"Psykohjul.json",ingress:intro,kvalitetskontroll:{versjon:1,bilder:[
+   {src:image,rolle:"hovedbilde",type:"illustrasjon",funksjon:"Første motiv i testmaterialet",opphav:"Syntetisk test",sha256:hash(svg1)},
+   {src:second,rolle:"mellombilde",type:"illustrasjon",funksjon:"Andre uavhengige testmotiv",opphav:"Syntetisk test",sha256:hash(svg2)}
+  ],statistikk:{status:"dokumentert",anker:"omfang",begrunnelse:"Syntetiske tall i isolert regresjonstest.",kilder:[source]}}};
+  write("redaksjon/publisert.json",'{"versjon":1,"artikler":[]}');
+  write("redaksjon/artikkelstandard-historikk.json",'{"stromurl":[]}');
+  write("Psykohjul.json","[]");write("Nyhetshjul.json","[]");
+
+  for(const name of ["Nyhetshjul2.json","Kulturhjul.json","Sportshjul.json","kommentarer.json"])write(name,"[]");
+  const old={title,excerpt:intro,image,url,date,forskningstype:"essay",forskningsid:"qa-001"};
+  const other={title:"Annen offentlig sak",url:"artikler/annen.html"};
+  write("Forskningshjul.json",JSON.stringify([old,other]));
+  const originals=Object.fromEntries(["redaksjon/publisert.json","Forskningshjul.json","Psykohjul.json"].map(name=>[name,read(name)]));
+  const unchanged=()=>{for(const [name,contents] of Object.entries(originals))assert.equal(read(name),contents)};
+  for(const invalid of [{...a,godkjent:false},{...a,publisert_dato:"2026-12-30"},{...a,tittel:"Ny tittel"},{...a,kategori:"Forskning · Essay"},{...a,kvalitetskontroll:{...a.kvalitetskontroll,bilder:a.kvalitetskontroll.bilder.slice(0,1)}}]){
+   write("post.json",JSON.stringify(invalid));assert.notEqual(run(true).status,0);unchanged();
+  }
+  write("post.json",JSON.stringify(a));
+  write("Nyhetshjul.json",JSON.stringify([old]));
+  assert.notEqual(run(true).status,0);unchanged();
+  write("Nyhetshjul.json","[]");
+  const before=read(url);write(url,before.replace('Psyko · Kommentar','Forskning · Essay'));
+  assert.notEqual(run(true).status,0);unchanged();
+  write(url,before);
+  const preview=run();assert.equal(preview.status,0,preview.stderr);unchanged();
+  const actual=run(true);assert.equal(actual.status,0,actual.stderr);
+  assert.deepEqual(json("Forskningshjul.json"),[other]);
+  assert.deepEqual(json("Psykohjul.json"),[old]);
+  assert.deepEqual(json("redaksjon/publisert.json").artikler,[a]);
+  assert.equal(read(url),before);
+  assert.notEqual(run(true).status,0);
+ }finally{fs.rmSync(folder,{recursive:true,force:true});}
+});
