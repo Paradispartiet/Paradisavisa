@@ -29,6 +29,21 @@ Let i hver runde også i lokalarkiver, museer, forskningsmiljøer og kulturmedie
 
 Vis nummer og avkryssing for produksjon, arbeidstittel, sjanger, konkret inngang, kilde med dato og lenke til videre lesing. Skill nye hendelser fra historisk stoff. Merk hva som krever egen rapportering. Vurder notisbåndet separat i hver runde.
 
+## Sjangerstyrt idéjakt – Skrivekunstakademiet
+
+Skrivekunstakademiet skal brukes **før** utvelgelsen av nyhetskandidater, ikke bare i skrivefasen. Målet er å variere hvordan avisa betrakter, undersøker og forteller om verden, ikke bare emnene. [Sjangerbibliotek V1 (AHA #1708)](https://github.com/EchoNetAHA/AHA-EchoNet/pull/1708) er under integrering; etter verifisert offentlig publisering brukes den kanoniske AHA-utgaven. Ingen avhengighet av en upublisert versjon for drift eller publisering.
+
+Bruk ulike innganger i samme runde:
+- **Hendelser og dokumenter:** Hva er nytt og bekreftbart (nyhetsartikkel)? Hvilken påstand eller sammenheng er ikke undersøkt (undersøkende artikkel)?
+- **Steder og mennesker:** Hva kan undersøkes på stedet (reportasje)? Hvem har en erfaring vi mangler (portrett)? Hvilke stemmer bør møtes i en reell samtale?
+- **Kultur og hverdag:** Hva kan nærleses og vurderes (kulturkritikk)? Hvilken liten observasjon fortjener en petit, et causeri eller en feuilleton? Hvilken selvmotsigelse kan undersøkes gjennom tydelig merket satire?
+- **Ideer og mønstre:** Hvilket spørsmål kan prøves i et essay eller en filosofisk betraktning? Hvilket gjentatt fenomen kan undersøkes med motbelegg (samtidsdiagnose)? Hvilket hverdagsfenomen krever en vitenskapelig forklaring?
+- **Fortid og nåtid:** Hva blir synlig ved å sammenligne med et dokumentert historisk tilfelle, inkludert forskjeller og brudd?
+
+Vurder minst to relevante fremstillingsformer for en kandidat når det er naturlig. Søk bredt på tvers av alle kildeområder, ikke bare kjente temaer eller antatte brukerinteresser. Ikke krev en bestemt kvote av sjangre; velg etter materiale og dokumentasjon. Legg sjangeridé, undersjanger, ønsket fortellergrep, mulig motbelegg og nødvendig selvstendig research i det eksisterende redaksjonelle arbeidsnotatet. Behold dagens registerkategorier og publiseringsregler; de er ikke en fullstendig sjangertaksonomi.
+
+For den innledende arkivanalysen: identifiser de første 12 faktisk publiserte sakene etter arkivets dokumenterte rekkefølge. Les hele hver artikkel, registrer URL og dato, hoved- og sekundærsjanger, komposisjon, fortellergrep, stemme og kildeform, og noter hvilke former som er underbrukt. Klassifiser ikke en sak bare etter emnet eller overskriften. Bruk funnene til å forbedre senere idéjakt. Ingen påstand om at arkivanalysen er gjennomført før den faktisk er kontrollert.
+
 ## Sjekkliste for hver runde
 - [ ] Fastslå norsk dato/tid og tidsvindu siden sist; bruk siste sju dager som reserve.
 - [ ] Søk i alle åtte områder, inkludert lokale og regionale saker utenfor Oslo.
