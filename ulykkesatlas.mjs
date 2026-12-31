@@ -1,4 +1,4 @@
-import {filterEvents} from './ulykkesatlas-core.mjs';
+import {filterEvents,casualtyText} from './ulykkesatlas-core.mjs';
 const form=document.querySelector('#ua-filters'), list=document.querySelector('#ua-events'), status=document.querySelector('#ua-status');
 const el=(tag,text)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n;};
 try{
@@ -10,8 +10,13 @@ list.replaceChildren();document.querySelector('#ua-map').hidden=true;document.qu
 status.textContent=rows.length+' hendelser i utvalget. '+(rows.length?'':'Ingen registrerte hendelser passer filtrene. Dette betyr ikke at ingen ulykker har skjedd.');
 for(const e of rows){
 const card=el('article');card.className='ua-card';
-card.append(el('p',e.date+' · '+e.category),el('h3',e.title),el('p',e.place),el('p',e.summary),el('p',e.followup),el('p','Omkomne og skadde: ikke registrert. Kilde kontrollert '+e.reviewedAt+'.'));
-const link=el('a',e.source.title);link.href=e.source.url;card.append(link);
+card.id=e.id;
+card.append(el('p',e.date+' · '+e.category),el('h3',e.title),el('p',e.place),el('p',e.summary),el('p',e.followup),el('p',casualtyText(e)));
+if(e.casualtyNote)card.append(el('p',e.casualtyNote));
+card.append(el('p','Kilder kontrollert '+e.reviewedAt+'.'));
+for(const source of e.sources||[e.source]){const p=el('p'),link=el('a',source.title);link.href=source.url;p.append(link);card.append(p);}
+const self=el('a','Lenke til hendelsen');self.href='#'+e.id;card.append(self);
+if(e.relatedAtlasUrl){const p=el('p'),link=el('a','Se også krimatlaset');link.href=e.relatedAtlasUrl;p.append(link);card.append(p);}
 const p=el('p'),button=el('button','Vis området på kartet');button.type='button';button.addEventListener('click',()=>{
 const panel=document.querySelector('#ua-map');panel.hidden=false;
 document.querySelector('#ua-map-note').textContent=e.place+'. '+e.locationPrecision+' Kartet lastes fra OpenStreetMap.';
@@ -21,4 +26,5 @@ document.querySelector('#ua-map-frame').replaceChildren(frame);panel.scrollIntoV
 });p.append(button);card.append(p);list.append(card);
 }}
 form.hidden=false;form.addEventListener('input',render);form.addEventListener('reset',()=>setTimeout(render,0));render();
+const selected=data.events.find(e=>'#'+e.id===location.hash);if(selected)document.getElementById(selected.id)?.scrollIntoView();
 }catch{status.textContent='Det interaktive registeret kunne ikke lastes. Les hendelsene og kildene nedenfor.';}
