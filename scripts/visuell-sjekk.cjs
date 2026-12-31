@@ -81,8 +81,13 @@ async function checkPsyko(page,base,label){
   } finally { await page.unroute(feedURL); }
 }
 async function checkSprak(page,base,label){
-  const culture=JSON.parse(fs.readFileSync(path.join(root,"Kulturhjul.json"),"utf8"));
-  const published=culture.filter(x=>x?.seksjon==="sprak"&&/^artikler\/[a-z0-9-]+\.html$/.test(x.url||"")&&x.title);
+  // Språk er en metaseksjon: kontroller alle strømmer uten å flytte artikler.
+  const streams=["Kulturhjul.json","kommentarer.json","Nyhetshjul.json","Nyhetshjul2.json","Forskningshjul.json","Psykohjul.json","Sportshjul.json"];
+  const researchValid=vm.runInContext("isResearchArticle",notisKontekst);
+  const candidates=streams.flatMap(name=>JSON.parse(fs.readFileSync(path.join(root,name),"utf8")).filter(x=>name!=="Forskningshjul.json"||researchValid(x)))
+    .filter(x=>x?.seksjon==="sprak"&&/^artikler\/[a-z0-9-]+\.html$/.test(x.url||"")&&x.title)
+    .sort((a,b)=>String(b.date||"").localeCompare(String(a.date||"")));
+  const published=candidates.filter((item,index)=>candidates.findIndex(other=>other.url===item.url)===index);
   await page.goto(base+"/kultur.html",{waitUntil:"domcontentloaded"});
   check(await page.locator('a[href="sprak.html"]').count()>0,label+": inngang til Språk mangler");
   await page.goto(base+"/sprak.html",{waitUntil:"domcontentloaded"});
@@ -93,6 +98,8 @@ async function checkSprak(page,base,label){
     await grid.getByText("Ingen publiserte saker i denne kategorien ennå.",{exact:true}).waitFor({timeout:12000});
   }
   check(await grid.locator(".hjul-card").count()===published.length,label+": feil antall publiserte språkartikler");
+  const actual=await grid.locator("a.hjul-card").evaluateAll(cards=>cards.map(card=>card.href));
+  check(JSON.stringify(actual)===JSON.stringify(published.map(item=>base+"/"+item.url)),label+": språkarkivet har feil URL-er, duplikater eller sortering");
   check(await grid.locator('a[href*="utkast/"]').count()===0,label+": utkast lekket til offentlig språkseksjon");
   check(await page.locator("main h1").textContent()==="Språk og kommentar",label+": feil seksjonstittel");
   const sectionWidth=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth}));
