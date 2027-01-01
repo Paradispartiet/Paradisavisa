@@ -1,6 +1,6 @@
 # Ulykkesatlas under Oslo U
 
-Gjeldende status: 46 hendelser etter runde 2027-01-01-b. Tidligere runder nedenfor beholdes som historikk.
+Gjeldende status: 48 hendelser etter runde 2027-01-01-d. Tidligere runder nedenfor beholdes som historikk.
 
 Kartleggingsrunde 2026-12-31-a. 11 nye hendelser; 14 totalt. Tidsrom i utvalget: 1858–2024. Publisert register: data/ulykkesatlas.json.
 
@@ -192,3 +192,14 @@ Innholdet og kildehenvisningene samles før sluttkontroll. Eksisterende oppføri
 Lesedybde: figur og metodeforklaring side 6–8 samt sammendrag. Full rapport er ikke gjennomlest. Nasjonale referanser er lagret separat fra lokale antall og atlasets hendelser. Usikker reisemengde, underrapportering og ulike aldersavgrensninger fremgår på siden. Referansen brukes ikke til å erklære en frykt ubegrunnet.
 
 Oslo kommunes side om persontransport er kontrollert som mulig eksponeringskilde. Reiseandeler er ikke absolutte personkilometer eller turantall. En egen statusoversikt viser hva som mangler før lokale rater for transport og drukning kan beregnes. Oslo og Akershus som undersøkelsesgrunnlag skal ikke forveksles med Oslo fylke som skadegeografi. Ingen lokal rate er publisert.
+
+
+### 2027-01-01-d · Arbeid, fall og forgiftning
+
+To nye hendelser, 48 totalt. Kullosulykken på St. Hanshaugen 07.09.2008 er dokumentert i åpent avisreferat av en sykehusmelding; fire skadde, fire alvorlig skadde og fire sykehuspasienter er samme gruppe. Senere helseutfall og dødstall er ukjent her. Datoen er utledet fra publisering rett etter midnatt mandag og omtalen av søndag kveld.
+
+Construction City-saken bruker 14.08.2024 som omtaledato, uttrykkelig merket i hendelsen; nøyaktig ulykkestidspunkt er ikke bekreftet. Heismontøren 3/2024 korrigerer heissjakt/åtte meter til ventilasjonssjakt/to meter. Ett skadet menneske omtales; mulig benbrudd gjengis med forbehold, ikke som fastsatt alvorlig skade. Kilden er et fagblad, ikke en ulykkesgranskning.
+
+Grottefesten 2020 er supplert med oppfølgingspunkt 27.05.2024 fra Borgartings årsmelding 2024, side 25. Referatet dokumenterer lagmannsrettsdom og erstatning til to deltakere med hjerneskader. Full dom er ikke lest. Ingen ny ulykke er opprettet for rettsbehandlingen og ingen sykehusantall fra ulike tidspunkter er slått sammen.
+
+15 SHK-rapporter, to lokale statistikkgrunnlag og nasjonal TØI-referanse er bevart. Ingen nye risikorater er beregnet.

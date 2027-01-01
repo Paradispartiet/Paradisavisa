@@ -1,7 +1,7 @@
 {
   "version": 7,
   "updated": "2027-01-01",
-  "coverage": "46 dokumenterte hendelser i Oslo, 1858–2026. Utvalget omfatter også redningshendelser og alvorlige hendelser uten personskade. Store hull gjenstår; kartutvalget er ikke fullstendig ulykkesstatistikk.",
+  "coverage": "48 dokumenterte hendelser i Oslo, 1858–2026. Utvalget omfatter også redningshendelser og alvorlige hendelser uten personskade. Store hull gjenstår; kartutvalget er ikke fullstendig ulykkesstatistikk.",
   "categories": [
     "Trafikk og transport",
     "Brann",
@@ -789,6 +789,43 @@
       "casualtyNote": "Én omkommet og én oppgitt uskadd. Samlet antall øvrige skadde står ukjent; den omkomne er ikke ført som en ekstra skadd."
     },
     {
+      "killed": null,
+      "injured": 4,
+      "seriouslyInjured": 4,
+      "hospitalTreated": 4,
+      "reviewedAt": "2027-01-01",
+      "locationPrecision": "Redaksjonell områdemarkør; ikke oppmålt ulykkessted.",
+      "id": "st-hanshaugen-kullos-2008",
+      "date": "2008-09-07",
+      "title": "Fire kullosforgiftet under rengjøring av garasjeanlegg",
+      "category": "Forgiftning",
+      "tags": [
+        "Arbeid"
+      ],
+      "place": "St. Hanshaugen, under parken ved Ullevålsveien",
+      "lat": 59.923,
+      "lng": 10.739,
+      "summary": "Fire personer ble innlagt på Ullevål etter rengjøringsarbeid i et garasjeanlegg i et tilfluktsrom. Avisen gjenga en sykehusmelding som beskrev alle fire som alvorlig skadet.",
+      "followup": "Et bensinaggregat brukt sammen med høytrykkspyler ble omtalt som en mulig kilde til forgiftningen. Dette er den tidlige meldingen, ikke en endelig årsaksgranskning eller dokumentasjon av senere helseutfall.",
+      "source": {
+        "title": "Aftenposten · Forgiftet i tilfluktsrom · publisert 08.09.2008",
+        "url": "https://www.aftenposten.no/oslo/i/ePqk4/forgiftet-i-tilfluktsrom",
+        "type": "åpent nyhetsreferat med sitert sykehusmelding",
+        "reviewedAt": "2027-01-01"
+      },
+      "sources": [
+        {
+          "title": "Aftenposten · Forgiftet i tilfluktsrom · publisert 08.09.2008",
+          "url": "https://www.aftenposten.no/oslo/i/ePqk4/forgiftet-i-tilfluktsrom",
+          "type": "åpent nyhetsreferat med sitert sykehusmelding",
+          "reviewedAt": "2027-01-01"
+        }
+      ],
+      "dateBasis": "Publisert mandag 08.09.2008 klokken 00.21; hendelsen oppgis å ha skjedd søndag kveld, altså 07.09.2008.",
+      "classification": "Arbeidsrelatert forgiftningsulykke",
+      "casualtyNote": "De tre firetallene beskriver samme gruppe og skal ikke summeres. Alvorlig skade er sykehusets tidlige beskrivelse gjengitt i avisen. Senere utfall og dødstall er ikke kontrollert."
+    },
+    {
       "id": "nationaltheatret-flytogbrann-2009",
       "date": "2009-06-07",
       "title": "Brann i flytog på Nationaltheatret",
@@ -1132,7 +1169,7 @@
       "lat": 59.929,
       "lng": 10.747,
       "summary": "Festdeltakere og hjelpere ble utsatt for kullos. NTBs oppdaterte melding omtaler 25 sykehuspasienter, inkludert to polititjenestemenn.",
-      "followup": "Tidlig omtale sa 24 pasienter; samme artikkel ble oppdatert til 25. Dette er behandlingsantall, ikke et endelig samlet skadetall. Hendelsen finnes også i krimatlaset.",
+      "followup": "Tidlig omtale sa 24 pasienter; samme artikkel ble oppdatert til 25. Dette er behandlingsantall, ikke et endelig samlet skadetall. Hendelsen finnes også i krimatlaset. Domstolens årsmelding dokumenterer dom 27. mai 2024. Årsmeldingen er lest som referat, ikke som full dom; den endrer ikke behandlingsantallet fra hendelsesdagen.",
       "source": {
         "title": "NTB / Dagsavisen · Grottefesten 30.08.2020",
         "url": "https://www.dagsavisen.no/nyheter/24-til-sykehus-etter-grottefest-i-oslo/8738446",
@@ -1145,19 +1182,32 @@
           "url": "https://www.dagsavisen.no/nyheter/24-til-sykehus-etter-grottefest-i-oslo/8738446",
           "type": "åpent nyhetsreferat",
           "reviewedAt": "2026-12-31"
+        },
+        {
+          "title": "Borgarting lagmannsrett · Årsmelding 2024, Grottefestsaken, side 25",
+          "url": "https://www.domstol.no/globalassets/domstolene/lagmannsrett/borgarting/bilder/arsmelding-2024.pdf#page=25",
+          "type": "domstolens årsreferat; ikke full dom",
+          "reviewedAt": "2027-01-01"
         }
       ],
       "killed": null,
       "injured": null,
       "seriouslyInjured": null,
       "hospitalTreated": 25,
-      "reviewedAt": "2026-12-31",
+      "reviewedAt": "2027-01-01",
       "locationPrecision": "Redaksjonell områdemarkør ut fra stedsnavnet; ikke oppmålt ulykkessted.",
       "classification": "Ulykke",
       "countStatus": "Kildebelagte enkelthendelser; ikke fullstendig statistikk.",
       "casualtyNote": "Behandlingsantallet er fra oppdateringen kl. 10.30 på hendelsesdagen. Antall omkomne og endelig skadetall er ikke fastsatt her.",
       "relatedAtlasUrl": "krimatlas.html",
-      "relatedEventKey": "grottefest-2020"
+      "relatedEventKey": "grottefest-2020",
+      "timeline": [
+        {
+          "date": "2024-05-27",
+          "label": "Borgarting avsa dom i grottefestsaken. Årsmeldingen beskriver straff på to år og seks måneder og erstatning til to deltakere med hjerneskader.",
+          "sourceUrl": "https://www.domstol.no/globalassets/domstolene/lagmannsrett/borgarting/bilder/arsmelding-2024.pdf#page=25"
+        }
+      ]
     },
     {
       "id": "parkveien-avsporing-2021",
@@ -1327,6 +1377,43 @@
       "locationPrecision": "Redaksjonell områdemarkør ut fra stedsnavnet; ikke oppmålt ulykkessted.",
       "classification": "Ulykke",
       "countStatus": "Kildebelagte enkelthendelser; ikke fullstendig statistikk."
+    },
+    {
+      "killed": null,
+      "injured": 1,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2027-01-01",
+      "locationPrecision": "Redaksjonell områdemarkør; ikke oppmålt ulykkessted.",
+      "id": "construction-city-sjaktfall-2024",
+      "date": "2024-08-14",
+      "title": "Fall i ventilasjonssjakt på Construction City",
+      "category": "Fall",
+      "tags": [
+        "Arbeid"
+      ],
+      "place": "Construction City, Oslo; omtrentlig prosjektområde",
+      "lat": 59.923,
+      "lng": 10.822,
+      "summary": "Heismontøren omtaler en person som falt i en ventilasjonssjakt på byggeprosjektet Construction City. Bladet korrigerer tidlig medieomtale fra åtte meter i heissjakt til to meter i ventilasjonssjakt.",
+      "followup": "Bladet oppgir at politi og Arbeidstilsynet ble involvert, og omtaler et mulig benbrudd med forbehold. Endelig skadegrad og granskningsresultat er ikke kontrollert.",
+      "source": {
+        "title": "Heismontøren 3/2024 · Falt ned i ventilasjonssjakt, side 39",
+        "url": "https://www.heis.no/wp-content/uploads/2024/10/Heismontoren_2024_nr_3_.pdf",
+        "type": "fagforeningsblad; redaksjonell omtale og korreksjon",
+        "reviewedAt": "2027-01-01"
+      },
+      "sources": [
+        {
+          "title": "Heismontøren 3/2024 · Falt ned i ventilasjonssjakt, side 39",
+          "url": "https://www.heis.no/wp-content/uploads/2024/10/Heismontoren_2024_nr_3_.pdf",
+          "type": "fagforeningsblad; redaksjonell omtale og korreksjon",
+          "reviewedAt": "2027-01-01"
+        }
+      ],
+      "dateBasis": "Bladet daterer mediemeldingen til onsdag 14. august i utgaven fra 2024; eksakt ulykkestidspunkt er ikke oppgitt. Datoen brukes som omtaledato.",
+      "classification": "Arbeidsrelatert fallulykke; hendelsesdato ikke uavhengig bekreftet",
+      "casualtyNote": "Én skadd person omtales. Benbrudd er ikke brukt til å fastsette alvorlig skade. 14.08.2024 er omtaledato; nøyaktig ulykkestidspunkt er ikke bekreftet. Kartpunktet er omtrentlig."
     },
     {
       "id": "bestum-stillas-2024",
@@ -1723,8 +1810,8 @@
   "mapping": {
     "scope": "Dagens Oslo kommune; historiske by- og stedsnavn beholdes.",
     "method": "Målrettede søk i åpne granskningsrapporter, museumshistorikk, oppslagsverk og nyhetsmeldinger. Ingen fullstendig gjennomgang av kildesamlingene er utført. Baneulykker og alvorlige banehendelser skilles i beskrivelsene; rapportregistrering er ikke en bekreftelse på personskade.",
-    "session": "2027-01-01-b",
-    "added": 3,
+    "session": "2027-01-01-d",
+    "added": 2,
     "coverageByCategory": {
       "Trafikk og transport": {
         "status": "Påbegynt, ufullstendig"
@@ -1787,6 +1874,11 @@
         "id": "2027-01-01-b",
         "added": 3,
         "total": 46
+      },
+      {
+        "id": "2027-01-01-d",
+        "added": 2,
+        "total": 48
       }
     ]
   },
