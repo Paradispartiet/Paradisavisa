@@ -1,7 +1,7 @@
 {
   "version": 7,
   "updated": "2027-01-01",
-  "coverage": "58 dokumenterte hendelser i Oslo, 1858–2026. Utvalget omfatter også redningshendelser og alvorlige hendelser uten personskade. Store hull gjenstår; kartutvalget er ikke fullstendig ulykkesstatistikk.",
+  "coverage": "62 dokumenterte hendelser i Oslo, 1858–2026. Utvalget omfatter også redningshendelser og alvorlige hendelser uten personskade. Store hull gjenstår; kartutvalget er ikke fullstendig ulykkesstatistikk.",
   "categories": [
     "Trafikk og transport",
     "Brann",
@@ -1213,6 +1213,39 @@
       "hospitalTreated": null
     },
     {
+      "id": "oslo-s-signal-2012",
+      "date": "2012-02-27",
+      "title": "Lokaltog passerte stoppsignaler ved Oslo S",
+      "place": "Oslo S / Oslotunnelen",
+      "lat": 59.911,
+      "lng": 10.75,
+      "summary": "Et lokaltog kjørte forbi stoppsignaler og inn i en togvei som var stilt for Flytoget. Togleder ba føreren stoppe.",
+      "followup": "En oppkjørt sporveksel førte til at Flytogets kjøretillatelse skiftet til stopp. Dette registreres som alvorlig hendelse, ikke togkollisjon.",
+      "category": "Trafikk og transport",
+      "source": {
+        "title": "Statens havarikommisjon · Bane 2013/03",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2013-03",
+        "type": "offentlig granskningsside",
+        "reviewedAt": "2027-01-01"
+      },
+      "sources": [
+        {
+          "title": "Statens havarikommisjon · Bane 2013/03",
+          "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2013-03",
+          "type": "offentlig granskningsside",
+          "reviewedAt": "2027-01-01"
+        }
+      ],
+      "killed": null,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2027-01-01",
+      "classification": "Alvorlig jernbanehendelse",
+      "locationPrecision": "Omtrentlig områdemarkør ut fra kildens stedsnavn.",
+      "casualtyNote": "Nettsidens beskrivelse er lest. PDF-rapporten er ikke gjennomlest. Ukjente personskadetall står åpne."
+    },
+    {
       "id": "rommen-2013",
       "date": "2013-12-15",
       "title": "Rutebuss kjørte utfor ved Rommen",
@@ -1316,6 +1349,39 @@
       "casualtyNote": "Skadetallet omfatter bussføreren og åtte passasjerer. Ingen i trikken ble skadet ifølge sammendraget."
     },
     {
+      "id": "aker-kranarm-2015",
+      "date": "2015-03-10",
+      "title": "Kranarm traff persontog ved Aker stasjon",
+      "place": "Aker stasjon, Hovedbanen",
+      "lat": 59.942,
+      "lng": 10.833,
+      "summary": "En kranarm på et arbeidstog beveget seg inn i nabosporet og traff et persontog. SHK oppgir at ingen personer ble skadet.",
+      "followup": "SHK beskrev svikt i transportsikringene og anbefalte bedre barrierer mot bevegelse under transport.",
+      "category": "Trafikk og transport",
+      "source": {
+        "title": "Statens havarikommisjon · Bane 2016/03",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2016-03",
+        "type": "offentlig granskningsside",
+        "reviewedAt": "2027-01-01"
+      },
+      "sources": [
+        {
+          "title": "Statens havarikommisjon · Bane 2016/03",
+          "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2016-03",
+          "type": "offentlig granskningsside",
+          "reviewedAt": "2027-01-01"
+        }
+      ],
+      "killed": 0,
+      "injured": 0,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2027-01-01",
+      "classification": "Ulykke uten personskade",
+      "locationPrecision": "Omtrentlig områdemarkør ut fra kildens stedsnavn.",
+      "casualtyNote": "Nettsidens beskrivelse er lest. PDF-rapporten er ikke gjennomlest. Ukjente personskadetall står åpne."
+    },
+    {
       "id": "fiskevollbukta-2015",
       "date": "2015-06-12",
       "title": "Lastebilulykke ved Fiskevollbukta",
@@ -1348,6 +1414,72 @@
       "classification": "Ulykke",
       "countStatus": "Kildebelagte enkelthendelser; ikke fullstendig statistikk.",
       "causeStatus": "Mest sannsynlig årsak ifølge granskning"
+    },
+    {
+      "id": "nyland-lokomotiv-2015",
+      "date": "2015-10-05",
+      "title": "Lokomotiv kom ut av kontroll fra Nyland mot Alnabru",
+      "place": "Nyland verksted–Alnabruterminalen",
+      "lat": 59.948,
+      "lng": 10.861,
+      "summary": "Et lokomotiv akselererte i stedet for å bremse. SHK knyttet dette til feilkoblede kabler etter reparasjon.",
+      "followup": "Rapportens nettside beskriver at føreren koblet ut batterispenningen. Tilrådingen gjelder sporsperrer som sikkerhetsbarriere.",
+      "category": "Trafikk og transport",
+      "source": {
+        "title": "Statens havarikommisjon · Bane 2016/05",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2016-05",
+        "type": "offentlig granskningsside",
+        "reviewedAt": "2027-01-01"
+      },
+      "sources": [
+        {
+          "title": "Statens havarikommisjon · Bane 2016/05",
+          "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2016-05",
+          "type": "offentlig granskningsside",
+          "reviewedAt": "2027-01-01"
+        }
+      ],
+      "killed": null,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2027-01-01",
+      "classification": "Alvorlig jernbanehendelse",
+      "locationPrecision": "Omtrentlig områdemarkør ut fra kildens stedsnavn.",
+      "casualtyNote": "Nettsidens beskrivelse er lest. PDF-rapporten er ikke gjennomlest. Ukjente personskadetall står åpne."
+    },
+    {
+      "id": "vogtsgate-trikk-politibil-2016",
+      "date": "2016-07-11",
+      "title": "Politibil og trikk kolliderte i Vogts gate",
+      "category": "Trafikk og transport",
+      "place": "Krysset Vogts gate / Christian Michelsens gate",
+      "lat": 59.931,
+      "lng": 10.759,
+      "summary": "En politibil under utrykning kolliderte med en trikk etter klokken 01. En betjent satt fastklemt. Også en person i trikken klaget over smerter ifølge politiets melding gjengitt i VG.",
+      "followup": "Den leste meldingen dokumenterer ikke endelig samlet skadetall eller senere helseutfall. Smerteopplysninger er ikke brukt til å fastsette alvorlig skade.",
+      "source": {
+        "title": "VG · Politibil under utrykning kolliderte med trikk · 11.07.2016",
+        "url": "https://www.vg.no/nyheter/i/kkzw6/politibil-under-utrykning-kolliderte-med-trikk-i-oslo-en-betjent-skadet",
+        "type": "åpent nyhetsreferat med politiets operative melding",
+        "reviewedAt": "2027-01-01"
+      },
+      "sources": [
+        {
+          "title": "VG · Politibil under utrykning kolliderte med trikk · 11.07.2016",
+          "url": "https://www.vg.no/nyheter/i/kkzw6/politibil-under-utrykning-kolliderte-med-trikk-i-oslo-en-betjent-skadet",
+          "type": "åpent nyhetsreferat med politiets operative melding",
+          "reviewedAt": "2027-01-01"
+        }
+      ],
+      "killed": null,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2027-01-01",
+      "classification": "Trafikkulykke",
+      "locationPrecision": "Omtrentlig markør ved det oppgitte krysset.",
+      "casualtyNote": "Overskriften omtaler én skadd betjent, mens teksten også omtaler smerter hos en trikkepassasjer. Samlet medisinsk bekreftet skadetall er ikke fastsatt her."
     },
     {
       "id": "brynsbakken-lokomotiv-2018",
@@ -2130,8 +2262,8 @@
   "mapping": {
     "scope": "Dagens Oslo kommune; historiske by- og stedsnavn beholdes.",
     "method": "Målrettede søk i åpne granskningsrapporter, museumshistorikk, oppslagsverk og nyhetsmeldinger. Ingen fullstendig gjennomgang av kildesamlingene er utført. Baneulykker og alvorlige banehendelser skilles i beskrivelsene; rapportregistrering er ikke en bekreftelse på personskade.",
-    "session": "2027-01-01-f",
-    "added": 6,
+    "session": "2027-01-01-h",
+    "added": 3,
     "coverageByCategory": {
       "Trafikk og transport": {
         "status": "Påbegynt, ufullstendig"
@@ -2209,6 +2341,16 @@
         "id": "2027-01-01-f",
         "added": 6,
         "total": 58
+      },
+      {
+        "id": "2027-01-01-g",
+        "added": 1,
+        "total": 59
+      },
+      {
+        "id": "2027-01-01-h",
+        "added": 3,
+        "total": 62
       }
     ]
   },

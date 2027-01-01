@@ -598,11 +598,11 @@
       "datePrecision": "år",
       "category": "Bedrageri og svindel",
       "location": {
-        "label": "Akersgata, ved den historiske frukthandelen",
+        "label": "Akersgata – butikkens husnummer er uavklart",
         "lat": 59.915,
         "lng": 10.743,
         "precision": "område",
-        "note": "Omtrentlig områdepunkt, redaksjonelt plassert etter sted oppgitt i kilden. Ikke et presist åsted."
+        "note": "Generelt gatepunkt. Nasjonalbiblioteket oppgir nr. 37, mens Gunnar Bolstads artikkel oppgir nr. 73 B. Ingen av adressene er verifisert mot historisk adressebok; punktet viser ikke butikkens sikre plassering."
       },
       "summary": "Nasjonalbiblioteket forteller om en frukthandler i Akersgata som ble lurt av en mann kjent som Borgenstjerne. Ekteskapsløfter og oppdiktet rikdom førte til tap av sparepenger og butikk.",
       "status": "Dom omtalt",
@@ -615,13 +615,19 @@
           "title": "Nasjonalbiblioteket: Kjærlighetssvindleren",
           "url": "https://www.nb.no/historier-fra-samlingen/kjaerlighetssvindleren/",
           "role": "Hendelse og bakgrunn",
-          "readAt": "2026-12-31"
+          "readAt": "2027-01-01"
+        },
+        {
+          "title": "VårtOslo / Gunnar Bolstad: Rundbrenneren Borgenstjerne bedro kvinner i 40 år",
+          "url": "https://www.vartoslo.no/bedrageri-borgenstjerne-gunnar-bolstad/rundbrenneren-borgenstjerne-bedro-kvinner-i-40-ar/180632",
+          "role": "Sammenligningskilde: avvik i husnummer og startår",
+          "readAt": "2027-01-01"
         }
       ],
       "timeline": [
         {
-          "date": "Høsten 1910",
-          "text": "Kontakten startet i frukthandelen."
+          "date": "1910–1911 – kildene spriker",
+          "text": "Kontakten startet i frukthandelen; NB daterer starten til høsten 1910, Bolstad til 1911."
         },
         {
           "date": "1911",
@@ -632,14 +638,14 @@
           "text": "Fengselsdom omtalt i samtidspressen."
         }
       ],
-      "sourceNote": "Kartpunktet viser butikkens område, der historien begynte. Ikke hele seilreisen eller pågripelsesstedet. Kilden varierer stavemåten på den fornærmedes navn.",
+      "sourceNote": "Husnummer og startår er uavklart: NB oppgir Akersgata 37 og 1910; Gunnar Bolstad oppgir 73 B og 1911. Perioden 1910–1911 beholdes som søkeintervall. Kartet viser bare gaten, ikke seilreisen eller pågripelsesstedet. Original adressebok og samtidige avisfaksimiler er ikke kontrollert.",
       "tags": [
         "bedrageri",
         "ekteskap",
         "penger",
         "Akersgata"
       ],
-      "reviewedAt": "2026-12-31"
+      "reviewedAt": "2027-01-01"
     },
     {
       "id": "tonnesen-romning-1913",

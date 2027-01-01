@@ -94,3 +94,9 @@ Brød- og lommebokoppføringene bruker domsår fordi eksakt hendelsesdato ikke e
 Gaustad-punktet gjelder bare rømningen 18.08.1889, med gjenpågripelse i sakshistorien. Rømningen i desember er ikke samme hendelse. Historiske pasientdiagnoser eller verdiladede beskrivelser videreføres ikke som moderne vurderinger. Ingen avdeling eller fluktvei stedfestes.
 
 Diskontobanken: SSBs artikkel av Espen Søbye i Samfunnsspeilet 1/1999 beskriver de undersøkte bankdisposisjonene og en dom mot banksjef Arntzen. SSB oppgir 20 dagers fengsel på vann og brød; Lokalhistoriewiki oppgir 28 med blant annet SSB som referanse. Avviket er ikke løst, og domsdato og lovgrunnlag er ikke kontrollert. Perioden 1898–1899 gjelder disposisjonene, ikke tidspunktet for den senere dommen. Hele Kristianiakrakket skal ikke registreres som én straffbar handling, og konkurs alene skal ikke merkes som kriminalitet. Bankens lokaler er ikke presist kartfestet.
+
+## Stedskontroll – Borgenstjerne, 1. januar 2027
+
+Sammenligning av NBs åpne podkastmanus og Gunnar Bolstads åpne artikkel i VårtOslo avdekket ulike opplysninger: NB oppgir Akersgata 37 og høsten 1910, Bolstad 73 B og 1911. Butikkens tidligere områdebetegnelse er erstattet med et uttrykkelig usikkert gatepunkt. Koordinaten beholdes som generelt Akersgata-punkt, ikke verifisert butikkadresse. Ingen ny hendelse er opprettet; varig ID og søkeperioden 1910–1911 beholdes. Startåret i sakshistorien viser begge opplysninger.
+
+Neste kontroll er historiske adressebøker og samtidige avisfaksimiler. Ingen av de motstridende husnumrene velges før det finnes bedre dokumentasjon. Dommen i januar 1912 står fortsatt som separat rettsoppfølging. Antall er uendret: 42 hendelser i 41 saksforløp.
