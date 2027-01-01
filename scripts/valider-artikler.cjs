@@ -263,7 +263,7 @@ for(const name of ["Nyhetshjul.json","Nyhetshjul2.json","Kulturhjul.json","Sport
       const valid=typeof item.title==="string"&&item.title.trim()&&typeof item.excerpt==="string"&&item.excerpt.trim()&&
         /^artikler\/[a-z0-9-]+\.html$/.test(item.url||"")&&/^Bilder\/Artikler\/[a-zA-Z0-9_-]+\.(?:webp|png|jpe?g|svg|avif)$/.test(item.image||"")&&
         /^\d{4}-\d{2}-\d{2}$/.test(item.date||"")&&Number.isFinite(Date.parse(item.date))&&new Date(item.date).toISOString().slice(0,10)===item.date&&
-        ["forskningsformidling","analyse","hypotese","egen-undersokelse"].includes(item.forskningstype)&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(item.forskningsid||"");
+        ["forskningsformidling","analyse","essay","hypotese","egen-undersokelse"].includes(item.forskningstype)&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(item.forskningsid||"");
       expect(valid,"Ugyldige forskningsmetadata: "+(item.url||item.title));
       if(valid){
         const exists=fs.existsSync(path.join(root,item.url))&&fs.existsSync(path.join(root,item.image));
