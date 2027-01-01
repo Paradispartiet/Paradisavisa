@@ -183,3 +183,12 @@ Lesedybde for de nye rapportene: nettsider, sammendrag og sikkerhetstilrådinger
 Dette er et dokumentert øyeblikksbilde av det kilden publiserte, ikke en påstand om at nyere revisjoner er kontrollert mot SSB. Geografien er Oslo fylke, ikke Oslo politidistrikt. Det er ingen eksponeringsdata i denne innlesningen og ingen beregnet aktivitetsrisiko. Ulik periode og definisjon hindrer direkte rangering mot drukningsopplysningen for 2019–2023.
 
 Innholdet og kildehenvisningene samles før sluttkontroll. Eksisterende oppføringer, statistikk og dokumenterte kildeavvik skal bevares.
+
+
+### 2027-01-01-c · Fra hendelser til dokumenterte risikomål
+
+46 hendelser, 15 SHK-rapporter og de to lokale statistikkgrunnlagene er bevart. Nytt: én separat nasjonal risikoreferanse med fire trafikantgrupper fra TØI-rapport 2012/2024, figur 3.4 side 8 (PDF-side 20). Tallene gjelder 2022, ikke hele 2021/22: bilfører 0,005; bilpassasjer 0,007; fotgjenger 0,031; sykkel 0,060 drepte eller hardt skadde per million personkilometer. Gange og sykkel gjelder 13+, øvrige alle aldre. Ingen omregning eller ny beregning er foretatt.
+
+Lesedybde: figur og metodeforklaring side 6–8 samt sammendrag. Full rapport er ikke gjennomlest. Nasjonale referanser er lagret separat fra lokale antall og atlasets hendelser. Usikker reisemengde, underrapportering og ulike aldersavgrensninger fremgår på siden. Referansen brukes ikke til å erklære en frykt ubegrunnet.
+
+Oslo kommunes side om persontransport er kontrollert som mulig eksponeringskilde. Reiseandeler er ikke absolutte personkilometer eller turantall. En egen statusoversikt viser hva som mangler før lokale rater for transport og drukning kan beregnes. Oslo og Akershus som undersøkelsesgrunnlag skal ikke forveksles med Oslo fylke som skadegeografi. Ingen lokal rate er publisert.

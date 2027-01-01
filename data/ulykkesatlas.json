@@ -1876,5 +1876,72 @@
       "coverage": "Historiske fylkestall fra Vegvesenets årstabell. Området er Oslo fylke, ikke Oslo politidistrikt.",
       "note": "Årstallene er gjengitt slik kilden publiserte dem 1. januar 2026. Kildens foreløpige 2025-kolonne er utelatt. Ingen reisemengde eller annen eksponering er lagt til, og serien gir derfor ikke risiko per tur. Perioden og definisjonen er ulike fra drukningstallet; tallene skal ikke brukes til direkte rangering av aktiviteter."
     }
+  ],
+  "riskReferences": [
+    {
+      "id": "toi-2022-hardt-skadde",
+      "geography": "Norge",
+      "year": 2022,
+      "metric": "Drepte eller hardt skadde",
+      "unit": "personer per million personkilometer",
+      "source": {
+        "title": "Bjørnskau, Høye, Ellis og Grue · Risiko i veitrafikken 2021/22 · TØI-rapport 2012/2024, figur 3.4, side 8",
+        "url": "https://www.toi.no/getfile.php/1329544-1797110520/Rappark/Report/2024/2012-2024/2012-2024_elektronisk.pdf#page=20"
+      },
+      "reviewedAt": "2027-01-01",
+      "readLevel": "Figur 3.4 og forklaringene på side 6–8; sammendrag. Rapporten er ikke gjennomlest.",
+      "rows": [
+        {
+          "mode": "Bilfører",
+          "value": 0.005,
+          "population": "Alle aldersgrupper"
+        },
+        {
+          "mode": "Bilpassasjer",
+          "value": 0.007,
+          "population": "Alle aldersgrupper"
+        },
+        {
+          "mode": "Fotgjenger",
+          "value": 0.031,
+          "population": "13 år og eldre"
+        },
+        {
+          "mode": "Sykkel",
+          "value": 0.06,
+          "population": "13 år og eldre; førere og passasjerer"
+        }
+      ],
+      "note": "Publiserte nasjonale estimater for 2022. Hardt skadde omfatter alvorlig og meget alvorlig skade i politiets registrering. Nevneren er tilbakelagt persondistanse; tallene er ikke risiko per tur eller per år.",
+      "limitations": "Aldersavgrensningen varierer mellom gruppene. Skader underrapporteres, særlig syklisters eneulykker. Reisemengden er estimert og usikker. Tallene beskriver registrert trafikkskade og dekker ikke alle fall under gange. De kan ikke overføres direkte til dagens Oslo eller til en bestemt person eller rute."
+    }
+  ],
+  "exposureReview": [
+    {
+      "id": "oslo-persontransport",
+      "title": "Reiseandeler i Oslo",
+      "status": "Bakgrunnskilde – utilstrekkelig nevner",
+      "finding": "Oslo kommunes persontransportside beskriver prosentandeler av daglige reiser fra Ruters markedsundersøkelse, med personer over 15 år i Oslo og Akershus som undersøkelsesgrunnlag. Andeler alene gir ikke antall turer eller personkilometer. Geografi og alder må kontrolleres i den konkrete tabellen før kobling til skadetall.",
+      "needed": "Absolutt reisemengde for samme år, område, reisemåte og befolkningsgruppe som skadetallene.",
+      "source": {
+        "title": "Oslo kommune · Persontransport",
+        "url": "https://www.oslo.kommune.no/statistikk/klima-miljo-og-samferdsel/persontransport/"
+      },
+      "reviewedAt": "2027-01-01"
+    },
+    {
+      "id": "oslo-trafikk",
+      "title": "Veitrafikk i Oslo",
+      "status": "Dødstall registrert – eksponering mangler",
+      "finding": "Årsserien 2014–2024 gjelder alle registrerte trafikkdrepte i Oslo fylke samlet. Den fordeler ikke her dødsfallene på reisemåter.",
+      "needed": "Skadetall per reisemåte og samsvarende personkilometer. Nasjonale rater skal ikke kombineres med denne fylkesserien."
+    },
+    {
+      "id": "oslo-drukning",
+      "title": "Drukning i Oslo",
+      "status": "Femårstall registrert – eksponering mangler",
+      "finding": "Det registrerte tallet for 2019–2023 sier hvor mange dødsfall kilden oppgir, men beskriver ikke hvor ofte mennesker bader, ferdes ved vann eller bruker båt.",
+      "needed": "Hendelsestype og relevant aktivitetseksponering for samme område og tidsrom."
+    }
   ]
 }
