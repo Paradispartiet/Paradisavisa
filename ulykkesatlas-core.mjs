@@ -1,4 +1,4 @@
-export function filterEvents(events,{category='',query='',from=1800,to=2026}={}){
+export function filterEvents(events,{category='',query='',from=1800,to=Infinity}={}){
 const q=query.trim().toLocaleLowerCase('nb-NO');
 return events.filter(e=>Number(e.date.slice(0,4))>=Number(from)&&Number(e.date.slice(0,4))<=Number(to)&&(!category||e.category===category||e.tags?.includes(category))&&(!q||[e.title,e.place,e.summary].join(' ').toLocaleLowerCase('nb-NO').includes(q))).sort((a,b)=>a.date.localeCompare(b.date));
 }
