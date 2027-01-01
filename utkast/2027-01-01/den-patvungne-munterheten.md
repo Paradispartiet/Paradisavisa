@@ -1,51 +1,100 @@
 # Den påtvungne munterheten
 
-**Psykoseksjonen · Kommentar / essay · Tekstutkast 01.01.2027 · Ikke godkjent · Ikke publisert**
+**Psyko · Essay · Tekstutkast V2, 02.01.2027 · Ikke godkjent · Ikke publisert**
 
 **Det er forskjell på å være hyggelig og å være forpliktet til å fremstå lykkelig. Hvor mye av menneskets følelsesliv har omgivelsene rett til å disponere?**
 
-Det finnes situasjoner hvor det ikke er tilstrekkelig å gjøre det man skal. Man må også se ut som om man liker det.
+Tenk deg en ansatt som tar imot en kunde. Hun hører etter, besvarer spørsmålene, finner frem varen kunden trenger og tar seg tid til å oppklare en misforståelse. Hun er ikke avvisende, utålmodig eller ubehagelig. Men hun smiler heller ikke særlig mye.
 
-Man skal utstråle begeistring for arbeidsplassens nye prosjekt, glede over fellesskapet, takknemlighet for mulighetene man har fått. En nøktern aksept kan fort fremstå som en form for motstand.
+Det er mulig å forestille seg at kunden går ut av butikken med et utmerket inntrykk av hjelpen hun fikk. Det er også mulig å forestille seg at noen oppfatter den ansatte som lite serviceinnstilt. Ikke på grunn av hva hun gjorde, men fordi det manglet noe ved måten hun fremstod på.
 
-Munterheten er ikke lenger nødvendigvis et uttrykk for en god tilstand. Den kan også være en forutsetning for sosial aksept.
+I det siste tilfellet har vi innført et tilleggskrav til arbeidet. Det holder ikke lenger å vise hensyn. Hensynet må ledsages av et bestemt følelsesuttrykk.
 
-## Følelsen som arbeidsoppgave
+La oss for enkelhets skyld skille mellom tre ting: hvordan et menneske handler, hvordan det fremstiller sin sinnsstemning, og hvordan det faktisk har det. De tre kan falle sammen. Den som er i godt humør, kan både være hjelpsom og se glad ut. Men den som er alvorlig, bekymret eller bare i en alminnelig sinnsstemning, kan være nøyaktig like hensynsfull.
 
-I arbeidslivsforskningen finnes begrepet emosjonelt arbeid, som blant annet omfatter regulering av egne følelser for å oppfylle forventningene i en yrkesrolle.
+Den interessante grensen går kanskje ikke mellom oppriktighet og uærlighet, men mellom det vi med rimelighet kan forvente av andres opptreden og det vi mener å kunne forlange av sinnsstemningen deres.
 
-I 2022 rapporterte 20 prosent av norske sysselsatte om høye emosjonelle krav i arbeidet, ifølge [STAMIs faktabok fra 2024](https://noa.stami.no/wp-content/uploads/2024/09/Faktabok-om-arbeidsmiljo-og-helse-2024.pdf#page=76). Dette er et bredere mål enn påtvunget munterhet; det inkluderer også håndtering av andres følelser.
+## Da smilet ble en del av arbeidet
 
-En [metaanalyse fra 2011](https://pubmed.ncbi.nlm.nih.gov/21728441/), basert på 95 uavhengige studier, fant sammenhenger mellom det å uttrykke følelser man ikke kjenner, og redusert velvære. Forskerne fant samtidig forskjeller mellom å forandre sitt ytre uttrykk og å forsøke å forandre selve følelsen. Sammenhengene er ikke i seg selv et bevis på årsak og virkning.
+I 1983 utga den amerikanske sosiologen Arlie Russell Hochschild boken *The Managed Heart*. Hun undersøkte blant annet kabinansatte og medarbeidere i inkasso. De to yrkesgruppene hadde svært forskjellige oppgaver, men begge hadde anledning til å påvirke andre mennesker gjennom måten de brukte sitt eget følelsesuttrykk på. Den ene skulle fremme en vennlig opplevelse av reisen, mens den andre kunne ha bruk for en langt strengere fremtoning.
 
-Det er altså ikke gitt at alle former for følelsesregulering er belastende. Det er heller ikke alltid urimelig å forvente vennlighet. Men hvor går grensen mellom profesjonell opptreden og disposisjonsrett over andres følelsesliv?
+Valget av de to gruppene er interessant. Det gjør det klart at emosjonelt arbeid ikke bare dreier seg om vennlighet. Det handler også om at en arbeidssituasjon kan stille krav til hvilke følelser som bør uttrykkes, holdes tilbake eller frembringes.
 
-## Den mistenkelige nøytraliteten
+Hochschilds begrep om følelsesregler gjelder dessuten mer enn det lønnede arbeidet. Også i private relasjoner gjør vi oss forestillinger om hvilke sinnsstemninger som passer til en anledning. En bryllupsgjest forventes ikke å oppføre seg på samme måte som en deltaker i en begravelse. Begge forventningene kan være rimelige; de er med på å organisere vårt samvær. Men ingen av anledningene garanterer at hver enkelt deltaker faktisk opplever den følelsen som omgivelsene forbinder med den.
 
-Et menneske kan være tilfreds uten å smile. Interessert uten å være begeistret. Samarbeidsvillig uten å være entusiastisk.
+Kilde: [Arlie Russell Hochschild, The Managed Heart, 1983; University of California Press, 2012-utgaven](https://www.ucpress.edu/book/9780520272941/the-managed-heart).
 
-Den nøytrale sinnsstemningen kan likevel bli misforstått i omgivelser hvor det positive uttrykket er normen.
+Den lønnede arbeidstiden gir denne gamle menneskelige problematikken en særegen form. I en arbeidssituasjon kan det få materielle følger om man ikke innfrir forventningene. Et uttrykk er ikke bare opphav til en misforståelse mellom to mennesker. Det kan inngå i vurderingen av om en arbeidstaker utfører jobben sin tilfredsstillende.
 
-Det paradoksale er at dersom munterheten blir obligatorisk, mister den også noe av sin verdi som informasjon. Vi vet ikke lenger om mennesket er glad, eller om det bare har forstått hva som forventes.
+## Følelsene som arbeidsbelastning
 
-Kanskje burde vi være mer opptatt av å skape omstendigheter som frembringer glede, enn av å skape mennesker som fremviser den.
+Ifølge Statens arbeidsmiljøinstitutts faktabok fra 2024 rapporterte 20 prosent av sysselsatte i Norge om høye emosjonelle krav i 2022. Det er ikke et mål på hvor mange som må være muntre. Kravene omfatter også blant annet det å håndtere sterke følelser hos andre mennesker.
 
-Det må være mulig å ha det helt alminnelig.
+Statistisk sentralbyrås analyse av den samme levekårsundersøkelsen inneholder et mer avgrenset mål. I det samlede, vektede utvalget oppga 8,2 prosent av de sysselsatte at de svært ofte måtte skjule negative følelser i kontakt med kunder, pasienter, elever eller andre tilsvarende grupper. De to tallene beskriver forskjellige mål i samme undersøkelse og kan ikke legges sammen. Svarene var dessuten følsomme for innsamlingsmåten. Tallene sier derfor noe om arbeidsvilkår i 2022, ikke hvordan presset har utviklet seg fram til i dag.
+
+Kilder: [STAMI, Faktabok om arbeidsmiljø og -helse 2024, tabell 3-15](https://noa.stami.no/wp-content/uploads/2024/09/Faktabok-om-arbeidsmiljo-og-helse-2024.pdf#page=76); [SSB, Notater 2024/35, tabell A2](https://ssb.brage.unit.no/ssb-xmlui/bitstream/handle/11250/3155350/NOT2024-35.pdf?isAllowed=y&sequence=1#page=83).
+
+Arbeidspsykologisk forskning skiller mellom to måter å møte et følelseskrav på. Den ene er å justere det ytre uttrykket uten at følelsen nødvendigvis endres. Den andre er å prøve å forandre selve følelsen: for eksempel ved å rette oppmerksomheten mot den andre personens situasjon i stedet for egen irritasjon.
+
+En metaanalyse publisert av Ute R. Hülsheger og Anna F. Schewe i 2011 sammenstilte 494 statistiske sammenhenger fra 95 uavhengige studier. Den fant at misforholdet mellom følelser og rollekrav, og regulering av ytre uttrykk, hang sammen med blant annet dårligere velvære og mindre gunstige holdninger til arbeidet. Forsøk på å endre selve følelsen viste svakere sammenhenger med redusert velvære og positive sammenhenger med enkelte mål på hvordan den ansatte utførte den følelsesmessige delen av arbeidet.
+
+Kilder: [Hülsheger og Schewe, Journal of Occupational Health Psychology, 2011](https://pubmed.ncbi.nlm.nih.gov/21728441/); [Grandey og Sayre, Current Directions in Psychological Science, 2019](https://doi.org/10.1177/0963721418812771).
+
+Resultatene gir ingen enkel regel om at det ekte alltid er godt og det tilpassede alltid er skadelig. De statistiske sammenhengene alene avgjør heller ikke årsaksretningen. Men det er et viktig skille: Vi kan ikke uten videre behandle enhver form for følelsesregulering som den samme arbeidsbelastningen.
+
+Og så er det en innvending mot hele tankegangen så langt. Det er ikke nødvendigvis urettferdig å be et menneske regulere sitt uttrykk. En pasient som er redd, har bruk for en helsearbeider som opptrer rolig. Et barn som kommer til skolen, bør ikke måtte bære lærerens frustrasjon over en vanskelig morgen. En kunde skal ikke bli utsatt for den ansattes sinne over noe som hendte på veien til jobb.
+
+Det er en viktig menneskelig evne å kunne ta hensyn til et annet menneskes situasjon selv når vår egen situasjon er vanskelig. Å forlange at denne evnen opphører i autentisitetens navn, ville også være en urimelig forventning.
+
+Men det finnes en forskjell mellom å beskytte andre mot vår irritasjon og å demonstrere en glede vi ikke kjenner. I eksemplet med den hjelpsomme, alvorlige butikkansatte kan kunden allerede ha mottatt det hun med rimelighet kunne forvente. Et ekstra krav til munterhet må i så fall begrunnes på andre måter enn ved kvaliteten på hjelpen.
+
+## Det lykkelige fellesskapet
+
+I privatlivet kan kravet være vanskeligere å få øye på. Her finnes det ikke nødvendigvis en stillingsbeskrivelse hvor forventningene står nedfelt. I et familieselskap kan en person som er stille, for eksempel bli møtt med et spørsmål om hva som er galt. Det kan være et omsorgsfullt spørsmål. Den som spør, kan ønske å avhjelpe noe. Men tenk om det faktisk ikke er noe galt. Tenk om vedkommende har det helt greit, uten å være særlig begeistret.
+
+Da har det oppstått et misforhold mellom personens tilstand og den tilstanden andre forventer å se. Det interessante er at det ikke behøver å ligge noen bevisst hensikt bak denne forventningen.
+
+I fire studier publisert i 2012 undersøkte Brock Bastian og kolleger hva som skjer når mennesker oppfatter at omgivelsene forventer at de ikke skal ha negative følelser. Forskerne fant at slike opplevde forventninger hang sammen med mer negative følelser og dårligere velvære. En mulig mekanisme som ble undersøkt, var at deltakerne også vurderte seg selv negativt for å oppleve de uønskede følelsene. To av studiene ga eksperimentelle holdepunkter for at endrede oppfatninger av sosiale forventninger kan påvirke reaksjonen på en negativ opplevelse.
+
+Kilde: [Bastian mfl., Emotion, 2012](https://pubmed.ncbi.nlm.nih.gov/21787076/).
+
+Det er ikke det samme å være ulykkelig som å mene at man gjør noe galt ved å være ulykkelig. I det siste tilfellet har den opprinnelige følelsen fått et nytt problem å forholde seg til. En sorg kan være knyttet til noe som har hendt. Opplevelsen av at sorgen er upassende, handler også om forholdet til omgivelsene.
+
+En større studie fra 2022 undersøkte det opplevde samfunnspresset om å være lykkelig og ikke være trist blant 7 443 deltakere fra 40 land. Forskerne fant at sammenhengen mellom opplevd press og dårligere velvære gjennomgående var særlig tydelig i land med høye nasjonale lykkeskårer.
+
+Dette betyr ikke at lykkelige land nødvendigvis utøver mer press enn andre land. Studien målte deltakernes opplevelse av forventninger; den dokumenterte ikke hvert lands faktiske normer. Videre var nesten 88 prosent av deltakerne på et psykologikurs, og gjennomsnittsalderen var knapt 22 år. Utvalget representerer derfor ikke uten videre befolkningene i de 40 landene. Undersøkelsen var også et tverrsnitt og kan ikke avgjøre hva som kom først, presset eller det reduserte velværet.
+
+Kilde: [Dejonckheere mfl., Scientific Reports, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC8854619/).
+
+Den gir likevel grunn til å prøve et paradoks. Et samfunn kan sette seg det gode målet at menneskene som lever der, skal ha det bra. Men den samme ambisjonen kan bli belastende hvis den omdannes til et krav den enkelte skal oppfylle og fremvise. Det er forskjell på at mennesker har tilgang til gode livsvilkår, og at de skal demonstrere at de lever gode liv.
+
+## Den nøytrale sinnsstemningens plass
+
+Hvis vi gjør positive uttrykk til en forutsetning for å bli vurdert som et godt medlem av et fellesskap, kan de også miste noe av sin verdi som informasjon. Et smil som både kan uttrykke glede og være en nødvendig del av rollen, kan ikke uten videre fortelle oss hvilken av delene vi ser.
+
+Dette er ikke et argument for å granske smilene grundigere. Det er heller et argument for å gjøre det litt mindre nødvendig å smile.
+
+Det kan ligge en praktisk forskjell i hva man velger å spørre om på en arbeidsplass. Spør man om den ansatte fremstår som begeistret, eller om vedkommende får gjort arbeidet sitt, blir behandlet med respekt og har mulighet til å gjøre innvendinger? Det første handler primært om en fremtoning. Det andre åpner også for at ubehaget kan skyldes forhold som virksomheten selv bør undersøke.
+
+I familieselskapet kan den mest hensynsfulle reaksjonen noen ganger være å la den stille gjesten få være stille, uten krav om en forklaring. Ikke fordi omsorg er overflødig, men fordi omsorg også kan bestå i å gi et annet menneske rom.
+
+La oss gå tilbake til den ansatte i butikken. Kanskje hun var oppriktig glad for å kunne hjelpe kunden. Kanskje hun ikke var glad i det hele tatt. Vi vet det ikke. Det vi vet innenfor tankeeksperimentets rammer, er at hun hjalp kunden.
+
+Det er en god grunn til ikke å gjøre følelseslivet hennes til en ekstra arbeidsoppgave.
+
+Kanskje burde vi være mer opptatt av om en arbeidsplass, en familie eller et annet fellesskap gir mennesker grunner til å være glade, enn om menneskene er i stand til å gi omgivelsene inntrykk av at slike grunner finnes.
+
+Det må også være mulig å ha det helt alminnelig.
 
 ## Kilder og dokumentasjon
-
-- [STAMI – Faktabok om arbeidsmiljø og -helse 2024](https://noa.stami.no/wp-content/uploads/2024/09/Faktabok-om-arbeidsmiljo-og-helse-2024.pdf#page=76), data fra SSB/LKU-A 2022.
-- [STAMI – Emosjonelle krav](https://noa.stami.no/arbeidsmiljofaktorer/krav-kontroll-og-belonning/emosjonelle-krav/).
-- [Hülsheger og Schewe (2011) – On the Costs and Benefits of Emotional Labor](https://pubmed.ncbi.nlm.nih.gov/21728441/), Journal of Occupational Health Psychology 16(3), 361–389.
-- [Grandey og Sayre (2019) – Emotional Labor: Regulating Emotions for a Wage](https://doi.org/10.1177/0963721418812771), Current Directions in Psychological Science 28(2).
+- Hochschild, A. R. (1983). *The Managed Heart: Commercialization of Human Feeling*. [Forlagets side for 2012-utgaven](https://www.ucpress.edu/book/9780520272941/the-managed-heart).
+- STAMI (2024). [Faktabok om arbeidsmiljø og -helse 2024](https://noa.stami.no/wp-content/uploads/2024/09/Faktabok-om-arbeidsmiljo-og-helse-2024.pdf#page=76), tabell 3-15.
+- SSB (2024). [Ulike innsamlingsmetoder i Levekårsundersøkelsen om arbeidsmiljø 2022](https://ssb.brage.unit.no/ssb-xmlui/bitstream/handle/11250/3155350/NOT2024-35.pdf?isAllowed=y&sequence=1#page=83), tabell A2.
+- Hülsheger, U. R. og Schewe, A. F. (2011). [On the Costs and Benefits of Emotional Labor](https://pubmed.ncbi.nlm.nih.gov/21728441/).
+- Grandey, A. A. og Sayre, G. M. (2019). [Emotional Labor: Regulating Emotions for a Wage](https://doi.org/10.1177/0963721418812771).
+- Bastian, B., Kuppens, P., Hornsey, M. J., Park, J., Koval, P. og Uchida, Y. (2012). [Feeling Bad About Being Sad](https://pubmed.ncbi.nlm.nih.gov/21787076/).
+- Dejonckheere, E. mfl. (2022). [Perceiving Societal Pressure to Be Happy Is Linked to Poor Well-Being, Especially in Happy Nations](https://pmc.ncbi.nlm.nih.gov/articles/PMC8854619/).
 
 ---
 
-## Redaksjonelt arbeidsnotat (ikke del av artikkelen)
-
-- Oppføring fra Psykoseksjonens arbeidsprogram: Den påtvungne munterheten, følelsesmessige krav.
-- Primærsjanger: kommentar / essay. Dilemma: påtvunget, eventuelt systematisk.
-- Omfang: 20 % gjelder selvrapporterte høye emosjonelle krav i norsk arbeidsliv 2022, ikke andel personer tvunget til å smile. Metaanalysen har 95 uavhengige studier og 494 korrelasjoner; den gir ikke prevalens for påtvunget munterhet eller dokumentasjon av en historisk samfunnstrend.
-- Fortolkninger om samfunnet er essayets refleksjon, ikke en dokumentert generell konklusjon.
-- Etter tekstgodkjenning: to selvstendige illustrasjoner, individuell faktasjekk og kvalitetskort, godkjente bilder, publiseringsordre. Ingen bilder er produsert; ingen offentlig artikkel, strømoppføring, sitemap eller publiseringsregister er endret.
-- Avhengighet for sluttpublisering: Psyko-seksjonens integrering i PR #641.
+**Redaksjonelt arbeidsnotat – ikke del av artikkelen:** Se [artikkelplan V2](den-patvungne-munterheten-artikkelplan-v2.md) for kildekart, sakstre, sjanger- og komposisjonsvalg, motprøving og revisjonslogg. Tekst V1 er bevart i Git-historikken. Billedbriefen fra V1 er foreløpig og må tilpasses V2 etter tekstgodkjenning. Ingen illustrasjoner eller publisering gjennomført.
