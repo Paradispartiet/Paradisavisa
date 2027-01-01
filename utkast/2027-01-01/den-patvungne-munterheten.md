@@ -1,6 +1,6 @@
 # Den påtvungne munterheten
 
-**Psyko · Essay · Tekstutkast V2, 02.01.2027 · Ikke godkjent · Ikke publisert**
+**Psyko · Essay · Tekstutkast V3, 02.01.2027 · Ikke godkjent · Ikke publisert**
 
 **Det er forskjell på å være hyggelig og å være forpliktet til å fremstå lykkelig. Hvor mye av menneskets følelsesliv har omgivelsene rett til å disponere?**
 
@@ -30,9 +30,24 @@ Den lønnede arbeidstiden gir denne gamle menneskelige problematikken en særege
 
 Ifølge Statens arbeidsmiljøinstitutts faktabok fra 2024 rapporterte 20 prosent av sysselsatte i Norge om høye emosjonelle krav i 2022. Det er ikke et mål på hvor mange som må være muntre. Kravene omfatter også blant annet det å håndtere sterke følelser hos andre mennesker.
 
-Statistisk sentralbyrås analyse av den samme levekårsundersøkelsen inneholder et mer avgrenset mål. I det samlede, vektede utvalget oppga 8,2 prosent av de sysselsatte at de svært ofte måtte skjule negative følelser i kontakt med kunder, pasienter, elever eller andre tilsvarende grupper. De to tallene beskriver forskjellige mål i samme undersøkelse og kan ikke legges sammen. Svarene var dessuten følsomme for innsamlingsmåten. Tallene sier derfor noe om arbeidsvilkår i 2022, ikke hvordan presset har utviklet seg fram til i dag.
+I Statistisk sentralbyrås levekårsundersøkelse fra 2025 finnes et mer avgrenset mål. Blant sysselsatte i alle næringer oppga 11,4 prosent at de svært ofte måtte skjule negative følelser i møte med personer utenfor arbeidsplassen, som kunder, elever og pasienter.
 
-Kilder: [STAMI, Faktabok om arbeidsmiljø og -helse 2024, tabell 3-15](https://noa.stami.no/wp-content/uploads/2024/09/Faktabok-om-arbeidsmiljo-og-helse-2024.pdf#page=76); [SSB, Notater 2024/35, tabell A2](https://ssb.brage.unit.no/ssb-xmlui/bitstream/handle/11250/3155350/NOT2024-35.pdf?isAllowed=y&sequence=1#page=83).
+Forskjellene mellom næringene er betydelige:
+
+| Næring | Andel sysselsatte som svært ofte må skjule negative følelser, 2025 |
+| --- | ---: |
+| Overnatting og servering | 20,5 % |
+| Helse- og sosialtjenester | 17,2 % |
+| Varehandel og reparasjon av motorvogner | 16,9 % |
+| Undervisning | 15,6 % |
+| Alle næringer | 11,4 % |
+| Industri | 3,3 % |
+
+Overnatting og servering skiller seg ut i denne sammenstillingen. Helse- og sosialtjenestene har på sin side en høy andel som også rapporterer at de svært ofte må forholde seg til andres sterke følelser, 25,7 prosent. Å holde sin egen irritasjon tilbake er altså ikke identisk med å håndtere andres sorg eller fortvilelse. Hva slags følelsesarbeid som trengs, avhenger av hva man er der for å gjøre.
+
+I 2022 var den landsdekkende andelen som svært ofte måtte skjule negative følelser, 8,2 prosent i det samlede, vektede utvalget. SSB advarer imidlertid om at endringer i innsamlingsmetoden gjør sammenligning mellom 2022 og 2025 usikker. Vi kan derfor ikke uten videre lese forskjellen som en reell økning. Heller ikke dette mer presise målet forteller hvor mange som pålegges å være muntre.
+
+Kilder: [STAMI, Faktabok om arbeidsmiljø og -helse 2024, tabell 3-15](https://noa.stami.no/wp-content/uploads/2024/09/Faktabok-om-arbeidsmiljo-og-helse-2024.pdf#page=76); [SSB, Statistikkbanken 14137, 2025](https://www.ssb.no/en/statbank/table/14137/); [SSB, Notater 2024/35, tabell A2](https://ssb.brage.unit.no/ssb-xmlui/bitstream/handle/11250/3155350/NOT2024-35.pdf?isAllowed=y&sequence=1#page=83); [SSB, statistikkens definisjoner og sammenlignbarhet](https://www.ssb.no/arbeid-og-lonn/arbeidsmiljo-sykefravaer-og-arbeidskonflikter/statistikk/arbeidsmiljo-levekarsundersokelsen).
 
 Arbeidspsykologisk forskning skiller mellom to måter å møte et følelseskrav på. Den ene er å justere det ytre uttrykket uten at følelsen nødvendigvis endres. Den andre er å prøve å forandre selve følelsen: for eksempel ved å rette oppmerksomheten mot den andre personens situasjon i stedet for egen irritasjon.
 
@@ -89,6 +104,7 @@ Det må også være mulig å ha det helt alminnelig.
 ## Kilder og dokumentasjon
 - Hochschild, A. R. (1983). *The Managed Heart: Commercialization of Human Feeling*. [Forlagets side for 2012-utgaven](https://www.ucpress.edu/book/9780520272941/the-managed-heart).
 - STAMI (2024). [Faktabok om arbeidsmiljø og -helse 2024](https://noa.stami.no/wp-content/uploads/2024/09/Faktabok-om-arbeidsmiljo-og-helse-2024.pdf#page=76), tabell 3-15.
+- SSB (2026). [Statistikkbanken, tabell 14137, data fra 2025](https://www.ssb.no/en/statbank/table/14137/), og [metode og definisjoner](https://www.ssb.no/arbeid-og-lonn/arbeidsmiljo-sykefravaer-og-arbeidskonflikter/statistikk/arbeidsmiljo-levekarsundersokelsen).
 - SSB (2024). [Ulike innsamlingsmetoder i Levekårsundersøkelsen om arbeidsmiljø 2022](https://ssb.brage.unit.no/ssb-xmlui/bitstream/handle/11250/3155350/NOT2024-35.pdf?isAllowed=y&sequence=1#page=83), tabell A2.
 - Hülsheger, U. R. og Schewe, A. F. (2011). [On the Costs and Benefits of Emotional Labor](https://pubmed.ncbi.nlm.nih.gov/21728441/).
 - Grandey, A. A. og Sayre, G. M. (2019). [Emotional Labor: Regulating Emotions for a Wage](https://doi.org/10.1177/0963721418812771).
@@ -97,4 +113,4 @@ Det må også være mulig å ha det helt alminnelig.
 
 ---
 
-**Redaksjonelt arbeidsnotat – ikke del av artikkelen:** Se [artikkelplan V2](den-patvungne-munterheten-artikkelplan-v2.md) for kildekart, sakstre, sjanger- og komposisjonsvalg, motprøving og revisjonslogg. Tekst V1 er bevart i Git-historikken. Billedbriefen fra V1 er foreløpig og må tilpasses V2 etter tekstgodkjenning. Ingen illustrasjoner eller publisering gjennomført.
+**Redaksjonelt arbeidsnotat – ikke del av artikkelen:** Se [artikkelplan V2](den-patvungne-munterheten-artikkelplan-v2.md) for kildekart, sakstre, sjanger- og komposisjonsvalg, motprøving og revisjonslogg. Tekst V1 er bevart i Git-historikken. Billedbriefen fra V1 er foreløpig. V3 omfatter oppdatert statistikk; visuell plan må tilpasses etter tekstgodkjenning. Ingen illustrasjoner eller publisering gjennomført.
