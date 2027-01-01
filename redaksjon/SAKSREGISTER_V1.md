@@ -4,7 +4,7 @@ Saken lever videre mellom publiseringer og byråer. Artikkelen er én datert pub
 
 ## Første fungerende del
 
-- `data/saksregister.json`: felles, versjonert register. Starter tomt; ingen faktiske artikkelrelasjoner er etablert uten redaksjonell vurdering.
+- `data/saksregister.json`: felles, versjonert register. Inneholder piloten «Byens fellesrom» med tre eksisterende artikler.
 - `saksregister.mjs`: validering, saksgraf og artikkelens forgjengere/oppfølginger. Flere foreldre tillates. Sirkler, ukjente foreldre, duplikater og koblinger til senere publiseringer avvises.
 - `sakshistorie.html?sak=SAKS-ID`: saksside med sammendrag, åpne spørsmål, klikkbart sakstre, artikkelliste og hendelsestidslinje. Uten sak-ID vises registeret.
 - `redaksjon/sakstre-demo.html`: merket, noindex demonstrasjon av to greiner som møtes igjen. Oppdiktet innhold går ikke inn i nyhetsstrømmene. Ingen demoartikler er lokale publiserte nyheter.
@@ -25,3 +25,9 @@ Enkeltsaker registreres i `standalone` uten foreldre. Ved senere kobling flyttes
 Denne delen leser kontrollerte registerdata. Den endrer ikke eksisterende publiseringsløp og oppretter ikke automatiske oppfølgingsjobber. Neste integrering er et valg av sak/foreldre i Nyhetsfinners eksisterende private redaksjonsrom, med versjonskontroll og eksplisitt redaksjonell vurdering før registeret oppdateres. Føljetongenes særskilte delnummer og redaksjonell rekkefølge må legges til før serier med annen rekkefølge enn publiseringsdato tas i bruk.
 
 Kontroll: `node --test tests/saksregister.test.mjs`. Nettleservisningen må også kontrolleres på mobil, nettbrett, tastatur og uten JavaScript før den kobles til faktiske artikler. SVG-treet har intern rulling på små skjermer; fulltekstlisten har samme koblinger og er tilgjengelig uten å tolke grafikken.
+
+## Pilot: Byens fellesrom
+
+De to artiklene fra 27. desember 2026 er parallelle røtter. «Monopoliserte sosiale rom» fra 31. desember lenker uttrykkelig til begge under «Les også» og videreutvikler problemstillingene. Koblingene er vurdert ut fra artiklenes innhold, ikke bare emnelikhet. Dette er en temaserie, ikke en rekonstruert nyhetshendelse eller uavhengig kildebekreftelse. Det er ikke satt delnumre eller antatt publiseringsrekkefølge innen samme dato.
+
+Ingen dokumenterte rettelser eller daterte feltobservasjoner er lagt inn. Tom historikk betyr at registeret ikke har registrerte endringer, ikke at artiklene aldri har vært redigert. De publiserte tekstene opplyser selv at feltarbeid gjenstår. Planlegging av feltbesøk må skje i det private redaksjonsrommet. Piloten endrer ingen godkjennings- eller faktasjekkstatus i publiseringsregisteret.

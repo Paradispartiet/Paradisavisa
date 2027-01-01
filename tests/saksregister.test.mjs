@@ -12,9 +12,15 @@ test('branching stories converge without duplicating articles', () => {
   assert.equal(c.parents.length, 2);
   assert.equal(articleContext(d, 'moteplassen', 'forste-sak').followUps.length, 2);
 });
-test('production registry is empty and never silently imports demo', () => {
+test('production pilot has explicit thematic parents and no invented events', () => {
   const d = JSON.parse(readFileSync(new URL('../data/saksregister.json', import.meta.url)));
-  assert.equal(validateRegistry(d).cases.length, 0);
+  const c = validateRegistry(d).cases.find(c => c.id === 'byens-fellesrom');
+  assert.equal(c.articles.length, 3);
+  assert.equal(caseGraph(c).edges.length, 2);
+  assert.equal(c.events.length, 0);
+  assert.ok(c.articles.every(a => a.revisions.length === 0));
+  assert.deepEqual(articleContext(d, c.id, 'monopoliserte-sosiale-rom').parents.map(a => a.id), ['tvunget-inn-i-konsumerismen', 'byen-under-tak']);
+  assert.match(c.summary, /tematisk videreutvikling/);
   assert.throws(() => validateRegistry(fixture()), /Demodata/);
 });
 test('cycles are rejected even on the same publication date', () => {
