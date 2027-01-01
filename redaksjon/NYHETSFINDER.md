@@ -25,6 +25,8 @@ Kildelisten er et startpunkt, ikke en uttømmende liste. Loggfør utilgjengelige
 
 ## Variasjon i artikkelutvalget
 
+Følg [Desk- og prosessstandarden](DESK.md). Søk bredt uten å prioritere saker ut fra en antatt personlig eller politisk profil; miljø er ett av flere emner. Skill mellom emne, seksjon, primær- og sekundærsjanger. Vurder to plausible sjangre og komposisjoner allerede ved kandidatens vinkling, og hvilke forskjellige kilder de krever. Bruk arkivkartlegging til å oppdage gjentakelser i både tema og fremstillingsform, ikke til å låse nye saker til tidligere agenda. Dokumenter valgene i arbeidskortet.
+
 Let i hver runde også i lokalarkiver, museer, forskningsmiljøer og kulturmedier. Ta med minst én overraskende Oslo-historie, én person med et uvanlig arbeid eller prosjekt og ett funn fra kunst, natur eller vitenskap når kildene holder. Sammenlign med forrige runde og bytt ut gjentatte vinkler.
 
 Vis nummer og avkryssing for produksjon, arbeidstittel, sjanger, konkret inngang, kilde med dato og lenke til videre lesing. Skill nye hendelser fra historisk stoff. Merk hva som krever egen rapportering. Vurder notisbåndet separat i hver runde.
