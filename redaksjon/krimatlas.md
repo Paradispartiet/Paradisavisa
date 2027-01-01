@@ -4,7 +4,7 @@ Eget løpende arbeidsspor under Oslo U i Paradisavisa. Første versjon og andre 
 
 ## Formål og ramme
 
-Kart og tidslinje over dokumenterte hendelser innenfor dagens Oslo, inkludert historiske Kristiania og Aker. Rammen er 1827–2026. Registeret har nå 22 hendelser i 21 saksforløp (11 + 6 + 5 hendelser); det er ikke full dekning av perioden. Tidligste hendelse er nå Torvslaget 17. mai 1829.
+Kart og tidslinje over dokumenterte hendelser innenfor dagens Oslo, inkludert historiske Kristiania og Aker. Rammen er 1827–2026. Registeret har nå 26 hendelser i 25 saksforløp (11 + 6 + 5 + 4 hendelser); det er ikke full dekning av perioden. Tidligste hendelse er nå Torvslaget 17. mai 1829.
 
 Hendelser har varig ID og caseId. Hendelsestid holdes adskilt fra rettsoppfølging i timeline og legal. Fremtidige artikler skal kobles til samme caseId, slik at en sak kan følges gjennom flere artikler uten å registrere hovedhendelsen på nytt.
 
@@ -14,7 +14,7 @@ krimatlas.html: kart som lastes ved valg, tidslinje, søk, årstall, periodeknap
 
 ## Kildepraksis
 
-data/krimatlas.json er registeret. Kildene er lest 31.12.2026 og lenket per oppføring. Statusnotat viser hvilken tid kilden dokumenterer, og må ikke tolkes som automatisk oppdatert rettsstatus. Siktelse er ikke dom. Kunst som er gjenfunnet betyr ikke at straffesaken er avklart. Torgersen-sakens omstridte dom omtales eksplisitt.
+data/krimatlas.json er registeret. Lesedato følger hver kilde, og kildene er lenket per oppføring. Statusnotat viser hvilken tid kilden dokumenterer, og må ikke tolkes som automatisk oppdatert rettsstatus. Siktelse er ikke dom. Kunst som er gjenfunnet betyr ikke at straffesaken er avklart. Torgersen-sakens omstridte dom omtales eksplisitt.
 
 Alle kartkoordinater er redaksjonelle, omtrentlige områdepunkter etter stedsbeskrivelser i kildene. De er ikke oppmålte eller verifiserte inngangsposisjoner. Moderne kartbakgrunn må ikke forveksles med historisk gatenett. Etterstad 1864 viser henrettelsesstedet, ikke drapsstedet. Deportasjonen 1942 er forfølgelse under okkupasjonen, ikke ordinær straffesak.
 
@@ -42,3 +42,10 @@ Kildeavvik: Nasjonalarkivet skiller mellom Jægers 80 dager i byretten og 60 i H
 Fem nye hendelser: Torvslaget 1829, Høilands rømning 1839, kjærlighetssvindelen fra Akersgata 1910–1911, Mykle-avgjørelsen 1958 og Sinnataggen-tyveriet 1992. Torvslaget er et myndighetsinngrep, ikke en påstand om straffeskyld hos folkemengden. Ingen skadetall fastsettes. Mykle og Grieg var allerede frifunnet for straff i byretten; Høyesterettsavgjørelsen gjelder forlagets anke over inndragning. Borgenstjernes senere ankeutfall er ikke kontrollert.
 
 Høiland-punktene deler caseId hoiland-1834, men har ulike hendelses-ID-er. Samme sak-lenker viser de andre hendelsene i saksforløpet uten å gjøre alle hendelser til nye saker. Oppføringer og saksforløp må telles separat. Lenken åpner hele atlasperioden, slik at et aktivt årfilter ikke skjuler målhendelsen.
+
+
+## Bolk 4 – 1. januar 2027
+
+Fire nye oppføringer: Tønnesens rømning 1913, utpressingssaken som ble avdekket i 1932, Høyesteretts kjennelse i Listesaken 1979 og tyveriet av Brødre 1990. Kilder til disse fire ble lest 01.01.2027; eldre oppføringer beholder sine tidligere lesedatoer. Atlasrammen er fortsatt de 200 hele årene 1827–2026.
+
+Utpressingssaken viser 1932 som avdekkings- og oppfølgingsår; starten i 1929 ligger i sakshistorien. Hotelladressen er ukjent og skal ikke utledes fra den generelle omtalen av møtesteder i Slottsparken eller Karl Johan. Ingen påstand om seksuallovbrudd hos fornærmede. Listesaken kartfestes som rettsavgjørelse, ikke på redaksjons- eller bostedsadresser. Brødre-punktet gjelder Oslo-tyveriet; funnstedet ved Nesodden ligger utenfor atlasområdet. Tønnesens faktiske rømning holdes adskilt fra fiksjonen om ham.

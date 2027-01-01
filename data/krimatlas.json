@@ -6,7 +6,7 @@
     "to": 2026,
     "area": "Dagens Oslo kommune, inkludert historiske Kristiania og Aker"
   },
-  "reviewedAt": "2026-12-31",
+  "reviewedAt": "2027-01-01",
   "coordinatePolicy": "Redaksjonelle områdepunkter etter sted oppgitt i kildene. Alle punkter er omtrentlige; ingen markør skal leses som en bestemt privat inngang.",
   "events": [
     {
@@ -381,6 +381,61 @@
       "reviewedAt": "2026-12-31"
     },
     {
+      "id": "tonnesen-romning-1913",
+      "caseId": "tonnesen-romning-1913",
+      "title": "Tønnesens rømning fra Møllergata 19",
+      "year": 1913,
+      "endYear": 1913,
+      "date": "1913",
+      "datePrecision": "år",
+      "category": "Rømning og soning",
+      "location": {
+        "label": "Møllergata 19, det tidligere distriktsfengselet",
+        "lat": 59.916,
+        "lng": 10.749,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt, redaksjonelt plassert etter sted oppgitt i kilden. Ikke et presist åsted."
+      },
+      "summary": "Elias Tønnesen rømte fra kretsfengselet i Møllergata 19. Han kom seg til Sverige, men ble pågrepet igjen. Flukten bidro til ryktet hans som utbryterkonge.",
+      "status": "Dom omtalt",
+      "legal": {
+        "note": "Lokalhistoriewikis arkivbaserte biografi omtaler fem års fengsel og sikring ved dom i Buskerud lagmannsrett i 1914.",
+        "asOf": "1914"
+      },
+      "sources": [
+        {
+          "title": "Lokalhistoriewiki: Elias Tønnesen",
+          "url": "https://lokalhistoriewiki.no/wiki/Elias_T%C3%B8nnesen_(1888%E2%80%931950)",
+          "role": "Hendelse og bakgrunn",
+          "readAt": "2027-01-01"
+        },
+        {
+          "title": "Nasjonalbiblioteket: Tragedien om mestertyv Tønnesen",
+          "url": "https://www.nb.no/historier-fra-samlingen/tragedien-om-mestertyv-tonnesen/",
+          "role": "Bakgrunn om berømmelsen og fortellingene",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1913",
+          "text": "Rømningen fra Møllergata 19."
+        },
+        {
+          "date": "1914",
+          "text": "Ny fengselsdom og sikring, omtalt i biografien."
+        }
+      ],
+      "sourceNote": "Kartet gjelder Oslo-flukten i 1913. Rømningen fra Skien i 1909 er en annen hendelse utenfor atlasets område. Skillingsviser og fiksjon brukes ikke som bevis.",
+      "tags": [
+        "rømning",
+        "fengsel",
+        "Tønnesen",
+        "undergrunn"
+      ],
+      "reviewedAt": "2027-01-01"
+    },
+    {
       "id": "spritslaget-1923",
       "caseId": "spritslaget-1923",
       "title": "Spritslaget på Bygdøy",
@@ -428,6 +483,59 @@
         "litteratur"
       ],
       "reviewedAt": "2026-12-31"
+    },
+    {
+      "id": "utpressing-avdekket-1932",
+      "caseId": "utpressing-avdekket-1932",
+      "title": "Utpressingssaken som rystet Oslo i 1932",
+      "year": 1932,
+      "endYear": 1932,
+      "date": "Våren og sommeren 1932",
+      "datePrecision": "år",
+      "category": "Utpressing og trusler",
+      "location": {
+        "label": "Oslo sentrum – hotellet er ikke identifisert i kilden",
+        "lat": 59.913,
+        "lng": 10.74,
+        "precision": "byområde",
+        "note": "Bypunkt for Oslo sentrum. Kilden oppgir ikke hotellnavn; markøren viser ingen dokumentert hotelladresse eller privat inngang."
+      },
+      "summary": "En tilreisende mann ble presset for penger med trusler om politianmeldelse og avsløringer overfor familien. Skeivt arkiv viser hvordan saken ble landsdekkende avisstoff i 1932.",
+      "status": "Dom omtalt",
+      "legal": {
+        "note": "Skeivt arkiv oppgir at ni personer ble dømt i august 1932. Høyeste omtalte straff var tre års fengsel. Senere ankeutfall er ikke kontrollert.",
+        "asOf": "1932-08"
+      },
+      "sources": [
+        {
+          "title": "Skeivt arkiv: Utpressingssaka i 1932",
+          "url": "https://www.skeivtarkiv.no/skeivopedia/utpressingssaka-i-1932",
+          "role": "Hendelse og bakgrunn",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1929",
+          "text": "Utpressingen skal ha startet under et Oslo-opphold."
+        },
+        {
+          "date": "Våren 1932",
+          "text": "Saken ble anmeldt og omtalt i avisene."
+        },
+        {
+          "date": "August 1932",
+          "text": "Dommer omtalt av Skeivt arkiv."
+        }
+      ],
+      "sourceNote": "Året 1932 viser avdekkingen og rettsoppfølgingen. Oppføringen dokumenterer utpressing, ikke at den fornærmede hadde begått et seksuallovbrudd.",
+      "tags": [
+        "utpressing",
+        "seksualmoral",
+        "skeiv historie",
+        "natteliv"
+      ],
+      "reviewedAt": "2027-01-01"
     },
     {
       "id": "donau-1942",
@@ -699,6 +807,65 @@
       "reviewedAt": "2026-12-31"
     },
     {
+      "id": "listesaken-1979",
+      "caseId": "listesaken-1979",
+      "title": "Listesaken: Pressens grenser i Høyesterett",
+      "year": 1979,
+      "endYear": 1979,
+      "date": "28. november 1979",
+      "datePrecision": "dag",
+      "category": "Ytringsfrihet og sensur",
+      "location": {
+        "label": "Høyesteretts hus, ved dagens Høyesteretts plass",
+        "lat": 59.915,
+        "lng": 10.745,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt, redaksjonelt plassert etter sted oppgitt i kilden. Ikke et presist åsted."
+      },
+      "summary": "Listesaken gjaldt innsamling og håndtering av opplysninger om de hemmelige tjenestene. Høyesterett forkastet ankene etter byrettens dommer. Saken ble et stridspunkt om pressens kontroll med myndighetene.",
+      "status": "Historisk dom",
+      "legal": {
+        "note": "Høyesteretts kjennelse Rt-1979-1492 ble avsagt 28. november 1979. Ankene ble forkastet, og straffene fra byretten ble stående.",
+        "asOf": "1979-11-28"
+      },
+      "sources": [
+        {
+          "title": "Rettspraksis.no: Rt-1979-1492",
+          "url": "https://rettspraksis.no/wiki/Rt-1979-1492",
+          "role": "Gjengivelse av Høyesteretts kjennelse",
+          "readAt": "2027-01-01"
+        },
+        {
+          "title": "NOU 2003:18: Ytringsfrihet og rikets sikkerhet",
+          "url": "https://www.regjeringen.no/no/dokumenter/nou-2003-18/id147094/?ch=7",
+          "role": "Senere offentlig rettshistorisk drøftelse",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1977",
+          "text": "Beslag og strafforfølgning etter innsamlingen."
+        },
+        {
+          "date": "04.04.1979",
+          "text": "Oslo byrett avsa dom."
+        },
+        {
+          "date": "28.11.1979",
+          "text": "Høyesterett forkastet ankene."
+        }
+      ],
+      "sourceNote": "Kartet viser rettsavgjørelsen i Oslo. Saken gjengis på overordnet nivå; personellister og opplysninger fra selve materialet inngår ikke i atlaset.",
+      "tags": [
+        "presse",
+        "journalistikk",
+        "overvåking",
+        "Listesaken"
+      ],
+      "reviewedAt": "2027-01-01"
+    },
+    {
       "id": "nasjonalgalleriet-1982",
       "caseId": "nasjonalgalleriet-1982",
       "title": "Åtte malerier stjålet fra Nasjonalgalleriet",
@@ -797,6 +964,57 @@
         "Kunst"
       ],
       "reviewedAt": "2026-12-31"
+    },
+    {
+      "id": "brodre-tyveri-1990",
+      "caseId": "brodre-tyveri-1990",
+      "title": "Skulpturen Brødre ble stjålet",
+      "year": 1990,
+      "endYear": 1990,
+      "date": "1990",
+      "datePrecision": "år",
+      "category": "Tyveri og ran",
+      "location": {
+        "label": "Ved Kunstnerforbundet, Kjeld Stubs gate",
+        "lat": 59.912,
+        "lng": 10.735,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt, redaksjonelt plassert etter sted oppgitt i kilden. Ikke et presist åsted."
+      },
+      "summary": "Per Ungs skulptur Brødre ble stjålet utenfor Kunstnerforbundet. Den ble funnet i vannet utenfor Nesodden noen dager senere, ifølge VGs historiske oversikt.",
+      "status": "Gjenfunnet kunstverk",
+      "legal": {
+        "note": "Skulpturen ble funnet igjen. Gjerningspersoner og eventuelle dommer er ikke registrert her.",
+        "asOf": "1990"
+      },
+      "sources": [
+        {
+          "title": "VG: Historisk oversikt over kunsttyverier",
+          "url": "https://www.vg.no/nyheter/i/Kda5E/tror-kriminelle-har-20-millionersmaleri",
+          "role": "Hendelse og bakgrunn",
+          "readAt": "2027-01-01"
+        },
+        {
+          "title": "Kunstnerforbundet: Om institusjonen",
+          "url": "https://kunstnerforbundet.no/om-kunstnerforbundet",
+          "role": "Institusjonens plassering",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1990",
+          "text": "Tyveriet og den senere gjenfinningen."
+        }
+      ],
+      "sourceNote": "Kartpunktet viser tyveriets område i Oslo. Funnstedet utenfor Nesodden er ikke kartfestet her.",
+      "tags": [
+        "kunst",
+        "skulptur",
+        "tyveri",
+        "Per Ung"
+      ],
+      "reviewedAt": "2027-01-01"
     },
     {
       "id": "sinnataggen-1992",
