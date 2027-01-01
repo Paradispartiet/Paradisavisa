@@ -172,6 +172,51 @@
       "reviewedAt": "2026-12-31"
     },
     {
+      "id": "brodtyveri-dom-1863",
+      "caseId": "brodtyveri-dom-1863",
+      "title": "Et stykke brød ga åtte dager på vann og brød",
+      "year": 1863,
+      "endYear": 1863,
+      "date": "1863 – domsår; tyveridato ikke oppgitt",
+      "datePrecision": "år",
+      "category": "Tyveri og ran",
+      "location": {
+        "label": "Kristiania – enkeltsted ikke kjent",
+        "lat": 59.913,
+        "lng": 10.74,
+        "precision": "byområde",
+        "note": "Bypunkt for Kristiania. Kilden stedfester ikke tyveriet; markøren viser ingen bestemt bolig, gate eller sovende persons oppholdssted."
+      },
+      "summary": "Lauritz Gustav Larsen ble dømt etter å ha tatt et stykke brød fra en sovende mann. Den lokalhistoriske biografien forteller om en kort fengselsstraff og en vanskelig tilværelse med lite arbeid.",
+      "status": "Dom omtalt",
+      "legal": {
+        "note": "Lokalhistoriewikis biografi oppgir åtte dagers fengsel på vann og brød i 1863. Original dom, eksakt dato og eventuell anke er ikke kontrollert.",
+        "asOf": "1863"
+      },
+      "sources": [
+        {
+          "title": "Lokalhistoriewiki: Lauritz Gustav Larsen (1837–1892)",
+          "url": "https://lokalhistoriewiki.no/wiki/Lauritz_Gustav_Larsen_(1837-1892)",
+          "role": "Biografiens avsnitt Overlevelse i Kristiania",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1863",
+          "text": "Dommen etter brødstyveriet, ifølge biografien."
+        }
+      ],
+      "sourceNote": "Året følger domsomtalen. Brødtyveriet skilles fra senere tyverier og fengselsopphold. Oppføringen fastsetter ikke motivet for handlingen.",
+      "tags": [
+        "brød",
+        "småtyveri",
+        "Kristiania",
+        "vann og brød"
+      ],
+      "reviewedAt": "2027-01-01"
+    },
+    {
       "id": "etterstad-1864",
       "caseId": "etterstad-1864",
       "title": "De siste sivile henrettelsene ved Kristiania",
@@ -218,6 +263,62 @@
         "Straffehistorie"
       ],
       "reviewedAt": "2026-12-31"
+    },
+    {
+      "id": "oscarsgate-tyveri-dom-1871",
+      "caseId": "oscarsgate-tyveri-dom-1871",
+      "title": "Tøffelsalget som endte med lommeboktyveri",
+      "year": 1871,
+      "endYear": 1871,
+      "date": "1871 – dom 21. april; tyveridato ikke oppgitt",
+      "datePrecision": "år",
+      "category": "Tyveri og ran",
+      "location": {
+        "label": "Oscars gate i Homansbyen, ved den historisk oppgitte adressen",
+        "lat": 59.922,
+        "lng": 10.726,
+        "precision": "område",
+        "note": "Områdepunkt i den nordlige delen av Oscars gate. Biografien oppgir daværende nr. 15; punktet viser ikke en kontrollert historisk kjøkkeninngang eller dagens beboere."
+      },
+      "summary": "Carl Fredrik Engh kom inn på et kjøkken i Oscars gate under påskudd av å selge tøfler. Der tok han to lommebøker, ifølge biografien. Saken endte med en lang straffearbeidsdom.",
+      "status": "Dom omtalt",
+      "legal": {
+        "note": "Biografien oppgir en dom på to og et halvt års straffearbeid 21. april 1871. Den omtaler løslatelse 24. desember 1872. Original dom og grunnlaget for løslatelsen er ikke kontrollert.",
+        "asOf": "1872-12-24"
+      },
+      "sources": [
+        {
+          "title": "Lokalhistoriewiki: Carl Fredrik Engh (1850–1882)",
+          "url": "https://lokalhistoriewiki.no/wiki/Carl_Fredrik_Engh_(1850-1882)",
+          "role": "Biografiens omtale av tyveriet og dommen i 1871",
+          "readAt": "2027-01-01"
+        },
+        {
+          "title": "Oslo byleksikon: Oscars gate",
+          "url": "https://oslobyleksikon.no/side/Oscars_gate",
+          "role": "Gateforløp og bymiljø",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "21.04.1871",
+          "text": "Straffearbeidsdommen etter tyveriet."
+        },
+        {
+          "date": "24.12.1872",
+          "text": "Løslatelse omtalt i biografien."
+        }
+      ],
+      "sourceNote": "1871 er domsåret; handlingens eksakte dato er ikke oppgitt. Historisk husnummer er ikke kontrollert mot datidens matrikkel. Ingen tilknytning til dagens brukere av eiendommene antydes.",
+      "tags": [
+        "lommebok",
+        "tøfler",
+        "Oscars gate",
+        "Homansbyen",
+        "straffearbeid"
+      ],
+      "reviewedAt": "2027-01-01"
     },
     {
       "id": "albertine-1886",
@@ -326,6 +427,166 @@
         "seksualmoral"
       ],
       "reviewedAt": "2026-12-31"
+    },
+    {
+      "id": "gaustad-romning-1889",
+      "caseId": "gaustad-romning-1889",
+      "title": "Flukten fra Gaustad i august 1889",
+      "year": 1889,
+      "endYear": 1889,
+      "date": "18. august 1889",
+      "datePrecision": "dag",
+      "category": "Rømning og soning",
+      "location": {
+        "label": "Gaustad sykehus, det historiske anlegget",
+        "lat": 59.948,
+        "lng": 10.719,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt ved Gaustad. Fluktvei, avdeling og bestemte pasientrom er ikke kartfestet."
+      },
+      "summary": "Bernt Kristian Kristoffersen rømte fra Gaustad sammen med en annen mann. Han hadde vært overført dit fra Akershus straffeanstalt. Biografien omtaler at han ble pågrepet igjen i Eidanger tidlig i september.",
+      "status": "Historisk dokumentert",
+      "legal": {
+        "note": "Oppføringen gjelder flukten og den omtalte gjenpågripelsen. Ingen egen straffedom for rømningen er dokumentert her.",
+        "asOf": "1889-09"
+      },
+      "sources": [
+        {
+          "title": "Lokalhistoriewiki: Bernt Kristian Kristoffersen (f. 1866)",
+          "url": "https://lokalhistoriewiki.no/wiki/Bernt_Kristian_Kristoffersen_(f._1866)",
+          "role": "Avsnittet Rømninger fra Gaustad, med referanser til Polititidende",
+          "readAt": "2027-01-01"
+        },
+        {
+          "title": "Oslo byleksikon: Gaustad sykehus",
+          "url": "https://oslobyleksikon.no/side/Gaustad_sykehus",
+          "role": "Det historiske anleggets plassering",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "18.08.1889",
+          "text": "Rømningen fra Gaustad."
+        },
+        {
+          "date": "Tidlig september 1889",
+          "text": "Gjenpågripelse i Eidanger omtalt i biografien."
+        }
+      ],
+      "sourceNote": "Dette er augustflukten. Den senere rømningen i desember er en annen hendelse og telles ikke i denne oppføringen. Biografiens arkivreferanser er oppgitt, men original etterlysning er ikke lest.",
+      "tags": [
+        "Gaustad",
+        "rømning",
+        "Aker",
+        "institusjonshistorie"
+      ],
+      "reviewedAt": "2027-01-01"
+    },
+    {
+      "id": "diskontobanken-1898",
+      "caseId": "diskontobanken-1898",
+      "title": "Diskontobanken: Spekulasjonene som ble rettssak",
+      "year": 1898,
+      "endYear": 1899,
+      "date": "Vinteren 1898–1899; senere rettsoppfølging",
+      "datePrecision": "periode",
+      "category": "Bedrageri og svindel",
+      "location": {
+        "label": "Kristiania sentrum – bankens daværende lokaler er ikke stedfestet",
+        "lat": 59.913,
+        "lng": 10.74,
+        "precision": "byområde",
+        "note": "Bypunkt for Kristianias finansmiljø. Verken bankadresse, rettssal eller en bestemt transaksjon er presist kartfestet."
+      },
+      "summary": "Etter Kristianiakrakket ble Diskontobankens disposisjoner gransket. Espen Søbyes historiske artikkel hos SSB beskriver bankledelsens egen spekulasjon og kursmanipulasjon. Banksjefen fikk en fengselsdom.",
+      "status": "Dom omtalt",
+      "legal": {
+        "note": "SSB og Lokalhistoriewiki omtaler dom mot banksjef Arntzen, men oppgir ulik straffelengde. Dommens fulltekst og dato er ikke kontrollert; ingen bestemt lengde fastsettes her.",
+        "asOf": "1999"
+      },
+      "sources": [
+        {
+          "title": "SSB / Espen Søbye: Kristianiakrakket 1899, Samfunnsspeilet 1/1999",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/artikler-og-publikasjoner/_attachment/69756?_ts=137dac06558",
+          "role": "Side 3–5 i PDF-en: disposisjonene, granskingen og domsomtalen",
+          "readAt": "2027-01-01"
+        },
+        {
+          "title": "Lokalhistoriewiki: Kristianiakrakket",
+          "url": "https://lokalhistoriewiki.no/wiki/Kristianiakrakket",
+          "role": "Sammenligningskilde med avvikende straffelengde",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "Vinteren 1898–1899",
+          "text": "Bankdisposisjonene som Søbye omtaler i sin gjennomgang."
+        },
+        {
+          "date": "Etter krakket i 1899 – dato ikke oppgitt",
+          "text": "Rettslige undersøkelser og dom omtalt i kildene."
+        }
+      ],
+      "sourceNote": "SSB oppgir 20 dager på vann og brød, mens Lokalhistoriewiki oppgir 28. Avviket er uavklart. Oppføringen gjelder banksaken; hele krakket, konkursene og alle spekulanter omtales ikke som lovbrudd.",
+      "tags": [
+        "bank",
+        "Diskontobanken",
+        "Kristianiakrakket",
+        "økonomisk kriminalitet",
+        "kursmanipulasjon"
+      ],
+      "reviewedAt": "2027-01-01"
+    },
+    {
+      "id": "kongensgate-brann-1903",
+      "caseId": "kongensgate-brann-1903",
+      "title": "Brannen i Kongens gate fikk et rettslig etterspill",
+      "year": 1903,
+      "endYear": 1903,
+      "date": "15. september 1903",
+      "datePrecision": "dag",
+      "category": "Brann og rettsoppfølging",
+      "location": {
+        "label": "Kongens gate 20, Kvadraturen",
+        "lat": 59.912,
+        "lng": 10.744,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt ved den historiske forretningsgården. Punktet viser brannen, ikke domstolen som behandlet saken."
+      },
+      "summary": "Ti mennesker omkom da en forretningsgård i Kongens gate brant. Brannen startet hos en skomaker. Året etter fulgte en bot; rettsoppfølgingen omfattet ikke hele skadeomfanget.",
+      "status": "Dom omtalt",
+      "legal": {
+        "note": "Lokalhistoriewiki omtaler en bot på 800 kroner i februar 1904 for å ha startet brannen. Det er ikke dokumentert her at skomakeren ble holdt strafferettslig ansvarlig for dødsfallene.",
+        "asOf": "1904-02"
+      },
+      "sources": [
+        {
+          "title": "Lokalhistoriewiki: Brannen i Kongens gate 20 i Kristiania (1903)",
+          "url": "https://lokalhistoriewiki.no/wiki/Brannen_i_Kongens_gate_20_Kristiania_1903",
+          "role": "Historisk gjennomgang med avisreferanser",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "15.09.1903",
+          "text": "Brannen i forretningsgården."
+        },
+        {
+          "date": "Februar 1904",
+          "text": "Boten omtalt i den historiske gjennomgangen."
+        }
+      ],
+      "sourceNote": "Oppføringen skiller brannens følger fra det ansvaret kilden beskriver i rettsoppfølgingen. Dommens fulltekst og senere ankeutfall er ikke kontrollert.",
+      "tags": [
+        "brann",
+        "Kongens gate",
+        "rettsoppfølging",
+        "Kvadraturen"
+      ],
+      "reviewedAt": "2027-01-01"
     },
     {
       "id": "borgenstjerne-1910",
@@ -730,6 +991,158 @@
       "reviewedAt": "2026-12-31"
     },
     {
+      "id": "hovedoya-internering-1945",
+      "caseId": "hovedoya-internering-1945",
+      "title": "Hovedøya: Kvinner internert uten dom",
+      "year": 1945,
+      "endYear": 1946,
+      "date": "1. oktober 1945–april 1946",
+      "datePrecision": "periode",
+      "category": "Myndighetsinngrep og politisk uro",
+      "location": {
+        "label": "Den tidligere brakkeleirens område på Hovedøya",
+        "lat": 59.896,
+        "lng": 10.728,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt på Hovedøya. Markøren viser leirens område, ikke en bestemt brakke eller enkeltpersons oppholdssted."
+      },
+      "summary": "Etter frigjøringen ble Hovedøya brukt til internering av kvinner som hadde hatt omgang med tyske soldater. Omtrent 1100 kvinner var innom leiren før den ble stengt våren 1946.",
+      "status": "Historisk dokumentert",
+      "legal": {
+        "note": "Oslo byleksikon beskriver frihetsberøvelse uten dom. Oppføringen gjelder myndighetenes behandling av kvinnene og innebærer ingen påstand om at de hadde begått lovbrudd.",
+        "asOf": "1946-04"
+      },
+      "sources": [
+        {
+          "title": "Oslo byleksikon: Statens interneringsleir for kvinner",
+          "url": "https://oslobyleksikon.no/side/Statens_interneringsleir_for_kvinner",
+          "role": "Leirens tidsrom og internering uten dom",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "01.10.1945",
+          "text": "Brakkeleiren ble tatt i bruk som interneringsleir for kvinner."
+        },
+        {
+          "date": "April 1946",
+          "text": "Leiren ble avviklet."
+        }
+      ],
+      "sourceNote": "Helsevern og beskyttelse ble oppgitt som begrunnelser. Dette var ikke en ordinær straffesak. Leirperioden vises på begge sider av årsskiftet; tidligere internering andre steder er ikke egne kartpunkter her.",
+      "tags": [
+        "internering",
+        "etterkrigstid",
+        "kvinner",
+        "seksualmoral",
+        "Hovedøya"
+      ],
+      "reviewedAt": "2027-01-01"
+    },
+    {
+      "id": "spareskillingsbanken-ran-1950",
+      "caseId": "spareskillingsbanken-ran-1950",
+      "title": "Bankranet og slakteren som fulgte etter",
+      "year": 1950,
+      "endYear": 1950,
+      "date": "1950",
+      "datePrecision": "år",
+      "category": "Tyveri og ran",
+      "location": {
+        "label": "Inkognitogata og Briskeby, omtrentlig område",
+        "lat": 59.92,
+        "lng": 10.719,
+        "precision": "område",
+        "note": "Områdepunkt for strøket der kilden plasserer bankranet. Verken bankens inngang, fluktruten eller stedet for skuddet er presist kartfestet."
+      },
+      "summary": "Et væpnet ran i Spareskillingsbanken ble fulgt av en jakt til fots. En slakter fra nabolaget fulgte etter raneren og ble skutt, ifølge Aftenpostens omtale av strøkets historie.",
+      "status": "Dom omtalt",
+      "legal": {
+        "note": "Aftenpostens historiske omtale fra 2014 oppgir at raneren ble dømt. Domstol, dato, straff og eventuell anke er ikke kontrollert.",
+        "asOf": "2014-05-25"
+      },
+      "sources": [
+        {
+          "title": "Aftenposten: Bogstadveien i bokform",
+          "url": "https://www.aftenposten.no/oslo/i/4dw2V/bogstadveien-i-bokform",
+          "role": "Lokalhistorisk omtale av ranet i 1950",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1950",
+          "text": "Bankranet og forfølgelsen, ifølge den historiske omtalen."
+        }
+      ],
+      "sourceNote": "Årstallet følger den åpne historiske omtalen. Eksakt hendelsesdato og bankadresse er ikke fastslått her. Original dom og samtidige aviser er ikke lest.",
+      "tags": [
+        "bankran",
+        "Briskeby",
+        "Inkognitogata",
+        "etterkrigstid"
+      ],
+      "reviewedAt": "2027-01-01"
+    },
+    {
+      "id": "rockeopptoyer-1956",
+      "caseId": "rockeopptoyer-1956",
+      "title": "Da rockepremieren endte i sammenstøt",
+      "year": 1956,
+      "endYear": 1956,
+      "date": "20. september 1956 og dagene etter",
+      "datePrecision": "periode",
+      "category": "Myndighetsinngrep og politisk uro",
+      "location": {
+        "label": "Ved den tidligere Sentrum kino, Arbeidersamfunnets plass",
+        "lat": 59.916,
+        "lng": 10.75,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt ved kinoen der samlingene startet. Urolighetene spredte seg videre; markøren dekker ikke alle hendelsessteder."
+      },
+      "summary": "Ungdom samlet seg i gatene etter premieren på filmen Rock Around the Clock. Politiet rykket inn med hester og køller. Sammenstøtene ble en del av historien om rockens gjennombrudd i Oslo.",
+      "status": "Rettsoppfølging delvis registrert",
+      "legal": {
+        "note": "Historiker Johanne Bergkvist omtaler 79 arrestasjoner gjennom tre dager. Individuelle tiltaler og dommer er ikke registrert her. Arrestasjon er ikke dom.",
+        "asOf": "1956-09"
+      },
+      "sources": [
+        {
+          "title": "Dagsavisen / Johanne Bergkvist: Rockeopptøyer og moralsk panikk",
+          "url": "https://www.dagsavisen.no/nyheter/rockeopptoyer-og-moralsk-panikk/8071525",
+          "role": "Arkivbasert gjennomgang av ungdom, presse og politi",
+          "readAt": "2027-01-01"
+        },
+        {
+          "title": "Oslo byleksikon: Sentrum kino",
+          "url": "https://oslobyleksikon.no/side/Sentrum_kino",
+          "role": "Kinoens plassering og premieren",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "20.09.1956",
+          "text": "Filmpremieren og de første sammenstøtene."
+        },
+        {
+          "date": "September 1956",
+          "text": "Urolighetene og arrestasjonene fortsatte i tre dager, ifølge gjennomgangen."
+        }
+      ],
+      "sourceNote": "Kilden drøfter også pressens oppildning og politiets maktbruk. Atlaset legger ikke til grunn at alle tilstedeværende ungdommer begikk lovbrudd.",
+      "tags": [
+        "rock",
+        "musikk",
+        "film",
+        "ungdomskultur",
+        "politi",
+        "Sentrum kino"
+      ],
+      "reviewedAt": "2027-01-01"
+    },
+    {
       "id": "skippergata-1957",
       "caseId": "skippergata-1957",
       "title": "Skippergatadrapet og Torgersen-saken",
@@ -845,6 +1258,56 @@
       "reviewedAt": "2026-12-31"
     },
     {
+      "id": "jazz-razzia-1967",
+      "caseId": "jazz-razzia-1967",
+      "title": "Jazzmusikere anholdt i en sentrumsleilighet",
+      "year": 1967,
+      "endYear": 1967,
+      "date": "Vinteren 1967",
+      "datePrecision": "årstid",
+      "category": "Rus og narkotika",
+      "location": {
+        "label": "Oslo sentrum – leiligheten er ikke stedfestet",
+        "lat": 59.913,
+        "lng": 10.74,
+        "precision": "byområde",
+        "note": "Bypunkt for Oslo sentrum. Kilden oppgir ingen adresse; markøren viser ikke en dokumentert leilighet, klubb eller privat inngang."
+      },
+      "summary": "Tre jazzmusikere ble anholdt under en razzia i en leilighet i Oslo sentrum. Steinar Kristiansens jazzhistoriske framstilling omtaler en betinget dom og to frifinnelser etter aksjonen.",
+      "status": "Dom omtalt",
+      "legal": {
+        "note": "UiOs publiserte jazzhistorie oppgir at trompeteren fikk en betinget dom, mens de to andre musikerne ble frifunnet med henvisning til rettsvillfarelse. Originale dommer er ikke kontrollert.",
+        "asOf": "2010-03-17"
+      },
+      "sources": [
+        {
+          "title": "UiO / Steinar Kristiansen: Jazzen etter 1950 – Preludium med nye impulser",
+          "url": "https://www.hf.uio.no/imv/forskning/prosjekter/norgesmusikk/musikkhistarkiv/originaltekster/jazz_bindfem.html",
+          "role": "Avsnittet Episoder: razzia og ulike rettsutfall",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "Vinteren 1967",
+          "text": "Razziaen i en sentrumsleilighet."
+        },
+        {
+          "date": "Senere rettsoppfølging – dato ikke oppgitt",
+          "text": "Kilden omtaler en betinget dom og to frifinnelser."
+        }
+      ],
+      "sourceNote": "Ingen musikere navngis i avsnittet om saken. Navn andre steder i jazzhistorien brukes ikke til å identifisere dem. Kilden knytter ikke razziaen til et bestemt spillested.",
+      "tags": [
+        "jazz",
+        "musikk",
+        "razzia",
+        "narkotika",
+        "frifinnelse"
+      ],
+      "reviewedAt": "2027-01-01"
+    },
+    {
       "id": "uten-en-trad-1967",
       "caseId": "uten-en-trad-1967",
       "title": "Høyesterett opprettholdt forbudet mot Uten en tråd",
@@ -952,6 +1415,57 @@
       "reviewedAt": "2026-12-31"
     },
     {
+      "id": "nisseberget-1978",
+      "caseId": "nisseberget-1978",
+      "title": "Natten da politiet ryddet Nisseberget",
+      "year": 1978,
+      "endYear": 1978,
+      "date": "Natt til 1. mai 1978",
+      "datePrecision": "natt",
+      "category": "Myndighetsinngrep og politisk uro",
+      "location": {
+        "label": "Nisseberget i Slottsparken, omtrentlig område",
+        "lat": 59.916,
+        "lng": 10.733,
+        "precision": "område",
+        "note": "Områdepunkt ved Nisseberget. Sammenstøtene spredte seg også til gatene omkring; punktet angir ikke alle hendelsessteder."
+      },
+      "summary": "Politiets aksjon mot ungdomsmiljøet på Nisseberget ble fulgt av demonstrasjoner og sammenstøt. Både ungdommer og politifolk ble skadet. Natten utløste debatt om maktbruk og hvem byen hadde plass til.",
+      "status": "Rettsoppfølging delvis registrert",
+      "legal": {
+        "note": "Historiker Johanne Bergkvist oppgir 56 arrestasjoner. Individuelle tiltaler og dommer er ikke registrert her; arrestasjon og tilstedeværelse innebærer ikke dom.",
+        "asOf": "1978-05-01"
+      },
+      "sources": [
+        {
+          "title": "Dagsavisen / Johanne Bergkvist: Slaget om Nisseberget",
+          "url": "https://www.dagsavisen.no/nyheter/slaget-om-nisseberget/5709685",
+          "role": "Historisk gjennomgang av aksjonen og reaksjonene",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "Natt til 01.05.1978",
+          "text": "Politiaksjonen og sammenstøtene ved Slottsparken."
+        },
+        {
+          "date": "Mai 1978",
+          "text": "Debatt om politiets maktbruk og ungdomsmiljøet."
+        }
+      ],
+      "sourceNote": "Kilden beskriver ulike forklaringer fra ungdommer og politi. Atlaset fastsetter ikke én felles gjerningsperson eller politisk ledelse for hele folkemengden.",
+      "tags": [
+        "Slottsparken",
+        "Nisseberget",
+        "ungdom",
+        "rusmiljø",
+        "politi",
+        "1. mai"
+      ],
+      "reviewedAt": "2027-01-01"
+    },
+    {
       "id": "listesaken-1979",
       "caseId": "listesaken-1979",
       "title": "Listesaken: Pressens grenser i Høyesterett",
@@ -1007,6 +1521,62 @@
         "journalistikk",
         "overvåking",
         "Listesaken"
+      ],
+      "reviewedAt": "2027-01-01"
+    },
+    {
+      "id": "skippergata-okkupasjon-1981",
+      "caseId": "skippergata-okkupasjon-1981",
+      "title": "Husokkupasjonen som ble en vei til Blitz",
+      "year": 1981,
+      "endYear": 1982,
+      "date": "9. oktober 1981–vinteren 1982",
+      "datePrecision": "periode",
+      "category": "Husokkupasjon og bykonflikt",
+      "location": {
+        "label": "Den tidligere gården Skippergata 6/6b",
+        "lat": 59.907,
+        "lng": 10.746,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt ved den tidligere gården i Skippergata. Okkupasjonen foregikk i et hus som senere ble revet; markøren gjelder ikke dagens brukere."
+      },
+      "summary": "Ungdommer tok i bruk en rivningstruet gård i Skippergata for å skape et selvstyrt ungdomshus. Okkupasjonen og forhandlingene med kommunen ble en forløper til aktivitetshuset Blitz i Pilestredet.",
+      "status": "Historisk dokumentert",
+      "legal": {
+        "note": "Kildene dokumenterer husokkupasjonen og en senere avtale om ungdomshus. Eventuelle individuelle straffesaker er ikke registrert i denne oppføringen.",
+        "asOf": "1982"
+      },
+      "sources": [
+        {
+          "title": "Oslo byleksikon: Blitz",
+          "url": "https://oslobyleksikon.no/side/Blitz",
+          "role": "Okkupasjonen i 1981–1982 og avtalen med kommunen",
+          "readAt": "2027-01-01"
+        },
+        {
+          "title": "Dagsavisen: Husokkupasjonen i Skippergata – åpen ingress og bildetekst",
+          "url": "https://www.dagsavisen.no/nyheter/husokkupasjonen-i-skippergata/8194263",
+          "role": "Synlig bildetekst daterer starten til 9. oktober 1981",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "09.10.1981",
+          "text": "Ungdommer okkuperte gården i Skippergata."
+        },
+        {
+          "date": "1982",
+          "text": "Miljøet fikk en avtale med kommunen om aktivitetshus i Pilestredet."
+        }
+      ],
+      "sourceNote": "Dagsavisens synlige ingress og bildetekst er brukt; abonnementsdelen er ikke lest. Markøren viser okkupasjonen i Skippergata. Blitz-avtalen vises som oppfølging, ikke som en ny straffesak.",
+      "tags": [
+        "husokkupasjon",
+        "Ung-Mob",
+        "Blitz",
+        "ungdomshus",
+        "motkultur"
       ],
       "reviewedAt": "2027-01-01"
     },
@@ -1109,6 +1679,52 @@
         "Kunst"
       ],
       "reviewedAt": "2026-12-31"
+    },
+    {
+      "id": "blitz-brannbomber-1989",
+      "caseId": "blitz-brannbomber-1989",
+      "title": "Brannbombeangrepet under en konsert på Blitz",
+      "year": 1989,
+      "endYear": 1989,
+      "date": "1989",
+      "datePrecision": "år",
+      "category": "Drap og vold",
+      "location": {
+        "label": "Blitzhuset, Pilestredet 30c",
+        "lat": 59.918,
+        "lng": 10.737,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt ved Blitzhuset. Markøren viser konsertstedet, ikke hvor gjerningspersoner sto eller hvordan angrepet ble utført."
+      },
+      "summary": "Blitz ble angrepet med brannbomber mens en konsert pågikk. Lokalhistoriewiki omtaler rundt 200 tilstedeværende og trengsel under hendelsen. Angrepet rammet et av Oslos sentrale steder for undergrunnsmusikk.",
+      "status": "Rettsoppfølging ikke registrert",
+      "legal": {
+        "note": "Etterforskning, tiltale og dom for dette angrepet er ikke dokumentert i oppføringen. Gjerningspersoner og strafferettslig motiv fastsettes ikke her.",
+        "asOf": "1989"
+      },
+      "sources": [
+        {
+          "title": "Lokalhistoriewiki: Blitz",
+          "url": "https://lokalhistoriewiki.no/wiki/Blitz",
+          "role": "Historieavsnittet om brannbombeangrepet i 1989",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1989",
+          "text": "Brannbombeangrepet under konserten."
+        }
+      ],
+      "sourceNote": "Kilden oppgir året, men ingen eksakt dato. Hendelsen holdes adskilt fra senere bombeangrep mot huset. Oppføringen hevder ikke at saken er uoppklart i dag.",
+      "tags": [
+        "Blitz",
+        "konsert",
+        "undergrunnsmusikk",
+        "brannbomber",
+        "Pilestredet"
+      ],
+      "reviewedAt": "2027-01-01"
     },
     {
       "id": "brodre-tyveri-1990",

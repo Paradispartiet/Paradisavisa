@@ -7,7 +7,7 @@ Arbeidsliste, ikke en godkjenning. Åtte eksisterende poster i Forskningshjul ma
 | [Kulden som sosial barriere](../artikler/2026-12-31-kulden-som-sosial-barriere.html) | 2 | `analyse` | Kildekontroll utført og datamellombilde lagt inn (V9); Sluttkontroll; Individuelt kvalitetskort |
 | [Oslos utsikter](../artikler/2026-12-31-oslos-utsikter.html) | 2 | `essay` | Kontroller begge bilders opphav og funksjon; Sjanger og seksjon må avklares; Individuelt kvalitetskort |
 | [Tap av persepsjoner](../artikler/2026-12-31-tap-av-persepsjoner.html) | 2 | `essay` | Kildekontroll utført og datamellombilde lagt inn (V10); Sjanger og seksjon må avklares; Individuelt kvalitetskort |
-| [Monopoliserte sosiale rom](../artikler/2026-12-31-monopoliserte-sosiale-rom.html) | 1 | `analyse` | Selvstendig mellombilde; Faglig etterkontroll; Individuelt kvalitetskort |
+| [Monopoliserte sosiale rom](../artikler/2026-12-31-monopoliserte-sosiale-rom.html) | 2 | `analyse` | Ni kilder gjennomgått, nytt modellmellombilde (V11); Sluttkontroll; Individuelt kvalitetskort |
 | [Kjedsomhetens forsvinning](../artikler/2026-12-30-kjedsomhetens-forsvinning.html) | 1 | `essay` | Selvstendig mellombilde; Sjanger og seksjon må avklares; Individuelt kvalitetskort |
 | [Musikk som følelsesmessig stabilisator](../artikler/2026-12-30-musikk-som-folelsesmessig-stabilisator.html) | 1 | `forskningsformidling` | Selvstendig mellombilde; Faglig etterkontroll; Individuelt kvalitetskort |
 | [Monokultur og amerikanisering](../artikler/2026-12-30-monokultur-og-amerikanisering.html) | 1 | `essay` | Selvstendig mellombilde; Sjanger og seksjon må avklares; Individuelt kvalitetskort |
@@ -23,4 +23,8 @@ Fem poster bruker `essay`, som ikke er en gyldig forskningstype i gjeldende mask
 
 - [Tap av persepsjoner – kilde- og bildekontroll](etterkontroll/tap-av-persepsjoner-20270101.md): fem kilder kontrollert, nytt datamellombilde, essaybetegnelsen beholdt; individuell godkjenning gjenstår.
 
+- [Monopoliserte sosiale rom – kilde- og bildekontroll](etterkontroll/monopoliserte-sosiale-rom-20270101.md): ni kilder kontrollert, fire presiseringer og nytt modellmellombilde.
+
 Listen gjelder opprinnelige åtte poster. V9-kontrollen viste også en ny uregistrert essaypost fra main, «Hverdagslivets kompleksitet». Parallelle nye poster vurderes separat; ingen automatisk godkjenning.
+
+V10-artikkelkontrollen registrerte også «Når lovverket skaper en kunstig virkelighet» og «Sirkulasjon av nyhetstema» fra parallelt arbeid. De er ikke godkjent gjennom denne etterkontrollen.

@@ -4,7 +4,7 @@ Eget løpende arbeidsspor under Oslo U i Paradisavisa. Første versjon og andre 
 
 ## Formål og ramme
 
-Kart og tidslinje over dokumenterte hendelser innenfor dagens Oslo, inkludert historiske Kristiania og Aker. Rammen er 1827–2026. Registeret har nå 30 hendelser i 29 saksforløp (11 + 6 + 5 + 4 + 4 hendelser); det er ikke full dekning av perioden. Tidligste hendelse er nå Torvslaget 17. mai 1829.
+Kart og tidslinje over dokumenterte hendelser innenfor dagens Oslo, inkludert historiske Kristiania og Aker. Rammen er 1827–2026. Registeret har nå 42 hendelser i 41 saksforløp (11 + 6 + 5 + 4 + 4 + 4 + 4 + 4 hendelser); det er ikke full dekning av perioden. Tidligste hendelse er nå Torvslaget 17. mai 1829.
 
 Hendelser har varig ID og caseId. Hendelsestid holdes adskilt fra rettsoppfølging i timeline og legal. Fremtidige artikler skal kobles til samme caseId, slik at en sak kan følges gjennom flere artikler uten å registrere hovedhendelsen på nytt.
 
@@ -60,3 +60,37 @@ Lastebil- og Ekeberg-notisene er lest i Gamlebyen historielags gjengivelse, ikke
 Rustad-punktet viser funnsted for bilen. Drapssted og gjerningsperson er ikke fastslått. Uoppklart-statusen viser til historikerens kilde fra 14.01.2024. Plaza-saken skiller hendelsesdatoen 10.10.2012 fra domsomtalen 03.04.2013. Ikke kall Ashantikongen Ghanas statsoverhode eller beskriv reisen som statsbesøk. Senere ankeutfall er ikke kontrollert.
 
 Bilbanden 1933–1934 er foreløpig bare et researchspor. Hringariki 2/2016 ble funnet i søk, men hele PDF-en lot seg ikke lese i nettverktøyet. Ingen oppføring publiseres fra utdragene alene. Hullene 1936–1941 og 1943–1956 er fortsatt prioriterte.
+
+## Bolk 6 – 1. januar 2027
+
+Fire nye hendelser: brannen i Kongens gate 1903 med omtalt bot i 1904, Hovedøya-interneringen 1945–1946, Spareskillingsbank-ranet i 1950 og rockeopptøyene i 1956.
+
+Kongens gate-punktet gjelder brannen; dødsfallene er ikke likestilt med den omtalte botens strafferettslige ansvarsomfang. Lokalhistoriewikis gjennomgang er lest, men ikke original dom eller avisfaksimiler. Hendelsen kan også høre hjemme i Ulykkesatlas; registrene må ikke summeres som uavhengige hendelser.
+
+Hovedøya gjelder frihetsberøvelse uten dom. Kvinnene merkes ikke som lovbrytere. Oslo byleksikon dokumenterer oktober 1945–april 1946; tidligere internering på Ljanskollen holdes utenfor denne oppføringen. En annen kommunal forvaltningsplan opptrer i søk med juni som startdato på Hovedøya; den er ikke brukt som grunnlag. Perioden skal fortsatt kontrolleres mot leirarkivet ved fordypning.
+
+Bankranet bygger på Aftenpostens åpne omtale av Ragnar Olsens lokalhistorie fra 25.05.2014. Eksakt dag, bankinngang og dommens detaljer er ikke dokumentert. Oslobilder ga katalogtreff, men oppslagene lot seg ikke åpne i researchverktøyet; ingen bilde eller nye faktapåstander er hentet derfra.
+
+Rockeopptøyene bygger på Johanne Bergkvists arkivbaserte artikkel fra 2021. Ikke likestill dans eller deltakelse i folkemengden med lovbrudd; skill arrestasjon fra dom og synliggjør politi og presses rolle. Ingen musikk, filmklipp eller bilder er kopiert.
+
+## Bolk 7 – 1. januar 2027
+
+Fire nye hendelser fra byens musikk- og motkulturhistorie: jazzrazziaen vinteren 1967, Nisseberget natt til 1. mai 1978, Skippergata-okkupasjonen 1981–1982 og brannbombeangrepet under en konsert på Blitz i 1989.
+
+Jazzrazziaen bygger på Steinar Kristiansens musikkhistoriske framstilling publisert av UiO. Trompeterens betingede dom må skilles fra de to andre musikernes frifinnelser. Ingen navn eller adresse utledes fra andre avsnitt i teksten; Club 7 er ikke registrert som åsted. Originale dommer er ikke lest.
+
+Nisseberget bygger på Johanne Bergkvists historiske gjennomgang. Oppføringen har ingen påstand om felles skyld eller én arrangør for hele folkemengden. Senere opptøyer i 1979–1984 inngår ikke i samme hendelse. Ulike samtidige påstander om hendelsesforløp og maktbruk må behandles som kildeutsagn ved fordypning.
+
+Skippergata-kildene dokumenterer perioden og avtalen om et ungdomshus; det er ingen påstand om straffedom. Bare Dagsavisens åpent synlige ingress og bildetekst er brukt. Abonnementsdelen er ikke lest. Eksakt sluttdato er ikke fastsatt; endYear 1982 sørger for at perioden kan finnes på begge sider av årsskiftet.
+
+Blitz-angrepet i 1989 bygger på Lokalhistoriewikis omtale. Eksakt dato og rettsoppfølging mangler. Ikke slå hendelsen sammen med angrepene i 1994 og 1995, tilskriv den navngitte gjerningspersoner eller merk den som uoppklart uten nye kilder. Ingen bilder, film eller musikk er hentet.
+
+## Bolk 8 – 1. januar 2027
+
+Fire nye oppføringer fra atlasets første hundreår: brødtyveridommen 1863, lommeboktyveriet i Oscars gate med dom 1871, Gaustad-flukten i august 1889 og Diskontobankens disposisjoner vinteren 1898–1899.
+
+Brød- og lommebokoppføringene bruker domsår fordi eksakt hendelsesdato ikke er oppgitt i biografiene. Brødtyveriets enkeltsted er ukjent. Oscars gate er et områdepunkt; datidens husnummer er ikke kontrollert mot historisk matrikkel. Ikke utled motiv eller utvid dommens omfang fra resten av personbiografien. Originale rettsprotokoller er ikke lest.
+
+Gaustad-punktet gjelder bare rømningen 18.08.1889, med gjenpågripelse i sakshistorien. Rømningen i desember er ikke samme hendelse. Historiske pasientdiagnoser eller verdiladede beskrivelser videreføres ikke som moderne vurderinger. Ingen avdeling eller fluktvei stedfestes.
+
+Diskontobanken: SSBs artikkel av Espen Søbye i Samfunnsspeilet 1/1999 beskriver de undersøkte bankdisposisjonene og en dom mot banksjef Arntzen. SSB oppgir 20 dagers fengsel på vann og brød; Lokalhistoriewiki oppgir 28 med blant annet SSB som referanse. Avviket er ikke løst, og domsdato og lovgrunnlag er ikke kontrollert. Perioden 1898–1899 gjelder disposisjonene, ikke tidspunktet for den senere dommen. Hele Kristianiakrakket skal ikke registreres som én straffbar handling, og konkurs alene skal ikke merkes som kriminalitet. Bankens lokaler er ikke presist kartfestet.
