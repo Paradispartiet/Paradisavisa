@@ -18,3 +18,5 @@ Fem poster bruker `essay`, som ikke er en gyldig forskningstype i gjeldende mask
 ## Etterkontroll 01.01.2027
 
 - [Oslos utsikter – kilde- og bildekontroll](etterkontroll/oslos-utsikter-20270101.md): faglig kandidat; sjangerbeslutning og sluttkontroll gjenstår.
+
+- [Kulden som sosial barriere – kilde- og bildekontroll](etterkontroll/kulden-som-sosial-barriere-20270101.md): seks belegg gjennomgått, nytt datamellombilde og presisert SSB-år; sluttkontroll og individuell godkjenning gjenstår.

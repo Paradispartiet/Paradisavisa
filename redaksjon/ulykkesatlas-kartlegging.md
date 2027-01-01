@@ -1,6 +1,6 @@
 # Ulykkesatlas under Oslo U
 
-Gjeldende status: 35 hendelser etter runde 2026-12-31-d. Tidligere runder nedenfor beholdes som historikk.
+Gjeldende status: 43 hendelser etter runde 2027-01-01-a. Tidligere runder nedenfor beholdes som historikk.
 
 Kartleggingsrunde 2026-12-31-a. 11 nye hendelser; 14 totalt. Tidsrom i utvalget: 1858–2024. Publisert register: data/ulykkesatlas.json.
 
@@ -125,3 +125,36 @@ Kildenivå: historiske oppslagsverk og én åpen avisnotis. Opprinnelige brannra
 - Kandidat til videre geografisk kontroll: togkollisjonen omtalt som Lysakerulykken 16. april 1990. Kildene sier mellom Skøyen og Lysaker, og registreringen avventer tydeligere stedfesting innenfor kommuneavgrensningen.
 
 Arbeidsmåte: innhold og kildehenvisninger samlet først; register-, dublett- og visningskontroller kjøres etter at kartleggingsrunden er lagt inn. Ingen nye risikorater beregnes fra dette historiske utvalget.
+
+
+## Kartleggingsrunde 2027-01-01-a
+
+Åtte nye hendelser; 43 totalt. Kartets hendelsesår går fortsatt fra 1858 til 2026. Dagens kontrolldato er 1. januar 2027, og historiske datoer i kildene beholdes.
+
+| Hendelse | Hendelsesdato | Dokumentasjon |
+| --- | --- | --- |
+| Mann omkom etter fall over bord ved Hovedøya | 1999-08-02 | [VG · Drukning ved Hovedøya, publisert 03.08.1999](https://www.vg.no/nyheter/i/p6ABbV/druknet-i-oslofjorden) |
+| To gikk gjennom isen på Nøklevann – én omkom | 2006-12-28 | [NTB / Bergens Tidende · Isulykke på Nøklevann 28.12.2006](https://www.bt.no/innenriks/i/lKRVA/to-gjennom-isen-en-omkom) |
+| Ferge kolliderte med kaia på Hovedøya | 2019-06-29 | [Aftenposten / NTB · Fergekollisjon på Hovedøya 29.06.2019](https://www.aftenposten.no/oslo/i/BRzqal/aatte-skadet-etter-at-ferge-kolliderte-med-fergekaia-paa-hovedoeya) · [NTB / Aftenposten · Oppfølging 30.06.2019](https://www.aftenposten.no/norge/i/0ng0Vo/ferjeulykken-paa-hovedoeya-pasient-utskrevet) |
+| Person hentet fra vannet og fløyet til sykehus ved Hovedøya | 2024-07-20 | [VårtOslo · Hovedøya 20.07.2024](https://www.vartoslo.no/drukning-hovedoya-oslo-politidistrikt/person-floyet-til-sykehus-etter-drukningsulykke-pa-hovedoya/593608) |
+| Bil gikk gjennom isen i Middelalderparken | 2025-01-09 | [VG · Isgjennombrudd i Middelalderparken 09.01.2025](https://www.vg.no/nyheter/i/RzqdGO/kjoerte-ut-i-vannet-reddet-fra-lasteplanet) |
+| Turgåer reddet med line etter isgjennombrudd på Nøklevann | 2025-12-31 | [Politiloggen · Nøklevann 31.12.2025](https://www.politiet.no/politiloggen/hendelse/25jh83/oslo-politidistrikt-redning-oslo-noklevann) |
+| Person gikk gjennom isen utenfor Operaen | 2026-01-01 | [VårtOslo · Isgjennombrudd ved Operaen 01.01.2026](https://www.vartoslo.no/is-operaen-oslo/person-gikk-gjennom-isen-ved-operaen/1076101) |
+| Mann berget opp av Nøklevann etter isgjennombrudd | 2026-12-27 | [Politiloggen · Nøklevann, hendelse 26j7tm](https://www.politiet.no/politiloggen/hendelse/26j7tm/oslo-politidistrikt-redning-oslo-noklevann) · [VårtOslo · Nøklevann 27.12.2026](https://www.vartoslo.no/bydel-ostensjo-isulykke-karianne-nyhus/mann-gikk-gjennom-isen-pa-noklevann/1381544) |
+
+- Isgjennombrudd med redning registreres som Andre ulykker når kilden ikke dokumenterer drukning. Kategorien Drukning brukes ikke automatisk bare fordi noen havnet i vannet.
+- Nøklevann 31.12.2025 og 27.12.2026 har ulike politilogger. De er separate hendelser. Den siste loggens relative dato er avstemt med en datert lokalavismelding med samme klokkeslett og opplysninger.
+- Operaen-hendelsen gjelder 01.01.2026, ikke natt til 01.01.2027.
+- Drukningen ved Hovedøya er datert 02.08.1999 ut fra opprinnelig publisering tirsdag 03.08.1999 og uttrykkelig omtale av mandag kveld. Oppdateringsdato i 2003 brukes ikke som ulykkesdato.
+- Fergekollisjonen 2019 og oppfølgingen neste dag er samlet i én oppføring. Åtte skadde inkluderer én alvorlig skadd; den innlagte pasienten er ikke en ekstra person. Utskrivning betyr ikke dokumentert full restitusjon.
+- Hovedøya 2024: egen hjerterytme og sykehustransport er dokumentert i den tidlige meldingen. Senere medisinsk utfall er ikke kontrollert.
+- Nøklevann 2006: to involverte, hvorav én døde og den andre ble oppgitt uskadd. To involverte registreres ikke som to skadde.
+- Middelalderparken 2025: redning og «i god behold» er dokumentert, men drukning eller et endelig skadetall fastslås ikke.
+
+### Første samlede statistikkopplysning
+
+Redningsselskapets egen [presseinvitasjon publisert 05.12.2024](https://kommunikasjon.ntb.no/pressemelding/18349560/6-personer-har-druknet-i-oslo-hittil-i-ar?lang=no&publisherId=89422) oppgir 11 drukningsdødsfall i Oslo i 2019–2023. Opplysningen er registrert i statistics, separat fra hendelsene, med periode, geografi, måleenhet, kilde og ukjent eksponering. Den er verken kartets dødstallssum eller en risikorate. Ingen tall for «hittil i år» fra 2024 er tatt inn som årsresultat eller som tall for 2027.
+
+Kildegrunnlaget er åpne politimeldinger og avisartikler. SHK-rapportoversikten har fortsatt tolv rapporter. De nye nyhetskildene er ikke telt som granskningsrapporter. Registeret har ingen automatisk innsamling aktivert.
+
+Videre arbeid: flere sammenlignbare totaltall med dokumenterte definisjoner; faktiske eksponeringsdata før aktivitetsrisiko; fortsatt kartlegging av hverdagsulykker og kontroll av ukjente senere utfall.
