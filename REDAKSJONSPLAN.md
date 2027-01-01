@@ -4,6 +4,10 @@
 
 **Artikkelutforming:** [ARTIKKELSTANDARD.md](redaksjon/ARTIKKELSTANDARD.md) er én kanonisk standard for kildelenker i avsnittene, kildenoter under faktabærende avsnitt, bildeplassering, bildetekster og typografi. Interaktive deler som avstemninger, faktabokser, forstørrbare grafer, tidslinjer og forklaringsforløp styres av [LEVENDE-ARTIKLER.md](redaksjon/LEVENDE-ARTIKLER.md), med en [fungerende redaksjonell demo](redaksjon/artikkel-demo.html). Bruk [fellesmalen](Maler/mal-artikkel.html) og [stilarket](artikkel.css) for nye artikler. [Bildehåndboken](redaksjon/BILDEHANDBOK.md) bestemmer motivvalg, etikk og bildeproduksjon. Eldre malfiler er historiske og skal ikke danne grunnlag for nye artikler.
 
+## Organisering: redaksjon og Desk
+
+[Desk- og prosessstandarden](redaksjon/DESK.md) fastsetter ansvar, saksflyt, sjangerbruk, arkivkartlegging og overlevering mellom redaksjon, Desk, bildearbeid og distribusjon. Skrivekunstakademiet er det faglige grunnlaget; velg konkret sjanger og metode før research, anvend dem i komposisjon og revisjon, og dokumenter valgene i arbeidskortet. Desk fører den operative køen, men erstatter ikke redaktørens individuelle godkjenning. Søk bredt uten antatt politisk eller personlig profil som utvalgsfilter.
+
 ## Slik skal avisa fungere
 
 **Vi publiserer hver artikkel fortløpende når den er ferdig, dokumentert og godkjent.** Det finnes ingen mandags-, onsdags- eller fredagsutgaver, ingen faste slippetider og ingen plikt til å vente på andre artikler.
