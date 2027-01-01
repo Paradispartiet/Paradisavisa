@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "updated": "2026-12-31",
+  "version": 2,
+  "updated": "2027-01-01",
   "scope": "Rapporter fra Statens havarikommisjon knyttet til hendelser i dette registeret. Dette er ikke alle relevante Oslo-rapporter og ikke en fullstendig inventarliste over SHKs arkiv.",
   "reports": [
     {
@@ -135,6 +135,39 @@
         "brynsbakken-lokomotiv-2018"
       ],
       "readLevel": "Nettside, sammendrag eller tilrådinger. Fullstendig vedleggsgjennomgang er ikke dokumentert.",
+      "status": "Registrert og delvis gjennomgått"
+    },
+    {
+      "id": "Avgitte-rapporter-2022-01",
+      "title": "Statens havarikommisjon · Bane 2022/01",
+      "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2022-01",
+      "reviewedAt": "2027-01-01",
+      "eventIds": [
+        "parkveien-avsporing-2021"
+      ],
+      "readLevel": "Nettside, sammendrag og tilrådinger. PDF-vedlegget er ikke gjennomlest i denne runden.",
+      "status": "Registrert og delvis gjennomgått"
+    },
+    {
+      "id": "Avgitte-rapporter-2025-01",
+      "title": "Statens havarikommisjon · Bane 2025/01",
+      "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2025-01",
+      "reviewedAt": "2027-01-01",
+      "eventIds": [
+        "ekebergbanen-tilhenger-2024"
+      ],
+      "readLevel": "Nettside, sammendrag og tilrådinger. PDF-vedlegget er ikke gjennomlest i denne runden.",
+      "status": "Registrert og delvis gjennomgått"
+    },
+    {
+      "id": "Avgitte-rapporter-2025-02",
+      "title": "Statens havarikommisjon · Bane 2025/02",
+      "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2025-02",
+      "reviewedAt": "2027-01-01",
+      "eventIds": [
+        "storgata-trikkeavsporing-2024"
+      ],
+      "readLevel": "Nettside, sammendrag og tilrådinger. PDF-vedlegget er ikke gjennomlest i denne runden.",
       "status": "Registrert og delvis gjennomgått"
     }
   ],
