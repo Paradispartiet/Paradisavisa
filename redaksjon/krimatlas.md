@@ -4,7 +4,7 @@ Eget løpende arbeidsspor under Oslo U i Paradisavisa. Første versjon og andre 
 
 ## Formål og ramme
 
-Kart og tidslinje over dokumenterte hendelser innenfor dagens Oslo, inkludert historiske Kristiania og Aker. Rammen er 1827–2026. Registeret har nå 30 hendelser i 29 saksforløp (11 + 6 + 5 + 4 + 4 hendelser); det er ikke full dekning av perioden. Tidligste hendelse er nå Torvslaget 17. mai 1829.
+Kart og tidslinje over dokumenterte hendelser innenfor dagens Oslo, inkludert historiske Kristiania og Aker. Rammen er 1827–2026. Registeret har nå 34 hendelser i 33 saksforløp (11 + 6 + 5 + 4 + 4 + 4 hendelser); det er ikke full dekning av perioden. Tidligste hendelse er nå Torvslaget 17. mai 1829.
 
 Hendelser har varig ID og caseId. Hendelsestid holdes adskilt fra rettsoppfølging i timeline og legal. Fremtidige artikler skal kobles til samme caseId, slik at en sak kan følges gjennom flere artikler uten å registrere hovedhendelsen på nytt.
 
@@ -60,3 +60,15 @@ Lastebil- og Ekeberg-notisene er lest i Gamlebyen historielags gjengivelse, ikke
 Rustad-punktet viser funnsted for bilen. Drapssted og gjerningsperson er ikke fastslått. Uoppklart-statusen viser til historikerens kilde fra 14.01.2024. Plaza-saken skiller hendelsesdatoen 10.10.2012 fra domsomtalen 03.04.2013. Ikke kall Ashantikongen Ghanas statsoverhode eller beskriv reisen som statsbesøk. Senere ankeutfall er ikke kontrollert.
 
 Bilbanden 1933–1934 er foreløpig bare et researchspor. Hringariki 2/2016 ble funnet i søk, men hele PDF-en lot seg ikke lese i nettverktøyet. Ingen oppføring publiseres fra utdragene alene. Hullene 1936–1941 og 1943–1956 er fortsatt prioriterte.
+
+## Bolk 6 – 1. januar 2027
+
+Fire nye hendelser: brannen i Kongens gate 1903 med omtalt bot i 1904, Hovedøya-interneringen 1945–1946, Spareskillingsbank-ranet i 1950 og rockeopptøyene i 1956.
+
+Kongens gate-punktet gjelder brannen; dødsfallene er ikke likestilt med den omtalte botens strafferettslige ansvarsomfang. Lokalhistoriewikis gjennomgang er lest, men ikke original dom eller avisfaksimiler. Hendelsen kan også høre hjemme i Ulykkesatlas; registrene må ikke summeres som uavhengige hendelser.
+
+Hovedøya gjelder frihetsberøvelse uten dom. Kvinnene merkes ikke som lovbrytere. Oslo byleksikon dokumenterer oktober 1945–april 1946; tidligere internering på Ljanskollen holdes utenfor denne oppføringen. En annen kommunal forvaltningsplan opptrer i søk med juni som startdato på Hovedøya; den er ikke brukt som grunnlag. Perioden skal fortsatt kontrolleres mot leirarkivet ved fordypning.
+
+Bankranet bygger på Aftenpostens åpne omtale av Ragnar Olsens lokalhistorie fra 25.05.2014. Eksakt dag, bankinngang og dommens detaljer er ikke dokumentert. Oslobilder ga katalogtreff, men oppslagene lot seg ikke åpne i researchverktøyet; ingen bilde eller nye faktapåstander er hentet derfra.
+
+Rockeopptøyene bygger på Johanne Bergkvists arkivbaserte artikkel fra 2021. Ikke likestill dans eller deltakelse i folkemengden med lovbrudd; skill arrestasjon fra dom og synliggjør politi og presses rolle. Ingen musikk, filmklipp eller bilder er kopiert.

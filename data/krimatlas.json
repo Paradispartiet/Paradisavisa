@@ -328,6 +328,55 @@
       "reviewedAt": "2026-12-31"
     },
     {
+      "id": "kongensgate-brann-1903",
+      "caseId": "kongensgate-brann-1903",
+      "title": "Brannen i Kongens gate fikk et rettslig etterspill",
+      "year": 1903,
+      "endYear": 1903,
+      "date": "15. september 1903",
+      "datePrecision": "dag",
+      "category": "Brann og rettsoppfølging",
+      "location": {
+        "label": "Kongens gate 20, Kvadraturen",
+        "lat": 59.912,
+        "lng": 10.744,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt ved den historiske forretningsgården. Punktet viser brannen, ikke domstolen som behandlet saken."
+      },
+      "summary": "Ti mennesker omkom da en forretningsgård i Kongens gate brant. Brannen startet hos en skomaker. Året etter fulgte en bot; rettsoppfølgingen omfattet ikke hele skadeomfanget.",
+      "status": "Dom omtalt",
+      "legal": {
+        "note": "Lokalhistoriewiki omtaler en bot på 800 kroner i februar 1904 for å ha startet brannen. Det er ikke dokumentert her at skomakeren ble holdt strafferettslig ansvarlig for dødsfallene.",
+        "asOf": "1904-02"
+      },
+      "sources": [
+        {
+          "title": "Lokalhistoriewiki: Brannen i Kongens gate 20 i Kristiania (1903)",
+          "url": "https://lokalhistoriewiki.no/wiki/Brannen_i_Kongens_gate_20_Kristiania_1903",
+          "role": "Historisk gjennomgang med avisreferanser",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "15.09.1903",
+          "text": "Brannen i forretningsgården."
+        },
+        {
+          "date": "Februar 1904",
+          "text": "Boten omtalt i den historiske gjennomgangen."
+        }
+      ],
+      "sourceNote": "Oppføringen skiller brannens følger fra det ansvaret kilden beskriver i rettsoppfølgingen. Dommens fulltekst og senere ankeutfall er ikke kontrollert.",
+      "tags": [
+        "brann",
+        "Kongens gate",
+        "rettsoppfølging",
+        "Kvadraturen"
+      ],
+      "reviewedAt": "2027-01-01"
+    },
+    {
       "id": "borgenstjerne-1910",
       "caseId": "borgenstjerne-1910",
       "title": "Kjærlighetssvindleren fra Akersgata",
@@ -728,6 +777,158 @@
         "Holocaust"
       ],
       "reviewedAt": "2026-12-31"
+    },
+    {
+      "id": "hovedoya-internering-1945",
+      "caseId": "hovedoya-internering-1945",
+      "title": "Hovedøya: Kvinner internert uten dom",
+      "year": 1945,
+      "endYear": 1946,
+      "date": "1. oktober 1945–april 1946",
+      "datePrecision": "periode",
+      "category": "Myndighetsinngrep og politisk uro",
+      "location": {
+        "label": "Den tidligere brakkeleirens område på Hovedøya",
+        "lat": 59.896,
+        "lng": 10.728,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt på Hovedøya. Markøren viser leirens område, ikke en bestemt brakke eller enkeltpersons oppholdssted."
+      },
+      "summary": "Etter frigjøringen ble Hovedøya brukt til internering av kvinner som hadde hatt omgang med tyske soldater. Omtrent 1100 kvinner var innom leiren før den ble stengt våren 1946.",
+      "status": "Historisk dokumentert",
+      "legal": {
+        "note": "Oslo byleksikon beskriver frihetsberøvelse uten dom. Oppføringen gjelder myndighetenes behandling av kvinnene og innebærer ingen påstand om at de hadde begått lovbrudd.",
+        "asOf": "1946-04"
+      },
+      "sources": [
+        {
+          "title": "Oslo byleksikon: Statens interneringsleir for kvinner",
+          "url": "https://oslobyleksikon.no/side/Statens_interneringsleir_for_kvinner",
+          "role": "Leirens tidsrom og internering uten dom",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "01.10.1945",
+          "text": "Brakkeleiren ble tatt i bruk som interneringsleir for kvinner."
+        },
+        {
+          "date": "April 1946",
+          "text": "Leiren ble avviklet."
+        }
+      ],
+      "sourceNote": "Helsevern og beskyttelse ble oppgitt som begrunnelser. Dette var ikke en ordinær straffesak. Leirperioden vises på begge sider av årsskiftet; tidligere internering andre steder er ikke egne kartpunkter her.",
+      "tags": [
+        "internering",
+        "etterkrigstid",
+        "kvinner",
+        "seksualmoral",
+        "Hovedøya"
+      ],
+      "reviewedAt": "2027-01-01"
+    },
+    {
+      "id": "spareskillingsbanken-ran-1950",
+      "caseId": "spareskillingsbanken-ran-1950",
+      "title": "Bankranet og slakteren som fulgte etter",
+      "year": 1950,
+      "endYear": 1950,
+      "date": "1950",
+      "datePrecision": "år",
+      "category": "Tyveri og ran",
+      "location": {
+        "label": "Inkognitogata og Briskeby, omtrentlig område",
+        "lat": 59.92,
+        "lng": 10.719,
+        "precision": "område",
+        "note": "Områdepunkt for strøket der kilden plasserer bankranet. Verken bankens inngang, fluktruten eller stedet for skuddet er presist kartfestet."
+      },
+      "summary": "Et væpnet ran i Spareskillingsbanken ble fulgt av en jakt til fots. En slakter fra nabolaget fulgte etter raneren og ble skutt, ifølge Aftenpostens omtale av strøkets historie.",
+      "status": "Dom omtalt",
+      "legal": {
+        "note": "Aftenpostens historiske omtale fra 2014 oppgir at raneren ble dømt. Domstol, dato, straff og eventuell anke er ikke kontrollert.",
+        "asOf": "2014-05-25"
+      },
+      "sources": [
+        {
+          "title": "Aftenposten: Bogstadveien i bokform",
+          "url": "https://www.aftenposten.no/oslo/i/4dw2V/bogstadveien-i-bokform",
+          "role": "Lokalhistorisk omtale av ranet i 1950",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1950",
+          "text": "Bankranet og forfølgelsen, ifølge den historiske omtalen."
+        }
+      ],
+      "sourceNote": "Årstallet følger den åpne historiske omtalen. Eksakt hendelsesdato og bankadresse er ikke fastslått her. Original dom og samtidige aviser er ikke lest.",
+      "tags": [
+        "bankran",
+        "Briskeby",
+        "Inkognitogata",
+        "etterkrigstid"
+      ],
+      "reviewedAt": "2027-01-01"
+    },
+    {
+      "id": "rockeopptoyer-1956",
+      "caseId": "rockeopptoyer-1956",
+      "title": "Da rockepremieren endte i sammenstøt",
+      "year": 1956,
+      "endYear": 1956,
+      "date": "20. september 1956 og dagene etter",
+      "datePrecision": "periode",
+      "category": "Myndighetsinngrep og politisk uro",
+      "location": {
+        "label": "Ved den tidligere Sentrum kino, Arbeidersamfunnets plass",
+        "lat": 59.916,
+        "lng": 10.75,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt ved kinoen der samlingene startet. Urolighetene spredte seg videre; markøren dekker ikke alle hendelsessteder."
+      },
+      "summary": "Ungdom samlet seg i gatene etter premieren på filmen Rock Around the Clock. Politiet rykket inn med hester og køller. Sammenstøtene ble en del av historien om rockens gjennombrudd i Oslo.",
+      "status": "Rettsoppfølging delvis registrert",
+      "legal": {
+        "note": "Historiker Johanne Bergkvist omtaler 79 arrestasjoner gjennom tre dager. Individuelle tiltaler og dommer er ikke registrert her. Arrestasjon er ikke dom.",
+        "asOf": "1956-09"
+      },
+      "sources": [
+        {
+          "title": "Dagsavisen / Johanne Bergkvist: Rockeopptøyer og moralsk panikk",
+          "url": "https://www.dagsavisen.no/nyheter/rockeopptoyer-og-moralsk-panikk/8071525",
+          "role": "Arkivbasert gjennomgang av ungdom, presse og politi",
+          "readAt": "2027-01-01"
+        },
+        {
+          "title": "Oslo byleksikon: Sentrum kino",
+          "url": "https://oslobyleksikon.no/side/Sentrum_kino",
+          "role": "Kinoens plassering og premieren",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "20.09.1956",
+          "text": "Filmpremieren og de første sammenstøtene."
+        },
+        {
+          "date": "September 1956",
+          "text": "Urolighetene og arrestasjonene fortsatte i tre dager, ifølge gjennomgangen."
+        }
+      ],
+      "sourceNote": "Kilden drøfter også pressens oppildning og politiets maktbruk. Atlaset legger ikke til grunn at alle tilstedeværende ungdommer begikk lovbrudd.",
+      "tags": [
+        "rock",
+        "musikk",
+        "film",
+        "ungdomskultur",
+        "politi",
+        "Sentrum kino"
+      ],
+      "reviewedAt": "2027-01-01"
     },
     {
       "id": "skippergata-1957",
