@@ -1,7 +1,7 @@
 {
   "version": 7,
   "updated": "2027-01-01",
-  "coverage": "58 dokumenterte hendelser i Oslo, 1858–2026. Utvalget omfatter også redningshendelser og alvorlige hendelser uten personskade. Store hull gjenstår; kartutvalget er ikke fullstendig ulykkesstatistikk.",
+  "coverage": "59 dokumenterte hendelser i Oslo, 1858–2026. Utvalget omfatter også redningshendelser og alvorlige hendelser uten personskade. Store hull gjenstår; kartutvalget er ikke fullstendig ulykkesstatistikk.",
   "categories": [
     "Trafikk og transport",
     "Brann",
@@ -1350,6 +1350,39 @@
       "causeStatus": "Mest sannsynlig årsak ifølge granskning"
     },
     {
+      "id": "vogtsgate-trikk-politibil-2016",
+      "date": "2016-07-11",
+      "title": "Politibil og trikk kolliderte i Vogts gate",
+      "category": "Trafikk og transport",
+      "place": "Krysset Vogts gate / Christian Michelsens gate",
+      "lat": 59.931,
+      "lng": 10.759,
+      "summary": "En politibil under utrykning kolliderte med en trikk etter klokken 01. En betjent satt fastklemt. Også en person i trikken klaget over smerter ifølge politiets melding gjengitt i VG.",
+      "followup": "Den leste meldingen dokumenterer ikke endelig samlet skadetall eller senere helseutfall. Smerteopplysninger er ikke brukt til å fastsette alvorlig skade.",
+      "source": {
+        "title": "VG · Politibil under utrykning kolliderte med trikk · 11.07.2016",
+        "url": "https://www.vg.no/nyheter/i/kkzw6/politibil-under-utrykning-kolliderte-med-trikk-i-oslo-en-betjent-skadet",
+        "type": "åpent nyhetsreferat med politiets operative melding",
+        "reviewedAt": "2027-01-01"
+      },
+      "sources": [
+        {
+          "title": "VG · Politibil under utrykning kolliderte med trikk · 11.07.2016",
+          "url": "https://www.vg.no/nyheter/i/kkzw6/politibil-under-utrykning-kolliderte-med-trikk-i-oslo-en-betjent-skadet",
+          "type": "åpent nyhetsreferat med politiets operative melding",
+          "reviewedAt": "2027-01-01"
+        }
+      ],
+      "killed": null,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2027-01-01",
+      "classification": "Trafikkulykke",
+      "locationPrecision": "Omtrentlig markør ved det oppgitte krysset.",
+      "casualtyNote": "Overskriften omtaler én skadd betjent, mens teksten også omtaler smerter hos en trikkepassasjer. Samlet medisinsk bekreftet skadetall er ikke fastsatt her."
+    },
+    {
       "id": "brynsbakken-lokomotiv-2018",
       "date": "2018-05-29",
       "title": "Lokomotivbrann i Brynsbakken",
@@ -2130,8 +2163,8 @@
   "mapping": {
     "scope": "Dagens Oslo kommune; historiske by- og stedsnavn beholdes.",
     "method": "Målrettede søk i åpne granskningsrapporter, museumshistorikk, oppslagsverk og nyhetsmeldinger. Ingen fullstendig gjennomgang av kildesamlingene er utført. Baneulykker og alvorlige banehendelser skilles i beskrivelsene; rapportregistrering er ikke en bekreftelse på personskade.",
-    "session": "2027-01-01-f",
-    "added": 6,
+    "session": "2027-01-01-g",
+    "added": 1,
     "coverageByCategory": {
       "Trafikk og transport": {
         "status": "Påbegynt, ufullstendig"
@@ -2209,6 +2242,11 @@
         "id": "2027-01-01-f",
         "added": 6,
         "total": 58
+      },
+      {
+        "id": "2027-01-01-g",
+        "added": 1,
+        "total": 59
       }
     ]
   },
