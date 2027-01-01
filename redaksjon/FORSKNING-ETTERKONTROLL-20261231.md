@@ -4,9 +4,9 @@ Arbeidsliste, ikke en godkjenning. Åtte eksisterende poster i Forskningshjul ma
 
 | Artikkel | Bilder i HTML | Registrert forskningstype | Videre arbeid |
 |---|---:|---|---|
-| [Kulden som sosial barriere](../artikler/2026-12-31-kulden-som-sosial-barriere.html) | 1 | `analyse` | Selvstendig mellombilde; Faglig etterkontroll; Individuelt kvalitetskort |
+| [Kulden som sosial barriere](../artikler/2026-12-31-kulden-som-sosial-barriere.html) | 2 | `analyse` | Kildekontroll utført og datamellombilde lagt inn (V9); Sluttkontroll; Individuelt kvalitetskort |
 | [Oslos utsikter](../artikler/2026-12-31-oslos-utsikter.html) | 2 | `essay` | Kontroller begge bilders opphav og funksjon; Sjanger og seksjon må avklares; Individuelt kvalitetskort |
-| [Tap av persepsjoner](../artikler/2026-12-31-tap-av-persepsjoner.html) | 1 | `essay` | Selvstendig mellombilde; Sjanger og seksjon må avklares; Individuelt kvalitetskort |
+| [Tap av persepsjoner](../artikler/2026-12-31-tap-av-persepsjoner.html) | 2 | `essay` | Kildekontroll utført og datamellombilde lagt inn (V10); Sjanger og seksjon må avklares; Individuelt kvalitetskort |
 | [Monopoliserte sosiale rom](../artikler/2026-12-31-monopoliserte-sosiale-rom.html) | 1 | `analyse` | Selvstendig mellombilde; Faglig etterkontroll; Individuelt kvalitetskort |
 | [Kjedsomhetens forsvinning](../artikler/2026-12-30-kjedsomhetens-forsvinning.html) | 1 | `essay` | Selvstendig mellombilde; Sjanger og seksjon må avklares; Individuelt kvalitetskort |
 | [Musikk som følelsesmessig stabilisator](../artikler/2026-12-30-musikk-som-folelsesmessig-stabilisator.html) | 1 | `forskningsformidling` | Selvstendig mellombilde; Faglig etterkontroll; Individuelt kvalitetskort |
@@ -20,3 +20,7 @@ Fem poster bruker `essay`, som ikke er en gyldig forskningstype i gjeldende mask
 - [Oslos utsikter – kilde- og bildekontroll](etterkontroll/oslos-utsikter-20270101.md): faglig kandidat; sjangerbeslutning og sluttkontroll gjenstår.
 
 - [Kulden som sosial barriere – kilde- og bildekontroll](etterkontroll/kulden-som-sosial-barriere-20270101.md): seks belegg gjennomgått, nytt datamellombilde og presisert SSB-år; sluttkontroll og individuell godkjenning gjenstår.
+
+- [Tap av persepsjoner – kilde- og bildekontroll](etterkontroll/tap-av-persepsjoner-20270101.md): fem kilder kontrollert, nytt datamellombilde, essaybetegnelsen beholdt; individuell godkjenning gjenstår.
+
+Listen gjelder opprinnelige åtte poster. V9-kontrollen viste også en ny uregistrert essaypost fra main, «Hverdagslivets kompleksitet». Parallelle nye poster vurderes separat; ingen automatisk godkjenning.

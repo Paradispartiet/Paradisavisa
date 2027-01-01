@@ -2,6 +2,51 @@
   "versjon": 1,
   "artikler": [
     {
+      "id": "den-friksjonslose-tilvaerelsen",
+      "tittel": "Den friksjonsløse tilværelsen",
+      "kategori": "Kommentar",
+      "geografi": "innenriks",
+      "status": "publisert",
+      "godkjent": true,
+      "faktasjekk": "godkjent",
+      "publisert": true,
+      "artikkel": "artikler/2027-01-01-den-friksjonslose-tilvaerelsen.html",
+      "bilde": "Bilder/Artikler/2027-01-01-den-friksjonslose-tilvaerelsen.webp",
+      "publisert_dato": "2027-01-01",
+      "publisert_url": "artikler/2027-01-01-den-friksjonslose-tilvaerelsen.html",
+      "strom": "kommentarer.json",
+      "ingress": "Vi kan få mat, underholdning og varer levert uten å reise oss fra stolen. Men når vi fjerner motstanden fra tilværelsen, risikerer vi også å fjerne noen av erfaringene som gjør livet vårt til vårt eget.",
+      "kvalitetskontroll": {
+        "versjon": 1,
+        "bilder": [
+          {
+            "src": "Bilder/Artikler/2027-01-01-den-friksjonslose-tilvaerelsen.webp",
+            "rolle": "hovedbilde",
+            "type": "illustrasjon",
+            "funksjon": "Bekvemmeligheten på den ene siden av døren, arbeidet på den andre.",
+            "opphav": "Original redaksjonell illustrasjon, generert for Paradisavisa",
+            "sha256": "aa7094bdb4afa0c66de54fec590cccd7eb6187338c870424f86a8f3c131c3b0a"
+          },
+          {
+            "src": "Bilder/Artikler/2027-01-01-den-friksjonslose-tilvaerelsen-illustrasjon-1.webp",
+            "rolle": "mellombilde",
+            "type": "illustrasjon",
+            "funksjon": "Gjennom reparasjonen får gjenstanden en historie og mennesket en erfaring.",
+            "opphav": "Original redaksjonell illustrasjon, generert for Paradisavisa",
+            "sha256": "06a577d76ca7b05dc2a67a2fc63baf8f1380f151df5dbb055b07445cf82238b0"
+          }
+        ],
+        "statistikk": {
+          "status": "dokumentert",
+          "anker": "friksjonsstatistikk",
+          "begrunnelse": "Eurostats sammenlignbare andeler av internettbrukere i EU. Nivå og måleperiode presiseres; tallene måler ikke livskvalitet.",
+          "kilder": [
+            "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250220-3"
+          ]
+        }
+      }
+    },
+    {
       "id": "de-stive-ansiktene-20261231",
       "tittel": "De stive ansiktene",
       "kategori": "Psyko · Kommentar",

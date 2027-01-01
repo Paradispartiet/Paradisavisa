@@ -1,7 +1,7 @@
 {
-  "version": 6,
+  "version": 7,
   "updated": "2027-01-01",
-  "coverage": "43 dokumenterte hendelser i Oslo, 1858–2026. Også redningshendelser og alvorlige hendelser uten personskade er med. Store hull gjenstår; kartutvalget er ikke fullstendig ulykkesstatistikk.",
+  "coverage": "46 dokumenterte hendelser i Oslo, 1858–2026. Utvalget omfatter også redningshendelser og alvorlige hendelser uten personskade. Store hull gjenstår; kartutvalget er ikke fullstendig ulykkesstatistikk.",
   "categories": [
     "Trafikk og transport",
     "Brann",
@@ -1160,6 +1160,39 @@
       "relatedEventKey": "grottefest-2020"
     },
     {
+      "id": "parkveien-avsporing-2021",
+      "date": "2021-01-22",
+      "title": "Trikk sporet av ved Parkveien og Welhavens gate",
+      "category": "Trafikk og transport",
+      "place": "Parkveien / Welhavens gate",
+      "lat": 59.922,
+      "lng": 10.728,
+      "summary": "En trikk sporet av i krysset. Rapportens sammendrag oppgir uttrykkelig at ingen ble skadet.",
+      "followup": "SHK knytter avsporingen til et slitt spor og beskriver mangelfull oppfølging av vedlikehold. Undersøkelsen førte ikke til nye sikkerhetstilrådinger.",
+      "source": {
+        "title": "Statens havarikommisjon · Bane 2022/01",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2022-01",
+        "type": "offentlig granskningsrapport",
+        "reviewedAt": "2027-01-01"
+      },
+      "sources": [
+        {
+          "title": "Statens havarikommisjon · Bane 2022/01",
+          "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2022-01",
+          "type": "offentlig granskningsrapport",
+          "reviewedAt": "2027-01-01"
+        }
+      ],
+      "killed": 0,
+      "injured": 0,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2027-01-01",
+      "classification": "Dokumentert banehendelse",
+      "locationPrecision": "Omtrentlig områdemarkør fra rapportens stedsnavn, ikke oppmålt ulykkessted.",
+      "casualtyNote": "Null personskader er uttrykkelig oppgitt i rapportens nettsammendrag."
+    },
+    {
       "id": "sognsvann-redning-2021",
       "date": "2021-07-04",
       "title": "Mann reddet etter å ha vært under vann i Sognsvann",
@@ -1192,6 +1225,42 @@
       "classification": "Ulykke ifølge tilgjengelig kildemelding",
       "countStatus": "Kildebelagt enkelthendelse; ikke fullstendig statistikk.",
       "casualtyNote": "Redning med kjent livstegn i meldingen. Verken samlet skadetall, sykehusinnleggelse eller endelig utfall er dokumentert her."
+    },
+    {
+      "id": "ekebergbanen-tilhenger-2024",
+      "date": "2024-02-12",
+      "title": "Skinnegående tilhenger rullet ukontrollert på Ekebergbanen",
+      "category": "Trafikk og transport",
+      "place": "Ekebergparken holdeplass og sporet ned mot sentrum",
+      "lat": 59.897,
+      "lng": 10.759,
+      "summary": "En tilhenger begynte å trille under anleggsarbeid og ble stanset med en gravemaskin før den nådde bygater med blandet trafikk.",
+      "followup": "Rapporten beskriver utilstrekkelig bremsekraft og svakheter ved sikkerhetsstyring, opplæring og leverandøroppfølging. SHK fremmet to sikkerhetstilrådinger.",
+      "source": {
+        "title": "Statens havarikommisjon · Bane 2025/01",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2025-01",
+        "type": "offentlig granskningsrapport",
+        "reviewedAt": "2027-01-01"
+      },
+      "sources": [
+        {
+          "title": "Statens havarikommisjon · Bane 2025/01",
+          "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2025-01",
+          "type": "offentlig granskningsrapport",
+          "reviewedAt": "2027-01-01"
+        }
+      ],
+      "killed": null,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2027-01-01",
+      "classification": "Alvorlig banehendelse under anleggsarbeid",
+      "locationPrecision": "Omtrentlig områdemarkør fra rapportens stedsnavn, ikke oppmålt ulykkessted.",
+      "tags": [
+        "Arbeid"
+      ],
+      "casualtyNote": "Nettsammendraget gir ikke samlet antall personskader. Null er derfor ikke registrert."
     },
     {
       "id": "hovedoya-redning-2024",
@@ -1300,6 +1369,51 @@
           "date": "2024-08-17",
           "label": "To skadde brakt til sykehus; politiet oppretter sak.",
           "sourceUrl": "https://www.vartoslo.no/bydel-ullern/arbeidsulykke-pa-bestum-skole-falt-fire-meter-ned-fra-stilas/601442"
+        }
+      ]
+    },
+    {
+      "id": "storgata-trikkeavsporing-2024",
+      "date": "2024-10-29",
+      "title": "Trikk sporet av og kjørte inn i butikk i Storgata",
+      "category": "Trafikk og transport",
+      "place": "Nygata / Storgata, omtrentlig område",
+      "lat": 59.914,
+      "lng": 10.75,
+      "summary": "Trikken sporet av i en kurve og kjørte inn i et butikklokale. Vognføreren og tre passasjerer ble lettere skadet; ingen i butikken ble skadet.",
+      "followup": "SHK knytter overhastigheten til et akutt bevissthetstap hos føreren. Rapporten beskriver at sikkerhetssystemets reaksjonstid var lengre enn hendelsesforløpet og fremmer ingen sikkerhetstilrådinger.",
+      "source": {
+        "title": "Statens havarikommisjon · Bane 2025/02",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2025-02",
+        "type": "offentlig granskningsrapport",
+        "reviewedAt": "2027-01-01"
+      },
+      "sources": [
+        {
+          "title": "Statens havarikommisjon · Bane 2025/02",
+          "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2025-02",
+          "type": "offentlig granskningsrapport",
+          "reviewedAt": "2027-01-01"
+        }
+      ],
+      "killed": null,
+      "injured": 4,
+      "seriouslyInjured": 0,
+      "hospitalTreated": null,
+      "reviewedAt": "2027-01-01",
+      "classification": "Dokumentert banehendelse",
+      "locationPrecision": "Omtrentlig områdemarkør fra rapportens stedsnavn, ikke oppmålt ulykkessted.",
+      "casualtyNote": "Fire lettere skadde er uttrykkelig oppgitt i nettsammendraget. Rapportens dato i 2025 er ikke brukt som ulykkesdato.",
+      "timeline": [
+        {
+          "date": "2024-10-29",
+          "label": "Trikken sporet av og traff butikklokalet.",
+          "sourceUrl": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2025-02"
+        },
+        {
+          "date": "2025-08-12",
+          "label": "SHKs rapport publisert, ifølge nettsiden.",
+          "sourceUrl": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2025-02"
         }
       ]
     },
@@ -1609,8 +1723,8 @@
   "mapping": {
     "scope": "Dagens Oslo kommune; historiske by- og stedsnavn beholdes.",
     "method": "Målrettede søk i åpne granskningsrapporter, museumshistorikk, oppslagsverk og nyhetsmeldinger. Ingen fullstendig gjennomgang av kildesamlingene er utført. Baneulykker og alvorlige banehendelser skilles i beskrivelsene; rapportregistrering er ikke en bekreftelse på personskade.",
-    "session": "2027-01-01-a",
-    "added": 8,
+    "session": "2027-01-01-b",
+    "added": 3,
     "coverageByCategory": {
       "Trafikk og transport": {
         "status": "Påbegynt, ufullstendig"
@@ -1668,6 +1782,11 @@
         "id": "2027-01-01-a",
         "added": 8,
         "total": 43
+      },
+      {
+        "id": "2027-01-01-b",
+        "added": 3,
+        "total": 46
       }
     ]
   },
@@ -1690,6 +1809,139 @@
       "coverage": "Redningsselskapets oppgitte registreringer for Oslo. Ikke utledet fra atlasets hendelser.",
       "note": "Tallet gjelder femårsperioden 2019–2023, ikke bare 2023 eller dødstall etter kontrolltidspunktet. Det er ikke korrigert for antall badeturer, timer ved vann eller andre eksponeringsmål.",
       "reviewedAt": "2027-01-01"
+    },
+    {
+      "id": "svv-oslo-trafikkdrepte-2014-2024",
+      "geography": "Oslo fylke",
+      "periodStart": "2014-01-01",
+      "periodEnd": "2024-12-31",
+      "count": null,
+      "observations": [
+        {
+          "year": 2014,
+          "count": 4
+        },
+        {
+          "year": 2015,
+          "count": 5
+        },
+        {
+          "year": 2016,
+          "count": 4
+        },
+        {
+          "year": 2017,
+          "count": 3
+        },
+        {
+          "year": 2018,
+          "count": 5
+        },
+        {
+          "year": 2019,
+          "count": 1
+        },
+        {
+          "year": 2020,
+          "count": 6
+        },
+        {
+          "year": 2021,
+          "count": 1
+        },
+        {
+          "year": 2022,
+          "count": 5
+        },
+        {
+          "year": 2023,
+          "count": 1
+        },
+        {
+          "year": 2024,
+          "count": 4
+        }
+      ],
+      "unit": "personer",
+      "metric": "Registrerte drepte i veitrafikken per år",
+      "source": {
+        "title": "Statens vegvesen · Årsoversikt publisert 01.01.2026",
+        "url": "https://www.vegvesen.no/nn/om-oss/presse/aktuelt/2026/01/111-omkomne-i-trafikken-i-ar/",
+        "type": "offentlig statistikkformidling",
+        "reviewedAt": "2027-01-01"
+      },
+      "publishedAt": "2026-01-01",
+      "reviewedAt": "2027-01-01",
+      "exposure": null,
+      "coverage": "Historiske fylkestall fra Vegvesenets årstabell. Området er Oslo fylke, ikke Oslo politidistrikt.",
+      "note": "Årstallene er gjengitt slik kilden publiserte dem 1. januar 2026. Kildens foreløpige 2025-kolonne er utelatt. Ingen reisemengde eller annen eksponering er lagt til, og serien gir derfor ikke risiko per tur. Perioden og definisjonen er ulike fra drukningstallet; tallene skal ikke brukes til direkte rangering av aktiviteter."
+    }
+  ],
+  "riskReferences": [
+    {
+      "id": "toi-2022-hardt-skadde",
+      "geography": "Norge",
+      "year": 2022,
+      "metric": "Drepte eller hardt skadde",
+      "unit": "personer per million personkilometer",
+      "source": {
+        "title": "Bjørnskau, Høye, Ellis og Grue · Risiko i veitrafikken 2021/22 · TØI-rapport 2012/2024, figur 3.4, side 8",
+        "url": "https://www.toi.no/getfile.php/1329544-1797110520/Rappark/Report/2024/2012-2024/2012-2024_elektronisk.pdf#page=20"
+      },
+      "reviewedAt": "2027-01-01",
+      "readLevel": "Figur 3.4 og forklaringene på side 6–8; sammendrag. Rapporten er ikke gjennomlest.",
+      "rows": [
+        {
+          "mode": "Bilfører",
+          "value": 0.005,
+          "population": "Alle aldersgrupper"
+        },
+        {
+          "mode": "Bilpassasjer",
+          "value": 0.007,
+          "population": "Alle aldersgrupper"
+        },
+        {
+          "mode": "Fotgjenger",
+          "value": 0.031,
+          "population": "13 år og eldre"
+        },
+        {
+          "mode": "Sykkel",
+          "value": 0.06,
+          "population": "13 år og eldre; førere og passasjerer"
+        }
+      ],
+      "note": "Publiserte nasjonale estimater for 2022. Hardt skadde omfatter alvorlig og meget alvorlig skade i politiets registrering. Nevneren er tilbakelagt persondistanse; tallene er ikke risiko per tur eller per år.",
+      "limitations": "Aldersavgrensningen varierer mellom gruppene. Skader underrapporteres, særlig syklisters eneulykker. Reisemengden er estimert og usikker. Tallene beskriver registrert trafikkskade og dekker ikke alle fall under gange. De kan ikke overføres direkte til dagens Oslo eller til en bestemt person eller rute."
+    }
+  ],
+  "exposureReview": [
+    {
+      "id": "oslo-persontransport",
+      "title": "Reiseandeler i Oslo",
+      "status": "Bakgrunnskilde – utilstrekkelig nevner",
+      "finding": "Oslo kommunes persontransportside beskriver prosentandeler av daglige reiser fra Ruters markedsundersøkelse, med personer over 15 år i Oslo og Akershus som undersøkelsesgrunnlag. Andeler alene gir ikke antall turer eller personkilometer. Geografi og alder må kontrolleres i den konkrete tabellen før kobling til skadetall.",
+      "needed": "Absolutt reisemengde for samme år, område, reisemåte og befolkningsgruppe som skadetallene.",
+      "source": {
+        "title": "Oslo kommune · Persontransport",
+        "url": "https://www.oslo.kommune.no/statistikk/klima-miljo-og-samferdsel/persontransport/"
+      },
+      "reviewedAt": "2027-01-01"
+    },
+    {
+      "id": "oslo-trafikk",
+      "title": "Veitrafikk i Oslo",
+      "status": "Dødstall registrert – eksponering mangler",
+      "finding": "Årsserien 2014–2024 gjelder alle registrerte trafikkdrepte i Oslo fylke samlet. Den fordeler ikke her dødsfallene på reisemåter.",
+      "needed": "Skadetall per reisemåte og samsvarende personkilometer. Nasjonale rater skal ikke kombineres med denne fylkesserien."
+    },
+    {
+      "id": "oslo-drukning",
+      "title": "Drukning i Oslo",
+      "status": "Femårstall registrert – eksponering mangler",
+      "finding": "Det registrerte tallet for 2019–2023 sier hvor mange dødsfall kilden oppgir, men beskriver ikke hvor ofte mennesker bader, ferdes ved vann eller bruker båt.",
+      "needed": "Hendelsestype og relevant aktivitetseksponering for samme område og tidsrom."
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Ulykkesatlas under Oslo U
 
-Gjeldende status: 43 hendelser etter runde 2027-01-01-a. Tidligere runder nedenfor beholdes som historikk.
+Gjeldende status: 46 hendelser etter runde 2027-01-01-b. Tidligere runder nedenfor beholdes som historikk.
 
 Kartleggingsrunde 2026-12-31-a. 11 nye hendelser; 14 totalt. Tidsrom i utvalget: 1858–2024. Publisert register: data/ulykkesatlas.json.
 
@@ -158,3 +158,37 @@ Redningsselskapets egen [presseinvitasjon publisert 05.12.2024](https://kommunik
 Kildegrunnlaget er åpne politimeldinger og avisartikler. SHK-rapportoversikten har fortsatt tolv rapporter. De nye nyhetskildene er ikke telt som granskningsrapporter. Registeret har ingen automatisk innsamling aktivert.
 
 Videre arbeid: flere sammenlignbare totaltall med dokumenterte definisjoner; faktiske eksponeringsdata før aktivitetsrisiko; fortsatt kartlegging av hverdagsulykker og kontroll av ukjente senere utfall.
+
+
+## Kartleggingsrunde 2027-01-01-b
+
+Tre nye hendelser; 46 totalt. SHK-oversikten har 15 tilknyttede rapporter. Registrerte statistikkgrunnlag: to, hvorav det nye har elleve årsobservasjoner for veitrafikkdrepte i Oslo fylke.
+
+| Hendelse | Hendelsesdato | Dokumentasjon |
+| --- | --- | --- |
+| Trikk sporet av ved Parkveien og Welhavens gate | 2021-01-22 | [Statens havarikommisjon · Bane 2022/01](https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2022-01) |
+| Skinnegående tilhenger rullet ukontrollert på Ekebergbanen | 2024-02-12 | [Statens havarikommisjon · Bane 2025/01](https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2025-01) |
+| Trikk sporet av og kjørte inn i butikk i Storgata | 2024-10-29 | [Statens havarikommisjon · Bane 2025/02](https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2025-02) |
+
+Lesedybde for de nye rapportene: nettsider, sammendrag og sikkerhetstilrådinger. PDF-vedleggene er ikke gjennomlest i denne runden.
+
+- Parkveien 2021: ingen personskader er uttrykkelig oppgitt. Null er derfor dokumentert, ikke utledet av fravær av omtale.
+- Ekebergbanen 2024: en alvorlig hendelse under anleggsarbeid med ukontrollert rulling, stoppet av en gravemaskin. Sammendraget oppgir ikke samlet personskadetall; skadetallet settes ikke til null. Hendelsen finnes under både Trafikk og transport og Arbeid med én identitet.
+- Storgata 2024: fire lettere skadde, inkludert føreren; ingen i butikken ble skadet. Rapportpublisering 12.08.2025 er knyttet til hendelsen som oppfølging, ikke opprettet som en ekstra ulykke. SHKs medisinske årsaksbeskrivelse behandles som en beskrivelse av denne granskede hendelsen og ikke som en generell risikoanalyse for sykdom eller førere.
+
+### Historiske fylkestall for veitrafikk
+
+[Statens vegvesens årsoversikt publisert 01.01.2026](https://www.vegvesen.no/nn/om-oss/presse/aktuelt/2026/01/111-omkomne-i-trafikken-i-ar/) har en egen rad for Oslo fylke. De historiske årstallene for 2014–2024 er transkribert som elleve separate observasjoner: 4, 5, 4, 3, 5, 1, 6, 1, 5, 1, 4. De presenteres i tabell, ikke som elleve hendelser og ikke som et udokumentert samlet dødstall. Kilden oppgir særskilt at 2025-kolonnen er foreløpig; denne er utelatt.
+
+Dette er et dokumentert øyeblikksbilde av det kilden publiserte, ikke en påstand om at nyere revisjoner er kontrollert mot SSB. Geografien er Oslo fylke, ikke Oslo politidistrikt. Det er ingen eksponeringsdata i denne innlesningen og ingen beregnet aktivitetsrisiko. Ulik periode og definisjon hindrer direkte rangering mot drukningsopplysningen for 2019–2023.
+
+Innholdet og kildehenvisningene samles før sluttkontroll. Eksisterende oppføringer, statistikk og dokumenterte kildeavvik skal bevares.
+
+
+### 2027-01-01-c · Fra hendelser til dokumenterte risikomål
+
+46 hendelser, 15 SHK-rapporter og de to lokale statistikkgrunnlagene er bevart. Nytt: én separat nasjonal risikoreferanse med fire trafikantgrupper fra TØI-rapport 2012/2024, figur 3.4 side 8 (PDF-side 20). Tallene gjelder 2022, ikke hele 2021/22: bilfører 0,005; bilpassasjer 0,007; fotgjenger 0,031; sykkel 0,060 drepte eller hardt skadde per million personkilometer. Gange og sykkel gjelder 13+, øvrige alle aldre. Ingen omregning eller ny beregning er foretatt.
+
+Lesedybde: figur og metodeforklaring side 6–8 samt sammendrag. Full rapport er ikke gjennomlest. Nasjonale referanser er lagret separat fra lokale antall og atlasets hendelser. Usikker reisemengde, underrapportering og ulike aldersavgrensninger fremgår på siden. Referansen brukes ikke til å erklære en frykt ubegrunnet.
+
+Oslo kommunes side om persontransport er kontrollert som mulig eksponeringskilde. Reiseandeler er ikke absolutte personkilometer eller turantall. En egen statusoversikt viser hva som mangler før lokale rater for transport og drukning kan beregnes. Oslo og Akershus som undersøkelsesgrunnlag skal ikke forveksles med Oslo fylke som skadegeografi. Ingen lokal rate er publisert.
