@@ -4,7 +4,7 @@ Eget løpende arbeidsspor under Oslo U i Paradisavisa. Første versjon og andre 
 
 ## Formål og ramme
 
-Kart og tidslinje over dokumenterte hendelser innenfor dagens Oslo, inkludert historiske Kristiania og Aker. Rammen er 1827–2026. Registeret har nå 26 hendelser i 25 saksforløp (11 + 6 + 5 + 4 hendelser); det er ikke full dekning av perioden. Tidligste hendelse er nå Torvslaget 17. mai 1829.
+Kart og tidslinje over dokumenterte hendelser innenfor dagens Oslo, inkludert historiske Kristiania og Aker. Rammen er 1827–2026. Registeret har nå 30 hendelser i 29 saksforløp (11 + 6 + 5 + 4 + 4 hendelser); det er ikke full dekning av perioden. Tidligste hendelse er nå Torvslaget 17. mai 1829.
 
 Hendelser har varig ID og caseId. Hendelsestid holdes adskilt fra rettsoppfølging i timeline og legal. Fremtidige artikler skal kobles til samme caseId, slik at en sak kan følges gjennom flere artikler uten å registrere hovedhendelsen på nytt.
 
@@ -49,3 +49,14 @@ Høiland-punktene deler caseId hoiland-1834, men har ulike hendelses-ID-er. Samm
 Fire nye oppføringer: Tønnesens rømning 1913, utpressingssaken som ble avdekket i 1932, Høyesteretts kjennelse i Listesaken 1979 og tyveriet av Brødre 1990. Kilder til disse fire ble lest 01.01.2027; eldre oppføringer beholder sine tidligere lesedatoer. Atlasrammen er fortsatt de 200 hele årene 1827–2026.
 
 Utpressingssaken viser 1932 som avdekkings- og oppfølgingsår; starten i 1929 ligger i sakshistorien. Hotelladressen er ukjent og skal ikke utledes fra den generelle omtalen av møtesteder i Slottsparken eller Karl Johan. Ingen påstand om seksuallovbrudd hos fornærmede. Listesaken kartfestes som rettsavgjørelse, ikke på redaksjons- eller bostedsadresser. Brødre-punktet gjelder Oslo-tyveriet; funnstedet ved Nesodden ligger utenfor atlasområdet. Tønnesens faktiske rømning holdes adskilt fra fiksjonen om ham.
+
+
+## Bolk 5 – 1. januar 2027
+
+Fire nye hendelser: beruset lastebilkjøring med innbringelse i 1929, funnet av Edvard Rustad i 1934, Ekeberg-tyveriet i 1935 og kronjuveltyveriet på Plaza i 2012.
+
+Lastebil- og Ekeberg-notisene er lest i Gamlebyen historielags gjengivelse, ikke i originale avisfaksimiler. Kilden oppgir Arbeideren 14.12.1929 (note 53) og Nationen 06.07.1935 (note 54). Avisdato er ikke lik eksakt hendelsesdato. Politiets innbringelse og pågripelse er ikke dom. Andre tidsangivelser i den lange historielagsartikkelen virker innbyrdes motstridende; de brukes ikke til nye oppføringer uten nærmere kontroll.
+
+Rustad-punktet viser funnsted for bilen. Drapssted og gjerningsperson er ikke fastslått. Uoppklart-statusen viser til historikerens kilde fra 14.01.2024. Plaza-saken skiller hendelsesdatoen 10.10.2012 fra domsomtalen 03.04.2013. Ikke kall Ashantikongen Ghanas statsoverhode eller beskriv reisen som statsbesøk. Senere ankeutfall er ikke kontrollert.
+
+Bilbanden 1933–1934 er foreløpig bare et researchspor. Hringariki 2/2016 ble funnet i søk, men hele PDF-en lot seg ikke lese i nettverktøyet. Ingen oppføring publiseres fra utdragene alene. Hullene 1936–1941 og 1943–1956 er fortsatt prioriterte.

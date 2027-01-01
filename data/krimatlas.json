@@ -485,6 +485,51 @@
       "reviewedAt": "2026-12-31"
     },
     {
+      "id": "lastebil-gamlebyen-1929",
+      "caseId": "lastebil-gamlebyen-1929",
+      "title": "Beruset lastebilkjøring endte på politistasjonen",
+      "year": 1929,
+      "endYear": 1929,
+      "date": "Desember 1929, omtalt 14. desember",
+      "datePrecision": "måned",
+      "category": "Rus og trafikk",
+      "location": {
+        "label": "Gamlebyen politistasjon, Saxegaardsgata",
+        "lat": 59.905,
+        "lng": 10.767,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt ved den tidligere politistasjonen. Viser politiets oppfølging, ikke kjøreruten eller et ulykkessted."
+      },
+      "summary": "To berusede sjåfører ble innbrakt etter lastebilkjøring ved bygrensen. En avisnotis gjengitt av Gamlebyen historielag forteller at ingen ulykke skjedde.",
+      "status": "Rettsoppfølging delvis registrert",
+      "legal": {
+        "note": "Notisen omtaler arrest. Tiltale og dom er ikke kontrollert.",
+        "asOf": "1929-12"
+      },
+      "sources": [
+        {
+          "title": "Gamlebyen historielag: Saxegaardsgata 1",
+          "url": "https://www.gamlebyen-historielag-oslo.no/home/artikkel/19295",
+          "role": "Gjengir Arbeideren 14.12.1929, note 53",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "Desember 1929",
+          "text": "Kjøring og innbringelse omtalt i avisen."
+        }
+      ],
+      "sourceNote": "Avisomtalen er lest gjennom historielagets gjengivelse. Publiseringsdatoen er kjent, men brukes ikke som eksakt hendelsesdato.",
+      "tags": [
+        "alkohol",
+        "lastebil",
+        "trafikk",
+        "Gamlebyen"
+      ],
+      "reviewedAt": "2027-01-01"
+    },
+    {
       "id": "utpressing-avdekket-1932",
       "caseId": "utpressing-avdekket-1932",
       "title": "Utpressingssaken som rystet Oslo i 1932",
@@ -534,6 +579,106 @@
         "seksualmoral",
         "skeiv historie",
         "natteliv"
+      ],
+      "reviewedAt": "2027-01-01"
+    },
+    {
+      "id": "rustad-funn-1934",
+      "caseId": "rustad-funn-1934",
+      "title": "Rustad-saken: Drept mann i en parkert bil",
+      "year": 1934,
+      "endYear": 1934,
+      "date": "11. januar 1934",
+      "datePrecision": "dag",
+      "category": "Drap og vold",
+      "location": {
+        "label": "Funnsted ved Grev Wedels plass",
+        "lat": 59.907,
+        "lng": 10.744,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt ved Grev Wedels plass. Funnsted for bilen; skal ikke leses som dokumentert drapssted."
+      },
+      "summary": "Edvard Rustad ble funnet drept i bilen sin ved Grev Wedels plass. Han hadde forsvunnet dagen før. Funnet førte til en omfattende etterforskning og mange teorier.",
+      "status": "Uoppklart i historisk kilde",
+      "legal": {
+        "note": "Historiker Johanne Bergkvists gjennomgang fra 2024 omtaler drapet som uoppklart. Ingen drapsdom er dokumentert i oppføringen.",
+        "asOf": "2024-01-14"
+      },
+      "sources": [
+        {
+          "title": "Dagsavisen: Oslos første gangsterdrap?",
+          "url": "https://www.dagsavisen.no/nyheter/oslos-forste-gangsterdrap/4764845",
+          "role": "Historikerens gjennomgang av funnsted og etterforskning",
+          "readAt": "2027-01-01"
+        },
+        {
+          "title": "Nasjonalbiblioteket: Norges første gangsterdrap",
+          "url": "https://www.nb.no/historier-fra-samlingen/norges-forste-gangsterdrap/",
+          "role": "Dokumenterer forsvinningen 10. januar 1934 og kildegrunnlag",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "10.01.1934",
+          "text": "Rustad forlot forretningen og kom ikke tilbake som vanlig."
+        },
+        {
+          "date": "11.01.1934",
+          "text": "Politiet fant ham drept i bilen."
+        }
+      ],
+      "sourceNote": "Kartet viser funnstedet. Kilden omtaler andre teorier om drapssted og gjerningsperson, men de er ikke fastslåtte fakta her.",
+      "tags": [
+        "Rustad",
+        "funnsted",
+        "uoppklart",
+        "mellomkrigstiden"
+      ],
+      "reviewedAt": "2027-01-01"
+    },
+    {
+      "id": "ekeberg-tyveri-1935",
+      "caseId": "ekeberg-tyveri-1935",
+      "title": "Feriegjesten som ble frastjålet klærne",
+      "year": 1935,
+      "endYear": 1935,
+      "date": "Juli 1935, omtalt 6. juli",
+      "datePrecision": "måned",
+      "category": "Tyveri og ran",
+      "location": {
+        "label": "Ekeberg, omtrentlig skogsområde",
+        "lat": 59.896,
+        "lng": 10.774,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt på Ekeberg. Ingen bestemt sti, benk eller privat adresse er dokumentert."
+      },
+      "summary": "En svensk feriegjest ble frastjålet klær og verdisaker etter en drikketur på Ekeberg, ifølge en Nationen-notis gjengitt av Gamlebyen historielag.",
+      "status": "Rettsoppfølging delvis registrert",
+      "legal": {
+        "note": "Notisen omtaler pågripelse av to menn. Eventuell tiltale og dom er ikke kontrollert.",
+        "asOf": "1935-07"
+      },
+      "sources": [
+        {
+          "title": "Gamlebyen historielag: Saxegaardsgata 1",
+          "url": "https://www.gamlebyen-historielag-oslo.no/home/artikkel/19295",
+          "role": "Gjengir Nationen 06.07.1935, note 54",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "Juli 1935",
+          "text": "Tyveriet og politiets pågripelser omtalt i avisen."
+        }
+      ],
+      "sourceNote": "Bygger på historielagets gjengivelse. Pågripelse er ikke dom. Den nøyaktige datoen og skogplassen er ikke fastsatt.",
+      "tags": [
+        "Ekeberg",
+        "alkohol",
+        "ferie",
+        "tyveri"
       ],
       "reviewedAt": "2027-01-01"
     },
@@ -1194,6 +1339,62 @@
         "Minnested"
       ],
       "reviewedAt": "2026-12-31"
+    },
+    {
+      "id": "plaza-kronjuveler-2012",
+      "caseId": "plaza-kronjuveler-2012",
+      "title": "Ashantikongens gull forsvant fra Plaza",
+      "year": 2012,
+      "endYear": 2012,
+      "date": "10. oktober 2012",
+      "datePrecision": "dag",
+      "category": "Tyveri og ran",
+      "location": {
+        "label": "Radisson Blu Plaza, ved Oslo sentralstasjon",
+        "lat": 59.912,
+        "lng": 10.756,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt ved hotellet. Viser ikke et bestemt sted inne i lobbyen."
+      },
+      "summary": "Arvede gullsmykker tilhørende Ashantikongen Otumfuo Osei Tutu II ble stjålet fra hotellobbyen under et Oslo-besøk. Saken fikk oppmerksomhet både i Norge og Ghana.",
+      "status": "Dom omtalt",
+      "legal": {
+        "note": "Aftenposten omtalte 3. april 2013 fengselsdommer på ett år og seks måneder og to år og to måneder i Oslo tingrett. Senere ankeutfall er ikke kontrollert.",
+        "asOf": "2013-04-03"
+      },
+      "sources": [
+        {
+          "title": "Aftenposten: Kronjuvel-tyvene dømt til fengsel",
+          "url": "https://www.aftenposten.no/oslo/i/4qBRE/kronjuvel-tyvene-doemt-til-fengsel",
+          "role": "Tyveridato og tingrettsdom",
+          "readAt": "2027-01-01"
+        },
+        {
+          "title": "News in English: Men sentenced in crown jewels theft",
+          "url": "https://www.newsinenglish.no/2013/04/04/men-sentenced-in-crown-jewel-theft/",
+          "role": "Hotellobby og omtale av gjenfunnet gull",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "10.10.2012",
+          "text": "Tyveriet fra hotellobbyen."
+        },
+        {
+          "date": "03.04.2013",
+          "text": "Fengselsdommer omtalt i Oslo tingrett."
+        }
+      ],
+      "sourceNote": "Kongen av Ashanti er en tradisjonell hersker i Ghana. Atlaset angir ikke en endelig verdi eller at alle smykkene er kommet til rette.",
+      "tags": [
+        "gull",
+        "hotell",
+        "Plaza",
+        "Ashanti",
+        "tyveri"
+      ],
+      "reviewedAt": "2027-01-01"
     },
     {
       "id": "grottefest-2020",
