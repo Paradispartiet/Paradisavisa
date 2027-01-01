@@ -1046,6 +1046,56 @@
       "reviewedAt": "2026-12-31"
     },
     {
+      "id": "jazz-razzia-1967",
+      "caseId": "jazz-razzia-1967",
+      "title": "Jazzmusikere anholdt i en sentrumsleilighet",
+      "year": 1967,
+      "endYear": 1967,
+      "date": "Vinteren 1967",
+      "datePrecision": "årstid",
+      "category": "Rus og narkotika",
+      "location": {
+        "label": "Oslo sentrum – leiligheten er ikke stedfestet",
+        "lat": 59.913,
+        "lng": 10.74,
+        "precision": "byområde",
+        "note": "Bypunkt for Oslo sentrum. Kilden oppgir ingen adresse; markøren viser ikke en dokumentert leilighet, klubb eller privat inngang."
+      },
+      "summary": "Tre jazzmusikere ble anholdt under en razzia i en leilighet i Oslo sentrum. Steinar Kristiansens jazzhistoriske framstilling omtaler en betinget dom og to frifinnelser etter aksjonen.",
+      "status": "Dom omtalt",
+      "legal": {
+        "note": "UiOs publiserte jazzhistorie oppgir at trompeteren fikk en betinget dom, mens de to andre musikerne ble frifunnet med henvisning til rettsvillfarelse. Originale dommer er ikke kontrollert.",
+        "asOf": "2010-03-17"
+      },
+      "sources": [
+        {
+          "title": "UiO / Steinar Kristiansen: Jazzen etter 1950 – Preludium med nye impulser",
+          "url": "https://www.hf.uio.no/imv/forskning/prosjekter/norgesmusikk/musikkhistarkiv/originaltekster/jazz_bindfem.html",
+          "role": "Avsnittet Episoder: razzia og ulike rettsutfall",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "Vinteren 1967",
+          "text": "Razziaen i en sentrumsleilighet."
+        },
+        {
+          "date": "Senere rettsoppfølging – dato ikke oppgitt",
+          "text": "Kilden omtaler en betinget dom og to frifinnelser."
+        }
+      ],
+      "sourceNote": "Ingen musikere navngis i avsnittet om saken. Navn andre steder i jazzhistorien brukes ikke til å identifisere dem. Kilden knytter ikke razziaen til et bestemt spillested.",
+      "tags": [
+        "jazz",
+        "musikk",
+        "razzia",
+        "narkotika",
+        "frifinnelse"
+      ],
+      "reviewedAt": "2027-01-01"
+    },
+    {
       "id": "uten-en-trad-1967",
       "caseId": "uten-en-trad-1967",
       "title": "Høyesterett opprettholdt forbudet mot Uten en tråd",
@@ -1153,6 +1203,57 @@
       "reviewedAt": "2026-12-31"
     },
     {
+      "id": "nisseberget-1978",
+      "caseId": "nisseberget-1978",
+      "title": "Natten da politiet ryddet Nisseberget",
+      "year": 1978,
+      "endYear": 1978,
+      "date": "Natt til 1. mai 1978",
+      "datePrecision": "natt",
+      "category": "Myndighetsinngrep og politisk uro",
+      "location": {
+        "label": "Nisseberget i Slottsparken, omtrentlig område",
+        "lat": 59.916,
+        "lng": 10.733,
+        "precision": "område",
+        "note": "Områdepunkt ved Nisseberget. Sammenstøtene spredte seg også til gatene omkring; punktet angir ikke alle hendelsessteder."
+      },
+      "summary": "Politiets aksjon mot ungdomsmiljøet på Nisseberget ble fulgt av demonstrasjoner og sammenstøt. Både ungdommer og politifolk ble skadet. Natten utløste debatt om maktbruk og hvem byen hadde plass til.",
+      "status": "Rettsoppfølging delvis registrert",
+      "legal": {
+        "note": "Historiker Johanne Bergkvist oppgir 56 arrestasjoner. Individuelle tiltaler og dommer er ikke registrert her; arrestasjon og tilstedeværelse innebærer ikke dom.",
+        "asOf": "1978-05-01"
+      },
+      "sources": [
+        {
+          "title": "Dagsavisen / Johanne Bergkvist: Slaget om Nisseberget",
+          "url": "https://www.dagsavisen.no/nyheter/slaget-om-nisseberget/5709685",
+          "role": "Historisk gjennomgang av aksjonen og reaksjonene",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "Natt til 01.05.1978",
+          "text": "Politiaksjonen og sammenstøtene ved Slottsparken."
+        },
+        {
+          "date": "Mai 1978",
+          "text": "Debatt om politiets maktbruk og ungdomsmiljøet."
+        }
+      ],
+      "sourceNote": "Kilden beskriver ulike forklaringer fra ungdommer og politi. Atlaset fastsetter ikke én felles gjerningsperson eller politisk ledelse for hele folkemengden.",
+      "tags": [
+        "Slottsparken",
+        "Nisseberget",
+        "ungdom",
+        "rusmiljø",
+        "politi",
+        "1. mai"
+      ],
+      "reviewedAt": "2027-01-01"
+    },
+    {
       "id": "listesaken-1979",
       "caseId": "listesaken-1979",
       "title": "Listesaken: Pressens grenser i Høyesterett",
@@ -1208,6 +1309,62 @@
         "journalistikk",
         "overvåking",
         "Listesaken"
+      ],
+      "reviewedAt": "2027-01-01"
+    },
+    {
+      "id": "skippergata-okkupasjon-1981",
+      "caseId": "skippergata-okkupasjon-1981",
+      "title": "Husokkupasjonen som ble en vei til Blitz",
+      "year": 1981,
+      "endYear": 1982,
+      "date": "9. oktober 1981–vinteren 1982",
+      "datePrecision": "periode",
+      "category": "Husokkupasjon og bykonflikt",
+      "location": {
+        "label": "Den tidligere gården Skippergata 6/6b",
+        "lat": 59.907,
+        "lng": 10.746,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt ved den tidligere gården i Skippergata. Okkupasjonen foregikk i et hus som senere ble revet; markøren gjelder ikke dagens brukere."
+      },
+      "summary": "Ungdommer tok i bruk en rivningstruet gård i Skippergata for å skape et selvstyrt ungdomshus. Okkupasjonen og forhandlingene med kommunen ble en forløper til aktivitetshuset Blitz i Pilestredet.",
+      "status": "Historisk dokumentert",
+      "legal": {
+        "note": "Kildene dokumenterer husokkupasjonen og en senere avtale om ungdomshus. Eventuelle individuelle straffesaker er ikke registrert i denne oppføringen.",
+        "asOf": "1982"
+      },
+      "sources": [
+        {
+          "title": "Oslo byleksikon: Blitz",
+          "url": "https://oslobyleksikon.no/side/Blitz",
+          "role": "Okkupasjonen i 1981–1982 og avtalen med kommunen",
+          "readAt": "2027-01-01"
+        },
+        {
+          "title": "Dagsavisen: Husokkupasjonen i Skippergata – åpen ingress og bildetekst",
+          "url": "https://www.dagsavisen.no/nyheter/husokkupasjonen-i-skippergata/8194263",
+          "role": "Synlig bildetekst daterer starten til 9. oktober 1981",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "09.10.1981",
+          "text": "Ungdommer okkuperte gården i Skippergata."
+        },
+        {
+          "date": "1982",
+          "text": "Miljøet fikk en avtale med kommunen om aktivitetshus i Pilestredet."
+        }
+      ],
+      "sourceNote": "Dagsavisens synlige ingress og bildetekst er brukt; abonnementsdelen er ikke lest. Markøren viser okkupasjonen i Skippergata. Blitz-avtalen vises som oppfølging, ikke som en ny straffesak.",
+      "tags": [
+        "husokkupasjon",
+        "Ung-Mob",
+        "Blitz",
+        "ungdomshus",
+        "motkultur"
       ],
       "reviewedAt": "2027-01-01"
     },
@@ -1310,6 +1467,52 @@
         "Kunst"
       ],
       "reviewedAt": "2026-12-31"
+    },
+    {
+      "id": "blitz-brannbomber-1989",
+      "caseId": "blitz-brannbomber-1989",
+      "title": "Brannbombeangrepet under en konsert på Blitz",
+      "year": 1989,
+      "endYear": 1989,
+      "date": "1989",
+      "datePrecision": "år",
+      "category": "Drap og vold",
+      "location": {
+        "label": "Blitzhuset, Pilestredet 30c",
+        "lat": 59.918,
+        "lng": 10.737,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt ved Blitzhuset. Markøren viser konsertstedet, ikke hvor gjerningspersoner sto eller hvordan angrepet ble utført."
+      },
+      "summary": "Blitz ble angrepet med brannbomber mens en konsert pågikk. Lokalhistoriewiki omtaler rundt 200 tilstedeværende og trengsel under hendelsen. Angrepet rammet et av Oslos sentrale steder for undergrunnsmusikk.",
+      "status": "Rettsoppfølging ikke registrert",
+      "legal": {
+        "note": "Etterforskning, tiltale og dom for dette angrepet er ikke dokumentert i oppføringen. Gjerningspersoner og strafferettslig motiv fastsettes ikke her.",
+        "asOf": "1989"
+      },
+      "sources": [
+        {
+          "title": "Lokalhistoriewiki: Blitz",
+          "url": "https://lokalhistoriewiki.no/wiki/Blitz",
+          "role": "Historieavsnittet om brannbombeangrepet i 1989",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1989",
+          "text": "Brannbombeangrepet under konserten."
+        }
+      ],
+      "sourceNote": "Kilden oppgir året, men ingen eksakt dato. Hendelsen holdes adskilt fra senere bombeangrep mot huset. Oppføringen hevder ikke at saken er uoppklart i dag.",
+      "tags": [
+        "Blitz",
+        "konsert",
+        "undergrunnsmusikk",
+        "brannbomber",
+        "Pilestredet"
+      ],
+      "reviewedAt": "2027-01-01"
     },
     {
       "id": "brodre-tyveri-1990",

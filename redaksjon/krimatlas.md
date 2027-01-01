@@ -4,7 +4,7 @@ Eget løpende arbeidsspor under Oslo U i Paradisavisa. Første versjon og andre 
 
 ## Formål og ramme
 
-Kart og tidslinje over dokumenterte hendelser innenfor dagens Oslo, inkludert historiske Kristiania og Aker. Rammen er 1827–2026. Registeret har nå 34 hendelser i 33 saksforløp (11 + 6 + 5 + 4 + 4 + 4 hendelser); det er ikke full dekning av perioden. Tidligste hendelse er nå Torvslaget 17. mai 1829.
+Kart og tidslinje over dokumenterte hendelser innenfor dagens Oslo, inkludert historiske Kristiania og Aker. Rammen er 1827–2026. Registeret har nå 38 hendelser i 37 saksforløp (11 + 6 + 5 + 4 + 4 + 4 + 4 hendelser); det er ikke full dekning av perioden. Tidligste hendelse er nå Torvslaget 17. mai 1829.
 
 Hendelser har varig ID og caseId. Hendelsestid holdes adskilt fra rettsoppfølging i timeline og legal. Fremtidige artikler skal kobles til samme caseId, slik at en sak kan følges gjennom flere artikler uten å registrere hovedhendelsen på nytt.
 
@@ -72,3 +72,15 @@ Hovedøya gjelder frihetsberøvelse uten dom. Kvinnene merkes ikke som lovbryter
 Bankranet bygger på Aftenpostens åpne omtale av Ragnar Olsens lokalhistorie fra 25.05.2014. Eksakt dag, bankinngang og dommens detaljer er ikke dokumentert. Oslobilder ga katalogtreff, men oppslagene lot seg ikke åpne i researchverktøyet; ingen bilde eller nye faktapåstander er hentet derfra.
 
 Rockeopptøyene bygger på Johanne Bergkvists arkivbaserte artikkel fra 2021. Ikke likestill dans eller deltakelse i folkemengden med lovbrudd; skill arrestasjon fra dom og synliggjør politi og presses rolle. Ingen musikk, filmklipp eller bilder er kopiert.
+
+## Bolk 7 – 1. januar 2027
+
+Fire nye hendelser fra byens musikk- og motkulturhistorie: jazzrazziaen vinteren 1967, Nisseberget natt til 1. mai 1978, Skippergata-okkupasjonen 1981–1982 og brannbombeangrepet under en konsert på Blitz i 1989.
+
+Jazzrazziaen bygger på Steinar Kristiansens musikkhistoriske framstilling publisert av UiO. Trompeterens betingede dom må skilles fra de to andre musikernes frifinnelser. Ingen navn eller adresse utledes fra andre avsnitt i teksten; Club 7 er ikke registrert som åsted. Originale dommer er ikke lest.
+
+Nisseberget bygger på Johanne Bergkvists historiske gjennomgang. Oppføringen har ingen påstand om felles skyld eller én arrangør for hele folkemengden. Senere opptøyer i 1979–1984 inngår ikke i samme hendelse. Ulike samtidige påstander om hendelsesforløp og maktbruk må behandles som kildeutsagn ved fordypning.
+
+Skippergata-kildene dokumenterer perioden og avtalen om et ungdomshus; det er ingen påstand om straffedom. Bare Dagsavisens åpent synlige ingress og bildetekst er brukt. Abonnementsdelen er ikke lest. Eksakt sluttdato er ikke fastsatt; endYear 1982 sørger for at perioden kan finnes på begge sider av årsskiftet.
+
+Blitz-angrepet i 1989 bygger på Lokalhistoriewikis omtale. Eksakt dato og rettsoppfølging mangler. Ikke slå hendelsen sammen med angrepene i 1994 og 1995, tilskriv den navngitte gjerningspersoner eller merk den som uoppklart uten nye kilder. Ingen bilder, film eller musikk er hentet.
