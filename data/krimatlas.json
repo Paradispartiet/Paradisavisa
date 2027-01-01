@@ -172,6 +172,51 @@
       "reviewedAt": "2026-12-31"
     },
     {
+      "id": "brodtyveri-dom-1863",
+      "caseId": "brodtyveri-dom-1863",
+      "title": "Et stykke brød ga åtte dager på vann og brød",
+      "year": 1863,
+      "endYear": 1863,
+      "date": "1863 – domsår; tyveridato ikke oppgitt",
+      "datePrecision": "år",
+      "category": "Tyveri og ran",
+      "location": {
+        "label": "Kristiania – enkeltsted ikke kjent",
+        "lat": 59.913,
+        "lng": 10.74,
+        "precision": "byområde",
+        "note": "Bypunkt for Kristiania. Kilden stedfester ikke tyveriet; markøren viser ingen bestemt bolig, gate eller sovende persons oppholdssted."
+      },
+      "summary": "Lauritz Gustav Larsen ble dømt etter å ha tatt et stykke brød fra en sovende mann. Den lokalhistoriske biografien forteller om en kort fengselsstraff og en vanskelig tilværelse med lite arbeid.",
+      "status": "Dom omtalt",
+      "legal": {
+        "note": "Lokalhistoriewikis biografi oppgir åtte dagers fengsel på vann og brød i 1863. Original dom, eksakt dato og eventuell anke er ikke kontrollert.",
+        "asOf": "1863"
+      },
+      "sources": [
+        {
+          "title": "Lokalhistoriewiki: Lauritz Gustav Larsen (1837–1892)",
+          "url": "https://lokalhistoriewiki.no/wiki/Lauritz_Gustav_Larsen_(1837-1892)",
+          "role": "Biografiens avsnitt Overlevelse i Kristiania",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1863",
+          "text": "Dommen etter brødstyveriet, ifølge biografien."
+        }
+      ],
+      "sourceNote": "Året følger domsomtalen. Brødtyveriet skilles fra senere tyverier og fengselsopphold. Oppføringen fastsetter ikke motivet for handlingen.",
+      "tags": [
+        "brød",
+        "småtyveri",
+        "Kristiania",
+        "vann og brød"
+      ],
+      "reviewedAt": "2027-01-01"
+    },
+    {
       "id": "etterstad-1864",
       "caseId": "etterstad-1864",
       "title": "De siste sivile henrettelsene ved Kristiania",
@@ -218,6 +263,62 @@
         "Straffehistorie"
       ],
       "reviewedAt": "2026-12-31"
+    },
+    {
+      "id": "oscarsgate-tyveri-dom-1871",
+      "caseId": "oscarsgate-tyveri-dom-1871",
+      "title": "Tøffelsalget som endte med lommeboktyveri",
+      "year": 1871,
+      "endYear": 1871,
+      "date": "1871 – dom 21. april; tyveridato ikke oppgitt",
+      "datePrecision": "år",
+      "category": "Tyveri og ran",
+      "location": {
+        "label": "Oscars gate i Homansbyen, ved den historisk oppgitte adressen",
+        "lat": 59.922,
+        "lng": 10.726,
+        "precision": "område",
+        "note": "Områdepunkt i den nordlige delen av Oscars gate. Biografien oppgir daværende nr. 15; punktet viser ikke en kontrollert historisk kjøkkeninngang eller dagens beboere."
+      },
+      "summary": "Carl Fredrik Engh kom inn på et kjøkken i Oscars gate under påskudd av å selge tøfler. Der tok han to lommebøker, ifølge biografien. Saken endte med en lang straffearbeidsdom.",
+      "status": "Dom omtalt",
+      "legal": {
+        "note": "Biografien oppgir en dom på to og et halvt års straffearbeid 21. april 1871. Den omtaler løslatelse 24. desember 1872. Original dom og grunnlaget for løslatelsen er ikke kontrollert.",
+        "asOf": "1872-12-24"
+      },
+      "sources": [
+        {
+          "title": "Lokalhistoriewiki: Carl Fredrik Engh (1850–1882)",
+          "url": "https://lokalhistoriewiki.no/wiki/Carl_Fredrik_Engh_(1850-1882)",
+          "role": "Biografiens omtale av tyveriet og dommen i 1871",
+          "readAt": "2027-01-01"
+        },
+        {
+          "title": "Oslo byleksikon: Oscars gate",
+          "url": "https://oslobyleksikon.no/side/Oscars_gate",
+          "role": "Gateforløp og bymiljø",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "21.04.1871",
+          "text": "Straffearbeidsdommen etter tyveriet."
+        },
+        {
+          "date": "24.12.1872",
+          "text": "Løslatelse omtalt i biografien."
+        }
+      ],
+      "sourceNote": "1871 er domsåret; handlingens eksakte dato er ikke oppgitt. Historisk husnummer er ikke kontrollert mot datidens matrikkel. Ingen tilknytning til dagens brukere av eiendommene antydes.",
+      "tags": [
+        "lommebok",
+        "tøfler",
+        "Oscars gate",
+        "Homansbyen",
+        "straffearbeid"
+      ],
+      "reviewedAt": "2027-01-01"
     },
     {
       "id": "albertine-1886",
@@ -326,6 +427,117 @@
         "seksualmoral"
       ],
       "reviewedAt": "2026-12-31"
+    },
+    {
+      "id": "gaustad-romning-1889",
+      "caseId": "gaustad-romning-1889",
+      "title": "Flukten fra Gaustad i august 1889",
+      "year": 1889,
+      "endYear": 1889,
+      "date": "18. august 1889",
+      "datePrecision": "dag",
+      "category": "Rømning og soning",
+      "location": {
+        "label": "Gaustad sykehus, det historiske anlegget",
+        "lat": 59.948,
+        "lng": 10.719,
+        "precision": "område",
+        "note": "Omtrentlig områdepunkt ved Gaustad. Fluktvei, avdeling og bestemte pasientrom er ikke kartfestet."
+      },
+      "summary": "Bernt Kristian Kristoffersen rømte fra Gaustad sammen med en annen mann. Han hadde vært overført dit fra Akershus straffeanstalt. Biografien omtaler at han ble pågrepet igjen i Eidanger tidlig i september.",
+      "status": "Historisk dokumentert",
+      "legal": {
+        "note": "Oppføringen gjelder flukten og den omtalte gjenpågripelsen. Ingen egen straffedom for rømningen er dokumentert her.",
+        "asOf": "1889-09"
+      },
+      "sources": [
+        {
+          "title": "Lokalhistoriewiki: Bernt Kristian Kristoffersen (f. 1866)",
+          "url": "https://lokalhistoriewiki.no/wiki/Bernt_Kristian_Kristoffersen_(f._1866)",
+          "role": "Avsnittet Rømninger fra Gaustad, med referanser til Polititidende",
+          "readAt": "2027-01-01"
+        },
+        {
+          "title": "Oslo byleksikon: Gaustad sykehus",
+          "url": "https://oslobyleksikon.no/side/Gaustad_sykehus",
+          "role": "Det historiske anleggets plassering",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "18.08.1889",
+          "text": "Rømningen fra Gaustad."
+        },
+        {
+          "date": "Tidlig september 1889",
+          "text": "Gjenpågripelse i Eidanger omtalt i biografien."
+        }
+      ],
+      "sourceNote": "Dette er augustflukten. Den senere rømningen i desember er en annen hendelse og telles ikke i denne oppføringen. Biografiens arkivreferanser er oppgitt, men original etterlysning er ikke lest.",
+      "tags": [
+        "Gaustad",
+        "rømning",
+        "Aker",
+        "institusjonshistorie"
+      ],
+      "reviewedAt": "2027-01-01"
+    },
+    {
+      "id": "diskontobanken-1898",
+      "caseId": "diskontobanken-1898",
+      "title": "Diskontobanken: Spekulasjonene som ble rettssak",
+      "year": 1898,
+      "endYear": 1899,
+      "date": "Vinteren 1898–1899; senere rettsoppfølging",
+      "datePrecision": "periode",
+      "category": "Bedrageri og svindel",
+      "location": {
+        "label": "Kristiania sentrum – bankens daværende lokaler er ikke stedfestet",
+        "lat": 59.913,
+        "lng": 10.74,
+        "precision": "byområde",
+        "note": "Bypunkt for Kristianias finansmiljø. Verken bankadresse, rettssal eller en bestemt transaksjon er presist kartfestet."
+      },
+      "summary": "Etter Kristianiakrakket ble Diskontobankens disposisjoner gransket. Espen Søbyes historiske artikkel hos SSB beskriver bankledelsens egen spekulasjon og kursmanipulasjon. Banksjefen fikk en fengselsdom.",
+      "status": "Dom omtalt",
+      "legal": {
+        "note": "SSB og Lokalhistoriewiki omtaler dom mot banksjef Arntzen, men oppgir ulik straffelengde. Dommens fulltekst og dato er ikke kontrollert; ingen bestemt lengde fastsettes her.",
+        "asOf": "1999"
+      },
+      "sources": [
+        {
+          "title": "SSB / Espen Søbye: Kristianiakrakket 1899, Samfunnsspeilet 1/1999",
+          "url": "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/artikler-og-publikasjoner/_attachment/69756?_ts=137dac06558",
+          "role": "Side 3–5 i PDF-en: disposisjonene, granskingen og domsomtalen",
+          "readAt": "2027-01-01"
+        },
+        {
+          "title": "Lokalhistoriewiki: Kristianiakrakket",
+          "url": "https://lokalhistoriewiki.no/wiki/Kristianiakrakket",
+          "role": "Sammenligningskilde med avvikende straffelengde",
+          "readAt": "2027-01-01"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "Vinteren 1898–1899",
+          "text": "Bankdisposisjonene som Søbye omtaler i sin gjennomgang."
+        },
+        {
+          "date": "Etter krakket i 1899 – dato ikke oppgitt",
+          "text": "Rettslige undersøkelser og dom omtalt i kildene."
+        }
+      ],
+      "sourceNote": "SSB oppgir 20 dager på vann og brød, mens Lokalhistoriewiki oppgir 28. Avviket er uavklart. Oppføringen gjelder banksaken; hele krakket, konkursene og alle spekulanter omtales ikke som lovbrudd.",
+      "tags": [
+        "bank",
+        "Diskontobanken",
+        "Kristianiakrakket",
+        "økonomisk kriminalitet",
+        "kursmanipulasjon"
+      ],
+      "reviewedAt": "2027-01-01"
     },
     {
       "id": "kongensgate-brann-1903",
