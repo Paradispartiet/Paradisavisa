@@ -1,6 +1,6 @@
 # Ulykkesatlas under Oslo U
 
-Gjeldende status: 52 hendelser etter runde 2027-01-01-e. Tidligere runder nedenfor beholdes som historikk.
+Gjeldende status: 58 hendelser etter runde 2027-01-01-f. Tidligere runder nedenfor beholdes som historikk.
 
 Kartleggingsrunde 2026-12-31-a. 11 nye hendelser; 14 totalt. Tidsrom i utvalget: 1858–2024. Publisert register: data/ulykkesatlas.json.
 
@@ -208,3 +208,8 @@ Grottefesten 2020 er supplert med oppfølgingspunkt 27.05.2024 fra Borgartings �
 ### 2027-01-01-e · Historiske branner
 
 Fire nye oppføringer fra Oslo byleksikons brannkronologi: Sørenga 11.06.1873, Balkeby 13.06.1879, Colosseum 15.02.1963 og Markveien 39 den 27.03.1969. Årsakene er ikke fastslått her. Fire døde i Markveien er oppgitt i kilden; øvrige personskadetall er ukjente. Eiendomstap er ikke brukt som personskadetall. Ingen nye risikorater.
+
+
+### 2027-01-01-f · Seks historiske branner
+
+Sylvan og Vålerenga 1881, Holmenkollen 1914, Steen & Strøm 1929, Chat Noir 1963 og Hesselbergs gate 1971 er registrert fra byleksikonets kronologi. Sistnevnte har seks dokumenterte omkomne. Andre personskadetall er ukjente. Lynnedslag er uttrykkelig oppgitt for hotellet; årsaker for de andre er ikke fastslått her. Kartpunkter er omtrentlige. Ingen risikorater er endret.
