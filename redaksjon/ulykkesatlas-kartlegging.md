@@ -1,6 +1,6 @@
 # Ulykkesatlas under Oslo U
 
-Gjeldende status: 59 hendelser etter runde 2027-01-01-g. Tidligere runder nedenfor beholdes som historikk.
+Gjeldende status: 62 hendelser etter runde 2027-01-01-h. Tidligere runder nedenfor beholdes som historikk.
 
 Kartleggingsrunde 2026-12-31-a. 11 nye hendelser; 14 totalt. Tidsrom i utvalget: 1858–2024. Publisert register: data/ulykkesatlas.json.
 
@@ -218,3 +218,8 @@ Sylvan og Vålerenga 1881, Holmenkollen 1914, Steen & Strøm 1929, Chat Noir 196
 ### 2027-01-01-g · Utrykningskjøretøy og trikk
 
 VGs daterte melding 11.07.2016 dokumenterer kollisjon i Vogts gate / Christian Michelsens gate. Én betjent omtales som skadet, mens en passasjer også klaget over smerter. Ukjent samlet skadeantall beholdes som null-verdi i JSON (null, ikke tallet 0). Endelig helseutfall og årsaksgranskning er ikke lest. Nye søketreff ved Rommen og Rosenhoff 2013 var allerede registrert og er ikke opprettet igjen. En bussulykke på Steinssletta ble utelatt fordi den skjedde i Hole.
+
+
+### 2027-01-01-h · Tre banehendelser
+
+Oslo S 27.02.2012, Aker stasjon 10.03.2015 og Nyland–Alnabru 05.10.2015 er dokumentert fra SHKs nettsider (Bane 2013/03, 2016/03 og 2016/05). Aker har uttrykkelig ingen personskader; øvrige personskadetall er ikke fastsatt. Signalhendelsen ved Oslo S omtales ikke som kollisjon. To alvorlige hendelser og én ulykke er registrert med hver sin identitet. Lesedybden er nettsider og tilrådinger, ikke fulle PDF-er. Kildeoversikten har nå 18 rapporter. Ingen endring i statistikk eller risikorater.
