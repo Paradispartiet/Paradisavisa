@@ -61,6 +61,36 @@ const packet={schema:"paradisavisa.nyhetsfinner.privat-utkast.v1",publicationCha
    assert.equal(await page.locator("#write-title").inputValue(),"Testoverskrift");
    assert.match(await page.locator("#review-summary").textContent(),/Klarsjekk fullført/);
    assert.equal(await page.locator("#room-priority").inputValue(),"high");assert.equal(await page.locator("#room-deadline").inputValue(),"2026-12-20");
+   await page.reload();
+   const sourcePlan={schema:"aha.journalistlinje.case-plan.v1",title:"Boligsak",fieldIds:["bolig"],subfieldIds:["bolig-leiemarked"],caseTypeId:"trend",genre:"Nyhetsartikkel",rhythm:"Løpende sak",followUp:{action:"Kontroller neste måling",owner:"Boligredaksjonen",date:"2027-01-05",stop:"Etter evaluering"},nodes:[
+    {id:"a1",title:"Utgangspunktet",parents:[],status:"planlagt",role:"forste",contribution:"Dokumenterer første måling"},
+    {id:"a2",title:"Oppfølgingen",parents:["a1"],status:"planlagt",role:"oppfolging",contribution:"Sammenligner neste måling"}
+   ]};
+   await page.locator("#room-import").setInputFiles({name:"saksplan.json",mimeType:"application/json",buffer:Buffer.from(JSON.stringify(sourcePlan))});
+   assert.match(await page.locator("#room-results").textContent(),/2 av 2/);
+   assert.match(await page.locator("#room-edit").textContent(),/Importert saksplan/);
+   assert.match(await page.locator("#room-edit").textContent(),/bolig-leiemarked/);
+   assert.equal(await page.locator("#write-title").inputValue(),"");
+   assert.equal(await page.locator("#room-deadline").inputValue(),"");
+   await page.locator("[data-draft-id=aha-plan-a2]").click();
+   assert.match(await page.locator("#room-edit").textContent(),/Bygger på: a1/);
+   await page.locator("#write-title").fill("Revidert oppfølging");
+   const planFile=page.waitForEvent("download");await page.locator("#room-export").click();
+   const planSaved=JSON.parse(await readFile(await (await planFile).path(),"utf8"));
+   assert.equal(planSaved.drafts[1].writing.title,"Revidert oppfølging");
+   assert.deepEqual(planSaved.drafts[0].sourceCasePlan,sourcePlan);
+   assert.deepEqual(planSaved.drafts[1].researchPlan.parents,["a1"]);
+   assert(planSaved.drafts.every(d=>!d.publisert&&!d.godkjent&&d.sourceChecklist.length===0));
+   await page.reload();
+   await page.locator("#room-import").setInputFiles({name:"arbeidsfil.json",mimeType:"application/json",buffer:Buffer.from(JSON.stringify(planSaved))});
+   await page.locator("[data-draft-id=aha-plan-a2]").click();
+   assert.equal(await page.locator("#write-title").inputValue(),"Revidert oppfølging");
+   assert.match(await page.locator("#room-edit").textContent(),/Sammenligner neste måling/);
+   const cycle=structuredClone(sourcePlan);cycle.nodes[0].parents=["a2"];
+   await page.locator("#room-import").setInputFiles({name:"sirkel.json",mimeType:"application/json",buffer:Buffer.from(JSON.stringify(cycle))});
+   await page.waitForFunction(()=>document.querySelector("#room-status").textContent.includes("Import avvist"));
+   assert.equal(await page.locator("#write-title").inputValue(),"Revidert oppfølging");
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
    assert.deepEqual(errors,[]);assert(requests.every(r=>r.method==="GET"&&r.url.startsWith(base)));console.log(name+": åpning, redigering, kildekontroll, klarsjekk, arbeidsoversikt, prioritet, dagsplan, frister, redaktørkø, manuseksport, gjenåpning, avvisning og lokal personvernkontroll OK");await ctx.close();
   }
  }finally{if(browser)await browser.close();await new Promise(r=>server.close(r));}
