@@ -32,7 +32,8 @@ Historisk inngang: Hochschilds sosiologiske studie fra 1983; ikke forveksle hist
 |---|---|---|
 | Hochschild undersøkte flypersonell og inkassomedarbeidere | [UC Press, The Managed Heart](https://www.ucpress.edu/book/9780520272941/the-managed-heart); originalutgave 1983, forlagsside for 2012-utgave | Bruk historisk kontekst, ikke gamle amerikanske omfangstall. |
 | 20 % norske sysselsatte rapporterte høye emosjonelle krav i 2022 | [STAMI Faktabok 2024](https://noa.stami.no/wp-content/uploads/2024/09/Faktabok-om-arbeidsmiljo-og-helse-2024.pdf#page=76), tabell 3-15 | Bred indeks; ikke andel som må smile. Innsamlingsendringer. |
-| 8,2 % må svært ofte skjule negative følelser i klientkontakt (2022) | [SSB Notater 2024/35](https://ssb.brage.unit.no/ssb-xmlui/bitstream/handle/11250/3155350/NOT2024-35.pdf?isAllowed=y&sequence=1#page=83), tabell A2 | Vektet samlet utvalg, samme LKU-A som STAMI: ikke uavhengig bekreftelse. 2025-undersøkelsen publisert; sammenlignbare 2025-indikatorverdier ikke hentet, derfor ikke hevde at 2022 er siste måling. |
+| 8,2 % må svært ofte skjule negative følelser i klientkontakt (2022) | [SSB Notater 2024/35](https://ssb.brage.unit.no/ssb-xmlui/bitstream/handle/11250/3155350/NOT2024-35.pdf?isAllowed=y&sequence=1#page=83), tabell A2 | Vektet samlet utvalg, samme LKU-A som STAMI: ikke uavhengig bekreftelse. 2025-undersøkelsen publisert; V3 har hentet 2025-indikatoren i tabell 14137. Innsamlingsendringer begrenser trendtolkning. |
+| 11,4 % skjuler negative følelser svært ofte i 2025; 20,5 % overnatting/servering, 17,2 % helse/sosial, 16,9 % varehandel/bilreparasjon, 15,6 % undervisning, 3,3 % industri | [SSB 14137](https://www.ssb.no/en/statbank/table/14137/) | Sysselsatte, andel innen næring. 25,7 % i helse/sosial må svært ofte forholde seg til andres sterke følelser: egen indikator. Ikke dokumentasjon av påtvunget munterhet som sådan. [SSB metode](https://www.ssb.no/arbeid-og-lonn/arbeidsmiljo-sykefravaer-og-arbeidskonflikter/statistikk/arbeidsmiljo-levekarsundersokelsen) advarer mot ukritisk tidsserie. |
 | 95 studier, 494 korrelasjoner; ulike sammenhenger ved overflate- og dybderegulering | [Hülsheger & Schewe 2011](https://pubmed.ncbi.nlm.nih.gov/21728441/) og [Grandey & Sayre 2019](https://doi.org/10.1177/0963721418812771) | Metaanalyse og forskningsoversikt, ikke to uavhengige resultater om samme effekt; ikke sikker årsak. |
 | Opplevd sosial forventning om å unngå negative følelser kan forverre negative reaksjoner | [Bastian mfl. 2012](https://pubmed.ncbi.nlm.nih.gov/21787076/) | Fire studier, inklusive avgrensede eksperimenter. Ikke universell virkning. |
 | Sosialt lykkepress henger sammen med lavere velvære i internasjonalt utvalg | [Dejonckheere mfl. 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC8854619/) | 7 443, 40 land, 87,6 % i psykologiundervisning, gjennomsnittsalder 21,81; tverrsnitt og ikke representative nasjonale utvalg. Høyere nasjonal lykke er ikke det samme som dokumentert mer press. |
@@ -46,3 +47,18 @@ Historisk inngang: Hochschilds sosiologiske studie fra 1983; ikke forveksle hist
 
 ## 6. Gjenbrukbar produksjonsregel for Psyko
 For hver fullartikkel: registrer sakstre/hovedspørsmål, sjanger og begrunnelse, komposisjonsmodell, faktiske virkemidler, mål for omfang, kildekart med motbelegg og kunnskapshull, deretter fulltekst, revisjonslogg og godkjenning. Bruk redskapene før tekstproduksjon, ikke som etterpåmerkelapper. For større essay/analyser skal utgangspunktet være dybde og selvstendig undersøkelse, ikke å fylle et forhåndsbestemt kortformat.
+
+## 7. Revisjon V3 – anvendt etterkontroll
+
+| Metode | Kontrollfunn | Utført grep / status |
+|---|---|---|
+| M01 Funksjonsprøve | V2 ga en tankebevegelse med separate funksjoner: hypotetisk scene, begrepsskille, historikk, empiri, motargument, sosiale normer, tilbakekomst. | Bevart alle sju. Ny tabell og næringssammenstilling gir variasjon, ikke fylltekst. |
+| M03 Avgrensning ved belegg | V2s tall fra 2022 var gammelt, selv om det var korrekt datert. | Supplert med 2025-data fra SSB tabell 14137; aldri beskrevet andel som pålegges munterhet. |
+| M07 Målestokkskontrast | Ett nasjonalt gjennomsnitt forklarer ikke variasjon. | Sammenstilt fem utvalgte næringer og landsgjennomsnittet etter samme indikator. Skilt andre sterke følelser fra egne skjulte følelser. |
+| M09 Motprøve / M13 kontekst | Følelsesregulering kan være legitim og meningsfull. | Beholdt eksempler på pasienten, eleven og kunden; avgrenser påstanden til krav om fremtoning og synlig glede, ikke all regulering. |
+| M11 Årsaksmatrise | Observasjonsdata dokumenterer ikke en trend eller en bestemt årsak. | Metodebrudd ved innsamlingsmåte uttrykkelig omtalt; tverrsnittsdata og metaanalyse avgrenset. |
+| M14 Erkjennelsesavslutning | Tilbakekomst til åpningsscenen endrer kriteriet fra ansiktsuttrykk til handling og vilkår. | Beholdt rammekomposisjonen. |
+| M15 Oppmerksomhetskart | Åpnings- og familieselskapsscenene er tenkte, ikke dokumentariske. | Markert som tankeeksperiment og hypotetisk situasjon; ikke tilskrevet en faktisk person tanker. |
+| M16/M19 kildekontroll og uavhengighet | Offisiell SSB-tabell 14137 og 14135 viser samme nasjonale 11,4, ikke to uavhengige undersøkelser. | Tabell 14137 er brukt til både total og næringsfordeling. Innhentet og kontrollert tabellverdier mot samme års og samme indikators overskrifter. |
+
+**Gjenstår før publisering:** redaktørens godkjenning av V3; billedbriefens tilpasning til utvidet tekst, to selvstendige godkjente illustrasjoner og individuell sluttkontroll. Datagrafikk kan være et supplement; ikke erstatning for to illustrasjoner. Ingen teknisk seksjonsintegrering eller publisering i denne PR.
