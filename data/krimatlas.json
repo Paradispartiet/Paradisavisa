@@ -6,7 +6,7 @@
     "to": 2026,
     "area": "Dagens Oslo kommune, inkludert historiske Kristiania og Aker"
   },
-  "reviewedAt": "2027-01-01",
+  "reviewedAt": "2027-01-02",
   "coordinatePolicy": "Redaksjonelle områdepunkter etter sted oppgitt i kildene. Alle punkter er omtrentlige; ingen markør skal leses som en bestemt privat inngang.",
   "events": [
     {
@@ -172,6 +172,104 @@
       "reviewedAt": "2026-12-31"
     },
     {
+      "id": "thrane-botsfengsel-1855",
+      "caseId": "thrane-botsfengsel-1855",
+      "title": "Marcus Thrane ble overført til Botsfengselet",
+      "year": 1855,
+      "endYear": 1855,
+      "date": "1855 – etter Høyesteretts dom 25. juni",
+      "datePrecision": "omtalt tidsrom",
+      "category": "Rettsoppgjør",
+      "location": {
+        "label": "Botsfengselet på Grønland",
+        "lat": 59.911,
+        "lng": 10.775,
+        "precision": "område",
+        "note": "Redaksjonelt områdepunkt etter kildens stedsbeskrivelse. Ikke oppmålt åsted, inngang eller fluktvei."
+      },
+      "summary": "Etter flere år i varetekt fikk Marcus Thrane dommen stadfestet av Høyesterett. Han ble overført til Botsfengselet. Saken rammet lederen for arbeiderforeningene som krevde politiske og sosiale reformer.",
+      "status": "Historisk dom",
+      "legal": {
+        "note": "SNL oppgir fire års straffarbeid, stadfestet 25. juni 1855. Arbeiderbevegelsens arkiv beskriver dommen som politisk og historisk omstridt.",
+        "asOf": "1855-06-25"
+      },
+      "sources": [
+        {
+          "title": "SNL: Marcus Thrane",
+          "url": "https://snl.no/Marcus_Thrane",
+          "role": "Arrestasjon, dom og overføring",
+          "readAt": "2027-01-02"
+        },
+        {
+          "title": "Arbark: Marcus Thrane (1817–1890)",
+          "url": "https://www.arbark.no/Utstilling/Marcus_Thrane_200/Marcus_Thrane_200.htm",
+          "role": "Historisk vurdering av rettsforfølgelsen",
+          "readAt": "2027-01-02"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "07.07.1851",
+          "text": "Thrane ble arrestert."
+        },
+        {
+          "date": "25.06.1855",
+          "text": "Høyesterett stadfestet dommen; overføring til Botsfengselet fulgte."
+        }
+      ],
+      "sourceNote": "Punktet viser soningsstedet, ikke arrestasjonsstedet eller Høyesteretts daværende lokaler. Eksakt overføringsdato er ikke kontrollert.",
+      "tags": [
+        "Rettsoppgjør"
+      ],
+      "reviewedAt": "2027-01-02"
+    },
+    {
+      "id": "meinertz-1859",
+      "caseId": "meinertz-1859",
+      "title": "Pipekonserten som ble Meinertz-affæren",
+      "year": 1859,
+      "endYear": 1859,
+      "date": "Fra 14. april 1859, gjennom tre dager",
+      "datePrecision": "omtalt tidsrom",
+      "category": "Myndighetsinngrep og politisk uro",
+      "location": {
+        "label": "Kongens gate, husnummer ukjent",
+        "lat": 59.91,
+        "lng": 10.742,
+        "precision": "område",
+        "note": "Redaksjonelt områdepunkt etter kildens stedsbeskrivelse. Ikke oppmålt åsted, inngang eller fluktvei."
+      },
+      "summary": "Avstraffelsen av musikklærlingen Gudbrand Bøhn utløste protester utenfor kaptein Meinertz’ bolig. En pipekonsert utviklet seg til sammenstøt med politiet og debatt om militær straff.",
+      "status": "Dom omtalt",
+      "legal": {
+        "note": "Lokalhistoriewiki omtaler både straffarbeid, kortere fengselsstraffer og frifinnelser etter urolighetene. Dette var ulike utfall for ulike personer. Originale dommer er ikke kontrollert.",
+        "asOf": "1859"
+      },
+      "sources": [
+        {
+          "title": "Lokalhistoriewiki: Meinertz-affæren",
+          "url": "https://lokalhistoriewiki.no/wiki/Meinertz-aff%C3%A6ren",
+          "role": "Uroligheter og rettsutfall",
+          "readAt": "2027-01-02"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "14.04.1859",
+          "text": "Protestene utenfor boligen i Kongens gate startet."
+        },
+        {
+          "date": "April 1859",
+          "text": "Urolighetene fortsatte i flere dager."
+        }
+      ],
+      "sourceNote": "Kilden oppgir gaten, men ikke et sikkert husnummer. Å være til stede er ikke lik straffeskyld.",
+      "tags": [
+        "Myndighetsinngrep og politisk uro"
+      ],
+      "reviewedAt": "2027-01-02"
+    },
+    {
       "id": "brodtyveri-dom-1863",
       "caseId": "brodtyveri-dom-1863",
       "title": "Et stykke brød ga åtte dager på vann og brød",
@@ -319,6 +417,52 @@
         "straffearbeid"
       ],
       "reviewedAt": "2027-01-01"
+    },
+    {
+      "id": "onsumslaget-1878",
+      "caseId": "onsumslaget-1878",
+      "title": "Onsumslaget: Arbeidere, politi og soldater",
+      "year": 1878,
+      "endYear": 1878,
+      "date": "13.–17. april 1878",
+      "datePrecision": "omtalt tidsrom",
+      "category": "Myndighetsinngrep og politisk uro",
+      "location": {
+        "label": "Ved tidligere Lille Munkengen, St. Halvards gate",
+        "lat": 59.907,
+        "lng": 10.781,
+        "precision": "område",
+        "note": "Redaksjonelt områdepunkt etter kildens stedsbeskrivelse. Ikke oppmålt åsted, inngang eller fluktvei."
+      },
+      "summary": "Folkemengder samlet seg ved fabrikkeier Oluf Onsums bolig før urolighetene spredte seg mot Kampen. Lønn og sykekasse var blant stridsspørsmålene. Politi og soldater ble satt inn.",
+      "status": "Rettsoppfølging delvis registrert",
+      "legal": {
+        "note": "Oppføringen dokumenterer konflikten. Individuelle dommer og fullstendig rettsoppfølging er ikke gjennomgått her.",
+        "asOf": "1878"
+      },
+      "sources": [
+        {
+          "title": "Lokalhistoriewiki: Onsumslaget",
+          "url": "https://lokalhistoriewiki.no/wiki/Onsumslaget",
+          "role": "Tidsrom, første samlingssted og konfliktbakgrunn",
+          "readAt": "2027-01-02"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "13.04.1878",
+          "text": "Urolighetene startet ved Onsums bolig."
+        },
+        {
+          "date": "17.04.1878",
+          "text": "Sluttdatoen for konfliktperioden i kilden."
+        }
+      ],
+      "sourceNote": "Punktet gjelder området ved den tidligere boligen, oppgitt som St. Halvards gate 33. Barrikader og andre sammenstøt lå andre steder. Deltakerne hadde ikke nødvendigvis samme motiv eller rolle.",
+      "tags": [
+        "Myndighetsinngrep og politisk uro"
+      ],
+      "reviewedAt": "2027-01-02"
     },
     {
       "id": "albertine-1886",
@@ -997,6 +1141,98 @@
       "reviewedAt": "2026-12-31"
     },
     {
+      "id": "aulabrann-1943",
+      "caseId": "universitetet-1943",
+      "title": "Brannen i Universitetets aula",
+      "year": 1943,
+      "endYear": 1943,
+      "date": "Natt til 28. november 1943",
+      "datePrecision": "omtalt tidsrom",
+      "category": "Brann og rettsoppfølging",
+      "location": {
+        "label": "Universitetets aula, Karl Johans gate",
+        "lat": 59.915,
+        "lng": 10.735,
+        "precision": "område",
+        "note": "Redaksjonelt områdepunkt etter kildens stedsbeskrivelse. Ikke oppmålt åsted, inngang eller fluktvei."
+      },
+      "summary": "Det brøt ut brann i Universitetets aula under okkupasjonen. Brannen ble raskt slukket. Okkupasjonsmakten brukte den som påskudd for aksjonen mot studentene to dager senere.",
+      "status": "Historisk dokumentert",
+      "legal": {
+        "note": "SNL skriver at personer rundt den illegale avisen London-Nytt trolig sto bak ildspåsettelsen. Denne sannsynlighetsvurderingen er ikke en dokumentert straffedom.",
+        "asOf": "1949"
+      },
+      "sources": [
+        {
+          "title": "SNL: Aulabrannen",
+          "url": "https://snl.no/Aulabrannen",
+          "role": "Brannen, senere opplysninger og usikkerhet",
+          "readAt": "2027-01-02"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "28.11.1943",
+          "text": "Brannen i aulaen."
+        },
+        {
+          "date": "30.11.1943",
+          "text": "Massearrestasjonene fulgte som en separat hendelse."
+        }
+      ],
+      "sourceNote": "Motiv og individuelt ansvar fastsettes ikke her. Studentene som senere ble arrestert, knyttes ikke til ildspåsettelsen.",
+      "tags": [
+        "Brann og rettsoppfølging"
+      ],
+      "reviewedAt": "2027-01-02"
+    },
+    {
+      "id": "studentaksjon-1943",
+      "caseId": "universitetet-1943",
+      "title": "Massearrestasjonene av Oslo-studenter",
+      "year": 1943,
+      "endYear": 1943,
+      "date": "30. november 1943",
+      "datePrecision": "omtalt tidsrom",
+      "category": "Forfølgelse under okkupasjonen",
+      "location": {
+        "label": "Universitetsplassen og aulaen, samlingssted",
+        "lat": 59.915,
+        "lng": 10.735,
+        "precision": "område",
+        "note": "Redaksjonelt områdepunkt etter kildens stedsbeskrivelse. Ikke oppmålt åsted, inngang eller fluktvei."
+      },
+      "summary": "Gestapo gjennomførte en omfattende aksjon mot studentene ved Universitetet i Oslo. Mange ble samlet i aulaen. Flere hundre ble senere deportert til fangenskap i Tyskland og det okkuperte Frankrike.",
+      "status": "Historisk dokumentert",
+      "legal": {
+        "note": "Fanger.no dokumenterer okkupasjonsmaktens arrestasjoner og deportasjon. Dette var forfølgelse av studentene, ikke en oppføring om lovbrudd begått av dem.",
+        "asOf": "1944"
+      },
+      "sources": [
+        {
+          "title": "Fanger.no / Kim Bredesen: Aksjonen mot norske studenter i 1943",
+          "url": "https://www.fanger.no/histories/aksjonen-mot-norske-studenter-i-1943?historyId=89",
+          "role": "Aksjonen og fangenskapet",
+          "readAt": "2027-01-02"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "30.11.1943",
+          "text": "Massearrestasjoner og samling av studenter."
+        },
+        {
+          "date": "Desember 1943–januar 1944",
+          "text": "Deportasjoner fra Norge."
+        }
+      ],
+      "sourceNote": "Punktet viser et samlingssted. Arrestasjoner foregikk også andre steder i Oslo. Samme sak-lenken til aulabrannen viser historisk sammenheng, ikke felles gjerningsansvar.",
+      "tags": [
+        "Forfølgelse under okkupasjonen"
+      ],
+      "reviewedAt": "2027-01-02"
+    },
+    {
       "id": "hovedoya-internering-1945",
       "caseId": "hovedoya-internering-1945",
       "title": "Hovedøya: Kvinner internert uten dom",
@@ -1641,6 +1877,54 @@
       "reviewedAt": "2026-12-31"
     },
     {
+      "id": "moskebombe-1985",
+      "caseId": "moskebombe-1985",
+      "title": "Bombeangrepet mot Ahmadiyya-moskeen",
+      "year": 1985,
+      "endYear": 1985,
+      "date": "Juni 1985",
+      "datePrecision": "omtalt tidsrom",
+      "category": "Drap og vold",
+      "location": {
+        "label": "Frognerveien, moskeens daværende område",
+        "lat": 59.919,
+        "lng": 10.704,
+        "precision": "område",
+        "note": "Redaksjonelt områdepunkt etter kildens stedsbeskrivelse. Ikke oppmålt åsted, inngang eller fluktvei."
+      },
+      "summary": "En bombe rammet Ahmadiyya-moskeen på Frogner. Regjeringens handlingsplan mot muslimfiendtlighet beskriver angrepet som utført av en høyreekstrem mann.",
+      "status": "Rettsoppfølging ikke registrert",
+      "legal": {
+        "note": "Angrepet og den høyreekstreme tilknytningen er dokumentert i den offentlige handlingsplanen. Dommens innhold og senere rettsoppfølging er ikke registrert her.",
+        "asOf": "2025"
+      },
+      "sources": [
+        {
+          "title": "Regjeringen: Handlingsplan mot muslimfiendtlighet 2025–2030",
+          "url": "https://www.regjeringen.no/no/dokumenter/handlingsplan-mot-muslimfiendtlighet/id3078561/?ch=4",
+          "role": "Offentlig omtale av angrepet",
+          "readAt": "2027-01-02"
+        },
+        {
+          "title": "Aftenposten: For 30 år siden ble moskeen deres bombet",
+          "url": "https://www.aftenposten.no/norge/i/9Xyr/for-30-aar-siden-ble-moskeen-deres-bombet-de-foeler-seg-mer-utsatt-i-dag",
+          "role": "Åpen innledning om tid og Frognerveien",
+          "readAt": "2027-01-02"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "Juni 1985",
+          "text": "Bombeangrepet på Frogner."
+        }
+      ],
+      "sourceNote": "Områdepunktet gjelder den daværende moskeen. Dagens trosutøvere og innganger kartfestes ikke. Ingen tekniske opplysninger om bomben gjengis.",
+      "tags": [
+        "Drap og vold"
+      ],
+      "reviewedAt": "2027-01-02"
+    },
+    {
       "id": "vampyr-1988",
       "caseId": "vampyr-1988",
       "title": "Tyveriet av Vampyr",
@@ -1784,6 +2068,62 @@
       "reviewedAt": "2027-01-01"
     },
     {
+      "id": "holmenkollen-brann-1992",
+      "caseId": "holmenkollen-brann-1992",
+      "title": "Holmenkollen kapell ble påtent",
+      "year": 1992,
+      "endYear": 1992,
+      "date": "23. august 1992",
+      "datePrecision": "omtalt tidsrom",
+      "category": "Brann og rettsoppfølging",
+      "location": {
+        "label": "Holmenkollen kapell",
+        "lat": 59.965,
+        "lng": 10.664,
+        "precision": "område",
+        "note": "Redaksjonelt områdepunkt etter kildens stedsbeskrivelse. Ikke oppmålt åsted, inngang eller fluktvei."
+      },
+      "summary": "Holmenkollen kapell brant ned etter ildspåsettelse. En innsamlingsaksjon bidro til gjenreisningen, og det nye kapellet sto ferdig i 1996.",
+      "status": "Dom omtalt",
+      "legal": {
+        "note": "En erstatningsdom fra Borgarting lagmannsrett 14. desember 1998 omtaler ansvar etter kapellbrannen. Den er en sivil avgjørelse og må skilles fra straffesaken.",
+        "asOf": "1998-12-14"
+      },
+      "sources": [
+        {
+          "title": "Kongehuset: Holmenkollen kapell",
+          "url": "https://www.kongehuset.no/nyheter/holmenkollen-kapell",
+          "role": "Branndato og gjenreisning",
+          "readAt": "2027-01-02"
+        },
+        {
+          "title": "Rettspraksis.no: LB-1998-883",
+          "url": "https://rettspraksis.no/wiki/LB-1998-883",
+          "role": "Gjengitt erstatningsavgjørelse",
+          "readAt": "2027-01-02"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "23.08.1992",
+          "text": "Kapellet ble påtent og brant ned."
+        },
+        {
+          "date": "1996",
+          "text": "Det gjenreiste kapellet sto ferdig."
+        },
+        {
+          "date": "14.12.1998",
+          "text": "Lagmannsrettens erstatningsavgjørelse."
+        }
+      ],
+      "sourceNote": "Ingen samlet straffelengde tilskrives denne ene brannen. Erstatningsbeløp og senere betalingshistorikk er ikke sammenstilt.",
+      "tags": [
+        "Brann og rettsoppfølging"
+      ],
+      "reviewedAt": "2027-01-02"
+    },
+    {
       "id": "sinnataggen-1992",
       "caseId": "sinnataggen-1992",
       "title": "Da Sinnataggen ble stjålet",
@@ -1831,6 +2171,58 @@
         "Sinnataggen"
       ],
       "reviewedAt": "2026-12-31"
+    },
+    {
+      "id": "nygaard-attentat-1993",
+      "caseId": "nygaard-attentat-1993",
+      "title": "Attentatet mot forlegger William Nygaard",
+      "year": 1993,
+      "endYear": 1993,
+      "date": "11. oktober 1993",
+      "datePrecision": "omtalt tidsrom",
+      "category": "Drap og vold",
+      "location": {
+        "label": "Oslo – privat åsted ikke kartfestet",
+        "lat": 59.913,
+        "lng": 10.74,
+        "precision": "område",
+        "note": "Redaksjonelt områdepunkt etter kildens stedsbeskrivelse. Ikke oppmålt åsted, inngang eller fluktvei."
+      },
+      "summary": "Forlegger William Nygaard ble skutt utenfor sitt hjem i Oslo og overlevde. Attentatet ble knyttet til hans rolle som utgiver av Salman Rushdies Sataniske vers og til kampen for ytringsfrihet.",
+      "status": "Etterforskning omtalt",
+      "legal": {
+        "note": "Forleggerforeningen meldte 2. august 2024 at Riksadvokaten hadde omgjort henleggelsen og beordret videre etterforskning. Dette er et datert statusnotat; senere utfall er ikke registrert.",
+        "asOf": "2024-08-02"
+      },
+      "sources": [
+        {
+          "title": "Norsk PEN: Etter 30 år er attentatet på William Nygaard fortsatt uoppklart",
+          "url": "https://norskpen.no/etter-30-ar-er-attentatet-pa-william-nygaard-fortsatt-uoppklart/",
+          "role": "Hendelsen og ytringsfrihetsbakgrunnen",
+          "readAt": "2027-01-02"
+        },
+        {
+          "title": "Forleggerforeningen: Henleggelsen av Nygaardsaken er omgjort",
+          "url": "https://forleggerforeningen.no/nyhetsarkiv/henleggelsen-av-nygaardsaken-er-omgjort/",
+          "role": "Oppfølging i 2024",
+          "readAt": "2027-01-02"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "11.10.1993",
+          "text": "Nygaard ble utsatt for drapsforsøk."
+        },
+        {
+          "date": "02.08.2024",
+          "text": "Forleggerforeningen omtalte omgjort henleggelse og videre etterforskning."
+        }
+      ],
+      "sourceNote": "Generelt bypunkt av hensyn til privat bolig. Siktelse og mistanke er ikke dom. Ingen gjerningsperson eller statlig oppdragsgiver fastslås her.",
+      "tags": [
+        "Drap og vold"
+      ],
+      "reviewedAt": "2027-01-02"
     },
     {
       "id": "skrik-1994",
