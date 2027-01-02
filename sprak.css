@@ -54,3 +54,10 @@
 .sprak-side .km-reset { margin-block:.8rem .2rem; font:inherit; color:#ecd38b; background:transparent; border:1px solid #888; padding:.5rem .8rem; cursor:pointer; }
 .sprak-side .km-source-evidence { font-size:.95rem; line-height:1.5; overflow-wrap:anywhere; }
 .sprak-side .km-source-evidence summary { cursor:pointer; color:#ecd38b; }
+
+/* Språk som redaksjonell metaseksjon. */
+.sprak-side .sprak-meta-nav { display:flex; flex-wrap:wrap; gap:.5rem 1.25rem; margin-block:1.5rem; }
+.sprak-side .sprak-meta-nav a { padding-block:.45rem; }
+.sprak-side .sprak-funn { min-width:0; border:1px solid currentColor; padding:1rem; overflow-wrap:anywhere; }
+.sprak-side .sprak-funn h4 { margin:0 0 .5rem; font-size:1.14rem; }
+.sprak-side .sprak-funn .sprak-funn-kilde { font-size:.86rem; margin-top:.8rem; }
