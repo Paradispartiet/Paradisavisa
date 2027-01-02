@@ -12,6 +12,8 @@ for(const e of rows){
 const card=el('article');card.className='ua-card';
 card.id=e.id;
 card.append(el('p',e.date+' · '+[e.category,...(e.tags||[])].join(' · ')),el('h3',e.title),el('p',e.place),el('p',e.summary),el('p',e.followup),el('p',casualtyText(e)));
+if(e.classification)card.append(el('p','Hendelsestype: '+e.classification));
+if(e.dateBasis)card.append(el('p','Datogrunnlag: '+e.dateBasis));
 if(e.casualtyNote)card.append(el('p',e.casualtyNote));
 if(e.timeline?.length){
 const heading=el('h4','Hendelse og oppfølging'),timeline=el('ol');

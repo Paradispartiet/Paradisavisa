@@ -1,7 +1,7 @@
 {
   "version": 7,
-  "updated": "2027-01-01",
-  "coverage": "62 dokumenterte hendelser i Oslo, 1858–2026. Utvalget omfatter også redningshendelser og alvorlige hendelser uten personskade. Store hull gjenstår; kartutvalget er ikke fullstendig ulykkesstatistikk.",
+  "updated": "2027-01-02",
+  "coverage": "72 dokumenterte hendelser i Oslo, 1858–2026. Utvalget omfatter også redningshendelser og alvorlige hendelser uten personskade. Store hull gjenstår; kartutvalget er ikke fullstendig ulykkesstatistikk.",
   "categories": [
     "Trafikk og transport",
     "Brann",
@@ -1213,6 +1213,74 @@
       "hospitalTreated": null
     },
     {
+      "id": "slemdal-pakkmaskin-2010",
+      "date": "2010-09-19",
+      "title": "Ubemannet pakkmaskin rullet på Slemdal",
+      "place": "Slemdal T-banestasjon",
+      "lat": 59.946,
+      "lng": 10.697,
+      "summary": "En pakkmaskin begynte å rulle mot Majorstuen under anleggsarbeid. Den ble stanset av et gjerde og sikret av en forbipasserende.",
+      "followup": "Tilrådingen gjelder avklaring av regelverk på anleggsområder.",
+      "category": "Trafikk og transport",
+      "tags": [
+        "Arbeid"
+      ],
+      "source": {
+        "title": "Statens havarikommisjon · Bane 2011/07",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2011-07",
+        "type": "offentlig granskningsside",
+        "reviewedAt": "2027-01-02"
+      },
+      "sources": [
+        {
+          "title": "Statens havarikommisjon · Bane 2011/07",
+          "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2011-07",
+          "type": "offentlig granskningsside",
+          "reviewedAt": "2027-01-02"
+        }
+      ],
+      "killed": null,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2027-01-02",
+      "classification": "Alvorlig jernbanehendelse",
+      "locationPrecision": "Omtrentlig områdemarkør ut fra stedsnavnet, ikke oppmålt ulykkespunkt."
+    },
+    {
+      "id": "toyen-avsporing-2010",
+      "date": "2010-12-01",
+      "title": "T-banetog sporet av ved Tøyen",
+      "place": "Tøyen T-banestasjon, sammenløpet fra Ensjø og Carl Berners plass",
+      "lat": 59.915,
+      "lng": 10.775,
+      "summary": "Et tog sporet av etter brudd i en sporveksel. SHK oppgir ingen personskader.",
+      "followup": "SHK anbefalte mer hensiktsmessige metoder for å oppdage feil i sporveksler.",
+      "category": "Trafikk og transport",
+      "tags": [],
+      "source": {
+        "title": "Statens havarikommisjon · Bane 2011/10",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2011-10",
+        "type": "offentlig granskningsside",
+        "reviewedAt": "2027-01-02"
+      },
+      "sources": [
+        {
+          "title": "Statens havarikommisjon · Bane 2011/10",
+          "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2011-10",
+          "type": "offentlig granskningsside",
+          "reviewedAt": "2027-01-02"
+        }
+      ],
+      "killed": 0,
+      "injured": 0,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2027-01-02",
+      "classification": "Ulykke uten personskade",
+      "locationPrecision": "Omtrentlig områdemarkør ut fra stedsnavnet, ikke oppmålt ulykkespunkt."
+    },
+    {
       "id": "oslo-s-signal-2012",
       "date": "2012-02-27",
       "title": "Lokaltog passerte stoppsignaler ved Oslo S",
@@ -1244,6 +1312,180 @@
       "classification": "Alvorlig jernbanehendelse",
       "locationPrecision": "Omtrentlig områdemarkør ut fra kildens stedsnavn.",
       "casualtyNote": "Nettsidens beskrivelse er lest. PDF-rapporten er ikke gjennomlest. Ukjente personskadetall står åpne."
+    },
+    {
+      "id": "godlia-2012",
+      "date": "2012-05-31",
+      "title": "Arbeidstog kjørte opp sporveksel på Godlia",
+      "place": "Godlia overkjøringsspor",
+      "lat": 59.912,
+      "lng": 10.835,
+      "summary": "En feil i en drivmaskin medførte at sporvekselen ikke lå riktig. Passeringen skjedde i lav hastighet; SHK beskriver bare mindre materielle skader.",
+      "followup": "Tilrådingen gjelder kontroll og testing av sikkerhetskritiske aktiviteter.",
+      "category": "Trafikk og transport",
+      "tags": [
+        "Arbeid"
+      ],
+      "source": {
+        "title": "Statens havarikommisjon · Bane 2013/04",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2013-04",
+        "type": "offentlig granskningsside",
+        "reviewedAt": "2027-01-02"
+      },
+      "sources": [
+        {
+          "title": "Statens havarikommisjon · Bane 2013/04",
+          "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2013-04",
+          "type": "offentlig granskningsside",
+          "reviewedAt": "2027-01-02"
+        }
+      ],
+      "killed": 0,
+      "injured": 0,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2027-01-02",
+      "classification": "Alvorlig jernbanehendelse",
+      "locationPrecision": "Omtrentlig områdemarkør ut fra stedsnavnet, ikke oppmålt ulykkespunkt."
+    },
+    {
+      "id": "alnabru-syd-2012",
+      "date": "2012-09-14",
+      "title": "Skiftemaskin traff containervogner på Alnabru",
+      "place": "Alnabru syd",
+      "lat": 59.925,
+      "lng": 10.834,
+      "summary": "En skiftemaskin traff en parkert vognstamme. To personer ble skadet, én alvorlig og én lettere.",
+      "followup": "Nettsidens hendelsesreferat er lest. Årsaksanalyse i fullrapporten gjenstår.",
+      "category": "Trafikk og transport",
+      "tags": [
+        "Arbeid"
+      ],
+      "source": {
+        "title": "Statens havarikommisjon · Bane 2013/06",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2013-06",
+        "type": "offentlig granskningsside",
+        "reviewedAt": "2027-01-02"
+      },
+      "sources": [
+        {
+          "title": "Statens havarikommisjon · Bane 2013/06",
+          "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2013-06",
+          "type": "offentlig granskningsside",
+          "reviewedAt": "2027-01-02"
+        }
+      ],
+      "killed": null,
+      "injured": 2,
+      "seriouslyInjured": 1,
+      "hospitalTreated": null,
+      "reviewedAt": "2027-01-02",
+      "classification": "Ulykke",
+      "locationPrecision": "Omtrentlig områdemarkør ut fra stedsnavnet, ikke oppmålt ulykkespunkt."
+    },
+    {
+      "id": "alnabru-skift-2013",
+      "date": "2013-01-09",
+      "title": "Skift kolliderte med lokomotiv på Alnabru",
+      "place": "Alnabru stasjon",
+      "lat": 59.93,
+      "lng": 10.843,
+      "summary": "Et skift traff lokomotivet til tog 5509. SHK oppgir ingen personskader.",
+      "followup": "SHK anbefalte gjennomgang av skifterutiner og vurdering av oppgradering av stillverket.",
+      "category": "Trafikk og transport",
+      "tags": [
+        "Arbeid"
+      ],
+      "source": {
+        "title": "Statens havarikommisjon · Bane 2014/01",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2014-01",
+        "type": "offentlig granskningsside",
+        "reviewedAt": "2027-01-02"
+      },
+      "sources": [
+        {
+          "title": "Statens havarikommisjon · Bane 2014/01",
+          "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2014-01",
+          "type": "offentlig granskningsside",
+          "reviewedAt": "2027-01-02"
+        }
+      ],
+      "killed": 0,
+      "injured": 0,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2027-01-02",
+      "classification": "Ulykke uten personskade",
+      "locationPrecision": "Omtrentlig områdemarkør ut fra stedsnavnet, ikke oppmålt ulykkespunkt."
+    },
+    {
+      "id": "sorli-trikk-2013",
+      "date": "2013-05-17",
+      "title": "To trikker kolliderte på Sørli",
+      "place": "Sørli holdeplass, Ekebergbanen",
+      "lat": 59.876,
+      "lng": 10.785,
+      "summary": "En trikk kjørte inn i en trikk som stod ved holdeplassen. SHK registrerte 18 personer med skader og/eller smerter; tre ble kjørt til legevakten.",
+      "followup": "Tilrådingen gjelder barrierer mot sammenstøt mellom trikker.",
+      "category": "Trafikk og transport",
+      "tags": [],
+      "source": {
+        "title": "Statens havarikommisjon · Bane 2014/02",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2014-02",
+        "type": "offentlig granskningsside",
+        "reviewedAt": "2027-01-02"
+      },
+      "sources": [
+        {
+          "title": "Statens havarikommisjon · Bane 2014/02",
+          "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2014-02",
+          "type": "offentlig granskningsside",
+          "reviewedAt": "2027-01-02"
+        }
+      ],
+      "killed": null,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2027-01-02",
+      "classification": "Ulykke",
+      "locationPrecision": "Omtrentlig områdemarkør ut fra stedsnavnet, ikke oppmålt ulykkespunkt.",
+      "casualtyNote": "18 gjelder skader og/eller smerter, ikke et ensartet medisinsk bekreftet skadetall. Tre legevaktbesøk er en delmengde; tallet er ikke registrert som sykehuspasienter."
+    },
+    {
+      "id": "hoyenhall-2013",
+      "date": "2013-07-05",
+      "title": "Dødsulykke mellom plattform og tog på Høyenhall",
+      "place": "Høyenhall T-banestasjon",
+      "lat": 59.907,
+      "lng": 10.8,
+      "summary": "En person falt mellom plattformen og et tog som forlot stasjonen, og omkom.",
+      "followup": "Tilrådingen gjelder tiltak som kan redusere fall mellom tog og plattform.",
+      "category": "Trafikk og transport",
+      "tags": [
+        "Fall"
+      ],
+      "source": {
+        "title": "Statens havarikommisjon · Bane 2014/04",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2014-04",
+        "type": "offentlig granskningsside",
+        "reviewedAt": "2027-01-02"
+      },
+      "sources": [
+        {
+          "title": "Statens havarikommisjon · Bane 2014/04",
+          "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2014-04",
+          "type": "offentlig granskningsside",
+          "reviewedAt": "2027-01-02"
+        }
+      ],
+      "killed": 1,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2027-01-02",
+      "classification": "Ulykke",
+      "locationPrecision": "Omtrentlig områdemarkør ut fra stedsnavnet, ikke oppmålt ulykkespunkt."
     },
     {
       "id": "rommen-2013",
@@ -1313,6 +1555,39 @@
       "classification": "Ulykke",
       "countStatus": "Kildebelagte enkelthendelser; ikke fullstendig statistikk.",
       "casualtyNote": "Én omkommet dokumentert i rapportens sammendrag. Samlet skadetall er ikke registrert."
+    },
+    {
+      "id": "steinerud-2014",
+      "date": "2014-02-09",
+      "title": "Fotgjenger omkom ved Steinerud planovergang",
+      "place": "Steinerud planovergang",
+      "lat": 59.943,
+      "lng": 10.704,
+      "summary": "En fotgjenger ble påkjørt av T-banen etter å ha passert den fleksible enden av en senket bom.",
+      "followup": "Tilrådingen gjelder risikovurdering av veisikringsanlegg med nødutgang og lokale forhold.",
+      "category": "Trafikk og transport",
+      "tags": [],
+      "source": {
+        "title": "Statens havarikommisjon · Bane 2015/02",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2015-02",
+        "type": "offentlig granskningsside",
+        "reviewedAt": "2027-01-02"
+      },
+      "sources": [
+        {
+          "title": "Statens havarikommisjon · Bane 2015/02",
+          "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2015-02",
+          "type": "offentlig granskningsside",
+          "reviewedAt": "2027-01-02"
+        }
+      ],
+      "killed": 1,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2027-01-02",
+      "classification": "Ulykke",
+      "locationPrecision": "Omtrentlig områdemarkør ut fra stedsnavnet, ikke oppmålt ulykkespunkt."
     },
     {
       "id": "cort-adeler-2014",
@@ -1480,6 +1755,77 @@
       "classification": "Trafikkulykke",
       "locationPrecision": "Omtrentlig markør ved det oppgitte krysset.",
       "casualtyNote": "Overskriften omtaler én skadd betjent, mens teksten også omtaler smerter hos en trikkepassasjer. Samlet medisinsk bekreftet skadetall er ikke fastsatt her."
+    },
+    {
+      "id": "romsas-2016",
+      "date": "2016-10-10",
+      "title": "Fall ved avstigning og strømskade på Romsås",
+      "place": "Romsås T-banestasjon",
+      "lat": 59.962,
+      "lng": 10.888,
+      "summary": "En rullestolbruker falt fra en dør som var utenfor plattformen. En medpassasjer fikk strømskader under hjelp.",
+      "followup": "SHK anbefalte tiltak for at tog stopper ved riktig stoppmerke.",
+      "category": "Trafikk og transport",
+      "tags": [
+        "Fall"
+      ],
+      "source": {
+        "title": "Statens havarikommisjon · Bane 2017/06",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2017-06",
+        "type": "offentlig granskningsside",
+        "reviewedAt": "2027-01-02"
+      },
+      "sources": [
+        {
+          "title": "Statens havarikommisjon · Bane 2017/06",
+          "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2017-06",
+          "type": "offentlig granskningsside",
+          "reviewedAt": "2027-01-02"
+        }
+      ],
+      "killed": null,
+      "injured": 2,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2027-01-02",
+      "classification": "Ulykke",
+      "locationPrecision": "Omtrentlig områdemarkør ut fra stedsnavnet, ikke oppmålt ulykkespunkt.",
+      "casualtyNote": "Rullestolbrukeren fikk lettere skader. Hjelperen fikk strømskader; alvorlighetsgraden for hjelperen er ikke fastsatt her."
+    },
+    {
+      "id": "holstein-2017",
+      "date": "2017-02-02",
+      "title": "Dødsulykke mellom plattform og tog på Holstein",
+      "place": "Holstein T-banestasjon",
+      "lat": 59.964,
+      "lng": 10.752,
+      "summary": "En person falt mellom plattformen og T-banen som var på vei ut fra stasjonen, og omkom.",
+      "followup": "SHK fremmet tre tilrådinger om informasjon, tiltak på togsettene og kontroll av avstand mellom tog og plattform.",
+      "category": "Trafikk og transport",
+      "tags": [
+        "Fall"
+      ],
+      "source": {
+        "title": "Statens havarikommisjon · Bane 2018/01",
+        "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2018-01",
+        "type": "offentlig granskningsside",
+        "reviewedAt": "2027-01-02"
+      },
+      "sources": [
+        {
+          "title": "Statens havarikommisjon · Bane 2018/01",
+          "url": "https://havarikommisjonen.no/Bane/Bane/Avgitte-rapporter/2018-01",
+          "type": "offentlig granskningsside",
+          "reviewedAt": "2027-01-02"
+        }
+      ],
+      "killed": 1,
+      "injured": null,
+      "seriouslyInjured": null,
+      "hospitalTreated": null,
+      "reviewedAt": "2027-01-02",
+      "classification": "Ulykke",
+      "locationPrecision": "Omtrentlig områdemarkør ut fra stedsnavnet, ikke oppmålt ulykkespunkt."
     },
     {
       "id": "brynsbakken-lokomotiv-2018",
@@ -2262,8 +2608,8 @@
   "mapping": {
     "scope": "Dagens Oslo kommune; historiske by- og stedsnavn beholdes.",
     "method": "Målrettede søk i åpne granskningsrapporter, museumshistorikk, oppslagsverk og nyhetsmeldinger. Ingen fullstendig gjennomgang av kildesamlingene er utført. Baneulykker og alvorlige banehendelser skilles i beskrivelsene; rapportregistrering er ikke en bekreftelse på personskade.",
-    "session": "2027-01-01-h",
-    "added": 3,
+    "session": "2027-01-02-a",
+    "added": 10,
     "coverageByCategory": {
       "Trafikk og transport": {
         "status": "Påbegynt, ufullstendig"
@@ -2351,6 +2697,11 @@
         "id": "2027-01-01-h",
         "added": 3,
         "total": 62
+      },
+      {
+        "id": "2027-01-02-a",
+        "added": 10,
+        "total": 72
       }
     ]
   },
