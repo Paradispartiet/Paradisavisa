@@ -23,6 +23,8 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Test språkseksjonens artikkelruting og AHA-funn
+        run: node --test scripts/sprak-metaseksjon.test.cjs
       - name: Valider enkeltartikler, bilder og nyhetsstrømmer
         run: node scripts/valider-artikler.cjs
       - name: Test sju originale redaksjonelle bilder og korrekt kategori
