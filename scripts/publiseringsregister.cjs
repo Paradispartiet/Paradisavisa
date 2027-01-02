@@ -3,7 +3,7 @@
 const fs=require("node:fs"),path=require("node:path");
 const {kontrollerArtikkelkvalitet}=require("./artikkelkvalitet.cjs");
 const {finnLenkerTilUtkast}=require("./redaksjonelle-sperrer.cjs");
-const feeds=["Nyhetshjul.json","Nyhetshjul2.json","Kulturhjul.json","Sportshjul.json","kommentarer.json","Forskningshjul.json"];
+const feeds=["Nyhetshjul.json","Nyhetshjul2.json","Kulturhjul.json","Sportshjul.json","kommentarer.json","Forskningshjul.json","Psykohjul.json"];
 const keys=(o,allowed)=>o&&typeof o==="object"&&!Array.isArray(o)&&Object.keys(o).every(k=>allowed.includes(k));
 const date=s=>typeof s==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s;
 const str=s=>typeof s==="string"&&s.trim().length>0;
@@ -18,6 +18,8 @@ function validerPublisertPost(a,root){
  need(a.status==="publisert"&&a.publisert===true&&a.godkjent===true&&a.faktasjekk==="godkjent","Krever individuell godkjenning og faktasjekk");
  need(publicPath(a.artikkel)&&a.artikkel===a.publisert_url&&publicImage(a.bilde),"Ugyldig offentlig filbane");
  need(date(a.publisert_dato)&&feeds.includes(a.strom)&&["innenriks","utenriks"].includes(a.geografi),"Ugyldig dato, strøm eller geografi");
+ const psycho=/^psyko(?:seksjonen)?\s*(?:[·/]|$)/i.test(String(a.kategori||"").trim());
+ need(psycho===(a.strom==="Psykohjul.json"),"Psyko-kategori og Psykohjul må samsvare");
  const q=a.kvalitetskontroll;
  need(keys(q,["versjon","bilder","statistikk"])&&q.versjon===1&&Array.isArray(q.bilder)&&q.bilder.every(b=>keys(b,["src","rolle","type","funksjon","opphav","sha256"])&&publicImage(b.src))&&keys(q.statistikk,["status","anker","begrunnelse","kilder","undersokt"])&&(!q.statistikk.undersokt||Array.isArray(q.statistikk.undersokt)&&q.statistikk.undersokt.every(x=>keys(x,["kilde","resultat"]))),"Kvalitetskortet må bare inneholde offentlige felter");
  // Ingen interne filbaner, heller ikke skjult i fritekst.

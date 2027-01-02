@@ -37,7 +37,7 @@ const groups=[...homeMenu.matchAll(/class="avis-menygruppe-tittel">([^<]+)</g)].
 expect(groups.length===6,"Menyboks mangler tematiske grupper");
 const menuLinks=[...homeMenu.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g)].map(m=>m[1]);
 expect(menuLinks.length===new Set(menuLinks).size,"Menyboks har dupliserte lenker");
-for(const required of ["nyhetsfinner.html","nyhetsstats.html","medieobservatorium.html","konfliktatlas.html","samfunnsatlas.html","kunstatlas.html","verdiatlas.html","sportsstatistikk.html","ideologimeter.html","verdiprofil.html","verdikonflikter.html","paradisoslo.html","kulturkalender.html","nyheter.html","kultur.html","sport.html","notiser.html","paradisradio.html","skriv-innlegg.html","kontakt.html","sprak.html","forskning.html","index.html#forskningshjul","index.html#nyhetshjul","index.html#utenrikshjul","index.html#nyhetshjul2","index.html#sportshjul","index.html#kulturhjul","index.html#kommentarer","index.html#debatt"]){
+for(const required of ["nyhetsfinner.html","nyhetsstats.html","medieobservatorium.html","konfliktatlas.html","samfunnsatlas.html","kunstatlas.html","verdiatlas.html","sportsstatistikk.html","ideologimeter.html","verdiprofil.html","verdikonflikter.html","paradisoslo.html","kulturkalender.html","nyheter.html","kultur.html","sport.html","notiser.html","paradisradio.html","skriv-innlegg.html","kontakt.html","sprak.html","psyko.html","forskning.html","index.html#forskningshjul","index.html#nyhetshjul","index.html#utenrikshjul","index.html#nyhetshjul2","index.html#sportshjul","index.html#kulturhjul","index.html#kommentarer","index.html#debatt"]){
   expect(menuLinks.includes(required),"Menyboks mangler "+required);
 }
 for(const target of menuLinks){
@@ -214,6 +214,11 @@ expect(read("kultur.html").includes('href="sprak.html"'),"Kultur mangler inngang
 expect(read("sprak.html").includes('id="sprakartikler-grid"'),"Språk mangler offentlig artikkelgrid");
 expect(home.includes('id="forskningshjul-grid"'),"Forskning mangler forsidegrid");
 expect(read("forskning.html").includes('data-artikkelkategori="forskning"'),"Forskningsarkivet mangler grid");
+const researchHome=home.slice(home.indexOf('id="forskningshjul"'),home.indexOf('id="kulturhjul"'));
+expect(researchHome.includes('id="psyko"')&&researchHome.includes('id="sprak"'),"Psyko og Språk må ligge under Forskning");
+expect(read("forskning.html").includes('href="psyko.html"')&&read("forskning.html").includes('href="sprak.html"'),"Forskning mangler underseksjoner");
+expect(read("psyko.html").includes('data-artikkelkategori="psyko"'),"Psykoarkivet mangler grid");
+expect(read("sprak.html").includes('href="forskning.html">Forskning</a> / Språk'),"Språk har feil overordnet seksjon");
 // Nytt offentlig register; eksisterende utkastkø valideres som før.
 let publicRegister={versjon:1,artikler:[]};
 try{publicRegister=JSON.parse(read("redaksjon/publisert.json"))}catch(e){errors.push("Ugyldig offentlig register: "+e.message);}
@@ -222,8 +227,9 @@ const publicArticles=Array.isArray(publicRegister?.artikler)?publicRegister.arti
 const forskningsIder=new Set();
 for(const a of publicArticles){
   const kategori=String(a.kategori||"").split(/[·/]/)[0].trim().toLowerCase();
-  const seksjon=new Map([["feature","Nyhetshjul2.json"],["kommentar","kommentarer.json"],["forskning","Forskningshjul.json"],["sport","Sportshjul.json"],["kultur","Kulturhjul.json"],["nyhet","Nyhetshjul.json"]]).get(kategori);
+  const seksjon=new Map([["feature","Nyhetshjul2.json"],["kommentar","kommentarer.json"],["forskning","Forskningshjul.json"],["psyko","Psykohjul.json"],["psykoseksjonen","Psykohjul.json"],["sport","Sportshjul.json"],["kultur","Kulturhjul.json"],["nyhet","Nyhetshjul.json"]]).get(kategori);
   if(seksjon)expect(a.strom===seksjon,"Feil seksjon for "+a.artikkel+" – forventet "+seksjon);
+  if(a.strom==="Psykohjul.json")expect(["psyko","psykoseksjonen"].includes(kategori),"Feil kategori i Psyko: "+a.artikkel);
   if(a.strom==="Forskningshjul.json")expect(kategori==="forskning","Feil sjanger i forskning: "+a.artikkel);
   if(/^artikler\/[a-z0-9-]+\.html$/.test(a.artikkel)){
     const side=read(a.artikkel);
@@ -247,7 +253,7 @@ for(const a of publicArticles){
   }
 }
 const allPublished=[...(catalog.artikler||[]),...publicArticles],strommer={};
-for(const name of ["Nyhetshjul.json","Nyhetshjul2.json","Kulturhjul.json","Sportshjul.json","kommentarer.json","Forskningshjul.json"]){
+for(const name of ["Nyhetshjul.json","Nyhetshjul2.json","Kulturhjul.json","Sportshjul.json","kommentarer.json","Forskningshjul.json","Psykohjul.json"]){
   const src=read(name);
   let feed=[];
   try{feed=JSON.parse(src)}catch(e){errors.push("Ugyldig JSON i "+name)}
@@ -274,6 +280,10 @@ for(const name of ["Nyhetshjul.json","Nyhetshjul2.json","Kulturhjul.json","Sport
           expect(new Set([...published.matchAll(/<img\b[^>]*?\s+src="([^"]+)"/gi)].map(m=>m[1])).size>=2,"Forskningsartikkel mangler to ulike bilder: "+item.url);
         }
       }
+    }
+    if(name==="Psykohjul.json"){
+      expect(/^artikler\/[a-z0-9-]+\.html$/.test(item.url||"")&&typeof item.title==="string"&&!!item.title.trim()&&typeof item.excerpt==="string"&&!!item.excerpt.trim(),"Ugyldig Psyko-oppføring");
+      expect(allPublished.filter(a=>a.publisert_url===item.url&&/^psyko(?:seksjonen)?\s*(?:[·/]|$)/i.test(a.kategori||"")&&a.godkjent===true&&a.publisert===true&&a.faktasjekk==="godkjent").length===1,"Psyko krever individuelt godkjent oppføring: "+item.url);
     }
     if(typeof item.url==="string"&&item.url.includes("utkast/"))
       errors.push("Utkast lekket til offentlig nyhetsstrøm: "+name+" "+item.url);

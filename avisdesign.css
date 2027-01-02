@@ -203,6 +203,8 @@
 .avis-forside #nyhetshjul2-grid,
 .avis-forside #sportshjul-grid,
 .avis-forside #forskningshjul-grid,
+.avis-forside #psykoartikler-grid,
+.avis-forside #sprakartikler-grid,
   .avis-forside #kulturhjul-grid,
 .avis-forside #kommentarhjul-grid {
   display:grid;
@@ -345,6 +347,8 @@
   .avis-forside :is(#nyhetshjul-grid,#utenrikshjul-grid),
   .avis-forside #sportshjul-grid,
   .avis-forside #forskningshjul-grid,
+  .avis-forside #psykoartikler-grid,
+  .avis-forside #sprakartikler-grid,
   .avis-forside #kulturhjul-grid,
   .avis-forside #kommentarhjul-grid {
     grid-template-columns:repeat(2,minmax(0,1fr));
@@ -372,6 +376,8 @@
   .avis-forside #nyhetshjul2-grid,
   .avis-forside #sportshjul-grid,
   .avis-forside #forskningshjul-grid,
+  .avis-forside #psykoartikler-grid,
+  .avis-forside #sprakartikler-grid,
   .avis-forside #kulturhjul-grid,
   .avis-forside #kommentarhjul-grid {
     grid-template-columns:minmax(0,1fr);
@@ -839,6 +845,8 @@ body.sport-side,body.notiser-side {padding-top:0}
   }
   .avis-forside #sportshjul-grid,
   .avis-forside #forskningshjul-grid,
+  .avis-forside #psykoartikler-grid,
+  .avis-forside #sprakartikler-grid,
   .avis-forside #kulturhjul-grid,
   .avis-forside #kommentarhjul-grid {
     grid-template-columns: repeat(4,minmax(0,1fr));
@@ -994,3 +1002,5 @@ body.sport-side,body.notiser-side {padding-top:0}
 .forskning-side .forskning-program{border-block:1px solid #403d34;padding:1.25rem 0;margin:1.8rem 0 2rem;max-width:65ch}
 .forskning-side .forskning-program p{margin-top:.75rem}
 #forskningshjul-grid > .seksjonsinfo{grid-column:1/-1}
+
+#psykoartikler-grid > .seksjonsinfo,#sprakartikler-grid > .seksjonsinfo{grid-column:1/-1}

@@ -62,3 +62,11 @@ test("ny publisert artikkel kan bruke AVIF uten å slippe gjennom usikre baner",
  current["kommentarer.json"]=[{...avif,image:"Bilder/Artikler/../../skjult.avif"}];
  assert.throws(()=>diffFeeds(before,current,reader),/Ugyldig/);
 });
+
+ test("Psyko har egen SoMe-kategori og sperrer utkast",()=>{
+ const {before,current}=states([],[example],"Psykohjul.json");
+ const rows=diffFeeds(before,current,reader);
+ assert.equal(rows.length,1);
+ assert.equal(rows[0].category,"Psyko");
+ assert.throws(()=>diffFeeds(before,current,()=>'<meta name="robots" content="noindex,follow">'),/Utkast/);
+});

@@ -62,7 +62,8 @@ const publicImage="Bilder/Artikler/"+date+"-"+id+path.extname(a.bilde);
 if(fs.existsSync(path.join(root,publicHtml))||fs.existsSync(path.join(root,publicImage)))
  stop("En av publiseringsfilene eksisterer allerede");
 const category=String(a.kategori||"").toLocaleLowerCase("nb-NO");
-const feed=/^forskning\b/.test(category)?"Forskningshjul.json":
+const feed=/^psyko(?:seksjonen)?\b/.test(category)?"Psykohjul.json":
+ /^forskning\b/.test(category)?"Forskningshjul.json":
  /^feature\b/.test(category)?"Nyhetshjul2.json":
  /kultur|film|musikk|scenekunst/.test(category)?"Kulturhjul.json":
  /sport|idrett/.test(category)?"Sportshjul.json":
@@ -102,6 +103,7 @@ let html=draft.replace(/<meta name="robots" content="noindex\s*,\s*nofollow">/,
  .replaceAll('href="../../favicon.PNG"','href="../favicon.PNG"')
  .replaceAll('href="../../sprak.html"','href="../sprak.html"')
  .replaceAll('href="../../forskning.html"','href="../forskning.html"')
+ .replaceAll('href="../../psyko.html"','href="../psyko.html"')
  .replace(/<p class="av-kategori">REDAKSJONELT UTKAST · ([^<]+)<\/p>/,
   (_,label)=>'<p class="av-kategori">'+label+'</p>')
  .replace(/<p class="av-byline">([^<]+) · Ikke publisert<\/p>/,

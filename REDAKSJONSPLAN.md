@@ -18,11 +18,15 @@ Paradisavisa er en selvstendig nettavis, ikke et partiorgan. Stoffvalg kan ha et
 
 Forskning er en egen avisseksjon med [forskningsarkiv](forskning.html) og publikumsstrøm `Forskningshjul.json`. [Forskningsstandarden](redaksjon/FORSKNING.md) dokumenterer forbindelsen til AHA Research, sjangrene, sporbar identitet og kontrollkrav. Forskning bruker den eksisterende artikkelmalen og individuelle redaksjonelle godkjenningen. Ingen utkast eller ubekreftede hypoteser merkes som resultater.
 
-## Kultur → Språk
+## Forskning → Psyko
+
+Psyko er en underseksjon av Forskning om samtidens psykologiske dilemmaer. Se [redaksjonelt mandat](redaksjon/PSYKOSEKSJONEN.md). Essay og kommentarer merkes som meningsstoff, ikke forskningsresultater. Egen strøm `Psykohjul.json`.
+
+## Forskning → Språk
 
 Detaljert arbeidsflyt, kildeversjoner og tekstforarbeid: [Språkredaksjonen](redaksjon/SPRAK.md).
 
-Språk er en fast redaksjonell underseksjon av Kultur, med egen inngang fra forsiden, kulturarkivet og menyen. Seksjonen undersøker hvordan språket former tenkning og samfunnsforståelse.
+Språk er en fast redaksjonell underseksjon av Forskning, med egen inngang fra forskningsdelen på forsiden, forskningsarkivet og menyen. Tidligere kulturarkivlenker og Kulturhjul.json som historisk datakilde beholdes slik at artikkellenker, publiseringshistorikk og språkverktøy ikke brytes. Seksjonen undersøker hvordan språket former tenkning og samfunnsforståelse.
 
 - Språkartikler: språkets utvikling, historie, kultur og samfunnsrolle.
 - Språkkommentarer: tydelig merkede analyser og vurderinger av samtidens språkbruk.

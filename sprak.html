@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="styles.css?v=44">
   <link rel="stylesheet" href="avisdesign.css?v=10">
   <link rel="stylesheet" href="sprak.css">
-  <script defer src="script.js?v=48"></script>
+  <script defer src="script.js?v=50"></script>
   <script defer src="klisjemeter/ahaKlisjebibliotek.js"></script>
   <script defer src="klisjemeter/measure.js"></script>
   <script defer src="klisjemeter/page.js"></script>
@@ -17,10 +17,43 @@
 <body class="arkiv-side sprak-side">
   <div id="header-placeholder"><a class="avis-fallback-link" href="index.html">← Til Paradisavisa</a></div>
   <main id="hovedinnhold" class="arkiv-hoved">
-    <p class="arkiv-kategori"><a href="kultur.html">Kultur</a> / Språk</p>
+    <p class="arkiv-kategori"><a href="forskning.html">Forskning</a> / Språk</p>
     <h1>Språk og kommentar</h1>
-    <p class="arkiv-ingress">Ordene vi bruker, forestillingene de bærer og virkeligheten de får oss til å se. Vi undersøker samtidens språk – fra hverdagens klisjeer til maktens retorikk.</p>
-    <section class="sprak-felt" aria-labelledby="sprak-verktoy"><h2 id="sprak-verktoy">Språkverktøy og Nyhetsstats</h2><p>Paradisavisas analyser og AHA-fagregistrene samlet på ett sted. Biblioteklenkene åpner de opprinnelige tjenestene.</p><div class="sprak-grid">
+    <p class="arkiv-ingress">En metaseksjon om ordene, uttrykkene og fortellingene vi tenker med. Her samles avisens språkstoff, språklige funn fra AHA og undersøkelser av hvordan språk former offentligheten.</p>
+    <nav class="sprak-meta-nav" aria-label="Språkseksjonens innhold"><a href="#sprak-publisert">Artikler og kommentarer</a><a href="#sprak-funn">Språklige funn fra AHA</a><a href="#sprak-verktoy">Biblioteker og verktøy</a></nav>
+    <section class="sprak-felt" aria-labelledby="sprak-publisert">
+      <h2 id="sprak-publisert">Artikler og språkkommentarer</h2>
+      <div class="kategori-artikler-grid" id="sprakartikler-grid" aria-live="polite">
+        <p>Ingen publiserte språkartikler vises her før artikkelstrømmen er lastet.</p>
+      </div>
+      <noscript><p>Aktiver JavaScript for å se språkarkivet, eller gå til <a href="forskning.html">forskningsseksjonen</a>.</p></noscript>
+    </section>
+    <section class="sprak-felt" aria-labelledby="sprak-funn">
+      <h2 id="sprak-funn">Språklige funn fra AHA</h2>
+      <p>Redaksjonelt utvalg 31. desember 2026. Korte formidlinger med kildeversjon og oppgitt fagstatus; ikke en kopi av registrene.</p>
+      <h3>Ord og betydning</h3>
+      <div class="sprak-grid">
+        <article class="sprak-funn" data-aha-id="sp-02545"><h4>Nervevrak</h4><p>En metafor som kan uttrykke egen belastning, men som også kan redusere et annet menneske til en karakteristikk. Sammensatt av nerve og vrak.</p><p class="sprak-funn-kilde">Kildekontrollert i AHA 30.12.2026 · <a href="https://echonetaha.github.io/AHA-EchoNet/sprakbibliotek.html">Språkbiblioteket</a> · <a href="https://github.com/EchoNetAHA/AHA-EchoNet/blob/4e69d0f240e4157aecbc2b2769b4a7d6af2e0eb9/knowledge/sprakbibliotek/intake.nb.json">Kildeversjon</a> · <a href="https://naob.no/ordbok/nervevrak">NAOB</a></p></article>
+        <article class="sprak-funn" data-aha-id="sp-00001"><h4>A cappella</h4><p>Musikkens fagspråk: vokal musikk uten instrumentalt akkompagnement. Låneuttrykket viser hvordan et presist fagord kan erstatte en lengre beskrivelse.</p><p class="sprak-funn-kilde">Kildekontrollert i AHA 07.12.2026 · <a href="https://echonetaha.github.io/AHA-EchoNet/sprakbibliotek.html">Språkbiblioteket</a> · <a href="https://github.com/EchoNetAHA/AHA-EchoNet/blob/4e69d0f240e4157aecbc2b2769b4a7d6af2e0eb9/knowledge/sprakbibliotek/intake.nb.json">Kildeversjon</a> · <a href="https://ordbokene.no/bm/104">Bokmålsordboka</a></p></article>
+      </div>
+      <h3>Uttrykk og talemåter</h3>
+      <div class="sprak-grid">
+        <article class="sprak-funn" data-aha-id="kl-00079"><h4>Vi er alle i samme båt</h4><p>Uttrykket fremhever en felles situasjon. Det sier ikke i seg selv at alle har like stor risiko eller like mye myndighet.</p><p class="sprak-funn-kilde">Kildebelagt uttrykk; AHA-analyse i utkast · <a href="https://echonetaha.github.io/AHA-EchoNet/klisjebibliotek.html">Klisjébiblioteket</a> · <a href="https://github.com/EchoNetAHA/AHA-EchoNet/blob/4e69d0f240e4157aecbc2b2769b4a7d6af2e0eb9/knowledge/klisjebibliotek/nb.json">Kildeversjon</a> · <a href="artikler/2026-12-05-samme-bat-ulik-risiko-20261204.html">Les avisens analyse</a></p></article>
+        <article class="sprak-funn" data-aha-id="kl-00005"><h4>Sannheten ligger et sted i midten</h4><p>Et kompromiss kan gi praktisk mening uten at det dermed er det best dokumenterte svaret. Vurder belegg fremfor avstand mellom standpunkter.</p><p class="sprak-funn-kilde">Kildebelagt bruk; AHA-analyse i utkast · <a href="https://echonetaha.github.io/AHA-EchoNet/klisjebibliotek.html">Klisjébiblioteket</a> · <a href="https://github.com/EchoNetAHA/AHA-EchoNet/blob/4e69d0f240e4157aecbc2b2769b4a7d6af2e0eb9/knowledge/klisjebibliotek/nb.json">Kildeversjon</a> · <a href="artikler/2026-12-05-sannheten-ligger-ikke-i-midten-20261204.html">Les avisens analyse</a></p></article>
+      </div>
+      <h3>Retorikk og skrivekunst</h3>
+      <div class="sprak-grid">
+        <article class="sprak-funn" data-aha-id="kap-retorikk-4"><h4>Premisset som mangler</h4><p>Fra akademiets øvingsverksted: færre besøk på én ukedag er ikke alene et tilstrekkelig grunnlag for permanent nedleggelse. Et argument trenger en begrunnet forbindelse mellom premiss og konklusjon.</p><p class="sprak-funn-kilde">Konstruert øvingscase, ikke en nyhetshendelse · <a href="https://echonetaha.github.io/AHA-EchoNet/akademi/skrivekunst/aha.html#fag/retorikk">Skrivekunstakademiet</a> · <a href="https://github.com/EchoNetAHA/AHA-EchoNet/blob/4e69d0f240e4157aecbc2b2769b4a7d6af2e0eb9/akademi/skrivekunst/kapittelverksted/retorikk.js">Kildeversjon</a></p></article>
+        <article class="sprak-funn" data-aha-id="kap-retorikk-7"><h4>Tre lenker, ett opphav</h4><p>Flere artikler kan gjengi én og samme rapport. Det gjør dem ikke til flere uavhengige belegg. Et viktig skille for både skribenter og lesere.</p><p class="sprak-funn-kilde">Konstruert øvingscase, ikke empirisk funn · <a href="https://echonetaha.github.io/AHA-EchoNet/akademi/skrivekunst/aha.html#fag/retorikk">Skrivekunstakademiet</a> · <a href="https://github.com/EchoNetAHA/AHA-EchoNet/blob/4e69d0f240e4157aecbc2b2769b4a7d6af2e0eb9/akademi/skrivekunst/kapittelverksted/retorikk.js">Kildeversjon</a></p></article>
+      </div>
+      <h3>Begrepspar og tankemønstre</h3>
+      <div class="sprak-grid">
+        <article class="sprak-funn" data-aha-id="general:alltid_aldri"><h4>Alltid / aldri</h4><p>To ytterpunkter for hyppighet kan gjøre kritikk mer absolutt enn hendelsene tilsier. Spør hvilke konkrete tilfeller formuleringen bygger på.</p><p class="sprak-funn-kilde">Redaksjonell faglig forhåndsvisning · <a href="https://echonetaha.github.io/AHA-EchoNet/dikotomiatlas.html">Dikotomiatlaset</a> · <a href="https://github.com/EchoNetAHA/AHA-EchoNet/blob/4e69d0f240e4157aecbc2b2769b4a7d6af2e0eb9/knowledge/dikotomiatlas/updates/2026-12-20-v19/data/leksikon/sprak/dikotomiatlas/preview.json">Kildeversjon</a></p></article>
+        <article class="sprak-funn" data-aha-id="general:kjop_salg"><h4>Kjøpe / selge</h4><p>Ordene betegner samme handel sett fra ulike parter. Ikke alle språklige motsetninger er gjensidig utelukkende kategorier.</p><p class="sprak-funn-kilde">Redaksjonell faglig forhåndsvisning · <a href="https://echonetaha.github.io/AHA-EchoNet/dikotomiatlas.html">Dikotomiatlaset</a> · <a href="https://github.com/EchoNetAHA/AHA-EchoNet/blob/4e69d0f240e4157aecbc2b2769b4a7d6af2e0eb9/knowledge/dikotomiatlas/updates/2026-12-20-v19/data/leksikon/sprak/dikotomiatlas/preview.json">Kildeversjon</a></p></article>
+      </div>
+    </section>
+    <section class="sprak-felt" aria-labelledby="sprak-verktoy"><h2 id="sprak-verktoy">Biblioteker og analyseverktøy</h2><p>Paradisavisas analyser og AHA-fagregistrene samlet på ett sted. Biblioteklenkene åpner de opprinnelige tjenestene.</p><div class="sprak-grid">
+<section><h3><a href="https://echonetaha.github.io/AHA-EchoNet/skrivekunstakademiet.html">Skrivekunstakademiet</a></h3><p>Skrivekunst, retorikk, journalistikk og nærlesning.</p></section>
 <section><h3><a href="nyhetsstats.html">Nyhetsstats</a></h3><p>Statistikk og presseanalyse, med dokumenterte målinger og kildeutvalg.</p></section>
 <section><h3><a href="#sprak-klisjemeter">Klisjémeteret</a></h3><p>Mål klisjétetthet og undersøk treff i kontekst.</p></section>
 <section><h3><a href="https://echonetaha.github.io/AHA-EchoNet/dikotomiatlas.html">Dikotomiatlaset</a></h3><p>Motsetninger og enten–eller-tenkning. Fagregister i AHA; redaksjonell forhåndsvisning.</p></section>
@@ -149,13 +182,6 @@
           <div id="km-journeys" aria-live="polite">Laster …</div>
         </section>
       </div>
-    </section>
-    <section class="sprak-felt" aria-labelledby="sprak-publisert">
-      <h2 id="sprak-publisert">Publiserte språkartikler</h2>
-      <div class="kategori-artikler-grid" id="sprakartikler-grid" aria-live="polite">
-        <p>Ingen publiserte språkartikler vises her før artikkelstrømmen er lastet.</p>
-      </div>
-      <noscript><p>Aktiver JavaScript for å se språkarkivet, eller gå til <a href="kultur.html">kulturarkivet</a>.</p></noscript>
     </section>
     <section class="sprak-felt" aria-labelledby="sprak-stoff">
       <h2 id="sprak-stoff">Seksjonens faste stoffområder</h2>

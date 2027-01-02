@@ -55,9 +55,39 @@ const server=http.createServer((req,res)=>{
 });
 const check=(ok,what)=>{if(!ok){errors.push(what);console.error("AVVIK: "+what);}};
 // Språk er en offentlig underseksjon, men utkast skal ikke lekke inn i den.
+async function checkPsyko(page,base,label){
+  await page.goto(base+"/index.html",{waitUntil:"domcontentloaded"});
+  check(await page.locator("#forskningshjul #psyko").count()===1,label+": Psyko ligger ikke under Forskning");
+  check(await page.locator("#forskningshjul #sprak").count()===1,label+": Språk ligger ikke under Forskning");
+  check(await page.locator("#kulturhjul #sprak").count()===0,label+": Språk ligger fortsatt under Kultur");
+  await page.goto(base+"/forskning.html",{waitUntil:"domcontentloaded"});
+  check(await page.locator('main a[href="psyko.html"]').count()===1,label+": Forskning mangler Psyko-inngang");
+  check(await page.locator('main a[href="sprak.html"]').count()===1,label+": Forskning mangler Språk-inngang");
+  // Syntetiske kort brukes bare i en midlertidig nettleserrute. Utkast skal filtreres bort.
+  const feedURL="**/Psykohjul.json";
+  await page.route(feedURL,route=>route.fulfill({json:[
+    {title:"Syntetisk Psyko-test",url:"artikler/qa-psyko.html",excerpt:"Kun syntetisk nettlesertest",date:"2026-12-31"},
+    {title:"Ikke vis",url:"utkast/qa-psyko.html",date:"2026-12-31"}
+  ]}));
+  try {
+    await page.goto(base+"/psyko.html",{waitUntil:"domcontentloaded"});
+    const grid=page.locator('[data-artikkelkategori="psyko"]');
+    await grid.locator(".hjul-card").first().waitFor({timeout:12000});
+    check(await grid.locator(".hjul-card").count()===1,label+": Psyko filtrerer ikke utkast");
+    check(await grid.locator('a[href*="utkast/"]').count()===0,label+": utkastlekkasje fra Psyko");
+    check(await page.locator("main h1").textContent()==="Psyko",label+": feil Psyko-tittel");
+    const width=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth}));
+    check(width.width<=width.viewport+4,label+": horisontalt overløp i Psyko");
+  } finally { await page.unroute(feedURL); }
+}
 async function checkSprak(page,base,label){
-  const culture=JSON.parse(fs.readFileSync(path.join(root,"Kulturhjul.json"),"utf8"));
-  const published=culture.filter(x=>x?.seksjon==="sprak"&&/^artikler\/[a-z0-9-]+\.html$/.test(x.url||"")&&x.title);
+  // Språk er en metaseksjon: kontroller alle strømmer uten å flytte artikler.
+  const streams=["Kulturhjul.json","kommentarer.json","Nyhetshjul.json","Nyhetshjul2.json","Forskningshjul.json","Psykohjul.json","Sportshjul.json"];
+  const researchValid=vm.runInContext("isResearchArticle",notisKontekst);
+  const candidates=streams.flatMap(name=>JSON.parse(fs.readFileSync(path.join(root,name),"utf8")).filter(x=>name!=="Forskningshjul.json"||researchValid(x)))
+    .filter(x=>x?.seksjon==="sprak"&&/^artikler\/[a-z0-9-]+\.html$/.test(x.url||"")&&x.title)
+    .sort((a,b)=>String(b.date||"").localeCompare(String(a.date||"")));
+  const published=candidates.filter((item,index)=>candidates.findIndex(other=>other.url===item.url)===index);
   await page.goto(base+"/kultur.html",{waitUntil:"domcontentloaded"});
   check(await page.locator('a[href="sprak.html"]').count()>0,label+": inngang til Språk mangler");
   await page.goto(base+"/sprak.html",{waitUntil:"domcontentloaded"});
@@ -68,6 +98,8 @@ async function checkSprak(page,base,label){
     await grid.getByText("Ingen publiserte saker i denne kategorien ennå.",{exact:true}).waitFor({timeout:12000});
   }
   check(await grid.locator(".hjul-card").count()===published.length,label+": feil antall publiserte språkartikler");
+  const actual=await grid.locator("a.hjul-card").evaluateAll(cards=>cards.map(card=>card.href));
+  check(JSON.stringify(actual)===JSON.stringify(published.map(item=>base+"/"+item.url)),label+": språkarkivet har feil URL-er, duplikater eller sortering");
   check(await grid.locator('a[href*="utkast/"]').count()===0,label+": utkast lekket til offentlig språkseksjon");
   check(await page.locator("main h1").textContent()==="Språk og kommentar",label+": feil seksjonstittel");
   const sectionWidth=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth}));
@@ -100,7 +132,8 @@ async function checkSprak(page,base,label){
     await page.unroute(articleUrl);
   }
 
-  const drafts=artikkelkatalog.artikler.filter(a=>/^Kultur\s*·\s*Språk(?:\s*·|$)/i.test(a.kategori||"")&&a.status==="utkast");
+  const isLanguageEntry=a=>String(a.kategori||"").split(/[·/]/).some(part=>part.trim().toLowerCase()==="språk")||a.seksjon==="sprak";
+  const drafts=artikkelkatalog.artikler.filter(a=>isLanguageEntry(a)&&a.status==="utkast");
   for(const a of drafts){
     const response=await page.goto(base+"/"+a.artikkel,{waitUntil:"domcontentloaded"});
     check(response?.ok(),label+": utkast returnerte feil: "+a.id);
@@ -121,10 +154,13 @@ async function checkSprak(page,base,label){
     if(a===drafts[drafts.length-1])await page.screenshot({path:path.join(output,"sprak-siste-utkast-"+label+".png"),fullPage:true});
   }
   // Publiseringsstatus skal ikke føre til at artikkelen faller ut av testen.
-  // Bruk både artikkelkøen og den offentlige kulturstrømmen som fasit.
-  const publicEntries=artikkelkatalog.artikler.filter(a=>/^Kultur\s*·\s*Språk(?:\s*·|$)/i.test(a.kategori||"")&&a.status==="publisert");
-  check(new Set(published.map(a=>a.url)).size===published.length,label+": duplisert språklenke i Kulturhjul");
-  check(publicEntries.length===published.length,label+": artikkelkø og språkstrøm har ulikt antall publiserte saker");
+  // Både eldre artikkelkø og nytt offentlig register er autoritative for språkstoff,
+  // uavhengig av primærsjanger (Kultur, Kommentar, Psyko osv.).
+  const publicRegister=JSON.parse(fs.readFileSync(path.join(root,"redaksjon/publisert.json"),"utf8"));
+  const publicEntries=[...artikkelkatalog.artikler,...publicRegister.artikler].filter(a=>isLanguageEntry(a)&&a.status==="publisert");
+  const registeredUrls=publicEntries.map(a=>a.publisert_url).sort();
+  check(new Set(registeredUrls).size===registeredUrls.length,label+": duplisert språklenke i publiseringsregistrene");
+  check(JSON.stringify(registeredUrls)===JSON.stringify(published.map(a=>a.url).sort()),label+": publiseringsregistrene og språkstrømmene har ulike artikkel-URL-er");
   for(const a of publicEntries){
     check(a.publisert===true&&a.godkjent===true&&a.faktasjekk==="godkjent",label+": ugyldig publiseringsstatus: "+a.id);
     check(published.some(x=>x.url===a.publisert_url&&x.title===a.tittel),label+": språkartikkel mangler i offentlig strøm: "+a.id);
@@ -1169,6 +1205,7 @@ async function run(){
         check((await page.locator("figure.av-hovedbilde figcaption").innerText()).includes("Peter Mydske/Stortinget"),label+": kreditering");
       }
       await checkSprak(page,base,label);
+      await checkPsyko(page,base,label);
       // Én løpende artikkelkø. Ingen mandag/onsdag/fredag-utgaver.
       await page.goto(base+"/utkast/index.html",{waitUntil:"domcontentloaded"});
       await page.locator(".katalog .sak").first().waitFor({timeout:12000});
@@ -1204,6 +1241,7 @@ async function run(){
     await ipad.route("https://fonts.googleapis.com/**",route=>route.abort());
     await ipad.route("https://fonts.gstatic.com/**",route=>route.abort());
     await checkSprak(ipadPage,base,"ipad");
+    await checkPsyko(ipadPage,base,"ipad");
     await ipad.close();
 
     const nojs=await browser.newContext({viewport:{width:390,height:844},javaScriptEnabled:false});

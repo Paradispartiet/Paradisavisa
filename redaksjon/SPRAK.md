@@ -1,6 +1,6 @@
 # Språkredaksjonen – arbeidsflyt
 
-Språk er en fast underseksjon av Kultur. Den har fem stoffområder: språkartikler, språkkommentarer, klisjébiblioteket, Klisjémeteret og språklige avdekkinger.
+Språk er en fast underseksjon av Forskning. Den har fem stoffområder: språkartikler, språkkommentarer, klisjébiblioteket, Klisjémeteret og språklige avdekkinger.
 
 ## Arbeidsruting under overgangen
 
@@ -14,7 +14,7 @@ For hvert utvalg registreres ID, kildeversjon (commit), kontrollstatus, valgt sj
 
 ## Klisjémeteret – fast redaksjonell satsing
 
-Klisjémeteret hører til Kultur → Språk. Formålet er å synliggjøre klisjebruk i offentligheten, med særlig oppmerksomhet på artikler og medier med høy dokumentert klisjétetthet. AHA skal levere den felles analysemotoren og et versjonert, kanonisk bibliotek; avisen publiserer selvstendige redaksjonelle vurderinger.
+Klisjémeteret hører til Forskning → Språk. Formålet er å synliggjøre klisjebruk i offentligheten, med særlig oppmerksomhet på artikler og medier med høy dokumentert klisjétetthet. AHA skal levere den felles analysemotoren og et versjonert, kanonisk bibliotek; avisen publiserer selvstendige redaksjonelle vurderinger.
 
 - Registrer originaladresse, medium, dato, sjanger, forfatter der kjent, analysetidspunkt, avgrensning og bibliotek-/motorversjon. Analyser brødtekst uten navigasjon, annonser og relaterte saker.
 - Marker uttrykk i korte, nødvendige sitater med lenke til originalen. Ikke republiser hele eksterne artikler uten tillatelse. Skill journalistens egen tekst fra gjengitte sitater og intervjuobjekters ord.
@@ -44,7 +44,7 @@ V1 importerer en avledet, ikke-redigerbar distribusjonskopi fra [AHA-revisjon 7e
 
 ## Klisjétidslinjen – V1
 
-Egen del under Kultur → Språk. `klisjemeter/timeline.json` har 17 daterte punkter fordelt på åtte epoker, med 14 stabile AHA-ID-er. Skill ordrett belegg, variant, beslektet form, tradisjon og omstridt datering. Ikke tolk kildeår som opphav, første norske bruk eller tidspunkt for klisjéstatus. Historiske sitater er ofte kontrollert via ordbok eller sekundærkilde, ikke originalutgave. Wessels dikt har motstridende årstall i SNL og NAOB, begge vises. Én oppføring kan ha flere historiske punkter. Epokefilter gir kronologisk visning; utvalget er ikke frekvensstatistikk.
+Egen del under Forskning → Språk. `klisjemeter/timeline.json` har 17 daterte punkter fordelt på åtte epoker, med 14 stabile AHA-ID-er. Skill ordrett belegg, variant, beslektet form, tradisjon og omstridt datering. Ikke tolk kildeår som opphav, første norske bruk eller tidspunkt for klisjéstatus. Historiske sitater er ofte kontrollert via ordbok eller sekundærkilde, ikke originalutgave. Wessels dikt har motstridende årstall i SNL og NAOB, begge vises. Én oppføring kan ha flere historiske punkter. Epokefilter gir kronologisk visning; utvalget er ikke frekvensstatistikk.
 
 ## Klisjétidslinjen – V2
 
