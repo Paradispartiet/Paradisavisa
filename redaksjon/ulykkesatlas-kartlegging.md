@@ -1,6 +1,6 @@
 # Ulykkesatlas under Oslo U
 
-Gjeldende status: 62 hendelser etter runde 2027-01-01-h. Tidligere runder nedenfor beholdes som historikk.
+Gjeldende status: 72 hendelser etter runde 2027-01-02-a. Tidligere runder nedenfor beholdes som historikk.
 
 Kartleggingsrunde 2026-12-31-a. 11 nye hendelser; 14 totalt. Tidsrom i utvalget: 1858–2024. Publisert register: data/ulykkesatlas.json.
 
@@ -223,3 +223,23 @@ VGs daterte melding 11.07.2016 dokumenterer kollisjon i Vogts gate / Christian M
 ### 2027-01-01-h · Tre banehendelser
 
 Oslo S 27.02.2012, Aker stasjon 10.03.2015 og Nyland–Alnabru 05.10.2015 er dokumentert fra SHKs nettsider (Bane 2013/03, 2016/03 og 2016/05). Aker har uttrykkelig ingen personskader; øvrige personskadetall er ikke fastsatt. Signalhendelsen ved Oslo S omtales ikke som kollisjon. To alvorlige hendelser og én ulykke er registrert med hver sin identitet. Lesedybden er nettsider og tilrådinger, ikke fulle PDF-er. Kildeoversikten har nå 18 rapporter. Ingen endring i statistikk eller risikorater.
+
+
+### 2027-01-02-a · Samlet gjennomgang av ti banehendelser
+
+Ti nye hendelser fra 2010–2017. Samtlige nye rapportnettsider og tilgjengelige tilrådinger er lest; PDF-er er ikke gjennomlest. Rapportoversikten er utvidet fra 18 til 28.
+
+- 2013-07-05 · Dødsulykke mellom plattform og tog på Høyenhall · Bane 2014/04
+- 2013-01-09 · Skift kolliderte med lokomotiv på Alnabru · Bane 2014/01
+- 2014-02-09 · Fotgjenger omkom ved Steinerud planovergang · Bane 2015/02
+- 2012-05-31 · Arbeidstog kjørte opp sporveksel på Godlia · Bane 2013/04
+- 2017-02-02 · Dødsulykke mellom plattform og tog på Holstein · Bane 2018/01
+- 2016-10-10 · Fall ved avstigning og strømskade på Romsås · Bane 2017/06
+- 2013-05-17 · To trikker kolliderte på Sørli · Bane 2014/02
+- 2012-09-14 · Skiftemaskin traff containervogner på Alnabru · Bane 2013/06
+- 2010-12-01 · T-banetog sporet av ved Tøyen · Bane 2011/10
+- 2010-09-19 · Ubemannet pakkmaskin rullet på Slemdal · Bane 2011/07
+
+Sørli: 18 med skader og/eller smerter holdes som egen tekstopplysning, og tre legevaktbesøk omklassifiseres ikke til sykehuspasienter. Romsås: to skadde, men bare rullestolbrukerens skadegrad er angitt som lett. Godlia og Tøyen har uttrykkelig bare materielle skader. Høyenhall og Holstein kan begge filtreres under Fall uten dobbeltregistrering. Kildeutvalget gir ingen representativ hendelsesfrekvens.
+
+Rapportlisten side 4 er gjennomgått for geografiske kandidater, men er ikke et komplett Oslo-uttrekk av hele arkivet. Temarapporter er ikke blitt enkelthendelser. Drammen og Finneid er utelatt som utenfor Oslo. Klassifisering og datogrunnlag gjøres synlige i både statisk og interaktiv visning.

@@ -4,7 +4,7 @@ Eget løpende arbeidsspor under Oslo U i Paradisavisa. Første versjon og andre 
 
 ## Formål og ramme
 
-Kart og tidslinje over dokumenterte hendelser innenfor dagens Oslo, inkludert historiske Kristiania og Aker. Rammen er 1827–2026. Registeret har nå 42 hendelser i 41 saksforløp (11 + 6 + 5 + 4 + 4 + 4 + 4 + 4 hendelser); det er ikke full dekning av perioden. Tidligste hendelse er nå Torvslaget 17. mai 1829.
+Kart og tidslinje over dokumenterte hendelser innenfor dagens Oslo, inkludert historiske Kristiania og Aker. Rammen er 1827–2026. Registeret har nå 50 hendelser i 48 saksforløp (42 tidligere + 8 nye hendelser); det er ikke full dekning av perioden. Tidligste hendelse er nå Torvslaget 17. mai 1829.
 
 Hendelser har varig ID og caseId. Hendelsestid holdes adskilt fra rettsoppfølging i timeline og legal. Fremtidige artikler skal kobles til samme caseId, slik at en sak kan følges gjennom flere artikler uten å registrere hovedhendelsen på nytt.
 
@@ -100,3 +100,30 @@ Diskontobanken: SSBs artikkel av Espen Søbye i Samfunnsspeilet 1/1999 beskriver
 Sammenligning av NBs åpne podkastmanus og Gunnar Bolstads åpne artikkel i VårtOslo avdekket ulike opplysninger: NB oppgir Akersgata 37 og høsten 1910, Bolstad 73 B og 1911. Butikkens tidligere områdebetegnelse er erstattet med et uttrykkelig usikkert gatepunkt. Koordinaten beholdes som generelt Akersgata-punkt, ikke verifisert butikkadresse. Ingen ny hendelse er opprettet; varig ID og søkeperioden 1910–1911 beholdes. Startåret i sakshistorien viser begge opplysninger.
 
 Neste kontroll er historiske adressebøker og samtidige avisfaksimiler. Ingen av de motstridende husnumrene velges før det finnes bedre dokumentasjon. Dommen i januar 1912 står fortsatt som separat rettsoppfølging. Antall er uendret: 42 hendelser i 41 saksforløp.
+
+## Storbolk – 2. januar 2027
+
+Åtte nye hendelser: Thrane til Botsfengselet 1855, Meinertz-affæren 1859, Onsumslaget 1878, aulabrannen og studentaksjonen 1943, moskébombingen 1985, kapellbrannen 1992 og Nygaard-attentatet 1993. Kildenes lesedato er 02.01.2027. Historiske kildeutsagn holdes adskilt fra dagens saksstatus.
+
+Universitetshendelsene deler caseId universitetet-1943 som historisk forløp. Dette tilskriver ikke de arresterte studentene ansvar for brannen. Aulabrannens gjerningsansvar og motiv er usikkert i den brukte SNL-kilden. Thrane-punktet viser soning i 1855, ikke arrestasjon eller historisk høyesterettsadresse. Meinertz har bare kjent gate; Onsumspunktet viser første samlingsområde, ikke hele Kampen-konflikten. Alle kartpunkter er omtrentlige.
+
+Moskébombingen er omtalt i en offentlig handlingsplan; dommen er ikke gjennomgått. Holmenkollen-kilden LB-1998-883 er sivil erstatningsrett, ikke en ny straffedom. Nygaards henleggelse fra våren 2024 kan ikke stå som siste registrerte status: Forleggerforeningen omtaler omgjøring og videre etterforskning i august 2024. Senere etterforskningsutfall er ikke registrert. Privat åsted får bare bypunkt.
+
+Ingen bilder, lyd eller film kopieres. Det er fortsatt store kronologiske og geografiske hull. Renoir-tyveri i Oslo 1985 ble ikke dokumentert og er ikke lagt inn; Paris-kuppet samme år skal ikke blandes inn.
+
+### Dekningskontroll etter storbolken
+
+Oppføringene telles etter startår, slik at én periode ikke dobbelttelles. Dette er produksjonsdekning, ikke kriminalstatistikk.
+
+| Periode | Registrerte hendelser |
+|---|---:|
+| 1827–1851 | 3 |
+| 1852–1876 | 5 |
+| 1877–1901 | 5 |
+| 1902–1926 | 4 |
+| 1927–1951 | 9 |
+| 1952–1976 | 5 |
+| 1977–2001 | 13 |
+| 2002–2026 | 6 |
+
+Alle 42 tidligere oppføringer er bevart. Neste eldre kildearbeid bør særlig prioritere 1827–1851 og 1902–1926, samt stedfeste bypunkter uten å velge mellom motstridende adresser uten dokumentasjon.

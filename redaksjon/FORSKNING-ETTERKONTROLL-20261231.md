@@ -9,7 +9,7 @@ Arbeidsliste, ikke en godkjenning. Åtte eksisterende poster i Forskningshjul ma
 | [Tap av persepsjoner](../artikler/2026-12-31-tap-av-persepsjoner.html) | 2 | `essay` | Kildekontroll utført og datamellombilde lagt inn (V10); Sjanger og seksjon må avklares; Individuelt kvalitetskort |
 | [Monopoliserte sosiale rom](../artikler/2026-12-31-monopoliserte-sosiale-rom.html) | 2 | `analyse` | Ni kilder gjennomgått, nytt modellmellombilde (V11); Sluttkontroll; Individuelt kvalitetskort |
 | [Kjedsomhetens forsvinning](../artikler/2026-12-30-kjedsomhetens-forsvinning.html) | 2 | `essay` | Åtte kilder, sjangerarbeid, utvidet tekst og KI-mellombilde (V12); Sluttkontroll; Individuelt kvalitetskort |
-| [Musikk som følelsesmessig stabilisator](../artikler/2026-12-30-musikk-som-folelsesmessig-stabilisator.html) | 1 | `forskningsformidling` | Selvstendig mellombilde; Faglig etterkontroll; Individuelt kvalitetskort |
+| [Musikk som følelsesmessig stabilisator](../artikler/2026-12-30-musikk-som-folelsesmessig-stabilisator.html) | 2 | `forskningsformidling` | Tolv kilder, AHA-sjangerarbeid, utvidelse og KI-mellombilde (V13); Sluttkontroll; Individuelt kvalitetskort |
 | [Monokultur og amerikanisering](../artikler/2026-12-30-monokultur-og-amerikanisering.html) | 1 | `essay` | Selvstendig mellombilde; Sjanger og seksjon må avklares; Individuelt kvalitetskort |
 | [Meritokratiets dom](../artikler/2026-12-30-meritokratiets-dom.html) | 1 | `essay` | Selvstendig mellombilde; Sjanger og seksjon må avklares; Individuelt kvalitetskort |
 
@@ -30,3 +30,7 @@ Fem poster bruker `essay`, som ikke er en gyldig forskningstype i gjeldende mask
 Listen gjelder opprinnelige åtte poster. V9-kontrollen viste også en ny uregistrert essaypost fra main, «Hverdagslivets kompleksitet». Parallelle nye poster vurderes separat; ingen automatisk godkjenning.
 
 V10-artikkelkontrollen registrerte også «Når lovverket skaper en kunstig virkelighet» og «Sirkulasjon av nyhetstema» fra parallelt arbeid. De er ikke godkjent gjennom denne etterkontrollen.
+
+- [Musikk som følelsesmessig stabilisator – arbeidskort og etterkontroll](etterkontroll/musikk-som-folelsesmessig-stabilisator-20270102.md): vitenskapelig forklaring, tolv kilder (én ny), selvstendig KI-illustrasjon. Ingen registrerings- eller publiseringsgodkjenning.
+
+Parallelle endringer i main etter V12 omfatter fire nye forskningsposter; de er ikke omfattet av de opprinnelige åtte kandidatene, og får ingen automatisk godkjenning.
