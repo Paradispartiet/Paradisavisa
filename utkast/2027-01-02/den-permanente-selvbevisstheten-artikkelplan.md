@@ -7,7 +7,7 @@ Arbeidstittel: Den permanente selvbevisstheten
 
 ## 1. Sakstre og undersøkelsesobjekt
 
-Hovedspørsmål: Hva skjer med deltakelsen i en situasjon når mennesket samtidig må betrakte og vurdere sin egen deltakelse? Undersøk hvordan oppmerksomhet mot eget fremtreden kan oppstå både fra egne forventninger, faktiske sosiale sanksjoner og teknisk utforming. Tittelen er en essayistisk problemformulering, ikke en målt historisk utvikling eller påstand om at alle er kontinuerlig selvbevisste.
+Hovedspørsmål: Hva skjer med deltakelsen i en situasjon når mennesket samtidig må betrakte og vurdere sin egen deltakelse? Undersøk hvordan oppmerksomhet mot egen fremtreden kan oppstå både fra egne forventninger, faktiske sosiale sanksjoner og teknisk utforming. Tittelen er en essayistisk problemformulering, ikke en målt historisk utvikling eller påstand om at alle er kontinuerlig selvbevisste.
 
 Avgrensning mot de foregående sakene: De stive ansiktene undersøker uttrykk og lesning av andre; Den påtvungne munterheten undersøker krav til følelsesuttrykk; denne teksten undersøker observatørrollen overfor en selv. Den skal ikke bli en generell kritikk av sosiale medier eller en diagnose av samtiden.
 
