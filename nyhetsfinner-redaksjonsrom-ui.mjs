@@ -66,6 +66,15 @@ function render(){
  const section=$("room-edit");
  const title=el("h2",draftTitle(d));title.id="room-current-title";
  section.append(el("div",String(d.category||"Arbeidsutkast")+" · "+String(d.format||"artikkel")),title,el("p","Faktasjekk kreves · ikke publisert"));
+ if(d.researchPlan){
+  const rp=d.researchPlan,box=el("section","");box.className="room-source";box.append(el("h3","Importert saksplan"),el("p","Sak: "+rp.caseTitle),el("p","Planlagt bidrag: "+rp.contribution));
+  const parents=Array.isArray(rp.parents)?rp.parents:[];
+  box.append(el("p","Bygger på: "+(parents.length?parents.join(", "):"selvstendig inngang")));
+  box.append(el("p","Fagreferanser (må kontrolleres): "+[...(Array.isArray(rp.fieldIds)?rp.fieldIds:[]),...(Array.isArray(rp.subfieldIds)?rp.subfieldIds:[]),rp.caseTypeId].filter(v=>typeof v==="string").join(" · ")));
+  box.append(el("p","Planlagt sjanger: "+rp.genre+" · Forløp: "+rp.rhythm));
+  box.append(el("p","Artikkelplanen er ikke en kilde. Kontroller fagreferanser og legg til dokumentert kildegrunnlag før redaksjonell vurdering."));
+  section.append(box);
+ }
  const priorityLabel=el("label","Prioritet"),priority=el("select","");priority.id="room-priority";
  for(const [key,name] of Object.entries(priorityLabels)){const option=el("option",name);option.value=key;priority.append(option);}
  priority.value=draftPriority(d);priority.onchange=()=>{try{session.prioritize(d.id,priority.value);changed();}catch(e){priority.value=draftPriority(currentDraft());status(e.message);}};priorityLabel.append(priority);section.append(priorityLabel);

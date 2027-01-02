@@ -25,6 +25,8 @@ jobs:
           node-version: '22'
       - name: Valider enkeltartikler, bilder og nyhetsstrømmer
         run: node scripts/valider-artikler.cjs
+      - name: Test sakshistorie, saksplanimport og forskningsvisning
+        run: node --test tests/saksregister.test.mjs tests/nyhetsfinner-saksplan.test.mjs tests/forskning.test.cjs
       - name: Test sju originale redaksjonelle bilder og korrekt kategori
         run: node --test scripts/sju-artikkelbilder.test.cjs
       - name: Kontroller at alle artikkelsider har felles header og fungerende meny

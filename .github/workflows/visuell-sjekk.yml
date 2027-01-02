@@ -39,6 +39,8 @@ jobs:
         run: node scripts/levende-artikkel-browser.cjs
       - name: Test original HTTPS-mediekontrollside på mobil og iPad-størrelse
         run: node scripts/radio/https_media_probe_browser.cjs
+      - name: Test sakstre på mobil, iPad, PC, tastatur og uten JavaScript
+        run: node scripts/sakshistorie-browser.cjs
       - name: Behold skjermbilder også ved feil
         if: always()
         uses: actions/upload-artifact@v4

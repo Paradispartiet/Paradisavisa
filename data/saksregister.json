@@ -1,0 +1,74 @@
+{
+  "schema": "paradisavisa.saksregister.v1",
+  "demo": false,
+  "cases": [
+    {
+      "id": "byens-fellesrom",
+      "title": "Byens fellesrom",
+      "type": "serial",
+      "status": "active",
+      "summary": "En temaserie om gratis opphold, kjøpspress og fellesrom i byen. Analysen og den politiske visjonen fra 27. desember samles i en senere drøfting av adgang, drift og sosial kapasitet. Koblingene viser tematisk videreutvikling, ikke uavhengig bekreftelse eller et dokumentert hendelsesforløp. Feltarbeid og utprøving gjenstår.",
+      "questions": [
+        "Hvor kan to personer faktisk sitte sammen uten kjøp, booking eller medlemskap på kveldstid?",
+        "Hvilke adgangsvilkår og åpningstider gjelder i praksis?",
+        "Hva vil drift og utvidet tilgjengelighet koste?"
+      ],
+      "followUp": null,
+      "events": [],
+      "articles": [
+        {
+          "id": "tvunget-inn-i-konsumerismen",
+          "title": "Tvunget inn i konsumerismen",
+          "agency": "Paradisavisa",
+          "published": "2026-12-27",
+          "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-12-27-tvunget-inn-i-konsumerismen.html",
+          "parents": [],
+          "contribution": "Forskningsbasert analyse som formulerer indirekte kjøpspress som en hypotese og peker på behovet for feltarbeid.",
+          "revisions": [
+            {
+              "date": "2027-01-02",
+              "type": "update",
+              "note": "Sakstilknytning og historieboks lagt til."
+            }
+          ]
+        },
+        {
+          "id": "byen-under-tak",
+          "title": "Byen under tak",
+          "agency": "Paradisavisa",
+          "published": "2026-12-27",
+          "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-12-27-byen-under-tak.html",
+          "parents": [],
+          "contribution": "Politisk visjon om sammenhengende fellesrom, aktiviteter og værbeskyttede forbindelser. Kostnader og teknisk gjennomførbarhet er ikke utredet. Samme publiseringsdato gir ikke grunnlag for å fastsette en innbyrdes rekkefølge.",
+          "revisions": [
+            {
+              "date": "2027-01-02",
+              "type": "update",
+              "note": "Sakstilknytning og historieboks lagt til."
+            }
+          ]
+        },
+        {
+          "id": "monopoliserte-sosiale-rom",
+          "title": "Monopoliserte sosiale rom",
+          "agency": "Paradisavisa",
+          "published": "2026-12-31",
+          "url": "https://paradispartiet.github.io/Paradisavisa/artikler/2026-12-31-monopoliserte-sosiale-rom.html",
+          "parents": [
+            "tvunget-inn-i-konsumerismen",
+            "byen-under-tak"
+          ],
+          "contribution": "Viser uttrykkelig til begge tidligere artikler og videreutvikler temaet med forslag om varmestuer, driftsmodeller og gratis sitteplasstimer. Eksempelregnestykkene er ikke feltmålinger.",
+          "revisions": [
+            {
+              "date": "2027-01-02",
+              "type": "update",
+              "note": "Sakstilknytning og historieboks lagt til. Kildeplassering, kvalitetsdokumentasjon og forklaringsfigur samordnet."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "standalone": []
+}
