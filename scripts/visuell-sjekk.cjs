@@ -56,8 +56,12 @@ const server=http.createServer((req,res)=>{
 const check=(ok,what)=>{if(!ok){errors.push(what);console.error("AVVIK: "+what);}};
 // Språk er en offentlig underseksjon, men utkast skal ikke lekke inn i den.
 async function checkSprak(page,base,label){
-  const culture=JSON.parse(fs.readFileSync(path.join(root,"Kulturhjul.json"),"utf8"));
-  const published=culture.filter(x=>x?.seksjon==="sprak"&&/^artikler\/[a-z0-9-]+\.html$/.test(x.url||"")&&x.title);
+  const sourceNames=["Kulturhjul.json","kommentarer.json","Nyhetshjul.json","Nyhetshjul2.json","Forskningshjul.json"];
+  const isResearchArticle=vm.runInContext("isResearchArticle",notisKontekst);
+  const marked=sourceNames.flatMap(name=>JSON.parse(fs.readFileSync(path.join(root,name),"utf8"))
+    .filter(x=>x?.seksjon==="sprak"&&/^artikler\/[a-z0-9-]+\.html$/.test(x.url||"")&&x.title)
+    .filter(x=>name!=="Forskningshjul.json"||isResearchArticle(x)));
+  const published=[...new Map(marked.map(x=>[x.url,x])).values()];
   await page.goto(base+"/kultur.html",{waitUntil:"domcontentloaded"});
   check(await page.locator('a[href="sprak.html"]').count()>0,label+": inngang til Språk mangler");
   await page.goto(base+"/sprak.html",{waitUntil:"domcontentloaded"});
@@ -67,7 +71,12 @@ async function checkSprak(page,base,label){
   }else{
     await grid.getByText("Ingen publiserte saker i denne kategorien ennå.",{exact:true}).waitFor({timeout:12000});
   }
-  check(await grid.locator(".hjul-card").count()===published.length,label+": feil antall publiserte språkartikler");
+  const rendered=await grid.locator(".hjul-card").evaluateAll(cards=>cards.map(card=>card.getAttribute("href")));
+  check(rendered.length===published.length,label+": feil antall publiserte språkartikler");
+  check(new Set(rendered).size===rendered.length&&published.every(x=>rendered.includes(base+"/"+x.url)),label+": språkarkivet mangler artikkel eller har duplikater");
+  const findings=await page.locator("article.sprak-funn").evaluateAll(cards=>cards.map(card=>card.dataset.ahaId));
+  check(findings.length>=14&&new Set(findings).size===findings.length,label+": AHA-funn mangler eller er duplisert");
+  check(await page.locator("article.sprak-funn a[href*='/blob/']").count()===findings.length,label+": AHA-funn mangler kildeversjon");
   check(await grid.locator('a[href*="utkast/"]').count()===0,label+": utkast lekket til offentlig språkseksjon");
   check(await page.locator("main h1").textContent()==="Språk og kommentar",label+": feil seksjonstittel");
   const sectionWidth=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth}));
@@ -121,10 +130,11 @@ async function checkSprak(page,base,label){
     if(a===drafts[drafts.length-1])await page.screenshot({path:path.join(output,"sprak-siste-utkast-"+label+".png"),fullPage:true});
   }
   // Publiseringsstatus skal ikke føre til at artikkelen faller ut av testen.
-  // Bruk både artikkelkøen og den offentlige kulturstrømmen som fasit.
-  const publicEntries=artikkelkatalog.artikler.filter(a=>/^Kultur\s*·\s*Språk(?:\s*·|$)/i.test(a.kategori||"")&&a.status==="publisert");
-  check(new Set(published.map(a=>a.url)).size===published.length,label+": duplisert språklenke i Kulturhjul");
-  check(publicEntries.length===published.length,label+": artikkelkø og språkstrøm har ulikt antall publiserte saker");
+  // Sammenhold den historiske artikkelkøen med de fem offentlige strømmer.
+  const publicEntries=artikkelkatalog.artikler.filter(a=>/^(?:Kultur|Kommentar|Forskning)\s*·\s*Språk(?:\s*·|$)/i.test(a.kategori||"")&&a.status==="publisert");
+  check(publicEntries.every(a=>published.some(x=>x.url===a.publisert_url)),label+": en publisert språkartikkel fra artikkelkøen mangler");
+  // Andre offentlige strømmer kan ha artikler registrert utenfor den historiske køen.
+  // Valider-artikler.cjs kontrollerer deres kvalitetsregister separat; denne testen verifiserer faktiske kort og artikler.
   for(const a of publicEntries){
     check(a.publisert===true&&a.godkjent===true&&a.faktasjekk==="godkjent",label+": ugyldig publiseringsstatus: "+a.id);
     check(published.some(x=>x.url===a.publisert_url&&x.title===a.tittel),label+": språkartikkel mangler i offentlig strøm: "+a.id);
