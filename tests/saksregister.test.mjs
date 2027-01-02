@@ -18,7 +18,8 @@ test('production pilot has explicit thematic parents and no invented events', ()
   assert.equal(c.articles.length, 3);
   assert.equal(caseGraph(c).edges.length, 2);
   assert.equal(c.events.length, 0);
-  assert.ok(c.articles.every(a => a.revisions.length === 0));
+  assert.ok(c.articles.every(a => a.revisions.length === 1 && a.revisions[0].date === '2027-01-02' && a.revisions[0].type === 'update'));
+  assert.match(c.articles.find(a => a.id === 'monopoliserte-sosiale-rom').revisions[0].note, /forklaringsfigur/);
   assert.deepEqual(articleContext(d, c.id, 'monopoliserte-sosiale-rom').parents.map(a => a.id), ['tvunget-inn-i-konsumerismen', 'byen-under-tak']);
   assert.match(c.summary, /tematisk videreutvikling/);
   assert.throws(() => validateRegistry(fixture()), /Demodata/);

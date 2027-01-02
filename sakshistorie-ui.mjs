@@ -117,6 +117,10 @@ async function mount(root) {
 }
 if (typeof document !== 'undefined') {
   for (const root of document.querySelectorAll('[data-sakshistorie]')) {
-    mount(root).catch(() => { root.replaceChildren(); el('p', 'Sakshistorien kunne ikke lastes. Prøv igjen senere.', root); });
+    mount(root).catch(() => {
+      // Article fallbacks must remain usable when the shared registry is unavailable.
+      if (!root.dataset.artikkelId) root.replaceChildren();
+      el('p', 'Sakshistorien kunne ikke lastes. Prøv igjen senere.', root);
+    });
   }
 }

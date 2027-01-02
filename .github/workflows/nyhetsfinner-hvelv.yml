@@ -3,6 +3,8 @@ on:
   pull_request:
     paths:
       - 'nyhetsfinner-hvelv.mjs'
+      - 'nyhetsfinner-saksplan.mjs'
+      - 'tests/nyhetsfinner-saksplan.test.mjs'
       - 'nyhetsfinner-redaksjonsrom*'
       - 'nyhetsfinner.html'
       - 'tests/nyhetsfinner-redaksjonsrom*'
@@ -34,7 +36,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test tests/nyhetsfinner-hvelv.test.mjs tests/nyhetsfinner-redaksjonsrom.test.mjs
+      - run: node --test tests/nyhetsfinner-hvelv.test.mjs tests/nyhetsfinner-redaksjonsrom.test.mjs tests/nyhetsfinner-saksplan.test.mjs
       - name: Isolated Postgres access and version tests
         env:
           PGPASSWORD: test-only

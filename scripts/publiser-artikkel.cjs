@@ -67,7 +67,7 @@ const feed=/^forskning\b/.test(category)?"Forskningshjul.json":
  /kultur|film|musikk|scenekunst/.test(category)?"Kulturhjul.json":
  /sport|idrett/.test(category)?"Sportshjul.json":
  /kommentar|mening/.test(category)?"kommentarer.json":"Nyhetshjul.json";
-if(feed==="Forskningshjul.json" && (!["forskningsformidling","analyse","hypotese","egen-undersokelse"].includes(a.forskningstype)|| !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(a.forskningsid||""))) stop("Forskningsartikkelen mangler sjanger eller forsknings-ID");
+if(feed==="Forskningshjul.json" && (!["forskningsformidling","analyse","hypotese","egen-undersokelse","essay"].includes(a.forskningstype)|| !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(a.forskningsid||""))) stop("Forskningsartikkelen mangler sjanger eller forsknings-ID");
 // Innenriks/Utenriks er redaksjonell merking, ikke gjetting fra overskriften.
 if(["Nyhetshjul.json","Nyhetshjul2.json"].includes(feed) && !["innenriks","utenriks"].includes(a.geografi))
  stop("Nyhetsartikkelen må ha geografi: innenriks eller utenriks");
