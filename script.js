@@ -1330,6 +1330,7 @@ function daysSincePublished(date) {
 const researchLabels = Object.freeze({
   forskningsformidling:"Forskningsformidling",
   analyse:"Forskningsanalyse",
+  essay:"Forskningsessay",
   hypotese:"Hypotese",
   "egen-undersokelse":"Egen undersøkelse"
 });

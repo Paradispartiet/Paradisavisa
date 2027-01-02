@@ -53,3 +53,10 @@ test("SoMe: nye forskningssaker registreres én gang, ikke ved flytting",()=>{
  assert.equal(first.length,1);assert.equal(first[0].category,"Forskning");
  assert.equal(diffFeeds({"Kulturhjul.json":[fixture]},{"Forskningshjul.json":[fixture]},reader).length,0);
 });
+
+test("Forskningsessay vises med riktig merke uten å godta ukjente typer",async()=>{
+ const essay={...fixture,forskningstype:"essay"};
+ const {c,grid,archive}=context([essay,{...fixture,forskningstype:"ukjent"}]);
+ await vm.runInContext("loadForskningshjul();",c);vm.runInContext("loadCategoryArchive();",c);await settle();
+ for(const container of [grid,archive]){const cards=container.children.filter(x=>x.className==="hjul-card");assert.equal(cards.length,1);assert.equal(cards[0].children.find(x=>x.className==="forskningsmerke").textContent,"Forskningsessay");}
+});
