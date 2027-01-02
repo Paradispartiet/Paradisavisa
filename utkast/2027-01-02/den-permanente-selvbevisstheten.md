@@ -34,7 +34,7 @@ Dette betyr ikke at ingen legger merke til oss. Det betyr heller ikke at den som
 
 Spotlight-effekten ble undersøkt lenge før videomøter ble et vanlig innslag i mange menneskers arbeidsliv. Teknologien oppfant ikke det selvbetraktende mennesket. Men den kan gjøre noen av vilkårene for selvbetraktning annerledes.
 
-I 2021 publiserte kommunikasjonsforskeren Jeremy Bailenson ved Stanford en artikkel om mulige årsaker til videomøtetretthet. Han pekte blant annet på omfanget av nærstående ansikter på skjermen, de mentale anstrengelsene ved å håndtere ikke-verbale signaler, begrensningene i bevegelsesfrihet og den gjentatte muligheten til å vurdere sitt eget bilde.[3] Artikkelen var en teoretisk argumentasjon for hva som burde undersøkes videre, ikke en eksperimentell bekreftelse på alle fire forklaringer.
+I 2021 publiserte kommunikasjonsforskeren Jeremy Bailenson ved Stanford en artikkel om mulige årsaker til videomøtetretthet. Han pekte blant annet på mengden av store ansikter som fremstår tett på oss på skjermen, de mentale anstrengelsene ved å håndtere ikke-verbale signaler, begrensningene i bevegelsesfrihet og den gjentatte muligheten til å vurdere sitt eget bilde.[3] Artikkelen var en teoretisk argumentasjon for hva som burde undersøkes videre, ikke en eksperimentell bekreftelse på alle fire forklaringer.
 
 I et fysisk møte behøver man vanligvis å slutte å se på taleren for å undersøke sitt eget speilbilde. På skjermen er ikke denne overgangen like tydelig. Eget ansikt kan befinne seg bare noen centimeter fra ansiktet til den man snakker med. Det gir en annen mulighet til å avbryte oppmerksomheten om samtalen uten å avbryte den synlige deltakelsen i den.
 
@@ -74,7 +74,7 @@ Det er en unnselig mulighet, men den gjør et viktig skille synlig. I den ene si
 
 En samtale mellom to mennesker kan på den måten få en tredje, usynlig stol. Det er plassen vi setter av til den delen av oppmerksomheten som skal kontrollere hvordan vi oppfattes. Av og til er den stolen nødvendig: Det finnes anledninger der vi bør overveie hva vi sier, og at andre faktisk kan ha en annen oppfatning enn vi selv har. Problemet oppstår når vi forsøker å sitte på to stoler i enhver samtale.
 
-Ingen av undersøkelsene ovenfor viser at vår tids mennesker er blitt permanent selvbevisste. Men de gir oss anledning til å undersøke hvordan vi kan innrette bestemte situasjoner, og hva slags krav vi stiller til dem som deltar i dem. Må alle få hyppige signaler om sitt eget fremtreden? Er vurderingskriteriene relevante for det de skal gjøre? Kan mennesker få anledningen til å utføre oppgaven før de blir bedt om å undersøke hvordan de utførte den?
+Ingen av undersøkelsene ovenfor viser at vår tids mennesker er blitt permanent selvbevisste. Men de gir oss anledning til å undersøke hvordan vi kan innrette bestemte situasjoner, og hva slags krav vi stiller til dem som deltar i dem. Må alle få hyppige signaler om sin egen fremtreden? Er vurderingskriteriene relevante for det de skal gjøre? Kan mennesker få anledningen til å utføre oppgaven før de blir bedt om å undersøke hvordan de utførte den?
 
 Etter hvert i møtet er det kanskje mulig å glemme hvordan en selv ser ut. Det interessante ved dette øyeblikket er ikke at man har sluttet å være synlig. Det er at man endelig kan begynne å beskjeftige seg med det man er der for.
 
